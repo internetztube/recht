@@ -99,7 +99,7 @@ language_status: "official"
 - 6. die Anzahl der Direktleitungen im jeweiligen Konzessionsgebiet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40278762","since":"2026-06-30"} -->
+<!-- {"label":"§ 8","id":"NOR40278762","since":"2026-06-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278783"} -->
 
 **Bestand an Stromerzeugungsanlagen**
 § 8. (1) Für die im Verteilernetzgebiet angeschlossenen Stromerzeugungsanlagen ist die historische Entwicklung der Anzahl der Stromerzeugungsanlagen und der Summen der Engpassleistungen auf jährlicher Basis, differenziert nach Technologien, Leistungskategorien und Netzebenen tabellarisch und graphisch darzustellen. Systemdienliche Stromerzeugungsanlagen sind dabei gesondert darzustellen.
@@ -108,7 +108,7 @@ language_status: "official"
 (Anm.: Abs. 4 tritt mit 1.1.2027 in Kraft)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40278763","since":"2026-06-30"} -->
+<!-- {"label":"§ 9","id":"NOR40278763","since":"2026-06-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278784"} -->
 
 **Bestand an Elektrizitätsspeicheranlagen**
 § 9. (1) Für die im Netzgebiet angeschlossenen Elektrizitätsspeicheranlagen ist die historische Entwicklung der Anzahl auf jährlicher Basis, differenziert nach Speichertechnologie und Speicherkapazität tabellarisch und graphisch darzustellen. Systemdienliche Elektrizitätsspeicheranlagen sind dabei gesondert darzustellen.
@@ -245,7 +245,7 @@ zu umfassen.
 (2) Optional kann im Rahmen dieses Kapitels auch ein über den zehnjährigen Planungshorizont hinausgehender Ausblick über die voraussichtliche weitere Netzentwicklung gegeben werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40278774","since":"2026-06-30"} -->
+<!-- {"label":"§ 20","id":"NOR40278774","since":"2026-06-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278785"} -->
 
 **4. Abschnitt**
 **Flexibilität**
@@ -289,7 +289,7 @@ zu umfassen.
 - 4. nach temporären und dauerhaften flexiblen Netzzugängen zu differenzieren.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40278777","since":"2026-06-30"} -->
+<!-- {"label":"§ 23","id":"NOR40278777","since":"2026-06-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278786"} -->
 
 **5. Abschnitt**
 **Standorte für einen systemdienlichen Betrieb von Energiespeicheranlagen und Stromerzeugungsanlagen**

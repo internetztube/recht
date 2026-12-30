@@ -13,14 +13,14 @@ language_status: "official"
 # Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40272980","since":"2026-01-01"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40272980","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Artikel I**
 **Anpassung in der Kriegsopferversorgung**
 § 1. Der für den Bereich des Allgemeinen Sozialversicherungsgesetzes für das Kalenderjahr 2026 mit 1,027 festgesetzte Anpassungsfaktor ist in diesem Ausmaß für das Kalenderjahr 2026 auch für den Bereich des Kriegsopferversorgungsgesetzes 1957 verbindlich.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40272981","since":"2026-01-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40272981","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 2. Die Beträge, die für das Kalenderjahr 2026 an die Stelle der im Kriegsopferversorgungsgesetz 1957 genannten Beträge treten, werden unter Zugrundelegung der im BGBl. II Nr. 364/2024 angeführten Beträge wie folgt festgestellt:
 | 1. Im § 11 Abs. 1 | …………………………statt 763,20 € mit 783,80 €; |
@@ -71,7 +71,7 @@ nach Vollendung des bei einer Minderung der Erwerbsfähigkeit von
 | …………………………statt 12,60 € mit 12,90 €. |
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40272982","since":"2026-01-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40272982","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 3. (1) Die gemäß § 11 Abs. 1 des Kriegsopferversorgungsgesetzes 1957 aus den Hundertsätzen des Betrages der Grundrente für erwerbsunfähige Schwerbeschädigte errechneten und gerundeten Grundrentenbeträge werden wie folgt festgestellt:
 bei einer Minderung der Erwerbsfähigkeit von
@@ -93,14 +93,14 @@ bei einer Summe von mindestens
 (3) Der gemäß § 35 Abs. 2 des Kriegsopferversorgungsgesetzes 1957 aus dem Hundertsatz des Betrages der Grundrente für erwerbsunfähige Schwerbeschädigte errechnete und gerundete Grundrentenbetrag wird mit 313,50 € festgestellt.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR40272983","since":"2026-01-01"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40272983","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Artikel II**
 **Anpassung in der Opferfürsorge**
 § 1. Der für den Bereich des Allgemeinen Sozialversicherungsgesetzes für das Kalenderjahr 2026 mit 1,027 festgesetzte Anpassungsfaktor ist in diesem Ausmaß für das Kalenderjahr 2026 auch für den Bereich des Opferfürsorgegesetzes verbindlich.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40272984","since":"2026-01-01"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40272984","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 2. Die Beträge, die an die Stelle der im Opferfürsorgegesetz genannten Beträge treten, werden unter Zugrundelegung der im BGBl. II Nr. 364/2024 angeführten Beträge wie folgt festgestellt:
 | 1. Im § 6 Z 5 | ……………………….statt 1 192 677,50 € mit 1 224 879,80 €; |
@@ -113,14 +113,14 @@ bei einer Summe von mindestens
 | ……………………….statt 713,00 € mit 732,30 €. |
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40272985","since":"2026-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40272985","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Artikel III**
 **Anpassung in der Impfschadenentschädigung**
 Der für den Bereich des Allgemeinen Sozialversicherungsgesetzes für das Kalenderjahr 2026 mit 1,027 festgesetzte Anpassungsfaktor ist in diesem Ausmaß für das Kalenderjahr 2026 auch für den Bereich des Impfschadengesetzes verbindlich.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40272986","since":"2026-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40272986","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Artikel IV**
 Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.

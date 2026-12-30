@@ -1,0 +1,17 @@
+# Veräußerung von unbeweglichem Bundesvermögen
+
+Federal act, first published BGBl. I Nr. 44/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007368) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-von-unbeweglichem-bundesvermoegen-20007368.md)
+
+## § 1 Veräußerung von unbeweglichem Bundesvermögen
+§ 1. Die Bundesministerin für Finanzen ist zu nachstehender Verfügung über unbewegliches Bundesvermögen ermächtigt.
+Verkauf im Ausland:
+Bebautes städtisches Grundstück, ehemaliges Generalkonsulat der Republik Österreich in Brasilien mit der Adresse, Avenida Atlantica, 3.804 – Copacabana – Rio de Janeiro im Grundflächenausmaß von rund 1.000 m².
+Die Veräußerung der angeführten Liegenschaft hat bestmöglich zu erfolgen.
+Version since 2011-07-20
+
+## § 2 Veräußerung von unbeweglichem Bundesvermögen
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
+Version since 2011-07-20
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

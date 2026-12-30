@@ -303,7 +303,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (3) Darüber hinaus kann die zuständige Schulbehörde auf Antrag des Schulleiters, bei Privatschulen auf Antrag des Schulerhalters, die Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) anordnen, wenn dies wegen der Zahl von fremdsprachigen Personen, die sich in Österreich aufhalten, oder zur besseren Ausbildung in Fremdsprachen zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit der einzelnen Formen und Fachrichtungen der Schularten nicht beeinträchtigt wird. Diese Anordnung kann sich auch auf einzelne Klassen oder einzelne Unterrichtsgegenstände beziehen. Zwischenstaatliche Vereinbarungen bleiben davon unberührt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40250437","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40250437","since":"2022-12-31","until":"2028-08-30","next_from":"2028-09-01","next_id":"NOR40250440","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **5. ABSCHNITT**
 **UNTERRICHTSARBEIT UND SCHÜLERBEURTEILUNG**
@@ -321,7 +321,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (5) Innerhalb der Vorschulstufe und der ersten drei Schulstufen der Volksschule und der Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und einer Belehrung über die Widerspruchsmöglichkeit bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40275506","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 18","id":"NOR40275506","since":"2026-02-19","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281988","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -391,7 +391,7 @@ geben.
 (3) Im Rahmen der individuellen Lernbegleitung sind methodisch-didaktische Anleitungen und Beratungen zu geben sowie Unterstützung zur Bewältigung der Lehrplananforderungen bereitzustellen. Bei der Planung von Lernsequenzen und der Sicherstellung einer geeigneten individuellen Lernorganisation ist im Besonderen auch auf die Festlegung von lernökonomisch sinnvoll abgestimmten Prüfungsterminen (insbesondere von Semesterprüfungen) zu achten. Der Lernprozess des Schülers ist laufend zu beobachten und durch didaktische Hinweise zu unterstützen. In periodischen Abständen sind Beratungsgespräche in der erforderlichen Zahl, allenfalls unter Hinzuziehung anderer Lehrer, der Erziehungsberechtigten oder sonstiger Personen zu führen und Lernüberprüfungen durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40247612","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40247612","since":"2022-11-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281989","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. In der 2. Schulstufe der Volks- und Sonderschulen sind von dieser Beurteilung die im 1. Semester erbrachten Leistungen (§ 18a) mitumfasst. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -460,7 +460,7 @@ geben.
 zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und insoweit die Schülerin oder der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40264625","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 22a","id":"NOR40264625","since":"2024-07-23","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275508","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Semesterzeugnis**
 § 22a. (1) An zumindest dreijährigen mittleren und höheren Schulen kann die Schulleitung mit Zustimmung des Schulgemeinschaftsausschusses festlegen, dass ab der 10. Schulstufe für jede Schülerin und jeden Schüler einer Schulart, Schulform oder Fachrichtung am Ende jedes Semesters ein Semesterzeugnis auszustellen ist und die Bestimmungen über die semestrierte Oberstufe anzuwenden sind. Die Schulleitung kann diese Anordnung mit Zustimmung des Schulgemeinschaftsausschusses bis spätestens 1. Februar mit Wirkung frühestens ab dem folgenden Schuljahr erlassen oder aufheben. Die Anordnungen der Schulleitung können jeweils nur aufsteigend in Kraft treten.
@@ -526,7 +526,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (6) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 3 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40244999","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 23a","id":"NOR40244999","since":"2023-09-01","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275509","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Semesterprüfung**
 § 23a. (1) Schülerinnen und Schüler der semestrierten Oberstufe, die ab der 10. Schulstufe in einem oder in mehreren Pflichtgegenständen oder Freigegenständen in einem Semester nicht oder mit „Nicht genügend“ beurteilt wurden, sind berechtigt, in diesen Unterrichtsgegenständen eine Semesterprüfung abzulegen. Eine einen Pflichtgegenstand betreffende Semesterprüfung, die nicht oder mit „Nicht genügend“ beurteilt wurde, darf ein Mal wiederholt werden. Eine einen Freigegenstand betreffende Semesterprüfung darf nicht wiederholt werden, es gilt § 12 Abs. 4 sinngemäß.
@@ -546,7 +546,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 Die Ansuchen gemäß Z 2 und Z 3 sind bis zu einem von der Schulleitung festzulegenden Zeitpunkt zu stellen. Wird ein nicht oder mit „Nicht genügend“ beurteilter Wahlpflichtgegenstand gemäß Z 3 durch einen anderen Wahlpflichtgegenstand ersetzt und wird dieser Wahlpflichtgegenstand erfolgreich abgeschlossen, ist der ersetzende Wahlpflichtgegenstand dem betreffenden Semester zuzurechnen und hat die Beurteilung im ersetzten Wahlpflichtgegenstand keinen Einfluss auf die Berechtigung zum Aufsteigen (§ 25 Abs. 11) oder zur Ablegung der Hauptprüfung gemäß § 36a Abs. 1a.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR40264627","since":"2024-07-23","amended_by":"BGBl. I Nr. 121/2024"} -->
+<!-- {"label":"§ 23b","id":"NOR40264627","since":"2024-07-23","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275510","amended_by":"BGBl. I Nr. 121/2024"} -->
 
 **Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
 § 23b. (1) Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen sind auf Antrag berechtigt, über einzelne Pflichtgegenstände (ausgenommen der Pflichtgegenstand „Bewegung und Sport“) der beiden folgenden Semester Semesterprüfungen zu absolvieren (Begabungsförderung).
@@ -687,7 +687,7 @@ Ferner ist der erfolgreiche Abschluß der 8. Schulstufe bzw. die Erfüllung der 
 Erfolgt ein Schulwechsel oder ein Übertritt in der letzten Schulstufe, ist die Ausgleichsprüfung spätestens zwischen der Beurteilungskonferenz der letzten Schulstufe (§ 20 Abs. 6) und dem Beginn der Klausurprüfung abzulegen, Im Fall eines Schulwechsels oder Übertrittes ist die Ausgleichsprüfung jedenfalls an der aufnehmenden Schule abzulegen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40235398","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 30a","id":"NOR40235398","since":"2021-09-01","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275511","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **Wechsel in die semestrierte Oberstufe**
 § 30a. (1) Wechselt eine Schülerin oder ein Schüler einer Schule (Schulart, Schulform oder Fachrichtung), einer Klasse oder eines Jahrganges, in der oder dem die semestrierte Oberstufe nicht geführt wird, in eine Schule (Schulart, Schulform oder Fachrichtung), eine Klasse oder einen Jahrgang, in der oder dem die semestrierte Oberstufe geführt wird, so sind für diese Schülerin oder diesen Schüler an der aufnehmenden Schule die Bestimmungen über die semestrierte Oberstufe anzuwenden und erfolgt dieser Wechsel nach Maßgabe der folgenden Absätze. Der Schulnachricht des letzten Semesters kommt abweichend von § 19 Abs. 2 nach Maßgabe der folgenden Absätze die Rechtswirkung eines Wintersemesterzeugnisses zu; auf Antrag der Schülerin oder des Schülers ist in der Schulnachricht ein entsprechender Vermerk aufzunehmen.
@@ -753,7 +753,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 9/2012)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40212102","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 32","id":"NOR40212102","since":"2019-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40275514","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Höchstdauer des Schulbesuches**
 § 32. (1) Der Besuch einer allgemeinbildenden Pflichtschule ist längstens bis zum Ende des Unterrichtsjahres des auf die Erfüllung der allgemeinen Schulpflicht folgenden Schuljahres zulässig, soweit in den nachstehenden Absätzen nicht anderes bestimmt ist.
@@ -769,7 +769,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 (8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40247615","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 33","id":"NOR40247615","since":"2022-11-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40275515","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -872,7 +872,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 (3) Ein nicht gerechtfertigtes Fernbleiben von einer Vorprüfung, einem Prüfungsgebiet der Klausurprüfung oder einer oder mehrerer Teilprüfungen der mündlichen Prüfung oder der Wiederholung der Vorprüfung, einer Klausurprüfung oder einer Teilprüfung der mündlichen Prüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zum Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) für das betreffende Prüfungsgebiet oder die betreffende Teilprüfung bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40275518","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 37","id":"NOR40275518","since":"2026-02-19","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281996","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -891,7 +891,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 (5) Die mündliche Prüfung sowie die Präsentation und Diskussion im Rahmen der abschließenden Arbeit sind öffentlich vor der jeweiligen Prüfungskommission abzuhalten. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40281997","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
+<!-- {"label":"§ 38","id":"NOR40281997","since":"2026-12-03","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282007","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Beurteilung der Leistungen bei der Prüfung**
 § 38. (1) Die Leistungen des Prüfungskandidaten bei den einzelnen Teilprüfungen sowie der Prüfungsgebiete der Vorprüfung sind auf Grund von begründeten Anträgen der Prüfer von der jeweiligen Prüfungskommission der Vorprüfung (§ 35 Abs. 1 und 3) zu beurteilen (Teilbeurteilungen im Rahmen der Vorprüfung sowie Beurteilung der Prüfungsgebiete der Vorprüfung).
@@ -923,7 +923,7 @@ Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Di
 (3) Der zuständige Bundesminister hat durch Verordnung die näheren Bestimmungen über die Gestaltung der Zeugnisformulare zu treffen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40245009","since":"2022-11-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 40","id":"NOR40245009","since":"2022-11-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281998","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Wiederholung von Teilprüfungen bzw. von Prüfungsgebieten**
 § 40. (1) Wurden Teilprüfungen bzw. Prüfungsgebiete wegen vorgetäuschter Leistungen nicht beurteilt oder mit „Nicht genügend“ beurteilt, so ist der Prüfungskandidat höchstens drei Mal zur Wiederholung dieser Teilprüfungen der Vorprüfung bzw. Prüfungsgebiete der Hauptprüfung zuzulassen.
@@ -1030,7 +1030,7 @@ Bleiben die Erziehungsberechtigten dem Termin ungerechtfertigt fern oder verweig
 (2) Personen gemäß Abs. 1 (zB Erziehungsberechtigte, qualifizierte Personen aus den Bereichen Sport, Musik ua.) werden funktionell als Bundesorgane tätig. § 56 Abs. 2 findet Anwendung.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40245011","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40245011","since":"2023-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282000","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Fernbleiben von der Schule**
 § 45. (1) Das Fernbleiben vom Unterricht ist nur zulässig:
@@ -1595,7 +1595,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 - f) die Belehrung über die Widerspruchsmöglichkeit, wenn dem Ansuchen nicht vollinhaltlich stattgegeben wird.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40230639","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 70a","id":"NOR40230639","since":"2021-01-08","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282001","amended_by":"BGBl. I Nr. 19/2021"} -->
 
 **Elektronische Kommunikation**
 § 70a. (1) Aussprachen, Verständigungen, Beratungen zwischen Lehrpersonen und Erziehungsberechtigten, Ladung zu und Durchführung und Beschlussfassungen von Konferenzen, Kommissionen und schulpartnerschaftlichen Gremien sowie Zustellungen können mittels elektronischer Kommunikation erfolgen.
@@ -1604,7 +1604,7 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 (4) Zu Zwecken der Kommunikation und Beratung, der Unterrichtsgestaltung, einschließlich der individuellen Lernbegleitung, der Leistungsfeststellung und Leistungsbeurteilung, für Beratungen schulpartnerschaftlicher Gremien und zur Information von Schülerinnen und Schülern, Studierenden und Erziehungsberechtigten dürfen Schulverwaltung, Schulleitungen und Lehrpersonen private Kontaktdaten von Schülerinnen und Schülern und Erziehungsberechtigten verarbeiten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40256599","since":"2023-12-01","amended_by":"BGBl. I Nr. 140/2023"} -->
+<!-- {"label":"§ 71","id":"NOR40256599","since":"2023-12-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282002","amended_by":"BGBl. I Nr. 140/2023"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
@@ -2016,7 +2016,7 @@ Anwendung.
 (3) § 35 Abs. 2 Z 1 und Abs. 3, § 36 Abs. 4, § 38 Abs. 2 sowie § 42 Abs. 4 in der Fassung vor der Novelle BGBl. I Nr. 105/2026 finden auf abschließende Prüfungen bis zum Wirksamwerden der korrespondierenden Bestimmungen gemäß § 82 Abs. 31 Z 2 sowie auf die Wiederholung von solchen abschließenden Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin Anwendung.
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR40245015","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 82c","id":"NOR40245015","since":"2023-09-01","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275520","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Übergangsrecht betreffend die semestrierte Oberstufe**
 § 82c. (1) An zumindest dreijährigen mittleren und höheren Schulen, an denen ab der 10. Schulstufe aufgrund § 82e in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 im Schuljahr 2022/23 oder 2023/24 die Bestimmungen der semestrierten Oberstufe
@@ -2039,7 +2039,7 @@ Anwendung.
 - 2. im Einvernehmen mit der betreuenden Lehrperson ein bereits festgelegtes und genehmigtes Thema für die abschließende Arbeit durch eine forschende, gestalterische oder künstlerische Arbeit gemäß § 34 Abs.3 Z 1 lit. b zu ersetzten.
 
 ## § 82e
-<!-- {"label":"§ 82e","id":"NOR40245016","since":"2022-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 82e","id":"NOR40245016","since":"2022-09-01","until":"2027-08-31","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Übergangsrecht betreffend die neue Oberstufe**
 § 82e. (Anm.: Abs. 1 bis 5 aufgehoben durch Art. 2 Z 32, BGBl. I Nr. 96/2022)

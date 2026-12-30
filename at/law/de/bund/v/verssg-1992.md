@@ -13,7 +13,7 @@ language_status: "official"
 # Versorgungssicherungsgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40187102","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 1","id":"NOR40187102","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281566","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
@@ -22,7 +22,7 @@ language_status: "official"
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR40187103","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40187103","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281567","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Artikel II**
 **Erlassung von Lenkungsmaßnahmen**
@@ -38,7 +38,7 @@ und insoweit diese Waren nicht Lenkungsmaßnahmen nach anderen Bundesgesetzen un
 (5) Bei Gefahr im Verzug sind Verordnungen, die der Zustimmung des Hauptausschusses nach Abs. 4 bedürfen, gleichzeitig mit dem Antrag auf Erteilung der Zustimmung des Hauptausschusses des Nationalrates zu erlassen. Verordnungen, deren Erlassung die Zustimmung des Hauptausschusses des Nationalrates nicht vorangegangen ist, sind unverzüglich aufzuheben, wenn der Hauptausschuß des Nationalrates ihrer Erlassung nicht oder nicht innerhalb der dem Einlangen des Antrages folgenden Woche zustimmt.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40187104","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40187104","since":"2017-01-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Lenkungsmaßnahmen**
 § 2. Lenkungsmaßnahmen sind
@@ -47,13 +47,13 @@ und insoweit diese Waren nicht Lenkungsmaßnahmen nach anderen Bundesgesetzen un
 - 3. die Verpflichtung von physischen und juristischen Personen sowie von Personengesellschaften des Unternehmensrechtes, die gewerbsmäßig Waren erzeugen, bearbeiten, verarbeiten, verbrauchen, lagern, für sich oder andere verwahren oder damit handeln, zu Meldungen über den Bedarf, die Erzeugung, Bearbeitung, Verarbeitung, den Verbrauch, den Zu- und Abgang und den Lagerbestand von Waren sowie zu von für die Vollziehung dieses Bundesgesetzes notwendigen Auskünften über Betriebsverhältnisse.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR12078107","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR12078107","since":"1992-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281568"} -->
 
 § 3. (1) Lenkungsmaßnahmen können in ihrer Gesamtheit, einzeln oder in Verbindung miteinander und unabhängig davon ergriffen werden, ob eine Störung der Versorgung das gesamte Bundesgebiet, nur Teile desselben, die gesamte Wirtschaft oder nur bestimmte Zweige derselben betrifft. Trifft eine Störung der Versorgung nur Teile des Bundesgebietes oder nur bestimmte Zweige der Wirtschaft, können Lenkungsmaßnahmen auf die betroffenen Teile des Bundesgebietes oder auf die bestimmten Zweige der Wirtschaft beschränkt werden.
 (2) Lenkungsmaßnahmen dürfen nur in einem solchen Ausmaß und für eine solche Dauer ergriffen werden, als dies zur Abwendung oder Behebung einer Störung der Versorgung oder zur Erfüllung völkerrechtlicher Verpflichtungen im Sinne des § 1 Abs. 2 unbedingt erforderlich ist. Sie dürfen jeweils nur für die Dauer von sechs Monaten ergriffen werden und sind nach Wegfall der sie begründenden Umstände unverzüglich, auch schon vor Ablauf dieser Frist, aufzuheben. Im Falle einer bereits eingetretenen Störung der Versorgung oder zur Erfüllung völkerrechtlicher Verpflichtungen im Sinne des § 1 Abs. 2 ist die Verlängerung ergriffener Lenkungsmaßnahmen für die Dauer der Störung jeweils um weitere sechs Monate zulässig. Durch Lenkungsmaßnahmen darf in die Unverletzlichkeit des Eigentums oder in die Freiheit der Erwerbstätigkeit nur eingegriffen werden, wenn die im § 1 genannten Ziele nicht anders erreicht werden können.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR40187105","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40187105","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281569","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Lenkungsbehörden**
 § 4. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann
@@ -67,19 +67,19 @@ zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat b
 (3) Die Durchführung von Verordnungen und die Kontrolle ihrer Einhaltung obliegt den Behörden der allgemeinen staatlichen Verwaltung sowie den Gemeinden im übertragenen Wirkungsbereich. Die Aufgaben, die von den einzelnen Behörden wahrzunehmen sind, sind in den Verordnungen unter Bedachtnahme auf die Zweckmäßigkeit, Einfachheit, Raschheit, Kostenersparnis und Wirksamkeit der Durchführung festzulegen. Darüber hinaus kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft aus den gleichen Gründen Einrichtungen der gesetzlichen Interessenvertretungen, insbesondere die Wirtschaftskammer Österreich, im übertragenen Wirkungsbereich heranziehen.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR40187106","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR40187106","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281570","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 § 5. (1) Falls der Bundesminister für Wissenschaft, Forschung und Wirtschaft Einrichtungen der gesetzlichen Interessenvertretungen im Sinne des § 4 Abs. 3 heranzieht, kann er durch Verordnung die Organwalter der gesetzlichen Interessenvertretungen bezeichnen, welche die übertragenen Aufgaben wahrzunehmen haben. Darüber hinaus kann er durch Verordnung bestimmte juristische Personen bezeichnen, die von gesetzlichen Interessenvertretungen mit der Durchführung und Kontrolle bestimmter ihnen gemäß § 4 Abs. 3 übertragenen Aufgaben herangezogen werden können. Vom Bundesminister für Wissenschaft, Forschung und Wirtschaft können nur solche juristischen Personen bezeichnet werden, die in der Lage sind, zur Zielerreichung (§ 1 Abs. 3) entscheidend beizutragen.
 (2) Die gesetzlichen Interessenvertretungen haben eine solche Beauftragung durch Verordnung mit Zustimmung des Bundesministers für Wissenschaft, Forschung und Wirtschaft vorzunehmen.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40187107","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40187107","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281571","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Kundmachung von Verordnungen**
 § 6. Verordnungen nach den Bestimmungen dieses Bundesgesetzes sind, wenn sie vom Bundesminister für Wissenschaft, Forschung und Wirtschaft erlassen werden, im Bundesgesetzblatt oder im „Amtsblatt zur Wiener Zeitung“, oder wenn sie vom Landeshauptmann erlassen werden, im jeweiligen Landesgesetzblatt oder im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Die Verordnungen treten mit Beginn des Tages ihrer Kundmachung in Kraft, sofern nicht ein späterer Zeitpunkt für das Inkrafttreten bestimmt wird. Ist eine Kundmachung im Bundesgesetzblatt oder im jeweiligen Landesgesetzblatt oder im „Amtsblatt zur Wiener Zeitung“ nicht oder nicht zeitgerecht möglich, sind die Verordnungen mittels anderer geeigneter technischer Möglichkeit zur Kundmachung oder Weitergabe von Informationen – insbesondere im Internet oder durch Rundfunk oder auf geeignete akkustische oder visuelle Weise oder in Printmedien – kundzumachen.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40187108","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40187108","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281572","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Beschlagnahme**
 § 7. (1) Zur Erreichung der in § 1 Abs. 3 genannten Ziele kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft Waren und Einrichtungen, für die Lenkungsmaßnahmen gemäß § 2 Z 1 und 2 angeordnet wurden, beschlagnahmen und zu deren Ablieferung verpflichten.
@@ -91,7 +91,7 @@ zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat b
 (4) Für Vermögensnachteile, die durch Maßnahmen auf Grund des Abs. 1 entstanden sind, ist eine Entschädigung in Geld zu leisten. Über die Entschädigung ist auf Antrag vom Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Bescheid abzusprechen. Dieser Bescheid ist innerhalb von acht Wochen nach Antragstellung zu erlassen. Innerhalb von drei Monaten nach Zustellung des Bescheides kann die Festsetzung einer Entschädigung durch das ordentliche Gericht beantragt werden. Zuständig ist das Landesgericht, in dessen Sprengel der Antragsteller seinen Wohnsitz, sofern der Antragsteller eine juristische Person oder Personengesellschaft des Unternehmensrechtes ist, diese ihren Sitz hat. Hat der Antragsteller keinen Wohnsitz bzw. Sitz im Inland, so ist das Landesgericht zuständig, in dessen Sprengel die Maßnahme gesetzt worden ist. Das Verfahren richtet sich nach den Bestimmungen über das gerichtliche Verfahren außer Streitsachen, wobei die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes (EisbEG), BGBl. Nr. 71/1954, in der jeweils geltenden Fassung, über die gerichtliche Festsetzung der Entschädigung sinngemäß anzuwenden sind. Mit dem Einlangen des Antrages beim Landesgericht tritt der nach diesem Absatz zweiter Satz erlassene Bescheid außer Kraft. Wird der Antrag zurückgezogen, so tritt der Bescheid wieder im vollen Umfang in Kraft.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40187109","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40187109","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281573","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Begleitende Bestimmungen**
 § 8. (1) Für den Fall, daß konkrete Anhaltspunkte für einen möglichen Eintritt einer Versorgungsstörung im Sinne des § 1 Abs. 1 bei bestimmten Waren (störungsanfällige Waren) vorliegen, kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft vor einer allfälligen Erlassung von Verordnungen gemäß § 1 zu Zwecken der vorbeugenden Versorgungssicherung
@@ -103,36 +103,36 @@ zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat b
 (4) Wird die Erstattung der in Abs. 1 Z 3 genannten Meldungen abgelehnt, kann der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Bescheid die Erstattung dieser Meldungen auftragen. § 9 Abs. 1 und 2 sind sinngemäß anzuwenden.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40187110","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40187110","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281574","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 § 9. (1) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft oder die im § 4 Abs. 3 genannten Behörden können nach Maßgabe ihres Aufgabenbereiches durch gehörig legitimierte Organe die gemäß § 2 Z 3 zu erteilenden Meldungen und Auskünfte überprüfen lassen und, sofern die Meldepflichtigen die Meldungen trotz ausdrücklicher Aufforderung nicht rechtzeitig abgegeben haben, diese an Ort und Stelle auf Kosten des Meldepflichtigen erstellen lassen.
 (2) Diesen Organen ist jederzeit Zutritt zu den Betriebsstätten und Lagerräumen und die Einsichtnahme in jene Betriebsbereiche und Aufzeichnungen zu gewähren, deren Kenntnis für die Durchführung der Lenkungsmaßnahmen unbedingt erforderlich ist (Bedarf, Lagerbestand, Zu- und Abgang von Waren, ihre Erzeugung, Bearbeitung, Verarbeitung und den Verbrauch); den Organen ist jede für die Überprüfung erforderliche Auskunft zu erteilen.
 (3) Die im § 8 Abs. 1 genannten Daten sowie der Inhalt von Meldungen gemäß § 8 Abs. 1 und 3 und § 2 Z 3 sowie das Ergebnis der Erhebungen gemäß Abs. 1 und 2 dürfen nur für Zwecke der Vollziehung dieses Bundesgesetzes verwendet werden.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40025832","since":"2001-12-22","amended_by":"BGBl. I Nr. 148/2001"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40025832","since":"2001-12-22","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281575","amended_by":"BGBl. I Nr. 148/2001"} -->
 
 § 10. (1) Die gemäß § 4 Abs. 3 mit der Durchführung von Lenkungsmaßnahmen betrauten Organe sind insoweit zur Ermittlung, Verarbeitung und Übermittlung von Daten im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, in der jeweils geltenden Fassung, ermächtigt, als dies zur Erfüllung der ihnen übertragenen Aufgaben eine wesentliche Voraussetzung bildet.
 (2) Die Ermächtigung des Abs. 1 gilt auch sinngemäß für Maßnahmen gemäß § 8.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR12078115","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR12078115","since":"1992-07-01","until":"2035-12-31"} -->
 
 § 11. (1) Rechtsgeschäfte, die nach dem Inkrafttreten einer auf Grund dieses Bundesgesetzes erlassenen Verordnung getätigt worden sind, sind soweit rechtsunwirksam, als ihre Erfüllung einem in der Verordnung ausgesprochenen Verbot zuwiderlaufen würde.
 (2) Rechtsgeschäfte, die vor dem Inkrafttreten von auf Grund dieses Bundesgesetzes erlassenen Verordnungen abgeschlossen, jedoch noch nicht oder nicht vollständig erfüllt wurden, werden aufgehoben, soweit sie noch nicht erfüllt sind und die Erfüllung einem ausgesprochenen Verbot zuwiderlaufen würde.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12078116","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12078116","since":"1992-07-01","until":"2035-12-31"} -->
 
 § 12. Schriften und Amtshandlungen in den Verfahren nach diesem Bundesgesetz sind von den Bundesverwaltungsabgaben befreit. Die durch dieses Bundesgesetz unmittelbar veranlaßten Eingaben sind von den Stempelgebühren befreit.
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12078117","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR12078117","since":"1992-07-01","until":"2035-12-31"} -->
 
 § 13. Die Gemeinden sind ermächtigt, zum Zwecke der Versorgungssicherung Meldedaten zu benützen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40187111","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40187111","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281576","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Errichtung und Aufgaben der Versorgungssicherungsausschüsse**
 § 14. (1) Zur Begutachtung von Verordnungen, zur Beratung und Empfehlung von Maßnahmen gemäß § 8 und anderen Vollzugsmaßnahmen sowie zur Beratung in grundsätzlichen Fragen der vorbeugenden Versorgungssicherung hat sich
@@ -147,14 +147,14 @@ zu hören. Die Anhörung des zuständigen Versorgungssicherungsausschusses hat b
 (4) Außer den in Abs. 2 genannten Mitgliedern können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des Bundes-Versorgungssicherungsausschusses teilnehmen.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40187112","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40187112","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281577","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 § 15. (1) Den Vorsitz im Bundes-Versorgungssicherungsausschuß führt der Bundesminister für Wissenschaft, Forschung und Wirtschaft, der sich durch einen Beamten seines Bundesministeriums vertreten lassen kann.
 (2) Der Bundes-Versorgungssicherungsausschuß hat seine Geschäftsordnung, die der Genehmigung des Bundesministers für Wissenschaft, Forschung und Wirtschaft bedarf, mit einfacher Mehrheit zu beschließen. Die Geschäftsordnung hat die Tätigkeit des Bundes-Versorgungssicherungsausschusses möglichst zweckmäßig zu regeln und vorzusehen, daß seine Beschlußfähigkeit nach ordnungsgemäßer Ladung der Mitglieder unter Bekanntgabe der Tagesordnung gegeben ist, wenn mindestens zwei Drittel der Mitglieder (Ersatzmitglieder) anwesend sind. Sollte jedoch zu Beginn der Sitzung die erforderliche Anzahl von Mitgliedern nicht anwesend sein, so hat der Bundes-Versorgungssicherungsausschuß eine Stunde nach dem in der Einladung genannten Termin neuerlich zusammenzutreten und die Tagesordnung ohne Rücksicht auf die Zahl der anwesenden Mitglieder (Ersatzmitglieder) zu behandeln. Sie hat weiters vorzusehen, daß in jenen Fällen, in denen sich die anwesenden Mitglieder (Ersatzmitglieder) nicht auf ein einheitliches Gutachten einigen, die Stellungnahmen aller anwesenden Mitglieder (Ersatzmitglieder) im Sitzungsprotokoll wiederzugeben sind. Die Geschäftsordnung ist zu genehmigen, wenn sie diesen Voraussetzungen entspricht.
 (3) In der Geschäftsordnung können auch Regelungen über die Errichtung von Fachausschüssen, insbesondere zur Beratung und Begutachtung von anderen Vollzugsmaßnahmen im Sinne des § 14 Abs. 1, vorgesehen werden. Die Mitglieder der Fachausschüsse müssen nicht dem Bundes-Versorgungssicherungsausschuß angehören.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40187113","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40187113","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281578","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 § 16. (1) Dem Landes-Versorgungssicherungsausschuß haben als Mitglieder jedenfalls anzugehören:
 - 1. je ein Vertreter der Bundesminister für Wissenschaft, Forschung und Wirtschaft, für Landesverteidigung und Sport und für Inneres,
@@ -164,12 +164,12 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (3) Die Bestellung und Entlassung der Mitglieder und deren Ersatzmitglieder gemäß Abs. 1 Z 2 sowie die Genehmigung der Geschäftsordnung obliegt dem Landeshauptmann; die Bestimmungen des § 14 Abs. 3 und 4 und des § 15 Abs. 2 und 3 sind sinngemäß anzuwenden.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR12078121","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR12078121","since":"1992-07-01","until":"2035-12-31"} -->
 
 § 17. Die Mitglieder des Bundes-Versorgungssicherungsausschusses, der Landes-Versorgungssicherungsausschüsse, der Fachausschüsse sowie deren Ersatzmitglieder und Sachverständige dürfen Geschäfts- oder Betriebsgeheimnisse sowie sonstige Tatsachen, die ihnen ausschließlich in dieser Eigenschaft anvertraut worden oder zugänglich geworden sind, während der Dauer ihrer Bestellung und auch nach ihrer Entlassung nicht offenbaren oder verwerten, wenn dies im Interesse einer Gebietskörperschaft oder der Parteien geboten ist.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40187114","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40187114","since":"2017-01-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Strafbestimmungen**
 § 18. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
@@ -183,20 +183,20 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (4) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren und Einrichtungen (§ 2 Z 1 und 2), die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40139117","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40139117","since":"2012-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281579","amended_by":"BGBl. I Nr. 50/2012"} -->
 
 § 19. Die Organe des öffentlichen Sicherheitsdienstes, haben an der Vollziehung des § 18 als Organe der Bezirksverwaltungsbehörden mitzuwirken durch
 - 1. Vorbeugungsmaßnahmen gegen drohende Verwaltungsübertretungen und
 - 2. Maßnahmen, die für die Einleitung von Verwaltungsstrafverfahren erforderlich sind.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR12078126","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR12078126","since":"1992-07-01","until":"2035-12-31"} -->
 
 **Schluß- und Übergangsbestimmungen**
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40281580","since":"2026-10-30","amended_by":"BGBl. I Nr. 99/2026"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40281580","since":"2026-10-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281584","amended_by":"BGBl. I Nr. 99/2026"} -->
 
 **Geltungsdauer und Vollziehung**
 § 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
@@ -211,7 +211,7 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 (10) § 1 Abs. 1 und 5, § 3, die Überschrift des § 4, § 4 Abs. 1, Abs. 2 Z 1 und Abs. 3, § 5, § 6, § 7 Abs. 1, 3, 4 und 5, § 8 samt Überschrift, § 9 Abs. 1, § 10, § 14 Abs. 1, Abs. 2 Z 1, 4, 5 und 6 und Abs. 3, § 15 Abs. 1 und 2, § 16 Abs. 1 Z 1, § 19, § 21 Abs. 7, § 22 und § 23 sowie die Anlage in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2026 treten mit 1. Jänner 2027 in Kraft. Zugleich tritt § 9 Abs. 3 außer Kraft.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40187116","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40187116","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281581","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 § 22. Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler bzw. nach Maßgabe ihrer Zuständigkeit die jeweiligen Bundesminister;
@@ -222,13 +222,13 @@ Für jedes Mitglied ist ein Ersatzmitglied zu bestellen.
 - 6. im Übrigen der Bundesminister für Wissenschaft, Forschung und Wirtschaft.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40187118","since":"2017-01-01","amended_by":"BGBl. I Nr. 94/2016"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40187118","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281582","amended_by":"BGBl. I Nr. 94/2016"} -->
 
 **Personenbezogene Bezeichnungen**
 § 23. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40078882","since":"2006-06-24","amended_by":"BGBl. I Nr. 91/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40078882","since":"2006-06-24","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281583","amended_by":"BGBl. I Nr. 91/2006"} -->
 
 **Anlage**
 Welche Waren unter die Warengruppen der Z 1 fallen, bestimmt sich nach der Verordnung (EWG) Nr. 2658/87 des Rates über die zolltarifliche und statistische Nomenklatur sowie den Gemeinsamen Zolltarif, ABl. Nr. L 256 vom 7. September 1987, in der jeweils geltenden Fassung.

@@ -1,0 +1,11 @@
+# Sozialversicherungs-Ergänzungsgesetz (SV-EG)
+
+Federal act, first published BGBl. Nr. 154/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008889) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sv-eg.md)
+
+Open the part you need:
+
+- [§ 1 to § 7a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sv-eg/1.md): Begriffsbestimmungen · Berücksichtigung einer im Ausland ausgeübten selbständigen Erwerbstätigkeit · Rückwirkende Neufeststellung von Ansprüchen · Verbindungsstelle · Zugangsstelle · Kostenersatz · Subsidiär zuständiger Träger · Beziehungen der Träger zu den L …
+- [§ 7b to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sv-eg/2.md): Kostenerstattung aufgrund der Richtlinie 2011/24/EU bei Behandlung in einem anderen Mitgliedstaat · Berechnung der Pension nach einem bilateralen Abkommen · Abfindung · Erhöhte Alterspension nach einem Abkommen · Freiwillige Weiterversicherung trotz Pflichtver …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

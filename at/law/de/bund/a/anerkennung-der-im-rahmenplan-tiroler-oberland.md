@@ -13,7 +13,7 @@ language_status: "official"
 # Anerkennung der im Rahmenplan Tiroler Oberland dargestellten wasserwirtschaftlichen Ordnung als öffentliches Interesse
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40165396","since":"2014-11-04"} -->
+<!-- {"label":"§ 1","id":"NOR40165396","since":"2014-11-04","until":"2039-12-31"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung legt den Rahmen für eine ökologisch verträgliche Wasserkraftnutzung als künftige wasserwirtschaftliche Ordnung im Planungsgebiet Tiroler Oberland (Kapitel 4.1 des Rahmenplanes) fest. Das Tiroler Oberland umfasst die Einzugsgebiete des Inn von der Staatsgrenze zur Schweiz bis Innsbruck einschließlich der Mündung der Sill.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40165397","since":"2014-11-04"} -->
+<!-- {"label":"§ 2","id":"NOR40165397","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Ziele der bestmöglichen ökologisch verträglichen Wasserkraftnutzung im Tiroler Oberland**
 § 2. Ziele (Kapitel 3.4 und 3.5 des Rahmenplanes) der bestmöglichen ökologisch verträglichen Wasserkraftnutzung im Tiroler Oberland sind:
@@ -29,14 +29,14 @@ language_status: "official"
 - 2. Der Erhalt und die Erreichung eigenständiger Bestände für die Leitfischarten Äsche, Bachforelle und Koppe – durch entsprechende Abundanz und Altersstruktur dieser Leitfischarten – als gutes ökologisches Potenzial im Inn von der Staatsgrenze zur Schweiz bis zur Mündung der Sill sowie der Schutz sehr guter oder sehr sensibler Gewässerstrecken und die Erhaltung des bestehenden guten ökologischen Zustandes oder des guten ökologischen Potenziales bei weiteren möglichen Standorten im Planungsgebiet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40165398","since":"2014-11-04"} -->
+<!-- {"label":"§ 3","id":"NOR40165398","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Anerkennung der im Rahmenplan Tiroler Oberland dargestellten wasserwirtschaftlichen Ordnung als öffentliches Interesse**
 § 3. (1) Die Verwirklichung der im Rahmenplan von der Tiroler Wasserkraft AG dargestellten wasserwirtschaftlichen Ordnung ist nach Maßgabe der im dritten Abschnitt dieser Verordnung getroffenen Festlegungen sowie der im vierten Abschnitt dieser Verordnung aufgenommenen Empfehlungen als öffentliches Interesse (§ 105 WRG 1959) bei allen wasserwirtschaftlichen Maßnahmen anzustreben. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft anerkennt den am 28. April 2014 vorgelegten, zur Zl. UW.4.1.2/0029-IV/1/2014 protokollierten, Rahmenplan im Umfang und Ausmaß der im zweiten Abschnitt dieser Verordnung dargestellten Zusammenfassung seiner Grundzüge.
 (2) Die im Rahmenplan dargestellte Nutzung der Wasserkraft des Malfonbachs ist von der Anerkennung nicht mitumfasst.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40165399","since":"2014-11-04"} -->
+<!-- {"label":"§ 4","id":"NOR40165399","since":"2014-11-04","until":"2039-12-31"} -->
 
 **2. Abschnitt**
 **Zusammenfassung der Planungsschwerpunkte**
@@ -50,7 +50,7 @@ language_status: "official"
 - 2. Kaunertal (Kapitel 7.3.2 des Rahmenplanes).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40165400","since":"2014-11-04"} -->
+<!-- {"label":"§ 5","id":"NOR40165400","since":"2014-11-04","until":"2039-12-31"} -->
 
 **3. Abschnitt**
 **Festlegungen betreffend die künftige wasserwirtschaftliche Ordnung im Planungsgebiet**
@@ -59,7 +59,7 @@ language_status: "official"
 (2) Darüber hinaus sind in den in Anlage 1, unter Berücksichtigung der möglichen Standorte gemäß § 4, ausgewiesenen hydromorphologisch sehr guten oder sehr sensiblen Gewässerstrecken im Rahmen der dargestellten Ordnung lediglich Wasserkraftnutzungen, die mit den entsprechenden Bedingungen und Kriterien für den sehr guten hydromorphologischen Zustand gemäß § 12 QZV Ökologie OG vereinbar sind, im öffentlichen Interesse gelegen. Dies gilt auch für sonstige Wasserentnahmen, ausgenommen Quellwasserentnahmen für Zwecke der allgemeinen Trinkwasserversorgung. Ebenso ist die Erhaltung der freien Fließstrecke im Inn von Haiming bis Innsbruck im öffentlichen Interesse gelegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40165401","since":"2014-11-04"} -->
+<!-- {"label":"§ 6","id":"NOR40165401","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Reihenfolge**
 § 6. Bei einer möglichen Verwirklichung der in § 4 angeführten Standorte ist zu beachten, dass bei der Detailplanung die Reihenfolge der Umsetzung so zu wählen ist, dass die Erreichbarkeit des ökologischen Ziels für den Inn auch bei einer Teilumsetzung nicht dauerhaft beeinträchtigt wird. Daher soll die Umsetzung
@@ -68,7 +68,7 @@ language_status: "official"
 Planungen und Umsetzungsschritte für die anderen Standorte (§ 4 Abs. 1 Z 1, § 4 Abs. 2 Z 1) können davon zeitlich unabhängig erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40165402","since":"2014-11-04"} -->
+<!-- {"label":"§ 7","id":"NOR40165402","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Hochwasserschutz**
 § 7. (1) Zusätzlich zu den Punkten 8.1.2.2 und 8.1.2.3 des Rahmenplanes gilt betreffend die in § 4 Abs. 2 dargestellten möglichen Standorte:
@@ -79,7 +79,7 @@ Planungen und Umsetzungsschritte für die anderen Standorte (§ 4 Abs. 1 Z 1, §
 - 2. Die Verlandungsentwicklung in Stauräumen ist abzuschätzen, ein entsprechendes Management zur Begrenzung der Verlandung zu entwickeln und nach Naturmessungen zu überprüfen und zu optimieren wobei sicherzustellen ist, dass die Hochwasserabfuhr in den Stauräumen trotz zwischenzeitlicher Verlandung auf Dauer gewährleistet ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40165403","since":"2014-11-04"} -->
+<!-- {"label":"§ 8","id":"NOR40165403","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Feststoffhaushalt**
 § 8. (1) Zusätzlich zu den Punkten 8.1.3.2, 8.1.3.3, 8.2.2.2 und 8.2.2.3 des Rahmenplanes gilt im Zuge einer allfälligen Einreich- oder Ausführungsplanung betreffend die in § 4 dargestellten möglichen Standorte:
@@ -89,7 +89,7 @@ Planungen und Umsetzungsschritte für die anderen Standorte (§ 4 Abs. 1 Z 1, §
 (2) Darüber hinaus gilt für allfällige neue Wasserkraftnutzungen im gesamten Planungsgebiet einschließlich der in § 4 dargestellten möglichen Standorte, dass Wasserfassungen so auszubilden und entsprechend zu betreiben sind, dass das zurückgehaltene Sediment regelmäßig bei geeigneter größerer Wasserführung in die Entnahmestrecken zurückgegeben werden kann, sodass es dadurch weder eine Verschlechterung des guten Zustandes der betroffenen Gewässerstrecken noch zu einer Verschlechterung des guten ökologischen Potenziales am Inn kommen kann.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40165404","since":"2014-11-04"} -->
+<!-- {"label":"§ 9","id":"NOR40165404","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Grundwasser, Quellen und Wasserversorgung**
 § 9. (1) Zusätzlich zu den Punkten 8.1.5.5, 8.1.5.6, 8.2.4.5 und 8.2.4.6 des Rahmenplanes gilt spätestens im Zuge einer allfälligen Einreichplanung betreffend die in § 4 dargestellten möglichen Standorte:
@@ -106,13 +106,13 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
   - c) im Bereich von Stauräumen aus öffentlichen Interessen unerwünschte Anstiege des Grundwasserspiegels durch technische Maßnahmen, wie Begleitdrainagen oder -gräben, Untergrunddichtungen und dergleichen, möglichst gering gehalten werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40165405","since":"2014-11-04"} -->
+<!-- {"label":"§ 10","id":"NOR40165405","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Siedlungswasserwirtschaft**
 § 10. Für Wasserkraftnutzungen im gesamten Planungsgebiet einschließlich der in § 4 dargestellten möglichen Standorte, ist bei durch ein Vorhaben veränderter Restwasserführung im Vorfluter zu überprüfen, ob bei betroffenen wasserrechtlich bewilligungspflichtigen Direkteinleitungen die Einhaltung der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über die Festlegung des Zielzustandes für Oberflächengewässer (Qualitätszielverordnung Chemie Oberflächengewässer – QZV Chemie OG), BGBl. II Nr. 96/2006 idgF und der QZV Ökologie OG sichergestellt ist. Im Zuge einer allfälligen Einreichplanung absehbare Immissionsprobleme sind durch eine Verbesserung der Abwasserreinigungsanlagen zu verhindern.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40165406","since":"2014-11-04"} -->
+<!-- {"label":"§ 11","id":"NOR40165406","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Gewässerökologie**
 § 11. (1) Zusätzlich zu den Punkten 8.1.4, 8.2.3 und 10.1.3 des Rahmenplanes gelten betreffend die in § 4 dargestellten möglichen Standorte die Vorgaben der nachfolgenden Abs. 2 bis 5.
@@ -129,7 +129,7 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
 (6) Darüber hinaus ist für allfällige neue Wasserkraftnutzungen im gesamten Planungsgebiet einschließlich der in § 4 dargestellten möglichen Standorte im Rahmen eines Bewilligungs- oder Genehmigungsverfahrens durch projektierte Maßnahmen oder durch Auflagen sicherzustellen, dass Restwassermengen so festgelegt werden, dass neben einer ausreichenden Wassermenge für die Fischwanderung insbesondere auch eine dynamische Wasserführung gegeben ist, mit der die in § 13 Abs. 2 Z 2 QZV Ökologie OG, angeführten Kriterien erreicht werden können. Dabei ist vor allem auch bei der Festlegung der Dotationsmengen zu beachten, dass die spezielle Abflusscharakteristik der Gletscherbäche möglichst erhalten bleibt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40165407","since":"2014-11-04"} -->
+<!-- {"label":"§ 12","id":"NOR40165407","since":"2014-11-04","until":"2039-12-31"} -->
 
 **4. Abschnitt**
 **Empfehlungen zur Umsetzung der künftigen wasserwirtschaftlichen Ordnung im Planungsgebiet**
@@ -137,7 +137,7 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
 § 12. Durch die gegenständliche Verordnung wird in die Zuständigkeit des Landes, insbesondere in eine in landesrechtlichen Verfahren vorgesehene Interessenabwägungen nicht eingegriffen. In diesem Sinne stellen die nachfolgenden Bestimmungen dieses Abschnittes Empfehlungen dar.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40165408","since":"2014-11-04"} -->
+<!-- {"label":"§ 13","id":"NOR40165408","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Land- und Forstwirtschaft**
 § 13. Zusätzlich zu Punkt 8.1.7 des Rahmenplanes in Verbindung mit den Kapiteln 9.1 und 9.2 des Umweltberichtes wird empfohlen:
@@ -145,7 +145,7 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
 - 2. Im Falle erheblicher Auswirkungen sollen diese durch Schaffung von Ersatzflächen durch eine Aufwertung von Bestandsflächen, durch die Umsetzung von Maßnahmen aus dem Themenbereich Grundwasser oder durch eine Wiederherstellung von Wegeverbindungen und Viehtrieben bestmöglich ausgeglichen und soweit möglich auf ein verträgliches Maß reduziert werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40165409","since":"2014-11-04"} -->
+<!-- {"label":"§ 14","id":"NOR40165409","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Tourismus**
 § 14. Zusätzlich zu den Punkten 8.1.8 und 8.2.7 des Rahmenplanes in Verbindung mit den Kapiteln 9.1 und 9.2 des Umweltberichtes wird empfohlen:
@@ -154,7 +154,7 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
 - 3. Im Hinblick auf den Wassersport, insbesondere Kajak und Rafting, soll von künftigen Wasserberechtigten in Abstimmung mit den zuständigen Dienststellen des Landes sowie mit Beteiligung von Gemeinden und gegebenenfalls betroffenen Unternehmen für die durch Wasserentnahmen beeinflussten Gewässerabschnitte ein fundiertes Konzept erstellt und umgesetzt werden, um die Attraktivität dieser Strecken durch eine kontrollierte Wasserabgabe und geeignete flussbauliche Maßnahmen für den Wassersport bestmöglich zu erhalten sowie betroffene Unternehmen hinsichtlich Alternativangeboten zu unterstützen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40165410","since":"2014-11-04"} -->
+<!-- {"label":"§ 15","id":"NOR40165410","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Naturschutz**
 § 15. (1) Zusätzlich zu den Punkten 8.1.9 und 8.2.8 des Rahmenplanes in Verbindung mit den Kapiteln 9.1 und 9.2 des Umweltberichtes wird für die in § 4 dargestellten möglichen Standorte empfohlen:
@@ -163,7 +163,7 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
 (2) Weiters wird empfohlen bei den Planungen zu beachten, dass Maßnahmen in Bezug auf die Interessen des Naturschutzes grundsätzlich in einem möglichst engen funktionalen, zeitlichen und räumlichen Zusammenhang mit den Eingriffen stehen sollten, welche sie ausgleichen sollen und die Dimensionen dieser Maßnahmen in einem quantitativ, qualitativ und funktional adäquaten Verhältnis zu den vorhabenbedingten Verlusten an naturschutzrechtlichen Schutzgütern stehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40165411","since":"2014-11-04"} -->
+<!-- {"label":"§ 16","id":"NOR40165411","since":"2014-11-04","until":"2039-12-31"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
@@ -171,13 +171,13 @@ Für den Fall, dass es durch Baumaßnahmen zu einer unvorhergesehenen quantitati
 § 16. (1) Der der Anerkennung zu Grunde liegende Rahmenplan und der Umweltbericht sowie eine Zusammenfassung betreffend die Einbeziehung von Umwelterwägungen und andere bezughabende Dokumente werden unter http://wisa.bmlfuw.gv.at veröffentlicht. Der Rahmenplan liegt beim Wasserwirtschaftlichen Planungsorgan des Landes Tirol zur Einsichtnahme auf.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40165412","since":"2014-11-04"} -->
+<!-- {"label":"§ 17","id":"NOR40165412","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Außer Kraft Treten**
 § 17. Diese Verordnung tritt mit 31.12.2039 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40165413","since":"2014-11-04"} -->
+<!-- {"label":"Anl. 1","id":"NOR40165413","since":"2014-11-04","until":"2039-12-31"} -->
 
 **Anhang 1**
 **Gewässerstrecken**

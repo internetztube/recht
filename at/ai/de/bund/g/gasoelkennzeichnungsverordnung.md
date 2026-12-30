@@ -1,0 +1,28 @@
+# Gasölkennzeichnungsverordnung
+
+Ordinance, first published BGBl. II Nr. 450/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001682) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gasoelkennzeichnungsverordnung.md)
+
+## § 1 Gasölkennzeichnungsverordnung
+§ 1. Gasöl, das besonders zu kennzeichnen ist, sind folgende Kennzeichnungsstoffe, jeweils gleichmäßig verteilt, beizumengen:
+- 1. Ein benzinlöslicher roter Farbstoff in einer solchen Menge, dass ein Gemisch aus einem Teil gefärbtem und zehn Teilen ungefärbtem Gasöl eine noch mit freiem Auge erkennbar rote oder rötliche Färbung aufweist;
+- 2. auf 1 000 Liter Gasöl bei 15 °C mindestens 9,5 und höchstens 14,25 Gramm Butoxybenzol.
+Version since 2023-08-01 (BGBl. II Nr. 225/2023)
+
+## § 2 Gasölkennzeichnungsverordnung
+§ 2. (1) Diese Verordnung tritt am 20. Dezember 2001 in Kraft. Mit dem In-Kraft-Treten dieser Verordnung tritt die Verordnung des Bundesministers für Finanzen betreffend die Kennzeichnung von zum Verheizen bestimmtem Gasöl, BGBl. Nr. 5/1995, außer Kraft.
+(2) Die Verordnung BGBl. Nr. 5/1995 ist auf Gasöl weiter anzuwenden, das vor dem 1. April 2002 nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnet und vor dem 1. August 2002 in den freien Verkehr entnommen oder übergeführt wird, es sei denn, das Gasöl wird nach dem 19. Dezember 2001 nach dieser Verordnung gekennzeichnet.
+(3) Wurden nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnetes Gasöl oder Gemische von nach dieser Verordnung und nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnetem Gasöl vor dem 1. August 2002 in den freien Verkehr entnommen oder übergeführt, gelten sie als nach dieser Verordnung gekennzeichnetes Gasöl. Die Vermischung von nach dieser Verordnung und nach der Verordnung BGBl. Nr. 5/1995 gekennzeichnetem Gasöl gilt nicht als Beeinträchtigung der Kennzeichnung.
+(4) Die Verordnung BGBl. II Nr. 225/2023 tritt am 1. August 2023 in Kraft. Sie ist auf Gasöl anzuwenden, das nach dem 31. Juli 2023 nach der Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 225/2023 gekennzeichnet und in den steuerrechtlich freien Verkehr entnommen oder übergeführt wird. Gasöl kann bereits vor dem 1. August 2023 nach der Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 225/2023 gekennzeichnet werden, darf aber erst nach dem 31. Juli 2023 in den steuerrechtlich freien Verkehr entnommen oder übergeführt werden.
+(5) Auf Gasöl, das vor dem 1. Jänner 2024 nach der Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 617/2003 gekennzeichnet und vor dem 1. Jänner 2024 in den steuerrechtlich freien Verkehr entnommen oder übergeführt wird, ist die Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 617/2003 weiter anzuwenden, es sei denn, das Gasöl wird nach dem 31. Juli 2023 nach der Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 225/2023 gekennzeichnet.
+(6) Gasöl, das vor dem 1. Jänner 2024 nach der Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 617/2003 gekennzeichnet und vor dem 1. Mai 2024 in den steuerrechtlich freien Verkehr entnommen oder übergeführt wird, gilt als nach dieser Verordnung ordnungsgemäß gekennzeichnetes Gasöl.
+(7) Soll ein nach der Gasölkennzeichnungsverordnung in der Fassung BGBl. II Nr. 617/2003 gekennzeichnetes Gasöl nach dem 17. Jänner 2024 in einen anderen Mitgliedstaat verbracht werden, ist es zusätzlich nach der Gasölkennzeichnungsverordnung in der Fassung der Verordnung BGBl. II Nr. 225/2023 zu kennzeichnen.
+(8) Wird ein Gemisch aus nach Abs. 4 und nach Abs. 5 gekennzeichneten Gasölen vor dem 1. Jänner 2024 in den steuerrechtlich freien Verkehr entnommen oder übergeführt, gilt es als nach dieser Verordnung ordnungsgemäß gekennzeichnetes Gasöl. Abs. 7 gilt sinngemäß. Erfolgt die Entnahme oder Überführung in den steuerrechtlich freien Verkehr eines solchen Gemisches nach dem 31. Dezember 2023, ist das Gemisch nur dann ordnungsgemäß gekennzeichnetes Gasöl, wenn die gesamte Gemischmenge eine Kennzeichnung nach Abs. 4 aufweist oder entsprechend gekennzeichnet wird.
+(9) Die Vermischung von nach der Gasölkennzeichnungsverordnung in der Fassung BGBl. II Nr. 617/2003 gekennzeichnetem Gasöl mit nach der Gasölkennzeichnungsverordnung in der Fassung BGBl. II Nr. 225/2023 gekennzeichnetem Gasöl gilt nicht als Beeinträchtigung der Kennzeichnung, auch wenn diese nach dem 31. Dezember 2023 erfolgt. Abs. 7 gilt sinngemäß. Solche Gemische dürfen nur zu den in § 9 Abs. 6 des Mineralölsteuergesetzes 2022, BGBl. Nr. 630/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, genannten Zwecken verwendet werden.
+Version since 2023-08-01 (BGBl. II Nr. 225/2023)
+
+## § 3 Gasölkennzeichnungsverordnung
+§ 3. Durch diese Verordnung werden die Richtlinie 95/60/EG über die steuerliche Kennzeichnung von Gasöl und Kerosin, ABl. Nr. L 291 vom 6.12.1995, S. 46, und der Durchführungsbeschluss (EU) 2022/197 zur Bestimmung eines gemeinsamen Stoffes zur steuerlichen Kennzeichnung von Gasölen und Kerosin, ABl. Nr. L 31 vom 14.2.2022, S. 52, umgesetzt.
+Version since 2023-08-01 (BGBl. II Nr. 225/2023)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

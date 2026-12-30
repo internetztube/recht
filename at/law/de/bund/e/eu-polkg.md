@@ -13,7 +13,7 @@ language_status: "official"
 # EU – Polizeikooperationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272827","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40272827","since":"2025-12-13","next_from":"open","next_id":"NOR40272830","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -39,7 +39,7 @@ language_status: "official"
 - 2. Drittstaat: ein Staat, der nicht unter Z 1 fällt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40272831","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40272831","since":"2025-12-13","next_from":"open","next_id":"NOR40272832","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **Haftung**
 § 3. (1) Soweit durch unrichtige oder unrechtmäßige Verarbeitung von Daten durch Europol in Österreich ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes mit der Maßgabe, dass in jedem Fall das Landesgericht für Zivilrechtssachen Wien in erster Instanz zuständig ist.

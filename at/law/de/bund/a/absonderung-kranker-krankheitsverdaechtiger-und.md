@@ -44,7 +44,7 @@ Auch sind, nach Infektionskrankheiten getrennt, für Kranke, Krankheitsverdächt
 Es kann angeordnet werden, daß den für die Wartung und Pflege notwendigen Personen ein eigener, mit dem Krankenraume unmittelbar verbundener sanitär einwandfreier Schlafraum zur Verfügung stehe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40277694","since":"2026-05-09","amended_by":"BGBl. II Nr. 114/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40277694","since":"2026-05-09","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277696","amended_by":"BGBl. II Nr. 114/2026"} -->
 
 **§ 4.**
 Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome),viralem hämorrhagischem Fieber oder MERS-CoV (Middle East Respiratory Syndrome Coronavirus/“neues Corona-Virus“) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen. Bei von Mensch zu Mensch übertragbaren Hanta-Virus-Infektionen, Masern oder Mpox sind die Kranken und Krankheitsverdächtigen abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.

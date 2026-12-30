@@ -1,0 +1,31 @@
+# Schädlingsbekämpfungs-Verordnung
+
+Ordinance, first published BGBl. II Nr. 78/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002484) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaedlingsbekaempfungs-verordnung.md)
+
+## Art. 1 Schädlingsbekämpfungs-Verordnung
+Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Schädlingsbekämpfung (§ 94 Z 58 GewO 1994) als erfüllt anzusehen:
+- 1. Zeugnis über die erfolgreich abgelegte Meisterprüfung oder
+- 2. Zeugnisse über
+  - a) den erfolgreichen Abschluss einer Studienrichtung oder eines Fachhochschul-Studienganges, deren/dessen schwerpunktmäßige Ausbildung im Bereich Chemie, Technische Chemie, Biologie, Landwirtschaft, Forst- und Holzwirtschaft oder Veterinärmedizin liegt, und
+  - b) eine mindestens einjährige fachliche Tätigkeit (§ 18 Abs. 3 GewO 1994) oder
+- 3. Zeugnisse über
+  - a) den erfolgreichen Besuch einer berufsbildenden höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich Chemie oder Chemieingenieurwesen mit einem für das Handwerk spezifischen Schwerpunkt liegt, und
+  - b) eine mindestens eineinhalbjährige fachliche Tätigkeit oder
+- 4. Zeugnisse über
+  - a) den erfolgreichen Besuch einer Werkmeisterschule für Berufstätige, deren Ausbildung in einem für das Handwerk spezifischen Schwerpunkt liegt, und
+  - b) die erfolgreich abgelegte Unternehmerprüfung, sofern diese nicht auf Grund einer Verordnung gemäß § 23 Abs. 3 GewO 1994 entfällt, und
+  - c) eine mindestens zweijährige fachliche Tätigkeit oder
+- 5. Zeugnis über eine ununterbrochene mindestens dreijährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 6. Zeugnisse über
+  - a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Schädlingsbekämpfer oder den erfolgreichen Abschluss einer staatlich oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung mit vergleichbarer Schwerpunktsetzung und
+  - b) eine nachfolgende ununterbrochene mindestens zweijährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter (§ 18 Abs. 3 GewO 1994) oder
+- 7. Zeugnisse über
+  - a) eine ununterbrochene mindestens zweijährige einschlägige Tätigkeit als Selbständiger oder Betriebsleiter und
+  - b) eine mindestens dreijährige einschlägige Tätigkeit als Unselbständiger oder
+- 8. Zeugnisse über
+  - a) den erfolgreichen Abschluss einer staatlich oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannten Ausbildung, durch die schwerpunktmäßig die für das Handwerk spezifischen Qualifikationen vermittelt werden, und
+  - b) eine nachfolgende ununterbrochene, mindestens dreijährige einschlägige Tätigkeit als Unselbständiger.
+Version since 2008-11-22 (BGBl. II Nr. 399/2008)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

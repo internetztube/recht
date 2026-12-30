@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Spezialaufgaben-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073058","since":"2005-12-28"} -->
+<!-- {"label":"§ 1","id":"NOR40073058","since":"2005-12-28","until":"2032-12-31"} -->
 
 **1. Hauptstück**
 **Allgemeines**
@@ -26,7 +26,7 @@ language_status: "official"
 - 6. Zivildienstgesetz 1986, BGBl. Nr. 679, in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2005.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073059","since":"2005-12-28"} -->
+<!-- {"label":"§ 2","id":"NOR40073059","since":"2005-12-28","until":"2032-12-31"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen für Sonderausbildungen – Spezialaufgaben**
@@ -35,7 +35,7 @@ language_status: "official"
 (2) Die Erreichung des Ausbildungsziels ist durch die Leitung der Sonderausbildung zu evaluieren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073060","since":"2005-12-28"} -->
+<!-- {"label":"§ 3","id":"NOR40073060","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Lehrkräfte**
 § 3. (1) Der Rechtsträger der Sonderausbildung hat Personen, die die theoretische Ausbildung im Rahmen der Sonderausbildung durchführen, als Lehrkräfte zu bestellen.
@@ -49,7 +49,7 @@ language_status: "official"
 (3) Lehrkräfte haben die für das betreffende Unterrichtsfach bzw. Sachgebiet erforderlichen speziellen Kenntnisse und Fertigkeiten nachzuweisen und pädagogisch geeignet zu sein.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40073061","since":"2005-12-28"} -->
+<!-- {"label":"§ 4","id":"NOR40073061","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Lehrtätigkeit**
 § 4. Die Lehrtätigkeit umfasst die Durchführung des theoretischen Unterrichts und der praktischen Ausbildung. Hiezu zählen insbesondere folgende Tätigkeiten:
@@ -60,7 +60,7 @@ language_status: "official"
 - 5. pädagogische Betreuung der Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40073062","since":"2005-12-28"} -->
+<!-- {"label":"§ 5","id":"NOR40073062","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Fachkräfte**
 § 5. (1) Fachkräfte sind
@@ -74,13 +74,13 @@ Hiezu zählen insbesondere folgende Tätigkeiten:
 - 2. Unterstützung der Lehrkräfte im Rahmen der theoretischen Ausbildung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40073063","since":"2005-12-28"} -->
+<!-- {"label":"§ 6","id":"NOR40073063","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Räumliche und sachliche Ausstattung**
 § 6. Jede Sonderausbildung hat eine ausreichende Anzahl an Unterrichtsräumen mit der für die Ausbildung erforderlichen technischen und fachspezifischen Ausstattung, die die Erreichung des Ausbildungsziels aus räumlicher und fachlicher Sicht gewährleistet, aufzuweisen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40073064","since":"2005-12-28"} -->
+<!-- {"label":"§ 7","id":"NOR40073064","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Aufnahme in eine Sonderausbildung**
 § 7. (1) Personen, die sich um die Aufnahme in eine Sonderausbildung bewerben, haben eine Berufsberechtigung im gehobenen Dienst für Gesundheits- und Krankenpflege nachzuweisen.
@@ -90,7 +90,7 @@ Hiezu zählen insbesondere folgende Tätigkeiten:
 (5) Nach Maßgabe vorhandener Plätze und unter Bedachtnahme auf die beruflichen Erfordernisse können auch Angehörige anderer Gesundheitsberufe in eine Sonderausbildung aufgenommen werden, sofern sie aus fachlicher Sicht auf Grund ihrer Vorbildung für die jeweilige Sonderausbildung oder Teile derselben geeignet sind. In diesen Fällen ist eine formlose Bestätigung über die absolvierten Ausbildungsinhalte auszustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40073065","since":"2005-12-28"} -->
+<!-- {"label":"§ 8","id":"NOR40073065","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Ausschluss von einer Sonderausbildung**
 § 8. (1) Ein/Eine Ausbildungsteilnehmer/Ausbildungsteilnehmerin ist vom weiteren Besuch der Sonderausbildung auszuschließen, wenn er/sie sich aus folgenden Gründen als untauglich erweist:
@@ -100,20 +100,20 @@ Hiezu zählen insbesondere folgende Tätigkeiten:
 (2) Über den Ausschluss entscheidet der Rechtsträger, der die Sonderausbildung veranstaltet, im Einvernehmen mit der Leitung der Sonderausbildung. Vor Entscheidung über den Ausschluss ist dem/der Betroffenen Gelegenheit zur Rechtfertigung zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40073066","since":"2005-12-28"} -->
+<!-- {"label":"§ 9","id":"NOR40073066","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Ausbildungszeit**
 § 9. (1) Der Ausbildungsbeginn ist von der Leitung der Sonderausbildung festzusetzen und spätestens zwei Monate vor Beginn der Sonderausbildung dem Landeshauptmann anzuzeigen.
 (2) Eine Unterrichtsstunde im Rahmen der theoretischen Ausbildung dauert mindestens 45 Minuten und höchstens 50 Minuten. Eine Praktikumsstunde im Rahmen der praktischen Ausbildung dauert 60 Minuten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40073067","since":"2005-12-28"} -->
+<!-- {"label":"§ 10","id":"NOR40073067","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Teilnahmeverpflichtung**
 § 10. Die Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen sind verpflichtet, an der in den Anlagen 1 bis 9 angeführten theoretischen und praktischen Ausbildung im entsprechenden Stundenausmaß teilzunehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40073068","since":"2005-12-28"} -->
+<!-- {"label":"§ 11","id":"NOR40073068","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Unterbrechung der Ausbildung**
 § 11. (1) Die Sonderausbildungen sind vorbehaltlich Abs. 2 ohne Unterbrechung durchzuführen. Die zeitlich getrennte Abhaltung der Basisausbildung und der speziellen Zusatzausbildung gemäß den Anlagen 3 bis 6 gilt nicht als Unterbrechung der Sonderausbildung.
@@ -127,7 +127,7 @@ Hiezu zählen insbesondere folgende Tätigkeiten:
 (5) Ein/Eine Ausbildungsteilnehmer/Ausbildungsteilnehmerin, der/die aus einem der in Abs. 2 genannten Gründe die Sonderausbildung unterbrochen hat, ist berechtigt, die Sonderausbildung zum ehest möglichen Zeitpunkt in jenem Stand fortzusetzen, in dem sie unterbrochen wurde. Der Zeitpunkt der Fortsetzung ist entsprechend den organisatorischen Möglichkeiten von der Leitung festzusetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40073069","since":"2005-12-28"} -->
+<!-- {"label":"§ 12","id":"NOR40073069","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Leitung**
 § 12. (1) Der Rechtsträger der Sonderausbildung hat eine gemäß § 65 Abs. 4 GuKG qualifizierte Person für die Leitung und für die stellvertretende Leitung zu bestellen.
@@ -143,7 +143,7 @@ Hiezu zählen insbesondere folgende Tätigkeiten:
 - 9. Evaluierung der Erreichung des Ausbildungsziels.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40073070","since":"2005-12-28"} -->
+<!-- {"label":"§ 13","id":"NOR40073070","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Ausbildungsordnung**
 § 13. (1) Die Leitung der Sonderausbildung hat den im Rahmen der Sonderausbildung durchzuführenden Dienst- und Unterrichtsbetrieb durch eine Ausbildungsordnung festzulegen und für deren Einhaltung zu sorgen.
@@ -162,7 +162,7 @@ festzulegen.
 (5) Die Ausbildungsordnung ist den Ausbildungsteilnehmern/Ausbildungsteilnehmerinnen sowie den Lehr- und Fachkräften nachweislich zur Kenntnis zu bringen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40073071","since":"2005-12-28"} -->
+<!-- {"label":"§ 14","id":"NOR40073071","since":"2005-12-28","until":"2032-12-31"} -->
 
 **2. Abschnitt**
 **Ausbildungsinhalte**
@@ -171,7 +171,7 @@ festzulegen.
 (2) Zeiten für Einzelprüfungen sind in die Stundenzahl der theoretischen Ausbildung gemäß Abs. 1 einzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40073072","since":"2005-12-28"} -->
+<!-- {"label":"§ 15","id":"NOR40073072","since":"2005-12-28","until":"2032-12-31"} -->
 
 § 15. (1) Der Unterricht ist von Lehrkräften durchzuführen, die über eine der in den Anlagen 1 bis 9 für das betreffende Unterrichtsfach festgelegten Qualifikationen verfügen.
 (2) Lehrkräfte dürfen bei der Durchführung des Unterrichts
@@ -180,7 +180,7 @@ festzulegen.
 als Gastvortragende beiziehen, wenn dies zur Erreichung des Ausbildungsziels beiträgt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40073073","since":"2005-12-28"} -->
+<!-- {"label":"§ 16","id":"NOR40073073","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Praktische Ausbildung**
 § 16. (1) Die praktische Ausbildung im Rahmen von Sonderausbildungen beinhaltet die in den Anlagen 1 bis 9 für die jeweilige Sonderausbildung angeführten Fachbereiche in den betreffenden Ausbildungseinrichtungen im festgelegten Ausmaß.
@@ -188,7 +188,7 @@ als Gastvortragende beiziehen, wenn dies zur Erreichung des Ausbildungsziels bei
 (3) Im Rahmen der praktischen Ausbildung sind die theoretischen Lehrinhalte in die berufliche Praxis umzusetzen, wobei eine umfassende Anleitung, Unterstützung und Kontrolle der Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen gewährleistet sein muss.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40073074","since":"2005-12-28"} -->
+<!-- {"label":"§ 17","id":"NOR40073074","since":"2005-12-28","until":"2032-12-31"} -->
 
 § 17. (1) Die praktische Ausbildung ist unter Anleitung und Aufsicht von Lehr- oder Fachkräften durchzuführen.
 (2) Lehr- und Fachkräfte dürfen im Rahmen der praktischen Ausbildung höchstens drei
@@ -199,7 +199,7 @@ Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen gleichzeitig anleiten (Ausbildu
 - 2. zur Erreichung des Ausbildungsziels erforderlich sind.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40073075","since":"2005-12-28"} -->
+<!-- {"label":"§ 18","id":"NOR40073075","since":"2005-12-28","until":"2032-12-31"} -->
 
 **3. Abschnitt**
 **Prüfungen und Beurteilungen**
@@ -216,7 +216,7 @@ zu beinhalten hat.
 (3) Der Termin einer Einzelprüfung ist den Ausbildungsteilnehmern/Ausbildungsteilnehmerinnen spätestens zwei Wochen vorher bekannt zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40073076","since":"2005-12-28"} -->
+<!-- {"label":"§ 19","id":"NOR40073076","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Beurteilung der theoretischen Ausbildung**
 § 19. (1) In jenen Unterrichtsfächern, in denen gemäß den Anlagen 1 bis 9 eine Einzelprüfung vorgesehen ist, haben die Lehrkräfte des betreffenden Unterrichtsfachs die theoretischen Kenntnisse der Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen über die Lehrinhalte dieses Unterrichtsfachs und die entsprechenden praktischen Fertigkeiten zu überprüfen und zu beurteilen.
@@ -236,7 +236,7 @@ zu beurteilen.
 (7) Eine positive Beurteilung ist bei den Noten 1 bis 4 und „erfolgreich teilgenommen“ gegeben.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40073077","since":"2005-12-28"} -->
+<!-- {"label":"§ 20","id":"NOR40073077","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Dispensprüfung**
 § 20. (1) Wenn ein/eine
@@ -251,7 +251,7 @@ zu beurteilen.
 (3) Über eine Dispensprüfung ist von der Lehrkraft ein schriftliches Prüfungsprotokoll zu führen, welches insbesondere die Prüfungsfragen und die Prüfungsbeurteilung zu beinhalten hat.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40073078","since":"2005-12-28"} -->
+<!-- {"label":"§ 21","id":"NOR40073078","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Beurteilung der praktischen Ausbildung**
 § 21. (1) In den Fachbereichen, in denen gemäß den Anlagen 1 bis 9 mindestens 160 Stunden Praktikum zu absolvieren sind, haben die Lehr- oder Fachkräfte des betreffenden Praktikums die in diesem Praktikum erbrachten Leistungen der Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen zu beurteilen.
@@ -266,14 +266,14 @@ zu beurteilen.
 (5) In den Fachbereichen, in denen gemäß den Anlagen 1 bis 9 weniger als 160 Stunden Praktikum zu absolvieren sind, ist keine Beurteilung gemäß Abs. 1 bis 3 durchzuführen, sondern die Absolvierung des Praktikums zu bestätigen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40073079","since":"2005-12-28"} -->
+<!-- {"label":"§ 22","id":"NOR40073079","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Wiederholen einer Einzelprüfung oder Dispensprüfung**
 § 22. (1) Während der Ausbildung darf jede Einzelprüfung oder Dispensprüfung, die mit der Note „nicht genügend“ beurteilt wird, zweimal bei der betreffenden Lehrkraft wiederholt werden. Die Wiederholungsprüfung ist zum ehest möglichen Termin, frühestens jedoch nach zwei Wochen abzunehmen.
 (2) Die Note der Wiederholungsprüfung tritt an die Stelle der Note „nicht genügend“.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40073080","since":"2005-12-28"} -->
+<!-- {"label":"§ 23","id":"NOR40073080","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Nichtantreten zu einer Prüfung**
 § 23. (1) Ist ein/eine
@@ -285,7 +285,7 @@ verhindert, zu Einzelprüfungen, Dispensprüfungen oder Wiederholungsprüfungen 
 (3) Über das Vorliegen einer Verhinderung gemäß Abs. 1 Z 1 oder 2 entscheidet die Leitung der Sonderausbildung nach Anhörung des/der Ausbildungsteilnehmers/Ausbildungsteilnehmerin.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40073081","since":"2005-12-28"} -->
+<!-- {"label":"§ 24","id":"NOR40073081","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Wiederholen eines Praktikums**
 § 24. (1) Werden die Leistungen eines/einer Ausbildungsteilnehmers/Ausbildungsteilnehmerin in einem Praktikum mit „nicht bestanden“ beurteilt, ist das betreffende Praktikum zum ehest möglichen Termin zu wiederholen. Das zu wiederholende Praktikum ist nach Möglichkeit an einer anderen Organisationseinheit durchzuführen und durch eine andere Lehr- oder Fachkraft zu beurteilen.
@@ -294,7 +294,7 @@ verhindert, zu Einzelprüfungen, Dispensprüfungen oder Wiederholungsprüfungen 
 (4) Im Rahmen der Ausbildung dürfen höchstens zwei Praktika je einmal wiederholt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40073082","since":"2005-12-28"} -->
+<!-- {"label":"§ 25","id":"NOR40073082","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Ausscheiden aus der Ausbildung**
 § 25. (1) Werden die Leistungen eines/einer Ausbildungsteilnehmers/Ausbildungsteilnehmerin
@@ -307,7 +307,7 @@ scheidet der/die betreffende Ausbildungsteilnehmer/Ausbildungsteilnehmerin aus d
 (3) Nach dem Ausscheiden aus der Ausbildung gemäß Abs. 1 ist eine neuerliche Absolvierung der Sonderausbildung nach nochmaliger Aufnahme gemäß § 7 zulässig.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40073083","since":"2005-12-28"} -->
+<!-- {"label":"§ 26","id":"NOR40073083","since":"2005-12-28","until":"2032-12-31"} -->
 
 **4. Abschnitt**
 **Kommissionelle Abschlussprüfung**
@@ -318,7 +318,7 @@ scheidet der/die betreffende Ausbildungsteilnehmer/Ausbildungsteilnehmerin aus d
 (4) Zeiten für die Abnahme der kommissionellen Abschlussprüfung sind in die Stundenzahl der theoretischen Ausbildung gemäß § 14 Abs. 1 nicht einzurechnen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40073084","since":"2005-12-28"} -->
+<!-- {"label":"§ 27","id":"NOR40073084","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Zusammensetzung der Prüfungskommission**
 § 27. (1) Der Prüfungskommission gehören folgende Personen an:
@@ -330,7 +330,7 @@ scheidet der/die betreffende Ausbildungsteilnehmer/Ausbildungsteilnehmerin aus d
 (2) Bei Verhinderung eines Kommissionsmitglieds gemäß Abs. 1 Z 5 hat die Leitung der Sonderausbildung für dieses einen/eine Stellvertreter/Stellvertreterin zu bestimmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40073085","since":"2005-12-28"} -->
+<!-- {"label":"§ 28","id":"NOR40073085","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Inhalt der kommissionellen Abschlussprüfung**
 § 28. Die kommissionelle Abschlussprüfung setzt sich zusammen aus:
@@ -338,7 +338,7 @@ scheidet der/die betreffende Ausbildungsteilnehmer/Ausbildungsteilnehmerin aus d
 - 2. einer mündlichen Abschlussprüfung (§ 30).
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40073086","since":"2005-12-28"} -->
+<!-- {"label":"§ 29","id":"NOR40073086","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Schriftliche Abschlussarbeit**
 § 29. (1) Jeder/Jede Ausbildungsteilnehmer/Ausbildungsteilnehmerin einer Sonderausbildung hat eine schriftliche Abschlussarbeit zu einem ausbildungsspezifischen Thema zu verfassen. Gruppenarbeiten sind zulässig, sofern einzelne Teile der Gruppenarbeit einzelnen Personen zugeordnet werden können, die diese eigenständig erarbeitet haben.
@@ -347,14 +347,14 @@ scheidet der/die betreffende Ausbildungsteilnehmer/Ausbildungsteilnehmerin aus d
 (4) Die Abschlussarbeit ist spätestens drei Wochen vor der mündlichen Abschlussprüfung zur Beurteilung vorzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40073087","since":"2005-12-28"} -->
+<!-- {"label":"§ 30","id":"NOR40073087","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Mündliche Abschlussprüfung**
 § 30. (1) Die mündliche Abschlussprüfung ist vor der Prüfungskommission in jenen Unterrichtsfächern abzulegen, für die in den Anlagen 1 bis 9 eine kommissionelle Prüfung vorgesehen ist.
 (2) Im Rahmen der mündlichen Abschlussprüfung ist auch ein Prüfungsgespräch über die schriftliche Abschlussarbeit zu führen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40073088","since":"2005-12-28"} -->
+<!-- {"label":"§ 31","id":"NOR40073088","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Ablauf der mündlichen Abschlussprüfung**
 § 31. (1) Der Termin der mündlichen Abschlussprüfung ist vorbehaltlich § 24 Abs. 2 nach erfolgreicher Absolvierung aller in den Anlagen 1 bis 9 vorgesehenen Unterrichtsfächer und Fachbereiche frühestens zwei Wochen vor dem Ende der Ausbildung festzusetzen.
@@ -367,7 +367,7 @@ bekannt zu geben.
 (4) Die Leitung der Sonderausbildung hat die Mitglieder der Prüfungskommission spätestens vier Wochen vor der mündlichen Prüfung schriftlich zu laden. Den Kommissionsmitgliedern ist vor Beginn der mündlichen Abschlussprüfung ein Verzeichnis der Prüfungskandidaten/Prüfungskandidatinnen auszufolgen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40073089","since":"2005-12-28"} -->
+<!-- {"label":"§ 32","id":"NOR40073089","since":"2005-12-28","until":"2032-12-31"} -->
 
 § 32. (1) Die mündliche Abschlussprüfung ist vor der Prüfungskommission durch die Lehrkräfte der betreffenden Unterrichtsfächer (Anlagen 1 bis 9), in denen eine kommissionelle Prüfung vorgesehen ist, abzunehmen.
 (2) In Unterrichtsfächern, in denen der Unterricht im Rahmen der theoretischen Ausbildung von mehreren Lehrkräften durchgeführt wurde, ist die Abnahme der mündlichen Abschlussprüfung in diesen Unterrichtsfächern durch nur eine dieser Lehrkräfte ausreichend.
@@ -375,7 +375,7 @@ bekannt zu geben.
 (4) Die Prüfungskommission ist beschlussfähig, wenn alle Kommissionsmitglieder geladen wurden (§ 31 Abs. 4) und neben dem/der Vorsitzenden mindestens drei weitere Kommissionsmitglieder oder deren Stellvertreter/Stellvertreterinnen anwesend sind.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40073090","since":"2005-12-28"} -->
+<!-- {"label":"§ 33","id":"NOR40073090","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Beurteilung der kommissionellen Abschlussprüfung**
 § 33. (1) Die Prüfungskommission hat die Leistungen der Ausbildungsteilnehmer/Ausbildungsteilnehmerinnen im Rahmen
@@ -395,7 +395,7 @@ zu Grunde zu legen.
 (5) Eine positive Beurteilung ist bei den Noten 1 bis 4 gegeben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40073091","since":"2005-12-28"} -->
+<!-- {"label":"§ 34","id":"NOR40073091","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Gesamtbeurteilung der kommissionellen Abschlussprüfung**
 § 34. (1) Aufgrund der Beurteilungen gemäß § 33 ist eine Gesamtbeurteilung der kommissionellen Abschlussprüfung durchzuführen.
@@ -417,7 +417,7 @@ zu Grunde zu legen.
 (7) Die Gesamtbeurteilung gemäß Abs. 2 Z 1 bis 3 ist im Diplom (§ 40) einzutragen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40073092","since":"2005-12-28"} -->
+<!-- {"label":"§ 35","id":"NOR40073092","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Abschlussprüfungsprotokoll**
 § 35. (1) Über die kommissionelle Abschlussprüfung ist ein Protokoll zu führen.
@@ -436,7 +436,7 @@ zu Grunde zu legen.
 mindestens 45 Jahre nach Ablegung der kommissionellen Abschlussprüfung aufzubewahren.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40073093","since":"2005-12-28"} -->
+<!-- {"label":"§ 36","id":"NOR40073093","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Nichtantreten zu einer Prüfung im Rahmen der kommissionellen Abschlussprüfung**
 § 36. (1) Ist ein/eine Ausbildungsteilnehmer/Ausbildungsteilnehmerin
@@ -447,7 +447,7 @@ verhindert, zu Prüfungen im Rahmen der kommissionellen Abschlussprüfung anzutr
 (3) Über das Vorliegen einer Verhinderung gemäß Abs. 1 Z 1 und 2 entscheidet die Prüfungskommission nach Anhörung des/der Ausbildungsteilnehmer/Ausbildungsteilnehmerin.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40073094","since":"2005-12-28"} -->
+<!-- {"label":"§ 37","id":"NOR40073094","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Wiederholen der kommissionellen Abschlussprüfung**
 § 37. (1) Werden eine oder höchstens zwei Teilprüfungen der mündlichen Abschlussprüfung mit „nicht genügend“ beurteilt, darf je eine Wiederholungsprüfung vor der Prüfungskommission abgelegt werden.
@@ -459,14 +459,14 @@ verhindert, zu Prüfungen im Rahmen der kommissionellen Abschlussprüfung anzutr
 (7) Das Prüfungsgespräch über die schriftliche Abschlussarbeit darf höchstens einmal wiederholt werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40073095","since":"2005-12-28"} -->
+<!-- {"label":"§ 38","id":"NOR40073095","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Negative Beurteilung der kommissionellen Abschlussprüfung**
 § 38. (1) Nach erfolglosem Ausschöpfen der Wiederholungsmöglichkeiten oder bei nicht fristgerechter Neuvorlage der schriftlichen Abschlussarbeit ohne Vorliegen einer gerechtfertigten Verhinderung gemäß § 36 Abs. 1 ist die Sonderausbildung mit „nicht bestanden“ zu beurteilen.
 (2) In den Fällen des Abs. 1 ist nach neuerlicher Aufnahme gemäß § 7 eine nochmalige Absolvierung der Sonderausbildung zulässig.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40073096","since":"2005-12-28"} -->
+<!-- {"label":"§ 39","id":"NOR40073096","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Zeugnisse und Bestätigungen über die theoretische und praktische Ausbildung sowie die kommissionelle Abschlussprüfung**
 § 39. (1) Am Ende einer Sonderausbildung hat die Leitung der Sonderausbildung den Ausbildungsteilnehmern/Ausbildungsteilnehmerinnen ein Zeugnis gemäß dem Muster der Anlage 10 über die im Rahmen der Sonderausbildung absolvierten Unterrichtsfächer und Praktika auszustellen.
@@ -484,7 +484,7 @@ zu enthalten.
 (6) Die Ausstellung der Zeugnisse gemäß Abs. 1 und der Ausbildungsbestätigungen gemäß Abs. 2 mittels automationsunterstützter Datenverarbeitung ist zulässig, wobei in diesem Fall das Datenverarbeitungsregister (DVR-Nummer) anzuführen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40073097","since":"2005-12-28"} -->
+<!-- {"label":"§ 40","id":"NOR40073097","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Diplom**
 § 40. (1) Über eine erfolgreich abgelegte kommissionelle Abschlussprüfung ist ein Diplom gemäß dem Muster der Anlage 16 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen oder wegzulassen. Die Fußnote betreffend Ausbildungssparte ist wegzulassen. Die Nummerierung der Fußnoten ist entsprechend anzupassen.
@@ -494,7 +494,7 @@ zu enthalten.
 (5) Wurde ein/eine Ausbildungsteilnehmer/Ausbildungsteilnehmerin gemäß § 26 Abs. 2 vor Abschluss der praktischen Ausbildung zur kommissionellen Abschlussprüfung zugelassen, ist das Diplom erst nach erfolgreichem Abschluss der praktischen Ausbildung auszufolgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40073098","since":"2005-12-28"} -->
+<!-- {"label":"§ 41","id":"NOR40073098","since":"2005-12-28","until":"2032-12-31"} -->
 
 **2. Hauptstück**
 **1. Abschnitt**
@@ -503,7 +503,7 @@ zu enthalten.
 § 41. Für die Durchführung der Ergänzungsausbildung im Rahmen der Nostrifikation einer Urkunde über eine mit Erfolg abgeschlossene Ausbildung für Spezialaufgaben gemäß GuKG gelten vorbehaltlich der §§ 42 bis 44 die §§ 8, 10, 11,19, 20, 21, 24, 27, 31 Abs. 3 und 4, 32, 33 Abs. 4, 35 und 36.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40073099","since":"2005-12-28"} -->
+<!-- {"label":"§ 42","id":"NOR40073099","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Ergänzungsausbildung**
 § 42. (1) Bei der Festsetzung der Prüfungstermine und der Ladung der Mitglieder der Prüfungskommission ist entsprechend § 31 Abs. 3 und 4 vorzugehen.
@@ -515,7 +515,7 @@ abzuhalten. Die §§ 32, 33 Abs. 4 und 35 sind anzuwenden.
 (4) Die Beurteilung einer oder mehrerer Ergänzungsprüfungen mit der Note „nicht genügend“ oder eines Praktikums mit „nicht bestanden“ nach Ausschöpfen der Wiederholungsmöglichkeiten schließt eine erfolgreiche Absolvierung der Ergänzungsausbildung aus.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40073100","since":"2005-12-28"} -->
+<!-- {"label":"§ 43","id":"NOR40073100","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Wiederholen einer Ergänzungsprüfung, Dispensprüfung oder eines Praktikums, Abbruch der Ergänzungsausbildung**
 § 43. (1) Jede Ergänzungsprüfung oder Dispensprüfung, die mit der Note „nicht genügend“ beurteilt wird, darf höchstens zweimal wiederholt werden. Jede Wiederholungsprüfung ist als mündliche Prüfung vor der Prüfungskommission abzulegen. § 42 Abs. 1 und 2 Z 1 und Abs. 3 ist anzuwenden.
@@ -528,7 +528,7 @@ beurteilt, scheidet der/die Nostrifikant/Nostrifikantin automatisch aus der Erg�
 (5) Wird eine Ergänzungsausbildung durch den/die Nostrifikanten/Nostrifikantin abgebrochen und liegen nicht die in Abs. 3 genannten Gründen vor, so sind bei einer neuerlichen Zulassung zur Ergänzungsausbildung alle bisher gemäß dem Nostrifikationsbescheid mit und ohne Erfolg abgelegten Ergänzungsprüfungen und Praktika anzurechnen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40073101","since":"2005-12-28"} -->
+<!-- {"label":"§ 44","id":"NOR40073101","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Bestätigung über die Ergänzungsausbildung und -prüfung**
 § 44. (1) Über die im Rahmen der Ergänzungsausbildung absolvierten Ergänzungsprüfungen und Praktika ist eine Bestätigung gemäß dem Muster der Anlage 13 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen oder wegzulassen. Die Fußnote betreffend Ausbildungssparte ist
@@ -541,7 +541,7 @@ wegzulassen.
 (4) Die Ausstellung der Bestätigung mittels automationsunterstützter Datenverarbeitung ist zulässig, wobei in diesem Fall das Datenverarbeitungsregister (DVR-Nummer) anzuführen ist.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40073102","since":"2005-12-28"} -->
+<!-- {"label":"§ 45","id":"NOR40073102","since":"2005-12-28","until":"2032-12-31"} -->
 
 **2. Abschnitt**
 **Kompensationsmaßnahmen – EWR und Schweizerische Eidgenossenschaft**
@@ -549,7 +549,7 @@ wegzulassen.
 § 45. Für die Durchführung eines Anpassungslehrgangs oder einer Eignungsprüfung im Rahmen der Zulassung zur Ausübung von Spezialaufgaben gemäß GuKG gelten vorbehaltlich der §§ 46 bis 49 die §§ 10, 11,19, 20, 21, 24, 27, 31 Abs. 3 und 4, 33 Abs. 4, 35 und 36.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40073103","since":"2005-12-28"} -->
+<!-- {"label":"§ 46","id":"NOR40073103","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anpassungslehrgang**
 § 46. (1) Der Anpassungslehrgang ist im Rahmen der praktischen Ausbildung einer Sonderausbildung zu absolvieren. Eine kontinuierliche und fachspezifische Anleitung und Aufsicht durch mindestens eine Fachkraft ist sicherzustellen.
@@ -558,7 +558,7 @@ wegzulassen.
 (4) Die Leistungen im Rahmen eines Anpassungslehrgangs sind gemäß § 21 Abs. 3 zu beurteilen. Eine allfällige Zusatzausbildung ist mit „erfolgreich teilgenommen“ oder „nicht genügend“ zu beurteilen. Bei negativer Beurteilung der Zusatzausbildung kann eine Dispensprüfung abgelegt werden, welche einmal mündlich vor der Prüfungskommission wiederholt werden darf.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40073104","since":"2005-12-28"} -->
+<!-- {"label":"§ 47","id":"NOR40073104","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Eignungsprüfung**
 § 47. (1) Die Eignungsprüfung ist im Rahmen einer Sonderausbildung über die im Zulassungsbescheid angeführten Sachgebiete oder Unterrichtsfächer abzulegen.
@@ -570,7 +570,7 @@ abzuhalten.
 (4) Der Prüfungserfolg in den betreffenden Sachgebieten ist zu beurteilen. Die Beurteilungsstufen gemäß § 33 Abs. 4 sind anzuwenden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40073105","since":"2005-12-28"} -->
+<!-- {"label":"§ 48","id":"NOR40073105","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Wiederholen des Anpassungslehrganges oder der Eignungsprüfung**
 § 48. (1) Ein Anpassungslehrgang, der mit „nicht bestanden“ beurteilt wird, darf höchstens einmal wiederholt werden.
@@ -582,7 +582,7 @@ beurteilt wird, ist der Anpassungslehrgang oder die Eignungsprüfung ohne Erfolg
 (4) Eine ohne Erfolg absolvierte Eignungsprüfung oder ein ohne Erfolg absolvierter Anpassungslehrgang darf nicht wiederholt oder neu begonnen werden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40073106","since":"2005-12-28"} -->
+<!-- {"label":"§ 49","id":"NOR40073106","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Bestätigung über den Anpassungslehrgang oder die Eignungsprüfung**
 § 49. (1) Über den absolvierten Anpassungslehrgang oder die absolvierte Eignungsprüfung ist eine Bestätigung gemäß den Mustern der Anlagen 13 oder 14 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen oder wegzulassen.
@@ -590,7 +590,7 @@ beurteilt wird, ist der Anpassungslehrgang oder die Eignungsprüfung ohne Erfolg
 (3) Die Ausstellung der Bestätigung mittels automationsunterstützter Datenverarbeitung ist zulässig, wobei in diesem Fall das Datenverarbeitungsregister (DVR-Nummer) anzuführen ist.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40073107","since":"2005-12-28"} -->
+<!-- {"label":"§ 50","id":"NOR40073107","since":"2005-12-28","until":"2032-12-31"} -->
 
 **3. Hauptstück**
 **Schluss- und Übergangsbestimmungen**
@@ -607,7 +607,7 @@ bekannt zu geben.
 (7) Das Zeugnis gemäß Abs. 6 hat insbesondere die Beurteilungen der Leistungen im Rahmen der kommissionellen Abschlussprüfung (§ 33 Abs. 4) zu enthalten. Das Zeugnis ist von der Leitung der Sonderausbildung und vom/von der Vorsitzenden der Prüfungskommission zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen. Die Ausstellung des Zeugnisses mittels automationsunterstützter Datenverarbeitung ist zulässig, wobei in diesem Fall das Datenverarbeitungsregister (DVR-Nummer) anzuführen ist.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40073108","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40073108","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 1**
 **SONDERAUSBILDUNG IN DER KINDER- UND JUGENDLICHENPFLEGE**
@@ -666,7 +666,7 @@ bekannt zu geben.
 | GESAMT | 1 000 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40073109","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 2","id":"NOR40073109","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 2**
 **SONDERAUSBILDUNG IN DER PSYCHIATRISCHEN GESUNDHEITS- UND KRANKENPFLEGE**
@@ -692,7 +692,7 @@ bekannt zu geben.
 | GESAMT | 800 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40073110","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 3","id":"NOR40073110","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 3**
 **BASISAUSBILDUNG IN DER INTENSIVPFLEGE, ANÄSTHESIEPFLEGE UND PFLEGE BEI NIERENERSATZTHERAPIE**
@@ -717,7 +717,7 @@ bekannt zu geben.
 | GESAMT | 360 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40073111","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 4","id":"NOR40073111","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 4**
 **SPEZIELLE ZUSATZAUSBILDUNG IN DER INTENSIVPFLEGE**
@@ -744,7 +744,7 @@ _____________________________
 2) Basis- und Zusatzausbildung müssen zumindest jeweils 80 Stunden im Anästhesie- und Nierenersatztherapiebereich umfassen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40073112","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 5","id":"NOR40073112","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 5**
 **SPEZIELLE ZUSATZAUSBILDUNG IN DER KINDERINTENSIVPFLEGE**
@@ -766,7 +766,7 @@ _____________________________
 | GESAMT | 200 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40073113","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 6","id":"NOR40073113","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 6**
 **SPEZIELLE ZUSATZAUSBILDUNG IN DER ANÄSTHESIEPFLEGE**
@@ -787,7 +787,7 @@ _____________________________
 | GESAMT | 260 |
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40073114","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 7","id":"NOR40073114","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 7**
 **SPEZIELLE ZUSATZAUSBILDUNG IN DER PFLEGE BEI NIERENERSATZTHERAPIE**
@@ -809,7 +809,7 @@ _____________________________
 | GESAMT | 240 |
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40073115","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 8","id":"NOR40073115","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 8**
 **SONDERAUSBILDUNG IN DER PFLEGE IM OPERATIONSBEREICH**
@@ -835,7 +835,7 @@ _____________________________
 | GESAMT | 500 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40073116","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 9","id":"NOR40073116","since":"2005-12-28","until":"2032-12-31"} -->
 
 **Anlage 9**
 **SONDERAUSBILDUNG IN DER KRANKENHAUSHYGIENE**
@@ -857,7 +857,7 @@ _____________________________
 | GESAMT | 450 |
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40073117","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 10","id":"NOR40073117","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 10 |
 | Bezeichnung, Adresse und Rechtsträger der |
@@ -899,7 +899,7 @@ _________________________________
 11) Kinder- und Jugendlichenpflege, psychiatrische Gesundheits- und Krankenpflege, Intensivpflege, Anästhesiepflege, Pflege bei Nierenersatztherapie, Pflege im Operationsbereich, Krankenhaushygiene – Zutreffendes einfügen.
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40073118","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 11","id":"NOR40073118","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 11 |
 | Bezeichnung, Adresse und Rechtsträger der |
@@ -924,7 +924,7 @@ _________________________________
 4) Wiederholung gemäß § 24 GuK-SV – Bei Zutreffen ankreuzen.
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40073119","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 12","id":"NOR40073119","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 12 |
 | Bezeichnung, Adresse und Rechtsträger der |
@@ -950,7 +950,7 @@ _________________________________
 5) Bei Nichtzutreffen (nicht bestandener kommissioneller Abschlussprüfung) Zeile streichen oder weglassen.
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40073120","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 13","id":"NOR40073120","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 13 |
 | Bezeichnung, Adresse und Rechtsträger der |
@@ -982,7 +982,7 @@ _________________________________
 6) Kinder- und Jugendlichenpflege, psychiatrische Gesundheits- und Krankenpflege, Intensivpflege, Anästhesiepflege, Pflege bei Nierenersatztherapie, Pflege im Operationsbereich, Krankenhaushygiene – Zutreffendes einfügen.
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40073121","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 14","id":"NOR40073121","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 14 |
 | Bezeichnung, Adresse und Rechtsträger der |
@@ -1004,7 +1004,7 @@ _________________________________
 3) Wiederholung gemäß § 48 Abs. 1 GuK-SV – Bei Zutreffen ankreuzen.
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40073122","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 15","id":"NOR40073122","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 15 |
 | Bezeichnung, Adresse und Rechtsträger der |
@@ -1026,7 +1026,7 @@ _________________________________
 3) 1. bzw. 2. Wiederholungsprüfung gemäß § 48 Abs. 2 GuK-SV – Bei Zutreffen ankreuzen.
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40073123","since":"2005-12-28"} -->
+<!-- {"label":"Anl. 16","id":"NOR40073123","since":"2005-12-28","until":"2032-12-31"} -->
 
 | Anlage 16 |
 | Bezeichnung, Adresse und Rechtsträger der |

@@ -523,7 +523,7 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (2) Die Bundesregierung kann unter Berücksichtigung der Gefahren für die Sicherheit und Gesundheit der Bediensteten und unter Bedachtnahme auf Rechtsvorschriften über das Inverkehrbringen sowie auf internationale Übereinkommen durch Verordnung Arbeitsmittel bezeichnen, für die ein Wartungsbuch zu führen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40179120","since":"2015-12-29","amended_by":"BGBl. I Nr. 164/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40179120","since":"2015-12-29","until":"2027-05-31","next_from":"2027-06-01","next_id":"NOR40179121","amended_by":"BGBl. I Nr. 164/2015"} -->
 
 **4. Abschnitt**
 **Arbeitsstoffe**

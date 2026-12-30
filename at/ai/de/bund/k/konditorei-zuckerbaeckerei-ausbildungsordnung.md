@@ -1,0 +1,14 @@
+# Konditorei (Zuckerbäckerei)-Ausbildungsordnung
+
+Ordinance, first published BGBl. II Nr. 336/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011624) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/konditorei-zuckerbaeckerei-ausbildungsordnung.md)
+
+**Enacted changes:** § 9 (new from 2027-01-01), § 10 (new from 2027-01-01), § 12 (new from 2027-01-01)
+
+Open the part you need:
+
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/konditorei-zuckerbaeckerei-ausbildungsordnung/1.md): Lehrberuf Konditorei (Zuckerbäckerei) · Berufsprofil
+- [§ 3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/konditorei-zuckerbaeckerei-ausbildungsordnung/2.md): Berufsbild
+- [§ 3 (piece 2) to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/konditorei-zuckerbaeckerei-ausbildungsordnung/3.md): Lehrabschlussprüfung · Theoretische Prüfung · Konditorei- und Patisseriewaren · Angewandte Mathematik · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

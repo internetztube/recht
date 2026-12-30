@@ -13,7 +13,7 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40123959","since":"2011-03-03"} -->
+<!-- {"label":"§ 51","id":"NOR40123959","since":"2011-03-03","until":"2026-12-30"} -->
 
 **2. Hauptstück**
 **Entgeltkomponenten**
@@ -32,7 +32,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (3) Die Regulierungsbehörde hat jedenfalls Systemnutzungsentgelte für Entnehmer und Einspeiser von elektrischer Energie durch Verordnung zu bestimmen, die auf den Netzbereich sowie die Netzebene zu beziehen sind, an der die Anlage angeschlossen ist. Vorgaben hinsichtlich der Netzebenenzuordnung der Anlagen, der Verrechnungsmodalitäten sowie besondere Vorschriften für temporäre Anschlüsse sind in dieser Verordnung festzulegen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40236264","since":"2021-07-28"} -->
+<!-- {"label":"§ 52","id":"NOR40236264","since":"2021-07-28","until":"2026-12-30"} -->
 
 **Netznutzungsentgelt**
 § 52. (1) Durch das Netznutzungsentgelt werden dem Netzbetreiber die Kosten für die Errichtung, den Ausbau, die Instandhaltung und den Betrieb des Netzsystems abgegolten. Das Netznutzungsentgelt ist von Entnehmern pro Zählpunkt zu entrichten. Es ist entweder arbeitsbezogen oder arbeits- und leistungsbezogen festzulegen und regelmäßig in Rechnung zu stellen. Der leistungsbezogene Anteil des Netznutzungsentgeltes ist grundsätzlich auf einen Zeitraum eines Jahres zu beziehen. Die Regulierungsbehörde kann Netznutzungsentgelte unter Berücksichtigung einheitlicher Tarifstrukturen zeitvariabel und/oder lastvariabel gestalten. Zur Ermittlung der Basis für die Verrechnung des leistungsbezogenen Anteils des Netznutzungsentgeltes ist das arithmetische Mittel der im Abrechnungszeitraum monatlich gemessenen höchsten viertelstündlichen Leistung heranzuziehen. In den Netzebenen gemäß § 63 Z 1 und 2 kann das 3-Spitzenmittel herangezogen werden. Für eine kürzere Inanspruchnahme als ein Jahr sowie bei gänzlicher oder teilweiser nicht durchgehender Inanspruchnahme des Netzsystems können abweichende Netznutzungsentgelte verordnet werden.
@@ -42,7 +42,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (4) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40249057","since":"2024-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40249057","since":"2024-01-01","until":"2026-12-30"} -->
 
 **Netzverlustentgelt**
 § 53. (1) Durch das Netzverlustentgelt werden jene Kosten abgegolten, die dem Netzbetreiber für die transparente und diskriminierungsfreie Beschaffung von angemessenen Energiemengen zum Ausgleich physikalischer Netzverluste entstehen, bei der Ermittlung angemessener Energiemengen sind Durchschnittsbetrachtungen zulässig. Das Netzverlustentgelt ist von Entnehmern und Einspeisern zu entrichten. Einspeiser, einschließlich Kraftwerksparks, mit einer Anschlussleistung bis inklusive fünf MW sind von der Entrichtung des Netzverlustentgelts befreit.
@@ -51,7 +51,7 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (Anm.: Abs. 4 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40236265","since":"2021-07-28"} -->
+<!-- {"label":"§ 54","id":"NOR40236265","since":"2021-07-28","until":"2026-12-30"} -->
 
 **Netzzutrittsentgelt**
 § 54. (1) Durch das Netzzutrittsentgelt werden dem Netzbetreiber alle angemessenen und den marktüblichen Preisen entsprechenden Aufwendungen abgegolten, die mit der erstmaligen Herstellung eines Anschlusses an ein Netz oder der Abänderung eines Anschlusses infolge Erhöhung der Anschlussleistung eines Netzbenutzers unmittelbar verbunden sind. Das Netzzutrittsentgelt ist einmalig zu entrichten und dem Netzbenutzer auf transparente und nachvollziehbare Weise darzulegen. Sofern die Kosten für den Netzanschluss vom Netzbenutzer selbst getragen werden, ist die Höhe des Netzzutrittsentgelts entsprechend zu vermindern.
@@ -69,7 +69,7 @@ Sollten die tatsächlichen Kosten für den Anschluss der Erzeugungsanlage mehr a
 (6) Für Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas, die eine Mindestleistung von 1 MW aufweisen ist bis zu einem Netzanschlussquotienten von 200 lfm/MWel vereinbarter Leistung kein Netzzutrittsentgelt zu entrichten, sofern diese ausschließlich erneuerbare elektrische Energie beziehen und nicht in das Gasnetz einspeisen. Überschreitet der Netzanschlussquotient 200 lfm/MWel vereinbarter Leistung, sind für die darüber hinausgehenden Leitungslängen 50% der Kosten vom Betreiber der Anlage zu tragen. Die beim Netzbetreiber daraus anfallenden Kosten sind bei der Festsetzung der Systemnutzungsentgelte gemäß den Bestimmungen des 5. Teils anzuerkennen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40236266","since":"2021-07-28"} -->
+<!-- {"label":"§ 55","id":"NOR40236266","since":"2021-07-28","until":"2026-12-30"} -->
 
 **Netzbereitstellungsentgelt**
 § 55. (1) Das Netzbereitstellungsentgelt wird Entnehmern bei Erstellung des Netzanschlusses oder bei Überschreitung des vereinbarten Ausmaßes der Netznutzung als leistungsbezogener Pauschalbetrag für den bereits erfolgten sowie notwendigen Ausbau des Netzes zur Ermöglichung des Anschlusses verrechnet. Es bemisst sich nach dem vereinbarten Ausmaß der Netznutzung. Wurde kein Ausmaß der Netznutzung vereinbart oder wurde das vereinbarte Ausmaß der Netznutzung überschritten, bemisst sich das Netzbereitstellungsentgelt am tatsächlich in Anspruch genommenen Ausmaß der Netznutzung. Jedenfalls ist das Netzbereitstellungsentgelt in Höhe der Mindestleistung gemäß Abs. 7 zu verrechnen.
@@ -89,7 +89,7 @@ Sollten die tatsächlichen Kosten für den Anschluss der Erzeugungsanlage mehr a
 (10) Betreiber von Anlagen zur Umwandlung von Strom in Wasserstoff oder synthetisches Gas haben für eine solche Anlage kein Netzbereitstellungsentgelt zu entrichten, sofern diese ausschließlich erneuerbare elektrische Energie bezieht, nicht in das Gasnetz einspeist und eine Mindestleistung von 1 MW aufweist.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40123964","since":"2011-03-03"} -->
+<!-- {"label":"§ 56","id":"NOR40123964","since":"2011-03-03","until":"2026-12-30"} -->
 
 **Systemdienstleistungsentgelt**
 § 56. (1) Durch das Systemdienstleistungsentgelt werden dem Regelzonenführer jene Kosten abgegolten, die sich aus dem Erfordernis ergeben, Lastschwankungen durch eine Sekundärregelung auszugleichen. Das Systemdienstleistungsentgelt beinhaltet die Kosten für die Bereithaltung der Leistung und jenen Anteil der Kosten für die erforderliche Arbeit, der nicht durch die Entgelte für Ausgleichsenergie aufgebracht wird.
@@ -98,7 +98,7 @@ Sollten die tatsächlichen Kosten für den Anschluss der Erzeugungsanlage mehr a
 (4) Die zur Verrechnung des Systemdienstleistungsentgelts notwendigen Daten sind von den zur Zahlung verpflichteten Erzeugern dem Regelzonenführer jährlich bekannt zu geben.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40154976","since":"2013-08-07"} -->
+<!-- {"label":"§ 57","id":"NOR40154976","since":"2013-08-07","until":"2026-12-30"} -->
 
 **Entgelt für Messleistungen**
 § 57. (1) Durch das vom Netzbenutzer zu entrichtende Entgelt für Messleistungen werden dem Netzbetreiber jene direkt zuordenbaren Kosten abgegolten, die mit der Errichtung und dem Betrieb von Zähleinrichtungen einschließlich notwendiger Wandler, der Eichung und der Datenauslesung verbunden sind.
@@ -107,13 +107,13 @@ Sollten die tatsächlichen Kosten für den Anschluss der Erzeugungsanlage mehr a
 (4) Eine Ab- bzw. Auslesung der Zähleinrichtung hat – mit Ausnahme von Lastprofilzählern, die vom Netzbetreiber jedenfalls zumindest monatlich ausgelesen werden, sowie intelligenten Messgeräten, die gemäß § 84 Abs. 1 ausgelesen werden, – zumindest einmal jährlich zu erfolgen. Dabei hat mindestens alle drei Jahre eine Ab- bzw. Auslesung durch den Netzbetreiber selbst zu erfolgen. Werden die Ablesung und die Übermittlung der Messdaten durch den Netzbenutzer erledigt, so ist der Netzbetreiber zur Durchführung einer Plausibilitätskontrolle der übermittelten Daten verpflichtet. Eine rechnerische Ermittlung der Messwerte ist nur in jenen Fällen zulässig, in denen der Netzbenutzer von der ihm angebotenen Möglichkeit zur Selbstablesung und Übermittlung der Daten an den Netzbetreiber keinen Gebrauch gemacht hat und ein Ableseversuch durch den Netzbetreiber, aus einem Grund, der dem Verantwortungsbereich des Netzbenutzers zuzuordnen ist, erfolglos blieb.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40236267","since":"2021-07-28"} -->
+<!-- {"label":"§ 58","id":"NOR40236267","since":"2021-07-28","until":"2026-12-30"} -->
 
 **Entgelt für sonstige Leistungen**
 § 58. Die Netzbetreiber sind berechtigt, Netzbenutzern für die Erbringung sonstiger Leistungen, die nicht durch die Entgelte gemäß § 51 Abs. 2 Z 1 bis 6 und 8 abgegolten sind, und vom Netzbenutzer unmittelbar verursacht werden, ein gesondertes Entgelt zu verrechnen. Hiervon ausgenommen sind die sonstigen Leistungen der Netzbetreiber, die diese im Zusammenhang mit § 16a Abs. 5 und 7, § 16c Abs. 3 sowie § 16e erbringen. Die Entgelte für sonstige Leistungen sind von der Regulierungsbehörde durch Verordnung in angemessener Höhe festzulegen, wobei über die in Abs. 1 festgelegten Grundsätze hinausgehend auf die soziale Verträglichkeit Bedacht zu nehmen ist. Entgelte für sonstige Leistungen sind insbesondere für Mahnspesen, sowie die vom Netzbenutzer veranlassten Änderungen der Messeinrichtung festzusetzen. Das für die Abschaltung gemäß § 82 Abs. 3 und Wiederherstellung des Netzzuganges zu entrichtende Entgelt darf insgesamt 30 Euro nicht übersteigen.
 
 ## § 58a
-<!-- {"label":"§ 58a","id":"NOR40236284","since":"2021-07-28"} -->
+<!-- {"label":"§ 58a","id":"NOR40236284","since":"2021-07-28","until":"2026-12-30"} -->
 
 **Ausnahmen von Systemnutzungsentgelten für Forschungs-und Demonstrationsprojekte**
 § 58a. (1) Die Regulierungsbehörde kann für bestimmte Forschungs- und Demonstrationsprojekte, die die Voraussetzungen der nachstehenden Absätze erfüllen, mit Bescheid Systemnutzungsentgelte festlegen, die von den Bestimmungen des 5. Teils oder einer Verordnung gemäß den §§ 49 und 51 abweichen (Ausnahmebescheid).

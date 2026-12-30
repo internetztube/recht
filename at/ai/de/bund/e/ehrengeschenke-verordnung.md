@@ -1,0 +1,22 @@
+# Ehrengeschenke-Verordnung
+
+Ordinance, first published BGBl. II Nr. 118/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008399) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ehrengeschenke-verordnung.md)
+
+## § 1 Ehrengeschenke-Verordnung
+§ 1. Vereinnahmte Erlöse aus Veräußerungen von Ehrengeschenken, die Bediensteten im Bereich des Bundesministeriums für europäische und internationale Angelegenheiten übergeben wurden, sind für karitative Zwecke zu verwenden.
+Version since 2013-05-04
+
+## § 2 Ehrengeschenke-Verordnung
+§ 2. Die Entscheidung über die konkrete Verwendung erfolgt über Vorschlag der Generalsekretärin / des Generalsekretärs für auswärtige Angelegenheiten.
+Version since 2013-05-04
+
+## § 3 Ehrengeschenke-Verordnung
+§ 3. Auf Grund des § 1 erwächst niemandem ein Rechtsanspruch.
+Version since 2013-05-04
+
+## § 4 Ehrengeschenke-Verordnung
+§ 4. Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+Version since 2013-05-04
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

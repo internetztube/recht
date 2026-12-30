@@ -13,14 +13,14 @@ language_status: "official"
 # Mittleres Management-Ressourcenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40277687","since":"2026-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40277687","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40277682"} -->
 
 **Ressourcenregelungen für Landeslehrpersonen**
 § 1. (1) An allgemeinbildenden Pflichtschulen mit mindestens 15 Klassen richtet sich die Anzahl der für die Ausübung des mittleren Managements zur Verfügung stehenden Einrechnungsstunden nach der mit der Zahl zwei verminderten Klassenanzahl des Schulstandortes. Ausgehend von dieser verminderten Klassenanzahl hat die Schulleitung die Unterrichtsverpflichtung von bis zu vier Landeslehrpersonen pro Schulstandort in Summe um 36 Jahresstunden je Klasse für die Erfüllung der Aufgaben des mittleren Managements gemäß § 26g des Landeslehrer-Dienstrechtsgesetzes - LDG 1984, BGBl. Nr. 302/1984, herabzusetzen. Es können hierfür höchstens Ressourcen im Ausmaß der Jahresnorm von zwei vollbeschäftigten Landeslehrpersonen gemäß § 43 LDG 1984 zur Verfügung gestellt werden.
 (Anm.: Abs. 2 tritt mit 1.9.2027 in Kraft)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40277683","since":"2026-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40277683","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40277684"} -->
 
 **Ressourcenregelungen für Landesvertragslehrpersonen**
 § 2. (1) An allgemeinbildenden Pflichtschulen mit mindestens 15 Klassen richtet sich die Anzahl der zur Verfügung stehenden Einrechnungsstunden nach der mit der Zahl zwei verminderten Klassenanzahl des Schulstandortes. Ausgehend von dieser verminderten Klassenanzahl hat die Schulleitung die Unterrichtsverpflichtung von bis zu vier Landesvertragslehrpersonen pro Schulstandort in Summe um eine Wochenstunde je Klasse für die Erfüllung der Aufgaben des mittleren Managements gemäß § 16a des Landesvertragslehrpersonengesetzes 1966 – LVG, BGBl. Nr. 172/1966, herabzusetzen. Es können hierfür höchstens Ressourcen im Ausmaß der Unterrichtsverpflichtung von zwei vollbeschäftigten Landesvertragslehrpersonen gemäß § 8 Abs. 3 LVG zur Verfügung gestellt werden.

@@ -1,0 +1,11 @@
+# Elektrizitäts-Energielenkungsdaten-Verordnung 2017 (E-EnLD-VO 2017)
+
+Ordinance, first published BGBl. II Nr. 415/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009750) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-enld-vo-2017.md)
+
+Open the part you need:
+
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-enld-vo-2017/1.md): 1. Teil · 2. Teil · Tageswerte · Monatswerte · Jahreswerte
+- [§ 6 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-enld-vo-2017/2.md): 3. Teil · Vier-Wochen-Vorschauen · Pflichten von Bilanzgruppenmitgliedern und -verantwortlichen · Jahresvorschauen · 4. Teil · Ansprechpersonen und Krisenverantwortliche · Erhebungen zu Großverbrauchern · 5. Teil · 6. Teil · Erweiterungen bei einem Engpassfall …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

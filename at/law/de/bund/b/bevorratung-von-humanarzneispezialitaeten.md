@@ -13,13 +13,13 @@ language_status: "official"
 # Bevorratung von Humanarzneispezialitäten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40262683","since":"2025-04-21"} -->
+<!-- {"label":"§ 1","id":"NOR40262683","since":"2025-04-21","until":"2028-04-20"} -->
 
 **Anwendungsbereich**
 § 1. Diese Verordnung regelt die Bevorratung der in der Anlage genannten Humanarzneispezialitäten zur Sicherstellung der Arzneimittelversorgung der Patienten im Inland.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40262684","since":"2025-04-21"} -->
+<!-- {"label":"§ 2","id":"NOR40262684","since":"2025-04-21","until":"2028-04-20"} -->
 
 **Arzneimittelvorrat**
 § 2. (1) Zulassungsinhaber, die eine in der Anlage genannte tatsächlich in Verkehr gebrachte Humanarzneispezialität vertreiben, haben diese im Rahmen ihrer Verantwortung in einer so ausreichenden Menge im Inland vorrätig zu halten, dass der Bedarf der Patienten für die in der Anlage jeweilig genannte Dauer gedeckt werden kann.
@@ -35,7 +35,7 @@ und die nach dem Stand der Wissenschaft zur Sicherstellung der medizinischen Ver
 (7) Die Anlage ist zumindest alle zwei Jahre auf ihre Aktualität zu prüfen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40262685","since":"2025-04-21"} -->
+<!-- {"label":"§ 3","id":"NOR40262685","since":"2025-04-21","until":"2028-04-20"} -->
 
 **Ausnahmen**
 § 3. (1) § 2 Abs. 1 gilt nicht, sofern
@@ -48,7 +48,7 @@ und die nach dem Stand der Wissenschaft zur Sicherstellung der medizinischen Ver
 (2) Geringfügige Unterschreitungen des Arzneimittelvorrats von kurzer Dauer, die auf Grund der üblichen Gegebenheiten eines rollierenden Lagers erfolgen, sind zulässig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40262686","since":"2025-04-21"} -->
+<!-- {"label":"§ 4","id":"NOR40262686","since":"2025-04-21","until":"2028-04-20"} -->
 
 **Meldepflichten**
 § 4. (1) Zulassungsinhaber haben dem BASG
@@ -58,13 +58,13 @@ zu melden. Der Meldung gemäß Z 2 sind alle Unterlagen anzuschließen, die eine
 (2) Fallen die Gründe für die Unterschreitung des Arzneimittelvorrats gemäß § 3 weg, ist der nach dieser Verordnung vorgeschriebene Lagerbestand so schnell wie möglich wiederherzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40262687","since":"2025-04-21"} -->
+<!-- {"label":"§ 5","id":"NOR40262687","since":"2025-04-21","until":"2028-04-20"} -->
 
 **Notifizierungsverfahren**
 § 5. Diese Verordnung wurde einem Informationsverfahren im Sinne der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. September 2015 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.9.2015, S 1, unterzogen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40277070","since":"2026-04-03","amended_by":"BGBl. II Nr. 85/2026"} -->
+<!-- {"label":"§ 6","id":"NOR40277070","since":"2026-04-03","until":"2028-04-20","amended_by":"BGBl. II Nr. 85/2026"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt zehn Monate nach Ablauf des Tages der Kundmachung in Kraft.
@@ -74,7 +74,7 @@ zu melden. Der Meldung gemäß Z 2 sind alle Unterlagen anzuschließen, die eine
 (5) Diese Verordnung tritt drei Jahre nach ihrem Inkrafttreten außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40277071","since":"2026-04-03","amended_by":"BGBl. II Nr. 85/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40277071","since":"2026-04-03","until":"2028-04-20","amended_by":"BGBl. II Nr. 85/2026"} -->
 
 **Anlage**
 **4 Monate:**

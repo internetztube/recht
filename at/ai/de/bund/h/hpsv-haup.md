@@ -1,0 +1,11 @@
+# Hochschul-Planungs- und Steuerungsverordnung an der Hochschule für Agrar- und Umweltpädagogik Wien (HPSV-HAUP)
+
+Ordinance, first published BGBl. II Nr. 46/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005258) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hpsv-haup.md)
+
+Open the part you need:
+
+- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hpsv-haup/1.md): 1. Abschnitt · Begriffsbestimmung · 2. Abschnitt · Profil und Schwerpunkte · Leistungen der Hochschule für Agrar- und Umweltpädagogik Wien · Indikatoren, Umsetzungsdatum und Meilensteine · 3. Abschnitt · Bemessung der Ressourcen · Ressourcenbilanz und -entwick …
+- [§ 19 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hpsv-haup/2.md): Evaluierung des Lehrangebots durch die Studierenden · Evaluierung der einzelnen Organisationseinheiten der Hochschule für Agrar- und Umweltpädagogik Wien · Evaluierung der gesamten Pädagogischen Hochschule · 7. Abschnitt
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

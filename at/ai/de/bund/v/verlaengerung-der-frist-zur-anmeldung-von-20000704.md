@@ -1,0 +1,10 @@
+# Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach dem Ersten, Zweiten und Dritten Rückstellungsgesetz
+
+Ordinance, first published BGBl. Nr. 72/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000704) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-frist-zur-anmeldung-von-20000704.md)
+
+## Art. 1 Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach dem Ersten, Zweiten und Dritten Rückstellungsgesetz
+Die Frist für die Anmeldung der Rückstellungsansprüche nach dem Ersten, Zweiten und Dritten Rückstellungsgesetz wird bis 30. Juni 1950 verlängert.
+Version since 1950-03-30
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

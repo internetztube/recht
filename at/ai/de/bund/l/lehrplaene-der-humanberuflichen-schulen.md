@@ -1,0 +1,292 @@
+# Lehrpläne der humanberuflichen Schulen
+
+Ordinance, first published BGBl. II Nr. 340/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009369) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-der-humanberuflichen-schulen.md)
+
+Open the part you need:
+
+- [§ 1 to Art. 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/1.md): Artikel 7
+- [Anl. 1/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/2.md): Anlage A1
+- [Anl. 1/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/3.md): Unterrichtsorganisation:
+- [Anl. 1/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/4.md): 3.2 OFFICEMANAGEMENT
+- [Anl. 1/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/5.md): 2. Religion
+- [Anl. 1/10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/6.md): Anlage A10
+- [Anl. 1/10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/7.md): LERNERGEBNISSE DES CLUSTERS GESELLSCHAFT, KUNST UND KULTUR
+- [Anl. 1/10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/8.md): Didaktische Grundsätze des Pflichtgegenstandes Angewandte Betriebsführung:
+- [Anl. 1/10 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/9.md): Positionen und Begriffe der Ethik
+- [Anl. 1/10 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/10.md): Schularbeiten:
+- [Anl. 1/10 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/11.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/10 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/12.md): Lehrstoff:
+- [Anl. 1/10 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/13.md): Lehrstoff:
+- [Anl. 1/10 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/14.md): Lehrstoff:
+- [Anl. 1/10 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/15.md): Lehrstoff:
+- [Anl. 1/10 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/16.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/10 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/17.md): Lehrstoff:
+- [Anl. 1/10 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/18.md): Lehrstoff:
+- [Anl. 1/10 (piece 14) to Anl. 1/10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/19.md): Lehrstoff: · Anlage A10a
+- [Anl. 1/11 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/20.md): Anlage A11
+- [Anl. 1/11 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/21.md): LERNERGEBNISSE DES PFLICHTGEGENSTANDES DRITTE LEBENDE FREMDSPRACHE
+- [Anl. 1/11 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/22.md): Didaktische Grundsätze der Pflichtgegenstände Englisch, Zweite Lebende Fremdsprache und Dritte Lebende Fremdsprache:
+- [Anl. 1/11 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/23.md): Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+- [Anl. 1/11 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/24.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/25.md): Lehrstoff:
+- [Anl. 1/11 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/26.md): Lehrstoff:
+- [Anl. 1/11 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/27.md): Lehrstoff:
+- [Anl. 1/11 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/28.md): Lehrstoff:
+- [Anl. 1/11 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/29.md): Lehrstoff:
+- [Anl. 1/11 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/30.md): Lehrstoff:
+- [Anl. 1/11 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/31.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/32.md): Lehrstoff:
+- [Anl. 1/11 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/33.md): 7. FOOD, BEVERAGE UND CATERINGMANAGEMENT
+- [Anl. 1/12 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/34.md): Anlage A12
+- [Anl. 1/12 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/35.md): Unterrichtsqualität:
+- [Anl. 1/12 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/36.md): Zentrale fachliche Konzepte
+- [Anl. 1/12 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/37.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/12 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/38.md): Bildungs- und Lehraufgabe
+- [Anl. 1/12 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/39.md): Lehrstoff:
+- [Anl. 1/12 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/40.md): Lehrstoff:
+- [Anl. 1/12 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/41.md): Lehrstoff:
+- [Anl. 1/13 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/42.md): Anlage A13
+- [Anl. 1/13 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/43.md): Didaktische Grundsätze des Pflichtgegenstandes Angewandtes Projekt- und Cateringmanagement:
+- [Anl. 1/13 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/44.md): Lehrstoff:
+- [Anl. 1/13 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/45.md): Lehrstoff:
+- [Anl. 1/13 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/46.md): Lehrstoff:
+- [Anl. 1/13 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/47.md): Schularbeiten:
+- [Anl. 1/13 (piece 7) to Anl. 1/1a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/48.md): Lehrstoff: · Anlage A1a
+- [Anl. 1/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/49.md): Anlage A2
+- [Anl. 1/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/50.md): Unterrichtsmethoden:
+- [Anl. 1/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/51.md): Schularbeiten:
+- [Anl. 1/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/52.md): Lehrstoff:
+- [Anl. 1/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/53.md): Anlage A3
+- [Anl. 1/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/54.md): Unterrichtsqualität:
+- [Anl. 1/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/55.md): Zentrale fachliche Konzepte
+- [Anl. 1/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/56.md): Lehrstoff:
+- [Anl. 1/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/57.md): Lehrstoff:
+- [Anl. 1/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/58.md): 4.2 KÜCHEN- UND RESTAURANTMANAGEMENT
+- [Anl. 1/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/59.md): Lehrstoff:
+- [Anl. 1/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/60.md): Anlage A4
+- [Anl. 1/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/61.md): Didaktische Grundsätze des Clusters Allgemeinbildung, Sprache und Kreativität:
+- [Anl. 1/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/62.md): Lehrstoff
+- [Anl. 1/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/63.md): Lehrstoff:
+- [Anl. 1/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/64.md): Lehrstoff:
+- [Anl. 1/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/65.md): Lehrstoff:
+- [Anl. 1/5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/66.md): Anlage A5
+- [Anl. 1/5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/67.md): LERNERGEBNISSE DES CLUSTERS GESELLSCHAFT, KUNST UND KULTUR
+- [Anl. 1/5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/68.md): Didaktische Grundsätze des Pflichtgegenstandes Unternehmens- und Dienstleistungsmanagement:
+- [Anl. 1/5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/69.md): 2.1 DEUTSCH
+- [Anl. 1/5 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/70.md): 2.2 ENGLISCH
+- [Anl. 1/5 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/71.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/72.md): Lehrstoff:
+- [Anl. 1/5 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/73.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/74.md): Lehrstoff:
+- [Anl. 1/5 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/75.md): Lehrstoff:
+- [Anl. 1/5 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/76.md): Lehrstoff:
+- [Anl. 1/5 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/77.md): Lehrstoff:
+- [Anl. 1/5 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/78.md): 6.2 BETRIEBSORGANISATION (mit Übungen)
+- [Anl. 1/5 (piece 14) to Anl. 1/5a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/79.md): Bildungs- und Lehraufgabe: · Anlage A5a
+- [Anl. 1/6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/80.md): Anlage A6
+- [Anl. 1/6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/81.md): III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- [Anl. 1/6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/82.md): Unterrichtsorganisation:
+- [Anl. 1/6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/83.md): Lehrstoff:
+- [Anl. 1/6 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/84.md): Lehrstoff:
+- [Anl. 1/6 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/85.md): Lehrstoff:
+- [Anl. 1/6 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/86.md): Lehrstoff:
+- [Anl. 1/6 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/87.md): Lehrstoff:
+- [Anl. 1/6 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/88.md): Lehrstoff:
+- [Anl. 1/6 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/89.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/6 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/90.md): 7b. UNTERNEHMENS- UND DIENSTLEISTUNGSMANAGEMENTUNDSEMINARE
+- [Anl. 1/6 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/91.md): 1. Deutsch in der Deutschförderklasse
+- [Anl. 1/7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/92.md): Anlage A7
+- [Anl. 1/7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/93.md): Schulautonome Abweichungen von der Stundentafel:
+- [Anl. 1/7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/94.md): Unterrichtsorganisation:
+- [Anl. 1/7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/95.md): Lehrstoff:
+- [Anl. 1/7 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/96.md): Schularbeiten:
+- [Anl. 1/7 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/97.md): Lehrstoff:
+- [Anl. 1/7 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/98.md): Lehrstoff:
+- [Anl. 1/7 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/99.md): Lehrstoff:
+- [Anl. 1/7 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/100.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/7 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/101.md): *) Anwendung von Kompetenzen aus anderen Clustern:
+- [Anl. 1/8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/102.md): Anlage A8
+- [Anl. 1/8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/103.md): LERNERGEBNISSE DES CLUSTERS WIRTSCHAFT
+- [Anl. 1/8 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/104.md): Didaktische Grundsätze des Pflichtgegenstandes Angewandtes Projekt- und Cateringmanagement:
+- [Anl. 1/8 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/105.md): Positionen und Begriffe der Ethik
+- [Anl. 1/8 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/106.md): Schularbeiten:
+- [Anl. 1/8 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/107.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/8 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/108.md): Lehrstoff:
+- [Anl. 1/8 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/109.md): Lehrstoff:
+- [Anl. 1/8 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/110.md): Lehrstoff:
+- [Anl. 1/9 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/111.md): Anlage A9
+- [Anl. 1/9 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/112.md): LERNERGEBNISSE DES CLUSTERS Kunst, Kultur und Politik
+- [Anl. 1/9 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/113.md): Didaktische Grundsätze des Pflichtgegenstandes Biologie, Gesundheit, Hygiene und Ernährung:
+- [Anl. 1/9 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/114.md): Lehrstoff:
+- [Anl. 1/9 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/115.md): Lehrstoff:
+- [Anl. 1/9 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/116.md): Lehrstoff:
+- [Anl. 1/9 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/117.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/9 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/118.md): Lehrstoff:
+- [Anl. 1/9 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/119.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/9 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/120.md): Lehrstoff:
+- [Anl. 1/9 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/121.md): Lehrstoff:
+- [Anl. 1/9 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/122.md): Lehrstoff:
+- [Anl. 2/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/123.md): Anlage B1
+- [Anl. 2/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/124.md): Schulautonome Verteilung der Bildungs- und Lehraufgaben und des Lehrstoffes:
+- [Anl. 2/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/125.md): Zentrale fachliche Konzepte
+- [Anl. 2/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/126.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/127.md): Lehrstoff:
+- [Anl. 2/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/128.md): 4.4 WAHLPFLICHTBEREICH: SPEZIALISIERUNG
+- [Anl. 2/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/129.md): Anlage B2
+- [Anl. 2/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/130.md): Schulautonome Abweichungen von der Stundentafel:
+- [Anl. 2/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/131.md): V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 2/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/132.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/133.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/134.md): Lehrstoff:
+- [Anl. 2/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/135.md): 5. BEWEGUNG UND SPORT; SPORTLICHE ANIMATION
+- [Anl. 2/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/136.md): Anlage B3
+- [Anl. 2/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/137.md): LERNERGEBNISSE DES CLUSTERS TOURISMUS UND WIRTSCHAFT
+- [Anl. 2/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/138.md): Didaktische Grundsätze des Clusters Gastronomie und Hotellerie:
+- [Anl. 2/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/139.md): 2. ALLGEMEINBILDUNG, SPRACHE UND MEDIEN
+- [Anl. 2/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/140.md): Schularbeiten:
+- [Anl. 2/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/141.md): Lehrstoff:
+- [Anl. 2/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/142.md): Lehrstoff:
+- [Anl. 2/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/143.md): Schularbeiten:
+- [Anl. 2/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/144.md): Lehrstoff:
+- [Anl. 2/3 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/145.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/3 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/146.md): Lehrstoff:
+- [Anl. 2/3 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/147.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/3 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/148.md): G. Deutschförderklasse
+- [Anl. 2/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/149.md): Anlage B4
+- [Anl. 2/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/150.md): III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- [Anl. 2/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/151.md): Unterrichtsmethoden:
+- [Anl. 2/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/152.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/153.md): Lehrstoff:
+- [Anl. 2/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/154.md): Lehrstoff:
+- [Anl. 2/4 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/155.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/4 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/156.md): Lehrstoff:
+- [Anl. 2/4 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/157.md): Lehrstoff:
+- [Anl. 2/4 (piece 10) to Anl. 2/4a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/158.md): Lehrstoff: · Anlage B4a
+- [Anl. 2/5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/159.md): Anlage B5
+- [Anl. 2/5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/160.md): Freigegenstände, Unverbindliche Übungen und Förderunterricht:
+- [Anl. 2/5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/161.md): Zentrale fachliche Konzepte
+- [Anl. 2/5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/162.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/5 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/163.md): Bildungs- und Lehraufgabe
+- [Anl. 2/5 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/164.md): Lehrstoff:
+- [Anl. 2/5 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/165.md): Bildungs- und Lehraufgabe:
+- [Anl. 2/5 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/166.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/167.md): Anlage C1
+- [Anl. 3/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/168.md): Unterrichtsqualität:
+- [Anl. 3/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/169.md): Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+- [Anl. 3/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/170.md): Lehrstoff:
+- [Anl. 3/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/171.md): Lehrstoff:
+- [Anl. 3/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/172.md): Lehrstoff:
+- [Anl. 3/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/173.md): Anlage C2
+- [Anl. 3/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/174.md): LERNERGEBNISSE DES CLUSTERS NATURWISSENSCHAFTEN UND MATHEMATIK
+- [Anl. 3/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/175.md): Didaktische Grundsätze der Verbindlichen Übung Persönlichkeitsentwicklung:
+- [Anl. 3/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/176.md): Lehrstoff:
+- [Anl. 3/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/177.md): Lehrstoff:
+- [Anl. 3/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/178.md): Lehrstoff:
+- [Anl. 3/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/179.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/2 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/180.md): Lehrstoff:
+- [Anl. 3/2 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/181.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/2 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/182.md): Lehrstoff:
+- [Anl. 3/2 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/183.md): Lehrstoff:
+- [Anl. 3/2 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/184.md): Lehrstoff:
+- [Anl. 3/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/185.md): Anlage C3
+- [Anl. 3/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/186.md): Schulautonome Abweichungen von der Stundentafel:
+- [Anl. 3/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/187.md): VI. BILDUNGS- UND LEHRAUFGABEN UND LEHRSTOFFE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE
+- [Anl. 3/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/188.md): Lehrstoff:
+- [Anl. 3/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/189.md): Lehrstoff:
+- [Anl. 3/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/190.md): Lehrstoff:
+- [Anl. 3/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/191.md): Lehrstoff:
+- [Anl. 3/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/192.md): Lehrstoff:
+- [Anl. 3/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/193.md): Lehrstoff:
+- [Anl. 3/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/194.md): Anlage C4
+- [Anl. 3/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/195.md): LERNERGEBNISSE DES CLUSTERS NATURWISSENSCHAFTEN UND MATHEMATIK
+- [Anl. 3/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/196.md): Didaktische Grundsätze des Clusters Kunst, Design und Gestaltung:
+- [Anl. 3/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/197.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/198.md): Lehrstoff:
+- [Anl. 3/4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/199.md): Lehrstoff:
+- [Anl. 3/4 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/200.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/4 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/201.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/4 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/202.md): Lehrstoff:
+- [Anl. 3/4 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/203.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/4 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/204.md): Lehrstoff:
+- [Anl. 3/4 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/205.md): Lehrstoff:
+- [Anl. 3/4 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/206.md): Bildungs- und Lehraufgabe:
+- [Anl. 3/4 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/207.md): Lehrstoff:
+- [Anl. 3/4 (piece 15) to Anl. 3/4a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/208.md): Bildungs- und Lehraufgabe: · Anlage C4a
+- [Anl. 3/5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/209.md): Anlage C5
+- [Anl. 3/5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/210.md): Unterrichtsorganisation:
+- [Anl. 3/5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/211.md): Lehrstoff:
+- [Anl. 3/5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/212.md): Lehrstoff:
+- [Anl. 3/6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/213.md): Anlage C6
+- [Anl. 3/6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/214.md): Pflichtpraktikum:
+- [Anl. 3/6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/215.md): Lehrstoff:
+- [Anl. 3/6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/216.md): Lehrstoff:
+- [Anl. 3/7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/217.md): Anlage C7
+- [Anl. 3/7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/218.md): Pflichtpraktikum:
+- [Anl. 3/7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/219.md): Lehrstoff:
+- [Anl. 3/7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/220.md): 5.4 GEWEBE, TEXTUR UND OBERFLÄCHE
+- [Anl. 4/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/221.md): Anlage D1
+- [Anl. 4/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/222.md): LERNERGEBNISSE DES CLUSTERS NATURWISSENSCHAFTEN UND MATHEMATIK
+- [Anl. 4/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/223.md): Didaktische Grundsätze des Pflichtgegenstandes Angewandte Mathematik:
+- [Anl. 4/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/224.md): Technik und Wissenschaft
+- [Anl. 4/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/225.md): Lehrstoff:
+- [Anl. 4/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/226.md): Lehrstoff:
+- [Anl. 4/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/227.md): Bildungs- und Lehraufgabe:
+- [Anl. 4/1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/228.md): Lehrstoff:
+- [Anl. 4/1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/229.md): Bildungs- und Lehraufgabe:
+- [Anl. 4/1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/230.md): Lehrstoff:
+- [Anl. 4/1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/231.md): Lehrstoff:
+- [Anl. 4/1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/232.md): Bildungs- und Lehraufgabe:
+- [Anl. 4/1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/233.md): Lehrstoff:
+- [Anl. 4/1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/234.md): Lehrstoff:
+- [Anl. 4/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/235.md): Anlage D2
+- [Anl. 4/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/236.md): Didaktische Grundsätze des Clusters Wirtschaftstheorie und –praxis:
+- [Anl. 4/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/237.md): Lehrstoff:
+- [Anl. 4/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/238.md): Bildungs-und Lehraufgabe:
+- [Anl. 4/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/239.md): Lehrstoff:
+- [Anl. 5/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/240.md): Anlage E1
+- [Anl. 5/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/241.md): Didaktische Grundsätze des Clusters Allgemeinbildung und Sprache:
+- [Anl. 5/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/242.md): Religion und Weltanschauung
+- [Anl. 5/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/243.md): Lehrstoff:
+- [Anl. 5/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/244.md): Lehrstoff:
+- [Anl. 5/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/245.md): Lehrstoff:
+- [Anl. 5/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/246.md): Lehrstoff:
+- [Anl. 5/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/247.md): Anlage E2
+- [Anl. 5/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/248.md): Didaktische Grundsätze des Clusters Allgemeinbildung und Sprache:
+- [Anl. 5/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/249.md): Lehrstoff
+- [Anl. 5/2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/250.md): Lehrstoff:
+- [Anl. 5/2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/251.md): Lehrstoff:
+- [Anl. 5/2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/252.md): Lehrstoff:
+- [Anl. 5/2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/253.md): Lehrstoff:
+- [Anl. 5/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/254.md): Anlage E3
+- [Anl. 5/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/255.md): LERNERGEBNISSE DES CLUSTERS ALLGEMEINBILDUNG
+- [Anl. 5/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/256.md): Unterrichtsqualität:
+- [Anl. 5/3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/257.md): Unterrichtsprinzipien:
+- [Anl. 5/3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/258.md): Lehrstoff:
+- [Anl. 5/3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/259.md): Lehrstoff:
+- [Anl. 5/3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/260.md): Bildungs- und Lehraufgabe:
+- [Anl. 5/3 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/261.md): Lehrstoff:
+- [Anl. 5/3 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/262.md): Lehrstoff:
+- [Anl. 5/3 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/263.md): Bildungs- und Lehraufgabe:
+- [Anl. 5/3 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/264.md): Bildungs- und Lehraufgabe:
+- [Anl. 5/3 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/265.md): Lehrstoff:
+- [Anl. 5/3 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/266.md): 5a.3 FACHPRAKTISCHES SEMINAR
+- [Anl. 5/3 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/267.md): Bildungs- und Lehraufgabe:
+- [Anl. 5/3 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/268.md): Praktikumsbereiche:
+- [Anl. 5/3 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/269.md): Bildungs- und Lehraufgabe:
+- [Anl. 5/3 (piece 17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/270.md)
+- [Anl. 6/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/271.md): Anlage F1
+- [Anl. 6/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/272.md): LERNERGEBNISSE DES PFLICHTGEGENSTANDES DRITTE LEBENDE FREMDSPRACHE
+- [Anl. 6/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/273.md): Didaktische Grundsätze der Pflichtgegenstände Englisch, Zweite Lebende Fremdsprache und Dritte Lebende Fremdsprache:
+- [Anl. 6/1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/274.md): Lehrstoff
+- [Anl. 6/1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/275.md): Lehrstoff:
+- [Anl. 6/1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/276.md): Lehrstoff:
+- [Anl. 6/1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/277.md): Lehrstoff:
+- [Anl. 6/1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/278.md): Lehrstoff:
+- [Anl. 6/1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/279.md): Lehrstoff:
+- [Anl. 6/1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/280.md): Bildungs- und Lehraufgabe:
+- [Anl. 6/1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/281.md): Lehrstoff:
+- [Anl. 6/1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/282.md): Lehrstoff:
+- [Anl. 6/1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-humanberuflichen-schulen/283.md): Lehrstoff:
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

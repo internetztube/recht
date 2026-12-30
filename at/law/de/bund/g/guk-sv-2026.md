@@ -70,7 +70,7 @@ durchzuführen.
 (4) In der Urkunde bzw. dem Qualifikationsnachweis über eine erfolgreich abgeschlossene Spezialisierungsausbildung ist auf die entsprechende setting- oder zielgruppenspezifische Spezialisierung gemäß § 65b GuKG hinzuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40278646","since":"2026-06-25"} -->
+<!-- {"label":"§ 6","id":"NOR40278646","since":"2026-06-25","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40278647"} -->
 
 **Mindestanforderungen – Lehr- und Fachpersonal, Praxisanleitung, Leitung**
 § 6. (Anm.: Abs. 1 bis 3 treten mit 1.9.2027 in Kraft)

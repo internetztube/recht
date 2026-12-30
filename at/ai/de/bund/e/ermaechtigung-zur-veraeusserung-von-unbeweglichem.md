@@ -1,0 +1,17 @@
+# Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen
+
+Federal act, first published BGBl. I Nr. 109/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009745) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-zur-veraeusserung-von-unbeweglichem.md)
+
+## § 1 Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen
+§ 1. (1) Der Bundesminister für Finanzen wird zur Veräußerung nachstehenden unbeweglichen Bundesvermögens ermächtigt:
+| BL: | EZ: | Grundstücke: | KG: |
+| OÖ | 130 | 52/2 (Teilung) | 45101 Asten |
+(2) Die Verwertung hat bestmöglich zu erfolgen.
+Version since 2016-12-21
+
+## § 2 Ermächtigung zur Veräußerung von unbeweglichem Bundesvermögen
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 2016-12-21
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -28,7 +28,7 @@ language_status: "official"
 (4) Die Risikohinweisverordnung, BGBl. II Nr. 596/2003, tritt mit Ablauf des 30. September 2026 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40280783","since":"2026-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40280783","since":"2026-10-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280785"} -->
 
 **Anlage**
 **zur ImmoInvF-Risikohinweisverordnung**

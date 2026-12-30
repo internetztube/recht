@@ -363,7 +363,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 38. Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 31 Abs. 5) zurückzuerstatten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40250922","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 39","id":"NOR40250922","since":"2024-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40250923","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats der Stadt Wien, Wahlzeit**
 § 39. (1) Jede Gemeinde ist Wahlort.

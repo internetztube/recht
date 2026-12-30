@@ -13,13 +13,13 @@ language_status: "official"
 # Prüfungstermine für standardisierte Prüfungsgebiete im Rahmen von abschließenden Prüfungen in den Jahren 2026, 2027 und 2028
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40268471","since":"2025-02-19"} -->
+<!-- {"label":"§ 1","id":"NOR40268471","since":"2025-02-19","until":"2028-02-02"} -->
 
 **Regelungsbereich**
 § 1. Diese Verordnung regelt die Prüfungstermine für standardisierte Prüfungsgebiete im Rahmen von Reifeprüfungen, Reife- und Diplomprüfungen, Diplomprüfungen, Berufsreifeprüfungen sowie Externistenprüfungen, die einer Reifeprüfung, Reife- und Diplomprüfung oder Diplomprüfung entsprechen, mit Haupttermin in den Schuljahren 2025/26 und 2026/27 sowie die diesen Hauptterminen folgenden Termine (Herbsttermin 2026 und Wintertermin 2027 sowie Herbsttermin 2027 und Wintertermin 2028).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40268472","since":"2025-02-19"} -->
+<!-- {"label":"§ 2","id":"NOR40268472","since":"2025-02-19","until":"2028-02-02"} -->
 
 **Prüfungstermine**
 § 2. Für die nachstehend genannten standardisierten Prüfungsgebiete der in § 1 genannten abschließenden Prüfungen werden folgende Prüfungstermine festgesetzt:
@@ -47,7 +47,7 @@ language_status: "official"
 | mündliche Kompensations-prüfung | Di Mi | 01.06.2027 02.06.2027 | Di | 12.10.2027 | Di | 01.02.2028 |
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40268473","since":"2025-02-19"} -->
+<!-- {"label":"§ 3","id":"NOR40268473","since":"2025-02-19","until":"2028-02-02"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 3. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 2. Februar 2028 außer Kraft.

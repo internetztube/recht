@@ -136,7 +136,7 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 (5) Umwandlungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird. Zum Umwandlungsstichtag ist weiters eine Umwandlungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Umwandlungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40241741","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40241741","since":"2023-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279852","amended_by":"BGBl. I Nr. 10/2022"} -->
 
 **Rechtsnachfolger**
 § 9. (1) Für die Rechtsnachfolger gilt Folgendes:

@@ -1,0 +1,44 @@
+# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – September 2021
+
+Ordinance, first published BGBl. II Nr. 391/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011656) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20011656.md)
+
+## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – September 2021
+Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat September 2021 wie folgt festgesetzt:
+| Abu Dhabi | 13 | Djerba | – | Los Angeles | 18 | Rio de Janeiro | – |
+| Abuja | – | Doha | – | Luxemburg | 8 | Riyadh | 8 |
+| Addis Abeba | – | Dublin | 5 | Lyon | 6 | Rom | 12 |
+| Agram | – | Duino | 3 | Madrid | 2 | Sankt Petersburg | – |
+| Algier | – | Ferney-Voltaire | 6 | Mailand | 14 | San Francisco | 15 |
+| Almaty | – | Frankfurt | 7 | Manila | 1 | Santiago de Chile | – |
+| Amman | 10 | Genf | 48 | Maskat | 2 | Santo Domingo | – |
+| Ankara | – | Guangzhou | 31 | Mediasch | – | Sao Paulo | – |
+| Athen | – | Guatemala | 3 | Mexiko | – | Sarajewo | – |
+| Bagdad | 40 | Hamburg | 5 | Minsk | – | Seoul | 32 |
+| Baku | – | Hanoi | – | Montreal | – | Shanghai | 36 |
+| Bangkok | 7 | Harare | 15 | Moskau | – | Shkodra | – |
+| Barcelona | 3 | Havanna | 2 | Mostar | – | Singapur | 39 |
+| Beirut | 158 | Helsinki | 13 | München | 5 | Skopje | – |
+| Belgrad | – | Ho Chi Minh City | – | Nairobi | – | Sofia | – |
+| Berlin | 6 | Hongkong | 41 | Ndjamena | 28 | Stockholm | 7 |
+| Bern | 44 | Islamabad | – | New Delhi | – | Strassburg | 6 |
+| Bogotá | – | Istanbul | – | New York | 24 | Stuttgart | 2 |
+| Bonn | 3 | Jakarta | – | Nikosia | – | Sydney | 8 |
+| Brasilia | – | Jeddah | 9 | Nur-Sultan | – | Taipei | 26 |
+| Brüssel | 13 | Johannesburg | – | Odessa | – | Tallinn | 1 |
+| Budapest | – | Kairo | – | Oslo | 17 | Teheran | – |
+| Buenos Aires | – | Kapstadt | – | Ottawa | – | Tel Aviv | 35 |
+| Bukarest | – | Kiew | – | Padua | 3 | Tiflis | – |
+| Calgary | – | Kopenhagen | 33 | Paris | 12 | Tirana | – |
+| Canberra | 2 | Krakau | – | Peking | 35 | Tokio | 31 |
+| Caracas | – | Kuala Lumpur | – | Podgorica | – | Toronto | 3 |
+| Casablanca | 1 | Kuwait | – | Prag | 9 | Tripolis | – |
+| Chengdu | 17 | Lagos | 16 | Pressburg | 4 | Tunis | – |
+| Chicago | 16 | Laibach | – | Pretoria | – | Valletta | 1 |
+| Chişinău | – | Lemberg | – | Pristina | – | Warschau | – |
+| Dakar | 19 | Lima | – | Querétaro | – | Washington | 11 |
+| Damaskus | – | Lissabon | 2 | Rabat | – | Wilna | 4 |
+| Den Haag | 14 | London | 11 | Riga | 6 | Zürich | 49 |
+Version since 2021-09-11
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

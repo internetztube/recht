@@ -1,0 +1,14 @@
+# Afrikanischer Entwicklungsfonds - Beitrag
+
+Federal act, first published BGBl. Nr. 24/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004724) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/afrikanischer-entwicklungsfonds-beitrag-10004724.md)
+
+## § 1 Afrikanischer Entwicklungsfonds - Beitrag
+§ 1. Die Republik Österreich leistet an den Afrikanischen Entwicklungsfonds zu der 6. allgemeinen Wiederauffüllung seiner Mittel einen Beitrag in Höhe von 465 163 311 S.
+Version since 1992-01-11
+
+## § 2 Afrikanischer Entwicklungsfonds - Beitrag
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 1992-01-11
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

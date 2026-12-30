@@ -45,19 +45,19 @@ Die Nationalparkflächen gliedern sich in folgende Nationalparkbereiche:
 (5) Bestehen Zweifel über die Zugehörigkeit als Nationalparkfläche, ist die koordinatenbezogene Festlegung der Anlage 1 maßgeblich.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40029182","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"LBG40029182","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"LBG40029758"} -->
 
 **§ 4**
 **Inkrafttreten**
 Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40029184","since":"2026-01-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40029184","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"LBG40029759"} -->
 
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40029185","since":"2026-01-01"} -->
+<!-- {"label":"Anl. 2","id":"LBG40029185","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"LBG40029760"} -->
 
 **Anlage 2**
 
@@ -67,7 +67,7 @@ Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
 **Anlage 3.1**
 
 ## Anl. 3/2
-<!-- {"label":"Anl. 3/2","id":"LBG40029187","since":"2026-01-01"} -->
+<!-- {"label":"Anl. 3/2","id":"LBG40029187","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"LBG40029761"} -->
 
 **Anlage 3.2**
 
@@ -82,7 +82,7 @@ Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
 **Anlage 3.4**
 
 ## Anl. 3/5
-<!-- {"label":"Anl. 3/5","id":"LBG40029190","since":"2026-01-01"} -->
+<!-- {"label":"Anl. 3/5","id":"LBG40029190","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"LBG40029762"} -->
 
 **Anlage 3.5**
 

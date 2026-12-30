@@ -1,0 +1,16 @@
+# Auflösung des Gemeindeverbandes Steinbrunn-Zillingtal (AUFLOESUNG-DES-GEMEINDEVERBANDES-STEINBRUNN-ZILL)
+
+State law, first published LGBl. Nr. 92/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000315) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-steinbrunn-zill.md)
+
+## § 1 AUFLOESUNG-DES-GEMEINDEVERBANDES-STEINBRUNN-ZILL
+**§ 1**
+Der Gemeindeverband Steinbrunn-Zillingtal wird aufgelöst.
+Version since 1993-01-01
+
+## § 2 AUFLOESUNG-DES-GEMEINDEVERBANDES-STEINBRUNN-ZILL
+**§ 2**
+Diese Verordnung tritt am 1. Jänner 1993 in Kraft.
+Version since 1993-01-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

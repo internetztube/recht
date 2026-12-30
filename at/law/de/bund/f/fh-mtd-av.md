@@ -13,7 +13,7 @@ language_status: "official"
 # FH-MTD-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40073705","since":"2006-01-06"} -->
+<!-- {"label":"§ 1","id":"NOR40073705","since":"2006-01-06","until":"2027-08-31"} -->
 
 **1. Abschnitt**
 **Kompetenzen und Ausbildung**
@@ -24,7 +24,7 @@ language_status: "official"
 - 3. wissenschaftliche Kompetenzen gemäß der Anlage 9.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40073706","since":"2006-01-06"} -->
+<!-- {"label":"§ 2","id":"NOR40073706","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Mindestanforderungen an die Ausbildung**
 § 2. (1) Die Vermittlung der Kompetenzen gemäß § 1 hat durch eine
@@ -33,7 +33,7 @@ language_status: "official"
 (2) Die praktische Ausbildung an den Praktikumsstellen gemäß Abs. 1 Z 2 hat den für die jeweilige Sparte festgelegten Mindestanforderungen gemäß den Anlagen 10 bis 16 zu entsprechen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40073707","since":"2006-01-06"} -->
+<!-- {"label":"§ 3","id":"NOR40073707","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Gestaltung der Ausbildung**
 § 3. (1) Die Ausbildung ist so zu gestalten, dass die Vermittlung theoretischer Ausbildungsinhalte mit der Vermittlung praktischer Fertigkeiten und Fähigkeiten koordiniert, verschränkt und ineinander greifend erfolgt.
@@ -53,7 +53,7 @@ language_status: "official"
 - 10. An den Praktikumsstellen ist sichergestellt, dass eine fachkompetente Person gemäß § 5 höchstens zwei Studierende gleichzeitig anleitet und kontinuierlich betreut (Ausbildungsschlüssel 1:2).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40073708","since":"2006-01-06"} -->
+<!-- {"label":"§ 4","id":"NOR40073708","since":"2006-01-06","until":"2027-08-31"} -->
 
 **2. Abschnitt**
 **Mindestanforderungen an die Studierenden, die Lehrenden und die Praktikumsanleitung**
@@ -61,7 +61,7 @@ language_status: "official"
 § 4. Als Voraussetzung für die Aufnahme in einen Fachhochschul-Bakkalaureatsstudiengang für die Ausbildung in den gehobenen medizinisch-technischen Diensten ist festzulegen, dass die für die Berufsausübung in der jeweiligen Sparte erforderliche berufsspezifische und gesundheitliche Eignung vorzuliegen hat. In einem Aufnahmeverfahren ist das Vorliegen dieser Voraussetzung zu prüfen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40073709","since":"2006-01-06"} -->
+<!-- {"label":"§ 5","id":"NOR40073709","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Mindestanforderungen an die Lehrenden der fachspezifischen und medizinischen Inhalte**
 § 5. (1) Die Lehrenden der fachspezifischen Inhalte in einem Fachhochschul-Bakkalaureatsstudiengang für die Ausbildung in den gehobenen medizinisch-technischen Diensten müssen eine Ausbildung in einem gehobenen medizinisch-technischen Dienst abgeschlossen haben.
@@ -69,7 +69,7 @@ language_status: "official"
 (3) Darüber hinaus können für fachspezifische und medizinische Inhalte in einzelnen Ausnahmefällen Personen herangezogen werden, die auf Grund ihrer einschlägigen Qualifikation und Berufserfahrung besonders für die Vermittlung spezieller Lehrinhalte geeignet sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40073710","since":"2006-01-06"} -->
+<!-- {"label":"§ 6","id":"NOR40073710","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Mindestanforderungen an die Praktikumsanleitung**
 § 6. Die Praktikumsanleitung für die praktische Ausbildung gemäß den Anlagen 10 bis 16 hat durch fachkompetente Personen zu erfolgen, die
@@ -77,7 +77,7 @@ language_status: "official"
 - 2. pädagogisch geeignet sind.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40073711","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 1","id":"NOR40073711","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 1**
 **Fachlich-methodische Kompetenzen des Physiotherapeuten oder der Physiotherapeutin**
@@ -102,7 +102,7 @@ Die Absolventen oder Absolventinnen haben die fachlich-methodischen Kompetenzen 
 - 17. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40073712","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 2","id":"NOR40073712","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 2**
 **Fachlich-methodische Kompetenzen des biomedizinischen Analytikers oder der biomedizinischen Analytikerin**
@@ -131,7 +131,7 @@ Die Absolventen oder Absolventinnen haben gelernt, berufspezifische Kenntnisse u
 - 20. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40073713","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 3","id":"NOR40073713","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 3**
 **Fachlich-methodische Kompetenzen des Radiologietechnologen oder der Radiologietechnologin**
@@ -162,7 +162,7 @@ Sie haben gelernt, berufsspezifische Kenntnisse und Fertigkeiten mit medizinisch
 - 22. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40073714","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 4","id":"NOR40073714","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 4**
 **Fachlich-methodische Kompetenzen des Diätologen oder der Diätologin**
@@ -189,7 +189,7 @@ Die Absolventen oder Absolventinnen haben gelernt, diätologische Kenntnisse und
 - 18. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40073715","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 5","id":"NOR40073715","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 5**
 **Fachlich-methodische Kompetenzen des Ergotherapeuten oder der Ergotherapeutin**
@@ -215,7 +215,7 @@ Die Absolventen oder Absolventinnen haben gelernt, ergotherapeutische Kenntnisse
 - 17. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40073716","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 6","id":"NOR40073716","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 6**
 **Fachlich-methodische Kompetenzen des Logopäden oder der Logopädin**
@@ -239,7 +239,7 @@ Die Absolventen oder Absolventinnen haben gelernt, logopädische Kenntnisse und 
 - 15. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40073717","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 7","id":"NOR40073717","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 7**
 **Fachlich-methodische Kompetenzen des Orthoptisten oder der Orthoptistin**
@@ -262,7 +262,7 @@ Die Absolventen oder Absolventinnen haben gelernt, orthoptische Kenntnisse und F
 - 14. die berufliche Tätigkeit insbesondere bei freiberuflicher Berufsausübung mittels organisatorischer und betriebswirtschaftlicher Prinzipien entwickeln, gestalten und umsetzen.
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40073718","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 8","id":"NOR40073718","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 8**
 **Sozialkommunikative Kompetenzen und Selbstkompetenzen**
@@ -278,7 +278,7 @@ Die Absolventen oder Absolventinnen haben sozialkommunikative Kompetenzen und Se
 - 8. zur Weiterentwicklung des Berufs beitragen.
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40073719","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 9","id":"NOR40073719","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 9**
 **Wissenschaftliche Kompetenzen**
@@ -290,7 +290,7 @@ Die Absolventen oder Absolventinnen haben wissenschaftliche Kompetenzen erworben
 - 4. wissenschaftliche Erkenntnisse und Phänomene zur beruflichen und wissenschaftlichen Weiterentwicklung nutzbar machen.
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40073720","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 10","id":"NOR40073720","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 10**
 **Mindestanforderungen an die praktische Ausbildung des Physiotherapeuten oder der Physiotherapeutin**
@@ -315,7 +315,7 @@ Wahlbereiche je nach individuellem Schwerpunkt:
 - d. Gesundheitsförderung.
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40073721","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 11","id":"NOR40073721","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 11**
 **Mindestanforderungen an die praktische Ausbildung des biomedizinischen Analytikers oder der biomedizinischen Analytikerin**
@@ -330,7 +330,7 @@ Darüber hinaus sind praktische Kenntnisse und Fertigkeiten je nach individuelle
 - c. Multiprofessioneller Bereich in Wissenschaft, Industrie und Veterinärmedizin.
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR40073722","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 12","id":"NOR40073722","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 12**
 **Mindestanforderungen an die praktische Ausbildung des Radiologietechnologen oder der Radiologietechnologin**
@@ -347,7 +347,7 @@ Darüber hinaus sind praktische Kenntnisse und Fertigkeiten je nach individuelle
 - c. Multiprofessioneller Bereich in Forschung, Wissenschaft, Industrie und Veterinärmedizin.
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40073723","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 13","id":"NOR40073723","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 13**
 **Mindestanforderungen an die praktische Ausbildung des Diätologen oder der Diätologin**
@@ -370,7 +370,7 @@ Wahlbereiche je nach individuellem Schwerpunkt:
 - e. Ernährungsmarketing und Ernährungskommunikation.
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40073724","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 14","id":"NOR40073724","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 14**
 **Mindestanforderungen an die praktische Ausbildung des Ergotherapeuten oder der Ergotherapeutin**
@@ -395,7 +395,7 @@ Wahlbereiche je nach individuellem Schwerpunkt:
 - e. Gesundheitsförderung und Prävention.
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR40073725","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 15","id":"NOR40073725","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 15**
 **Mindestanforderungen an die praktische Ausbildung des Logopäden oder der Logopädin**
@@ -412,7 +412,7 @@ Wahlbereiche je nach individuellem Schwerpunkt:
 - c. Gesundheitsförderung und Prävention.
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40073726","since":"2006-01-06"} -->
+<!-- {"label":"Anl. 16","id":"NOR40073726","since":"2006-01-06","until":"2027-08-31"} -->
 
 **Anlage 16**
 **Mindestanforderungen an die praktische Ausbildung des Orthoptisten oder der Orthoptistin**

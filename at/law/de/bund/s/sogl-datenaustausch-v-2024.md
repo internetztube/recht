@@ -13,13 +13,13 @@ language_status: "official"
 # SOGL Datenaustausch-V 2024
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40265597","since":"2024-12-01"} -->
+<!-- {"label":"§ 1","id":"NOR40265597","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Regelungsgegenstand**
 § 1. In dieser Verordnung werden die Anwendbarkeit und der Umfang des Datenaustauschs gemäß Art. 40 Abs. 5 der Verordnung (EU) 2017/1485 zur Festlegung einer Leitlinie für den Übertragungsnetzbetrieb, ABl. Nr. L 220 vom 25.08.2017 S. 1, in der Fassung der Durchführungsverordnung (EU) 2021/280, ABl. Nr. L 62 vom 23.02.2021 S. 24, festgelegt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40265598","since":"2024-12-01"} -->
+<!-- {"label":"§ 2","id":"NOR40265598","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Anwendungsbereich**
 § 2. (1) Diese Verordnung gilt für:
@@ -29,7 +29,7 @@ language_status: "official"
 (2) Ein Übertragungsnetzbetreiber, dessen Übertragungsnetz im Rahmen einer zusammengefassten Regelzone durch einen anderen Übertragungsnetzbetreiber als Regelzonenführer gemäß § 23 Abs. 1 letzter Satz des Elektrizitätswirtschafts- und -organisationsgesetzes 2010 (ElWOG 2010), BGBl. I Nr. 110/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2023, geführt wird, hat alle auf Basis dieser Verordnung erhaltenen Daten an diesen Regelzonenführer zu übermitteln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40265599","since":"2024-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40265599","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Für die Zwecke dieser Verordnung gelten die Begriffsbestimmungen des Art. 3 der Verordnung (EU) 2017/1485 und des § 7 ElWOG 2010.
@@ -60,7 +60,7 @@ language_status: "official"
 - 16. „zählpunktscharf“ bezeichnet die Bereitstellung von Daten je Zählpunkt, an dem Strommengen messtechnisch erfasst und registriert werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40265600","since":"2024-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40265600","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Echtzeitdatenaustausch gemäß Art. 44 der Verordnung (EU) 2017/1485**
 § 4. Ergänzend zu den in Art. 44 der Verordnung (EU) 2017/1485 angeführten Daten haben Verteilernetzbetreiber folgende Echtzeitdaten von Anlagenkomponenten innerhalb des Beobachtungsgebiets an den Übertragungsnetzbetreiber zu übermitteln:
@@ -69,7 +69,7 @@ language_status: "official"
 - 3. Schaltzustand und Blindleistung im Drossel- und Kondensator-Schaltfeld.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40265601","since":"2024-12-01"} -->
+<!-- {"label":"§ 5","id":"NOR40265601","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Stammdatenaustausch von signifikanten Stromerzeugungsanlagen gemäß Art. 48 der Verordnung (EU) 2017/1485**
 § 5. (1) Ergänzend zu den in Art. 48 Abs. 1 der Verordnung (EU) 2017/1485 angeführten Daten haben Betreiber einer signifikanten Stromerzeugungsanlage die folgenden Stammdaten ihrer Stromerzeugungsanlage an den Übertragungsnetzbetreiber, den Anschluss-NB sowie an die gegenüber ihrem Anschluss-NB vorgelagerten Netzbetreiber zählpunktscharf zu übermitteln:
@@ -107,7 +107,7 @@ language_status: "official"
 (6) Jeder Betreiber einer signifikanten Stromerzeugungsanlage hat die in Abs. 1 genannten Netzbetreiber über alle Änderungen des Umfangs und des Inhalts der in Art. 48 Abs. 1 der Verordnung (EU) 2017/1485 sowie in Abs. 1 und 2 genannten Daten seiner Stromerzeugungsanlage spätestens zum Zeitpunkt der ersten Inbetriebnahme nach der Änderung zu informieren. Ebenso sind die in Abs. 1 genannten Netzbetreiber über Lieferantenwechsel sowie Bilanzgruppenwechsel unverzüglich unter Angabe des Datums des Inkrafttretens der Änderung zu informieren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40265602","since":"2024-12-01"} -->
+<!-- {"label":"§ 6","id":"NOR40265602","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Verfügbarkeitsdaten von Stromerzeugungsanlagen gemäß Art. 49 der Verordnung (EU) 2017/1485**
 § 6. Betreiber einer signifikanten Stromerzeugungsanlage mit einer Maximalkapazität Pmax ≥ 1 MW haben dem Übertragungsnetzbetreiber, dem Anschluss-NB sowie den gegenüber dem Anschluss-NB vorgelagerten Netzbetreibern die fahrplanmäßigen Nichtverfügbarkeiten ihrer Stromerzeugungsanlage für die Zeitbereiche Year-Ahead, Week-Ahead, Day-Ahead und Intraday einheitenscharf und getrennt nach Energierichtung zu übermitteln. Diese Daten haben folgende Zeitreihen im 15-Minuten-Raster zu umfassen:
@@ -117,14 +117,14 @@ language_status: "official"
 - 4. eine Zeitreihe mit der Angabe der Leistungsuntergrenze unter Berücksichtigung technischer und betrieblicher Einschränkungen sowie unter Berücksichtigung von geschätzten Leistungsvorhaltungen für Primär-, Sekundär- und Tertiärregelreserven.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40265603","since":"2024-12-01"} -->
+<!-- {"label":"§ 7","id":"NOR40265603","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Fahrplandaten gemäß Art. 49 der Verordnung (EU) 2017/1485**
 § 7. (1) Betreiber von signifikanten Stromerzeugungsanlagen mit einer Maximalkapazität Pmax von ≥ 1 MW haben dem Übertragungsnetzbetreiber, dem Anschluss-NB sowie den gegenüber dem Anschluss-NB vorgelagerten Netzbetreibern Fahrplandaten für die Zeitbereiche Day-Ahead und Intraday zu übermitteln. Fahrplandaten für diese Zeitbereiche sind einheitenscharf und getrennt nach Energierichtung zu übermitteln und haben zumindest eine Zeitreihe mit der Angabe der fahrplanmäßigen Wirkleistungsabgabe im 15-Minuten-Raster zu umfassen.
 (2) Betreiber von signifikanten Stromerzeugungsanlagen, die nach den gemäß § 39 Abs. 1 des Ökostromgesetzes 2012, BGBl. I Nr. 75/2011 in der Fassung des Bundesgesetztes BGBl. I Nr. 198/2023 erstellten Allgemeinen Bedingungen nicht verpflichtet sind, Erzeugungsfahrpläne zu übermitteln, sind von der Verpflichtung nach Abs. 1 ausgenommen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40265604","since":"2024-12-01"} -->
+<!-- {"label":"§ 8","id":"NOR40265604","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Gemeinsame Bestimmungen zu Verfügbarkeitsdaten und Fahrplandaten**
 § 8. (1) Wenn mit dem Übertragungsnetzbetreiber nicht anders vereinbart, haben Betreiber von signifikanten Stromerzeugungsanlagen, deren Primärenergieträger ausschließlich Wind oder Sonnenenergie ist, die Daten gemäß den §§ 6 und 7 zählpunktscharf anstatt einheitenscharf zu übermitteln. Bei hybriden Stromerzeugungsanlagen dürfen die Daten gemäß §§ 6 und 7 jener Stromerzeugungseinheiten, deren Primärenergieträger Wind oder Sonnenenergie ist, jeweils nach Primärenergieträger getrennt zusammengefasst und übermittelt werden.
@@ -132,7 +132,7 @@ language_status: "official"
 (3) Jeder Netzbetreiber übermittelt auf Anfrage Daten gemäß § 6 und § 7 der in nachgelagerten Netzgebieten angeschlossenen signifikanten Stromerzeugungsanlagen an die jeweils relevanten, nachgelagerten Netzbetreiber bis zu deren Anschluss-NB.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40265605","since":"2024-12-01"} -->
+<!-- {"label":"§ 9","id":"NOR40265605","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Echtzeitdatenaustausch von Stromerzeugungsanlagen gemäß Art. 50 der Verordnung (EU) 2017/1485**
 § 9. (1) Die Verpflichtung zur Übermittlung von Echtzeitdaten nach Abs. 2 und 3 betrifft die folgenden Stromerzeugungsanlagen:
@@ -164,7 +164,7 @@ language_status: "official"
 (3) Wenn bei bestehenden Stromerzeugungsanlagen gemäß Abs. 1 keine Echtzeitmessung beim Zählpunkt vorliegt, kann die Erfassung der Echtzeitdaten gemäß Abs. 2 mit schriftlicher Zustimmung des Anschluss-NB am Netzanschlusspunkt des Anschluss-NB erfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40265606","since":"2024-12-01"} -->
+<!-- {"label":"§ 10","id":"NOR40265606","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Datenaustausch gemäß Art. 51 Abs. 3 der Verordnung (EU) 2017/1485**
 § 10. (1) Jeder Anschluss-NB stellt dem Übertragungsnetzbetreiber sowie den gegenüber dem Anschluss-NB vorgelagerten Netzbetreibern unmittelbar nach deren Verfügbarkeit die Zählwerte des Vormonats signifikanter Stromerzeugungsanlagen zählpunktscharf als Viertelstundenwerte in Form von Einzel-Zeitreihen samt Zählpunktbezeichnung mit den folgenden OBIS-Codes zur Verfügung:
@@ -175,7 +175,7 @@ language_status: "official"
 (3) Jeder Anschluss-NB einer signifikanten Stromerzeugungsanlage, wenn deren Primärenergieträger Wasser oder Biomasse ist, hat, wenn verfügbar, Viertelstundenwerte bezogen auf den Zählpunkt dieser signifikanten Stromerzeugungsanlage für den Vortag an den Übertragungsnetzbetreiber, sowie den gegenüber dem Anschluss-NB vorgelagerten Netzbetreibern zu übermitteln.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40265607","since":"2024-12-01"} -->
+<!-- {"label":"§ 11","id":"NOR40265607","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Datenaustausch zwischen Netzbetreibern und signifikanten Verbrauchsanlagen gemäß den Art. 52 und 53 der Verordnung (EU) 2017/1485**
 § 11. (1) Betreiber von signifikanten Verbrauchsanlagen haben an den Übertragungsnetzbetreiber, den Anschluss-NB sowie an die gegenüber ihrem Anschluss-NB vorgelagerten Netzbetreiber folgende Stammdaten zählpunktscharf zu übermitteln:
@@ -214,14 +214,14 @@ language_status: "official"
 (10) Anschluss-NB signifikanter Verbrauchsanlagen stellen nach schriftlicher Aufforderung des Übertragungsnetzbetreibers, sofern diese Daten vorhanden sind, dem Übertragungsnetzbetreiber, sowie den gegenüber ihnen vorgelagerten Netzbetreibern einmalig Zählwerte der signifikanten Verbrauchsanlagen als Viertelstundenwerte in Form von Einzel-Zeitreihen samt Zählpunktbezeichnung für die 36 Monate vor dem Inkrafttreten dieser Verordnung zur Verfügung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40265608","since":"2024-12-01"} -->
+<!-- {"label":"§ 12","id":"NOR40265608","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Inkrafttreten und Befristung**
 § 12. (1) Diese Verordnung tritt mit 01. Dezember 2024 in Kraft.
 (2) Diese Verordnung tritt mit dem Ablauf des 30. November 2029 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40265609","since":"2024-12-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40265609","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Anlage 1**
 **zur Verordnung des Vorstands der E-Control betreffend die Festlegung von allgemeinen Anforderungen für den Datenaustausch 2024 (SOGL Datenaustausch-V 2024)**
@@ -276,7 +276,7 @@ language_status: "official"
 | sonstige Anlage | nicht näher definiert | nicht näher definiert |
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR40265610","since":"2024-12-01"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40265610","since":"2024-12-01","until":"2029-11-30"} -->
 
 **Anlage 1a**
 **zur Verordnung des Vorstands der E-Control betreffend die Festlegung von allgemeinen Anforderungen für den Datenaustausch 2024 (SOGL Datenaustausch-V 2024)**

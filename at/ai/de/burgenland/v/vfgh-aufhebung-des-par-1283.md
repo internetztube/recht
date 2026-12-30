@@ -1,0 +1,10 @@
+# VfGH - Aufhebung des § 6 erster Satz der Verordnung des Gemeinderates der Gemeinde Trausdorf an der Wulka - Kanalbenützungsgebühr (VFGH-AUFHEBUNG-DES-PAR-1283)
+
+State law, first published LGBl. Nr. 48/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001283) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vfgh-aufhebung-des-par-1283.md)
+
+## Art. 1 VFGH-AUFHEBUNG-DES-PAR-1283
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 8. Juni 2020, V 101/2019-8, ausgesprochen, dass § 6 erster Satz ("Diese Verordnung tritt mit 01.01.2019 in Kraft.") der Verordnung des Gemeinderates der Gemeinde Trausdorf an der Wulka vom 19.12.2018 über die Ausschreibung einer Kanalbenützungsgebühr in den Trausdorfer Feriensiedlungen, kundgemacht durch Anschlag an der Amtstafel vom 20. Dezember 2018 bis 4. Jänner 2019, als gesetzwidrig aufgehoben wird.
+Version since 2020-07-17
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

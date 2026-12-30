@@ -13,7 +13,7 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40163776","since":"2014-08-12","amended_by":"BGBl. I Nr. 70/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40163776","since":"2014-08-12","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280841","amended_by":"BGBl. I Nr. 70/2014"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
@@ -375,7 +375,7 @@ eine Vergütungspolitik einzuführen und umzusetzen, die der Größe und interne
 (7) Die Pensionskasse hat in der Vereinbarung gemäß Abs. 3 sicherzustellen, dass sie selbst und die FMA vom Dienstleister jederzeit Informationen über die ausgelagerten Tätigkeiten erhält.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40209128","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40209128","since":"2019-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280842","amended_by":"BGBl. I Nr. 81/2018"} -->
 
 **Veranlagungs- und Risikogemeinschaft**
 § 12. (1) Die Anwartschafts- und Leistungsberechtigten einer Pensionskasse bilden hinsichtlich der versicherungstechnischen Risiken und der Veranlagungsrisiken grundsätzlich eine Gemeinschaft (Veranlagungs- und Risikogemeinschaft – VRG). Sofern zutreffend, berücksichtigt die Pensionskasse das Ziel, die Risiken und Zuwendungen ausgewogen zwischen den Generationen zu verteilen.
@@ -1225,7 +1225,7 @@ Veranlagungs- und Risikogemeinschaften zur Gesamtanzahl der Veranlagungs- und Ri
 (2) Die Gesamtkosten des Rechnungskreises 4 dürfen 1,5 vT jenes Betrages nicht übersteigen, der sich aus der Summe der laufenden Beiträge für Anwartschaftsberechtigte und der Auszahlung von Alterspensionen, Hinterbliebenenpensionen und Invaliditätspensionen für das jeweilige Geschäftsjahr ergibt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40209151","since":"2019-01-01","amended_by":"BGBl. I Nr. 81/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40209151","since":"2019-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280843","amended_by":"BGBl. I Nr. 81/2018"} -->
 
 **Anzeigepflichten**
 § 36. (1) Die Pensionskasse hat der FMA unverzüglich schriftlich anzuzeigen, wobei im Falle einer Beschlussfassung das Eintreten der Wirksamkeit des Beschlussgegenstandes nicht abzuwarten ist:

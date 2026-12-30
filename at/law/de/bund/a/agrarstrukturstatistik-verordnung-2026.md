@@ -13,13 +13,13 @@ language_status: "official"
 # Agrarstrukturstatistik-Verordnung 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40276568","since":"2026-03-17"} -->
+<!-- {"label":"§ 1","id":"NOR40276568","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Anordnung zur Erstellung der Statistik**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs aufgrund der Verordnung (EU) 2018/1091 über integrierte Statistiken zu landwirtschaftlichen Betrieben und zur Aufhebung der Verordnungen (EG) Nr. 1166/2008 und (EU) Nr. 1337/2011, ABl. Nr. L 200 vom 7.8.2018 S. 1, in der Fassung der Berichtigung ABl. Nr. L 265 vom 24.10.2018 S. 23, und der Durchführungsverordnung (EU) 2024/2914, ABl. L, 2024/2914, 26.11.2024 entsprechend dieser Verordnung Erhebungen durchzuführen und auf Grundlage der erhobenen Daten bis zum 30. Juni 2028 Statistiken zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40276569","since":"2026-03-17"} -->
+<!-- {"label":"§ 2","id":"NOR40276569","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Statistische Einheiten, Erhebungsmasse**
 § 2. (1) Statistische Einheiten sind landwirtschaftliche Betriebe im Sinne des Artikels 2 lit. a und lit. b der Verordnung (EU) 2018/1091, die einen der folgenden Schwellenwerte erreichen:
@@ -37,7 +37,7 @@ language_status: "official"
 (2) Statistische Einheiten sind weiters forstwirtschaftliche Betriebe mit mindestens zwei Hektar Waldfläche.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40276570","since":"2026-03-17"} -->
+<!-- {"label":"§ 3","id":"NOR40276570","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Stichtage, Referenzzeiträume**
 § 3. (1) Als Stichtag gilt der 1. April 2026 hinsichtlich der Merkmale gemäß Anlage I Punkte 1., 2.1. bis 2.3., 2.7.1. und Punkt 4.
@@ -48,7 +48,7 @@ language_status: "official"
 - 4. die Vermarktungsperiode für die Ernte 2024 hinsichtlich der Merkmale gemäß Anlage II lit. B Punkt 7.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40276571","since":"2026-03-17"} -->
+<!-- {"label":"§ 4","id":"NOR40276571","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Erhebungsart, Erhebungsmerkmale**
 § 4. (1) Zur Durchführung der Erhebung sind die Stammdaten der Statistischen Einheiten gemäß Anlage I Punkt 1. unternehmens- und personenbezogen in der Art der Vollerhebung aus dem Register der statistischen Einheiten der Bundesanstalt (§ 25a des Bundesstatistikgesetzes 2000) heranzuziehen. Die Aktualisierung der Stammdaten im Register der Statistischen Einheiten der Bundesanstalt (§ 25a des Bundesstatistikgesetzes 2000) erfolgt durch Befragung der Statistischen Einheiten.
@@ -69,7 +69,7 @@ language_status: "official"
 (7) Soweit im Einzelfall die Erhebung gemäß Abs. 3 Z 1 bis 10 durch Beschaffung von Statistik- oder Verwaltungsdaten nicht möglich ist, hat die Erhebung durch Befragung der statistischen Einheiten zu erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40276572","since":"2026-03-17"} -->
+<!-- {"label":"§ 5","id":"NOR40276572","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Durchführung der Erhebung**
 § 5. (1) Für die Befragung hat die Bundesanstalt einheitliche Erhebungsunterlagen (elektronischer Fragebogen samt Erläuterungen) zu erstellen und diese den Auskunftspflichtigen zur Verfügung zu stellen. Wird ein Auskunftspflichtiger oder dessen richtige Zustelladresse der Bundesanstalt erst im Zuge der Durchführung der Erhebung bekannt, so ist die neuerliche Zustellung der Erhebungsunterlagen unverzüglich in die Wege zu leiten.
@@ -77,7 +77,7 @@ language_status: "official"
 (3) Auskunftspflichtigen gemäß § 6, die selbst nicht in der Lage sind, mittels elektronischer Meldung ihrer Auskunftspflicht nachzukommen und die im Jahr 2026 keinen Mehrfachantrag abgeben, können ihrer Verpflichtung mittels Telefoninterviews, welche von der Bundesanstalt durchgeführt werden, nachkommen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276573","since":"2026-03-17"} -->
+<!-- {"label":"§ 6","id":"NOR40276573","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Auskunftspflicht**
 § 6. (1) Bei den Befragungen besteht Auskunftspflicht gemäß § 9 des Bundesstatistikgesetzes 2000.
@@ -85,7 +85,7 @@ language_status: "official"
 (3) Zur Auskunftserteilung in Form einer begründeten Leermeldung sind darüber hinaus jene natürlichen und juristischen Personen sowie eingetragenen Personengesellschaften verpflichtet, die entweder einen Betrieb betreiben, auf den die Voraussetzungen gemäß § 2 nicht zutreffen, oder die den Betrieb aufgelassen haben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40276574","since":"2026-03-17"} -->
+<!-- {"label":"§ 7","id":"NOR40276574","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Mitwirkungspflicht der Auskunftspflichtigen**
 § 7. (1) Die Auskunftspflichtigen gemäß § 6 sind verpflichtet, den elektronischen Fragebogen bis 22. Mai 2026 vollständig und nach bestem Wissen auszufüllen und diesen innerhalb dieser Frist an die Bundesanstalt zu retournieren.
@@ -94,57 +94,57 @@ language_status: "official"
 (4) Soweit den Auskunftspflichtigen zum Zeitpunkt der Erhebung die Daten zu den Merkmalen gemäß § 3 Abs. 2 Z 2 noch nicht zur Gänze zur Verfügung stehen, haben sie eine Abschätzung der Daten nach bestem Wissen vorzunehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40276575","since":"2026-03-17"} -->
+<!-- {"label":"§ 8","id":"NOR40276575","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Sonstige Mitwirkungspflichten**
 § 8. Ehemalige Bewirtschafterinnen und Bewirtschafter (Betriebsinhaberinnen und Betriebsinhaber) statistischer Einheiten sind zur Mitwirkung an der Feststellung der oder des neuen Auskunftspflichtigen gemäß § 6 Abs. 2 durch die Bundesanstalt verpflichtet.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40276576","since":"2026-03-17"} -->
+<!-- {"label":"§ 9","id":"NOR40276576","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Information über Auskunftspflichten**
 § 9. Die Bundesanstalt hat die Auskunftspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40276577","since":"2026-03-17"} -->
+<!-- {"label":"§ 10","id":"NOR40276577","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Mitwirkungspflichten der Inhaber von Verwaltungsdaten**
 § 10. (1) Die Inhaber von Verwaltungsdaten haben gemäß § 4 Abs. 3 Z 2 bis 10 auf Verlangen der Bundesanstalt die Daten innerhalb von vier Wochen der Bundesanstalt kostenlos auf elektronischem Wege zu übermitteln.
 (2) Flächenbezogene Merkmale gemäß Anhang I Punkt 3., die im Rahmen des Mehrfachantrags erfasst werden, sind zusätzlich von der Agrarmarkt Austria direkt in den elektronischen Fragebogen zu übertragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40276578","since":"2026-03-17"} -->
+<!-- {"label":"§ 11","id":"NOR40276578","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Veröffentlichung der Ergebnisse**
 § 11. Die Bundesanstalt hat die Hauptergebnisse der Statistik unverzüglich nach Übermittlung der Detailergebnisse der Statistik an das Statistische Amt der Europäischen Union (Eurostat) kostenlos im Internet der Öffentlichkeit zur Verfügung zu stellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40276579","since":"2026-03-17"} -->
+<!-- {"label":"§ 12","id":"NOR40276579","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Datenübermittlung in das LFBIS**
 § 12. Die Bundesanstalt hat die gemäß § 4 Abs. 2, 4 und 5 ermittelten einzelbetrieblichen Daten dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zur Aufnahme in das land- und forstwirtschaftliche Betriebsinformationssystem (LFBIS) zu übermitteln.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40276580","since":"2026-03-17"} -->
+<!-- {"label":"§ 13","id":"NOR40276580","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Datenschutz**
 § 13. Alle mit der Erhebung befassten Organe haben sicherzustellen, dass die erhobenen unternehmens- und personenbezogenen Angaben im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, des Datenschutzgesetzes, BGBl. I Nr. 165/1999, und des Bundesstatistikgesetzes 2000 geheim gehalten werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40276581","since":"2026-03-17"} -->
+<!-- {"label":"§ 14","id":"NOR40276581","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Kostenersatz**
 § 14. (1) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft leistet den Landwirtschaftskammern für ihre Unterstützungsleistungen gemäß § 5 Abs. 2 eine Kostenabfindung in der Höhe von 575 000 €. Die Auszahlung erfolgt im Jahr 2026 im Wege der Bundesanstalt. Der Betrag wird vom Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft im Zuge der ersten Teilzahlung gemäß Abs. 2 bereitgestellt.
 (2) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft leistet der Bundesanstalt für die Durchführung der Erhebung und Erstellung der Statistik einen Kostenersatz gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000 in Höhe von jeweils 953 864,80 € im Jahr 2026 und im Jahr 2027 sowie von 476 932,40 € nach Veröffentlichung der Ergebnisse gemäß § 11, spätestens jedoch am 30. Juni 2028. Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Erhebung und Erstellung der Statistik in Anspruch zu nehmen. Differenzbeträge zu 494 505 €, die seitens der Europäischen Union nicht zur Auszahlung kommen, erhöhen den vom Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zu leistenden Kostenersatz entsprechend.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40276582","since":"2026-03-17"} -->
+<!-- {"label":"§ 15","id":"NOR40276582","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Außerkrafttreten**
 § 15. Diese Verordnung tritt mit Ablauf des 31. Dezember 2028 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40276583","since":"2026-03-17"} -->
+<!-- {"label":"Anl. 1","id":"NOR40276583","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Anlage I**
 - 1. STAMMDATEN
@@ -546,7 +546,7 @@ Jauche-/Güllebehälter/-lagune mit undurchlässiger Abdeckung (inkl. Biogasanla
 - 8.1.2. nach Rebsorten (Hektar/Ar)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40276584","since":"2026-03-17"} -->
+<!-- {"label":"Anl. 2","id":"NOR40276584","since":"2026-03-17","until":"2028-12-31"} -->
 
 **Anlage II**
 - A) GARTEN- UND FELDGEMÜSEANBAU

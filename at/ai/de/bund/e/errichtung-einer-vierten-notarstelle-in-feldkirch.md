@@ -1,0 +1,10 @@
+# Errichtung einer vierten Notarstelle in Feldkirch
+
+Ordinance, first published BGBl. Nr. 517/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002885) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-vierten-notarstelle-in-feldkirch.md)
+
+## Art. 1 Errichtung einer vierten Notarstelle in Feldkirch
+Im Sprengel des Landesgerichtes Feldkirch wird mit Wirksamkeit vom 1. Juli 1990 eine weitere Notarstelle mit dem Amtssitz in Feldkirch errichtet.
+Version since 1989-11-04
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

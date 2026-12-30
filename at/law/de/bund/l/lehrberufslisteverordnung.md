@@ -62,7 +62,7 @@ in Kraft.
 - 2. Die Anlage 2 in der Fassung der genannten Verordnung tritt 1. Juli 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40279497","since":"2026-07-01","amended_by":"BGBl. II Nr. 205/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279497","since":"2026-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279526","amended_by":"BGBl. II Nr. 205/2026"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |

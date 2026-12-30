@@ -1,0 +1,24 @@
+# Auslieferungs- und Rechtshilfegesetz (ARHG)
+
+Federal act, first published BGBl. Nr. 529/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002441) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arhg.md)
+
+Open the part you need:
+
+- [§ 1 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/1.md): I. HAUPTSTÜCK · Allgemeiner Vorbehalt · Gegenseitigkeit · Bedingungen · Kosten · Vorschriften über die Einfuhr, Ausfuhr und Durchfuhr · Reisedokumente · Vorbeugende Maßnahmen
+- [§ 9 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/2.md): Anwendung der allgemeinen Vorschriften über das Strafverfahren; Einstellung des Ermittlungsverfahrens · Datenschutz · II. HAUPTSTÜCK · Strafbare Handlungen, die der Auslieferung unterliegen · Verbot der Auslieferung österreichischer Staatsbürger
+- [§ 13 to § 17a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/3.md): Vorrang der Auslieferung · Strafbare Handlungen politischen Charakters · Militärische und fiskalische strafbare Handlungen · Österreichische Gerichtsbarkeit · Verbot der Doppelbestrafung und -verfolgung – Anerkennung ausländischer Entscheidungen · Verbot der D …
+- [§ 18 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/4.md): Verjährung · Wahrung rechtsstaatlicher Grundsätze; Asyl · Abwesenheitsurteile · Unzulässige Strafen oder vorbeugende Maßnahmen · Strafunmündige · Härtefälle
+- [§ 23 to § 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/5.md): Spezialität der Auslieferung · Auslieferungsersuchen mehrerer Staaten · Ausfolgung von Gegenständen · ZWEITER ABSCHNITT · Fahndung
+- [§ 28 to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/6.md): Anbot der Auslieferung · Auslieferungshaft · Behandlung einlangender Ersuchen
+- [§ 31 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/7.md): Verfahren über die Zulässigkeit der Auslieferung · Vereinfachte Auslieferung · Prüfung des Auslieferungsersuchens durch das Gericht
+- [§ 34 to § 38](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/8.md): Bewilligung und Ablehnung der Auslieferung · Unterlagen · Übergabe · Aufschub der Übergabe · Vorläufige Übergabe
+- [§ 39 to § 51](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/9.md): Wiederaufnahme des Auslieferungsverfahrens · Nachträgliches Auslieferungsverfahren · Verfahren bei der Ausfolgung von Gegenständen · III. HAUPTSTÜCK · Zulässigkeit der Durchlieferung · Verbot der Durchlieferung österreichischer Staatsbürger · Österreichische G …
+- [§ 52 to § 58a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/10.md): Übersendung von Gegenständen und Akten · Vorladungen · Überstellung verhafteter Personen zu Beweiszwecken · ZWEITER ABSCHNITT · Form und Inhalt eines Rechtshilfeersuchens · Ablehnung der Rechtshilfe; Unzuständigkeit · Anzuwendende Verfahrensvorschriften · Zust …
+- [§ 59 to § 64](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/11.md): Zulassung ausländischer Organe und am Verfahren Beteiligter zu Rechtshilfehandlungen · Datenübermittlung ohne Ersuchen · Dritter Abschnitt · Verdeckte Ermittlungen · V. HAUPTSTÜCK · ZWEITER ABSCHNITT · Überwachungsmaßnahmen · Zuständigkeit und Verfahren · DRIT …
+- [§ 65 to § 69](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/12.md): Inländische Vollstreckungsentscheidung · Behandlung einlangender Ersuchen · Zuständigkeit und Verfahren · VI. HAUPTSTÜCK · Erwirkung der Auslieferungshaft
+- [§ 70 to § 74](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/13.md): Spezialität der Auslieferung · ZWEITER ABSCHNITT · Ersuchen an Private · Vorladung von Personen aus dem Ausland · Überstellung verhafteter Personen zu Beweiszwecken · DRITTER ABSCHNITT
+- [§ 75 to Art. 7 § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/14.md): Erwirkung der Überwachung · Erwirkung der Vollstreckung · VII. Hauptstück · Bildung einer gemeinsamen Ermittlungsgruppe im Ausland · VIII. HAUPTSTÜCK · Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2018 · Umsetzung von Richtlinien der Europ …
+- [Art. 7 § 3 to Art. 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arhg/15.md): (Anm.: aus BGBl. Nr. 756/1992, zu § 55 Abs. 1, BGBl. Nr. 529/1979) · Artikel XXIV
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

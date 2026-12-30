@@ -1,0 +1,16 @@
+# Tierärztekammergesetz (TÄKamG)
+
+Federal act, first published BGBl. I Nr. 86/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007942) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/taekamg.md)
+
+Open the part you need:
+
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/1.md): 1. Hauptstück · Allgemeines und Begriffsbestimmungen · Begutachtungsrecht · Amtshilfe · Informationsrechte · Datenschutz · Geheimhaltungspflicht · Auskunftspflicht und Mitgliederinformation · 2. Abschnitt · Rechte und Pflichten der Kammermitglieder · Schlichtu …
+- [§ 12 to § 22](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/2.md): 3. Abschnitt · Übertragener Wirkungsbereich · 2. Hauptstück · Delegiertenversammlung · Vorstand · Präsidentin/Präsident · Kontrollausschuss · 2. Abschnitt · Aktives Wahlrecht · Passives Wahlrecht · Vorzugsstimmen
+- [§ 23 to § 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/3.md): Wahl des Vorstandes · Wahlordnung und Angelobung · 3. Abschnitt · Mandatsverlust · Ergänzungswahlen und Fortführung der Geschäfte · 3. Hauptstück · Kammeramtsleitung · Landesstellen · Abteilungsausschuss · Kommunikation · 2. Abschnitt · Deckung der Kosten · Ka …
+- [§ 38 to § 51](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/4.md): Aufsicht über die Tierärztekammer · Vorschriften im eigenen Wirkungsbereich · Genehmigung von disziplinarrechtlichen Bestellungen · 4. Hauptstück · Kuratorium · Verwaltung und Veranlagung · Aufbringung der Fondsmittel · Beitrag und Leistung · Einbringung der B …
+- [§ 52 to § 65](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/5.md): Hinterbliebenenunterstützung · Unterstützung bei vorübergehender Erwerbsunfähigkeit · 3. Abschnitt · Leistungen aus der Sterbekasse · Beiträge zur Sterbekasse · 4. Abschnitt · Leistungen · Beiträge zum Notstandsfonds · 5. Abschnitt · 5. Hauptstück · Verfolgung …
+- [§ 66 to § 79](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/6.md): 2. Abschnitt · Funktionsdauer der Disziplinarkommission · Disziplinarsenate · Disziplinaranwältin/Disziplinaranwalt · Untersuchungsführerin/Untersuchungsführer · Kanzleigeschäfte der Disziplinarkommission · 3. Abschnitt · Entscheidung über die Verfolgung · Vor …
+- [§ 80 to § 87](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg/7.md): Kosten · Mitteilungen an die Öffentlichkeit · 6. Hauptstück · 2. Abschnitt · Übergangsbestimmungen für Disziplinarsachen · Vorschriften der Tierärztekammer · 3. Abschnitt · Vollziehung
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

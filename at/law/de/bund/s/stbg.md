@@ -480,7 +480,7 @@ notwendig und verhältnismäßig ist.
 § 40. (Verfassungsbestimmung) Der Antrag gemäß § 28 kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40235187","since":"2014-01-01","amended_by":"BGBl. I Nr. 107/2021"} -->
+<!-- {"label":"§ 41","id":"NOR40235187","since":"2014-01-01","next_from":"open","next_id":"NOR40272848","amended_by":"BGBl. I Nr. 107/2021"} -->
 
 § 41. (1) Von Fällen des Abs. 2 abgesehen, ist zur Ausstellung von Bestätigungen in Angelegenheiten der Staatsbürgerschaft und zur Entscheidung über derartige Anträge jene Gemeinde (Gemeindeverband) zuständig, an die (den) sich der Antragsteller im Inland wendet.
 (2) (Verfassungsbestimmung) Liegt der Hauptwohnsitz dieser Person nicht im Gebiet der Republik, so ist das österreichische Berufskonsulat, wo jedoch ein solches nicht besteht, die österreichische diplomatische Vertretungsbehörde zuständig, in deren Bereich der Hauptwohnsitz liegt. Die Vertretungsbehörden haben hiebei das AVG, BGBl. Nr. 51/1991, anzuwenden.

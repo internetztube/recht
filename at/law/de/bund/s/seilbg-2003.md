@@ -549,13 +549,13 @@ Das sind
 (4) Das Seilbahnunternehmen hat der Behörde die Abberufung des verantwortlichen Betriebsleiters oder eines Betriebsleiter-Stellvertreters unverzüglich zur Kenntnis zu bringen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40046210","since":"2003-11-22"} -->
+<!-- {"label":"§ 82","id":"NOR40046210","since":"2003-11-22","next_from":"open","next_id":"NOR40209248"} -->
 
 § 82. (1) Als verantwortlicher Betriebsleiter oder Betriebsleiter-Stellvertreter darf nur bestellt werden, wer ein Betriebsleiterpatent besitzt, das für das betreffende Seilbahnsystem gemäß § 2 gültig ist.
 (2) Das Verfahren zur Erlangung eines Betriebsleiterpatentes wird durch den Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festgelegt. Der Bundesminister für Verkehr, Innovation und Technologie stellt die Betriebsleiterpatente aus und führt hierüber ein Verzeichnis.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40046211","since":"2003-11-22"} -->
+<!-- {"label":"§ 83","id":"NOR40046211","since":"2003-11-22","next_from":"open","next_id":"NOR40209249"} -->
 
 § 83. (1) Die Bestellung eines verantwortlichen Betriebsleiters oder eines Betriebsleiter-Stellvertreters ist der Behörde zur Kenntnis zu bringen.
 (2) Wenn sich in der Folgezeit Bedenken hinsichtlich der Verlässlichkeit oder Eignung des verantwortlichen Betriebsleiters oder eines Betriebsleiter-Stellvertreters ergeben, hat das Seilbahnunternehmen diesen unverzüglich von seiner Funktion zu entheben und die Behörde hievon in Kenntnis zu setzen.

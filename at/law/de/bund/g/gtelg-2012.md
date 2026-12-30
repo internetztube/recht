@@ -317,7 +317,7 @@ erfolgt.
 (3) Der für das Gesundheitswesen zuständige Bundesminister oder die zuständige Bundesministerin kann mittels Verordnung gemäß § 28 Abs. 1 Z 4 weitere Anwendungen vorsehen, die die Datenverarbeitung gemäß Abs. 1 ermöglichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40272276","since":"2025-11-04","amended_by":"BGBl. I Nr. 71/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40272276","since":"2025-11-04","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40272277","amended_by":"BGBl. I Nr. 71/2025"} -->
 
 **4. Abschnitt**
 **Elektronische Gesundheitsakte (ELGA)**
@@ -488,7 +488,7 @@ zu erfolgen hat.
 (3) Die Überprüfung der gemäß Abs. 2 festgestellten Identität hat in elektronischer Form durch Abgleich der gemäß Abs. 2 erhobenen Daten mit den im Gesundheitsdiensteanbieterindex gespeicherten Daten zu erfolgen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40273541","since":"2025-12-01","amended_by":"BGBl. I Nr. 93/2025"} -->
+<!-- {"label":"§ 20","id":"NOR40273541","since":"2025-12-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40273542","amended_by":"BGBl. I Nr. 93/2025"} -->
 
 **Speicherung von ELGA-Gesundheitsdaten**
 § 20. (1) Sofern sich aus den §§ 15 Abs. 2 und 16 Abs. 2 Z 2 nichts anderes ergibt, haben ELGA-Gesundheitsdienstanbieter ELGA-Gesundheitsdaten in gemäß § 28a Abs. 1 Z 5 geeigneten Datenspeichern, die sich im Gebiet der Europäischen Union befinden müssen, zu speichern (§ 13 Abs. 3). Bereits gespeicherte ELGA-Gesundheitsdaten dürfen nicht geändert werden. Treten Umstände hervor, die eine maßgebliche Änderung des Behandlungsverlaufs bedingen können, ist zusätzlich eine aktualisierte Version zu speichern. Verantwortlicher (Art. 4 Z 7 DSGVO) für die Speicherung ist der jeweilige ELGA-Gesundheitsdiensteanbieter.

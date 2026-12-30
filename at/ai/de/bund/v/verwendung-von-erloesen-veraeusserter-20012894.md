@@ -1,0 +1,20 @@
+# Verwendung von Erlösen veräußerter Ehrengeschenke
+
+Ordinance, first published BGBl. II Nr. 101/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012894) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwendung-von-erloesen-veraeusserter-20012894.md)
+
+## § 1 Verwendung von Erlösen veräußerter Ehrengeschenke
+§ 1. Die Meldung der Entgegennahme von Ehrengeschenken hat unverzüglich schriftlich zu erfolgen, die weiteren Veranlassungen gemäß § 2 sind unverzüglich zu treffen.
+Version since 2025-05-31
+
+## § 2 Verwendung von Erlösen veräußerter Ehrengeschenke
+§ 2. (1) Eine Verwertung eingegangener Ehrengeschenke hat unter Beachtung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erfolgen. Für Ehrengeschenke mit geringfügigem oder lediglich symbolischen Wert sind Verfügungen im Einzelfall zu treffen.
+(2) Vereinnahmte Erlöse aus der Verwertung von Ehrengeschenken sind karitativen Zwecken außerhalb oder innerhalb des Bundeskanzleramtes zuzuführen.
+(3) Die Entscheidung über die konkrete Verwendung ist vom Präsidium vorzubereiten.
+Version since 2025-05-31
+
+## § 3 Verwendung von Erlösen veräußerter Ehrengeschenke
+§ 3. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+Version since 2025-05-31
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

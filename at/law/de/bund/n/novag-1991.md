@@ -42,7 +42,7 @@ Ausgenommen sind jeweils Fahrzeuge, die als historische Fahrzeuge gemäß § 2 A
 (2) Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 Kraftfahrgesetz 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung. Für die Einordnung eines Kraftfahrzeuges in diese Klassen ist der Typenschein, der Einzelgenehmigungsbescheid oder die EG- bzw. EUÜbereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, maßgeblich. Wurde für ein Kraftfahrzeug keine oder eine falsche Einordnung in einem entsprechenden Fahrzeugdokument vorgenommen, sind für die Einordnung die kraftfahrrechtlichen Vorschriften (§ 3 Kraftfahrgesetz 1967) sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273766","since":"2025-12-24","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40273766","since":"2025-12-24","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281985","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 **Steuerbefreiungen**
 § 3. (1) Von der Normverbrauchsabgabe sind befreit

@@ -730,7 +730,7 @@ zu entrichten haben.
 (4) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40259018","since":"2024-01-01","amended_by":"BGBl. I Nr. 171/2023"} -->
+<!-- {"label":"§ 62","id":"NOR40259018","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279512","amended_by":"BGBl. I Nr. 171/2023"} -->
 
 **Rückstandshöchstgehalte**
 § 62. Für Tätigkeiten der Agentur in Vollziehung der in § 4 Abs. 6 angeführten hoheitlichen Aufgaben ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Agentur mit Zustimmung des Bundesministers für Gesundheit und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Vorschriften über die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Der Tarif ist auf der Homepage der Agentur kundzumachen.
@@ -745,7 +745,7 @@ zu entrichten haben.
 (4) Verwaltungsabgaben gemäß Abs. 1 verändern sich jährlich mit Beginn eines jeden Kalenderjahres in dem Maß, das sich aus der Veränderung des Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index im Zeitraum von Juni des vorvergangenen Jahres bis Juni des der Valorisierung vorangegangenen Kalenderjahres ergibt, wenn die Indexerhöhung mehr als 2% beträgt. Ist dies nicht der Fall, ist diese Indexerhöhung im Folgejahr bzw. in den Folgejahren dafür, ob und in welcher Höhe eine Änderung gemäß dem ersten Satz eintritt, maßgeblich. Die sich ändernden Beträge sind von der Bundesministerin für Gesundheit auf volle 10 Cent kaufmännisch zu runden und auf der Homepage des Bundesministeriums für Gesundheit kundzumachen. Die kundgemachten Beträge bilden die Ausgangsbasis für die nächste Valorisierung.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40240883","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+<!-- {"label":"§ 64","id":"NOR40240883","since":"2022-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279513","amended_by":"BGBl. I Nr. 256/2021"} -->
 
 **Schlachttier- und Fleischuntersuchung**
 § 64. (1) Der Unternehmer hat für die Schlachttier- und Fleischuntersuchung der in der Durchführungsverordnung (EU) 2019/627 genannten Tierarten und die amtlichen Hygienekontrollen in Schlacht-, Zerlegungs- und Wildbearbeitungsbetrieben gemäß Abschnitt 4 sowie für die Rückstandskontrollen gemäß Abschnitt 5 dieses Hauptstückes Gebühren zu entrichten.
@@ -773,7 +773,7 @@ durch Verordnung festzusetzen.
 (2) Der Bundesminister für Gesundheit hat mit Verordnung den örtlichen Zuständigkeitsbereich der Institute für Lebensmitteluntersuchung der Agentur zur Übernahme von amtlichen Proben festzulegen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40259019","since":"2024-01-01","amended_by":"BGBl. I Nr. 171/2023"} -->
+<!-- {"label":"§ 66","id":"NOR40259019","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279499","amended_by":"BGBl. I Nr. 171/2023"} -->
 
 **Gebührentarif**
 § 66. (1) Für die Tätigkeiten der Agentur im Rahmen der amtlichen Kontrolle ist eine Gebühr nach Maßgabe eines Tarifes (§ 57 AVG) zu entrichten, den die Agentur mit Zustimmung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz und des Bundesministers für Finanzen kostendeckend festzusetzen hat. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen im jeweiligen Ressort kein schriftlicher Widerspruch durch zumindest einen der angeführten Bundesminister erfolgt. In diesem Tarif können Regelungen über Mahngebühren, Zuschläge, Pauschalierungen sowie die Einhebung der Gebühr, insbesondere über den Zeitpunkt der Entrichtung, vorgesehen werden. Der Tarif ist auf der Homepage der Agentur kundzumachen.

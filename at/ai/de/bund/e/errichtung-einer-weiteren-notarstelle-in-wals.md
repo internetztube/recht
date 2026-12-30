@@ -1,0 +1,10 @@
+# Errichtung einer weiteren Notarstelle in Wals-Siezenheim
+
+Ordinance, first published BGBl. II Nr. 294/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013051) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-wals.md)
+
+## Art. 1 Errichtung einer weiteren Notarstelle in Wals-Siezenheim
+Im Sprengel des Landesgerichts Salzburg wird mit Wirksamkeit vom 1. August 2026 eine weitere Notarstelle mit dem Amtssitz in Wals-Siezenheim errichtet.
+Version since 2025-12-16
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,0 +1,11 @@
+# Land- und forstwirtschaftliche Verordnung Lärm und Vibrationen (LF-VOLV)
+
+Ordinance, first published BGBl. II Nr. 49/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012530) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lf-volv.md)
+
+Open the part you need:
+
+- [§ 1 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-volv/1.md): Anwendungsbereich · Begriffsbestimmungen · Expositionsgrenzwert · Auslösewert · Grenzwerte für bestimmte Räume · Bewertungen und Messungen · Ermittlung und Beurteilung der Gefahren · Information, Unterweisung, Anhörung und Beteiligung der Arbeitnehmerinnen und …
+- [§ 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-volv/2.md): Schlussbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

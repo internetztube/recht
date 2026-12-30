@@ -1,0 +1,142 @@
+# Lehrpläne – Handelsakademie und Handelsschule
+
+Ordinance, first published BGBl. Nr. 895/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-handelsakademie-und-handelsschule.md)
+
+Open the part you need:
+
+- [Art. 1 § 1 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/1.md): Artikel I · Artikel II
+- [Anl. 1/01 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/2.md): Anlage A1
+- [Anl. 1/01 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/3.md): Praxis und andere Formen des Praxiserwerbes:
+- [Anl. 1/01 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/4.md): Lehrstoff
+- [Anl. 1/01 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/5.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/01 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/6.md): Lehrstoff:
+- [Anl. 1/01 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/7.md): Schularbeiten:
+- [Anl. 1/01 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/8.md): 3.1 Betriebswirtschaft
+- [Anl. 1/01 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/9.md): Schularbeiten:
+- [Anl. 1/01 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/10.md): Lehrstoff:
+- [Anl. 1/01 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/11.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/01 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/12.md): Lehrstoff:
+- [Anl. 1/01 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/13.md): Lehrstoff:
+- [Anl. 1/01 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/14.md): Lehrstoff:
+- [Anl. 1/01 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/15.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/01 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/16.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/01 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/17.md): Lehrstoff:
+- [Anl. 1/01 (piece 17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/18.md): Lehrstoff:
+- [Anl. 1/01 (piece 18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/19.md): Lehrstoff:
+- [Anl. 1/01 (piece 19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/20.md): Lehrstoff:
+- [Anl. 1/01 (piece 20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/21.md): C. Freigegenstände
+- [Anl. 1/01 (piece 21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/22.md): 2. Religion
+- [Anl. 1/01.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/23.md): Anlage A1.1
+- [Anl. 1/01.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/24.md): Unterrichtsorganisation:
+- [Anl. 1/01.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/25.md): Grundkonzepte der Ethik
+- [Anl. 1/01.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/26.md): Schularbeiten:
+- [Anl. 1/01.1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/27.md): Lehrstoff:
+- [Anl. 1/01.1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/28.md): 3. Entrepreneurship – Wirtschaft und Management
+- [Anl. 1/01.1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/29.md): Schularbeiten:
+- [Anl. 1/01.1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/30.md): Lehrstoff:
+- [Anl. 1/01.1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/31.md): Lehrstoff:
+- [Anl. 1/01.1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/32.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/01.1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/33.md): Lehrstoff:
+- [Anl. 1/01.1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/34.md): Lehrstoff:
+- [Anl. 1/01.1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/35.md): Lehrstoff:
+- [Anl. 1/01.2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/36.md): Anlage A1.2
+- [Anl. 1/01.3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/37.md): Anlage A1.3
+- [Anl. 1/01.4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/38.md): Anlage A1.4
+- [Anl. 1/01.5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/39.md): Anlage A1.5
+- [Anl. 1/02 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/40.md): Anlage A2
+- [Anl. 1/02 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/41.md): Lehrstoff:
+- [Anl. 1/02 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/42.md): Schularbeiten:
+- [Anl. 1/02 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/43.md): Lehrstoff:
+- [Anl. 1/02 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/44.md): Lehrstoff:
+- [Anl. 1/02 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/45.md): Schularbeiten:
+- [Anl. 1/02 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/46.md): Schularbeiten:
+- [Anl. 1/02 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/47.md): Lehrstoff:
+- [Anl. 1/02 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/48.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/02 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/49.md): Lehrstoff:
+- [Anl. 1/02 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/50.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/02 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/51.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/02 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/52.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/02 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/53.md): Lehrstoff:
+- [Anl. 1/02.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/54.md): Anlage A2.1
+- [Anl. 1/02.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/55.md): 1.3 Kundenorientierung und Verkauf, Business Behaviour
+- [Anl. 1/02.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/56.md): Schularbeiten:
+- [Anl. 1/02.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/57.md): Schularbeiten:
+- [Anl. 1/02.1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/58.md): Schularbeit:
+- [Anl. 1/02.1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/59.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/02.1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/60.md): Lehrstoff:
+- [Anl. 1/02.1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/61.md): Lehrstoff:
+- [Anl. 1/02.1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/62.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/02.1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/63.md): Lehrstoff:
+- [Anl. 1/02.1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/64.md): Lehrstoff:
+- [Anl. 1/03 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/65.md): Anlage A3
+- [Anl. 1/03 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/66.md): Unterrichtstechnologie:
+- [Anl. 1/03 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/67.md): Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen
+- [Anl. 1/03 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/68.md): Lehrstoff:
+- [Anl. 1/03 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/69.md): Lehrstoff:
+- [Anl. 1/04 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/70.md): Anlage A4
+- [Anl. 1/04 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/71.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/04 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/72.md): Schularbeiten:
+- [Anl. 1/04 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/73.md): Lehrstoff:
+- [Anl. 1/04 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/74.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/04 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/75.md): Lehrstoff:
+- [Anl. 1/04 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/76.md): Lehrstoff:
+- [Anl. 1/04 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/77.md): Lehrstoff:
+- [Anl. 1/04 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/78.md): Lehrstoff:
+- [Anl. 1/04 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/79.md): Lehrstoff:
+- [Anl. 1/04 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/80.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/04 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/81.md): Lehrstoff:
+- [Anl. 1/04 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/82.md): Lehrstoff:
+- [Anl. 1/04 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/83.md): Lehrstoff:
+- [Anl. 1/04 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/84.md): Lehrstoff:
+- [Anl. 1/04 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/85.md): Lehrstoff:
+- [Anl. 1/04.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/86.md): Anlage A4.1
+- [Anl. 1/04.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/87.md): 2.1 Deutsch
+- [Anl. 1/04.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/88.md): Lehrstoff:
+- [Anl. 1/04.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/89.md): Schularbeiten:
+- [Anl. 1/04.1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/90.md): Schularbeiten:
+- [Anl. 1/04.1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/91.md): Schularbeiten:
+- [Anl. 1/04.1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/92.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/04.1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/93.md): Schularbeiten:
+- [Anl. 1/04.1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/94.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/04.1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/95.md): Lehrstoff:
+- [Anl. 1/04.1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/96.md): Lehrstoff:
+- [Anl. 1/04.1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/97.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/04.1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/98.md): Lehrstoff:
+- [Anl. 1/04.1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/99.md): Lehrstoff:
+- [Anl. 1/04.1 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/100.md): Lehrstoff:
+- [Anl. 1/05 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/101.md): Anlage A5
+- [Anl. 1/05 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/102.md): 2. SPRACHEN UND KOMMUNIKATION
+- [Anl. 1/05 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/103.md): Schularbeiten:
+- [Anl. 1/05 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/104.md): Lehrstoff:
+- [Anl. 1/05 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/105.md): Lehrstoff:
+- [Anl. 1/05 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/106.md): Lehrstoff:
+- [Anl. 1/05 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/107.md): 3.7 Volkswirtschaft
+- [Anl. 1/05 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/108.md): Lehrstoff:
+- [Anl. 1/05 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/109.md): Lehrstoff:
+- [Anl. 1/05 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/110.md): Lehrstoff:
+- [Anl. 1/05.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/111.md): Anlage A5.1
+- [Anl. 1/05.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/112.md): Lehrstoff:
+- [Anl. 1/05.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/113.md): Lehrstoff:
+- [Anl. 1/05.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/114.md): Schularbeiten:
+- [Anl. 1/05.1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/115.md): Lehrstoff:
+- [Anl. 1/05.1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/116.md): Lehrstoff:
+- [Anl. 1/05.2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/117.md): Anlage A5.2
+- [Anl. 1/05.2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/118.md): Didaktische Grundsätze:
+- [Anl. 1/05.2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/119.md): Lehrstoff:
+- [Anl. 1/05.2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/120.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/05.2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/121.md): Schularbeiten:
+- [Anl. 1/05.2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/122.md): Lehrstoff:
+- [Anl. 1/06](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/123.md): Anlage A6
+- [Anl. 1/06.1 to Anl. 1/06.2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/124.md): Anlage A6.1 · Anlage A6.2
+- [Anl. 2/01 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/125.md): Anlage B1
+- [Anl. 2/01 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/126.md): V. Schulautonome Lehrplanbestimmungen
+- [Anl. 2/01 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/127.md): Lehrstoff:
+- [Anl. 2/01 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/128.md): Grundlagen: Philosophische Ethik und Menschenrechte
+- [Anl. 2/01 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/129.md): Lehrstoff:
+- [Anl. 2/01 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/130.md): Lehrstoff:
+- [Anl. 2/01 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/131.md): Schularbeiten:
+- [Anl. 2/01 (piece 8) to Anl. 2/01b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/132.md): 1. Kompetenzorientiertes, eigenverantwortliches Lernen · Anlage 2/01b
+- [Anl. 2/02b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule/133.md): Anlage B2B
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

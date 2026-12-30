@@ -1,0 +1,21 @@
+# Standesamtsverband Kohfidisch, Bildung (STANDESAMTSVERBAND-KOHFIDISCH-BILDUNG)
+
+State law, first published LGBl. Nr. 86/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-kohfidisch-bildung.md)
+
+## § 1 STANDESAMTSVERBAND-KOHFIDISCH-BILDUNG
+**§ 1**
+Die Gemeinden Badersdorf und Kohfidisch werden zum Standesamtsverband Kohfidisch zusammengeschlossen
+Version since 1993-01-01
+
+## § 2 STANDESAMTSVERBAND-KOHFIDISCH-BILDUNG
+**§ 2**
+Der Standesamtsverband Kohfidisch hat seinen Sitz in der Gemeinde Kohfidisch.
+Version since 1993-01-01
+
+## § 3 STANDESAMTSVERBAND-KOHFIDISCH-BILDUNG
+**§ 3**
+Diese Verordnung tritt mit 1. Jänner 1993 in Kraft.
+Version since 1993-01-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

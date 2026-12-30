@@ -88,7 +88,7 @@ Informationen über die von ihnen erteilten Aufträge für staatliche Werbung be
 abgelehnt wurde, in dem auf die Veröffentlichung der Ablehnung folgenden Zeitraum von einem Jahr untersagt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40277123","since":"2026-05-01","amended_by":"BGBl. I Nr. 20/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40277123","since":"2026-05-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281974","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Bekanntgabepflicht und Veröffentlichung von Förderungen und Einnahmen aus ORFBeiträgen**
 § 4. (1) Zusätzlich zu den Bekanntgabepflichten nach § 2 Abs. 1a haben die dort angeführten Rechtsträger für an Medieninhaber eines periodischen Mediums gewährte Förderungen

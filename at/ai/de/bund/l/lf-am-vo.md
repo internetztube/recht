@@ -1,0 +1,17 @@
+# Land- und forstwirtschaftliche Arbeitsmittelverordnung (LF-AM-VO)
+
+Ordinance, first published BGBl. II Nr. 377/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011648) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lf-am-vo.md)
+
+Open the part you need:
+
+- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/1.md): Abschnitt 1 · Begriffsbestimmungen · Sicherheits- und Gesundheitsanforderungen · Information · Unterweisung · Prüfpflichten · Abnahmeprüfung · Wiederkehrende Prüfung · Prüfung nach außergewöhnlichen Ereignissen · Prüfung nach Aufstellung
+- [§ 11 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/2.md): Prüfbefund, Prüfplan · Aufstellung · Funktionskontrolle von Schutzeinrichtungen · Erprobung · Verwendung · Wartung · Arbeiten zur Einstellung, Wartung, Instandhaltung, Reinigung · Abschnitt 2 · Krane inklusive landwirtschaftlichen Greiferanlagen · Fahrzeughebe …
+- [§ 22 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/3.md): Arbeitskörbe · Selbstfahrende Arbeitsmittel, Ladevorrichtungen · Programmgesteuerte Arbeitsmittel · Bearbeitungsmaschinen · Geräte für autogenes Schweißen, Schneiden und verwandte Verfahren · Stetigförderer · Handwerkzeuge · Bolzensetzgeräte · Kompressoranlage …
+- [§ 34 to § 43](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/4.md): Abschnitt 3 · Fest verlegte Leitern · Anlegeleitern · Stehleitern · Mechanische Leitern · Strickleitern · Gerüste · Abschnitt 4 · Steuersysteme von Arbeitsmitteln · Gefahrenstellen an Arbeitsmitteln
+- [§ 44 to § 52](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/5.md): Gefahren, die von Arbeitsmitteln ausgehen können · Ein- und Ausschaltvorrichtungen · Not-Halt-Befehlsgeräte · Standplätze, Aufstiege · Feuerungsanlagen · Leitungen und Armaturen · Behälter · Silos und Bunker für Schüttgüter und Gärfutter · Gülle- und Jauchegru …
+- [§ 53 to § 66](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/6.md): Arbeitsmittel zum Heben von Lasten oder Arbeitnehmerinnen und Arbeitnehmern · Selbstfahrende Arbeitsmittel · Arbeitsplätze auf selbstfahrenden Arbeitsmitteln · Überroll- und Kippschutz bei selbstfahrenden Arbeitsmitteln · Türen und Tore · Fahrtreppen und Fahrs …
+- [§ 67 to § 76](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/7.md): Gebläse · Druckspritzen und -behälter · Dämpfgefäße · Forstliche Seilwinden · Forstliche Seilbringungsanlagen · Arbeiten mit Tieren · Arbeiten mit gefährlichen Stoffen · Lagerungen und Transportarbeiten · Holzernte · Arbeiten in und an Behältern, in Gruben, Gä …
+- [§ 77 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-am-vo/8.md): Arbeiten in Sand- (Lehm-) und Schottergruben sowie Steinbrüchen · Erdarbeiten · Sprengarbeiten · Abschnitt 6 · Schlussbestimmungen · Anhang A (§ 3 Abs. 1) · Anhang B (§ 3 Abs. 1) · Anhang C · Anhang D
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

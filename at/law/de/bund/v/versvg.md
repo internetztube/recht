@@ -209,7 +209,7 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 § 11d. Nach den §§ 11a und 11b erhobene Gesundheitsdaten unterliegen dem besonderen Geheimnisschutz des § 321 VAG 2016 mit der Maßgabe, dass das Vorliegen eines berechtigten privaten Interesses an der Weitergabe außerhalb der Fälle der §§ 11a und 11c ausgeschlossen ist. Derartige Daten sind umgehend zu löschen, sobald sie nicht mehr für einen rechtlich zulässigen Zweck aufbewahrt werden; dies gilt insbesondere im Zusammenhang mit Gesundheitsdaten, die in Vorbereitung eines nicht zustande gekommenen Versicherungsvertrags erhoben wurden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40138454","since":"2012-07-01","amended_by":"BGBl. I Nr. 34/2012"} -->
+<!-- {"label":"§ 12","id":"NOR40138454","since":"2012-07-01","until":"2027-05-31","next_from":"2027-06-01","next_id":"NOR40277940","amended_by":"BGBl. I Nr. 34/2012"} -->
 
 § 12. (1) Die Ansprüche aus dem Versicherungsvertrag verjähren in drei Jahren. Steht der Anspruch einem Dritten zu, so beginnt die Verjährung zu laufen, sobald diesem sein Recht auf die Leistung des Versicherers bekanntgeworden ist; ist dem Dritten dieses Recht nicht bekanntgeworden, so verjähren seine Ansprüche erst nach zehn Jahren.
 (2) Ist ein Anspruch des Versicherungsnehmers beim Versicherer angemeldet worden, so ist die Verjährung bis zum Einlangen einer in geschriebener Form übermittelten Entscheidung des Versicherers gehemmt, die zumindest mit der Anführung einer der Ablehnung derzeit zugrunde gelegten Tatsache und gesetzlichen oder vertraglichen Bestimmung begründet ist. Nach zehn Jahren tritt jedoch die Verjährung jedenfalls ein.

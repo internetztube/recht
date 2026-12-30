@@ -13,7 +13,7 @@ language_status: "official"
 # Druckgeräteüberwachungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40058074","since":"2004-11-05"} -->
+<!-- {"label":"§ 1","id":"NOR40177757","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
@@ -25,7 +25,7 @@ language_status: "official"
 und regelt die sicherheitstechnischen Maßnahmen für deren Betrieb.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171823","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40177758","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeutet:
@@ -101,7 +101,7 @@ Drucksystem in dem mehrere Dampfkessel, Druckbehälter oder Rohrleitungen zu ein
 Jene Kessel- bzw. Werksprüfstelle, die für die Revisionsfrist die Betriebseignung des Dampfkessels, Druckbehälters oder der Rohrleitung aufgrund dieser Verordnung bescheinigt hat.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40058076","since":"2004-11-05"} -->
+<!-- {"label":"§ 3","id":"NOR40177759","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **2. Teil**
 **Gefahrenpotential von Dampfkesseln, Druckbehältern und Rohrleitungen**
@@ -121,7 +121,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 (6) Abweichend zu Abs. 2 und 5 können auf Wunsch des Betreibers Dampfkessel, Druckbehälter oder Rohrleitung mit niedrigem Gefahrenpotential jenen mit hohem Gefahrenpotential gleichgestellt werden. In diesem Falle gelten die Bestimmungen des § 4 Abs. 1.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40171824","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 4","id":"NOR40177760","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dampfkessel, Druckbehälter und Rohrleitung mit hohem Gefahrenpotential**
 § 4. (1) Für Dampfkessel, Druckbehälter oder Rohrleitung mit hohem Gefahrenpotential gemäß Abs. 2 sowie jene gemäß § 3 Abs. 6 sind die jeweils zutreffenden Bestimmungen über die erste Betriebsprüfung, Betriebsprüfung, Art der Überwachung, Revisionsfristen und Überwachungsmaßnahmen (Maßnahmen im Rahmen der wiederkehrenden Untersuchungen und Überprüfungen) sowie deren Dokumentation gemäß §§ 6 bis 66 und Anlage 3 anzuwenden.
@@ -209,7 +209,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 (17) Betankungsgeräte für die Befüllung von Kraftgastanks mit CNG (Erdgas oder Biomethan) mit einem höchst zulässigen Füllungs- und Betriebsdruck von 20 MPa bei 15 °C Gastemperatur, einem maximalen Volumenstrom von 15 Nm3/h und einem maximalen Eingangsdruck von 0,5 MPa, die als Druckgeräte in Verkehr gebracht wurden, sind wie Druckbehälter mit hohem Gefahrenpotential einzustufen. Für diese Art von Betankungsgeräten ist in Analogie zu § 23 in Zusammenarbeit von Kesselprüfstellen und der Österreichischen Vereinigung für das Gas- und Wasserfach (ÖVGW) ein spezielles Prüfprogramm zu konzipieren, dem Bundesminister für Wissenschaft, Forschung und Wirtschaft gemäß § 23 Abs. 2 Z 3 vorzulegen und in der Folge bei allen Betankungsgeräten dieser Art anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40058078","since":"2004-11-05"} -->
+<!-- {"label":"§ 5","id":"NOR40177761","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dampfkessel, Druckbehälter und Rohrleitung mit niedrigem Gefahrenpotential**
 § 5. (1) Dampfkessel, Druckbehälter oder Rohrleitungen, die nicht unter § 4 Abs. 2 fallen, sind solche mit niedrigem Gefahrenpotential. Für diese Geräte gelten, ausgenommen bei Anwendung von § 3 Abs. 6, anstelle der Bestimmungen der §§ 6 bis 66 die Abs. 2 bis 8.
@@ -222,7 +222,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 (8) Wenn die Sicherheit des Gerätes im Betrieb aufgrund seiner Auslegung für den vorgesehenen Betrieb und der Betriebsweise auf Dauer gegeben ist, können, unbeschadet der Anweisungen des Herstellers bezüglich Benützung und Wartung, die Kontrollen gemäß Abs. 3, die periodischen Kontrollen gemäß Abs. 4 und die Dokumentationen gemäß Abs. 6 und 7 entfallen (zB Dampfdruckkochtöpfe, Dampfreiniger, Airbrushbehälter, usw.).
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40058079","since":"2004-11-05"} -->
+<!-- {"label":"§ 6","id":"NOR40177762","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **3. Teil**
 **Prüfungen zur Inbetriebnahme**
@@ -234,7 +234,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 - 2. Betriebsprüfung, für wiederkehrende Inbetriebnahmen, ausgenommen für Rohrleitungen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40171825","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 7","id":"NOR40177763","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **2. Hauptstück**
 **Erste Betriebsprüfung**
@@ -252,7 +252,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 (7) An Rohrleitungen für Dampf und überhitzte Flüssigkeiten, die an Dampfkessel direkt angeschlossen sind, ist die erste Betriebsprüfung gemeinsam mit der des zugehörigen Dampfkessels vorzunehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40058081","since":"2004-11-05"} -->
+<!-- {"label":"§ 8","id":"NOR40177764","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Kontrolle der Dokumentation und der Kennzeichnung**
 § 8. Die Kontrolle der Dokumentation und der Kennzeichnung des Dampfkessels, Druckbehälters oder der Rohrleitung hat sich zu beziehen auf:
@@ -264,7 +264,7 @@ zu unterziehen. Ausnahmen hievon sind in den Abs. 3, 4 und 6, in § 43 Abs. 5, A
 - 6. Besondere Aufstellungsbedingungen, insbesondere bei erdverlegten Druckbehältern oder Rohrleitungen, durch Kontrolle der Einbettungsbestätigung oder entsprechender Dokumentation.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40058082","since":"2004-11-05"} -->
+<!-- {"label":"§ 9","id":"NOR40177765","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Funktion der Ausrüstung**
 § 9. (1) Die Ausrüstung des Dampfkessels, Druckbehälters oder der Rohrleitung, bestehend aus
@@ -291,7 +291,7 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 (8) Bei Dampfkesseln, Druckbehältern oder Rohrleitungen, für deren Überwachung besondere Prüfverfahren erforderlich sind oder üblicherweise angewandt werden, darf die Ausrüstung keine negativen Auswirkungen auf die anzuwendenden Prüfverfahren bewirken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40171826","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40177766","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Äußerer Zustand**
 § 10. (1) Die Überprüfung des äußeren Zustandes dient zur sicherheitstechnischen Beurteilung des Dampfkessels, Druckbehälters oder der Rohrleitung einschließlich der zugehörigen Ausrüstung bezüglich der Auswirkungen durch die Lieferung, Aufstellung, Montage und des probeweisen Betriebes. Dazu sind die äußeren, sichtbaren Wandungen zu überprüfen, insbesondere hinsichtlich:
@@ -303,7 +303,7 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 (3) Für erdverlegte Druckbehälter oder Rohrleitungen, die mit einer kathodischen Korrosionsschutzanlage versehen sind, ist als Ersatz für die Prüfung der äußeren Wandungen die kathodische Korrosionsschutzanlage einer Prüfung zur Inbetriebnahme bzw. Überwachung gemäß ÖNORM EN 13636 oder ÖVGWRichtlinie G B112 bzw. G B331 (Anlage 4) oder einer gleichwertigen technischen Regel zu unterziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40171827","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40177767","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Art der Aufstellung**
 § 11. (1) Die Art der Aufstellung von Dampfkesseln und Druckbehältern ist nach folgenden Vorschriften zu beurteilen:
@@ -322,13 +322,13 @@ eine Überprüfung der relevanten Daten anhand der zugehörigen Dokumentation.
 Bereits in Betrieb befindliche bzw. bis 1.1.2016 aufgestellte Behälter mit Beschichtungen gemäß § 11 Abs. 2 Z 2 lit. b sind bis 1.6.2020 mit einer kathodischen Korrosionsschutzmaßnahme unter Verwendung von galvanischen Anoden (Opferanoden) oder einer Fremdstromanlage nach ÖNORM EN 13636 (Anlage 4) bzw. nach vergleichbaren technischen Regeln nachzurüsten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40058085","since":"2004-11-05"} -->
+<!-- {"label":"§ 12","id":"NOR40177768","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation**
 § 12. Die Kesselprüfstelle hat die Prüfungen und Kontrollen gemäß §§ 8 bis 11 sowie deren Ergebnisse gemäß den Bestimmungen der §§ 50 bis 54 zu dokumentieren. Die Prüfung der kathodischen Korrosionsschutzanlage durch eine akkreditierte Prüf- bzw. Überwachungsstelle ist in die Beurteilung aufzunehmen, die zugehörigen Prüf- bzw. Überwachungsberichte sind der Dokumentation anzuschließen. Die Eintragungen und der Anschluss der Dokumentation im Prüfbuch haben gemäß § 57 zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40171828","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40177769","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **3. Hauptstück**
 **Betriebsprüfung**
@@ -350,7 +350,7 @@ Bereits in Betrieb befindliche bzw. bis 1.1.2016 aufgestellte Behälter mit Besc
 (6) Die mehr als einjährige Außerbetriebnahme oder die Aufstellung an einem neuen Aufstellungsort hat der Betreiber der zuständigen Kessel- bzw. Werksprüfstelle anzuzeigen. Wechselt bei der Aufstellung an einem neuen Aufstellungsort oder bei der Außerbetriebnahme des Dampfkessels oder Druckbehälters gleichzeitig der Betreiber, ist der Dampfkessel oder Druckbehälter vom bisherigen Betreiber bei der Kessel- bzw. Werksprüfstelle abzumelden und vom neuen Betreiber bei einer Kesselprüfstelle seiner Wahl oder der Werksprüfstelle neu anzumelden. In diesen Fällen ist das Prüfbuch des Dampfkessels oder Druckbehälters dem neuen Betreiber zu übergeben. Im Übrigen gelten die Bestimmungen des § 34 Abs. 7.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40058087","since":"2004-11-05"} -->
+<!-- {"label":"§ 14","id":"NOR40177770","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Äußerer Zustand**
 § 14. (1) Die Überprüfung des äußeren Zustandes dient zur sicherheitstechnischen Beurteilung des Dampfkessels oder Druckbehälters bezüglich der Auswirkungen durch die:
@@ -364,7 +364,7 @@ Bereits in Betrieb befindliche bzw. bis 1.1.2016 aufgestellte Behälter mit Besc
 (2) Für die Überprüfung des äußeren Zustandes sind die Bestimmungen des § 10 Abs. 2 und 3 anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40058088","since":"2004-11-05"} -->
+<!-- {"label":"§ 15","id":"NOR40177771","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Funktion der Ausrüstung und Integration**
 § 15. (1) Die Überprüfung der Ausrüstung hat hinsichtlich einer Beeinträchtigung der für den sicheren Betrieb des Dampfkessels oder Druckbehälters erforderlichen Funktion durch die Außerbetriebnahme oder Aufstellungsänderung zu erfolgen.
@@ -378,14 +378,14 @@ durchzuführen.
 (4) Die Integration von Dampfkesseln, Druckbehältern oder Rohrleitungen in einer Anlage gemäß Abs. 2 hat durch eine Bewertung der jeweiligen Betriebsparameter, insbesondere bezüglich Druck, Temperatur und Inhaltsstoff zu erfolgen. Gegebenenfalls hat hiezu die Kessel- bzw. Werksprüfstelle eine Erstprüfstelle beizuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40058089","since":"2004-11-05"} -->
+<!-- {"label":"§ 16","id":"NOR40177772","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Art der Aufstellung**
 § 16. (1) Nach Aufstellung an einem neuen Aufstellungsort gemäß § 13 Abs. 1 Z 2 ist die Überprüfung der Art der Aufstellung nach den Bestimmungen des § 11 durchzuführen.
 (2) Liegen die gleichen Aufstellungsverhältnisse vor wie am bisherigen Aufstellungsort, ist dies beim Umfang der Überprüfung gemäß Abs. 1 zu berücksichtigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40058090","since":"2004-11-05"} -->
+<!-- {"label":"§ 17","id":"NOR40177773","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Innere Untersuchung**
 § 17. (1) Die innere Untersuchung dient zur sicherheitstechnischen Beurteilung der drucktragenden inneren Wandungen, insbesondere hinsichtlich der Auswirkungen durch die mehr als einjährige Außerbetriebnahme oder der Aufstellung an einem neuen Aufstellungsort. Schädigungen vor der Außerbetriebnahme oder vor der Aufstellung an einem neuen Aufstellungsort sind in die Beurteilung einzubeziehen.
@@ -393,7 +393,7 @@ durchzuführen.
 (3) Die innere Untersuchung gemäß Abs. 1 kann entfallen, wenn am Druckbehälter oder Dampfkessel entsprechende Maßnahmen gesetzt und dokumentiert wurden, die nachweislich eine Schädigung (Korrosion) der inneren Wandungen verhindern, zB Konservierung mit Korrosionsschutzmittel, Füllung mit trockenen Gasen, Lagerung in geeigneter Umgebung, usw.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40058091","since":"2004-11-05"} -->
+<!-- {"label":"§ 18","id":"NOR40177774","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Druck- und Dichtheitsprüfung**
 § 18. (1) Erlauben die Ergebnisse der Überprüfung des äußeren Zustandes gemäß § 14 oder der inneren Untersuchung gemäß § 17 keine ausreichende sicherheitstechnische Beurteilung, so ist der Dampfkessel oder Druckbehälter einer Druckprüfung nach § 38 bzw. § 42 zu unterziehen.
@@ -402,13 +402,13 @@ durchzuführen.
 (4) Wurde an Druckbehältern, die für die Aufnahme von giftigen, ätzenden oder brennbaren Stoffen bestimmt sind, eine Druckprüfung nach Abs. 1 oder 2 durchgeführt, ist nach Anbringen der Ausrüstung eine Dichtheitsprüfung gemäß § 43 Abs. 3 bis 8 vorzunehmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40058092","since":"2004-11-05"} -->
+<!-- {"label":"§ 19","id":"NOR40177775","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation**
 § 19. Die zuständige Kessel- bzw. Werksprüfstelle hat Prüfungen und Kontrollen gemäß §§ 14 bis 17, gegebenenfalls jene der Druck- oder Dichtheitsprüfung gemäß § 18 sowie deren Ergebnisse gemäß §§ 50 bis 54 zu dokumentieren. Die Prüfung der kathodischen Korrosionsschutzanlage durch eine akkreditierte Prüf- bzw. Überwachungsstelle ist in die Beurteilung aufzunehmen, die zugehörigen Prüf- bzw. Überwachungsberichte sind der Dokumentation anzuschließen. Die Eintragungen und der Anschluß der Dokumentation im Prüfbuch hat gemäß § 59 zu erfolgen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40058093","since":"2004-11-05"} -->
+<!-- {"label":"§ 20","id":"NOR40177776","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **4. Teil**
 **Festlegung der Art der Überwachung**
@@ -422,7 +422,7 @@ durchzuführen.
 (4) Ergibt sich während des Betriebes des Dampfkessels, Druckbehälters oder der Rohrleitung im Rahmen von Betriebsprüfungen, wiederkehrender Untersuchungen und Überprüfungen, außerordentlicher Prüfungen oder sonstiger Überwachungsmaßnahmen, dass aufgrund geänderter Betriebsbedingungen, festgestellter Schädigungserscheinungen, aus Ergebnissen zusätzlicher Prüfungen, usw., dass die bestehende Zuteilung nicht mehr gerechtfertigt ist, so ist von der zuständigen Kessel- bzw. Werksprüfstelle eine Änderung der Zuteilung nach den Möglichkeiten des Abs. 1, unter Berücksichtigung der Gefahrenanalyse gemäß § 26 und des Maßnahmenkataloges gemäß § 27 vorzunehmen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40171829","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40177777","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Überwachung bei Zuteilung zu Sonderbestimmungen**
 § 21. (1) Dampfkessel, Druckbehälter oder Rohrleitungen, die von einer der Sonderbestimmungen gemäß Abs. 2 erfasst sind, sind der zutreffenden Sonderbestimmung zuzuteilen und es ist die Art der Überwachung nach Art und Umfang der Prüfungen sowie der Prüffristen, unbeschadet des § 30 Abs. 2, nach dieser Sonderbestimmung durchzuführen.
@@ -441,7 +441,7 @@ durchzuführen.
 (3) Ergeben die Überwachungsmaßnahmen den Verdacht, dass andere als die in der Sonderbestimmung berücksichtigten Schädigungsmechanismen wirksam sind, so sind zusätzliche Untersuchungen und Überprüfungen durchzuführen und die bestehende Zuteilung ist zu überprüfen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40171830","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40177778","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Überwachung bei Zuteilung zu Prüfstufen**
 § 22. (1) Für Dampfkessel, Druckbehälter oder Rohrleitungen, die nicht von einer Sonderbestimmung gemäß § 21 Abs. 2 erfasst sind, sind die technischen Kriterien des Betriebes sowie die dabei möglicherweise auftretenden Schädigungsmechanismen zu ermitteln. Solche Dampfkessel, Druckbehälter oder Rohrleitungen sind nach den ermittelten technischen Kriterien der für sie zutreffenden Prüfstufe gemäß Abs. 2 bis 5 zuzuteilen und es ist die Art der Überwachung nach Art und Umfang der Prüfungen, unter Berücksichtigung des § 31, gemäß dem 6. Teil dieser Verordnung durchzuführen. Ausgenommen sind jene Dampfkessel, Druckbehälter oder Rohrleitungen, die nach den Kriterien des § 23 Abs. 1 einem speziellen Prüfprogramm zuzuteilen sind.
@@ -474,7 +474,7 @@ Für die Prüfstufe 4 sind folgende Kriterien für Druckbehälter, Dampfkessel (
 (7) Druckbehälter mit mehreren Druckräumen sind als Ganzes der Prüfstufe desjenigen Druckraumes zuzuteilen, für den sich das kürzeste Prüfintervall ergibt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40171831","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40177779","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Überwachung bei Zuteilung zu speziellem Prüfprogramm**
 § 23. (1) An Dampfkesseln, Druckbehältern oder Rohrleitungen, die nicht von einer Sonderbestimmung gemäß § 21 Abs. 2 erfasst sind und für die die technischen Kriterien des Betriebes sowie die dabei möglicherweise auftretenden Schädigungsmechanismen für den Dampfkessel, Druckbehälter oder die Rohrleitung ermittelt werden müssen und bei denen aus technischen Gründen unter Beachtung der Verhältnismäßigkeit des Aufwandes:
@@ -494,7 +494,7 @@ ein Prüfprogramm zu konzipieren, mit dem die Ziele des Kesselgesetzes hinsichtl
 (3) Bei Anwendung des speziellen Prüfprogrammes durch eine Werksprüfstelle, ist das Prüfprogramm gemäß Abs. 2 von der die Werksprüfstelle überwachenden Kesselprüfstelle zu erstellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40171832","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 24","id":"NOR40177780","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Ermittlung der hohen Güte von Druckbehältern und Rohrleitungen**
 § 24. (1) Für die im Rahmen der Zuteilung erforderliche Feststellung der hohen Güte eines Druckbehälters oder einer Rohrleitung gemäß § 2 Z 10 gelten die Abs. 2 bis 6.
@@ -516,7 +516,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (6) Ein Nachweis der ausreichenden Integrität eines Druckbehälters oder einer Rohrleitung, zB durch Druckprüfung, kann nicht zum Nachweis der hohen Güte des Druckbehälters oder der Rohrleitung verwendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40058098","since":"2004-11-05"} -->
+<!-- {"label":"§ 25","id":"NOR40177781","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Ermittlung der technischen Kriterien für die Zuteilung**
 § 25. (1) Bei Zuteilung eines Dampfkessels, Druckbehälters oder einer Rohrleitung zu einer Prüfstufe oder zu einem speziellen Prüfprogramm ist zur Ermittlung der technischen Kriterien des Betriebes und der daraus ableitbaren vorhersehbaren und zu erwartenden Schädigungs- und Versagensmechanismen sowie der für die Art der Überwachung erforderlichen Überwachungsmaßnahmen eine Gefahrenanalyse durchzuführen und ein Maßnahmenkatalog zu erstellen.
@@ -525,7 +525,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (4) Wenn für mehrere zusammenhängende Dampfkessel, Druckbehälter oder Rohrleitungen oder Gruppen von Dampfkesseln, Druckbehältern oder Rohrleitungen die gleichen Kriterien für die Zuteilung bezüglich der Schädigungs- und Versagensmechanismen vorliegen, kann die Gefahrenanalyse und der Maßnahmenkatalog für diese Dampfkessel, Druckbehälter oder Rohrleitungen oder Gruppen von Dampfkesseln, Druckbehältern oder Rohrleitungen gemeinsam erstellt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40058099","since":"2004-11-05"} -->
+<!-- {"label":"§ 26","id":"NOR40177782","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Gefahrenanalyse**
 § 26. (1) Die Gefahrenanalyse dient zur Erfassung aller durch den Betrieb des Dampfkessels, Druckbehälters oder der Rohrleitungen bedingten Schädigungs- und Versagensmechanismen, die eine Beeinträchtigung der Integrität des Dampfkessels, Druckbehälters oder der Rohrleitungen bewirken können.
@@ -550,7 +550,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (5) Vorliegende Gefahrenanalysen, die im Zuge von behördlichen Genehmigungsverfahren erstellt wurden, sind bei der Erstellung der Gefahrenanalyse gemäß Abs. 1, entsprechend den Auswirkungen für den Betrieb, zu berücksichtigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40058100","since":"2004-11-05"} -->
+<!-- {"label":"§ 27","id":"NOR40177783","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Maßnahmenkatalog**
 § 27. (1) Der Maßnahmenkatalog dient zur Festlegung der für den vorgesehenen bzw. anzunehmenden Betrieb des Dampfkessels, Druckbehälters oder der Rohrleitung erforderlichen Überwachungsmaßnahmen, um Schädigungs- und Versagenserscheinungen gemäß der durchgeführten Gefahrenanalyse schon zu einem Zeitpunkt festzustellen, zu dem noch keine Beeinträchtigung der Sicherheit des Dampfkessels, Druckbehälters oder der Rohrleitungen gegeben ist. Maßnahmen können auch durch die konstruktive Ausführung des Dampfkessels, Druckbehälters oder der Rohrleitung begründet sein.
@@ -560,7 +560,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (5) Wurden Maßnahmen im Sinne des Abs. 1 im Zuge eines behördlichen Genehmigungsverfahrens festgelegt, sind diese, soweit sie vorliegen, bei der Erstellung des Maßnahmenkataloges zu berücksichtigen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40058101","since":"2004-11-05"} -->
+<!-- {"label":"§ 28","id":"NOR40177784","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **5. Teil**
 **Revisionsfristen**
@@ -571,7 +571,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 - 3. Zuteilung zur Erstellung eines speziellen Prüfprogrammes durch die im Prüfprogramm festgelegten Prüffristen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40058102","since":"2004-11-05"} -->
+<!-- {"label":"§ 29","id":"NOR40177785","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Grundsätze**
 § 29. (1) Die Sicherheit eines Dampfkessels, Druckbehälters oder einer Rohrleitung muss über die gemäß § 28 bestimmten Prüffristen gegeben sein. Dies ist von der zuständigen Kessel- bzw. Werksprüfstelle zu bescheinigen. Wechselt innerhalb der Prüffrist die Kessel- bzw. Werksprüfstelle, hat die nun zuständige Kessel- bzw. Werksprüfstelle die Sicherheit des Dampfkessels, Druckbehälters oder der Rohrleitung für die restliche Prüffrist zu bescheinigen.
@@ -588,14 +588,14 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (12) Die Prüffrist für die Überprüfung des kathodischen Korrosionsschutzes gemäß §§ 40 Abs. 9 und 46 Abs. 11 beträgt 3 Jahre.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40058103","since":"2004-11-05"} -->
+<!-- {"label":"§ 30","id":"NOR40177786","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Prüffristen für Dampfkessel, Druckbehälter oder Rohrleitungen nach Sonderbestimmungen**
 § 30. (1) Für Dampfkessel, Druckbehälter oder Rohrleitungen, die einer Sonderbestimmung gemäß § 21 Abs. 2 zugeteilt wurden, gelten die in der Sonderbestimmung selbst festgelegten Prüffristen.
 (2) Werden Schädigungsmechanismen festgestellt, die auf Dauer innerhalb der vorgesehenen Prüffristen eine Gefährdung der Sicherheit des Dampfkessels, Druckbehälters oder der Rohrleitung erwarten lassen, so ist der Dampfkessel, Druckbehälter oder die Rohrleitung nicht mehr anhand der Sonderbestimmung zu überwachen, sondern nach Änderung der Zuteilung entsprechend der §§ 22 bzw. 23 vorzugehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40058104","since":"2004-11-05"} -->
+<!-- {"label":"§ 31","id":"NOR40177787","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Prüffristen für Dampfkessel, Druckbehälter oder Rohrleitungen nach Prüfstufen**
 § 31. (1) Für Dampfkessel, Druckbehälter oder Rohrleitungen, die einer Prüfstufe gemäß § 22 Abs. 2 bis 5 zugeteilt wurden, sind in Abhängigkeit von der Zuteilung des Dampfkessels, Druckbehälters oder der Rohrleitung zur jeweiligen Prüfstufe die den Prüfstufen zugehörigen Prüffristen gemäß Abs. 2 bis 5 verbindlich.
@@ -631,14 +631,14 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 - 2. Wendet ein Betreiber bei der internen betrieblichen Kontrolle seiner Dampfkessel, Druckbehälter oder seiner Rohrleitungen Prüfsysteme an, welche Kontrollen und Prüfungen umfassen, und sind deren dokumentierte Ergebnisse geeignet, die aus den erstmalig durchzuführenden äußeren und inneren Untersuchungen sowie Druckprüfungen zu gewinnenden Erkenntnisse für einen Dampfkessel, Druckbehälter oder eine Rohrleitung gemäß Abs. 4 abzudecken, so kann mit Zustimmung der Kessel- bzw. Werksprüfstelle im Rahmen der Zuteilung die erstmalig durchzuführende äußere oder innere Untersuchung oder Druckprüfung für diesen Dampfkessel, Druckbehälter oder die Rohrleitung entfallen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40058105","since":"2004-11-05"} -->
+<!-- {"label":"§ 32","id":"NOR40177788","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Prüffristen für Dampfkessel, Druckbehälter oder Rohrleitungen nach speziellem Prüfprogramm**
 § 32. (1) Für Dampfkessel, Druckbehälter oder Rohrleitungen, für die ein spezielles Prüfprogramm gemäß § 23 erstellt wurde, gelten die im speziellen Prüfprogramm selbst festgelegten Prüffristen.
 (2) Werden Schädigungsmechanismen festgestellt, die innerhalb der vorgesehenen Prüffristen eine Gefährdung der Sicherheit des Dampfkessels, Druckbehälters oder der Rohrleitung erwarten lassen, sind, unbeschadet der Vornahme zusätzlicher Prüfungen, die Gefahrenanalyse und der Maßnahmenkatalog zu überprüfen und das spezielle Prüfprogramm unter Berücksichtigung der erforderlichen verkürzten Prüffristen neu zu erstellen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40058106","since":"2004-11-05"} -->
+<!-- {"label":"§ 33","id":"NOR40177789","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **6. Teil**
 **Überwachungsmaßnahmen im Rahmen der wiederkehrenden Untersuchungen und Überprüfungen**
@@ -651,7 +651,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 - 3. Zuteilung zu einem speziellen Prüfprogramm durch die im Prüfprogramm festgelegten Überwachungsmaßnahmen nach Art und Umfang.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40171833","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40177790","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Grundsätze**
 § 34. (1) Die Überwachungsmaßnahmen im Rahmen der wiederkehrenden Untersuchungen und Überprüfungen dienen zur sicherheitstechnischen Beurteilung von Dampfkesseln, Druckbehältern und Rohrleitungen im Sinne der §§ 1 und 23 Abs. 1 Kesselgesetz für den Zeitraum bis zur nächsten vorgesehenen wiederkehrenden Untersuchung und Überprüfung.
@@ -665,7 +665,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (7) Übernimmt eine Kesselprüfstelle den Auftrag zur Durchführung der wiederkehrenden Untersuchungen und Überprüfungen eines bereits in Betrieb befindlichen und überwachten Dampfkessels, Druckbehälters oder einer Rohrleitung gemäß § 16 Abs. 1 Kesselgesetz, hat sie alle verfügbaren, die speziellen Überwachungsmaßnahmen betreffenden Informationen des Dampfkessels, Druckbehälters oder der Rohrleitung einzuholen. Dies hat in der Regel durch eine Besichtigung vor Ort, gemeinsam mit der bisher zuständigen Kesselprüfstelle und gegebenenfalls mit dem Betreiber zu erfolgen. Kommt die gemeinsame Besichtigung und Übergabe der spezifischen Informationen nicht zustande, hat die nun beauftragte Kesselprüfstelle diese Informationen im Rahmen der Durchführung einer äußeren und inneren Untersuchung des Dampfkessels, Druckbehälters oder der Rohrleitung gemäß 6. Teil selbst zu ermitteln und zu bescheinigen. Dies gilt auch für den Wechsel der Überwachung von Kesselprüfstellen zu Werksprüfstellen, bzw. von Werksprüfstellen zu Kesselprüfstellen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40058108","since":"2004-11-05"} -->
+<!-- {"label":"§ 35","id":"NOR40177791","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **2. Hauptstück**
 **Überwachungsmaßnahmen für Dampfkessel**
@@ -677,7 +677,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 - 4. Dichtheitsprüfung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40058109","since":"2004-11-05"} -->
+<!-- {"label":"§ 36","id":"NOR40177792","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Äußere Untersuchungen**
 § 36. (1) Die äußere Untersuchung dient zur sicherheitstechnischen Beurteilung des äußeren Zustandes des Dampfkessels bei Berücksichtigung der Einwirkungen durch den Betrieb. Sie umfasst nachstehende Überprüfungen:
@@ -699,7 +699,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (7) Die äußeren Untersuchungen können in Abstimmung zwischen Betreiber und Kessel- bzw. Werksprüfstelle auch in Teilen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken entgegenstehen. Sie müssen jedoch innerhalb der Prüffrist beendet sein.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40058110","since":"2004-11-05"} -->
+<!-- {"label":"§ 37","id":"NOR40177793","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Innere Untersuchungen**
 § 37. (1) Die inneren Untersuchungen dienen zur sicherheitstechnischen Beurteilung des inneren Zustandes des Dampfkessels bei Berücksichtigung der Einwirkungen durch den Betrieb. Sie erstrecken sich auf:
@@ -720,7 +720,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (10) Die innere Untersuchung kann in Abstimmung mit der Kessel- bzw. Werksprüfstelle auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der Prüffrist beendet sein.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40058111","since":"2004-11-05"} -->
+<!-- {"label":"§ 38","id":"NOR40177794","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Druckprüfungen und Dichtheitsprüfungen**
 § 38. (1) Das Ziel der Druckprüfung ist, eine Aussage über die Integrität und die Dichtheit der drucktragenden Wandungen zu erhalten, welche eine diesbezügliche sicherheitstechnische Beurteilung des Dampfkessels ermöglicht.
@@ -740,7 +740,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (9) Die Druckprüfung kann in Abstimmung mit der Kessel- bzw. Werksprüfstelle auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der festgelegten Frist beendet sein.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40171834","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 39","id":"NOR40177795","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **3. Hauptstück**
 **Überwachungsmaßnahmen für Druckbehälter**
@@ -754,7 +754,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (3) Die wiederkehrenden Untersuchungen und Überprüfungen von dauerhaft an Fahrzeugen angebrachten Kraftgastanks, die den Anforderungen der UN/ECERegelung Nr. 67 oder Nr. 110 entsprechen und die nicht unter die Ausnahme des Art. 1 Abs. 2 lit. e der Richtlinie 2014/68/EU fallen, sind gemäß den Bestimmungen für die periodischen Kontrollen von Kraftgastanks der Versandbehälterverordnung (VBV 2011), BGBl. II Nr. 458/2011, bzw. einer sie ersetzenden Verordnung durchzuführen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40171835","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40177796","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Äußere Untersuchungen**
 § 40. (1) Die äußere Untersuchung dient zur sicherheitstechnischen Beurteilung des äußeren Zustandes des Druckbehälters bei Berücksichtigung der Einwirkungen durch den Betrieb. Sie umfasst nachstehende Überprüfungen:
@@ -777,7 +777,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (11) Die äußere Untersuchung kann in Abstimmung zwischen Kessel- bzw. Werksprüfstelle und dem Betreiber auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der Prüffrist beendet sein.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40058114","since":"2004-11-05"} -->
+<!-- {"label":"§ 41","id":"NOR40177797","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Innere Untersuchungen**
 § 41. (1) Die innere Untersuchung dient zur sicherheitstechnischen Beurteilung des inneren Zustandes des Druckbehälters bei Berücksichtigung der Einwirkungen in der Betriebsphase. Sie erstreckt sich auf die druckbeanspruchten Bereiche des Druckbehälters einschließlich seiner Ausrüstung.
@@ -794,7 +794,7 @@ Die Anforderungen gemäß Z 1 und 2 müssen dokumentiert sein.
 (12) Die innere Untersuchung kann in Abstimmung zwischen Kessel- bzw. Werksprüfstelle und Betreiber auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der Prüffrist beendet sein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40058115","since":"2004-11-05"} -->
+<!-- {"label":"§ 42","id":"NOR40177798","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Druckprüfungen**
 § 42. (1) Das Ziel der Druckprüfung ist eine Aussage über die Integrität und Dichtheit der drucktragenden Wandungen des Druckbehälters einschließlich seiner Ausrüstung zu erhalten, welche eine sicherheitstechnische Beurteilung ermöglicht.
@@ -819,7 +819,7 @@ Die Gasdruckprüfung kann mit Luft oder inerten Gasen, darf aber nicht mit Sauer
 (13) Die Druckprüfung kann in Abstimmung zwischen Kessel- bzw. Werksprüfstelle und Betreiber auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der Prüffrist beendet sein.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40058116","since":"2004-11-05"} -->
+<!-- {"label":"§ 43","id":"NOR40177799","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dichtheitsprüfungen**
 § 43. (1) Die Dichtheitsprüfung dient zur Beurteilung des Druckbehälters einschließlich der Ausrüstung bezüglich der technischen Dichtheit.
@@ -842,7 +842,7 @@ Die Gasdruckprüfung kann mit Luft oder inerten Gasen, darf aber nicht mit Sauer
 (8) Die Dichtheitsprüfung kann in Abstimmung zwischen Kessel- bzw. Werksprüfstelle und Betreiber auch in Teiluntersuchungen durchgeführt werden, soweit betriebliche Gründe dies erfordern und keine sicherheitstechnischen Bedenken bestehen. Sie muss jedoch innerhalb der Prüffrist beendet sein.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40058117","since":"2004-11-05"} -->
+<!-- {"label":"§ 44","id":"NOR40177800","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **4. Hauptstück**
 **Überwachungsmaßnahmen für Rohrleitungen**
@@ -875,7 +875,7 @@ durchgeführt werden. Für Dichtheitsprüfungen gemäß Z 2 können die Bestimmu
 (9) Zur Vorbereitung der Prüfungen ist der Zustand der Rohrleitung bzw. der angrenzenden Anlage zwischen der Kessel- oder Werksprüfstelle und dem Betreiber zu erörtern, bei Anwendung von Abs. 6, insbesondere ob und in welchem Ausmaß zur Durchführung der Prüfschritte Ummantelungen, Wärme- und Kältedämmungen, Erddeckungen oder dergleichen zu entfernen sind, wobei aufgetretene Mängel, Schäden, Reparaturen und Änderungen sowie außergewöhnliche Vorkommnisse einzubeziehen sind.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40171836","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40177801","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dichtheitsprüfungen**
 § 45. (1) Die Dichtheitsprüfung dient zur sicherheitstechnischen Beurteilung der Rohrleitung einschließlich ihrer Ausrüstung bezüglich der technischen Dichtheit.
@@ -890,7 +890,7 @@ zu erfolgen.
 (7) Erlauben die Ergebnisse der Dichtheitsprüfung keine sicherheitstechnische Beurteilung, sind ergänzende Prüfungen, zB für Rohrleitungen gemäß § 44 Abs. 3, 4 oder 6 eine Druckprüfung gemäß § 47, vorzunehmen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40171837","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 46","id":"NOR40177802","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Äußere Untersuchungen**
 § 46. (1) Die äußere Untersuchung dient zur sicherheitstechnischen Beurteilung des äußeren Zustandes der Rohrleitung bei Berücksichtigung der Einwirkungen durch den Betrieb und der Verlegebedingungen. Die äußere Untersuchung ist bei Anwendung des § 44 Abs. 4 und 6 durchzuführen. Sie umfasst nachstehende Überprüfungen:
@@ -917,7 +917,7 @@ zu erfolgen.
 (12) Für die äußere Untersuchung von Rohrleitungen größer DN 100, die mit zeitabhängigen Festigkeitswerten berechnet sind, sind, soweit nicht im Maßnahmenkatalog vorgesehen, zusätzliche Prüfungen unter Anwendung entsprechender technischer Regeln, zB VGB-Richtlinie, VGB-R 509 L, (Anlage 4) durchzuführen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40058120","since":"2004-11-05"} -->
+<!-- {"label":"§ 47","id":"NOR40177803","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Druckprüfungen**
 § 47. (1) Die Druckprüfung dient zur sicherheitstechnischen Beurteilung der Rohrleitung einschließlich ihrer Ausrüstung bezüglich der Integrität und Dichtheit der drucktragenden Wandungen.
@@ -932,7 +932,7 @@ zu erfolgen.
 (8) Bei erdverlegten oder nicht besichtigbaren Rohrleitungen ist die Druckprüfung, ausgenommen bei Anwendung von Abs. 6, durch Druckverlustmessungen, gegebenenfalls ergänzt durch oberirdische Besichtigung der Verlegetrasse, zu beurteilen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40058121","since":"2004-11-05"} -->
+<!-- {"label":"§ 48","id":"NOR40177804","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Innere Untersuchungen**
 § 48. (1) An Rohrleitungen gemäß § 44 Abs. 5, die aufgrund ihrer Betriebsweise und der bisherigen Betriebserfahrung anfällig sind für eine innere Schädigung, zB Innenkorrosion, Erosion, Spannungsrisskorrosion, ist bei Anwendung des § 44 Abs. 6 zusätzlich zur äußeren Untersuchung gemäß § 46 und zur Dichtheitsprüfung gemäß § 45 eine innere Untersuchung zur sicherheitstechnischen Beurteilung des inneren Zustandes vorzunehmen. Dazu sind zumindest an den gefährdeten Stellen Prüfverfahren einzusetzen, die einen Nachweis etwaiger Schädigung erlauben. Dies kann durch Innenbesichtigung oder Endoskopie, durch zerstörungsfreie Prüfungen, zB Radiographie, Ultraschallprüfung von der Außenseite und durch Wanddickenkontrolle, einzeln oder in Kombination erfolgen. Maßnahmen zur besonderen Korrosionsüberwachung, zB Korrosionssonden oder Prüfstrecken, sind Prüfungen bezüglich Korrosion gleichwertig, wenn damit die anzunehmenden Schädigungen nachweislich erfasst werden.
@@ -942,7 +942,7 @@ zu erfolgen.
 (5) Ist mit den Überwachungsmaßnahmen gemäß Abs. 1 bis 3 keine sicherheitstechnische Beurteilung möglich, sind ergänzende Prüfungen, zB eine Druckprüfung, vorzunehmen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40058122","since":"2004-11-05"} -->
+<!-- {"label":"§ 49","id":"NOR40177805","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **7. Teil**
 **Dokumentation**
@@ -973,7 +973,7 @@ durch Kessel- bzw. Werksprüfstellen, und gegebenenfalls durch Behörden, Erstpr
 (9) An Dampfkesseln, Druckbehältern oder Rohrleitungen, ausgenommen Druckbehälter gemäß Abs. 8, kann von der Kessel- bzw. Werksprüfstelle an einer gut sichtbaren Stelle am Dampfkessel, Druckbehälter oder der Rohrleitung der Hinweis auf die durchgeführte sowie die nächste vorgesehene Untersuchung oder Überprüfung in Form einer aufgeklebten Plakette gemäß Abs. 8 angebracht werden, um die ordnungsgemäße Überwachung zu dokumentieren.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40058123","since":"2004-11-05"} -->
+<!-- {"label":"§ 50","id":"NOR40177806","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **2. Hauptstück**
 **Bescheinigungen, Überwachungs-, Prüf- und Kontrollberichte**
@@ -988,7 +988,7 @@ durch Kessel- bzw. Werksprüfstellen, und gegebenenfalls durch Behörden, Erstpr
 (3) Abweichend von Abs. 1 Z 2 bis 4 werden bei Anwendung des § 43 Abs. 5 oder Anlage 3 Z 10.1.5.5 die Bescheinigungen, Überwachungs- und Prüfberichte der Kessel- bzw. Werksprüfstelle durch den Prüfbericht der prüfenden Stelle ersetzt.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40058124","since":"2004-11-05"} -->
+<!-- {"label":"§ 51","id":"NOR40177807","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Bescheinigungen**
 § 51. (1) Bescheinigungen über
@@ -1003,7 +1003,7 @@ des Dampfkessels, Druckbehälters oder der Rohrleitungen sind auf Basis des Übe
 (2) Wurden Prüfungen oder Untersuchungen in Teilen durchgeführt, sind erst nach Abschluß der Teilprüfungen die Prüfungen oder Untersuchungen durch Eintragung im Prüfbuch zu bescheinigen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40058125","since":"2004-11-05"} -->
+<!-- {"label":"§ 52","id":"NOR40177808","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Überwachungsberichte**
 § 52. (1) Überwachungsberichte über:
@@ -1035,7 +1035,7 @@ des Dampfkessels, Druckbehälters oder der Rohrleitungen haben mindestens folgen
 (5) Wurden Prüfungen oder Untersuchungen in Teilen durchgeführt, ist der zugehörige Überwachungsbericht erst nach Abschluss der Teilprüfungen und Zusammenfassung der Ergebnisse zu erstellen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40058126","since":"2004-11-05"} -->
+<!-- {"label":"§ 53","id":"NOR40177809","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Prüfberichte**
 § 53. (1) Prüfberichte über
@@ -1060,7 +1060,7 @@ die im Rahmen von Überwachungsmaßnahmen am Dampfkessel, Druckbehälter oder de
 (4) Zusammenfassungen gemäß Abs. 2 und 3 sind nicht zulässig, wenn die Überwachungen, Prüfungen oder Kontrollen von unterschiedlichen Prüfstellen durchgeführt wurden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40058127","since":"2004-11-05"} -->
+<!-- {"label":"§ 54","id":"NOR40177810","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Kontrollberichte**
 § 54. (1) Kontrollberichte über das Vorhandensein von
@@ -1074,7 +1074,7 @@ deren Kontrolle für die Tätigkeiten im Rahmen der Überwachungen erforderlich 
 (2) Kontrollberichte gemäß Abs. 1 sind nicht auszustellen, wenn die Kontrollen ausreichend im Überwachungsbericht dokumentiert wurden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40058128","since":"2004-11-05"} -->
+<!-- {"label":"§ 55","id":"NOR40177811","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **3. Hauptstück**
 **Prüfbuch**
@@ -1096,7 +1096,7 @@ vorgenommen werden.
 (8) Die angeschlossenen Dokumente sind als Beilagen fortlaufend zu nummerieren, bei Anwendung des § 55 Abs. 3 abschnittsweise fortlaufend zu nummerieren.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40058129","since":"2004-11-05"} -->
+<!-- {"label":"§ 56","id":"NOR40177812","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anforderungen**
 § 56. (1) Das Prüfbuch hat den Anforderungen der Abs. 2 bis 12 zu entsprechen.
@@ -1154,7 +1154,7 @@ vorzusehen für die Unterschrift des Kesselprüfers bzw. Werksprüfers sowie fü
 (12) Bei papiermäßiger Führung des Prüfbuches muss die Einheftvorrichtung die sichere Aufnahme von gelochten Dokumenten gewährleisten und zum Einheften von mindestens 100 Dokumenten geeignet sein.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40058130","since":"2004-11-05"} -->
+<!-- {"label":"§ 57","id":"NOR40177813","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **4. Hauptstück**
 **Eintragungen und Anschluss von Dokumenten**
@@ -1174,7 +1174,7 @@ vorzusehen für die Unterschrift des Kesselprüfers bzw. Werksprüfers sowie fü
 - 7. sowie, falls zutreffend die Dokumentation der miterfassten Rohrleitungen gemäß § 7 Abs. 7.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40058131","since":"2004-11-05"} -->
+<!-- {"label":"§ 58","id":"NOR40177814","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation der Zuteilung, Gefahrenanalyse, Maßnahmenkatalog**
 § 58. (1) Die Kesselprüfstelle bzw. Werksprüfstelle hat über die vorgenommene Zuteilung des Dampfkessels, Druckbehälters oder der Rohrleitung gemäß 4. Teil einen Überwachungsbericht auszustellen und dem Prüfbuch anzuschließen. Die Zuteilung ist im Prüfbuch einzutragen.
@@ -1188,7 +1188,7 @@ vorzusehen für die Unterschrift des Kesselprüfers bzw. Werksprüfers sowie fü
 (2) Bei erforderlichen Änderungen der Gefahrenanalyse, des Maßnahmenkataloges oder der Zuteilung ist die Durchführung der Änderung im Prüfbuch einzutragen. In der Dokumentation sind die Änderungen der Gefahrenanalyse, die geänderten Maßnahmen und die Änderung der Zuteilung festzuhalten. Ergibt sich aufgrund dieser Änderungen gleichzeitig eine Änderung für die Prüffristen, sind diese ebenfalls zu dokumentieren und der nun festgelegte nächste Termin für die Untersuchung ist im Prüfbuch einzutragen. Die geänderte Dokumentation ist dem Prüfbuch anzuschließen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40058132","since":"2004-11-05"} -->
+<!-- {"label":"§ 59","id":"NOR40177815","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation von Betriebsprüfungen**
 § 59. (1) Die Kessel- bzw. Werksprüfstelle hat die von ihr vorgenommene Betriebsprüfung zu bescheinigen und die erforderliche Dokumentation gemäß Abs. 8 dem Prüfbuch anzuschließen.
@@ -1208,7 +1208,7 @@ vorzusehen für die Unterschrift des Kesselprüfers bzw. Werksprüfers sowie fü
 (9) Bei erforderlichen Änderungen der Gefahrenanalyse, des Maßnahmenkataloges oder der Zuteilung gilt bezüglich der Dokumentation § 58 Abs. 2.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40058133","since":"2004-11-05"} -->
+<!-- {"label":"§ 60","id":"NOR40177816","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation der Überwachung gemäß einer Sonderbestimmung**
 § 60. (1) Sind in einer Sonderbestimmung gemäß Anlage 3 Überwachungsmaßnahmen durch eine Kessel- oder Werksprüfstelle vorgesehen, hat diese die durchgeführten Überwachungsmaßnahmen zu bescheinigen und die erforderliche Dokumentation dem Prüfbuch anzuschließen. Sofern die Überwachungsmaßnahmen dies erlauben, sind sie nach:
@@ -1222,7 +1222,7 @@ zu unterscheiden.
 (4) Die erforderliche Dokumentation gemäß Abs. 1 ist analog zu den zutreffenden Bestimmungen für die wiederkehrenden Untersuchungen und Überprüfungen (Überwachungsmaßnahmen) gemäß §§ 61 Abs. 4, 62 Abs. 5 oder 63 Abs. 5 auszuführen. Zusätzlich gelten die in den jeweiligen Sonderbestimmungen enthaltenen Festlegungen für die Dokumentation.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40058134","since":"2004-11-05"} -->
+<!-- {"label":"§ 61","id":"NOR40177817","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation der Überwachungsmaßnahmen gemäß Prüfstufen für Dampfkessel**
 § 61. (1) Die Kessel- bzw. Werksprüfstelle hat die von ihr vorgenommenen Überwachungsmaßnahmen an Dampfkesseln gemäß 6. Teil,
@@ -1267,7 +1267,7 @@ gegebenenfalls
 (8) Bei Durchführung der Prüfungen gemäß Abs. 1 Z 1 bis 3 als Teilprüfungen sind jeweils die Teilprüfungen und deren Ergebnisse analog zu Abs. 5 bis 7 zu dokumentieren und, falls erforderlich, in der Dokumentation der Termin der nächsten Teilprüfung zu vermerken. Decken die Teilprüfungen die Prüfungen gemäß Abs. 1 Z 1 bis 3 komplett ab, ist der Befund der jeweilig abgeschlossenen Prüfung (äußere oder innere Untersuchung oder Druckprüfung) mit Verweis auf die zugehörige Dokumentation der Teilprüfungen analog zu Abs. 2 und 3 im Prüfbuch einzutragen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40058135","since":"2004-11-05"} -->
+<!-- {"label":"§ 62","id":"NOR40177818","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation der Überwachungsmaßnahmen gemäß Prüfstufen für Druckbehälter**
 § 62. (1) Die Kessel- bzw. Werksprüfstelle hat die von ihr vorgenommene Überwachungsmaßnahme an Druckbehältern gemäß 6. Teil,
@@ -1323,7 +1323,7 @@ gegebenenfalls
 (10) Bei Durchführung der Prüfungen gemäß Abs. 1 Z 1 bis 4 als Teilprüfungen sind jeweils die Teilprüfungen und deren Ergebnisse analog zu Abs. 6 bis 9 zu dokumentieren und, falls erforderlich, in der Dokumentation der Termin der nächsten Teilprüfung zu vermerken. Decken die Teilprüfungen die Prüfungen gemäß Abs. 1 Z 1 bis 4 komplett ab, ist der Befund der jeweilig abgeschlossenen Prüfung (äußere oder innere Untersuchung oder Druckprüfung) mit Verweis auf die zugehörige Dokumentation der Teilprüfungen im Prüfbuch analog zu Abs. 2 und 3 einzutragen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40058136","since":"2004-11-05"} -->
+<!-- {"label":"§ 63","id":"NOR40177819","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation der Überwachungsmaßnahmen gemäß Prüfstufen für Rohrleitungen**
 § 63. (1) Die Kessel- bzw. Werksprüfstelle hat die von ihr vorgenommenen Überwachungsmaßnahmen an Rohrleitungen gemäß 6. Teil,
@@ -1378,7 +1378,7 @@ gegebenenfalls
 (10) Bei Durchführung der Prüfungen gemäß Abs. 1 Z 1 bis 4 als Teilprüfungen sind jeweils die Teilprüfungen und deren Ergebnisse analog zu Abs. 6 bis 9 zu dokumentieren und falls erforderlich in der Dokumentation der Termin der nächsten Teilprüfung zu vermerken. Decken die Teilprüfungen die Prüfungen gemäß Abs. 1 Z 1 bis 4 komplett ab, ist der Befund der jeweilig abgeschlossenen Prüfung (äußere oder innere Untersuchung oder Druckprüfung) mit Verweis auf die zugehörige Dokumentation der Teilprüfungen im Prüfbuch analog zu Abs. 2 und 3 einzutragen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40058137","since":"2004-11-05"} -->
+<!-- {"label":"§ 64","id":"NOR40177820","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation der Überwachungsmaßnahmen gemäß speziellem Prüfprogramm**
 § 64. (1) Sind in einem speziellen Prüfprogramm Überwachungsmaßnahmen durch eine Kessel- bzw. Werksprüfstelle vorgesehen, hat diese die durchgeführten Überwachungsmaßnahmen zu bescheinigen und die erforderliche Dokumentation dem Prüfbuch anzuschließen. Sofern die vorgesehenen Überwachungsmaßnahmen dies erlauben, sind sie nach
@@ -1390,19 +1390,19 @@ zu unterscheiden.
 (2) Bezüglich der Eintragungen und der erforderlichen Dokumentation gelten analog die Bestimmungen des § 60 Abs. 2 bis 4. Die Dokumentation über im speziellen Prüfprogramm enthaltene Kontrollen, die vom Betreiber bzw. dessen beauftragten Sachkundigen durchzuführen sind, sind vom Betreiber dem Prüfbuch anzuschließen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40058138","since":"2004-11-05"} -->
+<!-- {"label":"§ 65","id":"NOR40177821","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation des Wechsels des Betreibers**
 § 65. Die zuständigen Kessel- oder Werksprüfstelle hat nach Wechsel des Betreibers den nun aktuellen Betreiber mit Name und Anschrift sowie Datum des Betreiberwechsels im Abschnitt „Betreiber“ des Prüfbuches einzutragen und die Eintragung mit dem Namen des Kessel- bzw. Werksprüfers sowie mit dem Prüfstellenzeichen zu versehen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40058139","since":"2004-11-05"} -->
+<!-- {"label":"§ 66","id":"NOR40177822","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation des Wechsels der Kessel- bzw. Werksprüfstelle**
 § 66. Die nach einem Wechsel nun zuständige Kesselprüfstelle hat den Wechsel im vorgesehenen Abschnitt des Prüfbuches einzutragen und mit dem Datum des vollzogenen Wechsels, der Unterschrift des Kesselprüfers sowie mit dem Prüfstellenzeichen auszufertigen. Analog ist bei Wechsel zu einer Werksprüfstelle vorzugehen. Falls zutreffend ist die Bescheinigung der sicherheitstechnischen Beurteilung dem Prüfbuch anzuschließen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40058140","since":"2004-11-05"} -->
+<!-- {"label":"§ 67","id":"NOR40177823","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **8. Teil**
 **Übergangsbestimmungen**
@@ -1410,7 +1410,7 @@ zu unterscheiden.
 § 67. Für die Überwachung von Dampfkesseln, Druckbehältern und Rohrleitungen, die vor In-Kraft-Treten dieser Verordnung nach den bisher geltenden gesetzlichen Bestimmungen aufgestellt, betrieben und gegebenenfalls überwacht wurden und die nunmehr in den Geltungsbereich dieser Verordnung fallen, gelten für die Überwachung von Dampfkesseln, Druckbehältern und Rohrleitungen mit niedrigem Gefahrenpotential gemäß § 5 die Bestimmungen des § 68 und von den Dampfkesseln, Druckbehältern und Rohrleitungen mit hohem Gefahrenpotential gemäß § 4 die des § 69.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40058141","since":"2004-11-05"} -->
+<!-- {"label":"§ 68","id":"NOR40177824","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dampfkessel, Druckbehälter und Rohrleitungen mit niedrigem Gefahrenpotential**
 § 68. An Dampfkesseln, Druckbehältern und Rohrleitungen gemäß § 67, die niedriges Gefahrenpotential gemäß § 5 Abs. 1 aufweisen, die
@@ -1421,7 +1421,7 @@ zu unterscheiden.
   - c) sind danach die Bestimmungen des § 5 Abs. 2, 4, 5 und 7 anzuwenden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40171838","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 69","id":"NOR40177825","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dampfkessel, Druckbehälter und Rohrleitungen mit hohem Gefahrenpotential**
 § 69. (1) Für die Überwachung von Dampfkesseln, Druckbehältern und Rohrleitungen gemäß § 67, mit hohen Gefahrenpotential gemäß § 4 Abs. 2 sowie jene gemäß § 3 Abs. 6, gelten die Bestimmungen der Abs. 2 bis 12.
@@ -1457,7 +1457,7 @@ vorzunehmen.
 (12) Erdverlegte bzw. teilweise erdverlegte Druckbehälter, die eine Beschichtung gemäß § 11 Abs. 2 Z 2 lit. c aufweisen, dürfen innerhalb von 10 Jahren nach In-Kraft-Treten dieser Verordnung mit einer kathodischen Korrosionsschutzanlage nachgerüstet werden. Für die Nachrüstung sind die Bestimmungen der ÖVGW-Richtlinie G 20 (Anlage 4), oder einer vergleichbaren technischen Regel anzuwenden. Gemäß der von einer dafür akkreditierten Prüf- bzw. Überwachungsstelle vorgenommenen Prüfungen und Untersuchungen ist die Möglichkeit der Nachrüstung und die Art der Anlage festzulegen. Die nachgerüstete kathodische Korrosionsschutzanlage ist von einer Kessel- bzw. Werksprüfstelle gemäß den Anforderungen nach § 7 Abs. 2 oder von der akkreditierten Prüf- bzw. Überwachungsstelle gemäß ÖNORM EN 13636 (Anlage 4), oder einer vergleichbaren technischen Regel, auf ihre Funktion zu prüfen. Die Nachrüstung einschließlich der Prüfungen ist von einer Kessel- bzw. Werksprüfstelle zu bewerten und im Prüfbuch unter Anschluß der Dokumentation zu bescheinigen. Ergibt sich keine Möglichkeit der Nachrüstung, oder werden keine sonstigen Schutzmaßnahmen gegen die Korrosion der äußeren Wandungen, deren Wirksamkeit von einer Kesselprüfstelle zu beurteilen ist, angewandt, ist der Behälter nach Ablauf der Übergangsfrist den Bestimmungen des § 11 Abs. 2 Z 2 lit. e zuzuordnen und demgemäß zu überwachen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40058143","since":"2004-11-05"} -->
+<!-- {"label":"§ 70","id":"NOR40177826","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **9. Teil**
 **Äquivalenz- und Schlussbestimmungen**
@@ -1469,33 +1469,33 @@ vorzunehmen.
 (5) Im Prüfbuch ist die Anerkennung der zuletzt durchgeführten Überwachungsmaßnahme zu dokumentieren und der Beginn der Prüffrist gemäß Abs. 4 bei der Festlegung der nächsten vorgesehenen Überwachungsmaßnahme zu berücksichtigen. Die zutreffende Dokumentation ist dem Prüfbuch anzuschließen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40058144","since":"2004-11-05"} -->
+<!-- {"label":"§ 71","id":"NOR40177827","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **EU-Notifikation**
 § 71. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG des Europäischen Parlaments und des Rates vom 22. Juni 1998, Richtlinie, die das 83/189/EWG-Verfahren auf dem Gebiet der Normen und technischen Vorschriften in der Fassung der Richtlinien 88/182/EWG und 94/10/EG der Europäischen Kommission kodifiziert, unter Notifikationsnummer 2002/311/A-I00 notifiziert.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40171841","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"§ 72","id":"NOR40177828","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Inkrafttreten**
 § 72. § 2 Z 8 und 9 in der Fassung der Verordnung BGBl. II Nr. 165/2015 tritt mit dem der Kundmachung folgenden Tag, jedoch frühestens am 1. Juni 2015 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40058145","since":"2004-11-05"} -->
+<!-- {"label":"Anl. 1","id":"NOR40177829","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 1**
 **Diagramme für die Bewertung von Dampfkesseln, Druckbehältern und Rohrleitungen**
 (Anm.: Anlage 1 ist als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40058146","since":"2004-11-05"} -->
+<!-- {"label":"Anl. 2","id":"NOR40177830","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 2**
 **Gebundener Teil des Prüfbuches gemäß § 56 Abs. 6**
 (Anm.: Anlage 2 ist als PDF dokumentiert.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40171839","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"Anl. 3","id":"NOR40177831","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 3**
 Sonderbestimmungen
@@ -1881,7 +1881,7 @@ Die Dokumentation hat nach den Bestimmungen des § 60 zu erfolgen.
 Alle bisher in Verwendung stehenden speziellen Prüfprogramme für Löschmittelbehälter für Pulverlöscher verlieren mit dem Inkrafttreten dieser Verordnung ihre Gültigkeit.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40171840","since":"2015-06-25","amended_by":"BGBl. II Nr. 165/2015"} -->
+<!-- {"label":"Anl. 4","id":"NOR40177832","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 4**
 **Technische Regeln und deren Fundstellen**

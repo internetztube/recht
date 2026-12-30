@@ -737,7 +737,7 @@ in österreichisches Recht umgesetzt.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen des MTDGesetzes, BGBl. Nr. 460/1992, Bezug genommen wird, sind diese, sofern nicht anderes bestimmt ist, in der Fassung des MTDGesetzes, BGBl. I Nr. 82/2022, anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40264062","since":"2024-09-01"} -->
+<!-- {"label":"§ 57","id":"NOR40264062","since":"2024-09-01","until":"2035-01-01","next_from":"2035-01-02","next_id":"NOR40264078"} -->
 
 **Strafbestimmungen**
 § 57. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 5000 Euro zu bestrafen, wer

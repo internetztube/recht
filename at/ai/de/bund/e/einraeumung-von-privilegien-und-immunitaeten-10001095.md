@@ -1,0 +1,18 @@
+# Einräumung von Privilegien und Immunitäten
+
+Ordinance, first published BGBl. Nr. 60/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001095) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einraeumung-von-privilegien-und-immunitaeten-10001095.md)
+
+## § 1 Einräumung von Privilegien und Immunitäten
+§ 1. Den ausländischen Delegationen der durch den Vertrag über konventionelle Streitkräfte in Europa eingesetzten Gemeinsamen Beratungsgruppe werden Privilegien und Immunitäten im gleichen Umfang eingeräumt, wie sie den Ständigen Vertretungen und ihren Mitgliedern bei den Vereinten Nationen in Wien auf Grund von bestehenden Verträgen eingeräumt werden.
+Version since 1991-02-09
+
+## § 2 Einräumung von Privilegien und Immunitäten
+§ 2. Dem Büro des Administrators und den Bediensteten des Büros des Administrators der durch den Vertrag über konventionelle Streitkräfte in Europa eingesetzten Gemeinsamen Beratungsgruppe werden Privilegien und Immunitäten im gleichen Umfang eingeräumt, wie sie den Vereinten Nationen in Wien und ihren vergleichbaren Angestellten auf Grund von bestehenden Verträgen eingeräumt werden.
+Version since 1991-02-09
+
+## § 3 Einräumung von Privilegien und Immunitäten
+§ 3. Diese Verordnung tritt mit der endgültigen Beendigung der Tätigkeit der Gemeinsamen Beratungsgruppe außer Kraft.
+Version since 1991-02-09
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

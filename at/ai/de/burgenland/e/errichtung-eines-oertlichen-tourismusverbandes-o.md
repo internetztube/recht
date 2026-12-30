@@ -1,0 +1,10 @@
+# Errichtung eines örtlichen Tourismusverbandes, Oberloisdorf (ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-O)
+
+State law, first published LGBl. Nr. 13/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000521) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-o.md)
+
+## Art. 1 ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-O
+In der Gemeinde Oberloisdorf wird ein örtlicher Tourismusverband errichtet.
+Version since 1999-03-27
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

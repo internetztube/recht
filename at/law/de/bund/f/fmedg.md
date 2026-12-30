@@ -59,7 +59,7 @@ und darüber hinaus die Ursache dieser Krankheit nicht behandelt werden kann.
 (5) Einrichtungen, in denen im Rahmen der Präimplantationsdiagnostik gemäß Abs. 1 genetische Analysen durchgeführt werden, bedürfen insbesondere für die von ihnen in Aussicht genommenen Untersuchungsmethoden, den Untersuchungsinhalt und den Untersuchungsumfang einer Zulassung gemäß § 68 Abs. 3 GTG unter Einbindung des wissenschaftlichen Ausschusses für Genanalyse und Gentherapie gemäß § 88 Abs. 2 Z 2a GTG
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40168513","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 2b","id":"NOR40168513","since":"2015-02-24","until":"2027-03-31","next_from":"2027-04-01","next_id":"NOR40272353","amended_by":"BGBl. I Nr. 35/2015"} -->
 
 **Zellentnahme und -aufbewahrung**
 § 2b. (1) Samen, Eizellen sowie Hoden- und Eierstockgewebe dürfen auch für eine künftige medizinisch unterstützte Fortpflanzung entnommen und aufbewahrt werden, wenn ein körperliches Leiden oder dessen dem Stand der medizinischen Wissenschaft und Erfahrung entsprechende Behandlung eine ernste Gefahr bewirkt, dass eine Schwangerschaft nicht mehr durch Geschlechtsverkehr herbeigeführt werden kann.

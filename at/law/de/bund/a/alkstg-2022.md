@@ -47,7 +47,7 @@ language_status: "official"
 (9) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne daß dies Auswirkungen auf den Steuergegenstand hat, wie durch Einführung zusätzlicher Untergliederungen, so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240781","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40240781","since":"2022-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279856","amended_by":"BGBl. I Nr. 227/2021"} -->
 
 **Steuersätze**
 § 2. (1) Die Alkoholsteuer beträgt 1 200 Euro je 100 l A (Regelsatz).

@@ -1,0 +1,18 @@
+# Abschlussprüfer-Aufsichtsgesetz (APAG)
+
+Federal act, first published BGBl. I Nr. 83/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009615) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apag.md)
+
+Open the part you need:
+
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/1.md): 1. Teil · Begriffsbestimmungen · 2. Teil · Aufgaben und Befugnisse der APAB · Organe · Vorstand · Aufgaben des Vorstandes
+- [§ 8 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/2.md): Ende der Funktion als Vorstand · Aufsichtsrat · Sitzungen und Beschlussfähigkeit des Aufsichtsrates · Aufgaben des Aufsichtsrates · Qualitätsprüfungskommission · Anhörungsrechte der Qualitätsprüfungskommission · Aufsicht über die APAB · Personal · Haftung für  …
+- [§ 21 to § 31](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/3.md): Finanzierung · Rücklage für unvorhergesehene Belastungen · 3. Teil · 2. Abschnitt · Intervalle der Qualitätssicherungsprüfungen · Qualitätssicherungsprüfer · Prüfungsgesellschaften als Qualitätssicherungsprüfer · Qualifizierte Assistenten · Bestellung des Qual …
+- [§ 32 to § 40](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/4.md): Vorzeitige Beendigung der Qualitätssicherungsprüfung · Mitwirkungspflichten · Prüfbericht · Bescheinigung · Vorläufige Bescheinigung · Bescheinigung bei Wiederaufnahme · Anordnung von Maßnahmen · Versagung der Bescheinigung · Widerruf der Bescheinigung
+- [§ 41 to § 54](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/5.md): Entzug der Bescheinigung · Erlöschen der Bescheinigung · 3. Abschnitt · Intervalle von Inspektionen · Anzeigepflichten von Abschlussprüfern und Prüfungsgesellschaften von Unternehmen von öffentlichem Interesse · Bestellung von Inspektoren · Umfang der Inspekti …
+- [§ 55 to § 64](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/6.md): 6. Abschnitt · 7. Abschnitt · 8. Abschnitt · 9. Abschnitt · Meldepflichten für Marktüberwachung und Finanzierung · Meldepflichten von Interessenvertretungen · 10. Abschnitt · 11. Abschnitt · Bemessung von Sanktionen · Bekanntmachung von Sanktionen
+- [§ 65 to § 74](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/7.md): Geldstrafen · Meldung von Verstößen · Europäischer Informationsaustausch von Sanktionen · 12. Abschnitt · 2. Hauptstück · Anerkennung von EUPrüfungsgesellschaften · 2. Abschnitt · Zusammenarbeit mit den anderen zuständigen Stellen der Europäischen Union und de …
+- [§ 75 to § 79](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/8.md): Drittstaaten-Abschlussprüfer von in Österreich börsenotierten Unternehmen aus einem Drittstaat · Drittstaaten-Prüfungsgesellschaften von in Österreich börsenotierten Unternehmen aus einem Drittstaat · Ausnahmen bei Gleichwertigkeit · 4. Abschnitt · 4. Teil
+- [§ 80 to § 87](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apag/9.md): Wechselseitige Hilfeleistungspflichten · Sprachliche Gleichbehandlung · Verhältnis zu anderen Bundesgesetzen · Gebühren- und Abgabenbefreiung · Übergangsbestimmungen · Inkrafttreten · Außerkrafttreten · Vollziehung
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

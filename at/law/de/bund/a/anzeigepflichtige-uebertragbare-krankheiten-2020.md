@@ -13,7 +13,7 @@ language_status: "official"
 # Anzeigepflichtige übertragbare Krankheiten 2020
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40277691","since":"2026-05-09","amended_by":"BGBl. II Nr. 114/2026"} -->
+<!-- {"label":"§ 1","id":"NOR40277691","since":"2026-05-09","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277692","amended_by":"BGBl. II Nr. 114/2026"} -->
 
 § 1. Der Anzeigepflicht nach dem Epidemiegesetz 1950 unterliegen Verdachts-, Erkrankungs- und Todesfälle an Mpox sowie an von Mensch zu Mensch übertragbaren Hanta-Virus-Infektionen.
 

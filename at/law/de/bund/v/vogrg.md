@@ -541,7 +541,7 @@ language_status: "official"
 | Tichoja ..................................................................................................................... | .........................Tihoja |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40130398","since":"2011-07-27","amended_by":"BGBl. I Nr. 46/2011"} -->
+<!-- {"label":"Anl. 2","id":"NOR40130398","since":"2011-07-27","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279995","amended_by":"BGBl. I Nr. 46/2011"} -->
 
 **Anlage 2**
 **(Verfassungsbestimmung)**

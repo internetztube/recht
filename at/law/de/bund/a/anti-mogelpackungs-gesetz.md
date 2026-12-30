@@ -13,13 +13,13 @@ language_status: "official"
 # Anti-Mogelpackungs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40276736","since":"2026-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40276736","since":"2026-04-01","until":"2030-06-30"} -->
 
 **Geltungsbereich**
 § 1. Dieses Bundesgesetz gilt für Unternehmer des Lebensmittel- und des Drogerieeinzelhandels nach Maßgabe des § 2 und 3, welche Waren zum Verkauf an Verbraucherinnen und Verbraucher anbieten. Betriebsstätten mit einer Verkaufsfläche von maximal 400 m2 sind von den Verpflichtungen dieses Bundesgesetzes ausgenommen, sofern diese Betriebsstätten nicht Teil eines Unternehmens mit mehr als fünf Filialen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40276737","since":"2026-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40276737","since":"2026-04-01","until":"2030-06-30"} -->
 
 **Pflicht zur Kennzeichnung**
 § 2. (1) Unternehmer des Lebensmittel- und Drogerieeinzelhandels haben in den Betriebsstätten nach Maßgabe von § 1 und § 3 Waren im Falle einer Verringerung der Menge bei augenscheinlich gleichbleibender Verpackungsgröße, welche zu einem Anstieg des Preises pro Maßeinheit führt, für einen Zeitraum von 60 Tagen ab dem Datum des erstmaligen Angebots der Ware in der jeweiligen Betriebsstätte in seiner verringerten Menge, zu kennzeichnen. Diese Pflicht gilt nicht, wenn der Preis pro Maßeinheit unter drei Prozent angestiegen ist. Diese Pflicht gilt ebenso nicht, sofern eine Kennzeichnung über die Tatsache der Verringerung der Menge ohnehin bereits sichtbar und leserlich an der Verpackung angebracht ist.
@@ -28,14 +28,14 @@ language_status: "official"
 (4) Die Kennzeichnungspflicht nach Abs. 1 gilt nicht für Waren, die im Rahmen von Fernabsatz- und außerhalb von Geschäftsräumen geschlossenen Verträgen (Fern- und Auswärtsgeschäfte) zum Verkauf angeboten werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40276738","since":"2026-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40276738","since":"2026-04-01","until":"2030-06-30"} -->
 
 **Art der Kennzeichnung**
 § 3. (1) Die Kennzeichnung gilt unbeschadet der Bestimmungen des Preisauszeichnungsgesetzes und muss im Fall von Unternehmen mit mehr als fünf Filialen am Produkt oder am Regal oder in unmittelbarer Umgebung erfolgen. Unternehmer mit höchstens fünf Filialen im Sinne des § 1 haben in jenen Betriebsstätten mit mehr als 400m2 Verkaufsfläche ein gut sichtbares und lesbares Informationsschild in der Größe von mindestens DIN A1 im Eingangsbereich anzubringen.
 (2) Die Kennzeichnung hat eine leicht verständliche Angabe über die Tatsache der Verringerung der Menge, wie insbesondere mit dem Hinweis „Achtung: Weniger Inhalt – höherer Preis“, zu enthalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40276739","since":"2026-04-01"} -->
+<!-- {"label":"§ 4","id":"NOR40276739","since":"2026-04-01","until":"2030-06-30"} -->
 
 **Strafbestimmungen**
 § 4. (1) Die Überwachung der Einhaltung der Kennzeichnungspflicht nach diesem Bundesgesetz und die Durchführung von Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
@@ -47,13 +47,13 @@ language_status: "official"
 (7) Die mit der Überwachung der Einhaltung der Pflicht zur Kennzeichnung gemäß §§ 2 und 3 beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen. Dabei ist jede nicht unbedingt notwendige Störung oder Behinderung des Geschäftsbetriebes oder Betriebsablaufes zu vermeiden. Unternehmer sind verpflichtet, die mit der Überwachung der Einhaltung der Kennzeichnungspflicht gem. §§ 2 und 3 beauftragten Organe zu unterstützen, auf Verlangen die für ihre Aufgabenerfüllung erforderlichen Auskünfte zu erteilen und gegebenenfalls Unterlagen über die Einhaltung der § 2 und § 3 bereitzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40276740","since":"2026-04-01"} -->
+<!-- {"label":"§ 5","id":"NOR40276740","since":"2026-04-01","until":"2030-06-30"} -->
 
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Wirtschaft, Energie und Tourismus betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276741","since":"2026-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR40276741","since":"2026-04-01","until":"2030-06-30"} -->
 
 **In- und Außerkrafttreten**
 § 6. Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2026 tritt mit 1. April 2026 in Kraft und tritt mit Ablauf des 30. Juni 2030 außer Kraft.

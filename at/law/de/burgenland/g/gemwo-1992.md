@@ -921,7 +921,7 @@ Der auf dem Stimmzettel an erster Stelle angeführte Wahlwerber erhält als Fakt
 (4) Wenn nach dieser Berechnung zwei oder mehrere wahlwerbende Gruppen auf einen Gemeinderatssitz denselben Anspruch haben, entscheidet das vom Wahlleiter zu ziehende Los.
 
 ## § 71
-<!-- {"label":"§ 71","id":"LBG40028843","since":"2025-12-12","amended_by":"LGBl. Nr. 97/2025"} -->
+<!-- {"label":"§ 71","id":"LBG40028843","since":"2025-12-12","until":"2027-06-30","next_from":"2027-07-01","next_id":"LBG40028849","amended_by":"LGBl. Nr. 97/2025"} -->
 
 **§ 71**
 **Verteilung der Mandate auf die Wahlwerber**
@@ -1117,7 +1117,7 @@ Die Wahl zum Mitglied des Gemeinderates gilt als angenommen, sofern der Gewählt
 (3) Der Verzicht auf das Amt bzw. Mandat wird mit dem Einlangen der Erklärung beim Gemeindeamt (Magistrat) rechtswirksam, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angeführt ist.
 
 ## § 87
-<!-- {"label":"§ 87","id":"LBG40024298","since":"2021-12-24","amended_by":"LGBl. Nr. 92/2021"} -->
+<!-- {"label":"§ 87","id":"LBG40024298","since":"2021-12-24","until":"2027-06-30","next_from":"2027-07-01","next_id":"LBG40028845","amended_by":"LGBl. Nr. 92/2021"} -->
 
 **§ 87**
 **Mandatsverlust eines Mitgliedes des Gemeinderates**

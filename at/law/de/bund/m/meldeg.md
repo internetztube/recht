@@ -250,7 +250,7 @@ innerhalb von fünf Wochen nach dem Ende des Kalenderquartals zu übermitteln.
 (5) Soweit im Zentralen Melderegister gespeicherte personenbezogene Daten zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken übermittelt werden, kommt dem Betroffenen das Recht gemäß Art. 15 DSGVO nicht zu.
 
 ## § 16c
-<!-- {"label":"§ 16c","id":"NOR40247607","since":"2023-10-31","amended_by":"BGBl. I Nr. 173/2022"} -->
+<!-- {"label":"§ 16c","id":"NOR40247607","since":"2023-10-31","next_from":"open","next_id":"NOR40189420","amended_by":"BGBl. I Nr. 173/2022"} -->
 
 **Änderungsdienst**
 § 16c. (1) Soweit Organe einer Gebietskörperschaft, Gemeindeverbände, Gerichtskommissäre oder Sozialversicherungsträger zulässigerweise eine mit bPK ausgestattete, personenbezogene Datenverarbeitung führen, kann der Bundesminister für Inneres diese nach Maßgabe der technischen Möglichkeiten auf Verlangen von Änderungen der im ZMR gespeicherten Daten derart verständigen, dass das verschlüsselte bPK für den jeweiligen Bereich dieses Organs gegen Kostenersatz zur Verfügung gestellt wird. Der Bundesminister für Inneres ist ermächtigt, durch Verordnung insbesondere die nähere organisatorische und technische Ausgestaltung, die Höhe des Kostenersatzes sowie den Zeitpunkt, ab dem der Änderungsdienst zur Verfügung steht, festzulegen. Im Zuge der Aufnahme des Änderungsdienstes kann der Bundesminister für Inneres auf Verlangen zu allen Datensätzen des teilnehmenden Registers, für die ein bPK berechnet wurde, die aktuellen Namen, die akademischen Grade, das Geburtsdatum, den Geburtsort, das Geschlecht, die Staatsangehörigkeit und die Wohnadresse aus dem ZMR übermitteln.

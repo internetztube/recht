@@ -303,7 +303,7 @@ erforderlich und verhältnismäßig ist (Geheimhaltung).
 (Anm.: Abs. 3 aufgehoben durch Z 6, BGBl. I Nr. 52/2017)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40267234","since":"2025-01-01","amended_by":"BGBl. I Nr. 157/2024"} -->
+<!-- {"label":"§ 26","id":"NOR40267234","since":"2025-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280043","amended_by":"BGBl. I Nr. 157/2024"} -->
 
 § 26. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Bezirksgericht zufallenden gerichtlichen Geschäfte sind jeweils im vorhinein für die Zeit vom 1. Jänner bis 31. Dezember (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung der Leiter der einzelnen Gerichtsabteilungen erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind.
 (2) Für die aufgrund ihrer Ernennung oder gemäß § 77 Abs. 3 bis 6 und 8 RStDG oder als Sprengelrichterin oder Sprengelrichter tätigen Richterinnen und Richter kann jeweils eine eigene Gerichtsabteilung eröffnet werden.
@@ -812,7 +812,7 @@ nach überblicksartiger Durchsicht und unter Verzicht auf eine ins Einzelne gehe
 (3) Die Bundesministerin oder der Bundesminister für Justiz hat durch Verordnung zu bestimmen, welche Register und sonstigen Geschäftsbehelfe bei den Gerichten zu führen sowie welche Gattung von Angelegenheiten darin einzutragen sind, welche Organe sie zu führen haben und wie lange sie aufzubewahren oder verfügbar zu halten sind. Die Form und Einrichtung der Register und sonstigen Geschäftsbehelfe, wie bei deren Führung im Einzelnen zu verfahren ist sowie andere interne Vorgaben zu den Anwendungen der Informations- und Kommunikationstechnologie im System eJustiz (eJ) sind im eJ-Online-Handbuch oder in sonstigen Erlässen zu regeln. Das eJ-Online-Handbuch ist in der jeweils aktuellen Fassung über das Intranet der Justiz abrufbar zu halten; die sonstigen Erlässe sind dort zu verlautbaren.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12013009","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 81","id":"NOR12013009","since":"1989-08-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280044","amended_by":"BGBl. Nr. 343/1989"} -->
 
 **Gerichtsacten.**
 **§. 81.**

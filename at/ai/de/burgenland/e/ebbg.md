@@ -1,0 +1,10 @@
+# Burgenländisches Erneuerbaren-Beschleunigungsgesetz (Bgld. EbBG)
+
+State law, first published LGBl. Nr. 42/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001369) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/ebbg.md)
+
+## Art. 1 Bgld. EbBG
+(Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.)
+Version since 2025-09-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

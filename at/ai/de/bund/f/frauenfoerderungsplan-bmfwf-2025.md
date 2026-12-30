@@ -1,0 +1,11 @@
+# Frauenförderungsplan BMFWF 2025
+
+Ordinance, first published BGBl. II Nr. 198/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012962) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/frauenfoerderungsplan-bmfwf-2025.md)
+
+Open the part you need:
+
+- [§ 1 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmfwf-2025/1.md): 1. Hauptstück · Grundsatz · 2. Abschnitt · Gleichbehandlung und Frauenförderung als Teil der Personal- und Organisationsentwicklung · Bevorzugte Aufnahme und Besetzung von Führungspositionen · Einbindung in Personalauswahlverfahren · Schutz der Würde des Mensc …
+- [§ 20 to Anl. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmfwf-2025/2.md): 4. Abschnitt · 3. Hauptstück · Anlage 1 Zentralstelle (Sektionen Präs, I und II) · Anlage 2 Nachgeordnete Dienststellen UG 31 · Anlage 3 Sektion III und Anwaltschaft für Gleichbehandlungsfragen · Anlage 4 Bundesinstitut für Erwachsenenbildung (bifeb) sowie Abt …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

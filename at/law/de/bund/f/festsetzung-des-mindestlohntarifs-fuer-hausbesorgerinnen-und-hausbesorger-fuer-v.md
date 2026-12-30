@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Vorarlberg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273035","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273035","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für Hausbesorgerinnen und Hausbesorger – Vorarlberg**
@@ -26,7 +26,7 @@ language_status: "official"
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273036","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273036","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach §§ 3 und 4 Abs. 1 Hausbesorgergesetz**
 § 2. (1) Die Höhe des monatlichen Entgeltes für die Dienstleistungen gemäß §§ 3 und 4 Abs. 1 des Hausbesorgergesetzes ist aus der Summe der in Z 1 bis 3 festgesetzten Entgeltanteilen zu ermitteln. Als Entgeltanteile werden festgesetzt:
@@ -38,7 +38,7 @@ language_status: "official"
 (4) Die sich aus Abs. 1 und 2 ergebende Gesamtsumme ist auf den nächsthöheren vollen Cent zu runden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273037","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273037","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach § 4 Abs. 3 Hausbesorgergesetz**
 § 3. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebührt neben dem Entgelt, das ihr bzw. ihm aufgrund der §§ 7 Abs. 1 und 12 des Hausbesorgergesetzes zugesichert ist, bei folgenden an einem Haus durchgeführten Arbeiten nachstehendes Entgelt, wobei sich dieses zusätzliche Entgelt aus der Summe für die Wohnnutzflächen, andere Räumlichkeiten, Gehsteige, sonstigen begehbaren Flächen und der Aufzugsbetreuung zusammensetzt.
@@ -62,13 +62,13 @@ language_status: "official"
 (9) Für die Betreuung einer maschinellen Waschküche mit bis zu vier Maschinen (Waschmaschinen, Trockenmaschinen, Bügelmaschinen u.ä.) gebühren pro Waschküche 76,40 € monatlich; dasselbe Entgelt gebührt sinngemäß für Räume, in denen nur Trocken- oder Bügelmaschinen u.ä. installiert sind. Für die Betreuung einer maschinellen Waschküche mit mehr als vier Maschinen gebührt das doppelte Entgelt. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benutzung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273038","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273038","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Gehsteigbetreuung**
 § 4. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteig bzw. Fläche die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273039","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273039","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -76,13 +76,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273040","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273040","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273041","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273041","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 3. Dezember 2024, M 14/2024/XXVI/99/14, BGBl. II Nr. 341/2024, und tritt mit 1. Jänner 2026 in Kraft.

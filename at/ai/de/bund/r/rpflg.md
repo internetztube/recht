@@ -1,0 +1,14 @@
+# Rechtspflegergesetz (RpflG)
+
+Federal act, first published BGBl. Nr. 560/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002703) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rpflg.md)
+
+Open the part you need:
+
+- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rpflg/1.md): I. ABSCHNITT · Arbeitsgebiete · Voraussetzungen der Übertragung · Urkunde · Verwendung · Geschäftsverteilung · Ablehnung · Weisungsrecht des Richters · Erledigung durch den Richter · Vorlagepflicht
+- [§ 11 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rpflg/2.md): Anfechtbarkeit der Entscheidungen des Rechtspflegers · Vorstellung an den Richter · Ausfertigungen · Dienststellung und Dienstaufsicht · Aberkennung der Befugnis · II. ABSCHNITT
+- [§ 17 to § 20](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rpflg/3.md): Wirkungskreis in Zivilprozeß- und Exekutionssachen · Wirkungskreis in Insolvenzsachen · Wirkungskreis in Verlassenschaftssachen · Wirkungskreis in Kindschafts-, Erwachsenenschutz- und Kuratelsangelegenheiten · Wirkungskreis in Angelegenheiten des Gerichtserlag …
+- [§ 21 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rpflg/4.md): Wirkungskreis in Grundbuchs- und Schiffsregistersachen · Wirkungskreis in Sachen des Firmenbuchs · III. ABSCHNITT · Zulassung · Gegenstand und Dauer der Ausbildung · Ablauf des Ausbildungsdienstes · Ausbildung für ein weiteres Arbeitsgebiet · Verwendung bei Ge …
+- [§ 34 to Art. 96](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rpflg/5.md): Prüfungstermine · Prüfungsurlaub · Bestellung der Prüfungskommissäre · Zusammensetzung der Prüfungskommission · Form und Gegenstand der Prüfungen · Schriftliche Prüfung · Mündliche Prüfung · Ergebnis der Prüfung · Wiederholung der Prüfung · Übertragung der Abh …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

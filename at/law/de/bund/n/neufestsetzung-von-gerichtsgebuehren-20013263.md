@@ -13,7 +13,7 @@ language_status: "official"
 # Neufestsetzung von Gerichtsgebühren
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40280398","since":"2026-08-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40280398","since":"2026-08-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280400"} -->
 
 **Artikel I**
 **Änderung des Gerichtsgebührengesetzes**

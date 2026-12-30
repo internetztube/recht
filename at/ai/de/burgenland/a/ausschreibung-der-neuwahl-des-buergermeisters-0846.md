@@ -1,0 +1,22 @@
+# Ausschreibung der Neuwahl des Bürgermeisters für die Gemeinde Rauchwart (AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0846)
+
+State law, first published LGBl. Nr. 43/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000846) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0846.md)
+
+## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0846
+**§ 1**
+Für die Gemeinde Rauchwart wird die Neuwahl des Bürgermeisters ausgeschrieben.
+Version since 2011-06-15
+
+## § 2 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0846
+**§ 2**
+(1) Als Wahltag wird der 11. September 2011 festgelegt.
+(2) Als Tag der engeren Wahl wird der 9. Oktober 2011 bestimmt.
+Version since 2011-06-15
+
+## § 3 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0846
+**§ 3**
+Stichtag für die Neuwahl des Bürgermeisters ist der 14. Juni 2011.
+Version since 2011-06-15
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

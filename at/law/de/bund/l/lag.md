@@ -1108,7 +1108,7 @@ Anm. 1: Art. 7 Z 2 der Novelle BGBl. I Nr. 64/2024 lautet: „Im § 87 Abs. 5 wi
 (4) Rückzahlungen der bzw. des Anwartschaftsberechtigten nach Abs. 2, die gemäß § 69 ASVG nicht mehr an die Arbeitgeberin bzw. den Arbeitgeber zurückzuzahlen sind, sind den Veranlagungserträgen nach § 93 Abs. 9 zuzuweisen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40232714","since":"2021-07-01"} -->
+<!-- {"label":"§ 95","id":"NOR40232714","since":"2021-07-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280860"} -->
 
 **Verfügungsmöglichkeiten der Anwartschaftsberechtigten über die Abfertigung**
 § 95. (1) Nach Beendigung des Arbeitsverhältnisses kann die bzw. der Anwartschaftsberechtigte, ausgenommen in den in § 93 Abs. 2 genannten Fällen,

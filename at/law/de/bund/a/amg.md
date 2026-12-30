@@ -2413,7 +2413,7 @@ zu öffnen, um die benötigten Dosen auszueinzeln bzw. zu stückeln.
 Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 
 ## § 94k
-<!-- {"label":"§ 94k","id":"NOR40259210","since":"2024-01-01","amended_by":"BGBl. I Nr. 193/2023"} -->
+<!-- {"label":"§ 94k","id":"NOR40259210","since":"2024-01-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 193/2023"} -->
 
 **Übergangsregelungen zur Novelle BGBl. I Nr. 193/2023**
 § 94k. (1) Wird der Zulassungsinhaber, der Inhaber einer Registrierung, der Arzneimittel-Großhändler oder Arzneimittel-Vollgroßhändler auf Grund einer Verordnung gemäß § 57a Abs. 2 zur Bevorratung von Arzneispezialitäten verpflichtet, gebührt ihm auf Antrag eine Entschädigung für die dadurch entstandenen, über die für die Deckung des Bedarfs der Patienten im Inland übliche Bevorratung hinausgehenden, Mehrkosten.
@@ -2426,7 +2426,7 @@ Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 (6) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Vorgaben zur Berechnung der Mehrkosten und die entsprechenden Nachweise sowie zum Verfahren erlassen.
 
 ## § 94l
-<!-- {"label":"§ 94l","id":"NOR40259211","since":"2024-01-01","amended_by":"BGBl. I Nr. 193/2023"} -->
+<!-- {"label":"§ 94l","id":"NOR40259211","since":"2024-01-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 193/2023"} -->
 
 § 94l. (1) Wird der Arzneimittel-Großhändler oder Arzneimittel-Vollgroßhändler auf Grund einer Verordnung gemäß § 57a Abs. 3 zur Bevorratung von Wirk- oder Hilfsstoffen verpflichtet, gebührt ihm auf Antrag eine Entschädigung für die Kosten von auf Grund einer Überschreitung des Verfalldatums nicht abgegebener Wirkstoffe.
 (2) Kosten gemäß Abs. 1 sind

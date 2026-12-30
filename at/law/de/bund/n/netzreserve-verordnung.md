@@ -13,7 +13,7 @@ language_status: "official"
 # Netzreserve-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40276373","since":"2026-02-28"} -->
+<!-- {"label":"§ 1","id":"NOR40276373","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Regelungsgegenstand**
 § 1. Diese Verordnung trifft in Abänderung der § 6 und § 143 bis § 146 ElWG
@@ -21,7 +21,7 @@ language_status: "official"
 - 2. technische Anpassungen im Rahmen des beihilferechtlichen Genehmigungsbeschlusses vom 6. Oktober 2025, SA.113090, ABl. C/2025/6369 vom 26.11.2025.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40276374","since":"2026-02-28"} -->
+<!-- {"label":"§ 2","id":"NOR40276374","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Besondere Begriffsbestimmungen für die Netzreserve sowie Toleranzbandbreite**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
@@ -40,7 +40,7 @@ Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG.
 (2) Ein Betreiber einer Stromerzeugungsanlage kann nach Abgabe einer temporären saisonalen Stilllegungsmeldung gemäß § 3 eigenständig entscheiden, ob die Nichtverfügbarkeit der Anlage im Markt am 1. April, 1. Mai oder 1. Juni beginnt und ob sie am 31. August, 30. September oder 31. Oktober endet. Hat ein Betreiber einer Stromerzeugungsanlage nach Abgabe einer temporären saisonalen Stilllegungsmeldung einen saisonalen oder monatlichen Netzreservevertrag abgeschlossen, kann er dessen Vollziehung im Zeitraum der Toleranzbandbreite aussetzen, wobei die Verpflichtung zur Verfügbarhaltung für das Engpassmanagement für den ursprünglichen Vertragszeitraum bestehen bleibt (§ 4 Abs. 10). Betreiber von Stromerzeugungsanlagen, die eine ihnen eingeräumte Toleranzbandbreite in Anspruch nehmen wollen, haben dies dem Regelzonenführer sowie der Behörde bis zum Monatsersten des vor der Inanspruchnahme liegenden Monats anzuzeigen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40276375","since":"2026-02-28"} -->
+<!-- {"label":"§ 3","id":"NOR40276375","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Anzeigepflichten gemäß § 143 ElWG**
 § 3. (1) Betreiber von inländischen Stromerzeugungsanlagen mit einer Engpassleistung von mehr als 1 MW sowie Betreiber von Energiespeicheranlagen mit einer Engpassleistung in Einspeiserichtung von mindestens 1 MW sind verpflichtet, jährlich bis zum 31. Dezember temporäre, temporäre saisonale und endgültige Stilllegungen ihrer Anlage oder von Teilkapazitäten ihrer Anlage, wenn diese 1 MW oder größer sind, für den Zeitraum ab dem 1. Oktober des darauffolgenden Kalenderjahres dem Regelzonenführer und der Regulierungsbehörde verbindlich anzuzeigen. Mindestinhalte der Anzeige sind:
@@ -51,7 +51,7 @@ Im Übrigen gelten die Begriffsbestimmungen gemäß § 6 ElWG.
 (2) Der Regelzonenführer kann die in der Methode festgelegten sowie technisch sinnvollen Eingangsdaten bzw. Annahmen für Szenarien gemäß § 143 Abs. 4 ElWG auch nach dem 30. September, spätestens jedoch bis 30. November bei der Regulierungsbehörde einreichen, um die technisch-operativen Erkenntnisse aus der Ex-Post-Analyse gemäß § 7 Abs. 2 optimal berücksichtigen zu können.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40276564","since":"2026-03-14","amended_by":"BGBl. II Nr. 46/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40276564","since":"2026-03-14","until":"2031-12-30","amended_by":"BGBl. II Nr. 46/2026"} -->
 
 **Jährliche Ausschreibung**
 § 4. (1) Betragen die Stilllegungsmeldungen gemäß § 3 Abs. 1 mehr als das Eineinhalbfache des festgestellten Netzreservebedarfs abzüglich des über die Flexibilitätsplattform zu beschaffenden Anteils der Netzreserve gemäß § 5, hat der Regelzonenführer den Netzreservebedarf jährlich in einem transparenten, nichtdiskriminierenden und marktorientierten Ausschreibungsverfahren gemäß den nachstehenden Absätzen sowie durch Einholung und Nutzung von Angeboten über die Flexibilitätsplattform gemäß § 5 zu beschaffen. Teilnahmeberechtigte Anbieter im Ausschreibungsverfahren sind:
@@ -80,14 +80,14 @@ Auf den Abschluss eines Netzreservevertrags besteht gemäß § 144 Abs. 7 ElWG k
 (11) Die Betreiber, mit denen ein Netzreservevertrag gemäß Abs. 7 und 8 abgeschlossen wurde, können einmalig pro Vertrag die Anwendung des Verbots der Marktteilnahme gemäß § 4 Abs. 9 aussetzen. In diesem Fall ist die Anlage, unter Entfall des Entgelts, weiterhin für das Engpassmanagement verfügbar zu halten und es sind dem Regelzonenführer alle für die Netzreserve bezogenen Entgelte rückzuerstatten bzw. zurückzubehalten, mit Ausnahme der von der Regulierungsbehörde ermittelten angemessenen wirtschaftlichen Nachteile und Kosten gemäß § 145 Abs. 3 und 4 ElWG in Verbindung mit § 6. Die Marktteilnahme in diesem Zeitraum ist in Abweichung von § 144 Abs. 9 ElWG zulässig. Die Vertragsaussetzung ist dem Regelzonenführer und der Regulierungsbehörde bis zum Monatsersten des Vormonats anzuzeigen. Wurde der Vertrag auf diese Weise ausgesetzt, ist eine Rückkehr in die Abgeltung nicht mehr möglich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40276377","since":"2026-02-28"} -->
+<!-- {"label":"§ 5","id":"NOR40276377","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Ausschreibungen über die Flexibilitätsplattform**
 § 5. (1) Der Regelzonenführer hat ab Verfügbarkeit der in § 139 Abs. 3 ElWG näher spezifizierten Flexibilitätsleistung unter Heranziehung der Beschaffungsmodalitäten der Flexibilitätsplattform gemäß § 142 ElWG Produkte für Erzeuger oder Energiespeicheranlagen mit weniger als 1 MW Engpassleistung, Verbrauchsanlagen, unabhängig von deren Kapazität, und Aggregatoren gemäß § 4 Abs. 1 Z 3 auszuschreiben. Der Netzreservebedarf kann auf der Flexibilitätsplattform in Form von Produkten mit frei bestimmten Laufzeiten, jedoch mit einer maximalen Laufzeit von einem Monat, entsprechend den Methoden und Annahmen gemäß § 142 Abs. 3 ElWG beschafft werden.
 (2) Der über die monatliche Ausschreibung auf der Flexibilitätsplattform zu beschaffende Anteil des Netzreservebedarfs richtet sich nach Höhe und Verfügbarkeit erwarteter, sowie historischer Angebote auf der Flexibilitätsplattform. Der Regelzonenführer hat die Höhe des Anteils mit der Regulierungsbehörde abzustimmen; dieser wird für das erste Ausschreibungsjahr mit maximal 40 MW festgelegt. Die Ausschreibungsmenge über die Flexibilitätsplattform für die Folgejahre ist durch den Regelzonenführer in Abstimmung mit der Regulierungsbehörde auf Basis der bisherigen Nutzung festzulegen und jährlich bis zum 15. Dezember zu veröffentlichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276378","since":"2026-02-28"} -->
+<!-- {"label":"§ 6","id":"NOR40276378","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Stilllegungsverbot gemäß § 145 ElWG**
 § 6. (1) Die Regulierungsbehörde kann gegenüber Betreibern geeigneter inländischer Stromerzeugungsanlagen mit Ausnahme von Aggregatoren, die keine Stromerzeugungseinheiten mit einer Engpassleistung größer als 1 MW aggregieren, nach den Vorgaben der Abs. 2 und 3 Stilllegungsverbote gemäß § 145 ElWG aussprechen, wenn
@@ -102,14 +102,14 @@ Spricht die Regulierungsbehörde Stilllegungsverbote gemäß § 145 ElWG aus, si
 (5) Der Regelzonenführer hat Anlagen gemäß § 4 Abs. 1 Z 2, 3 und 4, die nicht zur Abgabe ihrer Aufwendungen und Kosten gemäß Abs. 2 aufgefordert wurden, einzuladen, Angebote unter sinngemäßer Anwendung des § 4 Abs. 5 und 6 abzugeben. Die Angebote sind mit den Ergebnissen einer Kostenprüfung gemäß Abs. 2 durch den Regelzonenführer zu vergleichen und alle Anlagen sind nach den erfolgten Kostenangaben unter Berücksichtigung der Wirksamkeit zu reihen. Der Regelzonenführer hat sodann gemäß § 4 Abs. 7 vorzugehen. Soweit eine Kontrahierung von Geboten gemäß Satz 1 erfolgt, gilt § 4 Abs. 8 bis 11 sinngemäß.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40276379","since":"2026-02-28"} -->
+<!-- {"label":"§ 7","id":"NOR40276379","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Monitoring**
 § 7. (1) Die Ergebnisse des Berichts gemäß § 144 Abs. 10 ElWG („Wettbewerbsbericht Netzreserve“) sind bei der Erstellung der Methode, bei der Ausgestaltung der technischen Eignungskriterien und der Beschaffung der Netzreserve gemäß den §§ 3 bis 6 sowie der Ausgestaltung der Netzreserveverträge zu berücksichtigen. Sollte der Bericht gemäß § 144 Abs. 10 ElWG („Wettbewerbsbericht Netzreserve“) einen Änderungsbedarf der Methode erforderlich machen, so hat der Regelzonenführer binnen zwei Monaten einen Entwurf für eine Änderung der Methode bei der Regulierungsbehörde einzureichen. Diese Frist kann durch die Regulierungsbehörde erstreckt werden.
 (2) Der Regelzonenführer hat jährlich bis längstens 14. August eine Ex-Post-Analyse über die Entwicklungen des Bedarfs, der Häufigkeit, der Wirksamkeit und der Ursachen der Engpassmanagementabrufe vom 1. Juli des Vorjahrs zumindest bis zum 30. Juni des laufenden Jahres, samt den jeweils vorliegenden energiewirtschaftlichen Besonderheiten für die systemkritischsten Fälle, unter Berücksichtigung des Berichts gemäß Art. 13 Abs. 4 der Verordnung (EU) 2019/943 durchzuführen, darüber der Regulierungsbehörde zu berichten und die Analyse in geeigneter Weise zu veröffentlichen. Dabei sind insbesondere mindestens jeweils fünf netztechnisch relevante Situationen der Winter- und Sommersaison zu analysieren, in denen das Ziel der Netz- und Versorgungssicherheit gemäß § 5 Abs. 1 Z 6 ElWG ohne den Einsatz von Netzreserve gefährdet gewesen wäre, sowie darzulegen, welche ähnlichen Situationen in der Systemanalyse zur Feststellung des Bedarfs an flexibler Leistung identifiziert wurden. In diesem Zusammenhang soll auch eine Analyse über die Häufigkeit des Auftretens der in der Systemanalyse angenommenen Situationen in der Realität durchgeführt werden und die Unterschiede zwischen den aufgetretenen und simulierten Situationen ausgewertet werden. Es sollen die im Analysezeitraum gemäß dem ersten Satz vorliegenden energiewirtschaftlichen Rahmenbedingungen und deren Auswirkungen auf das Engpassmanagement im Kontext zu den gewählten technisch sinnvollen Eingangsdaten sowie Annahmen für Szenarien der Systemanalyse zur Bedarfsableitung analysiert werden. Weiters soll eine Gegenüberstellung der tatsächlichen Engpassmanagementabrufe betreffend Abrufkosten, Anzahl an Tagen an denen Engpassmanagement notwendig ist, sowie Energiemengen gegenüber den Annahmen bzw. Ergebnissen in der Systemanalyse für den gegenständlichen Zeitraum durchgeführt und eine saisonale Auswertung dieser mindestens auf monatlicher Basis vorgenommen werden. Darüber hinaus ist der maximale zeitgleiche Abruf an Netzreserve im gegenständlichen Zeitraum auszuweisen. Die Ex-Post-Analyse ist der Regulierungsbehörde zu übermitteln und für zukünftige Prognosen, insbesondere für die Feststellung des Bedarfes für das kommende Jahr im Sinne einer kostenoptimierten Beschaffung, zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40276380","since":"2026-02-28"} -->
+<!-- {"label":"§ 8","id":"NOR40276380","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Übergangsbestimmungen**
 § 8. (1) Betreiber von inländischen Stromerzeugungsanlagen mit einer Engpassleistung von 1 MW bis 20 MW sowie Betreiber von Energiespeicheranlagen mit einer Engpassleistung in Einspeiserichtung von mindestens 1 MW haben ihre Stilllegungsmeldungen gemäß § 143 ElWG in der Fassung des § 3 Abs. 1 für das Netzreservejahr 2026/27 bis zum Ende der Interessensbekundung 2026 abzugeben.
@@ -117,7 +117,7 @@ Spricht die Regulierungsbehörde Stilllegungsverbote gemäß § 145 ElWG aus, si
 (3) Der Regelzonenführer hat für den Zeitraum 1. Jänner 2025 bis zumindest 30. Juni 2026 eine Ex-Post-Analyse gemäß § 7 Abs. 2 bis 14. August 2026 durchzuführen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40276381","since":"2026-02-28"} -->
+<!-- {"label":"§ 9","id":"NOR40276381","since":"2026-02-28","until":"2031-12-30"} -->
 
 **Inkrafttreten**
 § 9. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2031 außer Kraft.

@@ -1,0 +1,43 @@
+# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Mai 2012
+
+Ordinance, first published BGBl. II Nr. 151/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007819) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20007819.md)
+
+## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Mai 2012
+Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Mai 2012 wie folgt festgesetzt:
+| Abu Dhabi | 2 | Chicago | 1 | Kuala Lumpur | - | Padua | 5 |
+| Abuja | 6 | Chişinău | - | Kuwait | - | Paris | 14 |
+| Addis Abeba | - | Dakar | 24 | Lagos | 10 | Peking | 33 |
+| Agram | - | Damaskus | - | Laibach | - | Podgorica | - |
+| Algier | - | Den Haag | 11 | Lemberg | - | Prag | 19 |
+| Almaty | 4 | Doha | - | Lima | 5 | Pressburg | 16 |
+| Amman | 7 | Dublin | 13 | Lissabon | 7 | Pretoria | - |
+| Ankara | - | Duino | 5 | London | 15 | Prishtina | - |
+| Astana | 4 | Ferney-Voltaire | 6 | Los Angeles | 2 | Querétaro | - |
+| Athen | 12 | Frankfurt | 8 | Luxemburg | 8 | Rabat | - |
+| Bagdad | 40 | Genf | 48 | Lyon | 6 | Riga | 14 |
+| Baku | 29 | Guangzhou | 26 | Madrid | 9 | Rio de Janeiro | 26 |
+| Bangkok | 3 | Guatemala | - | Mailand | 18 | Riyadh | - |
+| Barcelona | 9 | Hamburg | 6 | Manila | - | Rom | 15 |
+| Beirut | 3 | Hanoi | - | Maskat | - | Sankt Petersburg | 26 |
+| Belgrad | - | Harare | 15 | Mediasch | - | Santiago de Chile | 3 |
+| Berlin | 7 | Havanna | 3 | Mexiko | - | Santo Domingo | - |
+| Bern | 45 | Helsinki | 15 | Montreal | 13 | Sao Paulo | 29 |
+| Bogotá | 9 | Hongkong | 19 | Moskau | 46 | Sarajewo | - |
+| Bonn | 5 | Islamabad | - | Mostar | - | Seoul | 16 |
+| Brasilia | 18 | Istanbul | - | München | 6 | Shanghai | 31 |
+| Brüssel | 11 | Jakarta | 9 | Nairobi | 12 | Shkodra | - |
+| Budapest | - | Jeddah | - | Ndjamena | 40 | Singapur | 39 |
+| Buenos Aires | - | Johannesburg | - | New Delhi | - | Skopje | - |
+| Bukarest | - | Kairo | - | New York | 10 | Sofia | - |
+| Calgary | 10 | Kapstadt | - | Nikosia | 4 | Stockholm | 18 |
+| Canberra | 32 | Kiew | - | Odessa | - | Strassburg | 4 |
+| Caracas | - | Kopenhagen | 37 | Oslo | 44 | Sydney | 40 |
+| Casablanca | - | Krakau | - | Ottawa | 6 | Taipei | 10 |
+| Tallinn | 2 | Tirana | - | Tunis | - | Wilna | 5 |
+| Teheran | - | Tokio | 63 | Valletta | 7 | Zürich | 51 |
+| Tel Aviv | 18 | Toronto | 14 | Warschau | - |
+| Tiflis | - | Tripolis | - | Washington | - |
+Version since 2012-05-04
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

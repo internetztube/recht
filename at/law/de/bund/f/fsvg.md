@@ -107,7 +107,7 @@ Angehörige der Orden und Kongregationen der Katholischen Kirche sowie der Ansta
 § 7. Übt ein in der Pensionsversicherung nach § 2 Pflichtversicherter zugleich auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz begründet und übersteigt die Summe der Beitragsgrundlagen die Höchstbeitragsgrundlage, so ist Beitragsgrundlage in der Pensionsversicherung nach § 2 nur der Betrag, der im Rahmen der Höchstbeitragsgrundlage verhältnismäßig dem Anteil der Einkünfte aus der die Pflichtversicherung in der Pensionsversicherung nach § 2 begründenden Erwerbstätigkeit an den Gesamteinkünften entspricht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40060190","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 8","id":"NOR40060190","since":"2005-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280819","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Beiträge in der Pensionsversicherung**
 § 8. Als Beitrag zur Pensionsversicherung haben für die Dauer der Versicherung die Pflichtversicherten und die Weiterversicherten 22,8% der Beitragsgrundlage zu leisten. Davon entfallen auf die Versicherten 20% und auf den Bund 2,8% als Partnerleistung. § 33 Abs. 9 GSVG ist anzuwenden.

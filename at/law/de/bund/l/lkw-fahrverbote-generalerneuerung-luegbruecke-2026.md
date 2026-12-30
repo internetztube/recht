@@ -13,7 +13,7 @@ language_status: "official"
 # Lkw-Fahrverbote Generalerneuerung Luegbrücke 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40276795","since":"2026-03-28","amended_by":"BGBl. II Nr. 70/2026"} -->
+<!-- {"label":"§ 1","id":"NOR40276795","since":"2026-03-28","until":"2026-12-31","amended_by":"BGBl. II Nr. 70/2026"} -->
 
 § 1. (1) Das Fahren mit Lastkraftwagen oder Sattelkraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 7,5 t und von Lastkraftwagen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte beider Fahrzeuge mehr als 7,5 t beträgt, ist auf der A 12 Inntal Autobahn, der A 13 Brenner Autobahn und der A 14 Rheintal/Walgau Autobahn,
   - a) an allen Samstagen vom 10. Jänner 2026 bis einschließlich 14. März 2026, am Samstag 28. März 2026, sowie an allen Samstagen vom 23. Mai 2026 bis einschließlich 6. Juni 2026 und an allen Samstagen vom 27. Juni 2026 bis einschließlich 26. September 2026 sowie am Samstag 3. Oktober 2026 jeweils in der Zeit von 7 bis 15 Uhr und
@@ -25,7 +25,7 @@ verboten, wenn das Ziel der Fahrt über den Autobahnabschnitt Anschlussstelle N�
 verboten, wenn das Ziel der Fahrt über den Autobahnabschnitt Anschlussstelle Brenner Nord bis Anschlussstelle Nößlach in Fahrtrichtung Innsbruck erreicht werden soll.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40274970","since":"2025-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40274970","since":"2025-12-31","until":"2026-12-31"} -->
 
 § 2. Ausgenommen von den in § 1 genannten Fahrverboten sind:
 - 1. Fahrten, die ausschließlich der Beförderung von Schlacht- oder Stechvieh, von Postsendungen sowie periodischen Druckwerken, der Getränkeversorgung in Ausflugsgebieten, der unaufschiebbaren Belieferung von Tankstellen, gastronomischen Betrieben und Veranstaltungen oder Reparaturen an Kühlanlagen, dem Abschleppdienst, der Pannenhilfe, dem Einsatz in Katastrophenfällen, der medizinischen Versorgung, dem Einsatz von Fahrzeugen des Straßenerhalters oder von Fahrzeugen in seinem Auftrag zur Aufrechterhaltung des Straßenverkehrs, dem Straßen- oder Bahnbau, dem Einsatz von Fahrzeugen des öffentlichen Sicherheitsdienstes, der Feuerwehr, der Müllabfuhr, der Entsorgung von Abfällen, dem Betrieb von Kläranlagen oder dem Einsatz von Fahrzeugen eines Linienverkehrsunternehmers zur Aufrechterhaltung des regelmäßigen Linienverkehrs dienen, sowie Fahrten mit Fahrzeugen nach Schaustellerart (§ 2 Abs. 1 Z 42 KFG 1967), Fahrten mit Fahrzeugen der Berufsgruppe der Beleuchter und Beschaller zum und vom Ort der Auftragserfüllung, Fahrten gemäß § 42 Abs. 3a StVO 1960, unaufschiebbare Fahrten mit Lastkraftwagen, Sattelkraftfahrzeugen oder Lastkraftwagen mit Anhängern des Bundesheeres oder ausländischer Truppen, die sich auf Grund des Truppenaufenthaltsgesetzes, BGBl. I Nr. 57/2001, in Österreich aufhalten oder Fahrten von Hilfstransporten anerkannter Organisationen;
@@ -33,6 +33,6 @@ verboten, wenn das Ziel der Fahrt über den Autobahnabschnitt Anschlussstelle Br
 - 3. Fahrten im kombinierten Güterverkehr Schiene-Straße vom Versender bis zum nächstgelegenen technisch geeigneten Verladebahnhof oder vom nächstgelegenen technisch geeigneten Entladebahnhof bis zum Empfänger und zurück zum nächsten Verladebahnhof, sofern ein vollständig ausgefülltes Dokument mitgeführt wird, aus dem hervorgeht, dass das Fahrzeug oder dessen Aufbauten (Wechselbehälter, Container) mit der Eisenbahn befördert werden oder bereits befördert wurden; dies gilt im kombinierten Güterverkehr Wasser-Straße sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40274971","since":"2025-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR40274971","since":"2025-12-31","until":"2026-12-31"} -->
 
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.

@@ -1,0 +1,11 @@
+# Resilienz kritischer Einrichtungen-Verordnung (RKEV)
+
+Ordinance, first published BGBl. II Nr. 91/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013149) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rkev.md)
+
+Open the part you need:
+
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rkev/1.md): 1. Abschnitt · Begriffsbestimmungen · 2. Abschnitt · Sektor Verkehr · Sektor Bankwesen · Sektor Finanzmarktinfrastrukturen · Sektor Gesundheit
+- [§ 8 to § 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rkev/2.md): Gesundheitsdienstleister · Sektor Trinkwasser · Sektor Abwasser · Sektor Digitale Infrastruktur · Sektor öffentliche Verwaltung · Sektor Weltraum · Sektor Produktion, Verarbeitung und Vertrieb von Lebensmitteln · 3. Abschnitt · Inkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

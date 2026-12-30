@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273662","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40273662","since":"2026-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40273663","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 - (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40278450","since":"2026-06-12","amended_by":"BGBl. I Nr. 43/2026"} -->
+<!-- {"label":"§ 14","id":"NOR40278450","since":"2026-06-12","until":"2027-07-09","next_from":"2027-07-10","next_id":"NOR40281470","amended_by":"BGBl. I Nr. 43/2026"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -817,7 +817,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40254882","since":"2023-10-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40254882","since":"2023-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40273687","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer Übersetzung durch einen allgemein beeideten und gerichtlich zertifizierten Dolmetscher, beim Finanzamt Österreich anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt Österreich hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Verpflichtung zur Selbstberechnung (§ 33 Tarifpost 5 Abs. 5) oder die Bewilligung zur Selbstberechnung (§ 3 Abs. 4) oder wird von der Befugnis zur Selbstberechnung (§ 3 Abs. 4a) Gebrauch gemacht, so entfällt für die übrigen die Anzeigepflicht.
@@ -829,7 +829,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt Österreich nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40273691","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 33","id":"NOR40273691","since":"2025-12-24","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40273692","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -940,7 +940,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 4. Finanzwechsel und deren Prolongationen über Forderungen aus Ausfuhrgeschäften und Kreditverträgen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, sofern sie von einem Bevollmächtigten des Bundes im Sinne des § 5 Abs. 1 Ausfuhrförderungsgesetz 1981 mit einem Vermerk über das Vorliegen der Voraussetzungen für die Gebührenfreiheit nach dieser Bestimmung versehen sind.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40246227","since":"2022-10-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40246227","since":"2022-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40273689","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **IV. Abschnitt.**
 **Schlußbestimmungen.**

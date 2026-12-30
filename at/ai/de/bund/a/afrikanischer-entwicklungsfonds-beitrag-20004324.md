@@ -1,0 +1,14 @@
+# Afrikanischer Entwicklungsfonds - Beitrag
+
+Federal act, first published BGBl. I Nr. 109/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004324) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/afrikanischer-entwicklungsfonds-beitrag-20004324.md)
+
+## § 1 Afrikanischer Entwicklungsfonds - Beitrag
+§ 1. Der Bund beteiligt sich an der 10. allgemeinen Wiederauffüllung des Afrikanischen Entwicklungsfonds mit einem Betrag in Höhe von 67 755 379 EUR.
+Version since 2005-10-15
+
+## § 2 Afrikanischer Entwicklungsfonds - Beitrag
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 2005-10-15
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

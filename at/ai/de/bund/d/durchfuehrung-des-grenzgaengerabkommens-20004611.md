@@ -1,0 +1,14 @@
+# Durchführung des Grenzgängerabkommens
+
+Ordinance, first published BGBl. III Nr. 30/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004611) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-grenzgaengerabkommens-20004611.md)
+
+## § 1 Durchführung des Grenzgängerabkommens
+§ 1. Über Anträge und über die Entziehung von Zulassung nach dem Grenzgängerabkommen entscheidet die nach dem Ort der Beschäftigung des Grenzgängers zuständige regionale Geschäftsstelle des Arbeitsmarktservice. Liegt noch keine Beschäftigung vor, ist der Ort der beabsichtigten Beschäftigung maßgeblich.
+Version since 2006-02-17
+
+## § 2 Durchführung des Grenzgängerabkommens
+§ 2. Über Berufungen gegen Bescheide der regionalen Geschäftsstellen gemäß Abs. 1 entscheidet die zuständige Landesgeschäftsstelle des Arbeitsmarktservice. Eine weitere Berufung ist nicht zulässig.
+Version since 2006-02-17
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

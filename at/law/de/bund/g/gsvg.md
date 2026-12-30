@@ -391,7 +391,7 @@ und kein Leistungsanspruch gegenüber einer Krankenvorsorgeeinrichtung ihrer ges
 - 3. in allen übrigen Fällen jene Einkünfte (§ 25) und/oder jene Pensionsleistungen und/oder jene Alters-, Berufsunfähigkeits- oder Todesversorgungsleistungen, welche auf Grund einer Tätigkeit bezogen werden, die auf Grund einer Ausnahme gemäß § 5 nicht die Pflichtversicherung in der Krankenversicherung begründet; bei Bezug einer Pensionsleistung und einer Alters-, Berufsunfähigkeits- oder Todesversorgungsleistung jedoch höchstens in der Höhe von 80% der höchstmöglichen gesetzlichen Pensionsbemessungsgrundlage.
 
 ## § 14f
-<!-- {"label":"§ 14f","id":"NOR40218732","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 14f","id":"NOR40218732","since":"2020-01-01","next_from":"open","next_id":"NOR40218733","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Beitragssatz**
 § 14f. (1) Für die Dauer der Versicherung in der Krankenversicherung haben die versicherten Personen nach den §§ 14a und 14b als Beitrag 7,65% der Beitragsgrundlage zu leisten.
@@ -551,7 +551,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40218736","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40218736","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281004","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten nach § 2 Abs. 1 haben für die Dauer der Pflichtversicherung
@@ -595,7 +595,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 - 2. für Teilversicherte nach § 3 Abs. 3 Z 4 und 5 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
 ## § 27f
-<!-- {"label":"§ 27f","id":"NOR40244697","since":"2022-07-01","amended_by":"BGBl. I Nr. 81/2022"} -->
+<!-- {"label":"§ 27f","id":"NOR40244697","since":"2022-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280102","amended_by":"BGBl. I Nr. 81/2022"} -->
 
 **Gutschrift von Krankenversicherungsbeiträgen**
 § 27f. (1) Personen, die am 31. Mai des laufenden Kalenderjahres nach den §§ 2 Abs. 1 Z 1 bis 4, 3 Abs. 1 Z 2, 14a oder 14b in der Krankenversicherung pflicht- oder selbstversichert sind, haben Anspruch auf eine Gutschrift von Krankenversicherungsbeiträgen, sofern deren monatliche Beitragsgrundlage in der Krankenversicherung zu diesem Zeitpunkt 2 900,00 Euro nicht übersteigt. Maßgeblich ist die letzte endgültig festgestellte Beitragsgrundlage. Liegt zum Stichtag noch keine endgültige Beitragsgrundlage vor, ist die vorläufige Beitragsgrundlage nach § 25a heranzuziehen. Die §§ 25a Abs. 5 und 35b sind nicht anzuwenden.
@@ -634,7 +634,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (3) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40269476","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 29","id":"NOR40269476","since":"2025-06-01","next_from":"open","next_id":"NOR40174523","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 6% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse, die Ausgleichszulagenboni/Pensionsboni und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -1674,7 +1674,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 104. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit des Versicherungsträgers Bedacht zu nehmen. Die Einhebung erfolgt durch den Versicherungsträger.
 
 ## § 104a
-<!-- {"label":"§ 104a","id":"NOR40211377","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 104a","id":"NOR40211377","since":"2020-01-01","until":"2027-06-30","next_from":"2027-07-01","next_id":"NOR40210906","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **3. Unterabschnitt**
 **Unterstützungsleistung bei lang andauernder Krankheit**
@@ -2352,7 +2352,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 - 2. durch Berücksichtigung der Grundlagen dieser Beiträge zur freiwilligen Versicherung bei der Ermittlung der Teilgutschrift nach § 12 Abs. 1 APG das 420fache der täglichen Höchstbeitragsgrundlage im jeweiligen Kalenderjahr nicht überschritten wird.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40167795","since":"2015-01-14"} -->
+<!-- {"label":"§ 143","id":"NOR40167795","since":"2015-01-14","until":"2026-12-31"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
 § 143. (1) Wird neben dem Bezug einer Alterspension ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem BSVG begründende Erwerbstätigkeit ausgeübt oder ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes geleistet, so gebührt dem (der) Versicherten oder dem Organ nach § 12 Abs. 1 des Bundesbezügegesetzes ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
@@ -5211,7 +5211,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (5) § 144a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 384
-<!-- {"label":"§ 384","id":"NOR40269482","since":"2025-04-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 384","id":"NOR40269482","since":"2025-04-01","until":"2027-03-30","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 384. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARSCoV2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.

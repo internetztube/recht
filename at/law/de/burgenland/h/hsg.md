@@ -28,7 +28,7 @@ language_status: "official"
 Die Bestimmungen dieses Gesetzes gelten für die Finanzgebarung des Landes und sind im Rahmen des Landesvorschlages und des Haushaltsvollzuges anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40029103","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"LBG40029103","since":"2026-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"LBG40029111"} -->
 
 **§ 3**
 **Höchstbetrag**
@@ -51,7 +51,7 @@ Die Bestimmungen dieses Gesetzes gelten für die Finanzgebarung des Landes und s
 Im Falle des Eintrittes von Naturkatastrophen oder außergewöhnlichen Notsituationen ist eine Erhöhung des Höchstbetrages der Auszahlungen nach § 3 zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40029106","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40029106","since":"2026-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"LBG40029112"} -->
 
 **§ 6**
 (Anm: Tritt am 1. Jänner 2028 in Kraft)

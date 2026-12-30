@@ -13,7 +13,7 @@ language_status: "official"
 # Dienstgeberabgabegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40257472","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40257472","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279072","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Dienstgeberabgabe**
 § 1. (1) Die Dienstgeber haben für alle bei ihnen nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, beschäftigten Personen eine pauschalierte Abgabe in der Höhe von 19,4% der Beitragsgrundlage nach Abs. 3 zu entrichten (Dienstgeberabgabe), sofern die Summe der monatlichen allgemeinen Beitragsgrundlagen (Entgelt ohne Sonderzahlungen) dieser Personen das Eineinhalbfache des Betrages nach § 5 Abs. 2 ASVG übersteigt.

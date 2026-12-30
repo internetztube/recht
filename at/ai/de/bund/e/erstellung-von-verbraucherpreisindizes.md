@@ -1,0 +1,11 @@
+# Erstellung von Verbraucherpreisindizes
+
+Ordinance, first published BGBl. II Nr. 351/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002846) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erstellung-von-verbraucherpreisindizes.md)
+
+Open the part you need:
+
+- [§ 1 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erstellung-von-verbraucherpreisindizes/1.md): Anordnung zur Erstellung von Verbraucherpreisindizes · Begriffsbestimmungen · Periodizität, Erhebungszeitraum · Erhebungsmasse, Statistische Einheiten · Erhebungsmerkmale · Art der Erhebung · Auswahl der Erhebungseinheiten (Stichprobe) · Auswahl der Waren und  …
+- [§ 14 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erstellung-von-verbraucherpreisindizes/2.md): Verweisungen · Inkrafttreten und Übergangsbestimmungen · Anlage I · Anlage II
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

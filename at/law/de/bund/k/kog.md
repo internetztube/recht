@@ -25,7 +25,7 @@ language_status: "official"
 (5) Die KommAustria nimmt die Aufgaben der Regulierungsbehörde nach der Verordnung (EU) Nr. 2024/1083 zur Schaffung eines gemeinsamen Rahmens für Mediendienste im Binnenmarkt und zur Änderung der Richtlinie 2010/13/EU (Europäisches Medienfreiheitsgesetz), ABl. L vom 17. April 2024, wahr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40277441","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40277441","since":"2026-05-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281976","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1, 3, 4 und 5 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften oder durch Rechtsvorschriften der Europäischen Union zugewiesenen Aufgaben, insbesondere:
@@ -171,7 +171,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40277442","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
+<!-- {"label":"§ 13","id":"NOR40277442","since":"2026-05-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281977","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -649,7 +649,7 @@ enthalten.
 (4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 des Rechnungshofgesetzes.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40245622","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
+<!-- {"label":"§ 33a","id":"NOR40245622","since":"2021-12-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281978","amended_by":"BGBl. I Nr. 136/2022"} -->
 
 **3a. Abschnitt**
 **Medienunternehmen und digitale Transformation**
@@ -684,7 +684,7 @@ Der Ausschluss von der Förderung tritt nicht ein, wenn die Aufrufe, Befürwortu
 (7) Voraussetzung ist weiter, dass der Förderungswerber zum Zeitpunkt des Ansuchens eine zumindest einjährige tatsächliche und regelmäßige Geschäftstätigkeit aufweist und der RTRGmbH glaubhaft macht, dass von einer ordnungsgemäßen Geschäftsführung ausgegangen werden kann und die ordnungsgemäße Durchführung des geförderten Vorhabens insbesondere aufgrund der vorliegenden fachlichen, wirtschaftlichen und organisatorischen Voraussetzungen und unter Berücksichtigung der Förderung aus Bundesmitteln auch finanziell gesichert erscheint. Dies ist durch geeignete Unterlagen, insbesondere durch einen Kosten-, Zeit- und Finanzierungsplan nachzuweisen.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40243200","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33b","id":"NOR40243200","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Förderungsziele und Kumulierungsbeschränkung**
 § 33b. (1) Mit den nach den veranschlagten Konten insgesamt zur Verfügung stehenden Mitteln können Förderungen zur Verfolgung der folgenden Förderungsziele gewährt werden:
@@ -696,7 +696,7 @@ Der Ausschluss von der Förderung tritt nicht ein, wenn die Aufrufe, Befürwortu
 (4) Eine Förderung nach diesem Abschnitt ist jedenfalls ausgeschlossen, soweit konkret gänzlich oder teilweise für die nach den Richtlinien förderbaren Aufwendungen des eingereichten Projekts eine Förderung aus anderen von der RTRGmbH oder der KommAustria zu verwaltenden Mitteln gewährt oder zugesagt wurde (Doppelförderungsverbot).
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40243201","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33c","id":"NOR40243201","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Digitale Transformation**
 § 33c. Unter dieses Förderungsziel fallen Maßnahmen zur Transformation und zum Ausbau der Digitalisierung der Medienlandschaft, wie insbesondere die
@@ -705,14 +705,14 @@ Der Ausschluss von der Förderung tritt nicht ein, wenn die Aufrufe, Befürwortu
 - 3. Erstellung und Bereitstellung digitaler Inhalte.
 
 ## § 33d
-<!-- {"label":"§ 33d","id":"NOR40243202","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33d","id":"NOR40243202","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Digital-Journalismus**
 § 33d. (1) Unter dieses Förderungsziel fallen Maßnahmen zur Stärkung der journalistischen Tätigkeit in der zunehmend digitalisierten Medienlandschaft, wie insbesondere die Gewährung von Mitteln für die geeignete Aus-, Fort- und Weiterbildung von journalistischen Mitarbeitern sowie der Förderung von Lehrredaktionen und Volontariaten im Bereich des Digitaljournalismus.
 (2) Die Richtlinien haben nähere Bestimmungen über die Erstattungsfähigkeit von Aus-, Fort- und Weiterbildungskosten, insbesondere auch über die Eignung der für die Ausbildung eingesetzten Einrichtungen, zu enthalten.
 
 ## § 33e
-<!-- {"label":"§ 33e","id":"NOR40243203","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33e","id":"NOR40243203","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Jugendschutz und Barrierefreiheit**
 § 33e. (1) Unter dieses Förderungsziel fallen Maßnahmen im Bereich der Erhöhung des Jugendschutzes und Maßnahmen im Bereich der barrierefreien Zugänglichmachung von Inhalten.
@@ -729,7 +729,7 @@ Förderungen gewährt werden.
 - 6. Herstellung von Sendungen sowie Verbesserung des Zugangs zu Inhalten in einfacher Sprache.
 
 ## § 33f
-<!-- {"label":"§ 33f","id":"NOR40243204","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33f","id":"NOR40243204","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Förderrichtlinien**
 § 33f. (1) Die RTRGmbH hat für die Durchführung und Abwicklung der Förderungen Richtlinien zu erlassen und in geeigneter Weise auf ihrer Website bekannt zu machen. Die Richtlinien sind jährlich zu überprüfen und gegebenenfalls anzupassen.
@@ -752,7 +752,7 @@ Förderungen gewährt werden.
 (5) Die Richtlinien haben auch Kategorien an sowie Höchstgrenzen für Aufwendungen festzulegen, die geltend gemacht werden können, weil sie in unmittelbarem Zusammenhang mit einem Projekt von einem mit dem Förderungswerber im Sinne von § 244 UGB, dRGBl. S 219/1897, direkt oder indirekt verbundenen Unternehmen getätigt wurden.
 
 ## § 33g
-<!-- {"label":"§ 33g","id":"NOR40243205","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33g","id":"NOR40243205","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Anreizförderung**
 § 33g. (1) Die Richtlinien können auch vorsehen, dass bis zu einem Drittel der insgesamt zur Verfügung stehenden Mittel Unternehmen im Sinne des § 33a Abs. 3 Z 1 und 2 (mit Ausnahme von Monatszeitungen) auf deren Ansuchen als Vorauszahlung im Zusammenhang mit einem konkreten Projekt gewährt werden (Anreizförderung). Bedingung dafür ist, dass der RTRGmbH regelmäßig, zumindest aber alle sechs Monate gerechnet ab dem Zeitpunkt der Vorauszahlung über eine den Förderungszielen nach den §§ 33c bis 33e entsprechende Verwendung berichtet wird. Von einer entsprechenden Verwendung ist auszugehen, wenn das Unternehmen durch Vorlage geeigneter Expertisen Dritter glaubhaft macht, dass die erhaltene Anreizförderung zur Verwirklichung eines oder mehrerer Förderungsziele im Sinne des § 33c bis § 33e verwendet und nicht bloß zur Finanzierung von Kosten eingesetzt wurde, die der Förderungswerber normalerweise im Rahmen seiner laufenden Geschäftstätigkeit ohnedies zu tragen gehabt hätte.
@@ -762,7 +762,7 @@ Förderungen gewährt werden.
 (5) Gelangt die RTRGmbH bei der begleitenden Förderkontrolle im Fall der Anreizförderung zur Auffassung, dass die Vorauszahlungen aus der Anreizförderung vollständig oder auch nur teilweise entgegen den in Abs. 1 genannten Bedingungen verwendet werden oder wird der Berichtspflicht nach Abs. 1 nicht entsprochen, so sind die diesbezüglichen Mittel zurückzufordern. Über Streitigkeiten bei der Rückforderung entscheiden die ordentlichen Gerichte.
 
 ## § 33h
-<!-- {"label":"§ 33h","id":"NOR40243207","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33h","id":"NOR40243207","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Fachbeirat**
 § 33h. (1) Zur Beratung der RTRGmbH bei der Vergabe der Mittel nach diesem Abschnitt wird ein Fachbeirat eingerichtet.
@@ -782,7 +782,7 @@ Förderungen gewährt werden.
 - 4. durch Verzicht auf die Funktion.
 
 ## § 33i
-<!-- {"label":"§ 33i","id":"NOR40243208","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33i","id":"NOR40243208","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Abwicklung der Förderungen**
 § 33i. (1) Die Vergabe der Förderungen nach diesem Abschnitt obliegt der RTRGmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Medien.
@@ -790,7 +790,7 @@ Förderungen gewährt werden.
 (3) Unbeschadet des § 19 KOG hat die RTRGmbH sämtliche Förderergebnisse spätestens innerhalb des dem Datum der Förderentscheidung folgenden Quartals in geeigneter Weise auf ihrer Website zu veröffentlichen.
 
 ## § 33j
-<!-- {"label":"§ 33j","id":"NOR40243209","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33j","id":"NOR40243209","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Förderansuchen, Fristen, Nachweise und Belege**
 § 33j. (1) Ansuchen um Gewährung von Förderungen sind bei der RTRGmbH einzubringen, die einen Antragstermin festzulegen, und spätestens vier Monate vor dem Termin öffentlich bekanntzumachen hat. Die Richtlinien können für den Fall, dass die zur Verfügung stehenden Mittel nicht ausgeschöpft werden, einen weiteren Antragstermin vorsehen. Auf die Gewährung einer Förderung besteht kein Rechtsanspruch. Für Rechtsstreitigkeiten im Zusammenhang mit Förderungen nach diesem Abschnitt sind die ordentlichen Gerichte zuständig.
@@ -799,7 +799,7 @@ Förderungen gewährt werden.
 (4) Die RTRGmbH kann Förderungswerber im Zuge der Prüfung von Förderansuchen zur Ergänzung ihrer Angaben auffordern.
 
 ## § 33k
-<!-- {"label":"§ 33k","id":"NOR40243210","since":"2021-12-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 33k","id":"NOR40243210","since":"2021-12-01","until":"2027-10-31","amended_by":"BGBl. I Nr. 51/2022"} -->
 
 **Auszahlung**
 § 33k. (1) Die Auszahlung der Förderungen nach diesem Abschnitt erfolgt – mit Ausnahme der Gewährung von Vorauszahlungen bei der Anreizförderung – in zwei Teilbeträgen. Der erste Teilbetrag ist bis spätestens acht Wochen nach Entscheidung der RTRGmbH über die Gewährung der Förderung, der zweite Teilbetrag bis spätestens nach Ende des Förderzeitraums oder Abschlusses des geförderten Projekts und erfolgter Endprüfung durch die RTRGmbH zur Auszahlung zu bringen.
@@ -885,7 +885,7 @@ wurden (Beitragspflichtige).
 (3) § 34 Abs. 3 bis 15 gilt sinngemäß, wobei an die Stelle der Telekom-Control-Kommission die Post-Control-Kommission tritt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40277444","since":"2026-05-01","amended_by":"BGBl. I Nr. 21/2026"} -->
+<!-- {"label":"§ 35","id":"NOR40277444","since":"2026-05-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281979","amended_by":"BGBl. I Nr. 21/2026"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Medien**
 § 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11, Z 13 und Abs. 2 und § 13 Abs. 4 Z 1 lit. d sowie des gemäß § 39a entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2 und 4 sowie Abs. 6a Z 1 und 2 und Abs. 7 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 3 450 000 Euro jährlich ist der RTRGmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTRGmbH darf jährlich höchstens 3 450 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2025 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat. Innerhalb eines Kalenderjahres auf der Grundlage dieses Absatzes sowie nach den folgenden Absätzen und nach § 35a aus dem Bundeshaushalt gewährte, aber nicht verwendete Mittel können von der RTRGmbH für einen anderen in diesem Absatz oder in den folgenden Absätzen angeführten Aufwand verwendet werden, sofern dazu das Einvernehmen mit der KommAustria hergestellt wird.

@@ -1,0 +1,10 @@
+# Europäisches Patentübereinkommen – Kundmachung von Änderungen der Ausführungsordnung
+
+Ordinance, first published BGBl. Nr. 549/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/europaeisches-patentuebereinkommen-kundmachung-von-20010458.md)
+
+## Art. 1 Europäisches Patentübereinkommen – Kundmachung von Änderungen der Ausführungsordnung
+Die Kundmachung des Beschlusses des Verwaltungsrates der Europäischen Patentorganisation vom 5. Juni 1992 zur Einfügung der Regel 27 a und Änderung der Regeln 40, 104 a und 104 b der Ausführungsordnung zum Übereinkommen über die Erteilung europäischer Patente (Europäisches Patentübereinkommen) (BGBl. Nr. 350/1979, zuletzt geändert durch BGBl. Nr. 607/1991) hat dadurch zu erfolgen, daß dieser Beschluß im Österreichischen Patentamt (Wien 1, Kohlmarkt 8 — 10) zur Einsichtnahme während der Amtsstunden aufgelegt wird.
+Version since 1992-09-05
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

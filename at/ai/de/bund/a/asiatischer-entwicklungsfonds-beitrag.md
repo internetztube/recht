@@ -1,0 +1,16 @@
+# Asiatischer Entwicklungsfonds - Beitrag
+
+Federal act, first published BGBl. Nr. 388/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004382) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/asiatischer-entwicklungsfonds-beitrag.md)
+
+## § 1 Asiatischer Entwicklungsfonds - Beitrag
+§ 1. (1) Die Republik Österreich leistet zum Asiatischen Entwicklungsfonds der Asiatischen Entwicklungsbank einen dritten Beitrag in Höhe von 494 382 600 S.
+(2) Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich der Asiatischen Entwicklungsbank gegenüber eine Verpflichtungserklärung zur Leistung eines dritten Beitrages zum Asiatischen Entwicklungsfonds in der unter Abs. 1 genannten Höhe abzugeben.
+(3) Die Vorsorge für die finanzielle Bedeckung trifft der Bundesminister für Finanzen.
+Version since 1983-07-23
+
+## § 2 Asiatischer Entwicklungsfonds - Beitrag
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 1983-07-23
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

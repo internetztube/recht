@@ -40,7 +40,7 @@ language_status: "official"
 - 15. Schwarmfinanzierungsdienstleister gemäß Art. 2 Abs. 1 lit. e der Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264159","since":"2025-01-17"} -->
+<!-- {"label":"§ 3","id":"NOR40264159","since":"2025-01-17","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280874"} -->
 
 **Ergänzende Regelungen zum Anwendungsbereich**
 § 3. (1) Auf Kreditinstitute gemäß § 1 Abs. 1 BWG, die keine der in Art. 2 Abs. 1 Buchstabe a bis t der Verordnung (EU) 2022/2554 genannten Rechtsträger sind, sind die Vorgaben dieses Bundesgesetzes, der Verordnung (EU) 2022/2554 sowie der aufgrund dieser Verordnung erlassenen delegierten Rechtsakte und Durchführungsrechtsakte anzuwenden, als ob diese Kreditinstitute gemäß Art. 2 Abs. 1 Buchstabe a der Verordnung (EU) 2022/2554 wären.
@@ -98,7 +98,7 @@ language_status: "official"
 begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 150 000 Euro zu bestrafen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40264164","since":"2025-01-17"} -->
+<!-- {"label":"§ 8","id":"NOR40264164","since":"2025-01-17","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280875"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 8. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund

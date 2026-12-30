@@ -131,7 +131,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40264322","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40264322","since":"2023-01-01","until":"2027-03-31","next_from":"2027-04-01","next_id":"NOR40281281","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -396,7 +396,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen. Zur Pensionsversicherung der Arbeiter gehören auch die nach § 8 Abs. 1 Z 2 lit. a bis g und k sowie Z 5 versicherten Personen, die zuletzt in diesem Zweig der Pensionsversicherung pflichtversichert waren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40211017","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40211017","since":"2020-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR12115837","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **b) Pensionsversicherung der Angestellten.**
 § 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
@@ -724,7 +724,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die vom Dachverband beschlossenen Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefassten Beschlüsse sind für die dem Dachverband angehörenden Versicherungsträger verbindlich.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40269462","since":"2026-01-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 30a","id":"NOR40269462","since":"2026-01-01","until":"2029-12-31","next_from":"2030-01-01","next_id":"NOR40275025","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Beschlussfassung von Richtlinien**
 § 30a. (1) Zur Förderung der Zweckmäßigkeit und der Einheitlichkeit der Vollzugspraxis der Sozialversicherungsträger sind folgende Richtlinien zu beschließen:
@@ -970,7 +970,7 @@ bereit zu stellen und zu betreiben oder betreiben zu lassen. Er ist dabei an die
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Dachverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR40211034","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 32a","id":"NOR40211034","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279629","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **6. Unterabschnitt**
 **Kontrolle und Controlling in der Sozialversicherung**
@@ -980,7 +980,7 @@ bereit zu stellen und zu betreiben oder betreiben zu lassen. Er ist dabei an die
 (3) Der Dachverband hat gemeinsam mit der in Betracht kommenden bundesweiten Interessenvertretung der jeweiligen Vertragspartner/innen mindestens jährlich die Durchführung und die Ergebnisse der Kontrollen nach Abs. 1 zu beraten und kann gemeinsam mit der Interessenvertretung Empfehlungen zur Durchführung und zur Qualitätssicherung aussprechen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40259065","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+<!-- {"label":"§ 32b","id":"NOR40259065","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279576","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Mitwirkung der Nicht-Vertragspartner/innen**
 § 32b. (1) Der/Die Leistungserbringer/in, für dessen/deren Leistung Kostenerstattung, Kostenersatz oder ein Kostenzuschuss gewährt werden soll oder gewährt wurde, hat an der Feststellung des jeweiligen Anspruches mitzuwirken.
@@ -1226,7 +1226,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 (2) Die Österreichische Gesundheitskasse hat der Landwirtschaftskammer Österreich auf ihre Anfrage zur Erfüllung der gesetzlichen Beobachtungspflicht der Arbeitgeberzusammenschlüsse nach § 415 des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, schriftlich längstens binnen 14 Tagen Auskunft zu geben über die Anzahl der Dienstnehmer/innen von Arbeitgeberzusammenschlüssen und die Summe der Beitragsgrundlagen aufgeschlüsselt nach Bundesländern.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40272322","since":"2026-01-01","amended_by":"BGBl. I Nr. 77/2025"} -->
+<!-- {"label":"§ 44","id":"NOR40272322","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279631","amended_by":"BGBl. I Nr. 77/2025"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -1347,7 +1347,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40264389","since":"2025-01-01","amended_by":"BGBl. I Nr. 110/2024"} -->
+<!-- {"label":"§ 49","id":"NOR40264389","since":"2025-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279632","amended_by":"BGBl. I Nr. 110/2024"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1446,7 +1446,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 (2) Als Beitragsgrundlage ist bei Veräußerung der Anteile im aufrechten Dienstverhältnis der um allfällige Zahlungen nach § 67a Abs. 2 Z 1 EStG 1988 zu vermindernde Veräußerungserlös heranzuziehen, in allen anderen Fällen (Abs. 1 Z 2 bis 4) der 30fache Betrag der Höchstbeitragsgrundlage nach § 45 Abs. 1. Bei einer Rückübertragung der Anteile an den Dienstgeber/die Dienstgeberin ist jedenfalls, insbesondere auch im Zusammenhang mit der Beendigung des Dienstverhältnisses, der Veräußerungserlös heranzuziehen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40264337","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 51","id":"NOR40264337","since":"2023-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280816","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1884,7 +1884,7 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (3) Die Beiträge sind entsprechend ihrer zeitlichen Lagerung mit den Aufwertungsfaktoren (§ 108 Abs. 4) zum Stichtag der zuerkannten Leistung aufzuwerten. Mit der Erstattung erlöschen alle Ansprüche und Berechtigungen, die auf der Beitragsentrichtung beruhen.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40269463","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 73","id":"NOR40269463","since":"2025-06-01","until":"8999-12-31","next_from":"open","next_id":"NOR40174517","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **2. UNTERABSCHNITT**
 **Sonstige Beiträge zur Pflichtversicherung**
@@ -2324,7 +2324,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 § 84c. Der Dachverband und die Träger der Krankenversicherung haben sich an der Zielsteuerung-Gesundheit nach dem G-ZG zu beteiligen und sind zum Abschluss entsprechender Verträge, insbesondere im Sinne der Abschnitte 4 und 5 G-ZG berechtigt.
 
 ## § 84d
-<!-- {"label":"§ 84d","id":"NOR40259043","since":"2024-01-01","amended_by":"BGBl. I Nr. 190/2023"} -->
+<!-- {"label":"§ 84d","id":"NOR40259043","since":"2024-01-01","until":"2028-12-31","amended_by":"BGBl. I Nr. 190/2023"} -->
 
 **8. UNTERABSCHNITT**
 **Mitwirkung und Beteiligung der Sozialversicherung an der Vereinbarung gemäß Art. 15a BVG über die Finanzierung der flächendeckenden und bedarfsgerechten Bereitstellung von Frühen Hilfen („Frühe-Hilfen-Vereinbarung“)**
@@ -2335,7 +2335,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwortung der einzelnen Träger zu berücksichtigen.
 
 ## § 84e
-<!-- {"label":"§ 84e","id":"NOR40259044","since":"2024-01-01","amended_by":"BGBl. I Nr. 190/2023"} -->
+<!-- {"label":"§ 84e","id":"NOR40259044","since":"2024-01-01","until":"2028-12-31","amended_by":"BGBl. I Nr. 190/2023"} -->
 
 **Finanzielle Beteiligung der Kranken- und Pensionsversicherungsträger**
 § 84e. (1) Die Kranken- und Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz sind in den Jahren 2024 bis 2028 verpflichtet, sich jeweils zur Hälfte an der Finanzierung der Frühen Hilfen im Ausmaß von jährlich maximal sieben Millionen Euro nach Maßgabe des Art. 13 Abs. 5 der Frühe-Hilfen-Vereinbarung zu beteiligen.
@@ -2598,7 +2598,7 @@ zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwort
 (2) Der Anspruch auf Kostenersatz gemäß § 131 Abs. 1 und 3 sowie auf Pflegekostenzuschuß gemäß § 150 steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40248131","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 108","id":"NOR40248131","since":"2022-10-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279633","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Abschnitt VIa**
 **Aufwertung und Anpassung in der Sozialversicherung**
@@ -3423,7 +3423,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 lautet: „In der jeweils grammatikalisch richtigen Form wird in den folgenden Paragraphen das Wort „Hauptverband“ durch das Wort „Dachverband“ ersetzt: §§ ... 148 Z 10 zweiter Satz, ...“. Das zu ersetzende Wort befindet sich in § 148 Z 10 dritter Satz.)
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40252084","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
+<!-- {"label":"§ 149","id":"NOR40252084","since":"2023-04-21","until":"8999-12-31","next_from":"open","next_id":"NOR40150943","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
 § 149. (1) Die erkrankte Person kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn in dem Bundesland, in dem die erkrankte Person ihren Wohnsitz hat, keine Krankenanstalt im Sinne des § 148 besteht oder die erkrankte Person zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
@@ -4927,7 +4927,7 @@ Die Beträge der Anlagen 3 und 4 sind, soweit sie die Zeiten vor dem 1. Jänner 
 § 248b. Für Versicherte, die am Stichtag (§ 223 Abs. 2) wegen Einschränkung oder Stillegung eines knappschaftlichen Betriebes (Zeche, Grube, Revier) oder eines einem solchen gleichgestellten Betriebes (§ 15) nicht der knappschaftlichen Pensionsversicherung leistungszugehörig sind und die Beiträge auf Grund von wesentlich bergmännischen oder ihnen gleichgestellten Arbeiten (§ 236 Abs. 6) entrichtet haben, gelten diese Beiträge im Ausmaß von 5,5 vH der allgemeinen Beitragsgrundlage auf Antrag als zur Höherversicherung entrichtet.
 
 ## § 248c
-<!-- {"label":"§ 248c","id":"NOR40167627","since":"2015-01-01"} -->
+<!-- {"label":"§ 248c","id":"NOR40167627","since":"2015-01-01","until":"2026-12-31"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
 § 248c. (1) Wird neben dem Bezug einer Alterspension (Knappschaftsalterspension) ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem GSVG oder dem BSVG begründende Erwerbstätigkeit ausgeübt oder ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes geleistet, so gebührt dem (der) Versicherten oder dem Organ nach § 12 Abs. 1 des Bundesbezügegesetzes ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
@@ -6103,7 +6103,7 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (2) Kommt eine Vereinbarung im Sinne des Abs. 1 nicht zustande, setzt der Dachverband die Verpflegskosten mit verbindlicher Wirkung fest.
 
 ## § 322a
-<!-- {"label":"§ 322a","id":"NOR40211675","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 322a","id":"NOR40211675","since":"2020-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40150955","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Belastungsausgleich der Krankenversicherungsträger für den Aufwand für Anstaltspflege**
 § 322a. (1) Die sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger werden über ein vom Dachverband zu führendes Verrechnungskonto nach Maßgabe der folgenden Abs. 2 bis 7 ausgeglichen.
@@ -6662,7 +6662,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 § 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40259100","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
+<!-- {"label":"§ 350","id":"NOR40259100","since":"2024-01-01","until":"2029-12-31","next_from":"2030-01-01","next_id":"NOR40259106","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
@@ -6702,7 +6702,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40275028","since":"2025-12-30","amended_by":"BGBl. I Nr. 106/2025"} -->
+<!-- {"label":"§ 351c","id":"NOR40275028","since":"2025-12-30","until":"2029-12-31","next_from":"2030-01-01","next_id":"NOR40275027","amended_by":"BGBl. I Nr. 106/2025"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -7610,7 +7610,7 @@ Für die Beurteilung der Bonität können Mindest-Ratings der vom Markt anerkann
 Nähere Regelungen sind durch die Geschäftsordnung zu treffen. Dem Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesministerium für Finanzen ist im Rahmen der Zielsteuerung Gesundheit zu berichten.
 
 ## § 447f
-<!-- {"label":"§ 447f","id":"NOR40269465","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 447f","id":"NOR40269465","since":"2025-06-01","until":"8999-12-31","next_from":"open","next_id":"NOR40150963","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
 § 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds ab dem Jahr 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Die Pauschalbeiträge ab dem Jahr 2009 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Mehreinnahmen aus
@@ -7944,7 +7944,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 (3) Zur Durchführung eines Projektes oder eines vereinbarten Verwaltungsablaufes dürfen in anonymisierter oder pseudonymisierter Form nur jene direkt personenbezogenen Daten herangezogen werden, die von den Projektträgern und den für vereinbarte Verwaltungsabläufe Verantwortlichen bereits für andere Zwecke verarbeitet werden dürfen. Diese Daten dürfen zur unverzüglichen Anonymisierung oder Pseudonymisierung an eine Stelle überlassen werden, die über die hiezu nötige Sachkenntnis und Verlässlichkeit verfügt. Nach erfolgter Anonymisierung oder Pseudonymisierung ist der Personenbezug unverzüglich zu löschen. Der Zugriff durch Andere auf die zu anonymisierenden oder pseudonymisierenden Daten oder die Verwendung dieser Daten für andere Zwecke ist verboten.
 
 ## § 459f
-<!-- {"label":"§ 459f","id":"NOR40114535","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 459f","id":"NOR40114535","since":"2010-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279635","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **ABSCHNITT VIIIb**
 **Mitwirkung bei der Feststellung des gewöhnlichen Aufenthalts im Inland**
@@ -11685,7 +11685,7 @@ Unabhängig davon kann die Konferenz weitere Personalkörper oder Mitarbeiter/in
 § 721. § 41a in der Fassung des Bundesgesetzes, BGBl. I Nr. 98/2018, tritt mit 1. Jänner 2020 in Kraft.
 
 ## § 722
-<!-- {"label":"§ 722","id":"NOR40211785","since":"2019-01-10","amended_by":"BGBl. I Nr. 8/2019"} -->
+<!-- {"label":"§ 722","id":"NOR40211785","since":"2019-01-10","until":"2027-03-31","next_from":"2027-04-01","next_id":"NOR40281282","amended_by":"BGBl. I Nr. 8/2019"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 8/2019**
 § 722. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2019 in Kraft:
@@ -11927,7 +11927,7 @@ Anm.: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs.
 (Anm.: Abs. 6 und 7 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 69/2023)
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40269466","since":"2025-04-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 747","id":"NOR40269466","since":"2025-04-01","until":"2027-03-30","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Impfung gegen SARSCoV2 im niedergelassenen Bereich**
 § 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARSCoV2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.

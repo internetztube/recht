@@ -1,0 +1,14 @@
+# Auflösung des Landtages (AUFLOESUNG-DES-LANDTAGES)
+
+State law, first published LGBl. Nr. 43/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000253) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-landtages.md)
+
+## § 1 AUFLOESUNG-DES-LANDTAGES
+§ 1. Der Landtag ist aufgelöst.
+Version since 1991-04-24
+
+## § 2 AUFLOESUNG-DES-LANDTAGES
+§ 2. Das Gesetz tritt mit dem Tage der Kundmachung im Landesgesetzblatt in Kraft.
+Version since 1991-04-24
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

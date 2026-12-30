@@ -13,7 +13,7 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Beschleunigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40278859","since":"2026-07-02"} -->
+<!-- {"label":"§ 1","id":"NOR40278859","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278940"} -->
 
 **Kompetenzgrundlage und Vollziehung**
 § 1. (Verfassungsbestimmung) (1) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz mit Ausnahme der in Abs. 2 genannten Bestimmungen enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. In den Vorschriften dieses Bundesgesetzes können auch Regelungen über das Verfahren der Verwaltungsgerichte getroffen werden. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Behörden versehen werden.
@@ -97,13 +97,13 @@ language_status: "official"
 - 37. „Öffentlichkeit“ eine oder mehrere natürliche oder juristische Personen und deren Vereinigungen, Organisationen oder Gruppen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40278931","since":"2026-07-02"} -->
+<!-- {"label":"§ 10","id":"NOR40278931","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278868"} -->
 
 § 10. (Anm.: Abs. 1 bis 7 treten mit 1.1.2027 in Kraft)
 (8) (Grundsatzbestimmung) Die Ausführungsgesetze haben vorzusehen, dass die Landesregierung eine Verordnung zu erlassen hat, welche nähere Kriterien für die Vorschreibung von Ausgleichszahlungen für Artenschutzprogramme, insbesondere über deren Höhe und Verwendung, betreffend elektrische Leitungsanlagen, welche in Trassenfreihaltungsgebieten gemäß § 51 errichtet und betrieben werden, und betreffend Erzeugungsanlagen, welche innerhalb eines Beschleunigungsgebietes errichtet und betrieben werden, festlegt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40278893","since":"2026-07-02"} -->
+<!-- {"label":"§ 35","id":"NOR40278893","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278941"} -->
 
 **Integrierter Netzinfrastrukturplan (NIP)**
 § 35. (1) Der Bundesminister für Wirtschaft, Energie und Tourismus hat zur Erreichung der Ziele gemäß § 4 bis zum 30. Juni 2028 den integrierten Netzinfrastrukturplan zu überarbeiten und im Zuge dessen eine strategische Umweltprüfung gemäß den §§ 36 und 37 oder eine Prüfung gemäß § 36 Abs. 6 durchzuführen. Der integrierte Netzinfrastrukturplan ist auf den nationalen Energie- und Klimaplan im Sinne des Art. 3 der Verordnung (EU) 2018/1999 über das Governance-System für die Energieunion und für den Klimaschutz, zur Änderung der Verordnungen (EG) Nr. 663/2009 und (EG) Nr. 715/2009, der Richtlinien 94/22/EG, 98/70/EG, 2009/31/EG, 2009/73,/EG, 2010/31/EU, 2012/27/EU und 2013/30/EU, der Richtlinien 2009/119/EG und (EU) 2015/652 und zur Aufhebung der Verordnung (EU) Nr. 525/2013, ABl. Nr. 328 vom 21.12.2018 S. 1, in der Fassung der Richtlinie (EU) 2023/2413, ABl. Nr. L 2413 vom 31.10.2023, insbesondere im Hinblick auf die erwarteten Zielpfade und die geplanten installierten Gesamtleistungen der jeweiligen Technologie, abzustimmen. Der integrierte Netzinfrastrukturplan ist auf einen Planungszeitraum von zehn Jahren auszulegen, danach alle vier Jahre zu aktualisieren und auf der Website des Bundesministeriums für Wirtschaft, Energie und Tourismus zu veröffentlichen. Der Bundesminister für Wirtschaft, Energie und Tourismus muss im Rahmen der Erstellung des integrierten Netzinfrastrukturplans frühzeitig an die Bundesländer herantreten und hat diese um Mitwirkung und Stellungnahme zu ersuchen.
@@ -164,7 +164,7 @@ hat der Bundesminister für Wirtschaft, Energie und Tourismus diesem Staat spät
 (4) Unter „Staat“ im Sinne der Abs. 1 bis 3 ist ein Mitgliedstaat der Europäischen Union, eine Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder eine Vertragspartei des Protokolls über die strategische Umweltprüfung zum Übereinkommen über die Umweltverträglichkeitsprüfung im grenzüberschreitenden Rahmen zu verstehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40278896","since":"2026-07-02"} -->
+<!-- {"label":"§ 38","id":"NOR40278896","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278942"} -->
 
 **Vorschläge für Trassenkorridore**
 § 38. (1) Die Verteiler- und Übertragungsnetzbetreiber sind verpflichtet, jene Vorschläge für Trassenkorridore für größere Vorhaben bei dem Bundesminister für Wirtschaft, Energie und Tourismus einzureichen, welche notwendig sind, damit in Österreich bis 2040 und darüber hinaus ausreichend Leitungskapazitäten zur Versorgung der Endverbraucher unter Berücksichtigung von Notfallszenarien und der Erzielung eines hohen Maßes an Verfügbarkeit von Leitungskapazitäten (Versorgungssicherheit der Infrastruktur) und zur Integration von elektrischer Energie aus erneuerbaren Quellen, vor allem im Hinblick auf die Erreichung der Ziele gemäß § 4, vorhanden sind. Die Vorschläge für Trassenkorridore haben auf Grundlage der Erkenntnisse des integrierten Netzinfrastrukturplans zu erfolgen. Eine Abweichung vom integrierten Netzinfrastrukturplan ist zu begründen. Die Vorschläge für Trassenkorridore, welche sich über mindestens zwei Bundesländer erstrecken, sind in Abstimmung mit dem Bundesminister für Wirtschaft, Energie und Tourismus zu erstellen. Für elektrische Leitungsanlagen ist ein Vorschlag gemäß Abs. 2 ausschließlich dann vorzulegen, wenn elektrische Leitungsanlagen mit einer Spannung von zumindest 110 kV errichtet werden sollen.
@@ -293,7 +293,7 @@ Bei der Beurteilung der Z 1 und 2 ist der Gesamtexpositionsquotient gemäß Anha
 § 46. Alle Dienststellen des Bundes, der Länder, der Gemeinden und sonstigen Körperschaften des öffentlichen Rechts sind verpflichtet, dem Bundesminister für Wirtschaft, Energie und Tourismus über alle Umstände Auskunft zu geben, die für die Erstellung der Trassenfreihaltungsverordnung für elektrische Leitungen von Bedeutung sind.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40278905","since":"2026-07-02"} -->
+<!-- {"label":"§ 47","id":"NOR40278905","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278943"} -->
 
 **Vorschläge für Trassenkorridore**
 § 47. (Grundsatzbestimmung) (1) Die Ausführungsgesetze haben vorzusehen, dass die Verteiler- und Übertragungsnetzbetreiber verpflichtet sind, jene Vorschläge für Trassenkorridore gemäß Abs. 2 für größere Vorhaben bei der Landesregierung einzureichen, welche notwendig sind, damit in Österreich bis 2040 und darüber hinaus ausreichend Leitungskapazitäten zur Versorgung der Endverbraucher unter Berücksichtigung von Notfallszenarien und der Erzielung eines hohen Maßes an Verfügbarkeit von Leitungskapazitäten (Versorgungssicherheit der Infrastruktur), vor allem im Hinblick auf die Erreichung der Ziele gemäß § 4, vorhanden sind. Die Vorschläge für Trassenkorridore haben auf Grundlage der Erkenntnisse des integrierten Netzinfrastrukturplans zu erfolgen. Eine Abweichung vom integrierten Netzinfrastrukturplan ist zu begründen. Die Vorschläge für Trassenkorridore, welche innerhalb nur eines Bundeslandes verlaufen, sind in Abstimmung mit der Landesregierung zu erstellen. Für elektrische Leitungsanlagen ist ein Vorschlag gemäß Abs. 2 ausschließlich dann vorzulegen, wenn elektrische Leitungsanlagen mit einer Spannung von zumindest 110 kV errichtet werden sollen.
@@ -384,7 +384,7 @@ Bei der Beurteilung der Z 1 und 2 ist der Gesamtexpositionsquotient gemäß Anha
 (6) Die Ausführungsgesetze haben vorzusehen, dass unbeschadet anderer gesetzlicher Bestimmungen Maßnahmen des Landes als Träger von Privatrechten der Trassenfreihaltungsverordnung nicht widersprechen dürfen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40278911","since":"2026-07-02"} -->
+<!-- {"label":"§ 53","id":"NOR40278911","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278944"} -->
 
 **Festlegung der Erzeugungsbeitragswerte**
 § 53. (1) Die Landesregierungen sind verpflichtet, die Ziele des § 4 dieses Bundesgesetzes zu erreichen, bundesländerübergreifend bis zum Jahr 2030 fünf GW kumulierte Batteriekapazität zu erreichen sowie das erschlossene Wärmeerzeugungspotential aus geothermischer Energie um eine TWh zu steigern. Um der Verpflichtung gemäß Satz eins nachzukommen, ist insbesondere die Erzeugung von Strom aus erneuerbaren Quellen in jedem Bundesland nach Maßgabe des Anhangs 3 (Erzeugungsbeitragswerte) bis zum Jahr 2030 zu erhöhen. Die Verpflichtung zur Erhöhung der Erzeugung von Wärme aus erneuerbaren Quellen in jedem Bundesland richtet sich nach Maßgabe des Anhangs 6.
@@ -439,7 +439,7 @@ geschlossen werden.
 § 61. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40278921","since":"2026-07-02"} -->
+<!-- {"label":"§ 62","id":"NOR40278921","since":"2026-07-02","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40278932"} -->
 
 **Inkrafttreten**
 § 62. (1) (Verfassungsbestimmung) § 1 und § 60 Z 1 lit. a treten mit Ablauf des Tages der Kundmachung in Kraft. § 6 Abs. 3 tritt mit 1. Jänner 2027 in Kraft.

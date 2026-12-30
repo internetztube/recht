@@ -23,7 +23,7 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40254823","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40254823","since":"2023-07-22","next_from":"open","next_id":"NOR40254829","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Steuergegenstand**
 § 2. (1) Erdgas im Sinne dieses Bundesgesetzes sind
@@ -34,7 +34,7 @@ language_status: "official"
 (3) Werden den Steuergegenstand bestimmende Untergliederungen der Kombinierten Nomenklatur geändert, ohne dass dies Auswirkungen auf den Steuergegenstand hat, beispielsweise durch Einführung zusätzlicher Untergliederungen, oder im Falle einer Entscheidung über Aktualisierungen von Positionen der Kombinierten Nomenklatur nach Artikel 2 Abs. 5 der Richtlinie 2003/96/EG zur Restrukturierung der gemeinschaftlichen Rahmenvorschriften zur Besteuerung von Energieerzeugnissen und elektrischem Strom (ABl. Nr. L 283 vom 31.10.2003 S. 51), so hat der Bundesminister für Finanzen die dadurch bewirkten Änderungen der Bezeichnung des Steuergegenstandes durch Aufnahme in den Gebrauchszolltarif (§ 51 Abs. 1 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994) in Wirksamkeit zu setzen. Der Gebrauchszolltarif ist insoweit verbindlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40254824","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40254824","since":"2023-07-22","next_from":"open","next_id":"NOR40254830","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Steuerbefreiungen**
 § 3. (1) Von der Erdgasabgabe ist befreit
@@ -70,7 +70,7 @@ Anm. 1: 0,01196 Euro je m3
 Anm. 2: 0,0038 Euro je m3)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40258751","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40258751","since":"2024-01-01","next_from":"open","next_id":"NOR40254831","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **Erhebung der Abgabe**
 § 6. (1) Der Abgabenschuldner gemäß § 4 Abs. 1 sowie der Netzbetreiber gemäß § 4 Abs. 2 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monates (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas selbst zu berechnen und zu entrichten. Soweit die tatsächlich gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner bzw. der Netzbetreiber (§ 4 Abs. 2) verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge Erdgas bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.

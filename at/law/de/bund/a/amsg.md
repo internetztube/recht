@@ -552,7 +552,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 - 2. Beihilfen nach Maßgabe der Bestimmungen der §§ 34 bis 38.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40099556","since":"2008-06-28","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 34","id":"NOR40099556","since":"2008-06-28","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280216","amended_by":"BGBl. I Nr. 82/2008"} -->
 
 **Beihilfen**
 § 34. (1) Sofern Dienstleistungen im Sinne des § 32 zur Erfüllung der sich aus § 29 ergebenden Aufgaben nicht ausreichen, sind unter Beachtung der im § 31 Abs. 5 erster Satz genannten Grundsätze einmalige oder wiederkehrende finanzielle Leistungen an und für Personen (Beihilfen) nach Maßgabe der folgenden Bestimmungen zu erbringen.
@@ -815,7 +815,7 @@ zu enthalten.
 § 46. Für die Gebarung des in § 42 umschriebenen Tätigkeitsbereiches hat das Arbeitsmarktservice dem Bundesminister für Arbeit und Soziales und dem Rechnungshof alle für die Erstellung des Rechnungsabschlusses des Bundes erforderlichen Unterlagen zur Verfügung zu stellen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12108646","since":"1994-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR12108646","since":"1994-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280217"} -->
 
 **Besondere Finanzvorschriften**
 § 47. (1) Das Arbeitsmarktservice hat das Finanzwesen für den in § 41 umschriebenen Tätigkeitsbereich unter sinngemäßer Anwendung des Dritten Buches, Erster und Zweiter Abschnitt des Handelsgesetzbuches, DRGBl. S 219/1897, nach Grundsätzen ordnungsgemäßer Buchführung durchzuführen. Allfällige Gewinne auf Grund des Jahresabschlusses sind einer Rücklage zuzuführen.

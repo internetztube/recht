@@ -63,7 +63,7 @@ zu erfolgen.
 § 4. Als Voraussetzung für die Aufnahme in einen Fachhochschul-Bachelorstudiengang für die Ausbildung der gehobenen medizinisch-therapeutisch-diagnostischen Gesundheitsberufe ist festzulegen, dass die für die Berufsausübung im jeweiligen Beruf erforderliche berufsspezifische Eignung vorzuliegen hat. In einem Aufnahmeverfahren ist das Vorliegen dieser Voraussetzung zu prüfen. Im Ausbildungsvertrag ist die Vorgehensweise bei Verdacht auf bzw. bei nachweislichem oder vorübergehendem Wegfall der berufsspezifischen Eignung für Beruf und Studium zu regeln. Im begründeten Anlassfall darf ein fachärztliches Gutachten zum Vorliegen der gesundheitlichen Eignung von der oder dem Studierenden eingefordert werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40278716","since":"2026-06-25"} -->
+<!-- {"label":"§ 5","id":"NOR40278716","since":"2026-06-25","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40278697"} -->
 
 **Mindestanforderungen an das Lehr- und Forschungspersonal, Leitung**
 § 5. (Anm.: Abs. 1 tritt mit 1.9.2027 in Kraft)

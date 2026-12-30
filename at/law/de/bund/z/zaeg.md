@@ -376,7 +376,7 @@ aufzuklären.
 (5) Angehörige des zahnärztlichen Berufs haben die Inhalte der Autonomen Honorar-Richtlinien der Österreichischen Zahnärztekammer sowie der Verordnung gemäß Abs. 4 in einer für die Patienten/Patientinnen leicht ersichtlichen Form zugänglich zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40279023","since":"2026-07-30","amended_by":"BGBl. I Nr. 64/2026"} -->
+<!-- {"label":"§ 19","id":"NOR40279023","since":"2026-07-30","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279027","amended_by":"BGBl. I Nr. 64/2026"} -->
 
 **Dokumentationspflicht**
 § 19. (1) Angehörige des zahnärztlichen Berufs sind verpflichtet, Aufzeichnungen über jede zur zahnärztlichen Beratung oder Behandlung übernommene Person, insbesondere über

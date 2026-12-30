@@ -102,7 +102,7 @@ language_status: "official"
 § 8. Suchtmittelhaltige Arzneimittel dürfen nur nach den Erkenntnissen und Erfahrungen der medizinischen, zahnmedizinischen oder veterinärmedizinischen Wissenschaft, insbesondere auch für Schmerz- sowie für Entzugs- und Substitutionsbehandlungen, verschrieben, abgegeben oder im Rahmen einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung am oder im menschlichen oder tierischen Körper unmittelbar zur Anwendung gebracht werden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40253454","since":"2023-07-01","amended_by":"BGBl. I Nr. 70/2023"} -->
+<!-- {"label":"§ 8a","id":"NOR40253454","since":"2023-07-01","until":"2028-12-31","next_from":"2029-01-01","next_id":"NOR40253456","amended_by":"BGBl. I Nr. 70/2023"} -->
 
 **Opioid-Substitutionsbehandlung**
 § 8a. (1) Ärzte haben den Beginn und, sofern es ihnen bekannt ist, das Ende einer Substitutionsbehandlung (§ 11 Abs. 2 Z 2) unter Bekanntgabe der Daten gemäß § 24b Abs. 1 Z 1 und 2 unverzüglich der Bezirksverwaltungsbehörde als Gesundheitsbehörde zu melden. Soweit nach Maßgabe der zu diesem Bundesgesetz erlassenen Durchführungsbestimmungen die Verschreibung oder Abgabe des Substitutionsmittels nicht unter Verwendung einer Substitutions-Dauerverschreibung erfolgt, ist bei Meldung des Behandlungsbeginns das Substitutionsmittel bekannt zu geben. Ferner hat die/der behandelnde Ärztin/Arzt den ihr/ihm zur Kenntnis gelangten Verlust einer für die Patientin/den Patienten ausgestellten Substitutionsverschreibung oder eines an die Patientin/den Patienten abgegebenen Substitutionsmedikamentes der Bezirksverwaltungsbehörde als Gesundheitsbehörde zur Kenntnis zu bringen.

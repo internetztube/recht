@@ -54,7 +54,7 @@ language_status: "official"
 (2) Die Versicherungssteuer für den Pensionskassenbeitrag des Bundes trägt der Bund.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40280854","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/2026"} -->
+<!-- {"label":"§ 7","id":"NOR40280854","since":"1997-08-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280859","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Abschnitt 3**
 **Unverfallbarkeit**

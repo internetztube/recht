@@ -13,14 +13,14 @@ language_status: "official"
 # Burgenländische ASP-Präventionsverordnung 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40028838","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40028838","since":"2026-01-01","until":"2026-12-31"} -->
 
 **§ 1**
 **Maßnahmen**
 Die Jagd auf Schwarzwild zur Vorbeugung und Bekämpfung der Afrikanischen Schweinepest ist mit elektronischen Zieleinrichtungen, wie Restlichtverstärkern, Thermalzielfernrohren oder Wärmebildkameras erlaubt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028839","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028839","since":"2026-01-01","until":"2026-12-31"} -->
 
 **§ 2**
 **Inkrafttreten, Außerkrafttreten**

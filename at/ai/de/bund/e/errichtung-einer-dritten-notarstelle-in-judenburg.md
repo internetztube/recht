@@ -1,0 +1,10 @@
+# Errichtung einer dritten Notarstelle in Judenburg
+
+Ordinance, first published BGBl. II Nr. 320/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-judenburg.md)
+
+## Art. 1 Errichtung einer dritten Notarstelle in Judenburg
+Im Sprengel des Landesgerichtes Leoben wird mit Wirksamkeit vom 1. Februar 2008 eine weitere Notarstelle mit dem Amtssitz in Judenburg errichtet.
+Version since 2007-11-17
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

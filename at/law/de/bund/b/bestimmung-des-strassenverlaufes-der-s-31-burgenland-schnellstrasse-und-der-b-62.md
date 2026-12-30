@@ -13,7 +13,7 @@ language_status: "official"
 # Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße und der B 62 Deutschkreutzer Straße im Bereich der Gemeinden Weppersdorf, Kobersdorf, Markt St. Martin und Neutal
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12152772","since":"1991-08-15"} -->
+<!-- {"label":"Art. 1","id":"NOR40016589","since":"2001-02-17","amended_by":"BGBl. II Nr. 88/2001"} -->
 
 - 1. Der Straßenverlauf eines Abschnittes der S 31 Burgenland Schnellstraße wird im Bereich der Gemeinden Weppersdorf, Kobersdorf, Markt St. Martin und Neutal wie folgt bestimmt:
 Die neu herzustellende Straßentrasse beginnt bei km 72,15 (entspricht km 27,792 der Verordnung BGBl. Nr. 16/1978), führt über die Anschlußstelle Weppersdorf mit Anbindung der B 62 Deutschkreutzer Straße in Richtung Süden und endet nach der Anschlußstelle Neutal mit ihren Zu- und Abfahrtsstraßen von und zur Landesstraße L 233 Draßmarkter Straße bei km 77,00.

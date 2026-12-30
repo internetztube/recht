@@ -211,7 +211,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (2) Eine Leistungsfeststellung ist insoweit nicht durchzuführen, als feststeht, daß der Studierende wegen einer körperlichen Behinderung eine entsprechende Leistung nicht erbringen kann oder durch die Leistungsfeststellung gesundheitlich gefährdet ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12126946","since":"1997-03-01"} -->
+<!-- {"label":"§ 20","id":"NOR12126946","since":"1997-03-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282012"} -->
 
 **Leistungsbeurteilung**
 § 20. (1) Die Beurteilung der Leistungen der Studierenden erfolgt durch den unterrichtenden Lehrer.
@@ -248,7 +248,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Die Verständigungen gemäß Abs. 1 bis 3 haben ausschließlich Informationscharakter.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40173233","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 23","id":"NOR40173233","since":"2015-08-04","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282013","amended_by":"BGBl. I Nr. 97/2015"} -->
 
 **Kolloquien**
 § 23. (1) Jeder Studierende, der in einem oder in mehreren Modulen nicht oder mit „Nicht genügend“ beurteilt wurde, ist berechtigt, in diesen Modulen außerhalb des lehrplanmäßigen Unterrichtes ein Kolloquium abzulegen.
@@ -423,7 +423,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 (2) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich der Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin. Bei negativer Beurteilung von schriftlichen Klausurarbeiten ist der Prüfungskandidat oder die Prüfungskandidatin auf Antrag im selben Prüfungstermin zu zusätzlichen mündlichen Kompensationsprüfungen zuzulassen. Ein nicht gerechtfertigtes Fernbleiben von einer Teilprüfung oder von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zu einem Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40282016","since":"2026-12-03","amended_by":"BGBl. I Nr. 105/2026"} -->
+<!-- {"label":"§ 37","id":"NOR40282016","since":"2026-12-03","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282024","amended_by":"BGBl. I Nr. 105/2026"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Das zuständige Regierungsmitglied hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -472,7 +472,7 @@ Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An 
 - 10. Ort und Datum der Ausstellung, Unterschrift des oder der Vorsitzenden der Prüfungskommission, Rundsiegel der Schule oder Amtssignatur (§ 19 Abs. 1 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) anstelle von Unterschrift und Rundsiegel.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40240080","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 40","id":"NOR40240080","since":"2021-12-31","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282018","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Wiederholung von Teilprüfungen bzw. von Prüfungsgebieten**
 § 40. (1) Wurden Teilprüfungen bzw. Prüfungsgebiete wegen vorgetäuschter Leistungen nicht beurteilt oder mit „Nicht genügend“ beurteilt, so ist der Prüfungskandidat oder die Prüfungskandidatin höchstens drei Mal zur Wiederholung dieser Teilprüfungen der Vorprüfung bzw. Prüfungsgebiete der Hauptprüfung zuzulassen.
@@ -712,7 +712,7 @@ abzulegen.
 (3) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist ermächtigt vorzusehen, dass die Echtheit der über das Bildungsportal amtssignierten Urkunden mit Hilfe eines Codes in einem Urkundenarchiv des Bildungsportals gemäß § 6e BilDokG 2020 überprüft werden kann. Personen können aus diesem Urkundenarchiv ihnen zugeordnete Urkunden auch zu einem späteren Zeitpunkt im Wege des Bildungsportals erneut übermittelt bekommen. Die näheren technischen Verfahren sind durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung im Verordnungsweg festzulegen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40150790","since":"2014-01-01","amended_by":"BGBl. I Nr. 75/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40150790","since":"2014-01-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40282020","amended_by":"BGBl. I Nr. 75/2013"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 62. (1) Gegen die Entscheidungen gemäß § 61 ist, sofern ein solcher nicht ausgeschlossen ist, Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen. Der Schulleiter hat den Widerspruch unter Anschluß aller zur Verfügung stehenden Beweismittel unverzüglich der zuständigen Schulbehörde vorzulegen.

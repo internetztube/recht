@@ -1,0 +1,14 @@
+# Festlegung der Gruppen- und Abteilungsleiterfunktionen
+
+Ordinance, first published BGBl. II Nr. 157/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001587) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-gruppen-und.md)
+
+## § 1 Festlegung der Gruppen- und Abteilungsleiterfunktionen
+§ 1. Funktionen, denen eine besonders wichtige Aufgabenstellung gemäß § 9 Abs. 3 Bundesministeriengesetz 1986, BGBl. Nr. 76/1986 in der jeweils geltenden Fassung, zukommt, sind im Planstellenbereich des Bundesministeriums für auswärtige Angelegenheiten sämtliche Gruppen- und Abteilungsleiterfunktionen der Funktionsgruppen 5, 6 oder 7 der Verwendungsgruppe A1, sofern sie nicht mittels Dienstvertrags gemäß § 36 des Bundesgesetzes über das Dienst- und Besoldungsrecht der Vertragsbediensteten des Bundes (Vertragsbedienstetengesetz 1948), BGBl. Nr. 86/1948 in der jeweils geltenden Fassung, besetzt werden.
+Version since 1999-06-01
+
+## § 2 Festlegung der Gruppen- und Abteilungsleiterfunktionen
+§ 2. Diese Verordnung tritt mit Wirkung vom 1. Juni 1999 in Kraft.
+Version since 1999-06-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

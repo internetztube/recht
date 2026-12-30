@@ -13,7 +13,7 @@ language_status: "official"
 # Automatisierter Betrieb von Dampfkesseln
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40139046","since":"2012-05-03"} -->
+<!-- {"label":"§ 1","id":"NOR40178041","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für ortsfest betriebene überhitzungsgefährdete Dampfkessel und regelt
@@ -24,7 +24,7 @@ language_status: "official"
 (3) Diese Verordnung gilt nicht für Dampfkessel mit niedrigem Gefahrenpotenzial gemäß § 5 Abs. 8 DGÜWV, bei denen die Sicherheit des Gerätes im Betrieb aufgrund seiner Auslegung für den vorgesehenen Betrieb und der Betriebsweise auf Dauer gegeben ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40139047","since":"2012-05-03"} -->
+<!-- {"label":"§ 2","id":"NOR40178042","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Betrieb ohne ständige Beaufsichtigung (BosB): automatisierte Betriebsweise von Dampfkesseln, die eine periodische Kontrolle der Funktion des Sicherheitssystems durch Dampfkesselwärter am Aufstellungsort des Kessels erforderlich macht. Bei dieser Betriebsweise muss sich der Dampfkesselwärter nicht ständig am Aufstellungsort des Dampfkessels aufhalten.
@@ -33,7 +33,7 @@ language_status: "official"
 (4) Sachkundige: Personen, die auf Grund ihrer Ausbildung und Erfahrung in der Lage sind, die Funktionssicherheit des Kesselschutzsystems oder der Wasseraufbereitung zu beurteilen und mit den für das Kesselschutzsystem oder der Wasseraufbereitung relevanten Vorschriften, Regeln der Technik und Herstellerangaben für Montage, Wartung und Betrieb vertraut sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40139048","since":"2012-05-03"} -->
+<!-- {"label":"§ 3","id":"NOR40178043","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Betrieb von Dampfkesseln ohne ständige Beaufsichtigung (BosB)**
 § 3. (1) Der Betrieb von Dampfkesseln ohne ständige Beaufsichtigung ist bei all jenen Dampfkesseln gestattet, welche sämtliche nachstehende Anforderungen erfüllen:
@@ -62,14 +62,14 @@ zu erbringen. Erfolgte ein 72 Stunden dauernder, durchgehender Betrieb ohne Kont
 (10) Nähere Bestimmungen über den Betrieb von Dampfkesseln ohne ständige Beaufsichtigung sind in Anlage 1 Z 3 festgelegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40139049","since":"2012-05-03"} -->
+<!-- {"label":"§ 4","id":"NOR40178044","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Betrieb von Dampfkesseln mit Fernüberwachung**
 § 4. (1) Die Fernüberwachung von Dampfkesseln hat gemäß Anlage 2 zu erfolgen.
 (2) Die hierbei eingesetzten Ausrüstungsteile mit Sicherheitsfunktion und die druckhaltenden Ausrüstungsteile sowie die damit gebildeten Baugruppen haben der DGVO zu entsprechen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40139050","since":"2012-05-03"} -->
+<!-- {"label":"§ 5","id":"NOR40178045","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Betriebsbuch**
 § 5. (1) Für jeden Dampfkessel ist ein Betriebsbuch zu führen, in dem folgende Eintragungen vorzunehmen sind:
@@ -80,27 +80,27 @@ zu erbringen. Erfolgte ein 72 Stunden dauernder, durchgehender Betrieb ohne Kont
 (3) Die Führung des Betriebsbuches kann in jeder zweckmäßigen reproduzierbaren, manipulationssicheren Form erfolgen. Bei elektronischer Führung des Betriebsbuches sind elektronisch gesicherte Unterschriften zu verwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40139051","since":"2012-05-03"} -->
+<!-- {"label":"§ 6","id":"NOR40178046","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Speise- und Kesselwasser**
 § 6. (1) Dampfkessel dürfen nur mit einem je nach Kesselbauart, dem festgesetzten höchsten Betriebsdruck und den Betriebsbedingungen geeignet aufbereiteten Speise- und Kesselwasser betrieben werden.
 (2) Das Speise- und Kesselwasser ist von einem Sachkundigen mindestens halbjährlich zu überprüfen und zu beurteilen. Die darüber anzulegenden Aufzeichnungen sind von der Kessel- oder Werksprüfstelle im Rahmen der wiederkehrenden äußeren Untersuchungen zu überprüfen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40139052","since":"2012-05-03"} -->
+<!-- {"label":"§ 7","id":"NOR40178047","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Sprachliche Gleichbehandlung**
 § 7. Die in dieser Verordnung verwendeten geschlechtsspezifischen Begriffe und Bezeichnungen (Dampfkesselwärter, Sachkundige, Kesselprüfer) schließen jeweils die männliche und weibliche Form gleichermaßen ein.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40139053","since":"2012-05-03"} -->
+<!-- {"label":"§ 8","id":"NOR40178048","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Übergangsbestimmungen**
 § 8. (1) Vor Inkrafttreten dieser Verordnung rechtmäßig in Betrieb genommene Dampfkessel, welche der DGVO entsprechen, dürfen wahlweise nach den Bestimmungen der gegenständlichen Verordnung oder der Verordnung über die Aufstellung und den Betrieb von Dampfkesseln ABV, BGBl. Nr. 353/1995, weiter betrieben werden. Die Wahl der weiteren Betriebsweise ist in das Betriebsbuch einzutragen.
 (2) Dampfkessel, welche gemäß § 25 DGVO rechtmäßig in Betrieb genommen wurden, dürfen nach den Bestimmungen der ABV weiter betrieben werden. Wird für solche Dampfkessel nachgewiesen, dass deren Kesselschutzsysteme die gleiche Sicherheit aufweisen wie jene nach dieser Verordnung, dürfen diese Dampfkessel nach den Bestimmungen dieser Verordnung weiter betrieben werden. Die Erfüllung der Anforderung nach gleicher Sicherheit ist von einer benannten Stelle mit einschlägiger Akkreditierung zu bewerten. Diese Bewertung und die Wahl der weiteren Betriebsweise sind in das Betriebsbuch einzutragen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40139054","since":"2012-05-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR40178049","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 1**
 **Betriebsregeln für Dampfkessel ohne ständige Beaufsichtigung**
@@ -125,7 +125,7 @@ zu erbringen. Erfolgte ein 72 Stunden dauernder, durchgehender Betrieb ohne Kont
   - h) Die Bedienung und Beaufsichtigung des Dampfkessels, seiner Regel- und Sicherheitseinrichtungen sowie die Anforderungen an das Kessel- und Speisewasser müssen in verständlichen Betriebsanweisungen festgelegt sein, die dem Kesselwärter zur Verfügung zu stellen sind und jedenfalls auch im Aufstellungsraum aufliegen müssen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40139055","since":"2012-05-03"} -->
+<!-- {"label":"Anl. 2","id":"NOR40178050","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anlage 2**
 **Betrieb von Dampfkesseln mittels Fernüberwachung**

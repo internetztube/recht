@@ -1,0 +1,11 @@
+# Regelungen über den Betrieb und das Qualitätssystem von Blutspendeeinrichtungen (QS-VO-Blut)
+
+Ordinance, first published BGBl. II Nr. 156/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005373) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/q/qs-vo-blut.md)
+
+Open the part you need:
+
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/q/qs-vo-blut/1.md): Geltungsbereich · Qualitätssystem · Qualitätssicherung · Personal · Verantwortliche Person · Räumlichkeiten · Ausrüstung · Dokumentation · Gewinnung von Blut und Blutbestandteilen · Betriebshygiene · Laboruntersuchungen · Kennzeichnung · Verarbeitung und Lager …
+- [§ 16 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/q/qs-vo-blut/2.md): Rückverfolgbarkeit · Nichtkonformität · Rückruf · Korrektur- und Vorbeugungsmaßnahmen · Bezugnahme auf Rechtsakte der Europäischen Union · Inkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

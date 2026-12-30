@@ -1,0 +1,16 @@
+# Patronenprüfordnung 2013
+
+Ordinance, first published BGBl. II Nr. 446/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008706) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/patronenpruefordnung-2013.md)
+
+Open the part you need:
+
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/1.md): 1. Hauptstück · Begriffsbestimmungen · 2. Hauptstück · Information des Ständigen Büro der Ständigen Internationalen Kommission für die Prüfung von Handfeuerwaffen (C.I.P.) · 2. Abschnitt · Probennahme für Typenprüfung · Durchführung der Typenprüfung · Sichtprü …
+- [§ 13 to § 21](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/2.md): Kontrolle der Bestandteile der Patronen mit bleifreien Schroten · Kontrolle der Abmessungen der Munition · Überprüfung des mittleren Gasdruckes der Munition · Überprüfungen bei Patronen mit bleifreien Schroten · Prüfung der Funktionssicherheit der Munition · 3 …
+- [§ 22 to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/3.md): Durchführung der Fabrikationskontrolle · 5. Abschnitt · 3. Hauptstück · 2. Abschnitt · Vorbereitung und Durchführung der Gasdruckmessung · Auswertung der Gasdruckmessung · Gasdruckmessung mittels elektromechanischen Druckaufnehmers · Gasdruckmessung mittels St …
+- [§ 31 to § 39](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/4.md): Gasdruckmessung bei Munition für Handfeuerwaffen mit gezogenen Läufen und Zentralfeuerzündung · Gasdruckmessung bei Patronen für Handfeuerwaffen mit Randfeuerzündung · Gasdruckmessung bei Treibkartuschen mit Hülse für Schussapparate · Gasdruckmessung bei Kartu …
+- [§ 40 to § 56](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/5.md): 4. Hauptstück · Messsystem für die Kalibrierung · Primärdruckaufnehmer · Referenzdruckaufnehmer · Ausscheiden eines Druckaufnehmers · Wahl des Kalibrierverfahrens · Statische Kalibrierung · Kontinuierliche Kalibrierung · Dynamische Kalibrierung · Bestimmung de …
+- [§ 57 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/6.md): EU-Notifikation · Anlage 1
+- [Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/patronenpruefordnung-2013/7.md): Anlage 2
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

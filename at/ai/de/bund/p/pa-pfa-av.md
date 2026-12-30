@@ -1,0 +1,13 @@
+# Pflegeassistenzberufe-Ausbildungsverordnung (PA-PFA-AV)
+
+Ordinance, first published BGBl. II Nr. 301/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009672) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pa-pfa-av.md)
+
+Open the part you need:
+
+- [§ 1 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pa-pfa-av/1.md): 1. Abschnitt · Verweise · Ausbildung in den Pflegeassistenzberufen · 2. Abschnitt · Lehr- und Fachkräfte · Aufnahmekommission · Prüfungskommission · Teilnahmeverpflichtung – Ausbildungszeit · Schul- bzw. Lehrgangsordnung · Aufnahme in die PA-Ausbildung · Aufna …
+- [§ 16 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pa-pfa-av/2.md): Ausbildungsgrundsätze · Praktische Ausbildung – Schutzbestimmungen · 4. Abschnitt · Leistungsfeststellung und -beurteilung durch die Prüfungskommission · Beurteilungsstufen · Negative Beurteilung – Wiederholungsmöglichkeiten – Letzte Wiederholungsmöglichkeit · …
+- [§ 34 to § 59](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pa-pfa-av/3.md): Leistungsfeststellung und -beurteilung durch die Prüfungskommission · Beurteilungsstufen · Negative Beurteilung – Wiederholungsmöglichkeiten – Letzte Wiederholungsmöglichkeit · Zusatzprüfungen im Rahmen der kommissionellen Abschlussprüfung – Letzte Wiederholun …
+- [§ 60 to Anl. 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pa-pfa-av/4.md): Zeugnis über das 1. und 2. Ausbildungsjahr · Zeugnis · PFA-Diplom · Bestätigung über den Anpassungslehrgang bzw. die Eignungsprüfung · Bestätigung über die Ergänzungsausbildung und -prüfung · 10. Abschnitt · Inkrafttreten, Außerkrafttreten und Übergangsbestimm …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

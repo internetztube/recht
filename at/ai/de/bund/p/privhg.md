@@ -1,0 +1,11 @@
+# Privathochschulgesetz (PrivHG)
+
+Federal act, first published BGBl. I Nr. 77/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011248) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/privhg.md)
+
+Open the part you need:
+
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privhg/1.md): 1. Abschnitt · 2. Abschnitt · Verlängerung der Akkreditierung · Akkreditierung als Privatuniversität · Organisation und Personal · Verbot der Finanzierung durch den Bund · Berichtswesen · 3. Abschnitt Studien und Studierende · Gemeinsame Studienprogramme
+- [§ 10 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privhg/2.md): Gemeinsam eingerichtete Studien · Hochschullehrgänge und Universitätslehrgänge · Akademischer Grad und akademische Bezeichnung für Absolventinnen und Absolventen von Hochschullehrgängen und Universitätslehrgängen · Studierende · Studienrechtliche Mindestanford …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

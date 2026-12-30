@@ -13,7 +13,7 @@ language_status: "official"
 # BVWG-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40280053","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 1","id":"NOR40280053","since":"2026-07-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280056","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Bundesversuchswirtschaften Gesellschaft m. b. H.**
 § 1. (1) Der Bundesminister für Land- und Forstwirtschaft wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen eine Gesellschaft mit beschränkter Haftung mit der Firma „Landwirtschaftliche Bundesversuchswirtschaften Gesellschaft mit beschränkter Haftung“, im folgenden Gesellschaft bezeichnet, mit dem Sitz in Wieselburg, 3250 Wieselburg/Erlauf zu gründen.

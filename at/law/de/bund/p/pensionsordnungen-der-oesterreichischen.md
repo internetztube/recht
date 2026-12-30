@@ -112,7 +112,7 @@ Wurden die Voraussetzungen für eine Pensionierung bereits in einem früheren Ka
 (13) Die Absätze 4, 9 und 12 gelten nicht für Funktionäre und Bedienstete der Oesterreichischen Nationalbank, welche noch im Aktivstand und vor dem 30. April 2014 den vom Generalrat der Oesterreichischen Nationalbank am 13. März 2014 beschlossenen Änderungen der Dienstbestimmungen im vollen Umfang einzelvertraglich zugestimmt haben, solange diese Zustimmungserklärung rechtswirksam bleibt.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40257549","since":"2024-01-01","amended_by":"BGBl. I Nr. 155/2023"} -->
+<!-- {"label":"§ 1a","id":"NOR40257549","since":"2024-01-01","until":"2027-06-30","next_from":"2027-07-01","next_id":"NOR40257550","amended_by":"BGBl. I Nr. 155/2023"} -->
 
 § 1a. (1) Die ab dem 1. Mai 1998 und vor dem 1. Jänner 2007 in ein Dienstverhältnis zur Oesterreichischen Nationalbank aufgenommenen Funktionäre und Bediensteten, welche auf Grund der Dienstbestimmungen III der Oesterreichischen Nationalbank sowie der demgemäß abgeschlossenen Betriebsvereinbarung in die Pensionskassenlösung der Dienstbestimmungen III aufgenommen sind, haben für die ab 1. Juli 2024 gebührenden monatlichen Bezüge für Bezugsteile über der jeweils geltenden Höchstbeitragsgrundlage nach dem § 45 ASVG einen Pensionsbeitrag in Höhe von 3% ihrer Monatsbezüge und Sonderzahlungen an die Oesterreichische Nationalbank zu leisten. Dieser Pensionsbeitrag beträgt ab 1. Jänner 2025 4% und ab 1. Jänner 2026 5%.
 (Anm.: Abs. 2 tritt mit 1.7.2027 in Kraft)

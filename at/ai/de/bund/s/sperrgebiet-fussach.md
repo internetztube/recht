@@ -1,0 +1,14 @@
+# Sperrgebiet Fußach
+
+Ordinance, first published BGBl. Nr. 55/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005421) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-fussach.md)
+
+## § 1 Sperrgebiet Fußach
+§ 1. Das Grundstück Nr. 547, KG Fußach, wird zum Sperrgebiet erklärt.
+Version since 1976-03-01
+
+## § 2 Sperrgebiet Fußach
+§ 2. Diese Verordnung tritt mit 1. März 1976 in Kraft.
+Version since 1976-03-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

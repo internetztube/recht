@@ -1,0 +1,10 @@
+# Verlegung des Amtssitzes der Notarstelle Pottenstein II nach Ebreichsdorf
+
+Ordinance, first published BGBl. II Nr. 159/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlegung-des-amtssitzes-der-notarstelle-20005377.md)
+
+## Art. 1 Verlegung des Amtssitzes der Notarstelle Pottenstein II nach Ebreichsdorf
+Im Sprengel des Landesgerichtes Wiener Neustadt wird mit Wirksamkeit vom 1. Jänner 2008 der Amtssitz der Notarstelle Pottenstein II nach Ebreichsdorf verlegt.
+Version since 2007-07-05
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

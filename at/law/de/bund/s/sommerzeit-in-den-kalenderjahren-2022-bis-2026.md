@@ -13,7 +13,7 @@ language_status: "official"
 # Sommerzeit in den Kalenderjahren 2022 bis 2026
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40242368","since":"2022-02-17"} -->
+<!-- {"label":"Art. 1","id":"NOR40242368","since":"2022-02-17","until":"2026-12-31"} -->
 
 - 1. Im Kalenderjahr 2022 beginnt die Sommerzeit am 27. März 2022 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 30. Oktober 2022 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).
 - 2. Im Kalenderjahr 2023 beginnt die Sommerzeit am 26. März 2023 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 29. Oktober 2023 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).

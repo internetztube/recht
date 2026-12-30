@@ -1,0 +1,12 @@
+# Medizinproduktekaufmann/Medizinproduktekauffrau-Ausbildungsordnung
+
+Ordinance, first published BGBl. II Nr. 200/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011532) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau.md)
+
+Open the part you need:
+
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/1.md): Lehrberuf Medizinproduktekaufmann/Medizinproduktekauffrau · Berufsprofil
+- [§ 3 to § 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/2.md): Berufsbild · Lehrabschlussprüfung
+- [§ 5 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinproduktekaufmann-medizinproduktekauffrau/3.md): Theoretische Prüfung · Geschäftsfall · Praktische Prüfung · Geschäftsprozesse · Beratungs- und Verkaufsgespräch · Inkrafttreten und Schlussbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

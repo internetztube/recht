@@ -1,0 +1,10 @@
+# Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen
+
+Ordinance, first published BGBl. III Nr. 144/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011146) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vertrag-ueber-die-internationale-zusammenarbeit-20011146.md)
+
+## Art. 1 Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens – Kundmachung von Änderungen
+Die Kundmachung der Beschlüsse der Versammlung des Internationalen Verbandes für die Zusammenarbeit auf dem Gebiet des Patentwesens vom 5. Oktober 2004, mit denen die Ausführungsordnung zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens (BGBl. Nr. 348/1979 idF BGBl. Nr. 525/1984, zuletzt geändert durch BGBl. III Nr. 90/2005) geändert wird, hat dadurch zu erfolgen, dass diese Beschlüsse in der Bibliothek des Österreichischen Patentamtes (1200 Wien, Dresdner Straße 87) zur öffentlichen Einsicht während der Amtsstunden aufgelegt werden.
+Version since 2005-08-18
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

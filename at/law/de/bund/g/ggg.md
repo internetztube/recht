@@ -435,7 +435,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (3) Wenn die Pauschalgebühr unter Zugrundelegung eines höheren Streitwerts oder einer geänderten Bemessungsgrundlage neu berechnet wird, und die Gebühr zwischen der ersten Entrichtung auf Basis der ursprünglichen Bemessungsgrundlage und dem Zeitpunkt der Neuberechnung aufgrund des Abs. 1 erhöht wurde, so ist bei der Ermittlung der Ergänzungsgebühr anstelle der tatsächlich entrichteten Pauschalgebühr jener Gebührenbetrag einzurechnen, der dem entrichteten Betrag nach der Erhöhung entsprechen würde.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40280379","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40280379","since":"2026-10-01","until":"2033-12-31","next_from":"2034-01-01","next_id":"NOR40280380","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.

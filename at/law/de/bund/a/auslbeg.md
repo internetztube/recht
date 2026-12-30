@@ -177,7 +177,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 (3) Die Rechte türkischer Staatsangehöriger auf Grund der sonstigen Bestimmungen dieses Bundesgesetzes bleiben unberührt. Für die Verfahrenszuständigkeit und die Durchführung der Verfahren gemäß Abs. 1 und 2 gelten, soweit dem nicht Bestimmungen des ARB Nr. 1/1980 entgegenstehen, die Bestimmungen dieses Bundesgesetzes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40245600","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40245600","since":"2022-10-01","until":"8999-12-31","next_from":"open","next_id":"NOR40272850","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Saisonarbeitskräfte und ErntehelferInnen**
 § 5. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann im Falle eines vorübergehenden zusätzlichen Arbeitskräftebedarfs, der weder aus dem im Inland verfügbaren Arbeitskräftepotenzial noch mit EWR-BürgerInnen, SchweizerInnen und gemäß Abs. 6a und 7 registrierten AusländerInnen abgedeckt werden kann, durch Verordnung zahlenmäßige Kontingente

@@ -13,7 +13,7 @@ language_status: "official"
 # Energiekrisenbeitrag-fossile Energieträger
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40268834","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40268834","since":"2025-04-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Durch dieses Bundesgesetz wird der Energiekrisenbeitrag-fossile Energieträger (im Folgenden EKB-F) näher geregelt.
@@ -23,7 +23,7 @@ language_status: "official"
 - 2. Vergleichszeitraum: die Kalenderjahre 2018 bis 2021.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40268835","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40268835","since":"2025-04-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Bemessungsgrundlage**
 § 2. (1) Zur Ermittlung der Bemessungsgrundlage für den EKBF ist der steuerpflichtige Gewinn des jeweiligen Erhebungszeitraumes dem Durchschnitt der steuerpflichtigen Gewinne des Vergleichszeitraums gegenüberzustellen. Dabei bleiben ausländische Betriebsstätten außer Betracht. Bemessungsgrundlage für den EKB-F ist jener unter Berücksichtigung von Abs. 2 und 3 ermittelte Betrag, um den der steuerpflichtige Gewinn
@@ -37,7 +37,7 @@ language_status: "official"
 (5) Eine Änderung der Bemessungsgrundlage nach der Entrichtung des EKBF gilt als rückwirkendes Ereignis im Sinne des § 295a der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40269950","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40269950","since":"2025-07-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Höhe des Beitrags**
 § 3. (1) Der EKBF beträgt
@@ -46,7 +46,7 @@ language_status: "official"
 (2) Der EKBF stellt eine nicht abzugsfähige Betriebsausgabe dar (§ 12 Abs. 1 Z 6 des Körperschaftsteuergesetzes 1988 – KStG 1988, BGBl. Nr. 401/1988).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40269951","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40269951","since":"2025-07-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Absetzbetrag für begünstigte Investitionen**
 § 4. (1) Vom gemäß § 3 ermittelten EKBF kann ein Absetzbetrag für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz abgezogen werden. Voraussetzung dafür ist, dass Anschaffungs- oder Herstellungskosten von begünstigten Investitionsgütern nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 (Erhebungszeiträume zweites Kalenderhalbjahr 2022 und Kalenderjahr 2023) oder nach dem 31. Dezember 2023 und vor dem 1. Jänner 2025 (Erhebungszeitraum Kalenderjahr 2024) oder nach dem 31. März 2025 und vor dem 01. Jänner 2030 (Erhebungszeitraum April bis Dezember 2025, Kalenderjahr 2026, Kalenderjahr 2027, Kalenderjahr 2028 und Kalenderjahr 2029) anfallen. Erstreckt sich die Anschaffung oder Herstellung von begünstigten Investitionsgütern über diese Zeiträume hinaus, kann der Absetzbetrag auch für in den jeweiligen Zeiträumen anfallende Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
@@ -62,7 +62,7 @@ der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu ber�
 - – 5% des gemäß § 3 ermittelten Betrages in den Erhebungszeiträumen April bis Dezember 2025, Kalenderjahr 2026, Kalenderjahr 2027, Kalenderjahr 2028 und Kalenderjahr 2029.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268838","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40268838","since":"2025-04-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Beitragsschuldner und Entstehung des Beitragsanspruchs**
 § 5. (1) Als Beitragsschuldner kommen in Betracht:
@@ -73,7 +73,7 @@ der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu ber�
 (4) Die Entstehung des Beitragsanspruchs richtet sich betreffend die Vorauszahlung nach § 4 Abs. 2 lit. a Z 1 BAO, im Übrigen nach § 4 Abs. 2 lit. a Z 2 BAO.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40268839","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40268839","since":"2025-04-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Erhebung des Beitrags**
 § 6. (1) Der Beitragsschuldner hat bis zum Ablauf des 15. Juni des Folgejahres für den jeweiligen Erhebungszeitraum eine Vorauszahlung unter Erteilung einer Verrechnungsweisung im Sinne des § 214 Abs. 4 BAO zu leisten, deren Höhe vom Beitragsschuldner anhand der vorhandenen Daten zu schätzen ist.
@@ -91,7 +91,7 @@ zu erfolgen.
 (4) Die Erhebung des EKBF obliegt dem Finanzamt für Großbetriebe.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40250114","since":"2022-12-31"} -->
+<!-- {"label":"§ 7","id":"NOR40250114","since":"2022-12-31","until":"2029-12-31"} -->
 
 **Schlussbestimmungen**
 § 7. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
@@ -99,7 +99,7 @@ zu erfolgen.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40269952","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40269952","since":"2025-07-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit 31. Dezember 2022 in Kraft.
@@ -108,7 +108,7 @@ zu erfolgen.
 (4) § 3 Abs. 1 und § 4 Abs. 3 zweiter Satz in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft und sind ab Beginn des Erhebungszeitraums April bis Dezember 2025 anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40269953","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40269953","since":"2025-07-01","until":"2029-12-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Außerkrafttreten**
 § 9. Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2029 außer Kraft. Es ist jedoch auf steuerrelevante Vorgänge bis zum Ablauf des Erhebungszeitraums Kalenderjahr 2029 und zur Erfüllung von Verpflichtungen insbesondere nach den §§ 5 und 6 weiterhin anzuwenden.

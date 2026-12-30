@@ -13,20 +13,20 @@ language_status: "official"
 # Verpackungsabgrenzungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40275594","since":"2026-01-28"} -->
+<!-- {"label":"§ 1","id":"NOR40275594","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Ziel**
 § 1. Ziel dieser Verordnung ist die Festlegung einer einheitlichen Abgrenzung zwischen Haushaltsverpackungen und gewerblichen Verpackungen, um Wettbewerbsverzerrungen zwischen den Verpflichteten für die Verpackungssammlung und verwertung zu vermeiden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40275595","since":"2026-01-28"} -->
+<!-- {"label":"§ 2","id":"NOR40275595","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Zuordnung zu Produktgruppen**
 § 2. (1) Alle Verpackungen gemäß § 3 Z 1 der Verpackungsverordnung 2014, BGBl. II Nr. 184/2014, sind einer der Produktgruppen gemäß Anhang zuzuordnen, je nachdem welche Produkte oder Güter verpackt werden.
 (2) Von Abs. 1 ausgenommen sind Verpackungen gemäß den §§ 6 und 7 der Verpackungsverordnung 2014.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40275596","since":"2026-01-28"} -->
+<!-- {"label":"§ 3","id":"NOR40275596","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Anteilsfestlegung**
 § 3. (1) Im Anhang werden die Verpackungen einer Produktgruppe entweder den Haushaltsverpackungen oder den gewerblichen Verpackungen zugeordnet (Voreinstellung). Trayfolien werden als gewerbliche Verpackung voreingestellt. Als Trayfolien gelten Kunststofffolien, die dazu konzipiert sind, mehrere kleinstübliche Verkaufseinheiten bis zur Abgabestelle zu bringen.
@@ -35,7 +35,7 @@ language_status: "official"
 - 2. den gewerblichen Verpackungen zugeordnet wurden, aber in privaten Haushalten oder in vergleichbaren Anfallstellen gemäß § 13h Abs. 1 Z 2 AWG 2002 anfallen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40275597","since":"2026-01-28"} -->
+<!-- {"label":"§ 4","id":"NOR40275597","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Erfüllung der Verpflichtungen**
 § 4. (1) Für die von ihnen in Verkehr gesetzten Verpackungen haben
@@ -48,25 +48,25 @@ die sie treffenden Verpflichtungen entsprechend dem Anhang und den darin festgel
 - 2. für die Teilnahme und Meldung an ein Sammel- und Verwertungssystem für den Zeitraum von 1. Jänner 2016 bis zum Inkrafttreten der VerpackungsabgrenzungsV-Novelle 2016, BGBl. II Nr. 29/2016; dies gilt sinngemäß auch für Verpflichtete des Abschnitts 3 der Verpackungsverordnung 2014, BGBl. II Nr. 184/2014.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40275598","since":"2026-01-28"} -->
+<!-- {"label":"§ 5","id":"NOR40275598","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Umsetzung von Unionsrecht**
 § 5. Mit dieser Verordnung wird die Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle, ABl. Nr. L 365 vom 31.12.1994 S 10, zuletzt geändert durch die Richtlinie (EU) 2015/720, ABl. Nr. L 115 vom 06.05.2015 S 11, umgesetzt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40275599","since":"2026-01-28"} -->
+<!-- {"label":"§ 6","id":"NOR40275599","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Notifikation**
 § 6. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, sowie der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09. 2015 S. 1, notifiziert (Notifikationsnummern: 2014/476/A, 2015/519/A, 2020/601/A und 2025/436/AT).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40275600","since":"2026-01-28"} -->
+<!-- {"label":"§ 7","id":"NOR40275600","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 7. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2029 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40275601","since":"2026-01-28"} -->
+<!-- {"label":"Anl. 1","id":"NOR40275601","since":"2026-01-28","until":"2029-12-31"} -->
 
 **Anhang**
 **Produktgruppen und Anteile**

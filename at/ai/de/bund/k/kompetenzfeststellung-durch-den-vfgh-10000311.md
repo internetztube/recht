@@ -1,0 +1,10 @@
+# Kompetenzfeststellung durch den VfGH
+
+Notice, first published BGBl. Nr. 112/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000311) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kompetenzfeststellung-durch-den-vfgh-10000311.md)
+
+## Art. 1 Kompetenzfeststellung durch den VfGH
+„Die Regelung der Zugehörigkeit zu einer nationalen Minderheit fällt nach Art. 10 Abs. 1 Z 1 („Bundesverfassung“) des Bundes-Verfassungsgesetzes in der Fassung von 1929 in Gesetzgebung und Vollziehung in die Zuständigkeit des Bundes.“
+Version since 1958-06-07
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

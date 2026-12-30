@@ -1,0 +1,18 @@
+---
+title: "Festsetzung der Schulsprengel, öA Sonderschulen"
+short: "FESTSETZUNG-DER-SCHULSPRENGEL-OEA-SONDERSCHULEN"
+type: "landesrecht"
+first_published: "LGBl. Nr. 40/1982"
+source_id: "10000158"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Festsetzung der Schulsprengel, öA Sonderschulen
+
+## § 0
+<!-- {"label":"§ 0","id":"LBG40012594","since":"1987-08-11"} -->
+
+*No text in this corpus, open it in RIS.*

@@ -1,0 +1,10 @@
+# Name, Abkürzung und Emblem - Kommission über das umfassende Verbot von Nuklearversuchen
+
+Notice, first published BGBl. II Nr. 104/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002512) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-abkuerzung-und-emblem-kommission-ueber-das.md)
+
+## Art. 1 Name, Abkürzung und Emblem - Kommission über das umfassende Verbot von Nuklearversuchen
+Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 143/2001, wird im Einvernehmen mit der Bundesministerin für auswärtige Angelegenheiten kundgemacht, dass der Name, die Abkürzung und das Emblem der vorbereitenden Kommission für die Organisation des Vertrages über das umfassende Verbot von Nuklearversuchen, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.
+Version since 2003-02-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

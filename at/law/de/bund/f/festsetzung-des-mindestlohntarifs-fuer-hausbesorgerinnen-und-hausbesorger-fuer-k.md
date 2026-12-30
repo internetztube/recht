@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Kärnten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273092","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273092","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für Hausbesorgerinnen und Hausbesorger – Kärnten**
@@ -26,7 +26,7 @@ language_status: "official"
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273093","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273093","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach §§ 3 und 4 Abs. 1 Hausbesorgergesetz**
 § 2. (1) Das von der Hauseigentümerin bzw. vom Hauseigentümer an die Hausbesorgerin bzw. den Hausbesorger für die nach den §§ 3 und 4 Abs. 1 des Hausbesorgergesetzes zu erbringenden Dienstleistungen monatlich zu leistende Entgelt beträgt:
@@ -38,7 +38,7 @@ language_status: "official"
 (4) Die sich aus Abs. 1 und 2 ergebende Summe ist kaufmännisch auf Cent zu runden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273094","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273094","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach § 4 Abs. 3 Hausbesorgergesetz**
 § 3. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebührt neben dem Entgelt, das ihr bzw. ihm aufgrund der §§ 7 Abs. 1 und 12 des Hausbesorgergesetzes zugesichert ist, bei folgenden an einem Haus durchgeführten Arbeiten nachstehendes Entgelt:
@@ -62,13 +62,13 @@ language_status: "official"
 (9) Für die Betreuung von maschinellen Waschküchen gebührt pro Waschmaschine ein Entgelt von 27,14 € monatlich. Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273095","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273095","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Gehsteigbetreuung**
 § 4. Für die Reinigung von Gehsteigen, Gehwegen und sonstigen begehbaren und befahrbaren Flächen und deren Bestreuung bei Glatteis, sofern sie nicht in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273096","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273096","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -76,13 +76,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273097","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273097","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273098","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273098","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 4. Dezember 2024, M 8/2024/XXVI/99/8, BGBl. II Nr. 351/2024, und tritt mit 1. Jänner 2026 in Kraft.

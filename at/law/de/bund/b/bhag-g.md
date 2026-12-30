@@ -111,7 +111,7 @@ language_status: "official"
 (6) Ein ehemaliger Geschäftsführer ist der Buchhaltungsagentur gegenüber für die Dauer von fünf Jahren nach Beendigung seiner Funktion verpflichtet, im Rahmen des Zumutbaren Auskunft über seine Geschäftsführung sowie die Geschäfte und Vermögenswerte der Buchhaltungsagentur zu geben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40227500","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40227500","since":"2021-01-01","until":"2028-12-31","next_from":"2029-01-01","next_id":"NOR40227510","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Budget**
 § 9. (1) Die Geschäftsführung hat jährlich bis Ende Oktober für das nächste Kalenderjahr das Jahresbudget nach Prüfung durch den Aufsichtsrat dem Bundesminister für Finanzen zur Genehmigung vorzulegen. Dabei ist das Jahresbudget in getrennten Rechnungskreisen zu erstellen:
@@ -130,7 +130,7 @@ Dabei sind die Aufwendungen und Erträge innerhalb der einzelnen Rechnungskreise
 (2) Der Jahresbericht und die Quartalsberichte sind schriftlich zu erstatten und auf Verlangen des Aufsichtsrates mündlich zu erläutern; sie sind jedem Aufsichtsratsmitglied auszuhändigen. Die Sonderberichte sind schriftlich oder mündlich zu erstatten, im Falle der Mündlichkeit ist ein schriftlicher Bericht dem Aufsichtsrat nachzureichen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40227501","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40227501","since":"2021-01-01","until":"2028-12-31","next_from":"2029-01-01","next_id":"NOR40227511","amended_by":"BGBl. I Nr. 135/2020"} -->
 
 **Planungs- und Berichtssystem**
 § 11. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichtssystems zu sorgen, das die Erfüllung ihrer Berichterstattungspflichten nach den gesetzlichen Vorschriften und den Vorgaben des Bundesministers für Finanzen hinsichtlich der Durchführung eines Beteiligungs- und Finanzcontrollings gewährleistet.

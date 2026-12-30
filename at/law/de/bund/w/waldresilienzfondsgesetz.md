@@ -13,7 +13,7 @@ language_status: "official"
 # Waldresilienzfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40225201","since":"2020-07-25"} -->
+<!-- {"label":"§ 1","id":"NOR40225201","since":"2020-07-25","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40280047"} -->
 
 **Ziele**
 § 1. Ziele dieses Bundesgesetzes sind:
@@ -23,14 +23,14 @@ language_status: "official"
 - 4. Stärkung der Verwendung des Rohstoffes Holz als aktiver Beitrag zum Klimaschutz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40269975","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40269975","since":"2025-07-01","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40280048","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Waldfonds**
 § 2. (1) Zur Erreichung der in § 1 genannten Ziele wird ein Waldfonds als Verwaltungsfonds geschaffen.
 (2) Für den Waldfonds werden 430 Millionen Euro aus Mitteln des Bundes zur Verfügung gestellt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225203","since":"2020-07-25"} -->
+<!-- {"label":"§ 3","id":"NOR40225203","since":"2020-07-25","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40280049"} -->
 
 **Maßnahmen**
 § 3. Unter Bedachtnahme auf die Ziele gemäß § 1 kommen insbesondere folgende Förderungsmaßnahmen in Betracht:
@@ -46,7 +46,7 @@ language_status: "official"
 - 10. Maßnahmen zur Förderung der Biodiversität im Wald.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40269976","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40269976","since":"2025-07-01","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40280050","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Allgemeine Bestimmungen**
 § 4. (1) Die Gewährung von Förderungsmitteln des Bundes auf Grundlage dieses Gesetzes und die Kontrolle über die Förderung obliegt dem Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft.
@@ -74,7 +74,7 @@ language_status: "official"
 (3) Die Förderungsrichtlinien sind auf der Website des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zu veröffentlichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40261590","since":"2024-05-01","amended_by":"BGBl. I Nr. 50/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40261590","since":"2024-05-01","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40280051","amended_by":"BGBl. I Nr. 50/2024"} -->
 
 **Förderungszeitraum**
 § 6. (1) Förderungen nach diesem Bundesgesetz können bis 31. Jänner 2027 genehmigt und bis 31. Jänner 2029 ausgezahlt werden.

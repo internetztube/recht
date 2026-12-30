@@ -1,0 +1,10 @@
+# Genehmigung des Bundesrechnungsabschlusses für das Jahr 2023
+
+Federal act, first published BGBl. I Nr. 141/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012697) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-20012697.md)
+
+## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 2023
+Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluss für das Jahr 2023 wird die Genehmigung erteilt.
+Version since 2024-09-28
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

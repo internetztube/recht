@@ -1,0 +1,10 @@
+# Namen, Abkürzungen, Emblem - HIV/AIDS (UNAIDS)
+
+Notice, first published BGBl. II Nr. 413/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003508) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/namen-abkuerzungen-emblem-hiv-aids-unaids.md)
+
+## Art. 1 Namen, Abkürzungen, Emblem - HIV/AIDS (UNAIDS)
+Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, daß die Namen und Abkürzungen (in Englisch, Französisch und Spanisch) sowie das Emblem des Gemeinsamen Programmes der Vereinten Nationen betreffend HIV/AIDS (UNAIDS), welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.
+Version since 1997-12-20
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ language_status: "official"
 # Wirtschaftliche Eigentümer Registergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40258440","since":"2024-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40258440","since":"2024-04-01","until":"2027-07-09"} -->
 
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz ist auf die in Abs. 2 genannten Rechtsträger anzuwenden.
@@ -47,7 +47,7 @@ Die Tatsache, dass sich der Settlor/Trustor bestimmte Rechte und Befugnisse vorb
 (4) Der Bundesminister für Finanzen hat mit Verordnung die Merkmale von trustähnlichen Vereinbarungen, soweit diese nach inländischem Recht eingerichtet werden können, zu beschreiben, damit festgestellt werden kann, welche Rechtsvereinbarungen in ihrer Struktur oder Funktion mit Trusts vergleichbar sind. Der Bundesminister für Finanzen hat die Kategorien, eine Beschreibung der Merkmale, die Namen und allenfalls die Rechtsgrundlage der in § 1 Abs. 2 Z 17 und 18 genannten Trusts und trustähnlichen Vereinbarungen, sofern diese nach inländischem Recht eingerichtet werden können, jährlich an die Europäische Kommission zu übermitteln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40254708","since":"2024-12-10"} -->
+<!-- {"label":"§ 2","id":"NOR40254708","since":"2024-12-10","until":"2027-07-09"} -->
 
 **Definition des wirtschaftlichen Eigentümers**
 § 2. Wirtschaftlicher Eigentümer sind alle natürlichen Personen, in deren Eigentum oder unter deren Kontrolle ein Rechtsträger letztlich steht, hierzu gehört zumindest folgender Personenkreis:
@@ -84,7 +84,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
     - dd) sowie jede sonstige natürliche Person, die die Stiftung oder den Fonds auf andere Weise letztlich kontrolliert.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40266481","since":"2025-01-01"} -->
+<!-- {"label":"§ 2a","id":"NOR40266481","since":"2025-01-01","until":"2027-07-09"} -->
 
 **Definition der Nominee-Vereinbarungen**
 § 2a. (1) Im Hinblick auf Nominee-Vereinbarungen gelten die folgenden Definitionen:
@@ -96,7 +96,7 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 (3) Auf Nominees, Nominee-Direktoren oder Nominatoren, die natürliche Personen und keine wirtschaftlichen Eigentümer gemäß § 2 sind, sind die §§ 10a, 11 und 13 sinngemäß anzuwenden, sofern nichts Abweichendes bestimmt ist. Auf Treuhandschaftsverhältnisse, bei denen der Treuhänder als Eigentümer (§ 2 Z 1) oder in einer Funktion (§ 2 Z 2 oder 3) für den Rechtsträger handelt, sind die Bestimmungen über Nominee Vereinbarungen mit der Maßgabe anzuwenden, dass der Treuhänder als Nominee und der Treugeber als Nominator anzusehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40281495","since":"2026-11-05"} -->
+<!-- {"label":"§ 3","id":"NOR40281495","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Sorgfaltspflichten der Rechtsträger in Bezug auf ihre wirtschaftlichen Eigentümer**
 § 3. (1) Die Rechtsträger haben die Identität ihres wirtschaftlichen Eigentümers festzustellen und angemessene Maßnahmen zur Überprüfung seiner Identität zu ergreifen, so dass sie davon überzeugt sind zu wissen, wer ihr wirtschaftlicher Eigentümer ist; dies schließt die Ergreifung angemessener Maßnahmen mit ein, um die Eigentums- und Kontrollstruktur zu verstehen und beurteilen zu können, ob relevante Nominee-Vereinbarungen (Treuhandschaftsverhältnisse), Substiftungen oder Rechtsträger, die eine Funktion (§ 2 Z 2 oder 3) bei einem Rechtsträger oder einem obersten Rechtsträger wahrnehmen, vorliegen. Zudem haben sie den Verpflichteten (§ 9 Abs. 1), wenn diese Sorgfaltspflichten gegenüber Kunden anwenden und den in § 12 Abs. 1 genannten Behörden nach Aufforderung, zusätzlich zu den Informationen über ihren rechtlichen Eigentümer auch beweiskräftige Unterlagen zu ihren wirtschaftlichen Eigentümern und zu relevanten Nominee-Vereinbarungen (Treuhandschaftsverhältnisse), Substiftungen und Rechtsträgern, die eine Funktion (§ 2 Z 2 oder 3) bei einem Rechtsträger oder einem obersten Rechtsträger wahrnehmen, vorzulegen.
@@ -116,19 +116,19 @@ Kontrolle liegt bei einem Aktienanteil von 50 vH zuzüglich einer Aktie oder ein
 (8) Vor der Beurkundung oder Aufnahme einer Notariatsurkunde zum Zwecke des Erwerbs eines im Inland gelegenen Grundstücks haben meldepflichtige ausländische Rechtsträger sowie Trusts und trustähnliche Vereinbarungen, deren Verwaltung sich nicht im Inland oder in einem anderen Mitgliedstaat befindet, dem Notar vor der Beurkundung beweiskräftige Unterlagen zu ihren wirtschaftlichen Eigentümern vorzulegen und die Meldung der wirtschaftlichen Eigentümer gemäß § 5 nachzuweisen. Der Nachweis der Meldung kann auch dadurch erfolgen, dass der beurkundende Notar selbst einen Auszug gemäß § 9 einholt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40216591","since":"2020-01-10"} -->
+<!-- {"label":"§ 4","id":"NOR40216591","since":"2020-01-10","until":"2027-07-09"} -->
 
 **Pflichten der rechtlichen und wirtschaftlichen Eigentümer**
 § 4. Eigentümer und wirtschaftliche Eigentümer von Rechtsträgern (einschließlich wirtschaftliche Eigentümer aufgrund von Anteilen an Aktien und Inhaberaktien, Stimmrechten, Beteiligungen oder anderen Formen von Kontrolle) haben diesen alle für die Erfüllung der Sorgfaltspflichten (§ 3) erforderlichen Dokumente und Informationen zur Verfügung zu stellen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40281496","since":"2026-11-05"} -->
+<!-- {"label":"§ 4a","id":"NOR40281496","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Pflichten von Nominees und Nominee-Direktoren**
 § 4a. Nominees und Nominee-Direktoren müssen angemessene, präzise und aktuelle Informationen über die Identität ihres Nominators und der wirtschaftlichen Eigentümer des Nominators erheben und diese, ihren Status sowie sämtliche Änderungen unverzüglich dem Rechtsträger gegenüber offenlegen sowie den Verpflichteten (§ 9 Abs. 1), wenn diese Sorgfaltspflichten gegenüber Kunden anwenden, und den in § 12 Abs. 1 genannten Behörden nach Aufforderung offenlegen. § 3 Abs. 1 bis 3 sind sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40281497","since":"2026-11-05"} -->
+<!-- {"label":"§ 5","id":"NOR40281497","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Meldung der Daten durch die Rechtsträger**
 § 5. (1) Die Rechtsträger haben die folgenden Daten über ihre wirtschaftlichen Eigentümer und Nominee-Vereinbarungen (Treuhandschaftsverhältnisse) an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu melden:
@@ -182,7 +182,7 @@ Die Rechtsträger haben die Daten binnen vier Wochen nach der erstmaligen Eintra
 (7) Gegen berufsmäßige Parteienvertreter oder deren Beschäftigte, die wirtschaftliche Eigentümer gemäß § 9 Abs. 4 Z 7a festgestellt, überprüft und gemeldet oder ein Compliance-Package gemäß § 9 Abs. 5a übermittelt haben, können Dritte daraus Schadenersatzansprüche nur dann erheben, wenn die berufsmäßigen Parteienvertreter oder deren Beschäftigte vorsätzlich oder krass grob fahrlässig gegen ihre Sorgfaltspflichten nach diesem Bundesgesetz verstoßen haben.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40266489","since":"2025-10-01"} -->
+<!-- {"label":"§ 5a","id":"NOR40266489","since":"2025-10-01","until":"2027-07-09"} -->
 
 **Übermittlung der Dokumentation über die Anwendung der Sorgfaltspflichten zur Feststellung und Überprüfung der Identität von wirtschaftlichen Eigentümern (Compliance-Package)**
 § 5a. (1) Ein berufsmäßiger Parteienvertreter kann, wenn er die wirtschaftlichen Eigentümer eines Rechtsträgers gemäß den Anforderungen dieses Bundesgesetzes festgestellt und überprüft hat, alle für die Feststellung und Überprüfung der Identität der wirtschaftlichen Eigentümer erforderlichen Informationen, Daten und Dokumente im elektronischen Wege über das Unternehmensserviceportal an die Registerbehörde übermitteln (Compliance-Package). Hiebei sind jedenfalls die folgenden Informationen, Daten und Dokumente im elektronischen Wege über das Unternehmensserviceportal an die Registerbehörde zu übermitteln:
@@ -221,7 +221,7 @@ Die Übermittlung von Aktenvermerken anstelle von Dokumenten ist nicht zulässig
 (9) Der berufsmäßige Parteienvertreter hat bei der Übermittlung der Dokumente im Rahmen des Compliance-Packages an das Register zu erklären, dass der Rechtsträger gegenüber ihm bestätigt hat, dass die erforderlichen Einwilligungserklärungen, die den Anforderungen des Art. 7 der Verordnung (EU) 2016/679 entsprechen, und die Freigabe zur Übermittlung des Compliance-Packages vorliegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40266490","since":"2025-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40266490","since":"2025-10-01","until":"2027-07-09"} -->
 
 **Befreiung von der Meldepflicht**
 § 6. (1) Offene Gesellschaften gemäß § 1 Abs. 2 Z 1 und Kommanditgesellschaften gemäß § 1 Abs. 2 Z 2 sind von der Meldung gemäß § 5 befreit, wenn alle Gesellschafter natürliche Personen sind. Sind weniger als vier Gesellschafter im Firmenbuch eingetragen, dann sind diese als wirtschaftliche Eigentümer von der Bundesanstalt Statistik Österreich zu übernehmen. Wenn vier oder mehr Gesellschafter im Firmenbuch eingetragen sind, dann sind die im Firmenbuch eingetragenen geschäftsführenden Gesellschafter von der Bundesanstalt Statistik Österreich als wirtschaftliche Eigentümer zu übernehmen. Wenn eine andere natürliche Person wirtschaftlicher Eigentümer gemäß § 2 der offenen Gesellschaft oder der Kommanditgesellschaft ist oder eine Nominee-Vereinbarung (Treuhandschaftsverhältnis) gemäß § 2a vorliegt, dann hat die offene Gesellschaft oder die Kommanditgesellschaft eine Meldung gemäß § 5 Abs. 1 vorzunehmen.
@@ -235,7 +235,7 @@ Die Übermittlung von Aktenvermerken anstelle von Dokumenten ist nicht zulässig
 (7) Die Bundesanstalt Statistik Österreich hat die gemäß diesem Paragraph übernommenen Daten laufend aktuell zu halten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40281498","since":"2026-11-05"} -->
+<!-- {"label":"§ 7","id":"NOR40281498","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Führung des Registers der wirtschaftlichen Eigentümer**
 § 7. (1) Die Registerbehörde hat zu den Zwecken der Verhinderung der Nutzung des Finanzsystems für Zwecke der Geldwäscherei und der Terrorismusfinanzierung, zur Durchführung unmittelbar anwendbarer Sanktionsmaßnahmen der Europäischen Union und Sanktionsmaßnahmen nach dem SanktG 2024, zur Gewährleistung der Transparenz von wirtschaftlichen Eigentümern bei der Vergabe von öffentlichen Förderungen, öffentlichen Aufträgen und Konzessionen sowie zur außenwirtschaftsstatistischen Darstellung von Auslandsbeziehungen ein Register der wirtschaftlichen Eigentümer (Register) als regelmäßig ergänzte, zeitlich geschichtete Datensammlung zu führen und sich hiefür der in Abs. 5 genannten gesetzlichen Auftragsverarbeiter zu bedienen. Dieses Register hat die in § 5, § 5a und dieser Bestimmung genannten Daten sowie die Daten der vertretungsbefugten Personen, der Eigentümer der Rechtsträger, soweit möglich unter Verwendung des bereichsspezifischen Personenkennzeichens des Bereichs „Steuern und Abgaben – SA“ sowie die Daten betreffend der Rechtsträger gemäß § 25 Abs. 1 Z 1 bis 5, 7 und 9 des Bundesstatistikgesetzes 2000 zu enthalten. Soweit es sich bei den vertretungsbefugten Personen oder Eigentümern um natürliche Personen handelt, sind Name, Geburtsdatum und soweit vorhanden Geburtsort, Staatsangehörigkeit, Wohnsitz, Nummer und Art des amtlichen Lichtbildausweises, soweit es sich um juristische Personen handelt sind Name, Sitz, Rechtsform, Stammzahl und Stammregister zu speichern.
@@ -251,13 +251,13 @@ von den jeweils zuständigen Behörden in den Fällen gemäß Z 1 und 2 unverzü
 (5) Die Registerbehörde ist datenschutzrechtlicher Verantwortlicher für das Register. Die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (Bundesrechenzentrum GmbH) sind für das Register gesetzliche Auftragsverarbeiterinnen, sofern nicht ausdrücklich etwas anderes bestimmt ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40197272","since":"2018-01-15"} -->
+<!-- {"label":"§ 8","id":"NOR40197272","since":"2018-01-15","until":"2027-07-09"} -->
 
 **Beauftragung der Bundesrechenzentrum GmbH und der Bundesanstalt Statistik Österreich**
 § 8. Der Bundesminister für Finanzen hat die Bundesanstalt Statistik Österreich und die Bundesrechenzentrum GmbH mit der Errichtung, inklusive der Herstellung der erforderlichen Anbindungen, dem Betrieb und der Weiterentwicklung des Registers zu beauftragen. Die Kooperation zwischen Bundesanstalt Statistik Österreich und der Bundesrechenzentrum GmbH hat in Abstimmung mit dem Bundesminister für Finanzen zu erfolgen. Die Leistungen der Bundesanstalt Statistik Österreich sind gemäß § 32 des Bundesstatistikgesetzes 2000 und die Leistungen der Bundesrechenzentrum GmbH sind gemäß § 5 BRZ GmbH zu erbringen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40281499","since":"2026-11-05"} -->
+<!-- {"label":"§ 9","id":"NOR40281499","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Einsicht der Verpflichteten in das Register**
 § 9. (1) Die nachfolgend Genannten gelten als Verpflichtete im Sinne dieses Bundesgesetzes und sind nach Maßgabe des Abs. 2 zur Einsicht in das Register berechtigt:
@@ -341,7 +341,7 @@ Bei Vorliegen einer Auskunftssperre gemäß VerG enthält der Auszug anstelle de
 - 8. für den Rechtsträger wurde im Register die Angabe eingetragen, dass eine Sanktion gemäß SanktG 2024 eingetragen wurde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40281500","since":"2026-11-05"} -->
+<!-- {"label":"§ 10","id":"NOR40281500","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Einsicht bei Vorliegen eines berechtigten Interesses**
 § 10. (1) Jede natürliche oder juristische Person, die ein berechtigtes Interesse gemäß Abs. 2 an der Verhinderung und Bekämpfung von Geldwäsche, damit zusammenhängenden Vortaten, Terrorismusfinanzierung oder der Verhinderung der Umgehung unmittelbar anwendbarer Sanktionsmaßnahmen anhand von Unterlagen, Informationen und Daten nachweist, kann Einsicht in das Register nehmen. Der Rechtsträger darf von der Registerbehörde über eine Einsicht nicht in Kenntnis gesetzt werden.
@@ -367,7 +367,7 @@ Die in den in Z 1 bis 3 und 10 genannten Berechtigten können zusätzlich für d
 (5) Für jede natürliche Person, die ihre Identität gemäß Abs. 3 nachgewiesen hat, ist von der Registerbehörde ein Benutzerkonto anzulegen. Ein Benutzerkonto ist fünf Jahre nach dem letzten Login zu löschen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40281501","since":"2026-11-05"} -->
+<!-- {"label":"§ 10a","id":"NOR40281501","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Einschränkung der Einsicht bei Vorliegen von außergewöhnlichen Umständen**
 § 10a. (1) Auf schriftlichen Antrag eines wirtschaftlichen Eigentümers hat die Registerbehörde zu entscheiden, dass Daten über diesen wirtschaftlichen Eigentümer in Auszügen aus dem Register für Verpflichtete gemäß § 9 Abs. 1 Z 3 bis 6 und 8 bis 16 und in Auszügen gemäß § 10 nicht angezeigt werden, wenn dieser nachweist, dass der Einsichtnahme unter Berücksichtigung aller Umstände des Einzelfalls überwiegende, schutzwürdige Interessen des wirtschaftlichen Eigentümers entgegenstehen (Einschränkung der Einsicht). Im Antrag sind die Rechtsträger zu bezeichnen, bei denen die Einsicht eingeschränkt werden soll. Die Einschränkung der Einsicht bewirkt, dass in Auszügen aus dem Register für die beantragten Rechtsträger die Daten über den wirtschaftlichen Eigentümer nicht angezeigt werden und stattdessen auf die Einschränkung der Einsicht gemäß diesem Paragrafen hingewiesen wird.
@@ -385,7 +385,7 @@ Die in den in Z 1 bis 3 und 10 genannten Berechtigten können zusätzlich für d
 (7) Die Registerbehörde hat auf der Homepage des Bundesministeriums für Finanzen jährlich statistische Daten über die Anzahl der gewährten Ausnahmen und in genereller Form deren Begründungen zu veröffentlichen und diese der Europäischen Kommission vorzulegen.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40281511","since":"2026-11-05"} -->
+<!-- {"label":"§ 10b","id":"NOR40281511","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Verfahrensbestimmungen für die Einsicht bei Vorliegen eines berechtigten Interesses**
 § 10b. (1) Die Registerbehörde hat unter Berücksichtigung folgender Faktoren zu bestimmen, ob ein berechtigtes Interesse gemäß § 10 Abs. 2 am Zugang zu Angaben zum wirtschaftlichen Eigentümer besteht:
@@ -417,7 +417,7 @@ Den in § 10 Abs. 2 Z 1, 2, 5 und 12 genannten Berechtigten ist zusätzlich die 
 (12) Über Beschwerden gegen Entscheidungen der Registerbehörde erkennt das Bundesverwaltungsgericht.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40281502","since":"2026-11-05"} -->
+<!-- {"label":"§ 11","id":"NOR40281502","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Sorgfaltspflichten der Verpflichteten gegenüber Kunden**
 § 11. (1) Verpflichtete dürfen sich bei der Anwendung ihrer Sorgfaltspflichten gegenüber Kunden nicht ausschließlich auf die im Register enthaltenen Angaben über die wirtschaftlichen Eigentümer eines Rechtsträgers verlassen, sondern haben bei der Erfüllung ihrer Sorgfaltspflichten nach einem risikobasierten Ansatz vorzugehen. Der Auszug aus dem Register gemäß § 9 Abs. 4 und gemäß § 10 kann zur Feststellung der wirtschaftlichen Eigentümer, nicht aber zur Überprüfung der wirtschaftlichen Eigentümer herangezogen werden. Vor Begründung einer Geschäftsbeziehung mit einem Trust oder einer trustähnlichen Vereinbarung und im Zuge der Anwendung der Sorgfaltspflichten gegenüber bestehenden Kunden auf risikoorientierter Grundlage haben sich die Verpflichteten nachweislich zu vergewissern, dass der Trust bzw. die trustähnliche Vereinbarung im Register eingetragen ist. Vor der Beurkundung oder Aufnahme einer Notariatsurkunde zum Zwecke eines Erwerbs eines im Inland gelegenen Grundstücks durch meldepflichtige ausländische Rechtsträger sowie Trusts und trustähnliche Vereinbarungen, deren Verwaltung sich nicht im Inland oder in einem anderen Mitgliedstaat befindet, hat sich der Notar zu vergewissern, dass diese ihre wirtschaftlichen Eigentümer gemäß § 5 gemeldet haben.
@@ -431,7 +431,7 @@ Den in § 10 Abs. 2 Z 1, 2, 5 und 12 genannten Berechtigten ist zusätzlich die 
 (8) Abs. 1 bis 7 sind ist nicht auf Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40281503","since":"2026-11-05"} -->
+<!-- {"label":"§ 12","id":"NOR40281503","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Behördliche Einsicht in das Register**
 § 12. (1) Die folgenden Behörden sind zu einer Einsicht in das Register berechtigt:
@@ -475,7 +475,7 @@ Den in § 10 Abs. 2 Z 1, 2, 5 und 12 genannten Berechtigten ist zusätzlich die 
 (11) Die in Abs. 1 genannten Behörden haben Namen, Geburtsdatum und soweit zur eindeutigen Identifikation erforderlich Geburtsort und Postleitzahl des Wohnortes jener natürlichen Personen an den Bundesminister für Finanzen zu übermitteln, die eine Berechtigung erhalten sollen in Vertretung einer der vorgenannten Behörden Daten über das System zur Vernetzung der Register der wirtschaftlichen Eigentümer der Europäischen Union gemäß Art. 30 Abs. 10 sowie Art. 31 Abs. 9 der Richtlinie (EU) 2015/849 abzurufen. Der Bundesminister für Finanzen hat über das Stammzahlenregister automatisationsunterstützt das bereichsspezifische Personenkennzeichen des Bereichs „WT-UR“ zu ermitteln. Für die Zwecke der eindeutigen Identifikation gemäß § 4 E-GovG am System zur Vernetzung der Register der wirtschaftlichen Eigentümer der Europäischen Union gemäß Art. 30 Abs. 10 sowie Art. 31 Abs. 9 der Richtlinie (EU) 2015/849 hat der Bundesminister für Finanzen zu speichern und der Stammzahlenregisterbehörde zugänglich zu machen, ob eine natürliche Person berechtigt ist in Vertretung einer der vorgenannten Behörden über das System zur Vernetzung der Register der wirtschaftlichen Eigentümer der Europäischen Union abzufragen. Sollte eine Person nicht mehr berechtigt sein in Vertretung für eine in Abs. 1 genannte Behörde abzufragen, so hat die betreffende Behörde dies unverzüglich mitzuteilen. Der Bundesminister für Finanzen hat die Daten unverzüglich nach Wegfall der Berechtigung zu löschen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40281504","since":"2026-11-05"} -->
+<!-- {"label":"§ 13","id":"NOR40281504","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Behördliche Meldung des wirtschaftlichen Eigentümers und behördlicher Vermerk**
 § 13. (1) Wenn die Registerbehörde zu der Überzeugung gelangt, dass die Daten über die wirtschaftlichen Eigentümer eines Rechtsträgers unrichtig sind und ist die Registerbehörde überzeugt zu wissen, wer der oder die wirtschaftlichen Eigentümer eines Rechtsträgers sind, oder welche Daten einer Meldung zu berichtigen sind, dann kann sie im elektronischen Wege eine Meldung unter sinngemäßer Anwendung des § 5 Abs. 1 bis 5 vornehmen. Die Bundesanstalt Statistik Österreich hat die behördlich gemeldeten Daten über den wirtschaftlichen Eigentümer mit dem Vermerk zu übernehmen, dass es sich um eine behördliche Meldung des wirtschaftlichen Eigentümers gemäß § 13 Abs. 1 handelt. Dieser Absatz ist sinngemäß auf die Daten von Nominees, Nominee-Direktoren, Nominatoren und Rechtsträgern gemäß § 5 Abs. 1 Z 3c anzuwenden.
@@ -484,7 +484,7 @@ Den in § 10 Abs. 2 Z 1, 2, 5 und 12 genannten Berechtigten ist zusätzlich die 
 (4) Die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde hat das Unternehmensserviceportal im elektronischen Wege von dem Umstand, dass ein Vermerk gesetzt wurde und über die standardisierten Gründe sowie bei Vermerken der Registerbehörde auch über die Gründe in Schriftform zu verständigen. Der Rechtsträger ist von der Registerbehörde über das Unternehmensserviceportal über den Umstand, dass ein Vermerk gesetzt wurde unter Angabe der standardisierten Gründe und der Gründe in Schriftform zu informieren. Wenn der Rechtsträger eine neuerliche Meldung gemäß § 5 vornimmt, dann ist der Vermerk von der Bundesanstalt Statistik Österreich zu beenden. Wenn die Setzung eines Vermerkes rechtswidrig war, dann ist dieser auf Antrag von der Registerbehörde zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40281505","since":"2026-11-05"} -->
+<!-- {"label":"§ 14","id":"NOR40281505","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Behördliche Aufsicht**
 § 14. (1) Die Registerbehörde ist der Bundesminister für Finanzen.
@@ -512,7 +512,7 @@ erforderlichen Sachverhalte und die Vorlage entsprechender Urkunden und anderer 
 (11) Die Registerbehörde hat die Europäische Kommission binnen eines Monats über jede Änderung der zuständigen Behörden und Selbstverwaltungseinrichtungen und die Kategorien der Verpflichteten, denen Zugang zum Register gewährt wurde, einschließlich Angaben zur Art der den Verpflichteten zur Verfügung stehenden Informationen, zu informieren.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40281506","since":"2026-11-05"} -->
+<!-- {"label":"§ 14a","id":"NOR40281506","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Zusammenarbeit zwischen der Registerbehörde und anderen Behörden im Rahmen der Bekämpfung der Geldwäscherei und Terrorismusfinanzierung sowie zur Durchführung von Sanktionsmaßnahmen**
 § 14a. (1) Die Registerbehörde und die in § 12 Abs. 1 genannten Behörden können zum Zwecke der Gewährleistung, dass die im Register gespeicherten Daten angemessen, präzise und aktuell sind, zur Verhinderung der Nutzung des Finanzsystems für Zwecke von Geldwäscherei und Terrorismusfinanzierung und zur Durchführung von unmittelbar anwendbarer Sanktionsmaßnahmen der Europäischen Union und Sanktionsmaßnahmen gemäß § 1 SanktG 2024, zusammenarbeiten und Informationen, Daten und Dokumente austauschen und verarbeiten, die für die Beurteilung des wirtschaftlichen Eigentums von Rechtsträgern oder für das Vorliegen von Nominee-Vereinbarungen (Treuhandschaftsverhältnisse) gemäß § 2a relevant sind, die Finanzvergehen oder Finanzordnungswidrigkeiten gemäß § 15 oder Zwangsstrafen gemäß § 16 betreffen oder die die in § 12 Abs. 1 Z 3 genannten Behörden für ihre Aufsicht über die Verpflichteten benötigen. Eingeschränkte Compliance-Packages sind nicht Gegenstand einer Datenübermittlung gemäß dieser Bestimmung.
@@ -528,7 +528,7 @@ anfordern und verarbeiten. Die Daten sind nur dann zu übermitteln, sofern diese
 (4) Das für den Rechtsträger zuständige Firmenbuchgericht hat der Registerbehörde auf Anfrage die Anteilsliste gemäß § 9 Abs. 8 FlexKapGG für die Zwecke des Abs. 1 zu übermitteln. Die Übermittlung kann auch durch die Gewährung von Akteneinsicht erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40266505","since":"2025-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40266505","since":"2025-10-01","until":"2027-07-09"} -->
 
 **Strafbestimmungen**
 § 15. (1) Eines Finanzvergehens macht sich schuldig, wer
@@ -553,7 +553,7 @@ und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu 
 (8) Ergibt sich innerhalb des dienstlichen Wirkungsbereiches der Registerbehörde der begründete Verdacht auf das Vorliegen eines Finanzvergehens oder einer Finanzordnungswidrigkeit nach Abs. 1 bis 6, hat die Registerbehörde die gemäß § 58 FinStrG zuständige Finanzstrafbehörde hiervon zu verständigen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40254704","since":"2023-08-01"} -->
+<!-- {"label":"§ 16","id":"NOR40254704","since":"2023-08-01","until":"2027-07-09"} -->
 
 **Zwangsstrafen**
 § 16. (1) Wird die Meldung gemäß § 5 nicht erstattet, kann das Finanzamt Österreich deren Vornahme durch Verhängung einer Zwangsstrafe gemäß § 111 BAO erzwingen. Die Androhung der Zwangsstrafe ist mit Setzung einer Frist von sechs Wochen vorzunehmen.
@@ -561,7 +561,7 @@ und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu 
 (3) Die Androhung und Verhängung einer Zwangsstrafe ist an einen, dem Finanzamt Österreich oder dem Finanzamt für Großbetriebe in einem Verfahren betreffend Abgaben gemäß § 213 Abs. 1 BAO bekannt gegebenen Zustellungsbevollmächtigten zuzustellen. Dieser gilt solange als zur Empfangnahme der Androhung und Verhängung einer Zwangsstrafe ermächtigt, als nicht ein anderer Zustellungsbevollmächtigter für Angelegenheiten dieser Bestimmung namhaft gemacht wird. Ist kein Zustellungsbevollmächtigter im Sinne dieses Absatzes vorhanden, so sind die Androhung und Verhängung einer Zwangsstrafe an den Rechtsträger zuzustellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40281507","since":"2026-11-05"} -->
+<!-- {"label":"§ 17","id":"NOR40281507","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Nutzungsentgelte**
 § 17. (1) Der Bundesminister für Finanzen hat für die Nutzung des Registers mit Verordnung ein Nutzungsentgelt für die folgenden Nutzungsarten des Registers vorzusehen:
@@ -584,7 +584,7 @@ und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu 
 (5) Der Bundesminister für Finanzen kann mit Verordnung die technischen Vorkehrungen für die gemäß der Richtlinie (EU) 2015/849 vorgesehene Vernetzung der Register auf europäischer Ebene treffen und zusätzliche technische Möglichkeiten für die Einsicht in das Register vorsehen und hiefür ein gesondertes Nutzungsentgelt festlegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40281508","since":"2026-11-05"} -->
+<!-- {"label":"§ 18","id":"NOR40281508","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Übergangsvorschriften**
 § 18. (1) Die Rechtsträger haben die Meldungen gemäß § 5 Abs. 1 erstmalig bis zum 1. Juni 2018 zu erstatten.
@@ -592,7 +592,7 @@ und ist bei vorsätzlicher Begehung mit einer Geldstrafe bis zu 200 000 Euro zu 
 (3) Auf Anträge gemäß § 10, die vor dem 5. November 2026 gestellt wurden, sind die §§ 10 und 10b in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2026 anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40281509","since":"2026-11-05"} -->
+<!-- {"label":"§ 19","id":"NOR40281509","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -622,7 +622,7 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 (12) § 3 Abs. 2, § 4a, § 5 Abs. 1 Z 3 lit. d, Z 3c, Abs. 4 und 5, § 7 Abs. 1 und 3, § 9 Abs. 2a und 2b, Abs. 4 Z 5 lit. d, Z 7e, Z 7g und Abs. 9 Z 8, § 10 samt Überschrift, § 10a Abs. 3a, § 10b samt Überschrift, § 11 Abs. 3, § 12 Abs. 1 Z 3 lit. d und e, 8, 9, 13 bis 20, Abs. 2, 3 und 9, § 13 Abs. 1 und 3, § 14 Abs. 8 und 11, § 14a Abs. 1 und 3, § 17 Abs. 4 bis 4b, § 18 Abs. 3 sowie § 20 Abs. 1 Z 16, 31 und 32, Abs. 2 und 3 sowie die Einträge im Inhaltsverzeichnis zu den §§ 2a und 10b in der Fassung des Bundgesetzes BGBl. I Nr. 94/2026 treten mit 5. November 2026 in Kraft. § 5 Abs. 1 Z 3c in der Fassung des Bundgesetzes BGBl. I Nr. 94/2026 ist auf Meldungen anzuwenden, die nach dem 4. November 2026 übermittelt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40281510","since":"2026-11-05"} -->
+<!-- {"label":"§ 20","id":"NOR40281510","since":"2026-11-05","until":"2027-07-09"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -675,19 +675,19 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 - 7. Verordnung (EU) 2024/1624 zur Verhinderung der Nutzung des Finanzsystems für Zwecke der Geldwäsche oder der Terrorismusfinanzierung, ABl. Nr. L 1624 vom 19.06.2024 S 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40197285","since":"2018-01-15"} -->
+<!-- {"label":"§ 21","id":"NOR40197285","since":"2018-01-15","until":"2027-07-09"} -->
 
 **Sprachliche Gleichbehandlung**
 § 21. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40197286","since":"2018-01-15"} -->
+<!-- {"label":"§ 22","id":"NOR40197286","since":"2018-01-15","until":"2027-07-09"} -->
 
 **Vollzugsklausel**
 § 22. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40281473","since":"2026-10-30"} -->
+<!-- {"label":"Art. 1","id":"NOR40281473","since":"2026-10-30","until":"2027-07-09"} -->
 
 **Artikel 1**
 **Umsetzungshinweis**

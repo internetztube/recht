@@ -522,7 +522,7 @@ zu enthalten.
 (6) Aromastoffe dürfen nur in der Liste der Inhaltsstoffe angegeben werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40279799","since":"2026-08-20","amended_by":"BGBl. I Nr. 68/2026"} -->
+<!-- {"label":"§ 11","id":"NOR40279799","since":"2026-08-20","until":"2026-12-30","next_from":"2026-12-31","next_id":"NOR40279800","amended_by":"BGBl. I Nr. 68/2026"} -->
 
 **Werbung und Sponsoring**
 § 11. (1) Werbung und Sponsoring für Tabakerzeugnisse und verwandte Erzeugnisse sind verboten.

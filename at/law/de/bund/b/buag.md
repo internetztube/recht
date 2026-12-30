@@ -797,7 +797,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (5) Mit der Geltendmachung einer Abfertigung nach dem Abschnitt III scheidet der Arbeitnehmer aus dem Geltungsbereich der Bestimmungen des Abschnittes III aus und unterliegt im Hinblick auf zukünftige Abfertigungsansprüche den Bestimmungen des BMSVG.
 
 ## § 33b
-<!-- {"label":"§ 33b","id":"NOR40108448","since":"2009-08-01","amended_by":"BGBl. I Nr. 70/2009"} -->
+<!-- {"label":"§ 33b","id":"NOR40108448","since":"2009-08-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280788","amended_by":"BGBl. I Nr. 70/2009"} -->
 
 **Errichtung einer Betrieblichen Vorsorgekasse**
 § 33b. (1) Die Urlaubs- und Abfertigungskasse ist berechtigt und verpflichtet, eine Betriebliche Vorsorgekasse nach den Bestimmungen des BMSVG zu errichten und zu betreiben, die im Alleineigentum der Urlaubs- und Abfertigungskasse steht.

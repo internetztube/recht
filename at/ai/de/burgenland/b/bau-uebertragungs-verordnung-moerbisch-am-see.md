@@ -1,0 +1,11 @@
+# Bau-Übertragungs-Verordnung Mörbisch am See (BAU-UEBERTRAGUNGS-VERORDNUNG-MOERBISCH-AM-SEE)
+
+State law, first published LGBl. Nr. 29/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001459) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bau-uebertragungs-verordnung-moerbisch-am-see.md)
+
+## Art. 1 BAU-UEBERTRAGUNGS-VERORDNUNG-MOERBISCH-AM-SEE
+- 1. Für Bauten in Grünflächen (§ 40 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der Fassung des Gesetzes LGBl. Nr. 11/2024): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
+- 2. Durchführung aller baubehördlichen Verfahren und aller im Burgenländischen Baugesetz 1997 - Bgld. BauG normierten Maßnahmen bei mangelhafter und nicht bewilligter Bauführung sowie bei Baugebrechen in den Angelegenheiten nach Z 1.
+Version since 2024-05-18
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

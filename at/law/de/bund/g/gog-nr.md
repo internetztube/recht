@@ -568,7 +568,7 @@ Der Obmann hat das Recht, die Aussprache nach einer ausreichenden Erörterung f�
 (5) Für diesen Unterausschuß gelten die Bestimmungen über Organisation und Verfahren der Unterausschüsse sowie die Bestimmungen des § 32b Abs. 2.
 
 ## § 32f
-<!-- {"label":"§ 32f","id":"NOR40166901","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 32f","id":"NOR40166901","since":"2015-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40141048","amended_by":"BGBl. I Nr. 99/2014"} -->
 
 § 32f. (1) Der Budgetausschuss wählt gemäß Art. 50d Abs. 3 B-VG
 (Anm.: Z 1 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
@@ -1161,7 +1161,7 @@ zuzustimmen oder sich bei der Beschlussfassung zu enthalten. Ohne Ermächtigung 
 (4) In der auf die Beschlussfassung gemäß Abs. 3 folgenden Sitzung des Nationalrates findet eine ESM-Erklärung von Mitgliedern der Bundesregierung mit anschließender Debatte statt. Sie dient der Information des Nationalrates über den Beschluss, die Gründe für dessen Dringlichkeit und die Auswirkungen auf Österreich. In der Debatte über einen solchen Beschluss dürfen nur Entschließungsanträge gestellt werden.
 
 ## § 74e
-<!-- {"label":"§ 74e","id":"NOR40143201","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+<!-- {"label":"§ 74e","id":"NOR40143201","since":"2012-09-27","until":"8999-12-31","next_from":"open","next_id":"NOR40141056","amended_by":"BGBl. I Nr. 66/2012"} -->
 
 § 74e. (1) Gegenstände der Verhandlungen des Ständigen Unterausschusses in ESM-Angelegenheiten gemäß § 32f Abs. 1 Z 2 sind
 - 1. Vorlagen betreffend Beschlüsse gemäß Art. 50b Z 2 B-VG,
@@ -1171,7 +1171,7 @@ zuzustimmen oder sich bei der Beschlussfassung zu enthalten. Ohne Ermächtigung 
 (Anm.: Abs. 2 tritt in Kraft, sobald der Präsident des Nationalrates nach Beratung in der Präsidialkonferenz dem Bundeskanzler mitteilt, dass die erforderlichen bundesgesetzlichen Bestimmungen betreffend den Umgang mit sekundärmarktrelevanten Informationen in Kraft sind.)
 
 ## § 74f
-<!-- {"label":"§ 74f","id":"NOR40143202","since":"2012-09-27","amended_by":"BGBl. I Nr. 66/2012"} -->
+<!-- {"label":"§ 74f","id":"NOR40143202","since":"2012-09-27","until":"8999-12-31","next_from":"open","next_id":"NOR40141057","amended_by":"BGBl. I Nr. 66/2012"} -->
 
 § 74f. (1) Nach Einlangen von Vorlagen gemäß § 74d Abs. 1 und 2 verfügt der Präsident deren unverzügliche Vervielfältigung und Verteilung an die Abgeordneten. Er weist Vorlagen gemäß § 74d Abs. 1 dem Ständigen Unterausschuss in ESM-Angelegenheiten zur Vorberatung zu.
 (2) Nach Einlangen von Vorlagen gemäß § 74e Abs. 1 verfügt der Präsident deren unverzügliche Vervielfältigung und Verteilung an die Mitglieder des Ständigen Unterausschusses in ESM-Angelegenheiten und weist diese unmittelbar diesem zu.
@@ -1567,7 +1567,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (17) § 8 Abs. 5 und § 14 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2025 treten mit 1. September 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279802","amended_by":"BGBl. I Nr. 63/2021"} -->
 
 **Anlage 1 zum GOG**
 **VERFAHRENSORDNUNG FÜR PARLAMENTARISCHE UNTERSUCHUNGSAUSSCHÜSSE**
@@ -1940,7 +1940,7 @@ Die Auskunftsperson hat im Fall des Ausschlusses das Recht, die Befragung in Anw
 (2) Sachverständigen gebührt für die Erstellung von schriftlichen Gutachten eine angemessene Entschädigung. Darüber entscheidet der Präsident.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40166902","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"Anl. 2","id":"NOR40166902","since":"2015-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40141061","amended_by":"BGBl. I Nr. 99/2014"} -->
 
 **Anlage 2 zum GOG**
 **Bestimmungen für die Unterrichtung und den Umgang mit Vorlagen, Dokumenten, Berichten, Informationen und Mitteilungen im Rahmen des Europäischen Stabilitätsmechanismus**

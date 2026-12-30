@@ -25,7 +25,7 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40280960","since":"2026-07-01","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40280960","since":"2026-07-01","until":"2028-03-03","next_from":"2028-03-04","next_id":"NOR40280961","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
@@ -643,7 +643,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (50) Die Absatzbezeichnung des Abs. 38 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt rückwirkend mit 1. Jänner 2026 in Kraft.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40280964","since":"2026-10-17","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 51","id":"NOR40280964","since":"2026-10-17","until":"2028-03-03","next_from":"2028-03-04","next_id":"NOR40280965","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 § 51. (1) § 3 Abs. 1a, § 24a Abs. 2a und § 33 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 sowie § 24d Abs. 1 zweiter bis vierter Satz in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, kommen für die Kalenderjahre 2026 bis 2028 nicht zur Anwendung.
 (2) § 51 Abs. 1 in der Fassung des Budgetbegleitgesetzes 20272028, BGBl. I Nr. 62/2026, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.

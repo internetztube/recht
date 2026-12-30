@@ -13,19 +13,19 @@ language_status: "official"
 # Chip-Gesetz-Begleitmaßnahmengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40269969","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40269969","since":"2025-07-01","until":"2036-12-30","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Gegenstand der Förderung**
 § 1. Gegenstand dieses Bundesgesetzes ist die Festlegung von nationalen Zuständigkeiten hinsichtlich der Abwicklung der künftigen Förderprogramme zur Stärkung des europäischen Halbleiter-Ökosystems unter den Bestimmungen der Verordnung (EU) 2023/1781 zur Schaffung eines Rahmens für Maßnahmen zur Stärkung des europäischen Halbleiter-Ökosystems und zur Änderung der Verordnung (EU) 2021/694 (ChipGesetz), ABl. Nr. L 229 vom 18.09.2023 S. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40269970","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40269970","since":"2025-07-01","until":"2036-12-30","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abwicklung nach Kapitel II der Verordnung (EU) 2023/1781**
 § 2. Mit der Abwicklung der Förderprogramme betreffend Kapitel II der Verordnung (EU) 2023/1781 kann der Bundesminister für Innovation, Mobilität und Infrastruktur Forschungsförderungseinrichtungen beauftragen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40258212","since":"2023-12-23"} -->
+<!-- {"label":"§ 3","id":"NOR40258212","since":"2023-12-23","until":"2036-12-30"} -->
 
 **Abwicklung nach Kapitel III der Verordnung (EU) 2023/1781**
 § 3. (1) Mit der Abwicklung des Förderprogramms betreffend Vorhaben gemäß Kapitel III der Verordnung (EU) 2023/1781 wird die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung im Namen und auf Rechnung des Bundes beauftragt.
@@ -33,7 +33,7 @@ language_status: "official"
 (3) Die Förderung muss im Rahmen einer Prüfung durch die Europäische Kommission unmittelbar nach Artikel 107 Absatz 3 Buchstabe c AEUV genehmigt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40269971","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40269971","since":"2025-07-01","until":"2036-12-30","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Förderungsrichtlinien**
 § 4. (1) Der Bundesminister für Wirtschaft, Energie und Tourismus wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Innovation, Mobilität und Infrastruktur eine Richtlinie für die Abwicklung des Förderprogrammes betreffend Kapitel III der Verordnung (EU) 2023/1781 zu erlassen.
@@ -42,7 +42,7 @@ language_status: "official"
 (4) Die Förderungsrichtlinien gemäß Abs. 3 werden auf der Homepage des Bundesministeriums für Innovation, Mobilität und Infrastruktur veröffentlicht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40269972","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40269972","since":"2025-07-01","until":"2036-12-30","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Datenübermittlung zur Abwicklung und Kontrolle**
 § 5. (1) Dem Bundesminister für Wirtschaft, Energie und Tourismus, dem Bundesminister für Innovation, Mobilität und Infrastruktur, der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung und den Forschungs- bzw. den Forschungsförderungseinrichtungen sind zum Zwecke der Abwicklung und Kontrolle von Förderungen nach diesem Bundesgesetz von den Abgabenbehörden die erforderlichen Auskünfte zu erteilen.
@@ -50,7 +50,7 @@ language_status: "official"
 (3) Der Bundesminister für Wirtschaft, Energie und Tourismus und der Bundesminister für Innovation, Mobilität und Infrastruktur werden ermächtigt, die nähere Ausgestaltung der Überprüfung des Vorliegens der Fördervoraussetzungen sowie weitere zur Kontrolle erforderliche datenschutzrechtliche Bestimmungen (insbesondere allfällige Anpassungen oder Ergänzungen von Daten) durch Aufnahme in die Förderungsrichtlinie gemäß § 4 festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40269973","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40269973","since":"2025-07-01","until":"2036-12-30","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -63,7 +63,7 @@ language_status: "official"
 - 7. hinsichtlich der übrigen Bestimmungen der Bundesminister für Wirtschaft, Energie und Tourismus.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40269974","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40269974","since":"2025-07-01","until":"2036-12-30","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Schlussbestimmungen**
 § 7. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2036 außer Kraft.

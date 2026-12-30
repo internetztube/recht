@@ -1,0 +1,13 @@
+# Anerkennung der im Rahmenplan Tiroler Oberland dargestellten wasserwirtschaftlichen Ordnung als öffentliches Interesse
+
+Ordinance, first published BGBl. II Nr. 274/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008973) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland.md)
+
+**Enacted changes:** § 1 (until 2039-12-31), § 2 (until 2039-12-31), § 3 (until 2039-12-31), § 4 (until 2039-12-31), § 5 (until 2039-12-31), § 6 (until 2039-12-31), § 7 (until 2039-12-31), § 8 (until 2039-12-31), § 9 (until 2039-12-31), § 10 (until 2039-12-31), § 11 (until 2039-12-31), § 12 (until 2039-12-31), § 13 (until 2039-12-31), § 14 (until 2039-12-31), § 15 (until 2039-12-31), § 16 (until 2039-12-31), § 17 (until 2039-12-31), Anl. 1 (until 2039-12-31)
+
+Open the part you need:
+
+- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland/1.md): 1. Abschnitt · Ziele der bestmöglichen ökologisch verträglichen Wasserkraftnutzung im Tiroler Oberland · Anerkennung der im Rahmenplan Tiroler Oberland dargestellten wasserwirtschaftlichen Ordnung als öffentliches Interesse · 2. Abschnitt · 3. Abschnitt · Reih …
+- [§ 15 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-im-rahmenplan-tiroler-oberland/2.md): Naturschutz · 5. Abschnitt · Außer Kraft Treten · Anhang 1
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

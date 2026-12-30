@@ -13,7 +13,7 @@ language_status: "official"
 # Höhe bestimmter veränderlicher Werte nach dem Pensionsgesetz 1965 und dem Gehaltsgesetz 1956 für das Kalenderjahr 2026
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40275162","since":"2026-01-06"} -->
+<!-- {"label":"Art. 1","id":"NOR40275162","since":"2026-01-06","until":"2026-12-31"} -->
 
 Für das Kalenderjahr 2026 wurden ermittelt:
 - 1. Der Betrag in § 4 Abs. 2 und 2a PG 1965 mit 2 468,01 Euro;

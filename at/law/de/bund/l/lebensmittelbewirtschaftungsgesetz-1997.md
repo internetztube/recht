@@ -13,7 +13,7 @@ language_status: "official"
 # Lebensmittelbewirtschaftungsgesetz 1997
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40276405","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 1","id":"NOR40276405","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
@@ -22,7 +22,7 @@ language_status: "official"
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR40276406","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40276406","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Artikel II**
 **1. ABSCHNITT**
@@ -37,7 +37,7 @@ language_status: "official"
 (5) Bei Gefahr im Verzug sind Verordnungen, die der Zustimmung des Hauptausschusses nach Abs. 4 bedürfen, gleichzeitig mit dem Antrag auf Erteilung der Zustimmung des Hauptausschusses des Nationalrates zu erlassen. Die §§ 17 und 18 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, sind mit der Maßgabe anzuwenden, dass eine wirkungsorientierte Folgenabschätzung dem Hauptausschuss des Nationalrates gleichzeitig mit dem Antrag auf Erteilung der Zustimmung des Hauptausschusses des Nationalrates vorzulegen oder im Falle einer Erlassung einer Verordnung aufgrund von Gefahr im Verzug ehestmöglich nachzureichen ist. Verordnungen, deren Erlassung die Zustimmung des Hauptausschusses des Nationalrates nicht vorangegangen ist, sind unverzüglich aufzuheben, wenn der Hauptausschuss des Nationalrates ihrer Erlassung nicht oder nicht innerhalb der dem Einlangen des Antrages folgenden Woche zustimmt.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40188642","since":"2016-12-31","amended_by":"BGBl. I Nr. 113/2016"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40188642","since":"2016-12-31","until":"2035-12-31","amended_by":"BGBl. I Nr. 113/2016"} -->
 
 **Warenkatalog**
 § 2. (1) Für folgende Waren – im folgenden Waren genannt – können Lenkungsmaßnahmen ergriffen werden:
@@ -52,7 +52,7 @@ language_status: "official"
 (4) Waren, die im Zeitpunkt des Inkrafttretens von Lenkungsmaßnahmen bereits im Eigentum oder zur Verfügung eines Landes oder einer Gemeinde stehen oder für die Versorgung der eigenen Bevölkerung vorrätig gehalten werden, dürfen diesen Zwecken nicht entzogen werden.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR40276407","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR40276407","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Lenkungsmaßnahmen**
 § 3. (1) Lenkungsmaßnahmen sind
@@ -65,20 +65,20 @@ language_status: "official"
 (4) Lenkungsmaßnahmen dürfen nur in einem solchen Ausmaß und für eine solche Dauer ergriffen werden, wie dies zur Abwendung oder Behebung einer Störung der Versorgung oder zur Erfüllung völkerrechtlicher Verpflichtungen im Sinne des § 1 Abs. 2 unbedingt erforderlich ist und die Versorgung des Bundesgebiets nicht wesentlich beeinträchtigt wird. Sie dürfen nur für die Dauer von bis zu sechs Monaten ergriffen werden und sind nach Wegfall der sie begründenden Umstände unverzüglich, auch schon vor Ablauf dieser Frist, aufzuheben. Im Falle einer bereits eingetretenen Störung der Versorgung oder zur Erfüllung völkerrechtlicher Verpflichtungen im Sinne des § 1 Abs. 2 ist die Verlängerung ergriffener Lenkungsmaßnahmen für die Dauer der Störung um bis zu sechs Monate zulässig. Durch Lenkungsmaßnahmen darf in die Unverletzlichkeit des Eigentums oder in die Freiheit der Erwerbstätigkeit nur eingegriffen werden, wenn die im § 1 genannten Ziele nicht anders erreicht werden können.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR40276408","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40276408","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Verbot der Verfütterung**
 § 4. Eine Verordnung nach § 1 kann vorsehen, daß insbesondere Brotgetreide (Roggen, Weizen, Triticale und deren Gemenge), soweit dieses für den menschlichen Genuß geeignet ist, weder verfüttert noch mit anderem Getreide oder mit Futtermitteln vermischt oder zu solchen verarbeitet werden darf.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR12087323","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR12087323","since":"1997-01-01","until":"2035-12-31"} -->
 
 **Alkoholherstellung**
 § 5. (1) Eine Verordnung nach § 1 kann vorsehen, daß insbesondere Getreide (Roggen, Weizen, Gerste, Triticale, Hafer, Buchweizen, Hirse, Mais, Reis und deren Gemenge) sowie Kartoffeln, soweit diese Waren auf Grund behördlicher Feststellung für den menschlichen Genuß oder für Fütterungszwecke geeignet sind, zur Herstellung von Alkohol ohne besondere behördliche Genehmigung nicht verwendet werden dürfen.
 (2) Die Herstellung von Alkohol aus anderen landwirtschaftlichen Erzeugnissen kann Beschränkungen unterworfen werden.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40276409","since":"2026-03-25","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40276409","since":"2026-03-25","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Beauftragung des Landeshauptmannes**
 § 6. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann,
@@ -87,19 +87,19 @@ language_status: "official"
 die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bundesgesetzes zustehenden Befugnisse in ihrer Gesamtheit, einzeln oder in Verbindung miteinander in seinem Namen auszuüben.
 
 ## Art. 2 § 7
-<!-- {"label":"Art. 2 § 7","id":"NOR40276410","since":"2026-03-25","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 7","id":"NOR40276410","since":"2026-03-25","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Anhörung der Lenkungsausschüsse**
 § 7. Vor Erlassung oder Aufhebung von Verordnungen hat der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft den Bundeslenkungsausschuß (§ 19 Abs. 1) und der Landeshauptmann den Landeslenkungsausschuß (§ 19 Abs. 2) anzuhören. Die Anhörung des zuständigen Ausschusses hat bei Gefahr im Verzug zu entfallen. Er ist jedoch nachträglich unverzüglich mit der Angelegenheit zu befassen.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40276411","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40276411","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Zuständigkeit**
 § 8. Die Durchführung von Verordnungen und die Kontrolle ihrer Einhaltung obliegt den Behörden der allgemeinen staatlichen Verwaltung sowie den Gemeinden im übertragenen Wirkungsbereich. Die Aufgaben, die von den einzelnen Behörden wahrzunehmen sind, sind in den die Lenkungsmaßnahmen anordnenden Verordnungen unter Berücksichtigung der Zweckmäßigkeit, Einfachheit, Raschheit, Kostenersparnis sowie Wirksamkeit der Durchführung festzulegen. Dies gilt auch in den Fällen des § 12.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40276744","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40276744","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Heranziehung der AMA**
 § 9. (1) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, ist durch Verordnung des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zur Durchführung von Lenkungsmaßnahmen oder zur Vorbereitung dieser Maßnahmen die Agrarmarkt Austria heranzuziehen. Dies gilt auch in den Fällen des § 12.
@@ -107,7 +107,7 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (3) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und soweit die Agrarmarkt Austria gemäß Abs. 1 herangezogen wird auch die Agrarmarkt Austria sind ermächtigt, personenbezogene Daten über Inhaber von gewerblichen oder land- und forstwirtschaftlichen Betrieben hinsichtlich von Waren, die bei der AMA in hoheitlicher oder privatwirtschaftlicher Vollziehung anfallen, zum Zwecke der Durchführung der Lenkungsmaßnahmen oder zur Vorbereitung der Durchführung dieser Maßnahmen im Sinne der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S 1 nach Maßgabe des § 13 zu verwenden.
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40276413","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40276413","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Entschädigung**
 § 10. (1) Für Vermögensnachteile, die durch Lenkungsmaßnahmen auf Grund der §§ 3 bis 5 entstanden sind, ist eine Entschädigung in Geld zu leisten. Über die Entschädigung ist auf Antrag der geschädigten Person vom Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft durch Bescheid abzusprechen. Dieser Bescheid ist innerhalb von zwölf Wochen nach Antragstellung zu erlassen.
@@ -115,7 +115,7 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (3) Innerhalb von drei Monaten nach Zustellung des Bescheides nach Abs. 1 kann die Festsetzung einer Entschädigung durch das ordentliche Gericht beantragt werden. Zuständig ist das Landesgericht, in dessen Sprengel die antragstellende Person ihren Wohnsitz, sofern die antragstellende Person eine juristische Person oder Personengesellschaft des Unternehmensrechtes ist, diese ihren Sitz hat. Hat die antragstellende Person keinen Wohnsitz beziehungsweise Sitz im Inland, so ist das Landesgericht zuständig, in dessen Sprengel die Maßnahme gesetzt worden ist. Das Verfahren richtet sich nach den Bestimmungen über das gerichtliche Verfahren außer Streitsachen, wobei die Bestimmungen des Eisenbahn-Enteignungsentschädigungsgesetzes, BGBl. Nr. 71/1954, in der jeweils geltenden Fassung, über die Festsetzung der Entschädigung durch das Gericht sinngemäß anzuwenden sind. Mit dem Einlangen des Antrages beim Landesgericht tritt der nach Abs. 1 zweiter Satz erlassene Bescheid außer Kraft. Wird der Antrag zurückgezogen, so tritt der Bescheid wieder im vollen Umfang in Kraft.
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40276414","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40276414","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **2. ABSCHNITT**
 **Vorsorgemaßnahmen und begleitende Bestimmungen**
@@ -125,7 +125,7 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (3) Diesen Organen ist jederzeit Zutritt zu den Betriebsstätten und Lagerräumen und die Einsichtnahme in jene Betriebsbereiche und Aufzeichnungen zu gewähren, deren Kenntnis für die Durchführung der Lenkungsmaßnahmen unbedingt erforderlich ist. Den Organen ist jede für die Überprüfung erforderliche Auskunft zu erteilen.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40276748","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40276748","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Vorsorgemaßnahmen**
 § 12. (1) Unbeschadet der Erlassung von Lenkungsmaßnahmen gemäß den §§ 3 bis 5 kann der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft zu Zwecken der Vorsorge im Bereich der Lebensmittelbewirtschaftung bei Eintritt von Ereignissen, die bei bestimmten Waren zu Störungen im Sinne des § 1 Abs. 1 führen können, zum Zweck der Beurteilung der eingetretenen Situation oder zum Zwecke der rascheren und zweckmäßigeren Ergreifung von Lenkungsmaßnahmen im Falle des tatsächlichen Eintritts von im § 1 Abs. 1 genannten Störungen
@@ -140,14 +140,14 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (8) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann zu Zwecken der Vorsorge im Bereich der Lebensmittelbewirtschaftung und Erhaltung der Ernährungssouveränität organisatorische, technische und strukturelle Vorbereitungsmaßnahmen treffen.
 
 ## Art. 2 § 12a
-<!-- {"label":"Art. 2 § 12a","id":"NOR40276426","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 12a","id":"NOR40276426","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Vorbereitende Informationen**
 § 12a. (1) Zur Information der Bevölkerung und der betroffenen Wirtschaftskreise können potentielle, im Fall des tatsächlichen Eintritts einer Krise zu treffende Lenkungsmaßnahmen auf der Internetseite des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft oder in ergänzenden Kommunikationskanälen bereitgestellt werden.
 (2) Die gemäß Abs. 1 bereitgestellten Informationen sind für die Erlassung konkreter Lenkungsmaßnahmen nicht bindend.
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR40276416","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40276416","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Verwendung von Daten, Nachweisen, Auskünften und Meldungen**
 § 13. (1) Die im § 12 Abs. 1 genannten Daten sowie der Inhalt von Nachweisen, Auskünften und Meldungen gemäß § 3 Abs. 1 Z 4, § 11 Abs. 1 und § 12 Abs. 1 und 2 sowie das Ergebnis der Erhebungen gemäß § 11 Abs. 2 und 3 sind für Zwecke der Vollziehung dieses Bundesgesetzes zu verwenden.
@@ -155,14 +155,14 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (3) Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft ist berechtigt, die im § 9 Abs. 3 und § 12 Abs. 1 genannten Daten in anonymisierter einzelbetrieblicher Form zur Erstellung von Analysen und Aufbereitung von Unterlagen zur Beurteilung der Notwendigkeit und Zielgerichtetheit von Lenkungs- oder Vorsorgemaßnahmen oder sonstigen in Vollziehung dieses Gesetzes notwendigen vorbereitenden Tätigkeiten von der Agrarmarkt Austria, anderen Behörden oder Marktteilnehmern anzufordern und zu verwenden; wenn für die Verwendung von Daten für diese Zwecke, die keine personenbezogenen Ergebnisse zum Ziel haben, ein Personenbezug unvermeidlich ist, können die Daten in personenbezogener Form verwendet werden.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12087331","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12087331","since":"1997-01-01","until":"2035-12-31"} -->
 
 **Wirksamkeit von Rechtsgeschäften**
 § 14. (1) Rechtsgeschäfte, die nach dem Inkrafttreten einer auf Grund dieses Bundesgesetzes erlassenen Verordnung getätigt worden sind, sind soweit rechtsunwirksam, als ihre Erfüllung einem in der Verordnung ausgesprochenen Verbot zuwiderlaufen würde.
 (2) Rechtsgeschäfte, die vor dem Inkrafttreten von auf Grund dieses Bundesgesetzes erlassenen Verordnungen abgeschlossen, jedoch noch nicht oder nicht vollständig erfüllt wurden, werden aufgehoben, soweit sie noch nicht erfüllt sind und die Erfüllung einem ausgesprochenen Verbot zuwiderlaufen würde.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40276417","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40276417","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Kundmachung von Verordnungen**
 § 15. (1) Verordnungen des Bundesministers für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft nach diesem Bundesgesetz sind im Bundesgesetzblatt oder in der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) und Verordnungen des Landeshauptmannes nach diesem Bundesgesetz im jeweiligen Landesgesetzblatt oder in der elektronischen Verlautbarungs- und Informationsplattform des Bundes (EVI) kundzumachen. Diese Verordnungen treten mit Beginn des Tages der Kundmachung in Kraft, sofern nicht ein späterer Zeitpunkt für das Inkrafttreten bestimmt wird.
@@ -170,19 +170,19 @@ die Landeshauptmänner durch Verordnung beauftragen, die ihm auf Grund dieses Bu
 (3) Ist eine Kundmachung nach Abs. 1 nicht oder nicht zeitgerecht möglich, sind die Verordnungen auf andere geeignete Weise nach Abs. 2 zu verlautbaren. Abs. 1 letzter Satz ist anzuwenden.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12087333","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR12087333","since":"1997-01-01","until":"2035-12-31"} -->
 
 **Gebühren- und Abgabenbefreiung**
 § 16. Schriften und Amtshandlungen in den Verfahren nach diesem Bundesgesetz sind von den Stempelgebühren sowie von den Bundesverwaltungsabgaben befreit.
 
 ## Art. 2 § 17
-<!-- {"label":"Art. 2 § 17","id":"NOR12087334","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 17","id":"NOR12087334","since":"1997-01-01","until":"2035-12-31"} -->
 
 **Meldedaten**
 § 17. Die Gemeinden sind ermächtigt, zum Zweck der Durchführung der Lenkungsmaßnahmen oder zur Vorbereitung der Durchführung dieser Maßnahmen Meldedaten auf Grund des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der jeweils geltenden Fassung zu benützen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40276749","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40276749","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **3. ABSCHNITT**
 **Lenkungsausschüsse**
@@ -195,7 +195,7 @@ zu bedienen.
 (4) Der Bundeslenkungsausschuss oder der jeweilige Landeslenkungsausschuss kann gemeinsam mit dem jeweiligen Versorgungssicherungsausschuss nach § 14 Abs. 1 des Versorgungssicherungsgesetzes, BGBl. Nr. 380/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 94/2016 und dem Energielenkungsbeirat oder dem jeweiligen Beirat nach den §§ 36 Abs. 1 und 38 Abs. 1 des Energielenkungsgesetzes, BGBl. I Nr. 41/2013, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 74/2024 abgehalten werden.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR40276516","since":"2026-03-25","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR40276516","since":"2026-03-25","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Mitglieder**
 § 19. (1) Dem Bundeslenkungsausschuß haben als Mitglieder anzugehören:
@@ -215,13 +215,13 @@ zu bedienen.
 (6) Außer den in den Abs. 1 und 2 genannten Mitgliedern (Ersatzmitgliedern) können mit Zustimmung des Vorsitzenden weitere Personen als Sachverständige an den Sitzungen des jeweiligen Ausschusses teilnehmen.
 
 ## Art. 2 § 20
-<!-- {"label":"Art. 2 § 20","id":"NOR40276420","since":"2026-03-25","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 20","id":"NOR40276420","since":"2026-03-25","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Vorsitz**
 § 20. Den Vorsitz im Bundeslenkungsausschuß führt der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und im jeweiligen Landeslenkungsausschuß der zuständige Landeshauptmann. Der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft kann sich dabei durch einen Beamten des Bundesministeriums für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und der jeweilige Landeshauptmann durch einen Beamten des Amtes der Landesregierung vertreten lassen.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40276421","since":"2026-03-25","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40276421","since":"2026-03-25","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Geschäftsordnung**
 § 21. (1) Die Ausschüsse nach § 19 Abs. 1 und 2 haben ihre Geschäftsordnung mit einfacher Mehrheit zu beschließen.
@@ -230,7 +230,7 @@ zu bedienen.
 (4) Die Geschäftsordnung des Bundeslenkungsausschusses ist vom Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft und die Geschäftsordnung des jeweiligen Landeslenkungsausschusses vom zuständigen Landeshauptmann zu genehmigen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnung den Voraussetzungen der Abs. 1 bis 3 entspricht.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40276422","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40276422","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **4. ABSCHNITT**
 **Verwaltungsübertretungen**
@@ -245,7 +245,7 @@ zu bedienen.
 (3) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren, die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen und nicht höher sein als die verhängte Geldstrafe.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR40276423","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40276423","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
 § 23. (1) Die Organe der Bundespolizei haben als Hilfsorgane der Bezirksverwaltungsbehörden an der Vollziehung des § 22 durch
@@ -256,7 +256,7 @@ mitzuwirken. Zu diesem Zweck dürfen Geschäfts- und Betriebsräume, Flächen un
 (2) Die Landespolizeidirektionen, insoweit diese für das Gebiet einer Gemeinde zugleich Sicherheitsbehörde erster Instanz sind, haben die von ihren Organen dienstlich wahrgenommenen Verwaltungsübertretungen gemäß § 22 der zuständigen Bezirksverwaltungsbehörde anzuzeigen.
 
 ## Art. 2 § 24
-<!-- {"label":"Art. 2 § 24","id":"NOR40276750","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 24","id":"NOR40276750","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **5. ABSCHNITT**
 **Schlußbestimmungen**
@@ -270,7 +270,7 @@ mitzuwirken. Zu diesem Zweck dürfen Geschäfts- und Betriebsräume, Flächen un
 - 2. § 6, § 7, § 9 Abs. 2, § 12 Abs. 1 und 2, § 18 Abs. 1 Z 1, § 19 Abs. 1 Z 7, Abs. 2 Z 1 sowie Abs. 3, § 20 und § 21 Abs. 4 mit Ablauf des Tages ihrer Kundmachung.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR40276425","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40276425","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Vollziehung**
 § 25. Mit der Vollziehung dieses Artikels sind betraut:
@@ -285,7 +285,7 @@ mitzuwirken. Zu diesem Zweck dürfen Geschäfts- und Betriebsräume, Flächen un
 - 9. hinsichtlich der übrigen Bestimmungen der Bundesminister für Land- und Forstwirtschaft, Klima- und Umweltschutz, Regionen und Wasserwirtschaft.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40276427","since":"2026-04-01","amended_by":"BGBl. I Nr. 11/2026"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40276427","since":"2026-04-01","until":"2035-12-31","amended_by":"BGBl. I Nr. 11/2026"} -->
 
 **Personenbezogene Bezeichnungen**
 § 26. Die in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten für Personen jeden Geschlechts.

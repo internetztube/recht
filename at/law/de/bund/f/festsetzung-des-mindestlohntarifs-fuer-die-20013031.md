@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Kärnten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273051","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273051","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Kärnten**
@@ -27,7 +27,7 @@ language_status: "official"
 - 3. fachlich: nur für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser mit Wohnungen und sonstigen Räumlichkeiten) durch die unter Z 2 genannten Personen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273052","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273052","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Aufzüge**
 § 2. (1) Die unter § 1 Z 2 genannten Personen erhalten, falls sie mit der Betreuung eines Aufzuges beauftragt wurden, monatlich von der Auftraggeberin bzw. vom Auftraggeber jeweils folgenden Pauschalbetrag:
@@ -36,7 +36,7 @@ language_status: "official"
 (2) Unter Betreuung eines Aufzuges ist die tägliche Überprüfung des Aufzuges (Prüfungsfahrt) sowie die notwendige Reinigung des Aufzuges und des Maschinenhauses zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273053","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273053","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Freizeiteinrichtungen**
 § 3. (1) Für die Betreuung von Terrassenbädern, Hallenbädern und Saunen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 19,47 € zu errechnen ist.
@@ -45,7 +45,7 @@ language_status: "official"
 (4) Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273054","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273054","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Grünflächen und Gartenanlagen**
 § 4. (1) Für das Reinigen (z. B. Entfernen von Papierabfällen) gebühren 0,4520 €, für das Bewässern 0,4355 € und für das maschinelle Mähen samt Entfernen des Grases 0,7369 € je Quadratmeter Grünfläche jährlich aufgeteilt auf zwölf Monatsbeträge.
@@ -53,7 +53,7 @@ language_status: "official"
 (3) Die sich aus Abs. 1 ergebende Summe ist kaufmännisch auf Cent zu runden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273055","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273055","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Warmwasser- und Zentralheizungsanlagen**
 § 5. (1) Für die Betreuung von Warmwasser- und Zentralheizungsanlagen gebührt während der tatsächlichen Betriebsdauer ein Grundbezug von monatlich 327,28 €.
@@ -66,7 +66,7 @@ language_status: "official"
 (8) Für die Betreuung von Warmwasser- oder Zentralheizungsanlagen, die durch ein Fernheizwerk gespeist werden, gebührt während der tatsächlichen Betriebsdauer ein Betrag von 327,28 € monatlich; pro jede weitere Anlage oder Umformer gebührt während der tatsächlichen Betriebsdauer ein weiterer Betrag von 94,53 € monatlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273056","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273056","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Entgelt für Hausarbeiterinnen und Hausarbeiter**
 § 6. (1) Personen, die nicht dem Hausbesorgergesetz unterliegen, gebührt für die Durchführung von Arbeiten im Rahmen der Normalarbeitszeit (§ 3 Arbeitszeitgesetz) ein Stundenlohn, und zwar
@@ -79,7 +79,7 @@ language_status: "official"
 (4) Wird eine Arbeitsbereitschaft vereinbart, gebühren pro Stunde 50% des jeweiligen Stundenlohnes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273057","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273057","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 7. (1) Den unter § 1 Z 2 genannten Personen gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -87,13 +87,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40273058","since":"2026-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40273058","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 8. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40273059","since":"2026-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40273059","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 9. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 4. Dezember 2024, M 9/2024/XXVI/99/9, BGBl. II Nr. 352/2024, und tritt mit 1. Jänner 2026 in Kraft.

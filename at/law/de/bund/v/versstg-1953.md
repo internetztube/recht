@@ -41,7 +41,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40268815","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40268815","since":"2025-04-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280862","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Ausnahmen von der Besteuerung**
 § 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -95,7 +95,7 @@ jene Daten, die für den Vollzug der Befreiung gemäß Z 9 und der Bestimmungen 
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268816","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40268816","since":"2025-04-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280863","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
@@ -137,7 +137,7 @@ Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (9) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40268817","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40268817","since":"2025-04-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273612","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Motorbezogene Versicherungssteuer**
 § 6. (1) Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung, erhöht sich die Versicherungssteuer (§ 5) um eine motorbezogene Versicherungssteuer. Die motorbezogene Versicherungssteuer beträgt für jeden Monat des Bestehens eines Versicherungsvertrages über die Kraftfahrzeug-Haftpflichtversicherung:
@@ -236,7 +236,7 @@ ermittelt wurden. Unter Leistung des Verbrennungsmotors oder Elektromotors in Ki
 - 8. Z 3 lit. a eine Leistung des Elektromotors von 40 Kilowatt anzusetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40254578","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40254578","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273613","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Steuerschuldner**
 § 7. (1) Steuerschuldner ist der Versicherungsnehmer. Für die Steuer haftet der Versicherer. Er hat die Steuer für Rechnung des Versicherungsnehmers zu entrichten. Ist die Steuerentrichtung einem zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten übertragen, so haftet auch der Bevollmächtigte für die Steuer. Hat der Versicherer im Inland keinen Wohnsitz (Sitz), kann der Versicherungsnehmer unmittelbar in Anspruch genommen werden, wenn die Steuer vom Versicherer nicht dem Gesetz entsprechend entrichtet wurde.
@@ -246,7 +246,7 @@ ermittelt wurden. Unter Leistung des Verbrennungsmotors oder Elektromotors in Ki
 (4) Im Verhältnis zwischen dem Versicherer und dem Versicherungsnehmer gilt die Steuer als Teil des Versicherungsentgeltes, insbesondere soweit es sich um dessen Einziehung und Geltendmachung im Rechtsweg handelt. Zahlungen des Versicherungsnehmers auf das Versicherungsentgelt gelten als verhältnismäßig auf die Steuer und die dem Versicherer sonst zustehenden Forderungen (§ 3 Abs. 1) geleistet. Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer entsprechend der für das Versicherungsentgelt vereinbarten Zahlungsweise an den Versicherer zu zahlen. Für vom Versicherungsnehmer nicht vollständig gezahlte motorbezogene Versicherungssteuer besteht keine Haftung des Versicherers (§ 7 Abs. 1) oder des Bevollmächtigten (§ 7 Abs. 1 und 2), wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40218888","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40218888","since":"2020-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280864","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Steuererhebung**
 § 8. (1) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat spätestens am 15. Tag (Fälligkeitstag) des auf einen Kalendermonat (Anmeldungszeitraum) zweitfolgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
@@ -258,7 +258,7 @@ ermittelt wurden. Unter Leistung des Verbrennungsmotors oder Elektromotors in Ki
 (6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung Finanzamt Österreich ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40007753","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40007753","since":"2000-05-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273615","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Erstattung der Steuer**
 § 9. (1) Wird das Versicherungsentgelt ganz oder zum Teil zurückgezahlt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt oder die Versicherungssumme herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre. Versicherer (§ 7 Abs. 1) und Bevollmächtigte (§ 7 Abs. 1 und 2), die zur Entrichtung der Steuer verpflichtet sind, können den Erstattungsbetrag selbst berechnen und vom Gesamtsteuerbetrag absetzen.

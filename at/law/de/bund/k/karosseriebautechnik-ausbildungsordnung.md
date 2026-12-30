@@ -13,14 +13,14 @@ language_status: "official"
 # Karosseriebautechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40000351","since":"1999-09-18"} -->
+<!-- {"label":"§ 1","id":"NOR40000351","since":"1999-09-18","until":"2026-12-31"} -->
 
 **Lehrberuf in der Metalltechnik**
 § 1. (1) In der Metalltechnik ist der Lehrberuf Karosseriebautechnik mit einer Lehrzeit von dreieinhalb Jahren eingerichtet.
 (2) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlußprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Karosseriebautechniker oder Karosseriebautechnikerin) zu bezeichnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40000352","since":"1999-09-18"} -->
+<!-- {"label":"§ 2","id":"NOR40000352","since":"1999-09-18","until":"2026-12-31"} -->
 
 **Berufsprofil**
 § 2. Durch die Berufsausbildung im Lehrbetrieb und in der Berufsschule soll der ausgebildete Lehrling befähigt werden, die nachfolgenden Tätigkeiten fachgerecht, selbständig und eigenverantwortlich ausführen zu können:
@@ -38,7 +38,7 @@ language_status: "official"
 - 12. kundenorientiertes Verhalten und Kundenberatung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40000353","since":"1999-09-18"} -->
+<!-- {"label":"§ 3","id":"NOR40000353","since":"1999-09-18","until":"2026-12-31"} -->
 
 § 3. (1) Für die Ausbildung wird folgendes Berufsbild festgelegt. Die angeführten Fertigkeiten und Kenntnisse sind spätestens in dem jeweils angeführten Lehrjahr beginnend derart zu vermitteln, daß der Lehrling zur Ausübung qualifizierter Tätigkeiten im Sinne des Berufsprofils befähigt wird, die insbesondere selbständiges Planen, Durchführen, Kontrollieren und Optimieren einschließt.
 | Pos. | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr |
@@ -78,7 +78,7 @@ language_status: "official"
 (2) Bei der Ausbildung in den fachlichen Kenntnissen und Fertigkeiten ist - unter besonderer Beachtung der betrieblichen Erfordernisse und Vorgaben - auf die Persönlichkeitsbildung des Lehrlings zu achten, um ihm die für eine Fachkraft erforderlichen Schlüsselqualifikationen bezüglich Sozialkompetenz (wie Offenheit, Teamfähigkeit, Konfliktfähigkeit), Selbstkompetenz (wie Selbsteinschätzung, Selbstvertrauen, Eigenständigkeit, Belastbarkeit), Methodenkompetenz (wie Präsentationsfähigkeit, Rhetorik in deutscher Sprache, Verständigungsfähigkeit in den Grundzügen der englischen Sprache) und Kompetenz für das selbstgesteuerte Lernen (wie Bereitschaft, Kenntnis über Methoden, Fähigkeit zur Auswahl geeigneter Medien und Materialien) zu vermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40000354","since":"1999-09-18"} -->
+<!-- {"label":"§ 4","id":"NOR40000354","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Lehrabschlußprüfung**
 **Gliederung**
@@ -88,7 +88,7 @@ language_status: "official"
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrzieles der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluß einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40000355","since":"1999-09-18"} -->
+<!-- {"label":"§ 5","id":"NOR40000355","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -117,7 +117,7 @@ language_status: "official"
 - 4. Verwenden der richtigen Werkzeuge bei der Ausführung der Prüfarbeit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40000356","since":"1999-09-18"} -->
+<!-- {"label":"§ 6","id":"NOR40000356","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Fachgespräch**
 § 6. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -126,7 +126,7 @@ language_status: "official"
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40000357","since":"1999-09-18"} -->
+<!-- {"label":"§ 7","id":"NOR40000357","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Theoretische Prüfung**
 **Allgemeine Bestimmungen**
@@ -136,7 +136,7 @@ language_status: "official"
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40000358","since":"1999-09-18"} -->
+<!-- {"label":"§ 8","id":"NOR40000358","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Fachkunde**
 § 8. (1) Die Prüfung hat die stichwortartige Beantwortung je einer Frage aus sämtlichen nachstehenden Bereichen zu umfassen:
@@ -151,7 +151,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40000359","since":"1999-09-18"} -->
+<!-- {"label":"§ 9","id":"NOR40000359","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Fachrechnen**
 § 9. (1) Die Prüfung hat je eine Aufgabe aus den nachstehenden Bereichen zu umfassen:
@@ -165,7 +165,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40000360","since":"1999-09-18"} -->
+<!-- {"label":"§ 10","id":"NOR40000360","since":"1999-09-18","until":"2030-12-31"} -->
 
 **Fachzeichnen**
 § 10. (1) Die Prüfung hat das Anfertigen der Fertigungszeichnung eines Karosserieteiles zu umfassen.
@@ -173,20 +173,20 @@ language_status: "official"
 (3) Die Prüfung ist nach 105 Minuten zu beenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40151065","since":"2013-06-01"} -->
+<!-- {"label":"§ 11","id":"NOR40151065","since":"2013-06-01","until":"2030-12-31"} -->
 
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40151066","since":"2013-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40151066","since":"2013-06-01","until":"2030-12-31"} -->
 
 **Eingeschränkte Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Blechschlosser, Fahrzeugfertiger, Kraftfahrzeugmechaniker, Lackierer, Lackiertechnik, Karosseur/in oder Spengler kann gemäß § 27 Abs. 2 des Berufsausbildungsgesetzes eine eingeschränkte Zusatzprüfung im Lehrberuf Karosseriebautechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Die §§ 6 und 11 sind anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40151067","since":"2013-05-28"} -->
+<!-- {"label":"§ 14","id":"NOR40151067","since":"2013-05-28","until":"2026-12-31"} -->
 
 **Übergangsbestimmungen**
 § 14. (1) Die Ausbildungsvorschriften für den Lehrberuf Karosseur, BGBl. Nr. 347/1975, in der Fassung der Verordnung BGBl. Nr. 291/1979 treten unbeschadet Abs. 3 mit Ablauf des 31. Dezember 2007 außer Kraft.

@@ -1,0 +1,17 @@
+# Bundesstatistikgesetz 2000
+
+Federal act, first published BGBl. I Nr. 163/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006095) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesstatistikgesetz-2000.md)
+
+Open the part you need:
+
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/1.md): 1. Hauptstück · Bundesstatistik · Begriffsbestimmungen · Angeordnete Statistiken und Erhebungen · Zulässigkeit der Anordnung von personenbezogenen und unternehmensbezogenen Erhebungen · Arten statistischer Erhebungen · Stichprobenerhebung, Stichprobengröße · A …
+- [§ 13 to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/2.md): Befassung bei Gesetzes- und Verordnungsentwürfen · 3. Abschnitt · Pseudonymisierung und Verschlüsselung · Zulässigkeit der Erhebung und Verwendung von Daten · Statistikgeheimnis · Übermittlung von Daten statistischer Erhebungen an internationale Einrichtungen  …
+- [§ 25a to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/3.md): Register der statistischen Einheiten · Fachstatistische Register · Heranziehung Dritter zur Erstellung von Statistiken · Auskunftspflicht auf elektronischem Wege · Besondere Informations- und Beratungstätigkeit · Besondere Veröffentlichungspflichten
+- [§ 31 to § 31c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/4.md): Zugang der Wissenschaft zu Statistikdaten · Mitwirkung beim Zugang wissenschaftlicher Einrichtungen zu Registerdaten gemäß FOG · Verknüpfung von Statistik- und Registerforschungsdaten · Mitwirkung bei der Berichtslegung gemäß § 2d Abs. 1 Z 7 FOG
+- [§ 31d to § 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/5.md): Hosting-Provider für registerführende Stellen · Entgeltlichkeit der Leistungen · Refundierung von Abfertigungen · 3. Abschnitt · Überlassung von Bundesgebäuden · Amts- und Organhaftung · 4. Abschnitt · Bestellung, Abberufung und Rücktritt der Leitung · Aufgabe …
+- [§ 43 to § 53](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/6.md): Jahresabschluß, Lagebericht · Errichtung des Statistikrates · Sitzungen des Statistikrates · Beschlüsse des Statistikrates · Aufgaben des Statistikrates · Errichtung des Wirtschaftsrates · Ausschüsse des Wirtschaftsrates · Sitzungen des Wirtschaftsrates · Besc …
+- [§ 54 to § 73](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/7.md): Aufsichtsbehördliches Verfahren · 6. Abschnitt · Vertragsbedienstete · Forderungen des Bundes gegenüber den Bediensteten · Anwendung des Bundes-Gleichbehandlungsgesetzes · Interessenvertretung der Arbeitnehmer der Bundesanstalt · 7. Abschnitt · Anwendung von V …
+- [§ 74 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000/8.md): Vollziehung · Anlage I
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

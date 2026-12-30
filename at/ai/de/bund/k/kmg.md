@@ -1,0 +1,11 @@
+# Kriegsmaterialgesetz (KMG)
+
+Federal act, first published BGBl. Nr. 540/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000609) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kmg.md)
+
+Open the part you need:
+
+- [§ 1 to § 8a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kmg/1.md): Regelungsgegenstand und Begriffsbestimmungen · Kriegsmaterial · Bewilligungserteilung · Mitteilungen und Datenübermittlung · Pflichten bei der Ein-, Aus- und Durchfuhr von Kriegsmaterial, Kontrolle · Ausnahmen · Zoll · Gerichtliche Strafbestimmungen · Verwaltu …
+- [§ 9 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kmg/2.md): Außerkrafttreten · Inkrafttreten · Vollziehung · Sprachliche Gleichbehandlung · Verweisungen · Übergangsbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

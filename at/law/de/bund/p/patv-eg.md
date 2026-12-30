@@ -57,7 +57,7 @@ language_status: "official"
 (3) Wird die Frist (Abs. 1 und 2) zur Einreichung der erforderlichen Übersetzung nicht eingehalten, werden innerhalb der hiefür einzuräumenden Frist die Zahlung der Veröffentlichungsgebühr nicht ordnungsgemäß nachgewiesen oder sonstige Formalmängel nicht behoben, so gelten die Wirkungen des europäischen Patentes als von Anfang an nicht eingetreten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40059580","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40059580","since":"2005-07-01","next_from":"open","next_id":"NOR40113514","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 **Verbindliche Fassung einer europäischen Patentanmeldung und eines europäischen Patentes; Berichtigung der Übersetzung**
 § 6. (1) Ist nach den §§ 4 oder 5 eine Übersetzung ins Deutsche vorgeschrieben, so richtet sich der Schutzbereich der europäischen Patentanmeldung oder des europäischen Patentes nach dieser Übersetzung, sofern der sich aus der Übersetzung ergebende Schutzbereich enger ist als der Schutzbereich in der Verfahrenssprache. Dies gilt jedoch nicht für das Verfahren auf Nichtigerklärung oder Aberkennung des Patentes.
@@ -268,7 +268,7 @@ Rechtskraft erlangt.
 § 25c. § 1 Z 5a, §§ 14 bis 14f samt Überschriften und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 treten mit dem Inkrafttreten des Übereinkommens über ein einheitliches Patentgericht in Kraft. § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 tritt mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente außer Kraft; zugleich tritt § 26 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 in Kraft.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40059592","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 26","id":"NOR40059592","since":"2005-07-01","next_from":"open","next_id":"NOR40113516","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 **Außerkrafttreten und Übergangsbestimmungen**
 § 26. (1) (Verfassungsbestimmung) Dieses Bundesgesetz tritt

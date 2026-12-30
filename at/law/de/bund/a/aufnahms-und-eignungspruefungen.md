@@ -234,7 +234,7 @@ Die Arbeitszeit hat 15 bis 30 Minuten zu betragen.
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40192747","since":"2017-04-21","amended_by":"BGBl. II Nr. 114/2017"} -->
+<!-- {"label":"§ 30","id":"NOR40192747","since":"2017-04-21","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279493","amended_by":"BGBl. II Nr. 114/2017"} -->
 
 **6. ABSCHNITT**
 **Aufnahmsprüfung in das Oberstufenrealgymnasium und das Aufbaugymnasium sowie das Aufbaurealgymnasium**

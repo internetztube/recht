@@ -1130,7 +1130,7 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40258759","since":"2023-12-31","amended_by":"BGBl. I Nr. 187/2023"} -->
+<!-- {"label":"§ 198","id":"NOR40258759","since":"2023-12-31","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40275557","amended_by":"BGBl. I Nr. 187/2023"} -->
 
 **Inhalt der Bilanz**
 § 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
@@ -1253,7 +1253,7 @@ Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung 
 (2) Gleichartige Gegenstände des Finanzanlage- und des Vorratsvermögens, Wertpapiere (Wertrechte) sowie andere gleichartige oder annähernd gleichwertige bewegliche Vermögensgegenstände können jeweils zu einer Gruppe zusammengefaßt und mit dem gewogenen Durchschnittswert angesetzt werden. Soweit es den Grundsätzen ordnungsmäßiger Buchführung entspricht, kann für den Wertansatz gleichartiger Vermögensgegenstände des Vorratsvermögens unterstellt werden, daß die zuerst oder zuletzt angeschafften oder hergestellten Vermögensgegenstände zuerst oder in einer sonstigen bestimmten Folge verbraucht oder veräußert worden sind.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40214163","since":"2019-07-01","amended_by":"BGBl. I Nr. 46/2019"} -->
+<!-- {"label":"§ 211","id":"NOR40214163","since":"2019-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40275558","amended_by":"BGBl. I Nr. 46/2019"} -->
 
 **Wertansätze von Passivposten**
 § 211. (1) Verbindlichkeiten sind zu ihrem Erfüllungsbetrag, Rentenverpflichtungen zum Barwert der zukünftigen Auszahlungen anzusetzen. Rückstellungen sind mit dem Erfüllungsbetrag anzusetzen, der bestmöglich zu schätzen ist. Rückstellungen für Pensionen oder vergleichbare langfristig fällige Verpflichtungen sind mit dem sich nach versicherungsmathematischen Grundsätzen ergebenden Betrag anzusetzen. Für Rückstellungen für Abfertigungsverpflichtungen, Jubiläumsgeldzusagen oder vergleichbare langfristig fällige Verpflichtungen kann der Betrag auch durch eine finanzmathematische Berechnung ermittelt werden, sofern dagegen im Einzelfall keine erheblichen Bedenken bestehen.

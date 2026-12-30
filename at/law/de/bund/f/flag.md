@@ -73,7 +73,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 3 aufgehoben durch § 50a Abs. 7 idF BGBl. Nr. 511/1994)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40280893","since":"2026-10-17","amended_by":"BGBl. I Nr. 84/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40280893","since":"2026-10-17","until":"2028-03-03","next_from":"2028-03-04","next_id":"NOR40280894","amended_by":"BGBl. I Nr. 84/2026"} -->
 
 § 3. (1) Personen, die nicht österreichische Staatsbürger sind, haben nur dann Anspruch auf Familienbeihilfe, wenn sie sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten.
 (2) Anspruch auf Familienbeihilfe besteht für Kinder, die nicht österreichische Staatsbürger sind, sofern sie sich nach §§ 8 und 9 NAG oder nach § 54 AsylG 2005 rechtmäßig in Österreich aufhalten.
@@ -598,7 +598,7 @@ in Anspruch nehmen, in besonderen Härtefällen eine Geldzuwendung gewähren.
 (3) Der Bundesminister für soziale Sicherheit und Generationen hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40176589","since":"2015-12-15","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 39","id":"NOR40176589","since":"2015-12-15","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279688","amended_by":"BGBl. I Nr. 144/2015"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -744,7 +744,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40279689","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 41","id":"NOR40279689","since":"2026-07-30","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279691","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.

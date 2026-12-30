@@ -1,0 +1,16 @@
+# Flurverfassungs-Landesgesetz (FLURVERFASSUNGS-LANDESGESETZ)
+
+State law, first published LGBl. Nr. 40/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000082) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/flurverfassungs-landesgesetz.md)
+
+Open the part you need:
+
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/1.md): I. Hauptstück · Zusammenlegungsgebiet · Einleitung des Verfahrens · Nachträgliche Einbeziehung oder Ausscheidung von Grundstücken · Einstellung des Verfahrens · Eigentumsbeschränkungen · Zusammenlegungsgemeinschaft · Organe der Zusammenlegungsgemeinschaft; die …
+- [§ 12 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/2.md): Bewertung der Grundstücke · Bewertung der Waldbestände · Bewertungsplan · Neubewertungsplan · Neuordnung · Umweltverträglichkeitsprüfung · Verfahren bei der Umweltverträglichkeitsprüfung · Gemeinsame Anlagen · Gemeinsame Maßnahmen
+- [§ 19 to § 33](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/3.md): Maßnahmen im allgemeinen öffentlichen Interesse · Grundsätze der Abfindung · § 21 · § 22 · Errechnung der Abfindungen; Nachbewertung · Anpassung der Geldausgleichungen · Zusammenlegungsplan · Vorläufige Übernahme · Rechtliche Beziehungen zu dritten Personen; T …
+- [§ 34 to § 52](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/4.md): Bewertung · Abfindungsanspruch · 3. Abschnitt · Zusammenlegungsgebiet · Nutzungsbeschränkungen · Feststellung des Besitzstandes · Bewertung der Grundstücke · Gemeinsame Anlagen und Maßnahmen · Abfindungsanspruch; Gesetzmäßigkeit der Abfindung · 4. Abschnitt ·  …
+- [§ 53 to § 80](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/5.md): Aufsicht über die Agrargemeinschaften · Bezeichnung agrargemeinschaftlicher Liegenschaften · § 55 · Beschränkung der Verfügung über Anteilsrechte · Anzeigepflicht bei Übertragung eines Anteilsrechtes · Teilung und Übertragung einer Stammsitzliegenschaft · 2. A …
+- [§ 81 to § 103](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/6.md): Einleitung des Regelungsverfahrens · Gegenstand des Ermittlungsverfahrens · Grundsätze des Ermittlungsverfahrens · Regelungsplan · Waldwirtschaftsplan · Weidewirtschaftsplan · Abschluß des Regelungsverfahrens · Abänderung oder Erneuerung von Wirtschaftsplänen  …
+- [§ 104 to § 109](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz/7.md): Kostenaufteilung · Kosteneinbringung · Übertretungen und Strafen · Gebühren- und Abgabenbefreiung · Verwendung personenbezogener Daten · Übergangsbestimmungen · Inkrafttreten, Außerkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

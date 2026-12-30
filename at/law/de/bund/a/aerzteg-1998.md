@@ -405,7 +405,7 @@ zum Zeitpunkt der Eintragung dieses Datums in die Ärzteliste.
 (12) Die Absolvierung einer Spezialisierung durch Ärztinnen/Ärzten in einer Abteilung oder sonstigen Organisationseinheit, die unter ihrer eigenen Leitung steht, ist unzulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40279724","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
+<!-- {"label":"§ 12","id":"NOR40279724","since":"2026-06-01","until":"2030-05-31","next_from":"2030-06-01","next_id":"NOR40279728","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrpraxen**
 § 12. (1) Lehrpraxen im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind die Ordinationsstätten von Fachärztinnen/Fachärzte, denen die Anerkennung als Lehrpraxis in einem Sonderfach erteilt worden ist. Die Lehrpraxisinhaberinnen/Lehrpraxisinhaber sind in das elektronisch geführte Verzeichnis der Lehrpraxisinhaberinnen/Lehrpraxisinhaber aufzunehmen, das laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen ist.
@@ -441,7 +441,7 @@ Die/Der Antragstellende hat dem Antrag die zum Nachweis der Voraussetzungen gem�
 (Anm.: Abs. 8 aufgehoben durch Z 21, BGBl. I Nr. 17/2023)
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40279726","since":"2026-06-01","amended_by":"BGBl. I Nr. 65/2026"} -->
+<!-- {"label":"§ 12a","id":"NOR40279726","since":"2026-06-01","until":"2030-05-31","next_from":"2030-06-01","next_id":"NOR40279729","amended_by":"BGBl. I Nr. 65/2026"} -->
 
 **Lehrgruppenpraxen**
 § 12a. (1) Lehrgruppenpraxen im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Gruppenpraxen gemäß § 52a, denen die Anerkennung als Lehrgruppenpraxis in einem Sonderfach erteilt worden ist. Die Lehrgruppenpraxen sind in das elektronisch geführte Verzeichnis der Lehrgruppenpraxen aufzunehmen, das laufend zu aktualisieren und auf der Homepage der Österreichischen Ärztekammer zu veröffentlichen ist.

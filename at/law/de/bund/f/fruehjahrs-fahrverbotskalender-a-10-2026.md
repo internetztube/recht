@@ -13,12 +13,12 @@ language_status: "official"
 # Frühjahrs-Fahrverbotskalender A 10 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40277822","since":"2026-05-16"} -->
+<!-- {"label":"§ 1","id":"NOR40277822","since":"2026-05-16","until":"2026-12-31"} -->
 
 § 1. Das Fahren mit Lastkraftwagen oder Sattelkraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 7,5 t und von Lastkraftwagen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte beider Fahrzeuge mehr als 7,5 t beträgt, ist auf der A 10 Tauern Autobahn auf der Richtungsfahrbahn Salzburg (Fahrtrichtung Norden) zwischen dem Knoten Villach und dem Knoten Salzburg von Montag, 18. Mai 2026, ab 11 Uhr vormittags bis einschließlich Samstag, 23. Mai 2026, bis 4 Uhr in der Früh verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40277823","since":"2026-05-16"} -->
+<!-- {"label":"§ 2","id":"NOR40277823","since":"2026-05-16","until":"2026-12-31"} -->
 
 § 2. Ausgenommen von den in § 1 genannten Fahrverboten sind:
 - 1. Fahrten mit dem Ziel oder der Quelle
@@ -35,6 +35,6 @@ language_status: "official"
 - 6. Fahrten im kombinierten Güterverkehr Schiene-Straße vom Versender bis zum nächstgelegenen technisch geeigneten Verladebahnhof oder vom nächstgelegenen technisch geeigneten Entladebahnhof bis zum Empfänger und zurück zum nächsten Verladebahnhof, sofern ein vollständig ausgefülltes Dokument mitgeführt wird, aus dem hervorgeht, dass das Fahrzeug oder dessen Aufbauten (Wechselbehälter, Container) mit der Eisenbahn befördert werden oder bereits befördert wurden; dies gilt im kombinierten Güterverkehr Wasser-Straße sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40277824","since":"2026-05-16"} -->
+<!-- {"label":"§ 3","id":"NOR40277824","since":"2026-05-16","until":"2026-12-31"} -->
 
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.

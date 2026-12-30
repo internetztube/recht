@@ -13,7 +13,7 @@ language_status: "official"
 # Jungfamilienfondsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40216923","since":"2019-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40216923","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Jungfamilienfonds**
 § 1. (1) Zum Zweck des Ausgleichs von Rückforderungen nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, welche alleine aus dem Versäumen der Vorlagefrist für den Nachweis nach § 8 Abs. 1 Z 2 KBGG resultieren, ist bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft ein Jungfamilienfonds einzurichten.
@@ -22,7 +22,7 @@ language_status: "official"
 (4) Die Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. deren Rechtsnachfolgerin hat die ihr nach diesem Bundesgesetz übertragenen Aufgaben im übertragenen Wirkungsbereich nach den Weisungen der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu vollziehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40216924","since":"2019-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40216924","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Zuwendung aus dem Jungfamilienfonds**
 § 2. (1) Die Zuwendung aus dem Jungfamilienfonds kann auf Ansuchen des betroffenen Elternteils gewährt werden, wenn eine Leistung nach § 1 KBGG für ein von 1. Jänner 2012 bis 28. Februar 2017 geborenes Kind bezogen wurde und ausschließlich aufgrund des Versäumens der Vorlagefrist nach § 8 Abs 1 Z 2 KBGG zurückgezahlt wurde oder zurückzuzahlen ist.
@@ -30,63 +30,63 @@ language_status: "official"
 (3) Abs. 1 und 2 gelten sinngemäß auch für Personen im Sinne der §§ 12 und 13 KBGG.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216925","since":"2019-08-01"} -->
+<!-- {"label":"§ 3","id":"NOR40216925","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Richtlinien**
 § 3. Die Abwicklung von Zuwendungen aus dem Jungfamilienfonds hat nach Maßgabe der hierfür vom Vorstand der Sozialversicherungsanstalt der gewerblichen Wirtschaft zu erlassenden Fonds-Richtlinien zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40216926","since":"2019-08-01"} -->
+<!-- {"label":"§ 4","id":"NOR40216926","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Mitwirkungspflichten**
 § 4. (1) Die Krankenversicherungsträger sowie die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum Kinderbetreuungsgeld haben bei der Vollziehung dieses Bundesgesetzes mitzuwirken.
 (2) Die Krankenversicherungsträger sowie die Niederösterreichische Gebietskrankenkasse als Kompetenzzentrum Kinderbetreuungsgeld haben der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. deren Rechtsnachfolgerin alle für die Abwicklung der Zuwendung (§ 2) erforderlichen Daten zu übermitteln und die notwendigen Auskünfte zu erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40216927","since":"2019-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR40216927","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Rechtsanspruch und Rechtspersönlichkeit**
 § 5. (1) Auf die Gewährung einer Zuwendung aus dem Jungfamilienfonds besteht kein Rechtsanspruch. Die Zuwendung kann bis zur Ausschöpfung des Jungfamilienfonds gewährt werden.
 (2) Dieser Fonds besitzt keine Rechtspersönlichkeit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40216928","since":"2019-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40216928","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Deckung des Aufwandes**
 § 6. Die Mittel des Jungfamilienfonds sind zweckgebunden für den Aufwand und die Abwicklung der Zuwendungen aus dem Jungfamilienfonds. Der Jungfamilienfonds hat der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. deren Rechtsnachfolgerin die nachgewiesenen, erforderlichen und zuordenbaren Aufwendungen für die Zuwendungen, die Verfahrenskosten, die Zustellgebühren, den entsprechenden Anteil an den Verwaltungsaufwendungen sowie die sonstigen Aufwendungen für die Abwicklung und Vollziehung nach diesem Bundesgesetz zu ersetzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216929","since":"2019-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40216929","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Steuerbefreiung**
 § 7. Die Zuwendung aus dem Jungfamilienfonds ist von der Einkommensteuer befreit und gehört auch nicht zur Bemessungsgrundlage für sonstige Abgaben und öffentlich-rechtliche Beiträge.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40216930","since":"2019-08-01"} -->
+<!-- {"label":"§ 8","id":"NOR40216930","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Verweisungen**
 § 8. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, soweit nicht ausdrücklich anderes bestimmt ist, in der jeweils geltenden Fassung anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216931","since":"2019-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR40216931","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Daten**
 § 9. Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz- Grundverordnung), ABl. Nr. L 119 vom 27.04.2016 S 1 (DSGVO) ist die Hauptstelle der Sozialversicherungsanstalt der gewerblichen Wirtschaft bzw. deren Rechtsnachfolgerin. Die datenschutzrechtlichen Bestimmungen des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955 und des GSVG sind auf dieses Bundesgesetz sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40216932","since":"2019-08-01"} -->
+<!-- {"label":"§ 10","id":"NOR40216932","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Rücküberweisung von Mitteln**
 § 10. Zum Zeitpunkt des Außer-Kraft-Tretens nicht verbrauchte Mittel nach § 1 Abs. 2 sind an den Unterstützungsfonds der Sozialversicherungsanstalt der Selbständigen nach § 11 Selbständigen- Sozialversicherungsgesetz (SVSG), BGBl. I Nr. 100/2018, zu überweisen, wobei § 11 Abs. 2 und 3 SVSG nicht zur Anwendung gelangen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40216933","since":"2019-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40216933","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Vollzug**
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40216934","since":"2019-08-01"} -->
+<!-- {"label":"§ 12","id":"NOR40216934","since":"2019-08-01","until":"2027-12-31"} -->
 
 **Inkrafttreten**
 § 12. Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2027 außer Kraft.

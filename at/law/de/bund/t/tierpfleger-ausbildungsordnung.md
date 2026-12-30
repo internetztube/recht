@@ -13,7 +13,7 @@ language_status: "official"
 # Tierpfleger-Ausbildungsordnung
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12089354","since":"1997-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12089354","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Gliederung der Lehrabschlußprüfung**
 § 5. (1) Die Lehrabschlußprüfung im Lehrberuf Tierpfleger gliedert sich in eine praktische und in eine theoretische Prüfung.
@@ -26,7 +26,7 @@ language_status: "official"
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat die Erreichung des Lehrzieles der letzten Klasse der Berufsschule für den Lehrberuf Tierpfleger oder den erfolgreichen Abschluß einer die Lehrzeit im Lehrberuf Tierpfleger ersetzenden berufsbildenden mittleren oder höheren Schule, deren Sonderformen einschließlich der Schulversuche nachgewiesen hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12089355","since":"1997-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR12089355","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -41,7 +41,7 @@ language_status: "official"
 (3) Die Prüfung im Gegenstand Prüfarbeit ist nach acht Arbeitsstunden zu beenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12089356","since":"1997-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR12089356","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Fachgespräch**
 § 7. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -50,7 +50,7 @@ language_status: "official"
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12089357","since":"1997-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR12089357","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Theoretische Prüfung**
 **Allgemeine Bestimmungen**
@@ -60,7 +60,7 @@ language_status: "official"
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12089358","since":"1997-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12089358","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Fachkunde**
 § 9. (1) Die Prüfung im Gegenstand Fachkunde hat die stichwortartige Durchführung je einer Prüfungsaufgabe aus sämtlichen nachstehenden Bereichen zu umfassen:
@@ -74,7 +74,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12089359","since":"1997-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR12089359","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Fachrechnen**
 § 10. (1) Die Prüfung im Gegenstand Fachrechnen hat die Durchführung je einer Prüfungsaufgabe aus sämtlichen nachstehenden Bereichen zu umfassen:
@@ -86,7 +86,7 @@ language_status: "official"
 (3) Das Fachrechnen ist nach 60 Minuten zu beenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12089360","since":"1997-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12089360","since":"1997-07-01","until":"2027-06-30"} -->
 
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlußprüfung kann wiederholt werden.

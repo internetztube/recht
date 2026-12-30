@@ -132,7 +132,7 @@ language_status: "official"
 (4) Der Bund (Bundesstraßenverwaltung) stellt für das Bundesstraßennetz einen Informationsdienst für sichere Parkplätze für Lastkraftwagen und andere gewerbliche Fahrzeuge nach der Delegierten Verordnung (EU) Nr. 885/2013 bereit.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40276935","since":"2026-04-24","amended_by":"BGBl. I Nr. 24/2026"} -->
+<!-- {"label":"§ 9","id":"NOR40276935","since":"2026-04-24","until":"2030-11-30","next_from":"2030-12-01","next_id":"NOR40276962","amended_by":"BGBl. I Nr. 24/2026"} -->
 
 **Bereitstellung von Daten über den Nationalen Zugangspunkt**
 § 9. (1) Parkplatzbetreiber, Diensteanbieter, Straßenbetreiber und Dienstleister sind nach Maßgabe der Delegierten Verordnung (EU) Nr. 885/2013 sowie der Delegierten Verordnung (EU) Nr. 886/2013 verpflichtet, Daten samt zugehöriger Metadaten über den Nationalen Zugangspunkt unentgeltlich bereitzustellen.

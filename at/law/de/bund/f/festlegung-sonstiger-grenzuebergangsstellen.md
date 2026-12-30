@@ -56,7 +56,7 @@ language_status: "official"
 (Anm.: Anlage C als PDF dokumentiert)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40245023","since":"2022-07-07","amended_by":"BGBl. II Nr. 237/2022"} -->
+<!-- {"label":"Anl. 4","id":"NOR40277804","since":"2026-05-25","amended_by":"BGBl. II Nr. 118/2026"} -->
 
 **Anlage D**
 (Anm.: Anlage D als PDF dokumentiert)
@@ -68,7 +68,7 @@ language_status: "official"
 (Anm.: Anlage E als PDF dokumentiert)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40160504","since":"2014-01-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40277805","since":"2026-05-25","amended_by":"BGBl. II Nr. 118/2026"} -->
 
 **Anlage F**
 (Anm.: Anlage F als PDF dokumentiert)
@@ -80,7 +80,7 @@ language_status: "official"
 (Anm.: Anlage G als PDF dokumentiert)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40214363","since":"2019-05-12","amended_by":"BGBl. II Nr. 115/2019"} -->
+<!-- {"label":"Anl. 8","id":"NOR40277806","since":"2026-05-25","amended_by":"BGBl. II Nr. 118/2026"} -->
 
 **Anlage H**
 (Anm.: Anlage H als PDF dokumentiert)

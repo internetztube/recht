@@ -1,0 +1,75 @@
+# Sektbezeichnungsverordnung
+
+Ordinance, first published BGBl. II Nr. 30/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011804) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sektbezeichnungsverordnung.md)
+
+## § 1 Sektbezeichnungsverordnung
+§ 1. (1) „Qualitätsschaumwein mit geschützter Ursprungsbezeichnung“ („Qualitätsschaumwein g.U.“) und „Sekt mit geschützter Ursprungsbezeichnung“ („Sekt g.U.“) dürfen ausschließlich in Verbindung mit den Begriffen „Sekt Austria“, „Sekt Austria Reserve“ oder „Sekt Austria Große Reserve“ und unter den in dieser Verordnung festgelegten Bedingungen in Verkehr gebracht werden.
+(2) Die Verkehrsbezeichnung hat sich aus der Bezeichnung der Kategorie (Qualitätsschaumwein oder Sekt), dem Namen der geschützten Ursprungsbezeichnung (das Bundesland) und aus den Begriffen „geschützte Ursprungsbezeichnung“ oder „g.U.“ zusammenzusetzen. Der Begriff „Hauersekt“ darf zusätzlich angegeben werden. Die Begriffe „Klassik“ (auch in abgewandelter Schreibweise wie zB „Classic“), „Crémant“ und „Frizzante“ dürfen nicht angegeben werden.
+Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+
+## § 2 Sektbezeichnungsverordnung
+§ 2. Voraussetzungen für die Verwendung der Verkehrsbezeichnung „Sekt Austria“ sind:
+- 1. Ernte der zugrundeliegenden Trauben (ausschließlich Rebsorten, die für Qualitätswein zugelassen sind) in einem einzigen Bundesland;
+- 2. Lagerung auf der Hefe mindestens neun Monate in der Flasche beziehungsweise sechs Monate im Tank vom Ansetzen mit der Hefe bis zur Abgabe aus dem Produktionsbetrieb entsprechend den zugelassenen önologischen Verfahren im Anhang II, Abschnitt C Pkt. 6 bis 8 der Delegierten Verordnung (EU) 2019/934, ABl. Nr. L 149 vom 7.6.2019, S1;
+- 3. verpflichtende Angabe eines Bundeslandes als geschützte Ursprungsbezeichnung, wobei eine nähere geographische Angabe als das Bundesland unzulässig ist.
+Version since 2022-01-27
+
+## § 3 Sektbezeichnungsverordnung
+§ 3. Voraussetzungen für die Verwendung der Verkehrsbezeichnung „Sekt Austria Reserve“ sind:
+- 1. Ernte und Pressung (Ausbeutesatz höchstens 60%) der zugrundeliegenden Trauben (ausschließlich Rebsorten, die für Qualitätswein zugelassen sind) in einem einzigen Bundesland; Handlese (maximale Schütthöhe von 35cm in den Lesekisten) und Ganztraubenpressung;
+- 2. Lagerung auf der Hefe mindestens 18 Monate; Herstellung ausschließlich mittels traditioneller Flaschengärmethode („Méthode Traditionnelle“);
+- 3. ein Restzuckergehalt von höchsten 12g/l;
+- 4. verpflichtende Angabe eines Bundeslandes als geschützte Ursprungsbezeichnung;
+- 5. die Angabe einer Gemeinde ist zulässig, weitere geographische Angaben sind unzulässig;
+- 6. die Bezeichnung „Handlese“ ist zulässig.
+Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+
+## § 4 Sektbezeichnungsverordnung
+§ 4. Voraussetzungen für die Verwendung der Verkehrsbezeichnung „Sekt Austria Große Reserve“ sind:
+- 1. Ernte und Pressung (Ausbeutesatz höchstens 50%) der zugrundeliegenden Trauben (ausschließlich Rebsorten, die für Qualitätswein zugelassen sind) in einer einzigen Gemeinde; Handlese (maximale Schütthöhe von 35cm in den Lesekisten) und Ganztraubenpressung;
+- 2. Lagerung auf der Hefe mindestens 36 Monate; Herstellung ausschließlich mittels traditioneller Flaschengärmethode („Méthode Traditionnelle“);
+- 3. ein Restzuckergehalt von höchstens 12g/l;
+- 4. verpflichtende Angabe eines Bundeslandes als geschützte Ursprungsbezeichnung;
+- 5. verpflichtende Angabe einer Gemeinde oder eines Gemeindeteiles; die Trauben müssen zumindest zu 85% aus dieser Gemeinde bzw. diesem Gemeindeteil stammen; der Name einer Gemeinde oder eines Bundeslandes kann jedoch auch dann angegeben werden, wenn höchstens 15% der Trauben aus einer an die namengebenden Gemeinde angrenzende Gemeinde, die sich auch in einem anderen Bundesland befinden kann, stammen, sofern die Weingärten von einem in der namengebenden Gemeinde gelegenen Betrieb aus bewirtschaftet werden, und das Lesegut zur Verarbeitung dort hingebracht wurde;
+- 6. die Angabe von Großlagen oder Rieden ist zulässig, weitere geographische Angaben sind unzulässig;
+- 7. die Bezeichnung „Handlese“ ist zulässig.
+Version since 2022-01-27
+
+## § 5 Sektbezeichnungsverordnung
+§ 5. (1) „Sekt Austria“, „Sekt Austria Reserve“ und „Sekt Austria Große Reserve“ dürfen nur in Verkehr gesetzt werden, wenn die Verkehrsfähigkeit vom Bundesamt für Weinbau in Eisenstadt oder der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg auf Antrag bescheidmäßig festgestellt worden ist.
+(2) Die Mitglieder der Kostkommission müssen für die Beurteilung der Verkehrsfähigkeit entsprechend geschult sein. Das Österreichische Sektkomitee kann für diese Schulung Vorschläge unterbreiten. Die Nominierung und Schulung der Koster erfolgt durch das Bundesamt für Weinbau in Eisenstadt oder der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg im Einvernehmen mit dem Österreichischen Sektkomitee. Die Kosten der Untersuchung trägt der Antragsteller.
+(3) Die Angabe der Nummer des Bescheides auf dem Etikett ist nicht verpflichtend.
+(4) Zur Erlangung der staatlichen Prüfnummer müssen vier Proben des Sekts eingereicht und vom Bundesamt für Weinbau in Eisenstadt oder der Höheren Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg nachstehenden Untersuchungen unterzogen werden. Abweichend zu § 11 Abs. 1 der Kostverordnung, BGBl. II Nr. 256/2003, ist eine Aufwandsentschädigung von 100 € je Koster und Verkostung zu entrichten. Der bezughabende Punktewert in € ist der Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über einen Tarif für die Erteilung der staatlichen Prüfnummer, BGBl. II Nr. 221/2011 zu entnehmen.
+(5) Folgende Parameter sind bei der Untersuchung zur Erlangung der staatlichen Prüfnummer zu überprüfen:
+Parameter Punkte
+Relative Dichte d (20°/20°) 6
+Vorhandener Alkoholgehalt %Vol und g/l 5
+Gesamttrockenextrakt g/l 3
+Gesamtzucker (Glucose + Fructose) g/l 6
+Saccharose g/l 7
+Zuckerfreier Extrakt g/l 1
+Titrierbare Säure (berechnet als Weinsäure) g/l 6
+Freie und gesamte schwefelige Säure mg/l 12
+Flüchtige Säure g/l 4
+Gesamtalkohol %vol. und g/l 1
+Kohlensäureüberdruck bar 6
+Sinnenprobe 23
+Zusätzlich bei Sekt rot
+Malvidindiglucosid mg/l 3
+Künstlicher Fremdfarbstoff J/N 5
+Version since 2022-01-27
+
+## § 6 Sektbezeichnungsverordnung
+§ 6. (1) „Sekt Austria“, „Sekt Austria Reserve“ und „Sekt Austria Große Reserve“ dürfen nur in Glasflaschen abgegeben oder am Ort der Verabreichung ausgeschenkt werden, wenn die Flasche mit dem spezifischen Zeichen „Österreichischer Sekt geschützter Ursprung“ versehen ist. Die Festlegung der Gestaltung des Zeichens „Österreichischer Sekt geschützter Ursprung“ ist durch das Österreichische Sektkomitee vorzunehmen und in einer in den Verkehrskreisen verbreiteten Fachpublikation zu veröffentlichen.
+(2) Das Zeichen darf ausschließlich mit einer Ermächtigung des Österreichischen Sektkomitees bezogen werden. Für den Bezug ist ein entsprechendes Entgelt an das Österreichische Sektkomitee zu entrichten.
+(3) Das Österreichische Sektkomitee hat die Höhe des Entgelts gemäß den tatsächlich entstandenen durchschnittlichen Kosten festzusetzen und dieses einzuheben. Die Veröffentlichung der Höhe des Betrages ist in einer dafür geeigneten und in den Verkehrskreisen verbreiteten Fachpublikation zu veranlassen.
+Version since 2022-01-27
+
+## § 7 Sektbezeichnungsverordnung
+§ 7. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft; zugleich tritt die Sektbezeichnungsverordnung, BGBl. II Nr. 365/2016 außer Kraft.
+(2) Vor dem Inkrafttreten dieser Verordnung in Flaschen gefüllte Erzeugnisse und Erzeugnisse, die im Zeitpunkt des Inkrafttretens dieser Verordnung noch auf der Hefe liegen, dürfen, wenn sie gemäß den vor dem Inkrafttreten dieser Verordnung geltenden Bestimmungen, insbesondere gemäß der Weinbezeichnungsverordnung, BGBl. II Nr. 111/2011, etikettiert worden sind bzw. werden, bis zur Erschöpfung der Bestände vermarktet werden, auch wenn sie den Anforderungen dieser Verordnung nicht entsprechen.
+(3) Produkte, welche zum Zeitpunkt des Inkrafttretens der Verordnung BGBl. II Nr. 191/2023 mit den Begriffen „Klassik“ (auch in abgewandelter Schreibweise wie zB „Classic“), „Crémant“ oder „Frizzante“ etikettiert sind sowie die diesbezüglichen Etiketten selbst dürfen bis zur Erschöpfung der Bestände vermarktet und verwendet werden.
+Version since 2023-06-24 (BGBl. II Nr. 191/2023)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

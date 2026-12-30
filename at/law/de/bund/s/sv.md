@@ -280,7 +280,7 @@ so darf der Apotheker diese nach eingeholter Weisung des Arztes oder, in den Fä
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40253924","since":"2023-07-01","amended_by":"BGBl. II Nr. 209/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40253924","since":"2023-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40253927","amended_by":"BGBl. II Nr. 209/2023"} -->
 
 § 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem dafür von der sozialen Krankenversicherung aufgelegten Formular für die Substitutionsverschreibung zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
@@ -352,7 +352,7 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 
 ## § 23e
-<!-- {"label":"§ 23e","id":"NOR40253925","since":"2023-07-01","amended_by":"BGBl. II Nr. 209/2023"} -->
+<!-- {"label":"§ 23e","id":"NOR40253925","since":"2023-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40253928","amended_by":"BGBl. II Nr. 209/2023"} -->
 
 § 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden.
 (2) Zur Sicherstellung der Behandlungskontinuität sind weitere Ausnahmen von der täglich kontrollierten Einnahme bei oraler Applikation zulässig, wenn der Patientin/dem Patienten nachweislich die tägliche Einnahme an der Abgabestelle

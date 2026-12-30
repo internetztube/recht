@@ -13,7 +13,7 @@ language_status: "official"
 # Sommer-Fahrverbotskalender A 10 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40279329","since":"2026-07-11"} -->
+<!-- {"label":"§ 1","id":"NOR40279329","since":"2026-07-11","until":"2026-12-31"} -->
 
 § 1. Das Fahren mit Lastkraftwagen oder Sattelkraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 7,5 t und von Lastkraftwagen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte beider Fahrzeuge mehr als 7,5 t beträgt, ist auf der A 10 Tauern Autobahn
 - 1. auf der Richtungsfahrbahn Villach (Fahrtrichtung Süden) zwischen dem Knoten Salzburg (Abzweigung der A 10 Tauern Autobahn von der A 1 West Autobahn) und dem Knoten Villach an allen Samstagen vom 11. Juli 2026 bis einschließlich 8. August 2026 sowie an allen Samstagen vom 22. August 2026 bis einschließlich 5. September 2026 jeweils in der Zeit von 7 bis 15 Uhr;
@@ -21,7 +21,7 @@ language_status: "official"
 verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40279330","since":"2026-07-11"} -->
+<!-- {"label":"§ 2","id":"NOR40279330","since":"2026-07-11","until":"2026-12-31"} -->
 
 § 2. Ausgenommen von den in § 1 genannten Fahrverboten sind:
 - 1. Fahrten, die ausschließlich der Beförderung von Schlacht- oder Stechvieh, Postsendungen sowie periodischen Druckwerken oder der Getränkeversorgung in Ausflugsgebieten, unaufschiebbaren Reparaturen an Kühlanlagen, Wasser- oder Energieversorgungsanlagen oder von Kanalgebrechen, dem Abschleppdienst, der Pannenhilfe, dem Einsatz in Katastrophenfällen, dem Einsatz von Fahrzeugen des Straßenerhalters zur Aufrechterhaltung des Straßenverkehrs, dem Einsatz von Fahrzeugen des öffentlichen Sicherheitsdienstes, der Müllabfuhr oder dem Einsatz von Fahrzeugen eines Linienverkehrsunternehmens zur Aufrechterhaltung des regelmäßigen Linienverkehrs dienen, sowie Fahrten mit Fahrzeugen nach Schaustellerart (§ 2 Abs. 1 Z 42 KFG 1967) und mit Fahrzeugen der Berufsgruppe der Beleuchter und Beschaller zum und vom Ort der Auftragserfüllung sowie unaufschiebbare Fahrten mit Lastkraftwagen des Bundesheeres, mit selbstfahrenden landwirtschaftlichen Arbeitsmaschinen, sowie zur Durchführung humanitärer Hilfstransporte;
@@ -38,6 +38,6 @@ verboten.
 - 6. Fahrten im kombinierten Güterverkehr Schiene-Straße vom Versender bis zum nächstgelegenen technisch geeigneten Verladebahnhof oder vom nächstgelegenen technisch geeigneten Entladebahnhof bis zum Empfänger und zurück zum nächsten Verladebahnhof, sofern ein vollständig ausgefülltes Dokument mitgeführt wird, aus dem hervorgeht, dass das Fahrzeug oder dessen Aufbauten (Wechselbehälter, Container) mit der Eisenbahn befördert werden oder bereits befördert wurden; dies gilt im kombinierten Güterverkehr Wasser-Straße sinngemäß.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40279331","since":"2026-07-11"} -->
+<!-- {"label":"§ 3","id":"NOR40279331","since":"2026-07-11","until":"2026-12-31"} -->
 
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.

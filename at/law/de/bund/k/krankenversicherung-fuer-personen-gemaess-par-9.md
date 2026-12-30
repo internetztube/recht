@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenversicherung für Personen gemäß § 9 ASVG
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40268843","since":"2025-06-01","amended_by":"BGBl. II Nr. 419/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40268843","since":"2025-06-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40258328","amended_by":"BGBl. II Nr. 419/2019"} -->
 
 **Personenkreis**
 § 1. Nachstehend bezeichnete Gruppen von Personen sind gemäß § 9 ASVG. in die Krankenversicherung einbezogen, wenn diese Personen ihren Wohnsitz im Inland haben und nicht schon nach anderer gesetzlicher Vorschrift in der Krankenversicherung pflichtversichert sind:

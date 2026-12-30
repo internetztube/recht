@@ -723,7 +723,7 @@ Soll durch die Depotbestätigung der Nachweis der gegenwärtigen Eigenschaft als
 (2) In kleinen und mittleren Unternehmen im Sinne des § 221 Abs. 1 und 2 UGB kann der Vergütungsbericht des letzten Geschäftsjahrs auch nur als eigener Tagesordnungspunkt zur Erörterung in der Hauptversammlung vorgelegt werden. Die Gesellschaft hat im darauffolgenden Vergütungsbericht darzulegen, wie der Erörterung in der letzten Hauptversammlung Rechnung getragen wurde.
 
 ## § 78e
-<!-- {"label":"§ 78e","id":"NOR40216766","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 78e","id":"NOR40216766","since":"2019-06-10","until":"2030-01-09","next_from":"2030-01-10","next_id":"NOR40279673","amended_by":"BGBl. I Nr. 63/2019"} -->
 
 **Veröffentlichung des Vergütungsberichts**
 § 78e. (1) Der Vorstand hat den Vergütungsbericht nach der Hauptversammlung auf der im Firmenbuch eingetragenen Internetseite der Gesellschaft kostenfrei zehn Jahre lang öffentlich zugänglich zu machen. Der Vorstand kann entscheiden, dass der Bericht noch länger zugänglich bleibt, sofern er nicht mehr die personenbezogenen Daten von Mitgliedern des Vorstands und des Aufsichtsrats enthält.

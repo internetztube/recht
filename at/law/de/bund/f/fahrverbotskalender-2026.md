@@ -13,7 +13,7 @@ language_status: "official"
 # Fahrverbotskalender 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40276924","since":"2026-04-01"} -->
+<!-- {"label":"§ 1","id":"NOR40276924","since":"2026-04-01","until":"2026-12-31"} -->
 
 § 1. Das Fahren mit Lastkraftwagen oder Sattelkraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht von mehr als 7,5 t und von Lastkraftwagen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewicht beider Fahrzeuge mehr als 7,5 t beträgt, ist
 - 1. am 3. April 2026 von 0 bis 22 Uhr und am 3. Oktober 2026 von 0 bis 15 Uhr auf der Inntalautobahn A 12 und auf der Brennerautobahn A 13, wenn das Ziel der Fahrt in Deutschland oder in einem Land liegt, das über Deutschland erreicht werden soll;
@@ -29,7 +29,7 @@ language_status: "official"
 verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40276925","since":"2026-04-01"} -->
+<!-- {"label":"§ 2","id":"NOR40276925","since":"2026-04-01","until":"2026-12-31"} -->
 
 § 2. (1) Ausgenommen von den in § 1 Z 1, 2, 3 und 4 genannten Fahrverboten sind:
 - 1. Fahrten, die ausschließlich der Beförderung von Schlacht- oder Stechvieh, von Futtermitteln und leicht verderblichen Lebensmitteln, sowie von Postsendungen und periodischen Druckwerken, der Getränkeversorgung in Ausflugsgebieten, der unaufschiebbaren Belieferung von Tankstellen, gastronomischen Betrieben und Veranstaltungen oder Reparaturen an Kühlanlagen, dem Abschleppdienst, der Pannenhilfe, dem Einsatz in Katastrophenfällen, der medizinischen Versorgung, dem Einsatz von Fahrzeugen des Straßenerhalters oder von Fahrzeugen in seinem Auftrag zur Aufrechterhaltung des Straßenverkehrs, dem Straßen- oder Bahnbau, dem Einsatz von Fahrzeugen des öffentlichen Sicherheitsdienstes, der Feuerwehr, der Müllabfuhr, der Entsorgung von Abfällen, dem Betrieb von Kläranlagen oder dem Einsatz von Fahrzeugen eines Linienverkehrsunternehmers zur Aufrechterhaltung des regelmäßigen Linienverkehrs dienen, sowie Fahrten zur Beförderung von technischem Material für Veranstaltungen (z. B. Zeltverleih), und Fahrten mit Fahrzeugen nach Schaustellerart (§ 2 Abs. 1 Z 42 KFG 1967), Fahrten mit Fahrzeugen der Berufsgruppe der Beleuchter und Beschaller zum und vom Ort der Auftragserfüllung, Fahrten gemäß § 42 Abs. 3a StVO, unaufschiebbare Fahrten mit Lastkraftwagen, Sattelkraftfahrzeugen oder Lastkraftwagen mit Anhängern des Bundesheeres oder ausländischer Truppen, die sich auf Grund des Truppenaufenthaltsgesetzes, BGBl. I Nr. 57/2001, in Österreich aufhalten oder Fahrten von Hilfstransporten anerkannter Organisationen;
@@ -40,6 +40,6 @@ verboten.
 (2) Ausgenommen von den in § 1 Z 3 und 4 genannten Fahrverboten sind Fahrten mit Leerfahrzeugen in der Zeit bis 10 Uhr bis zum Wohnsitz des Lenkers, Sitz des Firmenunternehmens, Güterterminals, Lkw-Hofes, dauernden Standort des Fahrzeuges oder jenem Standort, an dem der Unternehmer dem Lenker eine entsprechende Rückfahrtmöglichkeit mit öffentlichen Verkehrsmitteln oder einem Firmenkraftfahrzeug bereitstellt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40276926","since":"2026-04-01"} -->
+<!-- {"label":"§ 3","id":"NOR40276926","since":"2026-04-01","until":"2026-12-31"} -->
 
 § 3. Rechtsvorschriften, mit denen weitergehende Fahrverbote angeordnet werden, bleiben unberührt.

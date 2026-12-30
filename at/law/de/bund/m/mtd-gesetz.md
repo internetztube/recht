@@ -13,7 +13,7 @@ language_status: "official"
 # MTD-Gesetz
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40264071","since":"2024-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40264071","since":"2024-09-01","until":"2027-08-31"} -->
 
 **Berufsberechtigung**
 § 3. (Anm.: Abs. 1 bis 4a aufgehoben durch BGBl. I Nr. 100/2024)

@@ -1,0 +1,13 @@
+# Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn im Bereich der Gemeinden St. Pankraz und Roßleithen
+
+Ordinance, first published BGBl. Nr. 108/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011687) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn.md)
+
+## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn im Bereich der Gemeinden St. Pankraz und Roßleithen
+Der Straßenverlauf eines Abschnittes der A 9 Pyhrn Autobahn wird im Bereich der Gemeinden St. Pankraz und Roßleithen wie folgt bestimmt:
+Die neu herzustellende Straßentrasse beginnt bei AB-km 35,645 am südlichen Ufer der Teichel, führt von dort über die Anschlußstelle Hinterstoder zum Lainberg, durchörtert diesen und schließt in der Folge bei AB-km 46,650 an den bereits verordneten Abschnitt „Anschlußstelle Windischgarsten“ an. AB-km 48,650 entspricht dem AB-km 46,800 der Verordnung vom 1. Dezember 1981, BGBl. Nr. 583.
+Im einzelnen ist der Verlauf der neu herzustellenden Straßentrasse einschließlich der Anschlußstelle Hinterstoder mit ihren Zu- und Abfahrtsstraßen zur B 138 Pyhrnpaß Straße aus den beim Bundesministerium für Bauten und Technik, beim Amt der Oberösterreichischen Landesregierung sowie bei den Gemeinden St. Pankraz und Roßleithen aufliegenden Planunterlagen (Plan Nr. 48 im Maßstab 1 : 5000) zu ersehen.
+§ 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind den aufliegenden Planunterlagen zu entnehmen.
+Version since 1987-03-28
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

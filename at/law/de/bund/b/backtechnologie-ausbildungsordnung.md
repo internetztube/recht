@@ -13,7 +13,7 @@ language_status: "official"
 # Backtechnologie-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40270207","since":"2025-07-01","amended_by":"BGBl. II Nr. 129/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40270207","since":"2025-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279337","amended_by":"BGBl. II Nr. 129/2025"} -->
 
 **Lehrberuf Backtechnologie**
 § 1. (1) Der Lehrberuf Backtechnologie ist mit einer Lehrzeit von dreieinhalb Jahren als Ausbildungsversuch eingerichtet.
@@ -168,7 +168,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40215621","since":"2020-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40215621","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279338"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -187,7 +187,7 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 - 3. Maßnahmen basierend auf den vorgelegten Untersuchungsergebnissen müssen fachgerecht abgeleitet werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40215622","since":"2020-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40215622","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279343"} -->
 
 **Fachgespräch**
 § 9. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -196,20 +196,20 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind von Hand oder rechne
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 20 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215623","since":"2020-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40215623","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279344"} -->
 
 **Wiederholungsprüfung**
 § 10. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40215624","since":"2019-07-05"} -->
+<!-- {"label":"§ 11","id":"NOR40215624","since":"2019-07-05","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279345"} -->
 
 **Evaluierung**
 § 11. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Backtechnologie ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2024 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Backtechnologie in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40279473","since":"2026-07-14","amended_by":"BGBl. II Nr. 192/2026"} -->
+<!-- {"label":"§ 12","id":"NOR40279473","since":"2026-07-14","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279346","amended_by":"BGBl. II Nr. 192/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 12. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Backtechnologie gemäß dieser Verordnung treten mit 1. August 2019 in Kraft.

@@ -13,13 +13,13 @@ language_status: "official"
 # Privatschulgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12118581","since":"1962-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR12118581","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277603"} -->
 
 **§ 1. Geltungsbereich.**
 Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit Ausnahme der land- und forstwirtschaftlichen Schulen – sowie die Verleihung des Öffentlichkeitsrechtes und die Gewährung von Subventionen an solche Privatschulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273746","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40273746","since":"2026-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277604","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **§ 2. Begriffsbestimmungen.**
 (1) Schulen im Sinne dieses Bundesgesetzes sind Einrichtungen, in denen eine Mehrzahl von Schülern gemeinsam nach einem festen Lehrplan unterrichtet wird, wenn im Zusammenhang mit der Vermittlung von allgemeinbildenden oder berufsbildenden Kenntnissen und Fertigkeiten ein erzieherisches Ziel angestrebt wird.
@@ -38,7 +38,7 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 § 2b. § 43a des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, ist auf Privatschulen anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12118584","since":"1962-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR12118584","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277605"} -->
 
 **ABSCHNITT I.**
 **Errichtung und Führung von Privatschulen.**
@@ -47,7 +47,7 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 (2) Die Errichtung von Privatschulen setzt voraus, daß die Bedingungen hinsichtlich des Schulerhalters (§ 4), der Leiter und Lehrer (§ 5) und der Schulräume und Lehrmittel (§ 6) erfüllt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12118585","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
+<!-- {"label":"§ 4","id":"NOR12118585","since":"1994-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277606","amended_by":"BGBl. Nr. 448/1994"} -->
 
 **§ 4. Schulerhalter.**
 (1) Eine Privatschule zu errichten, ist als Schulerhalter – bei Erfüllung der sonstigen in diesem Abschnitt festgesetzten Voraussetzungen – berechtigt
@@ -60,7 +60,7 @@ Dieses Bundesgesetz regelt die Errichtung und Führung von Privatschulen – mit
 (5) Der Schulerhalter hat sich der Einflußnahme auf die nach den schulrechtlichen Vorschriften dem Leiter der Schule – sofern er nicht selbst Leiter der Schule ist (§ 5 Abs. 2) – und den Lehrern zukommenden Aufgaben zu enthalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40277607","since":"2026-05-20","amended_by":"BGBl. I Nr. 31/2026"} -->
+<!-- {"label":"§ 5","id":"NOR40277607","since":"2026-05-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277621","amended_by":"BGBl. I Nr. 31/2026"} -->
 
 **§ 5. Leiter und Lehrer.**
 (1) Für die pädagogische und schuladministrative Leitung der Privatschule ist ein Leiter zu bestellen,
@@ -92,14 +92,14 @@ Nachsicht erteilen, wenn die Verwendung im Interesse der Schule gelegen ist und 
 Der Schulerhalter hat nachzuweisen, daß er über Schulräume verfügt, die baulich und einrichtungsmäßig dem Zweck und der Organisation der Privatschule sowie den Grundsätzen der Pädagogik und der Schulhygiene entsprechen. Ferner hat er nachzuweisen, dass die Privatschule die zur Durchführung des Lehrplanes notwendigen Lehrmittel und sonstigen Ausstattungen und Einrichtungen aufweist und über für die Erfüllung der Aufgaben der österreichischen Schule im Sinne des § 2 des Schulorganisationsgesetzes geeignete Unterrichtsmittel verfügt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12118588","since":"1962-11-01"} -->
+<!-- {"label":"§ 7","id":"NOR12118588","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277608"} -->
 
 **§ 7. Anzeige und Untersagung der Errichtung.**
 (1) Die Errichtung einer Privatschule ist der zuständigen Schulbehörde mindestens drei Monate vor der beabsichtigten Eröffnung der Schule unter Nachweis der Erfüllung der Bestimmungen des § 4 Abs. 1 oder 2, des § 5 Abs. 1 oder 2 und 4 (unbeschadet der Bestimmung des § 5 Abs. 5) sowie des § 6 anzuzeigen.
 (2) Die zuständige Schulbehörde hat die Errichtung der Schule binnen zwei Monaten ab dem Zeitpunkt der Einbringung der Anzeige zu untersagen, wenn die im Abs. 1 angeführten Bestimmungen nicht erfüllt sind. Wird die Errichtung der Schule innerhalb dieser Frist nicht untersagt, so kann sie eröffnet werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12118589","since":"1962-11-01"} -->
+<!-- {"label":"§ 8","id":"NOR12118589","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277609"} -->
 
 **§ 8. Erlöschen und Entzug des Rechtes zur Schulführung.**
 (1) Das Recht zur Führung einer Schule erlischt
@@ -118,14 +118,14 @@ Der Schulerhalter hat nachzuweisen, daß er über Schulräume verfügt, die baul
 Jede Privatschule hat eine Bezeichnung zu führen, aus der ihr Schulerhalter erkennbar ist und die, auch wenn die Schule das Öffentlichkeitsrecht (Abschnitt III) besitzt, jede Möglichkeit einer Verwechslung mit einer öffentlichen Schule ausschließt. Wenn nicht eine Bewilligung zur Führung einer gesetzlich geregelten Schulartbezeichnung nach Abschnitt II erteilt worden ist, muß ferner jede Verwechslungsmöglichkeit mit einer solchen Bezeichnung ausgeschlossen sein.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12118591","since":"1962-11-01"} -->
+<!-- {"label":"§ 10","id":"NOR12118591","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277610"} -->
 
 **§ 10. Schülerheime.**
 (1) Die Errichtung privater Heime, in die Schüler öffentlicher oder privater Schulen zum Zwecke des Schulbesuches oder zur Überwachung ihrer Lerntätigkeit aufgenommen werden (Schülerheime), bedarf keiner Anzeige.
 (2) Die zuständige Schulbehörde hat die Führung eines Schülerheimes zu untersagen, wenn trotz Aufforderung zur Abstellung von Mängeln innerhalb einer angemessenen Frist weiterhin Umstände vorliegen, durch die für die Gesundheit, die Sittlichkeit oder die staatsbürgerliche Gesinnung der Schüler Gefahr besteht. Diese Untersagung gilt für die Dauer des Vorliegens der festgestellten Mängel.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12118592","since":"1962-11-01"} -->
+<!-- {"label":"§ 11","id":"NOR12118592","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277611"} -->
 
 **ABSCHNITT II.**
 **Führung einer gesetzlich geregelten Schulartbezeichnung.**
@@ -139,7 +139,7 @@ Jede Privatschule hat eine Bezeichnung zu führen, aus der ihr Schulerhalter erk
 (4) Um die Bewilligung zur Führung einer gesetzlich geregelten Schulartbezeichnung kann gleichzeitig mit der Anzeige der Errichtung der Privatschule (§ 7) angesucht werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12118593","since":"1962-11-01"} -->
+<!-- {"label":"§ 12","id":"NOR12118593","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277612"} -->
 
 **§ 12. Widerruf der Bewilligung.**
 Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, so hat die zuständige Schulbehörde dem Schulerhalter eine angemessene Frist zur Beseitigung der Mängel zu setzen. Werden die Mängel innerhalb dieser Frist nicht behoben, so hat die Schulbehörde die Bewilligung zur Führung einer gesetzlich geregelten Schulartbezeichnung zu widerrufen, sofern nicht § 8 anzuwenden ist.
@@ -171,13 +171,13 @@ Werden die im § 11 Abs. 2 genannten Voraussetzungen nicht mehr voll erfüllt, s
 (3) Bei Gebietskörperschaften, gesetzlich anerkannten Kirchen und Religionsgesellschaften und sonstigen Körperschaften des öffentlichen Rechts wird die Erfüllung der Voraussetzungen des Abs. 1 lit. a und des Abs. 2 lit. a von Gesetzes wegen angenommen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12118596","since":"1962-11-01"} -->
+<!-- {"label":"§ 15","id":"NOR12118596","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277613"} -->
 
 **§ 15. Dauer der Verleihung.**
 Das Öffentlichkeitsrecht darf an Privatschulen vor ihrem lehrplanmäßig vollen Ausbau jeweils nur für die bestehenden Klassen (Jahresstufen) und jeweils nur für ein Schuljahr verliehen werden. Nach Erreichung des lehrplanmäßig vollen Ausbaues kann das Öffentlichkeitsrecht nach Maßgabe der Unterrichtserfolge auch auf mehrere Schuljahre verliehen werden. Wenn Gewähr für eine fortdauernde Erfüllung der gesetzlichen Bedingungen besteht, ist das Öffentlichkeitsrecht nach Erreichung des lehrplanmäßig vollen Ausbaues der Schule auf die Dauer der Erfüllung der gesetzlichen Bedingungen zu verleihen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12118597","since":"1962-11-01"} -->
+<!-- {"label":"§ 16","id":"NOR12118597","since":"1962-11-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277614"} -->
 
 **§ 16. Entzug und Erlöschen des Öffentlichkeitsrechtes.**
 (1) Wenn die im § 14 genannten Voraussetzungen während der Dauer des Öffentlichkeitsrechtes nicht mehr voll erfüllt werden, ist dem Schulerhalter unter Androhung des Entzuges beziehungsweise der Nichtweiterverleihung des Öffentlichkeitsrechtes eine Frist bis längstens zum Ende des darauffolgenden Schuljahres zur Behebung der Mängel zu setzen. Werden die Mängel innerhalb der gesetzten Frist nicht behoben, so ist das Öffentlichkeitsrecht zu entziehen beziehungsweise nicht weiterzuverleihen.
@@ -249,7 +249,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (2) Die Aufsicht über private Schülerheime erstreckt sich auf die im § 10 Abs. 2 vorgesehenen Maßnahmen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40225183","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40225183","since":"2020-07-25","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277615","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 23. Behördenzuständigkeit.**
 (1) Zuständige Schulbehörde im Sinne dieses Bundesgesetzes ist, soweit Abs. 2 nicht anderes bestimmt, die örtlich zuständige Bildungsdirektion. Sachlich in Betracht kommende Oberbehörde ist der zuständige Bundesminister.
@@ -264,7 +264,7 @@ ist sie hinsichtlich der Subventionierung auf Antrag der betreffenden gesetzlich
 (6) Im übrigen richtet sich die Zuständigkeit zur Schulaufsicht und in den Angelegenheiten, die in gleicher Weise öffentliche und private Schulen betreffen, nach den allgemeinen schulrechtlichen Vorschriften.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40273748","since":"2026-09-01","amended_by":"BGBl. I Nr. 117/2025"} -->
+<!-- {"label":"§ 24","id":"NOR40273748","since":"2026-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277616","amended_by":"BGBl. I Nr. 117/2025"} -->
 
 **§ 24. Strafbestimmungen.**
 (1) Wer entgegen den Bestimmungen dieses Bundesgesetzes
@@ -305,7 +305,7 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 (2) Die im Abs. 1 genannten Schulen gelten als mit dem Öffentlichkeitsrecht im Sinne dieses Bundesgesetzes ausgestattet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40225184","since":"2020-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
+<!-- {"label":"§ 27","id":"NOR40225184","since":"2020-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277617","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **§ 27.**
 (1) Bereits vor Inkrafttreten dieses Bundesgesetzes vom Bund an Privatschulen gewährte Subventionen zum Personalaufwand, die in diesem Zeitpunkt noch aufrecht sind, sowie im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Verträge über die Subventionierung von Privatschulen werden durch dieses Bundesgesetz nicht berührt. Diese Subventionen sind jedoch auf Subventionen nach diesem Bundesgesetz anzurechnen.
@@ -328,7 +328,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 § 27a. Die zuständige Schulbehörde kann auf Antrag des jeweiligen Schulerhalters für am 31. August 2018 in Verwendung stehende Leiterinnen und Leiter bzw. Lehrerinnen und Lehrer vom Erfordernis des Nachweises der Sprachkenntnisse in der deutschen Sprache (§ 5 Abs. 1 lit. d und Abs. 4) Nachsicht erteilen, wenn öffentliche Interessen der Nachsichterteilung nicht entgegenstehen. Solche Nachsichterteilungen sind auf längstens vier Jahre zu befristen.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR40277620","since":"2026-05-20","amended_by":"BGBl. I Nr. 31/2026"} -->
+<!-- {"label":"§ 27b","id":"NOR40277620","since":"2026-05-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277622","amended_by":"BGBl. I Nr. 31/2026"} -->
 
 **§ 27b. Übergangsbestimmungen zum Bundesgesetz BGBl. I Nr. 31/2026.**
 (Anm.: Abs. 1 bis 6 treten mit 1.1.2027 in Kraft)
@@ -383,7 +383,7 @@ ist vom Fortbestand der Schule auszugehen. Für diese privaten Schulen bestehend
 - 2. § 27b Abs. 7 tritt mit dem Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40204186","since":"2018-09-01","amended_by":"BGBl. I Nr. 43/2018"} -->
+<!-- {"label":"§ 30","id":"NOR40204186","since":"2018-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40277619","amended_by":"BGBl. I Nr. 43/2018"} -->
 
 **§ 30.**
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.

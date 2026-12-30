@@ -1,0 +1,12 @@
+# Lehrpläne für den neuapostolischen Religionsunterricht an Pflichtschulen, mittleren und höheren Schulen
+
+Notice, first published BGBl. II Nr. 108/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009528) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-den-neuapostolischen.md)
+
+Open the part you need:
+
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-den-neuapostolischen/1.md)
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-den-neuapostolischen/2.md): Anlage
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-den-neuapostolischen/3.md): Bildungs- und Lehraufgabe:
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

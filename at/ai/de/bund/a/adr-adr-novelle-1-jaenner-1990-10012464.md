@@ -1,0 +1,12 @@
+# ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf
+
+Notice, first published BGBl. Nr. 442/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012464) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-adr-novelle-1-jaenner-1990-10012464.md)
+
+## Art. 1 ADR - ADR-Novelle 1. Jänner 1990 - Übergangsvorschriften - Widerruf
+Die Vereinbarung zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und der für das ADR zuständigen Behörde Frankreichs gemäß Rn. 10 602 ADR betreffend Übergangsvorschriften hinsichtlich der ADR-Novelle 1. Jänner 1990 (BGBl. Nr. 59/1990) ist aufgrund der mit 1. Jänner 1995 in Kraft getretenen Änderungen der Anlage A und B zum Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) *1) obsolet und nach Herstellung des beiderseitigen Einvernehmens mit diesem Tag widerrufen worden.
+---------------------------------------------------------------------
+*1) Kundgemacht in BGBl. Nr. 357/1995
+Version since 1995-07-08
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

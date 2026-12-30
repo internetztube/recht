@@ -23,7 +23,7 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40278221","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40278221","since":"2026-06-12","next_from":"open","next_id":"NOR40272852","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
@@ -106,7 +106,7 @@ Die Aufgabe gemäß Z 1a umfasst unbeschadet der den Gesundheitsbehörden vorbeh
 § 4. Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers zur Besorgung der Fremdenpolizei durch Verordnung des Landespolizeidirektors der Landespolizeidirektion unterstellt werden. Sie schreiten bei der Vollziehung dieser Aufgaben für die Landespolizeidirektion ein und können sich der Befugnisse nach dem 3. bis 6. und 12. bis 15. Hauptstück dieses Bundesgesetzes bedienen. Die Unterstellung ist auf Antrag der Gemeinde oder bei Nichterfüllung der dem Gemeindewachkörper übertragenen Aufgaben durch Verordnung des Landespolizeidirektors aufzuheben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40205416","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40205416","since":"2018-09-01","next_from":"open","next_id":"NOR40272853","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Sachliche Zuständigkeit im Inland**
 § 5. (1) Den Landespolizeidirektionen obliegt
@@ -165,7 +165,7 @@ den Vertretungsbehörden.
 (2) Hat der Fremde einen Wohnsitz im Bundesgebiet, richtet sich die örtliche Zuständigkeit im Ausland nach dem Aufenthalt des Fremden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40278223","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+<!-- {"label":"§ 9","id":"NOR40278223","since":"2026-06-12","next_from":"open","next_id":"NOR40272854","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Beschwerden**
 § 9. (1) Über Beschwerden gegen Entscheidungen und Maßnahmen der Landespolizeidirektionen entscheiden, sofern nicht anderes bestimmt ist, die Verwaltungsgerichte der Länder.
@@ -181,7 +181,7 @@ den Vertretungsbehörden.
 § 10. Gegen Erkenntnisse der Verwaltungsgerichte der Länder über Beschwerden gegen Entscheidungen der Landespolizeidirektionen steht dem Bundesminister für Inneres das Recht zu, beim Verwaltungsgerichtshof nach Zustellung des Erkenntnisses an die Landespolizeidirektionen Revision zu erheben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40205418","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40205418","since":"2018-09-01","next_from":"open","next_id":"NOR40272855","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **2. Abschnitt**
 **Besondere Verfahrensregeln für das 3. bis 6. und das 12. bis 15. Hauptstück**
@@ -206,7 +206,7 @@ den Vertretungsbehörden.
 (4) Die Zustellung der Entscheidung des Bundesverwaltungsgerichtes hat über die Vertretungsbehörde zu erfolgen. § 11 Abs. 3 gilt.
 
 ## § 11b
-<!-- {"label":"§ 11b","id":"NOR40205419","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 11b","id":"NOR40205419","since":"2018-09-01","next_from":"open","next_id":"NOR40272856","amended_by":"BGBl. I Nr. 56/2018"} -->
 
 **Verfahren vor den Landespolizeidirektionen in Visaangelegenheiten gemäß § 5 Abs. 1 Z 2**
 § 11b. (1) § 11 Abs. 1, 2, 4 und 6 bis 9 gelten sinngemäß in Verfahren vor den Landespolizeidirektionen in Visaangelegenheiten gemäß § 5 Abs. 1 Z 2 mit der Maßgabe, dass bei Erteilung oder Verlängerung eines Visums die Zustellung durch Übergabe an den Empfänger in der Landespolizeidirektion erfolgt.
@@ -417,7 +417,7 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 (3) Die Verordnung hat die Krankheit zu bezeichnen, für die die Voraussetzungen nach Abs. 1 gegeben sind, sowie den Inhalt und die Gültigkeitsdauer des Gesundheitszeugnisses festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40245659","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 24","id":"NOR40245659","since":"2022-10-01","next_from":"open","next_id":"NOR40272857","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zu Erwerbszwecken**
 § 24. (1) Die Aufnahme
@@ -1373,7 +1373,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (2) Das Reisedokument hat jedenfalls den Namen, das Geburtsdatum, die Größe und die Staatsangehörigkeit des Drittstaatsangehörigen sowie das Zielland der Reise zu enthalten. Die nähere Gestaltung des Reisedokumentes legt der Bundesminister für Inneres mit Verordnung fest.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40239026","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 98","id":"NOR40239026","since":"2023-03-07","next_from":"open","next_id":"NOR40272858","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **12. Hauptstück**
 **Erkennungs- und Ermittlungsdienst**
@@ -1685,7 +1685,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 50 Euro bis zu 25
 (2) Soweit in anderen Bundesgesetzen auf Bestimmungen des Fremdengesetzes 1997 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40278398","since":"2026-06-12","amended_by":"BGBl. I Nr. 39/2026"} -->
+<!-- {"label":"§ 125","id":"NOR40278398","since":"2026-06-12","next_from":"open","next_id":"NOR40272860","amended_by":"BGBl. I Nr. 39/2026"} -->
 
 **Übergangsbestimmungen**
 § 125. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 38/2011)

@@ -13,7 +13,7 @@ language_status: "official"
 # Fachkräfteverordnung 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40274302","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40274302","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 1. (1) Für das Jahr 2026 werden folgende Mangelberufe festgelegt, in denen Ausländerinnen und Ausländer als Fachkräfte gemäß § 12a des Ausländerbeschäftigungsgesetzes – AuslBG, BGBl. Nr. 218/1975 für eine Beschäftigung im gesamten Bundesgebiet zugelassen werden können:
 - 1. Landmaschinenbauer/innen
@@ -247,11 +247,11 @@ Vorarlberg:
 - 28. Kellner/innen
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40274303","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40274303","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 2. Die Bezeichnung der im § 1 genannten Berufe folgt der Berufssystematik des Arbeitsmarktservice.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40274304","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40274304","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 3. Diese Verordnung tritt mit 1. Jänner 2026 in Kraft und mit Ablauf des 31. Dezember 2026 außer Kraft. Vor Ablauf des 31. Dezember 2026 eingebrachte Anträge gemäß § 20d Abs. 1 Z 2 AuslBG sind nach dieser Verordnung zu erledigen.

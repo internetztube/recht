@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40263584","since":"2024-07-20","amended_by":"BGBl. I Nr. 111/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40263584","since":"2024-07-20","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280866","amended_by":"BGBl. I Nr. 111/2024"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -83,7 +83,7 @@ Anm. 1: Art. 2 Z 2 der Novelle BGBl. I Nr. 199/2021 lautet. „In § 1 Abs. 4 wi
 (2) Auf Kreditinstitute, die keine CRR-Kreditinstitute sind, sind unbeschadet des § 3 die Vorgaben der Verordnung (EU) Nr. 575/2013 und der auf deren Grundlage erlassenen Rechtsakte anzuwenden, so als ob diese Kreditinstitute CRR-Kreditinstitute wären. Werden auf Kreditinstitute, die keine CRR-Kreditinstitute sind, die Vorgaben der Verordnung (EU) Nr. 575/2013 angewandt, sind diese von anderen Kreditinstituten und innerhalb der eigenen Kreditinstitutsgruppe als CRR-Kreditinstitute zu behandeln.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40281284","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40281284","since":"2026-10-30","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40281285","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -173,7 +173,7 @@ das oder die von der FMA oder einer Behörde oder Stelle gemäß § 77 Abs. 5 Z 
 (Anm.: Z 76 aufgehoben durch BGBl. I Nr. 184/2013)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40278033","since":"2026-06-11","amended_by":"BGBl. I Nr. 36/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40278033","since":"2026-06-11","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280868","amended_by":"BGBl. I Nr. 36/2026"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes und der Verordnung (EU) Nr. 575/2013 finden keine Anwendung auf
@@ -697,7 +697,7 @@ Die FMA hat die Sicherungsmaßnahmen zu beenden, wenn diese ihrer Ansicht nach h
 § 19. Bei der Zustellung von Schriftstücken der zuständigen Behörde eines Aufnahmemitgliedstaates, die Aufforderungen im Sinne der §§ 16 Abs. 1 und 18 Abs. 1 enthalten, kann der Empfänger die Annahme gemäß § 12 Abs. 2 ZustellG nur dann verweigern, wenn diese Schriftstücke nicht in der Amtssprache eines Mitgliedstaates abgefaßt sind.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40281288","since":"2026-10-30","amended_by":"BGBl. I Nr. 93/2026"} -->
+<!-- {"label":"§ 19a","id":"NOR40281288","since":"2026-10-30","until":"2027-01-10","next_from":"2027-01-11","next_id":"NOR40281296","amended_by":"BGBl. I Nr. 93/2026"} -->
 
 **IIIa. Ergänzende Bestimmungen betreffend Zweigstellen ausländischer Kreditinstitute**
 (Anm.: § 19a samt Überschrift tritt mit 11. Jänner 2027 in Kraft)

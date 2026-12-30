@@ -1,0 +1,14 @@
+# Bestimmung des Straßenverlaufes der A 1 West Autobahn – Halbanschlussstelle „Siezenheim“ im Bereich der Gemeinden Salzburg und Wals-Siezenheim
+
+Ordinance, first published BGBl. II Nr. 387/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002895) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-20002895.md)
+
+## Art. 1 Bestimmung des Straßenverlaufes der A 1 West Autobahn – Halbanschlussstelle „Siezenheim“ im Bereich der Gemeinden Salzburg und Wals-Siezenheim
+Die Halbanschlussstelle “Siezenheim” der A 1 West Autobahn wird im Bereich der Gemeinden Salzburg und Wals-Siezenheim wie folgt bestimmt:
+Die neu herzustellende Halbanschlussstelle liegt zwischen km 294,454 und km 294,851 der A 1 West Autobahn und stellt über ihre Zu- und Abfahrtsrampe die Verbindung mit dem Gemeindestraßennetz her.
+Im einzelnen ist der Verlauf der neu herzustellenden Rampen aus dem Verordnungsplan (“Siezenh-VO_EP02/175LP01A.dwg” im Maßstab 1 : 1000) zu ersehen. Die Festlegung der Straßenachse erfolgte auf Grundlage des unter Zahl 315.501/16-III/6/02 protokollierten Einreichprojektes.
+Der vorgenannte Verordnungsplan und die Projektsunterlagen sowie die Beilagen 1 und 2 zum Erlass Zl. 315.501/2-II/ST3/03, welche die schriftliche Darlegung der wesentlichen Entscheidungsgründe unter Berücksichtigung der Ergebnisse der Umweltverträglichkeitsprüfung im vereinfachten Verfahren und die daraus resultierenden Maßnahmen enthalten, liegen beim Bundesministerium für Verkehr, Innovation und Technologie, Sektion II, Abteilung ST3, Regierungsgebäude, 1010 Wien, Stubenring 1, beim Amt der Salzburger Landesregierung sowie in den Gemeinden Salzburg und Wals-Siezenheim zur öffentlichen Einsicht auf.
+§ 15 Bundesstraßengesetz 1971 findet auf den vorangeführten Straßenabschnitt Anwendung. Die Grenzen des Bundesstraßenbaugebietes sind dem aufliegenden Verordnungsplan zu entnehmen.
+Version since 2003-08-30
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

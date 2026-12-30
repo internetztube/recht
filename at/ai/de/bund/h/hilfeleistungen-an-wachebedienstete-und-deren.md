@@ -1,0 +1,10 @@
+# Hilfeleistungen an Wachebedienstete und deren Hinterbliebene
+
+Notice, first published BGBl. Nr. 544/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008817) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hilfeleistungen-an-wachebedienstete-und-deren.md)
+
+## Art. 1 Hilfeleistungen an Wachebedienstete und deren Hinterbliebene
+Nach § 860 des allgemeinen bürgerlichen Gesetzbuches verpflichten wir den Bund im Sinne des § 1 Abs. 1 WHG, Wachebediensteten oder deren Hinterbliebenen nach diesem Bundesgesetz in seiner jeweils geltenden Fassung Hilfe zu leisten.
+Version since 1992-09-04
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -39,7 +39,7 @@ language_status: "official"
 (6) Eine Beitragspflicht nach Abs. 1 besteht nicht für Insassen von Justizanstalten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40271873","since":"2025-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40271873","since":"2025-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40271874","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Beitragspflicht im betrieblichen Bereich**
 § 4. (1) Jeder Unternehmer, der zumindest für eine Betriebsstätte nach dem KommStG 1993 im vorangegangenen Kalenderjahr Kommunalsteuer entrichten musste, hat den ORF-Beitrag für jeden Kalendermonat nach Maßgabe der Staffelung nach Abs. 3 zu entrichten.
@@ -54,7 +54,7 @@ language_status: "official"
 (4) Je Kalendermonat sind von einem Unternehmer maximal 100 ORFBeiträge zu entrichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40271875","since":"2026-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40271875","since":"2026-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40271876","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Befreiung von der Beitragspflicht im privaten Bereich**
 § 5. (1) Auf Antrag sind von der Beitragspflicht nach § 3 zu befreien:
@@ -86,7 +86,7 @@ language_status: "official"
 § 7. Die Höhe des ORFBeitrags wird nach dem in § 31 des ORFGesetzes (ORFG), BGBl. Nr. 379/1984, festgelegten Verfahren festgesetzt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40271877","since":"2025-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40271877","since":"2025-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40271879","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Beginn und Ende der Beitragspflicht**
 § 8. (1) Die Beitragspflicht im privaten Bereich beginnt am Ersten des Folgemonats, in dem der Hauptwohnsitz im Zentralen Melderegister angemeldet wurde und endet mit Ablauf des Monats, in dem der Hauptwohnsitz abgemeldet wurde.
@@ -98,7 +98,7 @@ language_status: "official"
 Die Anzeige ist bis spätestens 15. April des darauffolgenden Kalenderjahres, in dem die letzte Betriebsstätte aufgegeben wurde, der Gesellschaft in der von dieser festgelegten Form zu übermitteln. Die Gesellschaft hat auf Antrag mit Bescheid über das vorzeitige Ende der Beitragspflicht zu entscheiden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40271878","since":"2025-01-01","amended_by":"BGBl. I Nr. 59/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40271878","since":"2025-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40271880","amended_by":"BGBl. I Nr. 59/2025"} -->
 
 **Meldepflicht**
 § 9. (1) Der Beginn der Beitragspflicht (Anmeldung) und das Ende der Beitragspflicht (Abmeldung) sowie eine Änderung der persönlichen Daten nach Abs. 2 sind vom Beitragsschuldner dem mit der Einbringung der Beiträge betrauten Rechtsträger (§ 10 Abs. 1) in der von diesem festgelegten Form zu melden. Die Meldung durch einen Gesamtschuldner im Sinne des § 3 Abs. 2 befreit alle übrigen Beitragsschuldner von der Meldepflicht.

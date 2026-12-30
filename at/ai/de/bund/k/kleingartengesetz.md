@@ -1,0 +1,11 @@
+# Kleingartengesetz
+
+Federal act, first published BGBl. Nr. 6/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011324) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kleingartengesetz.md)
+
+Open the part you need:
+
+- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kleingartengesetz/1.md): ABSCHNITT I. · Pachtdauer. · Pachtbeschränkungen. · ABSCHNITT II. · Pachtzins bei Generalpachtverträgen · Kündigung und Aufhebung von Generalpachtverträgen. · Aufwendungen. · ABSCHNITT III. · Pachtzins und Ablöse bei Unterpachtverträgen. · Abrechnungsvorschrif …
+- [§ 15 to Art. 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kleingartengesetz/2.md): Tod des Unterpächters. · Aufwendungen. · Pachtverträge im Zusammenhange mit einem Dienstverhältnisse. · Einzelpachtverträge. · ABSCHNITT IV. · ABSCHNITT V. · ABSCHNITT VI. · Aufhebung von Rechtsvorschriften. · Vollziehung · Artikel II · Artikel IX
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

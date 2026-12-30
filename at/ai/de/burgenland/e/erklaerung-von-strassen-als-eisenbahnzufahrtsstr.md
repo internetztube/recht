@@ -1,0 +1,85 @@
+# Erklärung von Straßen als Eisenbahnzufahrtsstraßen (ERKLAERUNG-VON-STRASSEN-ALS-EISENBAHNZUFAHRTSSTR)
+
+State law, first published LGBl. Nr. 3/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr.md)
+
+## § 1 ERKLAERUNG-VON-STRASSEN-ALS-EISENBAHNZUFAHRTSSTR
+**A. Im Bezirk Neusiedl am See**
+Bahnhöfe
+- 1. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 2. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
+- 3. Zurndorf:
+Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bahnhofes Zurndorf, 877 Meter.
+- 4. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 3/1999)
+- 5. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
+- 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
+- 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 94/2005)
+- 8. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
+- 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 27/2005)
+- 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
+- 11. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 12. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 13. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 14. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
+- 15. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/2003)
+- 16. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
+**B. Im Bezirk Eisenstadt**
+Bahnhöfe
+- 1. (aufgelassen gem. der Verordnung LGBl. Nr. 32/1981 und außer Kraft mit 53/1982)
+- 2. Schützen am Gebirge:
+Von der Eisenstädter Bundesstraße (Bahn-km. 13,663) bis zum Magazinsplatz des Bahnhofes Schützen am Gebirge, 55 Meter.
+- 3. (außer Kraft gem. LGBl. Nr. 94/2005)
+- 4. Donnerskirchen:
+Von der Abzweigung des Gemeindeweges Donnerskirchen-Bahnhof
+(Bahn-km. 19,490) bis zum Magazinsplatz des Bahnhofes
+Donnerskirchen (Bahn-km. 19,462), 70 Meter.
+- 5. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 41/1995)
+- 7. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 8. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 58/1999)
+- 10. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
+- 11. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 57/1995)
+**C. Im Bezirk Mattersburg**
+(Tritt lt. LGBl. Nr. 50/1979 außer Kraft)
+**D. Im Bezirk Oberullendorf**
+Bahnhöfe
+- 1. Deutschkreutz:
+Von der Deutschkreutzer Bezirksstraße (Bahn-km. 9,440) bis zum Fuße der Güterschuppenrampenauffahrt des Bahnhofes Deutschkreutz (Bahn-km. 9,507), 80 Meter.
+- 2. Neckenmarkt-Horitschon:
+Von der Günser Bundesstraße (Bahn-km. 16,151) bis zum Fuße der Güterschuppenverladerampe des Bahnhofes Neckenmarkt-Horitschon, 160 Meter.
+- 3. Lackendorf-Raiding:
+Von der Gemeindestraße Lackendorf-Raiding bis zum Gütermagazin des Bahnhofes Lackendorf-Raiding, 80 Meter.
+- 4. (aufgelassen gem. der Verordnung LGBl. Nr. 53/1982)
+- 5. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
+- 6. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 106/2002)
+- 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
+- 8. Oberloisdorf:
+Von der Steinberg-Mannersdorfer Gemeindestraße bis zum Gütermagazin des Bahnhofes Oberloisdorf, 350 Meter.
+- 9. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
+- 10. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 11. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 12. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+- 13. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
+**E. Im Bezirk Oberwart.**
+Bahnhöfe
+- 1. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 72/2002)
+- 2. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 60/2003)
+- 3. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
+- 4. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
+- 5. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 55/2002)
+- 6. (aufgelassen gem. der Verordnung LGBl. Nr. 27/1964)
+- 7. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/1998)
+- 8. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
+- 9. (außer Kraft gem. der Verordnung LGBl. Nr. 8/2005)
+**F. Zum Bezirk Güssing.**
+Bahnhöfe
+- 1. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
+- 2. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 63/2012)
+- 3. (aufgehoben gem. der Verordnung LGBl. Nr. 7/1969)
+**G. Im Bezirk Jennersdorf**
+Bahnhof
+(aufgelassen gem. der Verordnung LGBl. Nr. 50/1979)
+Version since 2012-08-15 (LGBl. Nr. 63/2012)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

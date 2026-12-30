@@ -13,7 +13,7 @@ language_status: "official"
 # FH-Gesundheits- und Krankenpflege-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40099152","since":"2008-06-18"} -->
+<!-- {"label":"§ 1","id":"NOR40099152","since":"2008-06-18","until":"2027-08-31"} -->
 
 **1. Abschnitt**
 **Qualifikationsprofil und Ausbildung**
@@ -25,7 +25,7 @@ language_status: "official"
 (2) Im Rahmen eines Fachhochschul-Bachelorstudiengangs für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege ist eine standortbezogene Schwerpunktsetzung unter der Voraussetzung zulässig, dass die Vermittlung der Kompetenzen gemäß den Anlagen 1 bis 3 entsprechend den vorgesehenen Taxonomiestufen gewährleistet ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40099153","since":"2008-06-18"} -->
+<!-- {"label":"§ 2","id":"NOR40099153","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Mindestanforderungen an die Ausbildung**
 § 2. (1) Die Gesamtdauer der theoretischen und praktischen Ausbildung in der allgemeinen Gesundheits- und Krankenpflege hat mindestens drei Jahre und ein Stundenausmaß von mindestens 4600 Stunden zu betragen. Die praktische Ausbildung hat mindestens 2300 Stunden zu betragen.
@@ -34,7 +34,7 @@ language_status: "official"
 (4) Die Mindestinhalte der Ausbildung gemäß Anlage 4 und die Mindestanforderungen an die Ausbildung an den Praktikumsstellen gemäß Anlage 5 entsprechen den Inhalten des Anhangs V Nummer 5.2.1. „Ausbildungsprogramm für Krankenschwestern und Krankenpfleger, die für die allgemeine Pflege verantwortlich sind“ der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30. 09. 2005, S. 22, zuletzt geändert durch die Richtlinie 2006/100/EG zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des Beitritts Bulgariens und Rumäniens, ABl. Nr. L 363 vom 20. 12. 2006, S. 141.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099154","since":"2008-06-18"} -->
+<!-- {"label":"§ 3","id":"NOR40099154","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Gestaltung der Ausbildung – fachliche Grundsätze**
 § 3. (1) Die Gestaltung der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege hat auf Grundlage der fachlichen Grundsätze gemäß Abs. 2 zu erfolgen.
@@ -51,7 +51,7 @@ language_status: "official"
 - 10. findet konzept- und theoriegeleitet anhand wissenschaftlicher Erkenntnisse und fachlicher Grundsätze statt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40099155","since":"2008-06-18"} -->
+<!-- {"label":"§ 4","id":"NOR40099155","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Gestaltung der Ausbildung – didaktische Grundsätze**
 § 4. (1) Bei der Gestaltung der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege ist sicherzustellen, dass das wissenschaftlich- und praxisorientierte Lernen im Rahmen der Ausbildung ein offener Prozess ist, dem insbesondere folgende Grundsätze, Ausbildungs- und Lernstrategien zugrunde zu legen sind:
@@ -79,7 +79,7 @@ language_status: "official"
 - 11. Die Qualitätssicherung für jeden an der praktischen Ausbildung beteiligten Bereich obliegt der Studiengangsleitung in Zusammenarbeit mit den Praktikumsstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40099156","since":"2008-06-18"} -->
+<!-- {"label":"§ 5","id":"NOR40099156","since":"2008-06-18","until":"2027-08-31"} -->
 
 **2. Abschnitt**
 **Mindestanforderungen an die Ausbildungspartner**
@@ -87,7 +87,7 @@ language_status: "official"
 § 5. Voraussetzung für die Aufnahme in einen Fachhochschul-Bachelorstudiengang für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege ist die für die Ausübung des Berufs erforderliche berufsspezifische und gesundheitliche Eignung sowie die Vertrauenswürdigkeit. Das Vorliegen dieser Voraussetzungen ist in einem standardisierten Aufnahmeverfahren zu überprüfen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40099157","since":"2008-06-18"} -->
+<!-- {"label":"§ 6","id":"NOR40099157","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Mindestanforderungen an die Lehrenden**
 § 6. (1) Als Lehrende der berufs- und pflegespezifischen Teile der theoretischen Ausbildung in einem Fachhochschul-Bachelorstudiengang für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege sind, vorbehaltlich Abs. 2, Personen heranzuziehen, die
@@ -102,7 +102,7 @@ language_status: "official"
 (4) Darüber hinaus können als Lehrende in einem Fachhochschul-Bachelorstudiengang für die Ausbildung in der allgemeinen Gesundheits- und Krankenpflege Personen herangezogen werden, die auf Grund ihrer einschlägigen Qualifikation, Berufserfahrung und pädagogisch-didaktischen Eignung besonders für die Vermittlung spezieller Teile der theoretischen Ausbildung geeignet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40099158","since":"2008-06-18"} -->
+<!-- {"label":"§ 7","id":"NOR40099158","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Mindestanforderungen an die Praktikumsanleitung**
 § 7. Die Praktikumsanleitung für die Ausbildung an den Praktikumsstellen gemäß Anlage 5 hat bei pflegespezifischen Praktika durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, bei anderen Praktikumsbereichen durch fachkompetente Personen zu erfolgen. Die für die Praktikumsanleitung vorgesehenen Personen müssen
@@ -110,7 +110,7 @@ language_status: "official"
 - 2. pädagogisch-didaktisch für die Vermittlung der im jeweiligen Praktikum zu erwerbenden Kompetenzen geeignet sein.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40099159","since":"2008-06-18"} -->
+<!-- {"label":"Anl. 1","id":"NOR40099159","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Anlage 1**
 **Fachkompetenz**
@@ -190,7 +190,7 @@ Der/Die Absolvent/in hat im Rahmen der Ausbildung nachfolgend genannte Fachkompe
 - – kann die Pflegeperspektive zur Gesundheit, Funktionsbeeinträchtigung oder Schädigung, Krankheit, Sterben oder Tod im gesellschaftspolitischen Diskurs einbringen und sich an diesbezüglichen Veranstaltungen, Aktionen, Arbeitsgruppen, Programmen und Projekten beteiligen oder diese organisieren.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40099160","since":"2008-06-18"} -->
+<!-- {"label":"Anl. 2","id":"NOR40099160","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Anlage 2**
 **Sozialkommunikative Kompetenz und Selbstkompetenz**
@@ -221,7 +221,7 @@ Der/Die Absolvent/in hat im Rahmen der Ausbildung die für die Berufsausübung e
 - – ist sich der eigenen Rolle im Rahmen der Berufsentwicklung bewusst und kann aktiv zur Weiterentwicklung der Profession beitragen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40099161","since":"2008-06-18"} -->
+<!-- {"label":"Anl. 3","id":"NOR40099161","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Anlage 3**
 **Wissenschaftliche Kompetenz**
@@ -235,7 +235,7 @@ Der/Die Absolvent/in hat im Rahmen der Ausbildung die für die Berufsausübung e
 - – kann sich am wissenschaftlichen Diskurs beteiligen und Fachliteratur und Forschungsberichte verstehen und bearbeiten.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40099162","since":"2008-06-18"} -->
+<!-- {"label":"Anl. 4","id":"NOR40099162","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Anlage 4**
 **Mindestinhalte der Ausbildung in der allgemeinen Gesundheits- und Krankenpflege**
@@ -275,7 +275,7 @@ Die theoretische Ausbildung hat insbesondere folgende Fachgebiete zu beinhalten:
 - – Fachspezifisches Englisch
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40099163","since":"2008-06-18"} -->
+<!-- {"label":"Anl. 5","id":"NOR40099163","since":"2008-06-18","until":"2027-08-31"} -->
 
 **Anlage 5**
 **Mindestanforderungen an die praktische Ausbildung**

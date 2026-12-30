@@ -13,7 +13,7 @@ language_status: "official"
 # Führung des Binnenschiffsregisters
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40007008","since":"1940-01-01"} -->
+<!-- {"label":"Art. 1","id":"NOR40102696","since":"2000-01-01","amended_by":"BGBl. I Nr. 61/2018"} -->
 
 Die Führung des Binnenschiffsregisters für Schiffe, deren Heimatort an einem der nachstehend aufgeführten Gewässer liegt, wird folgenden Amtsgerichten übertragen:
 - 1. dem Amtsgericht Wien für das Stromgebiet der Donau abwärts von Passau ausschl. bis zur Reichsgrenze sowie für den Neusiedler See;

@@ -23,7 +23,7 @@ language_status: "official"
 (3) Reorganisationsbedarf ist insbesondere bei einer vorausschauend feststellbaren wesentlichen und nachhaltigen Verschlechterung der Eigenmittelquote anzunehmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40119976","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 2","id":"NOR40119976","since":"2010-08-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280792","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **Ausnahmen**
 § 2. Dieses Bundesgesetz ist auf Kreditinstitute, Pensionskassen, Versicherungsunternehmen, Wertpapierunternehmen und Finanzinstitute wie insbesondere Leasinggesellschaften nicht anzuwenden.

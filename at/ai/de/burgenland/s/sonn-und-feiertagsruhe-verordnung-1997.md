@@ -1,0 +1,41 @@
+# Burgenländische Sonn- und Feiertagsruhe Verordnung 1997 (SONN-UND-FEIERTAGSRUHE-VERORDNUNG-1997)
+
+State law, first published LGBl. Nr. 20/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000468) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sonn-und-feiertagsruhe-verordnung-1997.md)
+
+## § 1 SONN-UND-FEIERTAGSRUHE-VERORDNUNG-1997
+**§ 1**
+(1) In Verkaufsstellen des Kleinhandels
+- a) für Sport- und Badeartikel oder Fotoartikel,
+- b) an Campingplätzen, in und an Seebandan- lagen,
+- c) für Produkte, die für die jeweilige Gemeinde besonders typisch und von anerkannter touristischer Bedeutung sind,
+dürfen in der Zeit vom 1. Mai bis 30. September während der Sonn- und Feiertagsruhe Arbeitnehmer zu Verkaufstätigkeiten im maximalen Zeitausmaß von vier Stunden, und zwar in der Zeit von 8.00 Uhr bis 12.00 Uhr, in folgenden Gemeinden bzw. Gemeindeteilen herangezogen werden:
+  - 1. Bernstein;
+  - 2. Illmitz;
+  - 3. Loretto;
+  - 4. Mörbisch am See;
+  - 5. Neufeld an der Leitha;
+  - 6. Neusiedl am See;
+  - 7. Piringsdorf;
+  - 8. Podersdorf am See;
+  - 9. Purbach am Neusiedler See;
+  - 10. Rust;
+  - 11. Bad Sauerbrunn;
+  - 12. Steinbrunn;
+  - 13. Stoob;
+  - 14. Bad Tatzmannsdorf;
+  - 15. Weiden am See;
+  - 16. in der Seebadanlage der Gemeinde Sankt Andrä am Zicksee;
+  - 17. in der Seesiedlung der Gemeinde Hornstein;
+  - 18. im Römersteinbruch der Gemeinde Sankt Margarethen im Burgenland sowie
+  - 19. im Bereich des Kirchenplatzes der Gemeinde Frauenkirchen.
+Gleiches gilt für die Grenzübertrittstellen Nickelsdorf, Klingenbach und Heiligenkreuz.
+(2) Arbeiten, die im unmittelbaren Zusammenhang mit den zugelassenen Arbeiten stehen und ohne diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Sonn- und Feiertagsruhe vorgenommen werden können.
+Version since 1997-05-01
+
+## § 2 SONN-UND-FEIERTAGSRUHE-VERORDNUNG-1997
+**§ 2**
+Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Landeshauptmannes von Burgenland vom 6. März 1996, mit der Ausnahmen von der Sonntagsruhe und von der Feiertagsruhe festgelegt werden, LGBl. Nr. 28, außer Kraft.
+Version since 1997-05-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

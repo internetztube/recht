@@ -1,0 +1,10 @@
+# Errichtung einer zweiten Notarstelle in Zell am Ziller
+
+Ordinance, first published BGBl. II Nr. 382/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003646) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-zweiten-notarstelle-in-zell-am.md)
+
+## Art. 1 Errichtung einer zweiten Notarstelle in Zell am Ziller
+Im Sprengel des Landesgerichtes Innsbruck wird mit Wirksamkeit vom 1. August 2005 eine weitere Notarstelle mit dem Amtssitz in Zell am Ziller errichtet.
+Version since 2004-10-07
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

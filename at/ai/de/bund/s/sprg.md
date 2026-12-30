@@ -1,0 +1,13 @@
+# Sprengmittelgesetz 2010 (SprG)
+
+Federal act, first published BGBl. I Nr. 121/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006570) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sprg.md)
+
+Open the part you need:
+
+- [§ 1 to § 12a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprg/1.md): 1. TEIL · Ausnahmen vom Geltungsbereich · 2. Abschnitt · 2. Hauptstück · Verlässlichkeit · Erlöschen der Bewilligungen durch Tod des Berechtigten · Verlust · Auffindung · Entsorgung und Vernichtung · Aufsichtsmaßnahmen · Kennzeichnungspflicht · Kennzeichnungsv …
+- [§ 12b to § 25](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprg/2.md): Pflichten des Herstellers · Bevollmächtigter · Pflichten des Importeurs · Technische Unterlagen · EU-Konformitätsbewertung · EU-Konformitätserklärung · Pflichten des Händlers · Umstände, unter denen die Pflichten des Herstellers auch für den Importeur und den  …
+- [§ 26 to § 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprg/3.md): Beauftragter für Schieß- und Sprengmittel · Ausscheiden des Beauftragten für Schieß- und Sprengmittel · Überlassen von Schieß- und Sprengmitteln · 5. Hauptstück · Bewilligung der Verbringung durch Österreich · 2. Abschnitt · Durchfuhrgenehmigung für Drittstaat …
+- [§ 42a to Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprg/4.md): Übermittlung personenbezogener Daten · 3. Abschnitt · Begutachtung und Überwachung · Aufgaben der benannten Stelle · Melde- und Auskunftspflichten der benannten Stelle · 3. TEIL · Verwaltungsübertretungen · 2. Hauptstück · Verweisungen · Inkrafttreten · Verord …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

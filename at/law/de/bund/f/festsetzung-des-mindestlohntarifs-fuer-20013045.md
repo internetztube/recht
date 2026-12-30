@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Salzburg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273224","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273224","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für Hausbesorgerinnen und Hausbesorger – Salzburg**
@@ -26,7 +26,7 @@ language_status: "official"
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273225","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273225","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach §§ 3 und 4 Abs. 1 Hausbesorgergesetz**
 § 2. (1) Das von der Hauseigentümerin bzw. vom Hauseigentümer an die Hausbesorgerin bzw. den Hausbesorger monatlich zu leistende Entgelt für die nach den §§ 3 und 4 Abs. 1 des Hausbesorgergesetzes zu erbringenden Dienstleistungen wird in einer Höhe festgesetzt, die sich aus folgenden Anteilen ergibt:
@@ -39,7 +39,7 @@ In den Häusern mit Holzstiegen erhöht sich das Entgelt, das sich aus Z 1 und 2
 (4) Die sich aus den Abs. 1 und 2 ergebende Gesamtsumme des errechneten Entgeltes ist kaufmännisch auf 10 Cent zu runden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273226","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273226","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach § 4 Abs. 3 Hausbesorgergesetz**
 § 3. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebührt neben dem Entgelt, das ihr bzw. ihm aufgrund der §§ 7 Abs. 1 und 12 des Hausbesorgergesetzes zugesichert ist, bei folgenden an einem Haus durchgeführten Arbeiten nachstehendes Entgelt, wobei sich dieses zusätzliche Entgelt aus der Summe für die Wohnnutzflächen und anderen Räumlichkeiten (plus 20% Materialkostenersatz) zusammensetzt:
@@ -60,13 +60,13 @@ In den Häusern mit Holzstiegen erhöht sich das Entgelt, das sich aus Z 1 und 2
 (8) Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Müllabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273227","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273227","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Gehsteigreinigung**
 § 4. Für die Reinigung von Gehsteigen und Gehwegen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, also soweit deren Reinigung und Bestreuung bei Glatteis der Hauseigentümerin bzw. dem Hauseigentümer nach den bestehenden Vorschriften nicht obliegt (z. B. Gehsteige in Wohnhausanlagen), gebührt je Quadratmeter Gehsteigfläche die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung. Parkplätze und Zufahrten zu diesen sind von dieser Regelung nicht betroffen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273228","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273228","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung (ausgenommen Entlohnung zu § 3 Abs. 1 Z 1, Abs. 2 und 4) und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung (ausgenommen Entlohnung zu § 3 Abs. 1 Z 1, Abs. 2 und 4), mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -74,13 +74,13 @@ In den Häusern mit Holzstiegen erhöht sich das Entgelt, das sich aus Z 1 und 2
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273229","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273229","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273230","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273230","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 2. Dezember 2024, M 18/2024/XXVI/99/18, BGBl. II Nr. 333/2024, und tritt mit 1. Jänner 2026 in Kraft.

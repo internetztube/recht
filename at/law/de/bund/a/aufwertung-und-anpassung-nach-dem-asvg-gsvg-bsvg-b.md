@@ -13,7 +13,7 @@ language_status: "official"
 # Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40272988","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40272988","since":"2025-11-29","until":"2026-12-31"} -->
 
 **Artikel 1**
 § 1. Für das Kalenderjahr bzw. Beitragsjahr 2026 wurden ermittelt:
@@ -103,7 +103,7 @@ für die Jahre mit dem Faktor
 2025 ......................................... 1,000
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40272989","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40272989","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 2. Für das Kalenderjahr 2026 werden die festen Beträge nach dem ASVG auf Grund des § 108 Abs. 6 ASVG wie folgt festgestellt:
 - 1. im § 31c Abs. 2 statt 25,00 € mit 26,85 €,
@@ -180,12 +180,12 @@ für die Jahre mit dem Faktor
 - 72. im § 522k Abs. 2 statt 275,35 € mit 282,78 €,
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40272990","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40272990","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 3. Für das Kalenderjahr 2026 wurde die Höchstbeitragsgrundlage nach § 48 GSVG mit 8 085,00 € ermittelt.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40272991","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40272991","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 4. Für das Kalenderjahr 2026 werden die festen Beträge nach dem GSVG auf Grund des § 51 GSVG wie folgt festgestellt:
 - 1. im § 26a statt 2 300,10 € mit 2 468,01 €,
@@ -223,14 +223,14 @@ für die Jahre mit dem Faktor
 - 33. im § 236 lit. b statt 669,81 € mit 718,71 €.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40272992","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40272992","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 5. Für das Kalenderjahr 2026 werden die Hundertsätze nach § 23 Abs. 2 BSVG wie folgt festgestellt:
 - 1. der Hundertsatz nach Z 1 mit 26,63301,
 - 2. die Hundertsätze nach Z 2 mit 29,59227, mit 24,04369, mit 16,64569, mit 13,50148, mit 9,98743, mit 7,39809, mit 5,54858 und mit 4,25390.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR40272993","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40272993","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 6. Für das Kalenderjahr 2026 werden die festen Beträge nach dem BSVG auf Grund des § 47 BSVG wie folgt festgestellt:
 - 1. im § 23 Abs. 10 lit. a) ab) statt 1 016,97 € mit 1 091,21 €,
@@ -273,14 +273,14 @@ für die Jahre mit dem Faktor
 - 38. im § 162 Abs. 5 statt 660,52 € mit 708,74 €.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40272994","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40272994","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 7. Für das Kalenderjahr 2026 wurden ermittelt:
 - 1. die monatliche Höchstbeitragsgrundlage nach § 19 Abs. 6 B-KUVG mit 6 930,00 €
 - 2. der im § 26a Abs. 2 B-KUVG genannte Betrag mit 29,25 €.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR40272995","since":"2025-11-29"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40272995","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 8. Für das Kalenderjahr 2026 werden die festen Beträge nach dem B-KUVG wie folgt festgestellt:
 - 1. im § 20 Abs. 3 statt 22,04 € mit 23,65 €,
@@ -289,33 +289,33 @@ für die Jahre mit dem Faktor
 - 5. im § 65a Abs. 5 Z 3 statt 25,04 € mit 26,87 €.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR40272996","since":"2025-11-29"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR40272996","since":"2025-11-29","until":"2026-12-31"} -->
 
 **Artikel 2**
 § 1. Für das Kalenderjahr 2026 wird die Beitragsgrundlage nach § 76b Abs. 4 ASVG in der am 31. Dezember 2014 in Geltung gestandenen Fassung statt 51,36 € mit 55,11 € festgestellt.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR40272997","since":"2025-11-29"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR40272997","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 2. Für das Kalenderjahr 2026 wird die Bemessungsgrundlage für Zeiten der Kindererziehung nach den §§ 239 Abs. 1 ASVG, 123 Abs. 1 GSVG und 114 Abs. 1 BSVG in der am 31. August 1996 in Geltung gestandenen Fassung statt 822,54 € mit jeweils 844,75 € f festgestellt.
 
 ## Art. 2 § 3
-<!-- {"label":"Art. 2 § 3","id":"NOR40272998","since":"2025-11-29"} -->
+<!-- {"label":"Art. 2 § 3","id":"NOR40272998","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 3. Für das Kalenderjahr 2026 werden die Grenzbeträge nach den §§ 253c Abs. 2 ASVG, 131b Abs. 2 GSVG und 122b Abs. 2 BSVG in der am 31. Dezember 2003 in Geltung gestandenen Fassung statt 1 557,93 € mit jeweils 1 599,99 €, statt 2 077,23 € mit jeweils 2 133,32 €, statt 2 596,56 € mit jeweils 2 666,67 € und statt 3 115,86 € mit jeweils 3 199,99 € festgestellt.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR40272999","since":"2025-11-29"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40272999","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 4. Für das Kalenderjahr 2026 wird der Grenzbetrag nach den §§ 264 Abs. 6 ASVG, 145 Abs. 6 GSVG und 136 Abs. 6 BSVG in der am 30. September 2000 in Geltung gestandenen Fassung statt 2 157,53 € mit jeweils 2 215,78 € festgestellt.
 
 ## Art. 2 § 5
-<!-- {"label":"Art. 2 § 5","id":"NOR40273000","since":"2025-11-29"} -->
+<!-- {"label":"Art. 2 § 5","id":"NOR40273000","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 5. Für das Kalenderjahr 2026 wird die Beitragsgrundlage für den Abgeltungsbetrag für Zeiten des Ausbildungsdienstes beim Bundesheer nach § 447g Abs. 3 Z 1 lit. f ASVG in der am 31. Dezember 2004 in Geltung gestandenen Fassung statt 791,49 € mit jeweils 849,27 € festgestellt.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR40273001","since":"2025-11-29"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR40273001","since":"2025-11-29","until":"2026-12-31"} -->
 
 **Artikel 3**
 § 1. Die Beträge, die für das Kalenderjahr 2026 an die Stelle der im § 5 Abs. 1 BPGG genannten Beträge treten, werden wie folgt festgestellt:
@@ -328,11 +328,11 @@ für die Jahre mit dem Faktor
 - 7. in Stufe 7 statt 2 156,60 €.mit 2 214,80 €.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40273002","since":"2025-11-29"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40273002","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 2. Für das Kalenderjahr 2026 wird der Angehörigenbonus nach den §§ 21g Abs. 1 sowie 21h Abs. 1 BPGG statt 130,80 € mit 134,30 € und das monatliche Netto-Jahresdurchschnittseinkommen nach § 21h Abs. 2 Z 2 BPGG statt 1 594,50 € mit 1 710,90 € festgestellt.
 
 ## Art. 3 § 3
-<!-- {"label":"Art. 3 § 3","id":"NOR40273003","since":"2025-11-29"} -->
+<!-- {"label":"Art. 3 § 3","id":"NOR40273003","since":"2025-11-29","until":"2026-12-31"} -->
 
 § 3. Für das Kalenderjahr 2026 wird der Pflegegeld-Betrag nach § 47 Abs. 1 letzter Satz BPGG statt 264,60 € mit 271,70 € festgestellt.

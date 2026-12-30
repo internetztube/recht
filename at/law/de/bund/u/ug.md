@@ -1534,7 +1534,7 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 (2) Das Erlöschen der Zulassung ist in den Fällen des Abs. 1 Z 3, 4 und 6 der oder dem betroffenen Studierenden schriftlich mitzuteilen. Das Rektorat hat auf Antrag einen Feststellungsbescheid zu erlassen.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR40200476","since":"2018-05-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 71a","id":"NOR40200476","since":"2018-05-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **3a. Abschnitt**
 **Zugangsregelungen im Kontext einer kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung**
@@ -1542,7 +1542,7 @@ bescheidmäßig zu beurlauben. Weitere Gründe können in der Satzung festgelegt
 § 71a. Im Zuge der Implementierung einer kapazitätsorientierten, studierendenbezogenen Universitätsfinanzierung sollen die Anzahl der prüfungsaktiv betriebenen Studien und die Anzahl der abgeschlossenen Studien an den Universitäten gesteigert werden.
 
 ## § 71b
-<!-- {"label":"§ 71b","id":"NOR40237380","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 71b","id":"NOR40237380","since":"2021-10-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 177/2021"} -->
 
 **Zulassung zu besonders stark nachgefragten Bachelor- und Diplomstudien**
 § 71b. (1) In den österreichweit besonders stark nachgefragten Studienfeldern bzw. Studien wird die österreichweit anzubietende Mindestanzahl an Studienplätzen für Studienanfängerinnen und –anfänger pro Studienjahr und Studienfeld bzw. Studium wie folgt festgelegt:
@@ -1574,7 +1574,7 @@ Auf die Durchführung der Aufnahme- oder Auswahlverfahren ist § 41 B-GlBG anzuw
 (9) Wird eine Studienwerberin oder ein Studienwerber nach Durchführung des Aufnahmeverfahrens nicht zum Studium zugelassen, so ist ihr oder ihm auf ihr oder sein Verlangen vom Rektorat ein diesbezüglicher Bescheid auszustellen. Die Studienwerberin oder der Studienwerber hat das Recht, gegen diesen Bescheid vor dem Bundesverwaltungsgericht Beschwerde zu führen. § 46 Abs. 2 zweiter bis vierter Satz sind nicht anzuwenden.
 
 ## § 71c
-<!-- {"label":"§ 71c","id":"NOR40261581","since":"2025-11-01","amended_by":"BGBl. I Nr. 68/2025"} -->
+<!-- {"label":"§ 71c","id":"NOR40261581","since":"2025-11-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 68/2025"} -->
 
 **Ergänzende Bestimmungen für die Zulassung zu den vom deutschen Numerus Clausus betroffenen Studien**
 § 71c. (1) Das Rektorat kann in den Bachelor-, Master-, Diplom- und Doktoratsstudien, die von den deutschen Numerus-Clausus-Studien Medizin, Psychologie, Psychotherapie, Tiermedizin und Zahnmedizin betroffen sind, den Zugang entweder durch ein Aufnahmeverfahren vor der Zulassung oder durch die Auswahl der Studierenden bis längstens zwei Semester nach der Zulassung beschränken, wobei Elemente eines Aufnahmeverfahrens im Sinne einer mehrstufigen Gestaltung auch mit Elementen eines Auswahlverfahrens verbunden werden können. Vor dieser Festlegung ist dem Senat Gelegenheit zu einer Stellungnahme zu geben, die innerhalb einer Frist von sechs Wochen erstattet werden muss. Die Festlegung samt allfälliger Stellungnahme des Senats hat das Rektorat dem Universitätsrat zur Genehmigung vorzulegen. Entscheidet der Universitätsrat nicht innerhalb von vier Wochen ab Vorlage, gilt die Festlegung als genehmigt.
@@ -1597,7 +1597,7 @@ zur Verfügung.
 (7) Sofern in den Auswahlverfahren Prüfungen vorgesehen sind, gelten für die Wiederholungen die Bestimmungen dieses Bundesgesetzes. Auch die Wiederholung positiv beurteilter Prüfungen ist zulässig. Prüfungstermine sind grundsätzlich einmal im Semester anzubieten. § 58 Abs. 8 ist nicht anzuwenden.
 
 ## § 71d
-<!-- {"label":"§ 71d","id":"NOR40200479","since":"2018-05-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 71d","id":"NOR40200479","since":"2018-05-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 8/2018"} -->
 
 **Zulassung zu an einer Universität besonders stark nachgefragten Bachelor- und Diplomstudien**
 § 71d. (1) Die Bundesministerin oder der Bundesminister ist ermächtigt, von Amts wegen oder auf Antrag der betroffenen Universität bzw. Universitäten durch Verordnung in Studienfeldern bzw. Studien, die an einer Universität besonders stark nachgefragt sind, eine Anzahl an Studienplätzen für Studienanfängerinnen und –anfänger festzulegen und das Rektorat zu ermächtigen, die Zulassung zu diesem Studium durch Verordnung entweder durch ein Aufnahmeverfahren vor der Zulassung oder durch die Auswahl der Studierenden bis längstens ein Semester nach der Zulassung zu regeln, wobei Elemente eines Aufnahmeverfahrens im Sinne einer mehrstufigen Gestaltung auch mit Elementen eines Auswahlverfahrens verbunden werden können. Vor der Festlegung des Aufnahme- oder Auswahlverfahrens durch das Rektorat ist dem Senat die Möglichkeit zur Stellungnahme innerhalb von sechs Wochen zu geben. Die Festlegung durch das Rektorat hat bis spätestens 30. April zu erfolgen, um ab dem darauffolgenden Studienjahr wirksam zu werden.
@@ -2652,7 +2652,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40279764","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 143","id":"NOR40279764","since":"2026-07-30","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279693","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.

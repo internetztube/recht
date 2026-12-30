@@ -39,7 +39,7 @@ language_status: "official"
 (6) Für Kreditinstitute gemäß § 1 mit Sitz in einem anderen Mitgliedstaat (§ 2 Z 5 BWG), die in Österreich im Wege einer Zweigstelle tätig sind, ist eine fiktive Bilanzsumme des dieser Zweigstelle zuzurechnenden Geschäftsvolumens nach den Bestimmungen des Abs. 1 bis 5 zu errechnen und bildet diese die Bemessungsgrundlage. Dabei treten anstelle der Einlagen gemäß Abs. 2 Z 1 gedeckte Einlagen, die einem vergleichbaren Sicherungssystem eines Mitgliedstaates unterliegen und bei der Zweigstelle entgegengenommen werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40268870","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40268870","since":"2025-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279858","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Höhe der Stabilitätsabgabe**
 § 3. Die Stabilitätsabgabe beträgt für jene Teile der Bemessungsgrundlage gemäß § 2,
@@ -47,7 +47,7 @@ language_status: "official"
 - 2. die einen Betrag von 20 Milliarden Euro überschreiten, 0,041%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40268871","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40268871","since":"2025-01-01","until":"2029-12-31","next_from":"2030-01-01","next_id":"NOR40279859","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Begrenzung der Stabilitätsabgabe**
 § 4. Die gemäß § 2 und § 3 errechnete Stabilitätsabgabe wird nach Maßgabe der folgenden Bestimmungen begrenzt:
@@ -58,7 +58,7 @@ language_status: "official"
 - 5. Wird ein Kreditinstitut neu gegründet und ist § 2 Abs. 5 nicht anzuwenden, sind die Z 1 bis 3 für die Berechnung der Stabilitätsabgabe für das Jahr der Neugründung nicht anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268872","since":"2025-01-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40268872","since":"2025-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279860","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Sonderzahlung**
 § 5. (1) Zusätzlich zur Abgabenschuld der Stabilitätsabgabe hat das Kreditinstitut (§ 1) für die Kalenderjahre 2025 und 2026 jeweils eine Sonderzahlung zu entrichten. Die Sonderzahlung wird nach Maßgabe folgender Bestimmungen errechnet:

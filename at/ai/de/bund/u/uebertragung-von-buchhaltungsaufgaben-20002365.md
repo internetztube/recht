@@ -1,0 +1,28 @@
+# Übertragung von Buchhaltungsaufgaben
+
+Ordinance, first published BGBl. II Nr. 476/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002365) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-buchhaltungsaufgaben-20002365.md)
+
+## § 1 Übertragung von Buchhaltungsaufgaben
+§ 1. Die im § 7 des Bundeshaushaltsgesetzes angeführten Buchhaltungsaufgaben werden im Wirkungsbereich des haushaltsleitenden Organs Bundesminister für Justiz für die nachstehenden anweisenden Organe der Buchhaltung folgender anweisender Organe übertragen:
+| vom anweisenden Organ | der Buchhaltung |
+| 1. Bundesminister für Justiz | des Bundesministeriums für Finanzen |
+| 2. Präsident des Obersten Gerichtshofes | des Bundesministeriums für Finanzen |
+| 3. Generalprokuratur | des Bundesministeriums für Finanzen |
+| 4. Oberstaatsanwaltschaft Wien | des Bundesministeriums für Finanzen |
+| 5. Präsident des Oberlandesgerichtes Wien | des Bundesministeriums für Finanzen |
+| 6. Oberstaatsanwaltschaft Graz | der Finanzlandesdirektion Steiermark |
+| 7. Präsident des Oberlandesgerichtes Graz | der Finanzlandesdirektion Steiermark |
+| 8. Oberstaatsanwaltschaft Linz | der Finanzlandesdirektion Oberösterreich |
+| 9. Präsident des Oberlandesgerichtes Linz | der Finanzlandesdirektion Oberösterreich |
+| 10. Oberstaatsanwaltschaft Innsbruck | der Finanzlandesdirektion Tirol |
+| 11. Präsident des Oberlandesgerichtes Innsbruck | der Finanzlandesdirektion Tirol |
+| 12. Bundespersonalstelle für Bewährungshilfe | des Bundesministeriums für Finanzen |
+Version since 2003-01-01
+
+## § 2 Übertragung von Buchhaltungsaufgaben
+§ 2. (1) Diese Verordnung tritt mit Wirksamkeit vom 1. Jänner 2003 in Kraft.
+(2) Die Verordnung des Bundesministers für Justiz betreffend Übertragung von Buchhaltungsaufgaben, BGBl. II Nr. 57/1998, tritt mit Ablauf des 31. Dezember 2002 außer Kraft.
+Version since 2003-01-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

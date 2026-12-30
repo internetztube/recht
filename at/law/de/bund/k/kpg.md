@@ -21,7 +21,7 @@ language_status: "official"
 § 1. (Verfassungsbestimmung) Die Erlassung, Änderung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich derer das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40195129","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40195129","since":"2017-07-27","next_from":"open","next_id":"NOR40164445","amended_by":"BGBl. I Nr. 108/2017"} -->
 
 **Vollziehung**
 § 20. (Anm.: Abs. 1 tritt zu einem späteren Zeitpunkt in Kraft)

@@ -92,7 +92,7 @@ zu erlassen.
 (4) Die in § 4 Abs. 5 normierten Löschfristen sind von allen Empfängerinnen/Empfängern der Berichte einzuhalten.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40275026","since":"2026-01-01","amended_by":"BGBl. I Nr. 116/2025"} -->
+<!-- {"label":"§ 5a","id":"NOR40275026","since":"2026-01-01","until":"2029-12-30","next_from":"2029-12-31","next_id":"NOR40275032","amended_by":"BGBl. I Nr. 116/2025"} -->
 
 § 5a. (1) Der Dachverband als Auftragsverarbeiter der/des für das Gesundheitswesen zuständigen Bundesministerin/Bundesministers hat im Wege der bei ihm eingerichteten Pseudonymisierungsstelle (gemäß § 30c Abs. 1 Z 7 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018)
 - 1. innerhalb einer den Anforderungen des Datenschutzes und der Datensicherheit entsprechenden technischen Infrastruktur mittels des von der/dem für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister zur Verfügung gestellten Hardware Security Moduls (HSM) aus dem bPK GHGD der Patientin/des Patienten ein nicht rückrechenbares Pseudonym zu generieren und zu verschlüsseln, wobei das bPK GHGD einem Bereich zugeordnet ist, in dem der Dachverband nicht zur Vollziehung berufen ist,
@@ -133,7 +133,7 @@ Anm. 1: Z 11 der DokuG-Novelle 2025, BGBl. I Nr. 116/2025 lautet: „In der jewe
 (2) Die in diesem Hauptstück genannten Institutionen haben dem Stand der Technik und der jeweils geltenden Rechtslage entsprechende Datensicherheitsmaßnahmen zu gewährleisten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40275039","since":"2026-01-01","amended_by":"BGBl. I Nr. 116/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40275039","since":"2026-01-01","until":"2029-12-30","next_from":"2029-12-31","next_id":"NOR40275040","amended_by":"BGBl. I Nr. 116/2025"} -->
 
 **Hauptstück B**
 **Diagnosen- und Leistungsdokumentation im ambulanten Bereich**
@@ -187,7 +187,7 @@ betreffend sozialversicherungsrechtlich erstattungsfähiger Leistungen, einschli
 zu übermitteln. Dabei ist die Aufnahmezahl durch eine mittels Einweg-Ableitung erstellte nicht rückrechenbare DatensatzID zu ersetzen und das Geburtsdatum gemäß § 6 Abs. 4 Z 1 lit. d durch Altersgruppen zu ersetzen.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40275043","since":"2026-01-01","amended_by":"BGBl. I Nr. 116/2025"} -->
+<!-- {"label":"§ 6c","id":"NOR40275043","since":"2026-01-01","until":"2029-12-30","next_from":"2029-12-31","next_id":"NOR40275052","amended_by":"BGBl. I Nr. 116/2025"} -->
 
 § 6c. (1) Der Dachverband hat
 - 1. die von den Leistungserbringerinnen und Leistungserbringern aus dem extramuralen ambulanten Bereich auf Grundlage der Honorarordnungen der Träger der gesetzlichen Krankenversicherung dokumentierten medizinischen Leistungen auf einen von der/vom für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister herausgegebenen Leistungskatalog überzuleiten,

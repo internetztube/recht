@@ -1,0 +1,14 @@
+# Zusätzliche Dienstfreistellungen von Personalvertretern
+
+Ordinance, first published BGBl. II Nr. 407/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005053) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zusaetzliche-dienstfreistellungen-von-20005053.md)
+
+## Art. 1 Zusätzliche Dienstfreistellungen von Personalvertretern
+**Artikel 1**
+**Verordnung der Bundesregierung über zusätzliche Dienstfreistellungen von Personalvertretern im Bundesministerium für Inneres**
+Zusätzlich zu den gemäß § 25 Abs. 4 des Bundes-Personalvertretungsgesetzes freigestellten Personalvertretern können beim Bundesministerium für Inneres unter Fortzahlung der laufenden Bezüge mit Ausnahme der Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienst freigestellt werden:
+- 1. im Bereich des Zentralausschusses für die Bediensteten des öffentlichen Sicherheitswesens bis zu 21 Bedienstete,
+- 2. im Bereich des Zentralausschusses für die Bediensteten der Sicherheitsverwaltung ein Bediensteter oder eine Bedienstete.
+Version since 2006-10-31
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

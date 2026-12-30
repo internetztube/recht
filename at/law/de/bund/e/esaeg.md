@@ -615,7 +615,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60
 - 9. Anlegerentschädigungssystem: die einheitliche Sicherungseinrichtung gemäß § 1 Abs. 1 Z 1, gemäß § 3 anerkannte institutsbezogene Sicherungssysteme sowie sonstige gemäß Art. 2 Abs. 1 der Richtlinie 97/9/EG eingerichtete und amtlich anerkannte Anlegerentschädigungssyteme.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40249834","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40249834","since":"2023-02-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280870","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Mitgliedschaft bei einer Sicherungseinrichtung**
 § 45. (1) Vorbehaltlich des Abs. 2 haben Kreditinstitute, die sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 4 durchführen, der einheitlichen Sicherungseinrichtung gemäß § 1 Abs. 1 Z 1 anzugehören.
@@ -692,7 +692,7 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 (5) Abs. 4 ist nicht anzuwenden, wenn die zuständige Sicherungseinrichtung beschließt, das Institut gemäß Abs. 4 Z 1 bis 4 von der Anwendung der zehnjährigen Frist des Abs. 4 zu entbinden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40174345","since":"2015-08-15"} -->
+<!-- {"label":"§ 50","id":"NOR40174345","since":"2015-08-15","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280871"} -->
 
 **Bemessungsgrundlagen**
 § 50. (1) Für die Feststellung von Forderungen gemäß § 46 Abs. 2, die gemäß § 46 Abs. 3 angemeldet wurden, die Bemessung der Beitragsleistung der Mitgliedsinstitute und die Auszahlung von Entschädigungsbeträgen sind die folgenden Abs. 2 bis 5 anzuwenden.
@@ -702,7 +702,7 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 (5) Stehen der Feststellung der Forderungen oder der Aufbringung der Entschädigungswerte außergewöhnliche Hindernisse entgegen, oder teilt der gemäß § 23 Abs. 7 Depotgesetz bestellte Kurator mit, dass die Feststellung der Höhe der Sondermasse gemäß § 23 Abs. 6 Depotgesetz auf ungewöhnliche Schwierigkeiten stößt, und kann auf Grund dessen die Frist gemäß § 46 Abs. 1 nicht eingehalten werden, so verlängert sich diese Frist um weitere drei Monate. Der Bundesminister für Finanzen ist weiters auf Antrag der betroffenen Sicherungseinrichtung berechtigt, nach Anhörung der FMA und der Oesterreichischen Nationalbank die Verlängerung der Frist um drei Monate zu bewilligen, wenn dies auf Grund besonderer Umstände zur Abwehr eines volkswirtschaftlichen Schadens, insbesondere durch die Gefährdung der Stabilität des Finanzsystems, erforderlich ist.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40195179","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 51","id":"NOR40195179","since":"2017-07-27","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280872","amended_by":"BGBl. I Nr. 107/2017"} -->
 
 **Ausschluss der Doppelentschädigung**
 § 51. (1) Es besteht kein Anspruch eines Gläubigers auf Doppelentschädigung dadurch, dass für ein und dieselbe Forderung nach den Bestimmungen des 2. Teils und des 3. Teils Entschädigung ausbezahlt wird. Forderungen aus Guthaben von Konten, die nach den Bestimmungen dieses Bundesgesetzes sowohl als gedeckte Einlage als auch als Forderungen aus sicherungspflichtigen Wertpapierdienstleistungen entschädigt werden könnten, sind nach den Bestimmungen des 2. Teils dieses Bundesgesetzes (Einlagensicherung) zu entschädigen.

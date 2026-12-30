@@ -242,7 +242,7 @@ Die Daten sind innerhalb von sechs Monaten ab Einlangen eines hinreichend bestim
 (Anm.: Abs. 5 aufgehoben durch Z 12, BGBl. I Nr. 95/2026)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40281564","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
+<!-- {"label":"§ 13","id":"NOR40281564","since":"2026-10-30","until":"2027-09-30","next_from":"2027-10-01","next_id":"NOR40281553","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **3. Abschnitt**
 **Organisation**
@@ -299,7 +299,7 @@ tritt.
 festzulegen, wobei der kaufmännischen Generaldirektorin oder dem kaufmännischen Generaldirektor bei der gemeinsamen Erstellung der Geschäftsordnung ein Dirimierungsrecht gegenüber der wissenschaftlichen Generaldirektorin oder dem wissenschaftlichen Generaldirektor zukommt und für sämtliche andere gemeinsame Aufgaben gemäß Z 3 ein Dirimierungsrecht eines Mitglieds der Generaldirektion in der Geschäftsordnung vorzusehen ist. Soweit die Mitglieder der Generaldirektion eine Entscheidung gemäß Z 3 nicht einvernehmlich treffen können, entscheidet das Mitglied der Generaldirektion dem nach der Geschäftsordnung das Dirimierungsrecht zukommt und hat das andere Mitglied der Generaldirektion das Kuratorium über die Ausübung des Dirimierungsrechtes ohne schuldhafte Verzögerung zu informieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40281565","since":"2026-10-30","amended_by":"BGBl. I Nr. 95/2026"} -->
+<!-- {"label":"§ 15","id":"NOR40281565","since":"2026-10-30","until":"2027-09-30","next_from":"2027-10-01","next_id":"NOR40281555","amended_by":"BGBl. I Nr. 95/2026"} -->
 
 **Kuratorium**
 § 15. (1) Das Kuratorium der GSA besteht aus zehn Mitgliedern, die jeweils für die Dauer von fünf Jahren zu bestellen bzw. zu entsenden sind, wobei

@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Kosten- und Leistungsrechnung der Universitäten gemäß § 6 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002, in der jeweils geltenden Fassung, sowie für das Institute of Digital Sciences Austria (Interdisciplinary Transformation University) gemäß § 1 Abs. 1 des Bundesgesetzes über das Institute of Digital Sciences Austria (Interdisciplinary Transformation University), BGBl. I Nr. 43/2024, in der jeweils geltenden Fassung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40191595","since":"2017-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR40191595","since":"2017-03-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280740"} -->
 
 **Allgemeine Bestimmungen**
 § 2. Diese Verordnung regelt die Kosten- und Leistungsrechnung der Universitäten gemäß § 1. Die Kosten- und Leistungsrechnung ist Teil des universitären Rechnungswesens und ist nach den in dieser Verordnung zum Zweck der Durchführung interuniversitärer Kostenvergleiche festgelegten einheitlichen Standards zu implementieren und zu führen. Die Kosten- und Leistungsrechnung dient der Darstellung der Kosten und Erlöse der verschiedenen Leistungen der Universitäten gemäß § 16 und stellt die Datengrundlage für die Berichtspflichten gemäß § 22 sowie eine Grundlage zum Nachweis der Erfüllung der Vorschriften des europäischen Beihilfenrechts dar.
@@ -117,7 +117,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 (3) Als Kosten des Klinischen Mehraufwands gemäß § 55 Z 2 und 3 KAKuG sind die in der Gewinn- und Verlustrechnung gemäß § 3 Z 8 lit. b URAV dafür ausgewiesenen Aufwände anzusetzen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40191606","since":"2017-03-01"} -->
+<!-- {"label":"§ 13","id":"NOR40191606","since":"2017-03-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280748"} -->
 
 § 13. Der sekundären Kostenart „Dienstleistungen, Universitätsmanagement und Bibliotheken“ gemäß § 6 Abs. 2 sind alle Kosten, mit Ausnahme der Kosten gemäß § 6 Abs. 1 Z 3 und 4 (§ 18 Abs. 2 Z 3), die im Rahmen der Leitung und Verwaltung der Universitäten sowie für die zentralen und dezentralen Bibliotheken aufgrund des Universitätsbetriebs entstehen, zuzurechnen.
 
@@ -154,7 +154,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 - 11. Behandlung und Pflege von Tieren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40271459","since":"2025-01-01","amended_by":"BGBl. II Nr. 176/2025"} -->
+<!-- {"label":"§ 17","id":"NOR40271459","since":"2025-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280749","amended_by":"BGBl. II Nr. 176/2025"} -->
 
 § 17. (1) Auf den Kostenträgern sind die Kostenarten zumindest getrennt nach den Kostenartengruppen gemäß § 6 Abs. 1 und 2 auszuweisen. Die Personalkosten sind darüber hinaus getrennt nach den Personalkategorien gemäß § 7 Abs. 1 darzustellen. Die Kosten des Klinischen Mehraufwands gemäß § 12 Abs. 1 Z 1 und 2 sind ebenfalls getrennt darzustellen.
 (2) Den Kostenträgern gemäß § 16 Abs. 2 Z 3 und 4 sind an Personalkosten nur die Einzelkosten zuzuordnen.
@@ -178,7 +178,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
   - c) § 7 Abs. 1 Z 1 (Professoren/innen).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40227967","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40227967","since":"2020-12-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280750","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 § 18. (1) Bei der Verrechnung von Kostenträgergemeinkosten sind die folgenden Mindeststandards einzuhalten:
 - 1. Die Personalkosten der Mitarbeiterinnen und Mitarbeiter, die eine Leistungszeitschätzung gemäß § 20 durchzuführen haben, sind anhand der mit Jahresvollzeitäquivalenten bewerteten Leistungszeitanteile auf die Kostenträger zu verteilen. Die Verteilung hat getrennt nach Personalkategorien gemäß § 7 Abs. 1 zu erfolgen.
@@ -191,12 +191,12 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 - 4. Auf den Kostenträgern gemäß § 16 Abs. 2 sind die Kosten gemäß § 6 Abs. 1 Z 3 auch als Normkosten gemäß Anlage 1 auf Ebene der Kostenträger auszuweisen. Die Umwertung zu Normkosten kann unmittelbar auf Ebene der Kostenträger erfolgen, sofern sichergestellt wird, dass dabei die gleichen Ergebnisse erzielt werden wie bei einer stufenweisen Verrechnung der Normkosten unter Anwendung der Raumkategorien und Gewichtungsfaktoren gemäß Anlage 1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40214060","since":"2019-03-01","amended_by":"BGBl. II Nr. 104/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40214060","since":"2019-03-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280751","amended_by":"BGBl. II Nr. 104/2019"} -->
 
 § 19. Die auf dem Kostenträger gemäß § 16 Abs. 2 Z 11 ausgewiesenen Kosten sind gemäß den Regelungen der §§ 17 Abs. 1 und 2 sowie 18 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9 zu verrechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40227968","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40227968","since":"2020-12-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280752","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 § 20. (1) Leistungszeitanteile zur Erbringung der Leistungen gemäß § 16 Abs. 2 sind grundsätzlich zu schätzen, sofern die Kosten der einzelnen Mitarbeiterinnen und Mitarbeiter nicht direkt einer Leistung gemäß § 16 Abs. 2 zugeordnet werden können.
 (2) Eine Schätzung der Leistungszeitanteile ist grundsätzlich für die Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4 durchzuführen. Ausgenommen davon sind Mitarbeiterinnen und Mitarbeiter der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 4, die überwiegend in der Verwaltung tätig sind.
@@ -215,7 +215,7 @@ Entsprechen die Aufwendungen gemäß Z 1 bis 4 nicht dem Ressourcenverbrauch der
 § 21. Die Kosten der Lehre sind zumindest auf jene KLR-Disziplinengruppen gemäß Anlage 2 zu verrechnen, für die sie abgehalten wird. Die Aufteilung der Kosten von Lehrveranstaltungen, die für mehrere KLR-Disziplinengruppen angeboten werden, erfolgt anhand der positiv und negativ abgelegten Prüfungen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40280753","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
+<!-- {"label":"§ 22","id":"NOR40280753","since":"2026-09-18","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280758","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 **Drittinformationspflicht – Berichtswesen**
 § 22. (1) Die für die Kostenträger gemäß § 16 ermittelten Kosten und Erlöse des Rechnungsjahres sind von jeder Universität als Rohdaten jährlich bis zum 31. August des Folgejahres im Wege einer Schnittstelle an die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung zu übermitteln. Dies betrifft auch die Kosten und Erlöse des Kostenträgers gemäß § 16 Abs. 2 Z 11 vor der Verrechnung der Kosten gemäß § 19 auf die Kostenträger gemäß § 16 Abs. 2 Z 1 bis 9. Die Darstellung und Übermittlung der Daten hat den Vorgaben des Bundesministeriums für Wissenschaft, Forschung und Wirtschaft zu entsprechen (Datenstruktur). Die Kostenarten sind dabei pro Kostenträger gemäß § 17 zu gliedern und zu berichten. Eine Ausnahme stellen die Kosten der Personalkategorien gemäß § 7 Abs. 1 Z 1 bis 2 dar; sie sind zu einer Kostenart zusammenzufassen.
@@ -243,7 +243,7 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 (6) Die Universitäten sind darüber hinaus verpflichtet, der Bundesministerin oder dem Bundesminister für Frauen, Wissenschaft und Forschung gemäß § 16 Abs. 6 UG anlassbezogen weitere für die Planung und Steuerung relevante Daten aus der Kosten- und Leistungsrechnung zur Verfügung zu stellen. Für Daten zu den Personalkosten ist § 17 Abs. 4 anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40280754","since":"2026-09-18","amended_by":"BGBl. II Nr. 281/2026"} -->
+<!-- {"label":"§ 23","id":"NOR40280754","since":"2026-09-18","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280759","amended_by":"BGBl. II Nr. 281/2026"} -->
 
 **Prüfung**
 § 23. Die Kosten- und Leistungsrechnung ist nach Maßgabe der folgenden Bestimmungen von einer unabhängigen beeideten Wirtschaftsprüferin oder einem Wirtschaftsprüfer oder einer Wirtschaftsprüfungsgesellschaft zu prüfen:
@@ -273,7 +273,7 @@ Die Darstellung und Übermittlung der Kennzahlen hat den Vorgaben des Bundesmini
 - 3. § 23 Z 4 in der Fassung der Verordnung BGBl. II Nr. 281/2026 mit 1. Oktober 2028.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40227972","since":"2020-12-01","amended_by":"BGBl. II Nr. 533/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40227972","since":"2020-12-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280756","amended_by":"BGBl. II Nr. 533/2020"} -->
 
 **Anlage 1**
 **zu § 18 Abs. 2**
@@ -295,7 +295,7 @@ Die Indexanpassung erfolgt unter Heranziehung der jährlich im September durch d
 Bei der Berechnung des Normsatzes bleiben die Nutzflächen und Kosten gemäß § 6 Abs. 1 Z 3 der Universität für Weiterbildung Krems und der Medizinischen Universitäten sowie der an Universitäten eingerichteten Medizinischen Fakultäten außer Ansatz.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40271461","since":"2025-01-01","amended_by":"BGBl. II Nr. 176/2025"} -->
+<!-- {"label":"Anl. 2","id":"NOR40271461","since":"2025-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280757","amended_by":"BGBl. II Nr. 176/2025"} -->
 
 **Anlage 2**
 **zu § 16 Abs. 2**

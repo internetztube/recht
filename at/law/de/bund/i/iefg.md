@@ -159,7 +159,7 @@ language_status: "official"
 (5) Hat die Gesellschaft Schadenersatzleistungen an den Bund gemäß Abs. 4 erbracht, ist sie berechtigt, nach Maßgabe der §§ 1, 2 Abs. 2 und 3 des Organhaftpflichtgesetzes Rückersatz zu verlangen. Der Rückersatzanspruch verjährt sechs Monate nach Ablauf des Tages, an dem die Gesellschaft den Ersatzanspruch gegenüber dem Bund anerkannt hat oder rechtskräftig zum Ersatz verurteilt worden ist. In diesem Verfahren sind die zum Rückersatz herangezogenen Personen von der Verschwiegenheitspflicht befreit.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40240762","since":"2022-07-01","amended_by":"BGBl. I Nr. 218/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40240762","since":"2022-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280195","amended_by":"BGBl. I Nr. 218/2021"} -->
 
 **Datenverarbeitung**
 § 19. (1) Die IEFService GmbH ist zur Verarbeitung folgender personenbezogener Daten ermächtigt, soweit dies für die Vollziehung gesetzlich übertragener Aufgaben erforderlich ist:
@@ -275,32 +275,32 @@ language_status: "official"
 § 28. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 9 Abs. 2 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 11 der Bundesminister für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen, hinsichtlich der §§ 20 Abs. 3 und 21 Abs. 2 der Bundesminister für soziale Sicherheit und Generationen und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Wirtschaft und Arbeit betraut.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40099715","since":"2008-06-27"} -->
+<!-- {"label":"§ 29","id":"NOR40099715","since":"2008-06-27","until":"2027-07-29"} -->
 
 **Schlussbestimmungen zur Novelle BGBl. I Nr. 82/2008**
 § 29. (1) Der Kurztitel „IEF-Service-GmbH-Gesetz“ und die Abkürzung „IEFG“ sowie § 1 samt Überschrift, § 3 Abs. 3 und 4, § 4 Abs. 1 und § 20 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2008 treten mit 1. Juli 2008 in Kraft.
 (2) Die Geschäftsführung hat die Umbenennung der Gesellschaft unverzüglich zur Eintragung im Firmenbuch anzumelden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40118113","since":"2010-05-21"} -->
+<!-- {"label":"§ 30","id":"NOR40118113","since":"2010-05-21","until":"2027-07-29"} -->
 
 **Inkrafttreten der Novelle BGBl. I Nr. 29/2010**
 § 30. § 12 Abs. 5 in der Fassung der Novelle BGBl. I Nr. 29/2010 tritt mit 1. Juni 2010 in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40149434","since":"2013-04-18"} -->
+<!-- {"label":"§ 31","id":"NOR40149434","since":"2013-04-18","until":"2027-07-29"} -->
 
 **Inkrafttreten der Novelle BGBl. I Nr. 71/2013**
 § 31. § 7 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2013 tritt mit 1. Jänner 2014 in Kraft.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40202478","since":"2018-05-18"} -->
+<!-- {"label":"§ 32","id":"NOR40202478","since":"2018-05-18","until":"2027-07-29"} -->
 
 **Inkrafttreten der Novelle BGBl. I Nr. 32/2018**
 § 32. § 19 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40240763","since":"2021-12-31"} -->
+<!-- {"label":"§ 33","id":"NOR40240763","since":"2021-12-31","until":"2027-07-29"} -->
 
 **Inkrafttreten der Novelle BGBl. I Nr. 218/2021**
 § 33. § 3 Abs. 6, § 7 Abs. 3 und § 19 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 218/2021 treten mit 1. Juli 2022 in Kraft.

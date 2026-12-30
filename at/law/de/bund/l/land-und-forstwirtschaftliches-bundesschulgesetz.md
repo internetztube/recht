@@ -54,7 +54,7 @@ language_status: "official"
 (4) Die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40244981","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40244981","since":"2022-07-01","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275522","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Lehrpläne für höhere land- und forstwirtschaftliche Lehranstalten**
 § 5. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten höheren land- und forstwirtschaftlichen Lehranstalten Lehrpläne durch Verordnung festzusetzen.

@@ -23,7 +23,7 @@ language_status: "official"
 § 1. Die Bestimmungen der Verordnung (EU) 2021/782 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 172 vom 17.05.2021 S. 1, sind auf Beförderungen von Fahrgästen durch Eisenbahnverkehrsunternehmen auf Hauptbahnen und vernetzten Nebenbahnen anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40263467","since":"2024-07-20","amended_by":"BGBl. I Nr. 114/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40263467","since":"2024-07-20","until":"2030-06-07","next_from":"2030-06-08","next_id":"NOR40263468","amended_by":"BGBl. I Nr. 114/2024"} -->
 
 **Ausnahmen vom Anwendungsbereich**
 § 2. (1) Vom Anwendungsbereich der Verordnung (EU) 2021/782 ist eine Beförderung im Stadtverkehr ausgenommen. Dies gilt jedoch nicht für folgende Bestimmungen der Verordnung (EU) 2021/782:

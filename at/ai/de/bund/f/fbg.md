@@ -1,0 +1,11 @@
+# Flughafen-Bodenabfertigungsgesetz (FBG)
+
+Federal act, first published BGBl. I Nr. 97/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012788) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fbg.md)
+
+Open the part you need:
+
+- [§ 1 to § 14a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fbg/1.md): I. Teil: Allgemeine Bestimmungen · Trennung der Tätigkeitsbereiche · Bodenabfertigungsdienste · Beschränkungen · Zentrale Infrastruktureinrichtungen · Auswahl · Zulassungsverfahren · Widerruf der Zulassung · Untersagung der Selbstabfertigung · Zugang zu den Fl …
+- [§ 14b to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fbg/2.md): Strafbestimmungen · Verweisungen · Inkrafttreten · Geltungsbereich · Vollziehung · Bezugnahme auf Richtlinien · ANHANG
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

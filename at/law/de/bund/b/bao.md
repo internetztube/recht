@@ -476,7 +476,7 @@ unzulässigerweise offenbart oder verwertet.
 (2) Die Verarbeitung besonderer Kategorien personenbezogener Daten im Sinne des Art. 9 Abs. 1 DSGVO durch eine Abgabenbehörde ist zulässig, wenn die Voraussetzungen des Abs. 1 und ein erhebliches öffentliches Interesse im Sinne des Art. 9 Abs. 2 lit. g DSGVO vorliegen.
 
 ## § 48c
-<!-- {"label":"§ 48c","id":"NOR40271073","since":"2025-09-01","amended_by":"BGBl. I Nr. 50/2025"} -->
+<!-- {"label":"§ 48c","id":"NOR40271073","since":"2025-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279881","amended_by":"BGBl. I Nr. 50/2025"} -->
 
 **Besondere Grundlagen für die Datenverarbeitung**
 § 48c. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter § 4 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens der Österreichischen Gesundheitskasse mitzuteilen.
@@ -869,7 +869,7 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 (2) Ist zweifelhaft, wer zur Vertretung einer Verlassenschaft befugt ist, oder wer beim Wegfall einer juristischen Person oder eines dieser ähnlichen Gebildes oder eines sonst verbleibenden Vermögens vertretungsbefugt ist, gilt Abs. 1 sinngemäß.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40274626","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 83","id":"NOR40274626","since":"2026-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40274911","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Vollmachten**
 § 83. (1) Die Parteien und ihre gesetzlichen Vertreter können sich, sofern nicht ihr persönliches Erscheinen ausdrücklich gefordert wird, vertreten lassen durch
@@ -903,7 +903,7 @@ Im Fall der Z 1 reicht die Übermittlung einer Kopie eines händisch unterfertig
 (2) Das von einer abgelehnten Person (Personengesellschaft) in Sachen des Vollmachtgebers nach der Ablehnung schriftlich oder mündlich Vorgebrachte ist ohne abgabenrechtliche Wirkung.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40104644","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 85","id":"NOR40104644","since":"2009-03-26","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274628","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 **3. ABSCHNITT.**
 **Verkehr zwischen Abgabenbehörden, Parteien und sonstigen Personen.**
@@ -919,17 +919,17 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 (5) Der Einschreiter hat auf Verlangen der Abgabenbehörde eine beglaubigte Übersetzung einem Anbringen (Abs. 1 oder 3) beigelegter Unterlagen beizubringen.
 
 ## § 85a
-<!-- {"label":"§ 85a","id":"NOR40145145","since":"2014-01-01"} -->
+<!-- {"label":"§ 85a","id":"NOR40145145","since":"2014-01-01","until":"2026-12-31"} -->
 
 § 85a. Die Abgabenbehörden sind verpflichtet, über Anbringen (§ 85) der Parteien ohne unnötigen Aufschub zu entscheiden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12043859","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 86","id":"NOR12043859","since":"1980-04-19","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274629","amended_by":"BGBl. Nr. 151/1980"} -->
 
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR40254846","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 86a","id":"NOR40254846","since":"2023-07-22","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274630","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 86a. (1) Anbringen können im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde und das Verwaltungsgericht können jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 (2) Der Bundesminister für Finanzen kann durch Verordnung im Sinn des Abs. 1 erster Satz bestimmen,
@@ -942,7 +942,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 - 3. im Rahmen der Online-Identifikation angefertigte Bildschirmkopien.
 
 ## § 86b
-<!-- {"label":"§ 86b","id":"NOR40104645","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 86b","id":"NOR40104645","since":"2009-03-26","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274631","amended_by":"BGBl. I Nr. 20/2009"} -->
 
 § 86b. Für Landes- und Gemeindeabgaben gilt abweichend von § 86a Folgendes:
 Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können in jeder technisch möglichen Form eingebracht werden, mit E-Mail jedoch nur insoweit, als für den elektronischen Verkehr zwischen der Behörde und den Parteien (§ 78) nicht besondere Übermittlungsformen vorgesehen sind. Etwaige technische Voraussetzungen oder organisatorische Beschränkungen des elektronischen Verkehrs zwischen der Behörde und den Parteien sind im Internet bekannt zu machen.
@@ -985,7 +985,7 @@ Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten,
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40218800","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 90a","id":"NOR40218800","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274632","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 90a. (1) Soweit durch Verordnung zugelassen, kann die Abgabenbehörde der Partei sowie den in den §§ 80 ff bezeichneten Vertretern ermöglichen, personenbezogene Daten dieser Partei aus Akten oder Aktenteilen im Wege automationsunterstützter Datenübertragung abzufragen. Bei der Ausgestaltung dieser Abfragemöglichkeit sind die in § 48e Abs. 1 Z 1 bis 6, § 90 Abs. 2 und Art. 15 Abs. 4 DSGVO angeführten Beschränkungen unter sinngemäßer Anwendung zu beachten.
 (2) Von der gemäß Abs. 1 einem Vertreter eingeräumten Möglichkeit zur Abfrage von personenbezogenen Daten der Partei ist die Partei ungeachtet einer Zustellungsbevollmächtigung umgehend zu verständigen. Dem Vertreter ist die gemäß Abs. 1 eingeräumte Möglichkeit zur Abfrage von personenbezogenen Daten der Partei dann unverzüglich zu verwehren, wenn die erforderliche Vertretungsbefugnis nicht (mehr) vorhanden ist oder Zweifel über deren Inhalt, Umfang oder Bestand aufkommen.
@@ -1051,7 +1051,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Ausfertigungen, die mittels automationsunterstützter Datenverarbeitung erstellt werden, wozu jedenfalls auch Ausfertigungen in Form von mit einer Amtssignatur gemäß § 19 EGovernmentGesetz versehenen elektronischen Dokumenten zählen, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Leiter der auf der Ausfertigung bezeichneten Abgabenbehörde genehmigt. Ausfertigungen in Form von Ausdrucken von mit einer Amtssignatur versehenen elektronischen Dokumenten oder von Kopien solcher Ausdrucke brauchen keine weiteren Voraussetzungen erfüllen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR40218803","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 97","id":"NOR40218803","since":"2019-10-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274633","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 97. (1) Erledigungen werden dadurch wirksam, daß sie demjenigen bekanntgegeben werden, für den sie ihrem Inhalt nach bestimmt sind. Die Bekanntgabe erfolgt
 - a) bei schriftlichen Erledigungen, wenn nicht in besonderen Vorschriften die öffentliche Bekanntmachung oder die Auflegung von Listen vorgesehen ist, durch Zustellung;
@@ -1060,14 +1060,14 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (3) An Stelle der Zustellung der schriftlichen Ausfertigung einer behördlichen Erledigung kann deren Inhalt auch telegraphisch oder fernschriftlich mitgeteilt werden. Darüber hinaus kann durch Verordnung des Bundesministers für Finanzen die Mitteilung des Inhalts von Erledigungen auch im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise vorgesehen werden, wobei zugelassen werden kann, daß sich die Behörde einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. In der Verordnung sind technische oder organisatorische Maßnahmen festzulegen, die gewährleisten, daß die Mitteilung in einer dem Stand der Technik entsprechenden sicheren und nachprüfbaren Weise erfolgt und den Erfordernissen des Datenschutzes genügt. Der Empfänger trägt die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 Abs. 2 gilt sinngemäß.
 
 ## § 97a
-<!-- {"label":"§ 97a","id":"NOR40218804","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 97a","id":"NOR40218804","since":"2019-10-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274634","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 § 97a. Für Landes- und Gemeindeabgaben gilt abweichend von § 97 Abs. 3 Folgendes:
 - 1. Schriftliche Erledigungen können im Weg automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise dann übermittelt werden, wenn die Partei (§ 78) dieser Übermittlungsart ausdrücklich zugestimmt hat. Mit der Zustimmung übernimmt der Empfänger auch die Verantwortung für die Datensicherheit des mitgeteilten Inhalts der Erledigung. § 96 Abs. 2 gilt sinngemäß.
 - 2. Eine Übermittlung im Weg automationsunterstützter Datenübertragung oder in jeder anderen technischen Form ist weiters zulässig, wenn die Partei ein Anbringen in derselben Art eingebracht und dieser Übermittlungsart nicht gegenüber der Behörde ausdrücklich widersprochen hat, sofern die Übermittlung spätestens zwei Werktage nach Einlangen des Anbringens erfolgt. § 96 Abs. 2 gilt sinngemäß.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40269939","since":"2025-09-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 98","id":"NOR40269939","since":"2025-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274635","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **G. Zustellungen.**
 § 98. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind Zustellungen nach dem Zustellgesetz, BGBl. Nr. 200/1982, vorzunehmen; das gilt nicht für den 3. Abschnitt des ZustG (Elektronische Zustellung).
@@ -1075,12 +1075,12 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Elektronisch zugestellte Dokumente gelten als zugestellt, sobald sie in den elektronischen Verfügungsbereich des Empfängers gelangt sind. Im Zweifel hat die Behörde die Tatsache und den Zeitpunkt des Einlangens von Amts wegen festzustellen. Die Zustellung gilt als nicht bewirkt, wenn sich ergibt, dass der Empfänger wegen Abwesenheit von der Abgabestelle nicht rechtzeitig vom Zustellvorgang Kenntnis erlangen konnte, doch wird die Zustellung mit dem der Rückkehr an die Abgabestelle folgenden Tag wirksam.
 
 ## § 98a
-<!-- {"label":"§ 98a","id":"NOR40124289","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 98a","id":"NOR40124289","since":"2010-12-31","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274636","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 § 98a. Für Landes- und Gemeindeabgaben ist abweichend von § 98 Abs. 1 für Zustellungen auch der 3. Abschnitt des Zustellgesetzes (elektronische Zustellung) anzuwenden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40211807","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 100","id":"NOR40211807","since":"2019-12-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274637","amended_by":"BGBl. I Nr. 104/2018"} -->
 
 § 100. (1) Abweichend von § 98 Abs. 1 ist für Zustellungen vom Bundesminister für Finanzen oder von Finanzämtern auch der 3. Abschnitt des ZustG (Elektronische Zustellung) anzuwenden, wenn
 - 1. die Voraussetzungen für eine elektronische Zustellung über FinanzOnline nicht vorliegen oder
@@ -1148,7 +1148,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (3) Gegen die Ablehnung eines Antrages auf Verlängerung einer Frist ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40263544","since":"2024-07-20","amended_by":"BGBl. I Nr. 113/2024"} -->
+<!-- {"label":"§ 111","id":"NOR40263544","since":"2024-07-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274638","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 **J. Zwangs-, Ordnungs- und Mutwillensstrafen**
 § 111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen. Zu solchen Leistungen gehört auch die elektronische Übermittlung von Anbringen und Unterlagen, wenn eine diesbezügliche Verpflichtung besteht.
@@ -1166,7 +1166,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (5) Gegen öffentliche Organe, die in Ausübung ihres Amtes als Vertreter einschreiten, und gegen Bevollmächtigte, die zur berufsmäßigen Parteienvertretung befugt sind, ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die Disziplinarbehörde zu erstatten.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR40093317","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
+<!-- {"label":"§ 112a","id":"NOR40093317","since":"2007-12-29","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274639","amended_by":"BGBl. I Nr. 99/2007"} -->
 
 § 112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 700 Euro verhängen.
 
@@ -1202,7 +1202,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40254848","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 118","id":"NOR40254848","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274640","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung und multilaterale Risikobewertung**
 **Auskunftsbescheid**
@@ -1315,7 +1315,7 @@ Die Abgabepflichtigen haben der Abgabenbehörde alle Umstände anzuzeigen, die i
 § 121. Die Anzeigen gemäß den §§ 120 und 120a sind binnen einem Monat, gerechnet vom Eintritt des anmeldungspflichtigen Ereignisses, zu erstatten.
 
 ## § 121a
-<!-- {"label":"§ 121a","id":"NOR40217477","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 121a","id":"NOR40217477","since":"2021-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274641","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 § 121a. (1) Schenkungen unter Lebenden (§ 3 Erbschafts- und Schenkungssteuergesetz 1955) sowie Zweckzuwendungen unter Lebenden (§ 4 Z 2 Erbschafts- und Schenkungssteuergesetz 1955) sind nach Maßgabe der folgenden Bestimmungen dem Finanzamt Österreich anzuzeigen,
 - 1. wenn
@@ -1828,7 +1828,7 @@ im Sinn des § 24 EStG 1988 an eine oder mehrere Personen aus dem Kreis ihrer An
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40254850","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 158","id":"NOR40254850","since":"2023-07-22","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279882","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -2352,7 +2352,7 @@ Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmel
 (6) Soweit eine Abgabe nur deswegen als nicht entrichtet anzusehen ist, weil vor dem Ablauf einer zur Entrichtung einer anderen Abgabenschuldigkeit zur Verfügung stehenden Zahlungsfrist eine Verrechnung gemäß § 214 auf diese andere Abgabenschuldigkeit erfolgte, steht dem Abgabepflichtigen für die Entrichtung der erstgenannten Abgabe eine Nachfrist bis zum Ablauf der später endenden Zahlungsfrist für eine der genannten Abgaben zu.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR40274683","since":"2026-01-01","amended_by":"BGBl. I Nr. 98/2025"} -->
+<!-- {"label":"§ 211","id":"NOR40274683","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274685","amended_by":"BGBl. I Nr. 98/2025"} -->
 
 § 211. (1) Unbeschadet besonderer landes- oder gemeinderechtlicher Vorschriften gelten Abgaben in nachstehend angeführten Fällen als entrichtet:
 - 1. bei Überweisung auf das Konto der empfangsberechtigten Kasse am Tag der Gutschrift;
@@ -2552,7 +2552,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 § 226. Abgabenschuldigkeiten, die nicht spätestens am Fälligkeitstag entrichtet werden, sind in dem von der Abgabenbehörde festgesetzten Ausmaß vollstreckbar; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete und der Abgabenbehörde bekanntgegebene Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR40246311","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 227","id":"NOR40246311","since":"2022-07-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274686","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 227. (1) Vollstreckbar gewordene Abgabenschuldigkeiten sind einzumahnen.
 (2) Die Mahnung wird durch Zustellung eines Mahnschreibens (Mahnerlagscheines) vollzogen, in dem der Abgabepflichtige unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, die Abgabenschuld binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen (Mahnklausel). Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
@@ -2574,7 +2574,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - 2. Wird eine vollstreckbar gewordene Abgabenschuldigkeit erstmals eingemahnt, ohne dass dies erforderlich gewesen wäre, so kann eine Mahngebühr festgesetzt werden; Z 1 gilt sinngemäß.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR40145079","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 228","id":"NOR40145079","since":"2013-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274687","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 228. Auf Abgabenschuldigkeiten, die infolge einer Umbuchung gemäß § 214 Abs. 7, einer Rückzahlung gemäß § 241 Abs. 1 oder deswegen wiederaufleben, weil eine unrichtige oder nachträglich unrichtig gewordene Verbuchung der Gebarung rückgängig gemacht wird, ist § 227 mit Ausnahme des Abs. 4 anzuwenden. Eine Mahnung ist jedoch nicht erforderlich, wenn dem Abgabepflichtigen spätestens eine Woche vor dem Ablauf der Nachfrist gemäß § 210 Abs. 5 eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet oder der Abgabepflichtige auf elektronischem Wege (§ 98 Abs. 2) davon in Kenntnis gesetzt wurde, dass auf dem Abgabenkonto Buchungen erfolgt sind.
 
@@ -2745,7 +2745,7 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 § 244. Gegen nur das Verfahren betreffende Verfügungen ist weder ein abgesondertes Rechtsmittel noch ein Antrag gemäß § 299 zulässig. Diese können erst in der Bescheidbeschwerde gegen den die Angelegenheit abschließenden Bescheid angefochten werden.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40145084","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 245","id":"NOR40145084","since":"2014-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274688","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 **2. Einbringung der Beschwerde**
 § 245. (1) Die Beschwerdefrist beträgt einen Monat. Enthält ein Bescheid die Ankündigung, dass noch eine Begründung zum Bescheid ergehen wird, so wird die Beschwerdefrist nicht vor Bekanntgabe der fehlenden Begründung oder der Mitteilung, dass die Ankündigung als gegenstandslos zu betrachten ist, in Lauf gesetzt. Dies gilt sinngemäß, wenn ein Bescheid auf einen Bericht (§ 150) verweist.
@@ -2876,7 +2876,7 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 - 3. sich die Beschwerde dagegen richtet, dass der Antrag auf Einsetzung eines Schiedsgerichts gemäß § 33 Abs. 1 EUBStbG als nicht zulässig oder nicht fristgerecht eingebracht gewertet worden ist.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40145098","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 263","id":"NOR40145098","since":"2014-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274689","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 263. (1) Ist in der Beschwerdevorentscheidung die Bescheidbeschwerde
 - a) weder als unzulässig oder als nicht rechtzeitig eingebracht zurückzuweisen (§ 260) noch
@@ -2973,7 +2973,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (2) Mit Rechtskraft des Bescheides gemäß § 48 Abs. 2 oder 3 ist das ausgesetzte Bescheidbeschwerdeverfahren von Amts wegen fortzusetzen.
 
 ## § 272
-<!-- {"label":"§ 272","id":"NOR40189979","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 272","id":"NOR40189979","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274690","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **17. Verfahren**
 § 272. (1) Sind für die Erledigung von Beschwerden durch Bundesgesetz oder durch Landesgesetz Senate vorgesehen, so richtet sich das Verfahren, soweit gesetzlich nicht anderes angeordnet ist, nach den folgenden Bestimmungen.
@@ -2996,7 +2996,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (3) Ein Mitglied des Senates, bei dem einer der im § 76 Abs. 1 aufgezählten Befangenheitsgründe zutrifft, hat hievon dem Senatsvorsitzenden Mitteilung zu machen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40274691","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 274","id":"NOR40274691","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274692","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 § 274. (1) Über die Beschwerde hat eine mündliche Verhandlung stattzufinden,
 - 1. wenn es beantragt wird
@@ -3047,7 +3047,7 @@ Wird ein Antrag auf Durchführung einer mündlichen Verhandlung zurückgenommen,
 (4) Wird die mündliche Verhandlung nicht vertagt, so schließt sie mit der Verkündung der Entscheidung über die Beschwerde, die jedoch immer auch zugestellt werden muss, oder mit der Verkündung des Beschlusses, dass die Entscheidung der schriftlichen Ausfertigung vorbehalten bleibt. Die Verkündung obliegt dem Senatsvorsitzenden.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40189976","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 278","id":"NOR40189976","since":"2016-12-31","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274695","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **18. Erkenntnisse und Beschlüsse**
 § 278. (1) Ist die Bescheidbeschwerde mit Beschluss des Verwaltungsgerichtes
@@ -3104,7 +3104,7 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 § 282. Die Abgabenbehörden sind verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verwaltungsgerichtes entsprechenden Rechtszustand herzustellen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR40189981","since":"2017-01-01","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 283","id":"NOR40189981","since":"2017-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274696","amended_by":"BGBl. I Nr. 117/2016"} -->
 
 **20. Maßnahmenbeschwerde**
 § 283. (1) Gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt durch Abgabenbehörden kann wegen Rechtswidrigkeit Beschwerde (Maßnahmenbeschwerde) erheben, wer durch sie in seinen Rechten verletzt zu sein behauptet.
@@ -3155,7 +3155,7 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 - h) § 280 (Inhalt des Erkenntnisses oder des Beschlusses).
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR40145119","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 285","id":"NOR40145119","since":"2014-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40274697","amended_by":"BGBl. I Nr. 14/2013"} -->
 
 § 285. (1) Die Säumnisbeschwerde hat zu enthalten:
 - a) die Bezeichnung der säumigen Abgabenbehörde;
@@ -3501,7 +3501,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40279883","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 323","id":"NOR40279883","since":"2026-07-30","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279885","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3711,7 +3711,7 @@ Abgesehen von den Voraussetzungen für die Gewährung der Ratenzahlung ist im ü
 (4) Der Bundesminister für Finanzen kann mit Verordnung festlegen, in welcher Form die Glaubhaftmachung gemäß Abs. 3 Z 5 zu erbringen ist.
 
 ## § 324
-<!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 324","id":"NOR40032057","since":"2002-06-26","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279884","amended_by":"BGBl. I Nr. 97/2002"} -->
 
 § 324. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen, und hinsichtlich der §§ 82, 158 Abs. 3, 160, 229 und 233 im Einvernehmen mit dem Bundesministerium für Justiz betraut.
 

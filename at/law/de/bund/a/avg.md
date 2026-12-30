@@ -359,7 +359,7 @@ language_status: "official"
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40254632","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+<!-- {"label":"§ 41","id":"NOR40254632","since":"2023-07-21","until":"8999-12-31","next_from":"open","next_id":"NOR40272704","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies an der Amtstafel der Gemeinde, durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung oder durch Verlautbarung im elektronischen Amtsblatt der Behörde kundzumachen.
 (2) Die Verhandlung ist so anzuberaumen, dass die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Sie kann unter Hinweis auf die gemäß § 39 Abs. 3 eintretenden Folgen die Aufforderung an die Parteien enthalten, binnen einer angemessenen, vier Wochen möglichst nicht übersteigenden Frist alle ihnen bekannten Tatsachen und Beweismittel geltend zu machen. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
@@ -398,7 +398,7 @@ language_status: "official"
 (4) Niederschriften über Verhandlungen unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bedürfen nur der Unterschrift des Verhandlungsleiters und der persönlich erschienenen beigezogenen Personen.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40272695","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
+<!-- {"label":"§ 44a","id":"NOR40272695","since":"2026-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40272705","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 **Großverfahren**
 § 44a. (1) Sind an einer Verwaltungssache oder an verbundenen Verwaltungssachen voraussichtlich insgesamt mehr als 50 Personen beteiligt, so kann die Behörde den Antrag oder die Anträge durch Edikt kundmachen.
@@ -417,14 +417,14 @@ language_status: "official"
 (3) § 39 Abs. 3 ist mit der Maßgabe anzuwenden, dass der Schluss des Ermittlungsverfahrens auch für einzelne Teilbereiche der Sache erklärt werden kann. § 39 Abs. 4 erster und zweiter Satz und Abs. 5 ist nicht anzuwenden.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR12066802","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 44c","id":"NOR12066802","since":"1999-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40272706","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 § 44c. (1) Die Behörde kann unter den in § 44a Abs. 1 genannten Voraussetzungen eine öffentliche Erörterung des Vorhabens durchführen. Ort, Zeit und Gegenstand der Erörterung sind gemäß § 44a Abs. 3 zu verlautbaren.
 (2) Zur öffentlichen Erörterung können Sachverständige beigezogen werden. Es ist jedermann gestattet, Fragen zu stellen und sich zum Vorhaben zu äußern.
 (3) Über die öffentliche Erörterung ist eine Niederschrift nicht zu erstellen.
 
 ## § 44d
-<!-- {"label":"§ 44d","id":"NOR40272697","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
+<!-- {"label":"§ 44d","id":"NOR40272697","since":"2026-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40272707","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 § 44d. (1) Die Behörde kann eine mündliche Verhandlung gemäß § 44a Abs. 3 durch Edikt anberaumen, wenn der Antrag gemäß § 44a Abs. 1 kundgemacht worden ist oder gleichzeitig kundgemacht wird.
 (2) Das Edikt hat zu enthalten:
@@ -440,13 +440,13 @@ language_status: "official"
 (3) Die Verhandlungsschrift ist spätestens zwei Wochen nach dem Schluss der mündlichen Verhandlung bei der Behörde und bei der Gemeinde während der Amtsstunden mindestens vier Wochen zur öffentlichen Einsicht aufzulegen. Wurde eine Aufzeichnung oder ein Stenogramm in Vollschrift übertragen, so können die Beteiligten während der Einsichtsfrist bei der Behörde Einwendungen wegen behaupteter Unvollständigkeit oder Unrichtigkeit der Übertragung erheben. Die Beteiligten können sich von der Verhandlungsschrift Abschriften selbst anfertigen oder auf ihre Kosten Kopien oder Ausdrucke erstellen lassen. Erforderlichenfalls hat die Behörde der Gemeinde eine ausreichende Anzahl von Kopien oder Ausdrucken zur Verfügung zu stellen. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat die Behörde die Verhandlungsschrift im Internet bereitzustellen.
 
 ## § 44f
-<!-- {"label":"§ 44f","id":"NOR40272699","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
+<!-- {"label":"§ 44f","id":"NOR40272699","since":"2026-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40272708","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 § 44f. (1) Ist der Antrag gemäß § 44a Abs. 1 kundgemacht worden, so kann die Behörde Schriftstücke durch Edikt zustellen. Hiezu hat sie gemäß § 44a Abs. 3 zu verlautbaren, daß ein Schriftstück bestimmten Inhalts bei der Behörde zur öffentlichen Einsicht aufliegt; auf die Bestimmungen des Abs. 2 ist hinzuweisen. Mit Ablauf von zwei Wochen nach dieser Verlautbarung gilt das Schriftstück als zugestellt. Frühere Zustellungen desselben Schriftstückes werden damit unwirksam.
 (2) Die Behörde hat das Schriftstück während der Amtsstunden mindestens sechs Wochen zur öffentlichen Einsicht aufzulegen. Sie hat den Beteiligten auf Verlangen Ausfertigungen des Schriftstückes auszufolgen und den Parteien auf Verlangen unverzüglich zuzusenden. Nach Maßgabe der vorhandenen technischen Möglichkeiten hat sie das Schriftstück im Internet bereitzustellen.
 
 ## § 44g
-<!-- {"label":"§ 44g","id":"NOR40272700","since":"2026-01-01","amended_by":"BGBl. I Nr. 82/2025"} -->
+<!-- {"label":"§ 44g","id":"NOR40272700","since":"2026-01-01","until":"8999-12-31","next_from":"open","next_id":"NOR40272709","amended_by":"BGBl. I Nr. 82/2025"} -->
 
 § 44g. Die Kosten der Verlautbarung des Edikts im „Amtsblatt zur Wiener Zeitung“ sind von Amts wegen zu tragen. Die Behörde kann nach Prüfung der sachlichen und rechnerischen Richtigkeit den Antragsteller auffordern, jene Kosten, die ihr sonst als Barauslagen erwachsen würden, binnen zwei Wochen direkt zu zahlen. Läuft diese Frist ohne Nachweis der Zahlung ab, kann die Behörde dem Antragsteller die direkte Zahlung mit Bescheid auftragen.
 

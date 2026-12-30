@@ -1,0 +1,37 @@
+# Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
+
+Ordinance, first published BGBl. II Nr. 584/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003093) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umsatzsteuerliche-behandlung-der-lieferungen-und.md)
+
+## § 1 Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
+§ 1. (1) Gelangt der Gegenstand der Lieferung im Rahmen eines Reihengeschäftes aus dem Drittlandsgebiet in das Inland und ist der letzte Abnehmer in der Reihe Schuldner der Einfuhrumsatzsteuer, so ist dieser und nicht der Unternehmer, für dessen Unternehmen der Gegenstand eingeführt worden ist, berechtigt, die entrichtete Einfuhrumsatzsteuer als Vorsteuer abzuziehen. Dies unter der Voraussetzung, dass die Lieferung an den letzten Abnehmer nach Abs. 2 steuerfrei ist.
+(2) Im Rahmen eines Reihengeschäfts gemäß Abs. 1 ist die Lieferung an den letzten Abnehmer in der Reihe unter folgenden Voraussetzungen steuerfrei:
+- 1. Der erste Abnehmer in der Reihe hat im Inland weder einen Wohnsitz (Sitz) noch seinen gewöhnlichen Aufenthalt oder eine Betriebsstätte und ist im Inland nicht zur Umsatzsteuer erfasst.
+- 2. Der letzte Abnehmer in der Reihe wäre hinsichtlich einer für diese Lieferung in Rechnung gestellten Umsatzsteuer gemäß § 12 UStG 1994 zum vollen Vorsteuerabzug berechtigt.
+- 3. Über diese Lieferung wird keine Rechnung ausgestellt, in der die Umsatzsteuer gesondert ausgewiesen ist.
+(3) Für Lieferungen, die gemäß Abs. 2 befreit sind, gilt weiters:
+- 1. Der Vorsteuerabzug ist gemäß § 12 Abs. 3 UStG 1994 ausgeschlossen.
+- 2. Es besteht keine Aufzeichnungspflicht nach § 18 UStG 1994.
+- 3. Soweit von einem Unternehmer in einem Kalenderjahr nur steuerfreie Umsätze gemäß Abs. 2 bewirkt werden, ist er zur Abgabe einer Voranmeldung und einer Umsatzsteuererklärung nicht verpflichtet.
+(4) Ändert sich nachträglich eine der unter Abs. 2 geforderten Voraussetzungen, so entfällt die Steuerfreiheit. Die Steuerpflicht tritt für jenen Veranlagungszeitraum ein, in dem die Voraussetzung für die Steuerfreiheit weggefallen ist. Der Vorsteuerabzug (Abs. 1) ist in diesem Veranlagungszeitraum zu berichtigen.
+(5) Als Reihengeschäft gelten Umsatzgeschäfte, die von drei Unternehmern über denselben Gegenstand abgeschlossen werden und bei denen der erste Unternehmer oder der erste Abnehmer dem letzten Abnehmer in der Reihe unmittelbar die Verfügungsmacht an dem Gegenstand verschafft.
+Version since 2003-12-24
+
+## § 2 Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
+§ 2. Erbringt ein Unternehmer, der im Inland weder einen Wohnsitz (Sitz) noch seinen gewöhnlichen Aufenthalt oder eine Betriebsstätte hat, im Inland eine Werklieferung (§ 3 Abs. 4 UStG 1994) und wurden Bestandteile des herzustellenden Werkes aus dem Drittlandsgebiet in das Inland eingeführt, so gelten diese Bestandteile als für das Unternehmen des Leistungsempfängers eingeführt, wenn vom Werklieferer über diese Bestandteile eine gesonderte Rechnung gelegt und die Einfuhrumsatzsteuer vom Leistungsempfänger oder für dessen Rechnung entrichtet wurde. Hinsichtlich des auf die eingeführten Bestandteile entfallenden Entgeltes kommt es zu keinem Übergang der Steuerschuld gemäß § 19 UStG 1994.
+Version since 2003-12-24
+
+## § 3 Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
+§ 3. Diese Verordnung ist auf steuerbare Umsätze und sonstige Vorgänge anzuwenden, die nach dem 31. Dezember 2003 ausgeführt werden bzw. sich ereignen.
+Version since 2003-12-24
+
+## § 4 Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
+§ 4. (1) § 1 und § 3 der Verordnung des Bundesministers für Finanzen vom 11. Dezember 1974 über die umsatzsteuerliche Behandlung von Leistungen ausländischer Unternehmer, BGBl. Nr. 800/1974, ist nicht mehr auf Umsätze anzuwenden, die nach dem 31. Dezember 2003 ausgeführt werden.
+(2) § 2 der Verordnung des Bundesministers für Finanzen vom 11. Dezember 1974 über die umsatzsteuerliche Behandlung von Leistungen ausländischer Unternehmer, BGBl. Nr. 800/1974, ist nicht mehr auf Umsätze und sonstige Sachverhalte anzuwenden, die nach dem 31. Dezember 2003 ausgeführt werden bzw. sich ereignen.
+Version since 2003-12-24
+
+## § 5 Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
+§ 5. Die Verordnung des Bundesministers für Finanzen, mit der bestimmt wird, dass im Falle von Reihengeschäften nicht der Unternehmer, für dessen Unternehmen der Gegenstand eingeführt worden ist, sondern der Unternehmer, der die Einfuhrumsatzsteuer entrichtet hat, den Abzug der Einfuhrumsatzsteuer vornehmen kann, BGBl. II Nr. 33/1998, ist nicht mehr auf Umsätze und sonstige Sachverhalte anzuwenden, die nach dem 31. Dezember 2003 ausgeführt werden bzw. sich ereignen.
+Version since 2003-12-24
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

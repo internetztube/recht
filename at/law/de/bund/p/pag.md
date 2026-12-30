@@ -91,7 +91,7 @@ language_status: "official"
 (3) Die Begünstigung geht nicht auf den Rechtsnachfolger des Begünstigten über. Bei einer Mehrheit von Patentanmeldern dürfen die Begünstigungen nur bewilligt werden, wenn die Voraussetzungen bei sämtlichen Beteiligten zutreffen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40209838","since":"2019-01-01","amended_by":"BGBl. I Nr. 89/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40209838","since":"2019-01-01","next_from":"open","next_id":"NOR40113640","amended_by":"BGBl. I Nr. 89/2018"} -->
 
 **2. Abschnitt**
 **Patentanmeldungen und Patente aufgrund des EPÜ**
@@ -402,7 +402,7 @@ der zu zahlenden Anmeldegebühr;
 (6) Die erste Jahresgebühr wird zur Hälfte zurückerstattet, wenn die Anmeldung nach ihrer Bekanntmachung im Patentblatt zurückgenommen oder zurückgewiesen wird. § 27 Abs. 1 und 4 ist anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40113654","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 36","id":"NOR40113654","since":"2010-01-01","next_from":"open","next_id":"NOR40113657","amended_by":"BGBl. I Nr. 126/2009"} -->
 
 § 36. (1) Für Anmeldungen und Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 126/2009 eingereicht werden, sind die §§ 3, 10 Z 1, §§ 11, 12 Z 1, §§ 13, 14, 15, 22, 23 und 27 Abs. 3 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (2) Für Jahresgebühren für Patente und Gebrauchsmuster sowie für Pauschalgebühren für Gebrauchsmuster, deren Fälligkeitstag vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 126/2009 liegt, sind die § 6 Abs. 1 und 2, § 9 Abs. 1 und 2, § 16 Abs. 1, 2, 4 und 5 und § 35 in der vor Inkrafttreten des BGBl. I Nr. 126/2009 geltenden Fassung weiterhin anzuwenden.

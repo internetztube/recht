@@ -1,0 +1,66 @@
+# 10. Staatsvertragsdurchführungsgesetz
+
+Federal act, first published BGBl. Nr. 6/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000376) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/10-staatsvertragsdurchfuehrungsgesetz.md)
+
+## § 1 10. Staatsvertragsdurchführungsgesetz
+**Artikel I.**
+§ 1. (1) Aus dem ehemaligen Eigentum einer deutschen physischen Person in das Eigentum der Republik Österreich übergegangene Vermögenswerte werden dieser Person, wenn sie nach dem 27. Juli 1955, jedoch spätestens am 16. Juli 1958 die österreichische Staatsbürgerschaft erworben hat, auf Begehren bis zu einer Wertgrenze von 260.000 S übertragen. Ist eine solche Person vor dem Inkrafttreten dieses Bundesgesetzes gestorben, so werden diese Vermögenswerte bis zu einer Wertgrenze von insgesamt 260.000 S auf Begehren ihren Erben übertragen; das anteilige Ausmaß der Übertragung richtet sich nach den Erbteilen.
+(2) Ist eine deutsche physische Person vor dem 27. Juli 1955 gestorben, ohne die österreichische Staatsbürgerschaft erworben zu haben, so werden die vorbezeichneten Vermögenswerte auf Begehren jedem Erben, der nach dem 27. Juli 1955, jedoch spätestens am 16. Juli 1958, die österreichische Staatsbürgerschaft erworben hat, im Verhältnis zu seinem Erbteil bis zu einer Wertgrenze von 260.000 S übertragen.
+(3) Der Abs. 2 gilt sinngemäß für Vermächtnisnehmer, die nach dem 27. Juli 1955, jedoch spätestens am 16. Juli 1958, die österreichische Staatsbürgerschaft erworben haben.
+Version since 1962-01-01
+
+## § 2 10. Staatsvertragsdurchführungsgesetz
+§ 2. (1) Die Art. 1, 6 bis 13 und 25 des Vertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland zur Regelung vermögensrechtlicher Beziehungen vom 15. Juni 1957, BGBl. Nr. 119/1958, sind sinngemäß anzuwenden.
+(2) Übertragungen nach dem § 1 wirken vom Tage des Inkrafttretens dieses Bundesgesetzes.
+Version since 1962-01-01
+
+## § 3 10. Staatsvertragsdurchführungsgesetz
+§ 3. Rechte Dritter an dem übertragenen Vermögen, besonders Restitutionsansprüche, werden durch die Übertragung nicht berührt.
+Version since 1962-01-01
+
+## § 4 10. Staatsvertragsdurchführungsgesetz
+§ 4. Die §§ 2 Abs. 1 und 9 Abs. 2 des Ersten Verstaatlichungs-Entschädigungsgesetzes, BGBl. Nr. 189/1954, gelten nicht für Personen, die nach dem 27. Juli 1955, jedoch spätestens am 16. Juli 1958, die österreichische Staatsbürgerschaft erworben haben.
+Version since 1962-01-01
+
+## § 5 10. Staatsvertragsdurchführungsgesetz
+§ 5. Erfüllt eine Person bezüglich desselben Vermögens sowohl die Voraussetzungen nach dem Vertrag zwischen der Republik Österreich und der Bundesrepublik Deutschland zur Regelung vermögensrechtlicher Beziehungen vom 15. Juni 1957, BGBl. Nr. 119/1958, als auch nach diesem Artikel, so können die Ansprüche nur nach dem genannten Vertrag geltend gemacht werden.
+Version since 1962-01-01
+
+## § 6 10. Staatsvertragsdurchführungsgesetz
+§ 6. Begehren auf Übertragung von Vermögenswerten nach dem § 1 sind bei sonstigem Verlust des Anspruches spätestens zum 31. Dezember 1962 an das Bundesministerium für Finanzen zu richten.
+Version since 1962-01-01
+
+## § 7 10. Staatsvertragsdurchführungsgesetz
+§ 7. (1) Das Bundesministerium für Finanzen hat durch eine Amtsbestätigung die Erfüllung der Voraussetzungen für die Übertragung nach diesem Artikel unter Bezeichnung der Vermögenswerte festzustellen. Die Amtsbestätigung ist dem Begünstigten gegen Nachweis zu übermitteln.
+(2) Wer auf Grund eines übertragenen Rechtes in Anspruch genommen wird, kann zum Nachweis der Berechtigung die Vorlage der Amtsbestätigung in Urschrift oder in öffentlich beglaubigter Abschrift verlangen.
+(3) Die Amtsbestätigung gilt als öffentliche Urkunde gemäß § 33 des Grundbuchsgesetzes 1955.
+Version since 1962-01-01
+
+## § 8 10. Staatsvertragsdurchführungsgesetz
+§ 8. (1) Das Bundesministerium für Finanzen hat, soweit es die Voraussetzungen für die begehrte Übertragung nicht für gegeben hält, dies dem Übertragungswerber schriftlich unter Angabe der Gründe gegen Nachweis mitzuteilen.
+(2) Der Übertragungswerber ist vorher zu hören.
+Version since 1962-01-01
+
+## § 9 10. Staatsvertragsdurchführungsgesetz
+§ 9. (1) Hat das Bundesministerium für Finanzen eine Amtsbestätigung nach dem § 7 oder eine Mitteilung nach dem § 8 ergehen lassen oder innerhalb eines Jahres nach rechtzeitiger Einbringung des Begehrens keine solche Erklärung abgegeben, so steht dem Übertragungswerber der Rechtsweg offen; im Falle der Ausstellung einer Amtsbestätigung jedoch nur insoweit, als der Übertragungswerber mehr oder etwas anderes begehrt, als in der Amtsbestätigung festgestellt worden ist.
+(2) Eine Klage nach Abs. 1 ist bei sonstigem Verlust des Anspruches, für den der Rechtsweg offensteht, innerhalb eines Jahres ab dem Zeitpunkt einzubringen, zu dem die Einbringung im Sinne des Abs. 1 möglich war.
+Version since 1962-01-01
+
+## § 10 10. Staatsvertragsdurchführungsgesetz
+§ 10. (1) Die Übertragung von Vermögenswerten auf die durch den § 1 begünstigten Personen ist von allen bundesrechtlich geregelten öffentlichen Abgaben einschließlich der Gerichts- und Justizverwaltungsgebühren befreit. Für das streitige Verfahren nach dem § 9 gilt diese Befreiung nicht.
+(2) Im Falle der Übertragung von Vermögenswerten auf die im § 1 genannten Erben oder Vermächtnisnehmer, sind jedoch wie bei einem Erwerb von Todes wegen die mit einem solchen Erwerb in Zusammenhang stehenden öffentlichen Abgaben einschließlich der Gerichts- und Justizverwaltungsgebühren zu entrichten. Der Lauf der Frist für die Verjährung der Erbschaftssteuer beginnt nicht vor Inkrafttreten dieses Bundesgesetzes.
+(3) Die im § 1 genannten Vermögenswerte, die gemäß den Bestimmungen dieses Bundesgesetzes übertragen werden, gelten für Zwecke der Besteuerung von Einkommen, Ertrag, Vermögen und Umsatz als am 27. Juli 1955 übertragen. Das Recht, diese Abgaben festzusetzen, verjährt nicht vor Ablauf des Jahres 1963.
+Version since 1962-01-01
+
+## Art. 3 10. Staatsvertragsdurchführungsgesetz
+**Artikel III.**
+Art. I dieses Bundesgesetzes tritt am 1. Jänner 1962, Art. II mit 1. Jänner 1960 in Kraft.
+Version since 1962-01-01
+
+## Art. 4 10. Staatsvertragsdurchführungsgesetz
+**Artikel IV.**
+Mit der Vollziehung dieses Bundesgesetzes sind nach Maßgabe ihres Wirkungsbereiches die Bundesministerien für Finanzen und für Justiz betraut.
+Version since 1962-01-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

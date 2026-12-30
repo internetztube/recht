@@ -23,7 +23,7 @@ gleichzuhalten.
 (2) § 40a Abs. 17 vorletzter und letzter Satz VBG ist sinngemäß anzuwenden.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40277815","since":"2026-09-01","amended_by":"BGBl. II Nr. 120/2026"} -->
+<!-- {"label":"§ 1a","id":"NOR40277815","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40277816","amended_by":"BGBl. II Nr. 120/2026"} -->
 
 § 1a. (1) Das mittlere Management dient der Unterstützung der Schulleitung und in weiterer Folge der Lehrpersonen an Praxisschulen.
 (2) Die Schulleitung hat die Funktion des mittleren Managements in geeigneter Weise schulintern bekannt zu machen. Die Bekanntmachung hat insbesondere die für die zu besetzende Funktion vorgesehenen Aufgaben und das für die jeweiligen Aufgaben vorgesehene Ausmaß an Einrechnungsstunden, sowie die Bewerbungsfrist zu enthalten. Voraussetzung für die Besetzung der Funktion ist eine Beschäftigung im Ausmaß von mindestens 50% einer Vollbeschäftigung.

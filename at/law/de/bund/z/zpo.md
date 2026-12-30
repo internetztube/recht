@@ -3652,13 +3652,13 @@ zutrifft;
 § 500a. In der Ausfertigung seiner Entscheidung kann das Berufungsgericht die Wiedergabe des Parteivorbringens und der tatsächlichen Entscheidungsgrundlagen auf das beschränken, was zum Verständnis seiner Rechtsausführungen erforderlich ist. Soweit das Berufungsgericht die Rechtsmittelausführungen für nicht stichhältig, hingegen die damit bekämpften Entscheidungsgründe des angefochtenen Urteils für zutreffend erachtet, kann es sich unter Hinweis auf deren Richtigkeit mit einer kurzen Begründung seiner Beurteilung begnügen. Der § 417a ist nicht anzuwenden.
 
 ## § 501
-<!-- {"label":"§ 501","id":"NOR40106070","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 501","id":"NOR40106070","since":"2009-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279836","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 § 501. (1) Hat das Erstgericht über einen Streitgegenstand entschieden, der an Geld oder Geldeswert 2 700 Euro nicht übersteigt, so kann das Urteil nur wegen Nichtigkeit und wegen einer ihm zugrunde liegenden unrichtigen rechtlichen Beurteilung der Sache angefochten werden; der § 473a ist nicht anzuwenden.
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40243637","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 502","id":"NOR40243637","since":"2022-05-01","until":"2030-12-31","next_from":"2031-01-01","next_id":"NOR40243677","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
@@ -3818,7 +3818,7 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
 
 ## § 517
-<!-- {"label":"§ 517","id":"NOR40124573","since":"2011-05-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 517","id":"NOR40124573","since":"2011-05-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279837","amended_by":"BGBl. I Nr. 111/2010"} -->
 
 **§. 517.**
 (1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 2 700 Euro, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
@@ -3832,7 +3832,7 @@ In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Bes
 (3) Ein Kostenrekurs ist jedenfalls unzulässig, wenn der Betrag, dessen Zuspruch oder Aberkennung beantragt wird, 50 Euro nicht übersteigt.
 
 ## § 518
-<!-- {"label":"§ 518","id":"NOR40106075","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 518","id":"NOR40106075","since":"2009-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279838","amended_by":"BGBl. I Nr. 52/2009"} -->
 
 **§. 518.**
 (1) Im Verfahren über Klagen wegen Störung des Besitzstandes (§. 454) kann nur gegen Beschlüsse, durch welche die Einleitung oder Fortsetzung des Verfahrens über die Klage verweigert wird, und gegen den Endbeschluss Recurs ergriffen werden. Der § 461 Abs. 2 gilt sinngemäß.
@@ -3911,7 +3911,7 @@ Insofern im Verfahren über eine Klage wegen Störung des Besitzstandes die wäh
 (2) Wird der angefochtene Beschluß in zweiter Instanz aufgehoben und dem Gericht erster Instanz eine neuerliche, nach Ergänzung des Verfahrens zu fällende Entscheidung aufgetragen, so ist ein Rekurs dagegen nur zulässig, wenn das Rekursgericht dies ausgesprochen hat. Das Rekursgericht darf dies nur aussprechen, wenn es die Voraussetzungen für die Zulässigkeit des Revisionsrekurses nach § 528 für gegeben erachtet; § 528 Abs. 2 Z 1a, Abs. 2a und 3 gilt nicht.
 
 ## § 528
-<!-- {"label":"§ 528","id":"NOR40273753","since":"2026-01-01","amended_by":"BGBl. I Nr. 112/2025"} -->
+<!-- {"label":"§ 528","id":"NOR40273753","since":"2026-01-01","until":"2033-12-31","next_from":"2034-01-01","next_id":"NOR40273756","amended_by":"BGBl. I Nr. 112/2025"} -->
 
 § 528. (1) Gegen den Beschluß des Rekursgerichts ist der Revisionsrekurs nur zulässig, wenn die Entscheidung von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, etwa weil das Rekursgericht von der Rechtsprechung des Obersten Gerichtshofs abweicht oder eine solche Rechtsprechung fehlt oder uneinheitlich ist.
 (2) Der Revisionsrekurs ist jedoch jedenfalls unzulässig,

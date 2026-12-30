@@ -39,7 +39,7 @@ im Einsatz nicht an die Bestimmungen der §§ 26 (Sturmwarnung), 90 Abs. 2 Z 1 (
 (4) Die Bestimmungen der §§ 10 Abs. 6 und 7 (Betriebsgeräusch, Abgas), 74 (Fahrgeschwindigkeit) und 102 (Uferzonen) gelten nicht für die Durchführung der Fahrtauglichkeitsüberprüfung (§ 110 des Schifffahrtsgesetzes).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40281774","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40281774","since":"2026-11-13","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281775","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 **2. Teil**
 **Grundsätzliche Bestimmungen für die Schifffahrt auf Seen und Flüssen**
@@ -92,7 +92,7 @@ im Einsatz nicht an die Bestimmungen der §§ 26 (Sturmwarnung), 90 Abs. 2 Z 1 (
 - 18. „Schiffskraftstoff“: jeder zur Verwendung auf einem Fahrzeug bestimmte bzw. auf einem Fahrzeug verwendete aus Erdöl gewonnene flüssige Kraft- oder Brennstoff, einschließlich eines Kraft- oder Brennstoffs, der der Definition in der ISO-Norm 8217 entspricht. Dieser Begriff schließt Mineralöl und Kraftstoff gemäß § 4 Abs. 1 Z 2 des Mineralölsteuergesetzes 1995, BGBl. Nr. 630/1994 zuletzt geändert durch BGBl. I Nr. 117/2016, ein;
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40212989","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40212989","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281776","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Schiffsführer**
 § 4. (1) Jedes Fahrzeug sowie jeder Schwimmkörper, ausgenommen die geschobenen Fahrzeuge eines Schubverbandes, muss unter der Führung einer Person mit entsprechender Qualifikation stehen. Diese Person wird als „Schiffsführer“ bezeichnet.
@@ -128,7 +128,7 @@ Diese Altersgrenzen gelten nicht für Personen, die nachweislich an behördlich 
 (4) Die Mitglieder der diensthabenden Besatzung und sonstige Personen an Bord, die vorübergehend an der Führung des Fahrzeugs beteiligt sind, dürfen nicht durch Übermüdung oder infolge eines Rauschzustands beeinträchtigt sein.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40149499","since":"2013-04-16"} -->
+<!-- {"label":"§ 6","id":"NOR40149499","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281777"} -->
 
 **Allgemeine Sorgfaltspflicht**
 § 6. (1) Fahrzeuge und Schwimmkörper müssen jederzeit mit einer sicheren Geschwindigkeit fahren.
@@ -153,7 +153,7 @@ zu vermeiden.
 § 8. Länge, Breite, Höhe, Tiefgang und Geschwindigkeit der Fahrzeuge, Verbände und Schwimmkörper müssen den Gegebenheiten der Gewässer und ihrer Anlagen angepasst sein.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40149502","since":"2013-04-16"} -->
+<!-- {"label":"§ 9","id":"NOR40149502","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281778"} -->
 
 **Höchstzulässige Beladung, Höchstzahl der Fahrgäste, Sicht**
 § 9. (1) Fahrzeuge bzw. Schwimmkörper dürfen nicht über die zulässige Belastung hinaus beladen werden. Wenn Einsenkungsmarken angebracht sind, dürfen Fahrzeuge nicht tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen sein.
@@ -162,7 +162,7 @@ zu vermeiden.
 (4) Fahrzeuge, die zur Beförderung von Fahrgästen bestimmt sind, dürfen nicht mehr Fahrgäste an Bord haben als von der zuständigen Behörde zugelassen sind. Wenn dies nicht von der Behörde festgelegt ist, darf ein Fahrzeug bzw. Schwimmkörper nicht so belastet werden, dass seine Sicherheit oder die Sicherheit von Personen beeinträchtigt ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190082","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40190082","since":"2017-01-03","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281779","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Bau, Ausrüstung und Besatzung der Fahrzeuge**
 § 10. (1) Fahrzeuge und Schwimmkörper müssen so gebaut und ausgerüstet sein, dass die Sicherheit der an Bord befindlichen Personen und der Schifffahrt gewährleistet ist und die Verpflichtungen aus dieser Verordnung erfüllt werden können.
@@ -183,7 +183,7 @@ zu vermeiden.
 (7) Der Betrieb von Sportfahrzeugen, deren Betriebsgeräusch nicht dem jeweiligen Stand der Technik entsprechend gedämpft ist, ist verboten. Dies gilt als erfüllt, wenn bei einer Messung nach ÖNORM EN ISO 14 509-1:2009 „Kleine Wasserfahrzeuge – Von motorgetriebenen Sportbooten abgestrahlter Luftschall – Teil 1: Vorbeifahrtmessungen“ ein A-bewerteter Schalldruckpegel von 70 dB nicht überschritten wird.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40149504","since":"2013-04-16"} -->
+<!-- {"label":"§ 11","id":"NOR40149504","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281780"} -->
 
 **Besetzung des Ruders**
 § 11. (1) Auf jedem in Fahrt befindlichen Fahrzeug muss das Ruder mit einer hierfür qualifizierten Person besetzt sein, deren Alter den Bestimmungen des § 4 Abs. 8 entspricht.
@@ -261,7 +261,7 @@ Die Übereinstimmung der Angaben auf dem Schild mit denen im Schiffszeugnis des 
 (2) Sind auf einem Gewässer Personen oder Fahrzeuge in Gefahr, ist der Schiffsführer jedes in der Nähe befindlichen Fahrzeugs verpflichtet, unverzüglich Hilfe zu leisten, soweit dies mit der Sicherheit des von ihm geführten Fahrzeugs vereinbar ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40149511","since":"2013-04-16"} -->
+<!-- {"label":"§ 18","id":"NOR40149511","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281781"} -->
 
 **Festgefahrene oder gesunkene Fahrzeuge**
 § 18. (1) Der Schiffsführer eines festgefahrenen oder gesunkenen Fahrzeugs oder eines festgefahrenen oder auseinandergerissenen Schwimmkörpers muss unverzüglich für die Meldung an die nächste zuständige Behörde sorgen. Falls ein Fahrzeug festgefahren oder gesunken ist, muss der Schiffsführer oder ein Mitglied der Besatzung an Bord oder in der Nähe der Unfallstelle bleiben, bis die zuständige Behörde ihm gestattet, sich zu entfernen.
@@ -395,7 +395,7 @@ Ausnahmen gestatten.
 § 29. Auf Fahrzeugen dürfen keine Schiffskraftstoffe verwendet werden, deren Schwefelgehalt 0,001 Massenhundertteile (10 mg/kg) überschreitet.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40253776","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 30","id":"NOR40253776","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281782","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Ausrüstung von Kleinfahrzeugen**
 § 30. An Bord von Kleinfahrzeugen, die Motorfahrzeuge sind, muss sich, sofern in der Zulassungsurkunde nichts anderes angegeben ist, folgende Mindestausrüstung befinden:
@@ -468,7 +468,7 @@ Die amtliche Identifikationsnummer ist gemäß den Anweisungen in Z 1 anzubringe
 (6) Die schifffahrtspolizeiliche Kennzeichnung gemäß Abs. 5 besteht aus dem Buchstaben „R“, gefolgt von einem Bindestrich, dem bzw. den Buchstaben gemäß § 12 Abs. 2 der Schiffstechnikverordnung, einem Bindestrich und einer fünfstelligen Zahl. Die Anbringung der schifffahrtspolizeilichen Kennzeichnung muss den Bestimmungen des Abs. 2 entsprechen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40149528","since":"2013-04-16"} -->
+<!-- {"label":"§ 35","id":"NOR40149528","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281783"} -->
 
 **Einsenkungsmarken und Tiefgangsanzeiger**
 § 35. (1) An allen Fahrzeugen, ausgenommen Kleinfahrzeuge, müssen Marken angebracht sein, welche die Ebene der größten Einsenkung anzeigen.
@@ -484,7 +484,7 @@ Die amtliche Identifikationsnummer ist gemäß den Anweisungen in Z 1 anzubringe
 (2) Abs. 1 gilt nicht für Anker von Kleinfahrzeugen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40149530","since":"2013-04-16"} -->
+<!-- {"label":"§ 37","id":"NOR40149530","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281784"} -->
 
 **3. Kapitel**
 **Bezeichnung der Fahrzeuge**
@@ -507,7 +507,7 @@ Die amtliche Identifikationsnummer ist gemäß den Anweisungen in Z 1 anzubringe
 § 38. Soweit nichts anderes bestimmt ist, müssen die in dieser Verordnung vorgeschriebenen Lichter ununterbrochen und gleichmäßig strahlen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40149532","since":"2013-04-16"} -->
+<!-- {"label":"§ 39","id":"NOR40149532","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281785"} -->
 
 **Tafeln, Flaggen und Wimpel**
 § 39. (1) Soweit nichts anderes bestimmt ist, müssen die in dieser Verordnung vorgeschriebenen Flaggen und Tafeln rechteckig sein.
@@ -551,7 +551,7 @@ Die amtliche Identifikationsnummer ist gemäß den Anweisungen in Z 1 anzubringe
 (2) Es ist verboten, Leuchten oder Scheinwerfer in einer Weise zu gebrauchen, dass sie blenden und dadurch die Schifffahrt oder den Verkehr an Land gefährden oder stören.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40149537","since":"2013-04-16"} -->
+<!-- {"label":"§ 44","id":"NOR40149537","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281786"} -->
 
 **2. Abschnitt**
 **Nacht- und Tagbezeichnung**
@@ -566,7 +566,7 @@ Bei Nacht:
 (3) Die Bestimmungen dieses Paragraphen gelten nicht für Kleinfahrzeuge und Fähren.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40212998","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 45","id":"NOR40212998","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281787","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Bezeichnung der Schleppverbände in Fahrt**
 § 45. (1) Ein Fahrzeug mit Maschinenantrieb an der Spitze eines Schleppverbandes und ein Vorspann, der ein anderes Fahrzeug mit Maschinenantrieb, einen Schub- oder Koppelverband schleppt, müssen führen:
@@ -675,7 +675,7 @@ Diese Bezeichnung ist für Schwimmkörper und schwimmende Anlagen, die unter den
 (2) Abs. 1 gilt nicht für Fahrzeuge und schwimmende Anlagen, die sich an einem Landungs- oder Liegeplatz befinden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40149545","since":"2013-04-16"} -->
+<!-- {"label":"§ 52","id":"NOR40149545","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281788"} -->
 
 **Bezeichnung der Netze und Ausleger von stillliegenden Fahrzeugen sowie anderer Fischereigeräte**
 § 52. Netze und Ausleger von stillliegenden Fahrzeugen sowie Fischnetze, Reusen und andere Fischereigeräte, welche die Schifffahrt behindern können, müssen mit gelben Bojen oder gelben Flaggen in ausreichender Anzahl, um ihre Lage kenntlich zu machen, bezeichnet werden. Anstelle von Bojen dürfen ähnliche Auftriebskörper verwendet werden.
@@ -825,7 +825,7 @@ Bei Tag:
 (2) Die Bezeichnung gemäß Abs. 1 ist für Fahrzeuge der Feuerwehr und für Fahrzeuge der Wasserrettung nicht erforderlich, wenn sie das blaue Funkellicht gemäß § 55 Abs. 2 führen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40213003","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 63","id":"NOR40213003","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281789","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **4. Kapitel**
 **Schallzeichen und Sprechfunk**
@@ -837,7 +837,7 @@ Bei Tag:
 (3) Eine Gruppe von Glockenschlägen muss etwa vier Sekunden dauern. Sie kann durch wiederholte Schläge von Metall auf Metall von gleicher Dauer ersetzt werden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40149557","since":"2013-04-16"} -->
+<!-- {"label":"§ 64","id":"NOR40149557","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281790"} -->
 
 **Gebrauch der Schallzeichen**
 § 64. (1) Jedes Fahrzeug, ausgenommen Kleinfahrzeuge nach Abs. 2, muss erforderlichenfalls die Zeichen nach Anlage 2, Abschnitt III dieser Verordnung geben.
@@ -1004,7 +1004,7 @@ Dies gilt nicht, wenn ein Kleinfahrzeug ein Fahrzeug überholt, das nicht Kleinf
 (4) Beim Überholen zweier unter Segel fahrender Fahrzeuge muss das überholende Fahrzeug grundsätzlich an der Seite vorbeifahren, von der das vorausfahrende Fahrzeug den Wind hat.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40149575","since":"2013-04-16"} -->
+<!-- {"label":"§ 82","id":"NOR40149575","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281791"} -->
 
 **3. Abschnitt**
 **Weitere Regeln für die Fahrt**
@@ -1039,7 +1039,7 @@ Dies gilt nicht, wenn ein Kleinfahrzeug ein Fahrzeug überholt, das nicht Kleinf
 (3) Das Verbot nach Abs. 1 gilt nicht auf Strecken, die nach § 104 Abs. 2 durch das Hinweiszeichen E.6 (Anlage 3) gekennzeichnet sind.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40213005","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 86","id":"NOR40213005","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281792","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Vermeidung von Wellenschlag**
 § 86. (1) Fahrzeuge müssen ihre Geschwindigkeit so einrichten, dass Wellenschlag oder Sogwirkungen, die Schäden an stillliegenden oder in Fahrt befindlichen Fahrzeugen oder an Anlagen verursachen können, vermieden werden. Insbesondere müssen sie ihre Geschwindigkeit rechtzeitig vermindern, jedoch nicht unter das Maß, das zu ihrer sicheren Steuerung notwendig ist:
@@ -1054,7 +1054,7 @@ Dies gilt nicht, wenn ein Kleinfahrzeug ein Fahrzeug überholt, das nicht Kleinf
 (5) Auf Antrag des bzw. der Verfügungsberechtigten kann für ein Fahrzeug, das wegen seines Zustandes oder seiner Verwendung eines besonderen Schutzes vor übermäßigem Wellenschlag oder übermäßiger Sogwirkung bedarf (z. B. Taucherarbeiten, Bohrungen in der Stromsohle), mit Bescheid die Erlaubnis zum Führen der Zeichen gemäß § 57 erteilt werden; diese Erlaubnis ist bei Inanspruchnahme des Schutzes an Bord mitzuführen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40213006","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 87","id":"NOR40213006","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281793","amended_by":"BGBl. II Nr. 32/2019"} -->
 
 **Verbände**
 § 87. (1) Fahrzeuge mit Maschinenantrieb, die einen Verband fortbewegen, müssen über eine ausreichende Antriebsleistung verfügen, um die gute Manövrierfähigkeit des Verbandes zu gewährleisten.
@@ -1084,7 +1084,7 @@ Dies gilt nicht, wenn ein Kleinfahrzeug ein Fahrzeug überholt, das nicht Kleinf
 - 3. die Fähre darf sich nicht länger im Fahrwasser aufhalten, als der Betrieb es erfordert.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40149583","since":"2013-04-16"} -->
+<!-- {"label":"§ 90","id":"NOR40149583","since":"2013-04-16","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281794"} -->
 
 **5. Abschnitt**
 **Durchfahren von Brücken**
@@ -1151,7 +1151,7 @@ Ist sie nach Z 2 gekennzeichnet, ist die Durchfahrt in der Gegenrichtung verbote
 § 95. Ausweichpflichtige Fahrzeuge oder Schwimmkörper müssen den anderen Fahrzeugen oder Schwimmkörpern den für deren Kurs und zum Manövrieren notwendigen Raum lassen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40190087","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
+<!-- {"label":"§ 96","id":"NOR40190087","since":"2017-01-03","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281795","amended_by":"BGBl. II Nr. 6/2017"} -->
 
 **Wasserschifahren und ähnliche Aktivitäten**
 § 96. (1) Die Bestimmungen dieses Paragraphen gelten für das Wasserschifahren und ähnliche Aktivitäten, bei denen eine oder mehrere Personen von einem Fahrzeug geschleppt werden

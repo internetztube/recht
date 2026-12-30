@@ -521,7 +521,7 @@ Der Handel mit anderen Tabakerzeugnissen und ELiquids ist verboten. Der wissentl
 (4) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 3 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40273446","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 38","id":"NOR40273446","since":"2026-04-01","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40273458","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.

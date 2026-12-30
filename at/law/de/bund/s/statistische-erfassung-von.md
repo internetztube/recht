@@ -13,13 +13,13 @@ language_status: "official"
 # Statistische Erfassung von Straßenverkehrsunfällen mit Personenschaden für die Berichtsjahre 2024 bis 2028
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40261519","since":"2024-04-24"} -->
+<!-- {"label":"§ 1","id":"NOR40261519","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Anordnung zur Erstellung der Statistik**
 § 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat in Umsetzung des Straßenverkehrsunfallstatistik-Gesetzes und zur Erfüllung der Verpflichtungen Österreichs aufgrund der Entscheidung 93/704/EG über die Einrichtung einer gemeinschaftlichen Datenbank über Straßenverkehrsunfälle, ABl. Nr. L 329 vom 30.12.1993 S. 63, zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003, ABl. L 284 vom 31.10.2003 S. 1, Statistiken über Straßenverkehrsunfälle mit Personenschaden für die Berichtsjahre 2024 bis 2028 entsprechend dieser Verordnung zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40261520","since":"2024-04-24"} -->
+<!-- {"label":"§ 2","id":"NOR40261520","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Erhebungsgegenstand und -merkmale**
 § 2. (1) Es sind Angaben zu folgenden Merkmalen aller Straßenverkehrsunfälle auf Straßen mit öffentlichem Verkehr, bei denen Personen verletzt oder getötet wurden und an dem zumindest ein in Bewegung befindliches Fahrzeug beteiligt war, in ermittelbarem Umfang zu erheben:
@@ -33,7 +33,7 @@ language_status: "official"
 (2) Eine Person gilt als getötet, wenn sie entweder am Unfallort oder innerhalb von 30 Tagen, gerechnet ab dem Unfallereignis, an den Unfallfolgen verstirbt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40261521","since":"2024-04-24"} -->
+<!-- {"label":"§ 3","id":"NOR40261521","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Durchführung der Erhebung und der Qualitätssicherung**
 § 3. (1) Die Organe der Bundespolizei haben die in § 2 genannten Daten zu erheben und unter Angabe der aufnehmenden Dienststelle und der Aktenzahl zu den Straßenverkehrsunfällen mit Personenschaden dem Bundesminister für Inneres in ermittelbarem Umfang, vollzählig und vollständig zur Weiterleitung an die Bundesanstalt zu überlassen.
@@ -47,7 +47,7 @@ language_status: "official"
 - 6. Einrichtung von zwei fachbezogenen Genehmigungsstufen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40261522","since":"2024-04-24"} -->
+<!-- {"label":"§ 4","id":"NOR40261522","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Berichtszeitraum, Umfang, Periodizität und Veröffentlichung**
 § 4. (1) Die Bundesanstalt hat nach Maßgabe dieser Verordnung Statistiken über Straßenverkehrsunfälle mit Personenschaden für die Berichtsjahre 2024 bis 2028 zu erstellen und zu veröffentlichen sowie die Jahresstatistik gemäß Art. 2 der Entscheidung 93/704/EG dem Statistischen Amt der Europäischen Union rechtzeitig zu übermitteln.
@@ -56,19 +56,19 @@ language_status: "official"
 (4) Die Ergebnisse sind in dem in den Anlagen 1 bis 3 festgelegten Umfang unentgeltlich und frei zugänglich auf der Website der Bundesanstalt zu veröffentlichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40261523","since":"2024-04-24"} -->
+<!-- {"label":"§ 5","id":"NOR40261523","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Kostenersatz**
 § 5. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie leistet der Bundesanstalt für die Erstellung der Statistiken über Straßenverkehrsunfälle mit Personenschaden nach dieser Verordnung einen jährlichen Kostenersatz gemäß § 32 des Bundesstatistikgesetzes 2000 für das Berichtsjahr 2024 in der Höhe von 451.334,60 Euro. Dieser Betrag ist für die folgenden Berichtsjahre jährlich auf der Basis des von der Bundesanstalt Statistik Österreich ermittelten Verbraucherpreisindex 2020 bzw. des allenfalls an dessen Stelle tretenden Index zu valorisieren und auf volle Euro zu runden. Die jährliche Wertanpassung erfolgt jeweils im Monat Februar eines Jahres, wobei die Veränderungsrate des Vorjahres für die Valorisierung herangezogen wird. Die Auszahlung des Kostenersatzes erfolgt im jeweils laufenden Berichtsjahr in vierteljährlichen Raten. Im Jahr 2028 sind die Kosten für die Bundesanstalt für die Erstellung der Statistiken über Straßenverkehrsunfälle mit Personenschaden nach dieser Verordnung einer Evaluierung zu unterziehen, welche im Umfang der Evaluierung aus dem Jahr 2023 gleicht, und durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Inneres und dem Bundeskanzler für die Berichtsjahre ab 2029 neu festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40261524","since":"2024-04-24"} -->
+<!-- {"label":"§ 6","id":"NOR40261524","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Außerkrafttreten**
 § 6. Diese Verordnung tritt mit 30. September 2029 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40261525","since":"2024-04-24"} -->
+<!-- {"label":"Anl. 1","id":"NOR40261525","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Anlage 1**
 **Hauptergebnisse zu den quartalsweisen Statistiken:**
@@ -80,7 +80,7 @@ Die quartalsweisen Statistiken (1. Quartal und die kumulierten Quartale 1-3) umf
 - ● Unfälle mit schweren Lkw
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40261526","since":"2024-04-24"} -->
+<!-- {"label":"Anl. 2","id":"NOR40261526","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Anlage 2**
 **Hauptergebnisse zu den jährlichen und halbjährlichen Statistiken:**
@@ -94,7 +94,7 @@ Die jährlichen und halbjährlichen Statistiken umfassen Periodenvergleiche mit 
 - ● (Tödliche) Unfälle nach Hauptunfallursachen
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40261527","since":"2024-04-24"} -->
+<!-- {"label":"Anl. 3","id":"NOR40261527","since":"2024-04-24","until":"2029-09-30"} -->
 
 **Anlage 3**
 **Detailergebnisse zu den jährlichen Statistiken:**

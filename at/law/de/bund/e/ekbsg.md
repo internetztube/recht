@@ -13,14 +13,14 @@ language_status: "official"
 # Energiekrisenbeitrag-Strom
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40268819","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40268819","since":"2025-04-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Dem Energiekrisenbeitrag-Strom (im Folgenden EKBS) unterliegt die Veräußerung von im Inland erzeugtem Strom aus Windenergie, Solarenergie (Solarthermie und Fotovoltaik), Erdwärme, Wasserkraft, Abfall, Braunkohle, Steinkohle, Erdölerzeugnissen, Torf und Biomasse-Brennstoffen ausgenommen Biomethan, durch den Stromerzeuger einschließlich der Realisierung von Veräußerungsrechten auf Strom.
 (2) Der EKB-S ist eine ausschließliche Bundesabgabe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40269945","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 2","id":"NOR40269945","since":"2025-07-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Befreiungen**
 § 2. Vom EKBS sind befreit
@@ -31,7 +31,7 @@ language_status: "official"
 - 5. die Veräußerung von Strom, der in inländischen Pumpspeicherkraftwerken erzeugt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40268821","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40268821","since":"2025-04-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Höhe des Beitrags**
 § 3. (1) Bemessungsgrundlage für den EKB-S ist
@@ -61,7 +61,7 @@ Die Bemessungsgrundlage beinhaltet auch das Ergebnis von derivativen Kontrakten,
 (6) Der EKBS stellt eine abzugsfähige Betriebsausgabe dar (§ 4 Abs. 4 Einkommensteuergesetz 1988 – EStG 1988, BGBl. Nr. 400/1988).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40269946","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40269946","since":"2025-07-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Absetzbetrag für begünstigte Investitionen**
 § 4. (1) Vom gemäß § 3 ermittelten EKB-S kann ein Absetzbetrag für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz abgezogen werden. Voraussetzung dafür ist, dass Anschaffungs- oder Herstellungskosten von begünstigten Investitionsgütern in den Erhebungszeiträumen 1 bis 7 anfallen. Erstreckt sich die Anschaffung oder Herstellung von begünstigten Investitionsgütern über einen dieser Zeiträume hinaus, kann der Absetzbetrag auch für in den jeweiligen Zeiträumen anfallende Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
@@ -75,7 +75,7 @@ die Obergrenze von 180 Euro nicht überschritten werden darf.
 (3) Der Absetzbetrag kann im Rahmen der Selbstberechnung vom fälligen Betrag (§ 5 Abs. 3) abgezogen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40268823","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40268823","since":"2025-04-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Beitragsschuldner, Entstehung und Fälligkeit des Beitrags**
 § 5. (1) Beitragsschuldner ist
@@ -95,7 +95,7 @@ die Obergrenze von 180 Euro nicht überschritten werden darf.
 (4) Die Fälligkeit eines gemäß § 201 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, festgesetzten EKBS richtet sich nach Abs. 3.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40268824","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40268824","since":"2025-04-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Erhebung des Beitrags**
 § 6. (1) Die Erhebung des Beitrags obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
@@ -104,13 +104,13 @@ Die Vorauszahlung ist zu diesem Zeitpunkt unter Erteilung einer Verrechnungsweis
 (3) Der Beitragsschuldner hat den Beitrag unter Anrechnung der geleisteten Vorauszahlung (Restzahlung) selbst zu berechnen und am Fälligkeitstag (§ 5 Abs. 3) an das zuständige Finanzamt zu entrichten. Ist die Beitragsschuld kleiner als der anzurechnende Vorauszahlungsbetrag, ist der Unterschiedsbetrag gutzuschreiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40250102","since":"2022-12-01"} -->
+<!-- {"label":"§ 7","id":"NOR40250102","since":"2022-12-01","until":"2030-03-31"} -->
 
 **Plausibilitätsprüfung**
 § 7. Die Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (EControl) hat auf Ersuchen des zuständigen Finanzamtes oder des Bundesfinanzgerichts im Anlassfall eine Plausibilitätsprüfung hinsichtlich einer allfälligen Beitragsschuldnerschaft sowie hinsichtlich der korrekten Höhe des durch den Beitragsschuldner selbst berechneten Beitrags vorzunehmen. Die EControl ist dazu befugt, in alle Daten und Unterlagen des Beitragsschuldners Einsicht zu nehmen und Auskünfte darüber vom Beitragsschuldner anzufordern. Vom Beitragsschuldner sind der EControl innerhalb von sechs Wochen alle Auskünfte zu beantworten sowie alle angefragten Unterlagen vorzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40268825","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 8","id":"NOR40268825","since":"2025-04-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Aufzeichnungs- und Übermittlungspflichten**
 § 8. (1) Der Beitragsschuldner ist verpflichtet, Aufzeichnungen zu führen, aus denen sich die Veräußerung von Strom, der Einkauf von Strom, das Eingehen und die Realisierung von Strombezugs- und -veräußerungsrechten, die nach § 3 relevanten Veräußerungserlöse sowie die Voraussetzungen für die Inanspruchnahme des Absetzbetrages nach § 4 ergeben.
@@ -118,7 +118,7 @@ Die Vorauszahlung ist zu diesem Zeitpunkt unter Erteilung einer Verrechnungsweis
 (Anm.: Abs. 3 aufgehoben durch Art. 8 Z 16, BGBl. I Nr. 7/2025)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40268826","since":"2025-04-01","amended_by":"BGBl. I Nr. 7/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40268826","since":"2025-04-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 7/2025"} -->
 
 **Verordnungsermächtigungen**
 § 9. (1) Der Bundesminister für Finanzen wird im Einvernehmen mit dem für Energie zuständigen Bundesminister ermächtigt
@@ -129,7 +129,7 @@ mit Verordnung näher zu konkretisieren.
 (2) Verordnungen aufgrund dieses Bundesgesetzes dürfen auch rückwirkend in Kraft gesetzt werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40269947","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40269947","since":"2025-07-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Vollziehung**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist
@@ -141,7 +141,7 @@ betraut.
 (3) Soweit in diesem Bundesgesetz auf andere Gesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40269948","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 11","id":"NOR40269948","since":"2025-07-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit 1. Dezember 2022 in Kraft.
@@ -151,7 +151,7 @@ betraut.
 (5) § 2 Z 2, § 4 Abs. 1, 2a und 2b sowie § 10 Abs. 1a zweiter Satz in der Fassung des Budgetbegleitgesetzes 2025, BGBl. I Nr. 25/2025, treten mit 1. Juli 2025 in Kraft, wobei § 2 Z 2 und § 4 Abs. 1 ab 1. April 2025 und die weiteren Bestimmungen ab 2. Mai 2025 anzuwenden sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40269949","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40269949","since":"2025-07-01","until":"2030-03-31","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Außerkrafttreten**
 § 12. Dieses Bundesgesetz tritt mit Ablauf des 31. März 2030 außer Kraft. Es ist jedoch auf Veräußerungen von Strom, die vor dem 1. April 2030 getätigt wurden, und zur Erfüllung von Verpflichtungen insbesondere nach § 5, § 6 Abs. 3 und § 8 wie auch auf Prüfungen nach § 7 weiterhin anzuwenden.

@@ -1,0 +1,60 @@
+# Dienstausweise (BMLFUW)
+
+Ordinance, first published BGBl. II Nr. 100/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006253) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstausweise-bmlfuw.md)
+
+## § 1 Dienstausweise (BMLFUW)
+**Anwendungsbereich**
+§ 1. (1) Diese Verordnung ist auf alle Bedienstete des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (im folgenden BMLFUW genannt) und seine nachgeordneten Dienststellen anzuwenden.
+(2) Bedienstete im Sinne dieser Verordnung sind Beamtinnen und Beamte in einem öffentlich-rechtlichen Dienstverhältnis und Bedienstete nach dem Vertragsbedienstetengesetz 1948, die in einem aufrechten Dienstverhältnis zum BMLFUW bzw. seinen nachgeordneten Dienststellen stehen.
+Version since 2009-04-04
+
+## § 2 Dienstausweise (BMLFUW)
+**Dienstausweis**
+§ 2. Der Dienstausweis dient dem Nachweis der Identität der Inhaberin oder des Inhabers sowie der Berechtigung als Organ der ausstellenden Behörde, für diese tätig zu werden.
+Version since 2009-04-04
+
+## § 3 Dienstausweise (BMLFUW)
+§ 3. (1) Der Dienstausweis ist eine beidseitig bedruckte Kunststoffkarte.
+(2) Dienstausweise sind geeignet, sie auch mit der Funktion einer Bürgerkarte gemäß § 2 Z 10 E Government-Gesetz, BGBl. I. Nr. 10/2004 auszustatten.
+Version since 2009-04-04
+
+## § 4 Dienstausweise (BMLFUW)
+§ 4. Aktiven Bediensteten des BMLFUW und seiner nachgeordneten Dienststellen ist zum Nachweis ihrer dienstlichen Verwendung nach Maßgabe der nachfolgenden Bestimmungen ein Dienstausweis auszustellen, sofern dienstliche Gründe nicht entgegenstehen.
+Version since 2009-04-04
+
+## § 5 Dienstausweise (BMLFUW)
+§ 5. Sofern keine dienstlichen Gründe entgegenstehen, haben sich die Bediensteten unaufgefordert vor jeder Außendiensthandlung oder über Verlangen im Parteienverkehr mit ihrem Dienstausweis auszuweisen.
+Version since 2009-04-04
+
+## § 6 Dienstausweise (BMLFUW)
+§ 6. Treten Umstände ein, die eine Änderung der auf dem Dienstausweis aufgedruckten Daten erforderlich machen, ist der Dienstausweis einzuziehen und eine neuerliche Ausstellung zu veranlassen.
+Version since 2009-04-04
+
+## § 7 Dienstausweise (BMLFUW)
+§ 7. (1) Bei Verlust oder Diebstahl des Dienstausweises hat die Bedienstete oder der Bedienstete umgehend die Sperre bzw. den Widerruf des Dienstausweises und aller Berechtigungen zu veranlassen.
+(2) Scheidet eine öffentlich-rechtlich Bedienstete oder ein öffentlich-rechtlich Bediensteter aus dem Dienststand bzw. eine Bedienstete oder ein Bediensteter aus dem privatrechtlichen Dienstverhältnis aus, ist der Dienstausweis einzuziehen. Gleichzeitig sind alle damit verbundenen Berechtigungen zu widerrufen.
+Version since 2009-04-04
+
+## § 8 Dienstausweise (BMLFUW)
+**Inhalt**
+§ 8. (1) Der Dienstausweis hat folgende Daten zu enthalten:
+- 1. Vorderseite (Bildseite)
+  - a) Schriftzug „Dienstausweis Republik Österreich“,
+  - b) Bundeswappen,
+  - c) Lichtbild,
+  - d) Schriftzug „Behörde“: BM f. Land u Forstwirtsch. Umwelt u. Wasserwirtschaft,
+  - e) Schriftzug „Personalnummer“ und die Personalnummer.
+- 2. Rückseite (Chipseite)
+  - a) Chip,
+  - b) Schriftzug „Ausstellungsdatum“ und das Ausstellungsdatum,
+  - c) Akademischer Grad,
+  - d) Zuname und Vorname,
+  - e) Schriftzug „Geburtsdatum“ und das betreffende Datum,
+  - f) Aufgedruckte Unterschrift des Inhabers,
+  - g) Schriftzug „a.sign.premium“ und Kartennummer des Dienstausweises,
+  - h) Schriftzug „Gebührenbefr. § 2 GebG.“,
+(2) Ferner kann der Dienstausweis auf der Vorderseite (Bildseite) die Bezeichnung der Funktion und/oder einer bestimmten Befugnis beinhalten.
+Version since 2009-04-04
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

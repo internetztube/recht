@@ -42,7 +42,7 @@ language_status: "official"
 (8) Um sicherzustellen, dass dem Fonds bei seiner Aufgabenwahrnehmung multi- und transdisziplinäre Zugänge ermöglicht werden, legt das Kuratorium auf Vorschlag des Komitees inhaltliche Schwerpunkte für einen ein- oder mehrjährigen Zeitraum in den Richtlinien gemäß Abs. 7 für die Gewährung von Geldleistungen gemäß Abs. 3 fest. Es hat in diesem Fall auch festzulegen, welcher Anteil der für die Unterstützung von Projekten zur Verfügung stehenden Mittel (Abs. 3) für die jeweiligen Schwerpunkte zu verwenden ist, wobei dieser Anteil mindestens 30% und maximal 50% der zur Verfügung stehenden Mittel zu betragen hat. Die Praxis des Fonds betreffend die Festsetzung von Schwerpunkten ist jährlich durch das Kuratorium zu evaluieren. Nähere Vorschriften über diese Evaluierung werden in den Richtlinien gemäß Abs. 7 erlassen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40257219","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
+<!-- {"label":"§ 2a","id":"NOR40257219","since":"2024-01-01","until":"2027-11-30","next_from":"2027-12-01","next_id":"NOR40257227","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 § 2a. (1) Der Fonds hat weiters folgende Aufgaben:
 - 1. Die Verwertung der gemäß § 2 Abs. 1 Z 2 des Bundesgesetzes über die Rückgabe von Kunstgegenständen aus den österreichischen Bundesmuseen und Sammlungen, BGBl. I Nr. 181/1998, übereigneten Kunstgegenstände;

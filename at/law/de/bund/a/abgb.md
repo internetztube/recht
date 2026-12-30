@@ -1426,7 +1426,7 @@ persönlich zu belehren. Der Notar, der Rechtsanwalt oder der Mitarbeiter des Er
 (2) Eine Person, die das Gericht zum gerichtlichen Erwachsenenvertreter bestellen will, hat alle Umstände, die sie dafür ungeeignet erscheinen lassen, dem Gericht unverzüglich mitzuteilen. Treten solche Umstände nach der Bestellung ein, so hat sie diese ebenso unverzüglich offen zu legen. Unterlässt sie diese Mitteilung schuldhaft, so haftet sie für alle der volljährigen Person daraus entstehenden Nachteile.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40269689","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 274","id":"NOR40269689","since":"2025-07-01","until":"2028-12-31","next_from":"2029-01-01","next_id":"NOR40272240","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 274. (1) Zum Erwachsenenvertreter ist vorrangig mit deren Zustimmung die Person zu bestellen, die aus einer Vorsorgevollmacht, einer Vereinbarung einer gewählten Erwachsenenvertretung oder einer Erwachsenenvertreter-Verfügung hervorgeht.
 (2) Ist eine solche Person nicht verfügbar oder geeignet, so ist mit deren Zustimmung eine der volljährigen Person nahestehende und für die Aufgabe geeignete Person zu bestellen.
@@ -1435,7 +1435,7 @@ persönlich zu belehren. Der Notar, der Rechtsanwalt oder der Mitarbeiter des Er
 (Anm.: Abs. 5 aufgehoben durch Art. 16 Z 2, BGBl. I Nr. 25/2025)
 
 ## § 275
-<!-- {"label":"§ 275","id":"NOR40269690","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 275","id":"NOR40269690","since":"2025-07-01","until":"2028-12-31","next_from":"2029-01-01","next_id":"NOR40272241","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 § 275. (1) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) ist vor allem dann zum Erwachsenenvertreter zu bestellen, wenn die Besorgung der Angelegenheiten vorwiegend Rechtskenntnisse erfordert, ein Erwachsenenschutzverein (§ 1 ErwSchVG) vor allem dann, wenn sonst besondere Anforderungen mit der Erwachsenenvertretung verbunden sind.
 (2) Ein Notar (Notariatskandidat) oder Rechtsanwalt (Rechtsanwaltsanwärter) kann die Übernahme einer gerichtlichen Erwachsenenvertretung ablehnen, wenn

@@ -1,0 +1,10 @@
+# Neufestsetzung einer Pauschalvergütung des Bundes für Leistungen der nach § 45 RAO bestellten Rechtsanwältinnen und Rechtsanwälte
+
+Ordinance, first published BGBl. II Nr. 30/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/neufestsetzung-einer-pauschalverguetung-des-bundes-20012167.md)
+
+## Art. 1 Neufestsetzung einer Pauschalvergütung des Bundes für Leistungen der nach § 45 RAO bestellten Rechtsanwältinnen und Rechtsanwälte
+Die Höhe der vom Bund nach § 47 Abs. 1 und 3 RAO zu zahlenden Pauschalvergütung für Leistungen der nach § 45 RAO bestellten Rechtsanwältinnen und Rechtsanwälte wird für das Jahr 2023 sowie die folgenden Jahre mit 23 000 000 Euro jährlich festgesetzt.
+Version since 2023-02-02
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

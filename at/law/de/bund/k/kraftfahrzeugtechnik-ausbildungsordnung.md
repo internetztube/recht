@@ -13,7 +13,7 @@ language_status: "official"
 # Kraftfahrzeugtechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40224159","since":"2020-06-25"} -->
+<!-- {"label":"§ 1","id":"NOR40224159","since":"2020-06-25","until":"2026-12-31"} -->
 
 **Lehrberuf Kraftfahrzeugtechnik**
 § 1. (1) Der Lehrberuf Kraftfahrzeugtechnik ist als Modullehrberuf eingerichtet.
@@ -39,7 +39,7 @@ language_status: "official"
 (7) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40151337","since":"2015-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40151337","since":"2015-01-01","until":"2026-12-31"} -->
 
 **Berufsprofil**
 § 2. (1) Im Grundmodul und Hauptmodul Personenkraftwagentechnik ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
@@ -77,7 +77,7 @@ language_status: "official"
 - 4. Durchführen von Prüf-, Ausbau-, Montage-, Instandsetzungs- und Wartungsarbeiten an Hochvolt-Komponente unter Anwendung der Sicherheitskonzepte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40224160","since":"2020-06-25"} -->
+<!-- {"label":"§ 3","id":"NOR40224160","since":"2020-06-25","until":"2026-12-31"} -->
 
 **Berufsbild**
 § 3. (1) Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -232,7 +232,7 @@ language_status: "official"
 (4) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, und der KJBG-VO, BGBl. II Nr. 436/1998, jeweils in der geltenden Fassung, zu entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40102720","since":"2011-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40102720","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
@@ -242,7 +242,7 @@ language_status: "official"
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40102721","since":"2011-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40102721","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Theoretische Prüfung**
 Allgemeine Bestimmungen
@@ -252,7 +252,7 @@ Allgemeine Bestimmungen
 (4) Die schriftlichen Arbeiten des Kandidaten sind entsprechend zu kennzeichnen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40102722","since":"2011-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40102722","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Kraftfahrzeugtechnik**
 § 6. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
@@ -264,7 +264,7 @@ Allgemeine Bestimmungen
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40102723","since":"2011-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40102723","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Mechanische Technologie**
 § 7. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
@@ -276,7 +276,7 @@ Allgemeine Bestimmungen
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40102724","since":"2011-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40102724","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Angewandte Mathematik**
 § 8. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
@@ -288,7 +288,7 @@ Allgemeine Bestimmungen
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40102725","since":"2011-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40102725","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Fachzeichnen**
 § 9. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
@@ -298,7 +298,7 @@ Allgemeine Bestimmungen
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40102726","since":"2011-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40102726","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -313,7 +313,7 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (6) Die Prüfarbeit ist nach sieben Stunden, sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurden, nach neun Stunden zu beenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40102727","since":"2011-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40102727","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Fachgespräch**
 § 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -321,26 +321,26 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (3) Das Fachgespräch soll für jeden Kandidaten 15 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder das Spezialmodul 25 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Kandidaten nicht möglich ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40151339","since":"2013-05-28"} -->
+<!-- {"label":"§ 12","id":"NOR40151339","since":"2013-05-28","until":"2030-12-31"} -->
 
 **Wiederholungsprüfung**
 § 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40102729","since":"2011-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40102729","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Zusatzprüfung**
 § 13. Nach erfolgreich abgelegter Lehrabschlussprüfung in zumindest einem Hauptmodul des Lehrberufs Kraftfahrzeugtechnik gemäß dieser Verordnung oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Kraftfahrzeugtechnik oder Kraftfahrzeugmechaniker kann eine Zusatzprüfung gemäß 27 Abs. 1 des Berufsausbildungsgesetzes in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Kraftfahrzeugtechnik gemäß dieser Verordnung abgelegt werden. Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf die Gegenstände Prüfarbeit und Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten die 10, 11 und 12 sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40102730","since":"2011-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40102730","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Übergangsbestimmungen**
 § 14. Personen, die die Lehrabschlussprüfung im Lehrberuf Kraftfahrzeugtechnik abgelegt haben, sind auf Grund des 24 Abs. 5 des Berufsausbildungsgesetzes unmittelbar zur Führung der Bezeichnung Kraftfahrzeugtechnik gemäß dieser Verordnung berechtigt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40102731","since":"2011-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40102731","since":"2011-01-01","until":"2030-12-31"} -->
 
 **Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
 § 15. (1) Gemäß 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen modularen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
@@ -354,7 +354,7 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40224162","since":"2020-06-25"} -->
+<!-- {"label":"§ 16","id":"NOR40224162","since":"2020-06-25","until":"2026-12-31"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen der 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Kraftfahrzeugtechnik treten mit 1. Mai 2009 in Kraft.

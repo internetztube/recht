@@ -1,0 +1,14 @@
+# Errichtung von örtlichen Tourismusverbänden (ERRICHTUNG-VON-OERTLICHEN-TOURISMUSVERBAENDEN-0356)
+
+State law, first published LGBl. Nr. 99/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-von-oertlichen-tourismusverbaenden-0356.md)
+
+## § 1 ERRICHTUNG-VON-OERTLICHEN-TOURISMUSVERBAENDEN-0356
+| Gemeinde | Ortsklasse |
+| Bildein | IV |
+| Kohfidisch | IV |
+| Neckenmarkt | IV |
+| Schattendorf | IV |
+Version since 1993-12-23
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

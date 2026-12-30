@@ -1,0 +1,10 @@
+# Errichtung einer weiteren Notarstelle in Salzburg
+
+Ordinance, first published BGBl. II Nr. 266/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007933) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-salzburg.md)
+
+## Art. 1 Errichtung einer weiteren Notarstelle in Salzburg
+Im Sprengel des Landesgerichtes Salzburg wird mit Wirksamkeit vom 1. Jänner 2013 eine weitere Notarstelle mit dem Amtssitz in Salzburg errichtet.
+Version since 2012-08-07
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

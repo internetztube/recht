@@ -23,7 +23,7 @@ language_status: "official"
 (3) Bei Eintritt einer wahrscheinlichen Insolvenz hat die Unternehmensleitung Schritte einzuleiten, um die Insolvenz abzuwenden und die Bestandfähigkeit sicherzustellen; dabei sind die Interessen der Gläubiger, der Anteilsinhaber und der sonstigen Interessenträger angemessen zu berücksichtigen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40236793","since":"2021-07-17"} -->
+<!-- {"label":"§ 2","id":"NOR40236793","since":"2021-07-17","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280790"} -->
 
 **Ausgenommene Schuldner**
 § 2. (1) Dieses Bundesgesetz ist auf folgende Schuldner nicht anzuwenden:

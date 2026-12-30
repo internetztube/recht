@@ -248,7 +248,7 @@ Der Bundeskanzler hat den Eintritt der genannten Bedingung im Bundesgesetzblatt 
 (6) Die Änderungen dieses Bundesgesetzes durch das Bundesgesetz BGBl. I Nr. 93/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40234830","since":"2021-06-05","amended_by":"BGBl. I Nr. 104/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40234830","since":"2021-06-05","next_from":"open","next_id":"NOR40216055","amended_by":"BGBl. I Nr. 104/2021"} -->
 
 **Übergangs- und sonstige Bestimmungen**
 § 18. (1) Die mit Inkrafttreten dieses Bundesgesetzes im Pflanzenschutzmittelregister gemäß § 22 PMG 1997 eingetragenen Pflanzenschutzmittel sind zugelassene oder genehmigte Pflanzenschutzmittel im Sinne dieses Bundesgesetzes.

@@ -57,7 +57,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273652","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40273652","since":"2026-01-01","until":"2027-01-01","next_from":"2027-01-01","next_id":"NOR40278288","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -113,7 +113,7 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40269513","since":"2026-01-01","amended_by":"BGBl. II Nr. 102/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40269513","since":"2026-01-01","until":"2027-01-01","next_from":"2027-01-01","next_id":"NOR40278289","amended_by":"BGBl. II Nr. 102/2025"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
 § 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden auf Grundlage der Referenzpreismethode gemäß Anlage 3 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
@@ -159,7 +159,7 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 - 2. für unterbrechbare Kapazitäten: 0,-- EUR/kWh/h
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273654","since":"2026-01-01","amended_by":"BGBl. II Nr. 306/2025"} -->
+<!-- {"label":"§ 7","id":"NOR40273654","since":"2026-01-01","until":"2027-01-01","next_from":"2027-01-01","next_id":"NOR40278290","amended_by":"BGBl. II Nr. 306/2025"} -->
 
 **Ausgleichszahlungen zwischen Fernleitungsnetzbetreibern**
 § 7. (1) Die Gas Connect Austria GmbH ist verpflichtet, an die TAG GmbH jährlich 54 149 240 Euro netto, höchstens jedoch im Ausmaß von 34% zu bezahlen. Die Ausgleichszahlung ist grundsätzlich in zwölf gleichen Teilbeträgen monatlich zu leisten; unterschreiten die Einnahmen der Gas Connect Austria GmbH in einem Monat die anteilige Ausgleichszahlung für diesen Monat, ist diese Differenz mit bisherigen Monatsüberhängen desselben Jahres zu begleichen und der allfällige offene Restbetrag für den nächsten Monat fortzuschreiben.

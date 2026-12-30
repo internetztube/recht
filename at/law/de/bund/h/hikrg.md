@@ -265,7 +265,7 @@ Die in Z 1 und 2 genannten Informationen können dem Verbraucher in Form von zus
 § 19. Der Verbraucher kann einen auf unbestimmte Zeit geschlossenen Kreditvertrag jederzeit kündigen. Für die Kündigung dürfen ihm keine Kosten verrechnet werden. Eine Kündigungsfrist ist abweichend von § 986 Abs. 2 ABGB nur dann einzuhalten, wenn sie im Vertrag vereinbart wurde und einen Monat nicht übersteigt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40239159","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40239159","since":"2022-07-08","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279827","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Vorzeitige Rückzahlung**
 § 20. (1) Der Kreditnehmer hat das jederzeit ausübbare Recht, den Kreditbetrag vor Ablauf der bedungenen Zeit zum Teil oder zur Gänze zurückzuzahlen. Die vorzeitige Rückzahlung des gesamten Kreditbetrags samt Zinsen gilt als Kündigung des Kreditvertrags. Die vom Kreditnehmer zu zahlenden Zinsen verringern sich bei vorzeitiger Kreditrückzahlung entsprechend dem dadurch verminderten Außenstand und gegebenenfalls entsprechend der dadurch verkürzten Vertragsdauer; die Kosten verringern sich verhältnismäßig.

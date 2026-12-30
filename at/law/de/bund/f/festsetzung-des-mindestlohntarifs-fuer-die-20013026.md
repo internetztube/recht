@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Vorarlberg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273016","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273016","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Vorarlberg**
@@ -27,7 +27,7 @@ language_status: "official"
 - 3. fachlich: nur für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser mit Wohnungen und sonstigen Räumlichkeiten) durch die unter Z 2 genannten Personen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273017","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273017","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Betreuung von Aufzügen**
 § 2. (1) Die unter § 1 Z 2 genannten Personen erhalten, falls sie mit der Betreuung eines Aufzuges beauftragt wurden, monatlich von der Auftraggeberin bzw. vom Auftraggeber jeweils folgende Pauschalbeträge:
@@ -36,7 +36,7 @@ language_status: "official"
 (2) Unter Betreuung eines Aufzuges ist die tägliche Überprüfung (Prüfungsfahrt) sowie die notwendige Reinigung des Aufzuges und des Maschinenhauses zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273018","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273018","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Freizeiteinrichtungen**
 § 3. (1) Für die Betreuung von Terrassenbädern, Hallenbädern und Saunen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 20,31 € zu errechnen ist. Für unbedingt notwendige Betreuung und Pflege, die auftragsgemäß an Sonn- und Feiertagen durchgeführt werden muss, gebührt das Zweifache des Stundenlohnes.
@@ -44,7 +44,7 @@ language_status: "official"
 (3) Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273019","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273019","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Grünflächen und Gartenanlagen**
 § 4. (1) Für das Reinigen (z. B. Entfernen von Papierabfällen) gebühren 0,4694 €, für das Bewässern 0,4694 € und für das maschinelle Mähen samt Entfernen des Grases 0,6704 € je Quadratmeter Grünfläche jährlich, aufgeteilt auf zwölf Monatsbeträge.
@@ -52,7 +52,7 @@ language_status: "official"
 (3) Die sich aus Abs. 1 ergebende Summe ist kaufmännisch auf Cent zu runden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273020","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273020","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Betreuung von Warmwasser- und Zentralheizungsanlagen**
 § 5. (1) Für die Betreuung von Warmwasser- und Zentralheizungsanlagen gebührt während der tatsächlichen Betriebsdauer ein monatlicher Pauschalbetrag von 333,75 €.
@@ -67,13 +67,13 @@ language_status: "official"
 (10) Für die Durchführung von zusätzlich angeordneten Betreuungsarbeiten (z. B. Zwischen- und Pumpstationen usw.) sowie allfällige Reparaturarbeiten einfacher Art an der Anlage selbst oder an den dazugehörigen Teilen gebührt für jede Arbeitsstunde zusätzlich ein Betrag von 16,57 €.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273021","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273021","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Tief- und Palettengaragen**
 § 6. Für die Reinigung der Tief- und Palettengaragen, einschließlich der (allenfalls) notwendigen Wartung und Beaufsichtigung der in diesen Anlagen vorhandenen technischen Einrichtungen gebührt pro Quadratmeter der zu reinigenden Boden(Nutz-)fläche monatlich ein Entgelt in der in § 2 Abs. 1 Z 2 des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger, M 14/2025/XXVI/99/14, festgesetzten Höhe.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273022","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273022","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Entgelt für Hausarbeiterinnen und Hausarbeiter**
 § 7. (1) Personen, die nicht dem Hausbesorgergesetz unterliegen, gebührt für die Durchführung von Arbeiten im Rahmen der Normalarbeitszeit (§ 3 Arbeitszeitgesetz) ein Stundenlohn, und zwar für
@@ -84,7 +84,7 @@ language_status: "official"
 (4) Wird eine Arbeitsbereitschaft vereinbart, gebühren pro Stunde 50% des jeweiligen Stundenlohnes.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40273023","since":"2026-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40273023","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 8. (1) Den unter § 1 Z 2 genannten Personen gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -92,13 +92,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebührt der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40273024","since":"2026-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40273024","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 9. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40273025","since":"2026-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40273025","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 10. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 3. Dezember 2024, M 15/2024/XXVI/99/15, BGBl. II Nr. 339/2024, und tritt mit 1. Jänner 2026 in Kraft.

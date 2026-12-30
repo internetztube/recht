@@ -13,7 +13,7 @@ language_status: "official"
 # Investitionsprämiengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40234385","since":"2021-05-29","amended_by":"BGBl. I Nr. 95/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40234385","since":"2021-05-29","until":"2029-12-30","amended_by":"BGBl. I Nr. 95/2021"} -->
 
 **Gegenstand der Förderung, Abwicklung**
 § 1. (1) Gegenstand des Förderungsprogrammes des Bundes ist die Schaffung eines Anreizes für Unternehmen, in und nach der COVID-19 Krise in das Anlagevermögen zu investieren. Die Förderung wird in Form eines Zuschusses gewährt.
@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die liquiden Mittel werden der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung auf Anforderung bedarfsgerecht zur Verfügung gestellt. Hiefür werden maximal 7,8 Milliarden Euro zur Verfügung gestellt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40231562","since":"2021-03-26","amended_by":"BGBl. I Nr. 52/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40231562","since":"2021-03-26","until":"2029-12-30","amended_by":"BGBl. I Nr. 52/2021"} -->
 
 **COVID-19 Investitionsprämie**
 § 2. (1) Gefördert werden materielle und immaterielle aktivierungspflichtige Neuinvestitionen in das abnutzbare Anlagevermögen eines Unternehmens an österreichischen Standorten, für die zwischen dem 1. September 2020 und 28. Februar 2021 diese Förderung beantragt werden kann. Erste Maßnahmen im Zusammenhang mit der Investition müssen zwischen 1. August 2020 und 31. Mai 2021 gesetzt werden.
@@ -31,7 +31,7 @@ language_status: "official"
 (5) Die Investitionsprämie beträgt 7 % der Neuinvestitionen gemäß Abs. 1. Bei Neuinvestitionen in den Bereichen Digitalisierung, Ökologisierung und Gesundheit/Life-Science beträgt die Investitionsprämie 14 %.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225229","since":"2020-07-25"} -->
+<!-- {"label":"§ 3","id":"NOR40225229","since":"2020-07-25","until":"2029-12-30"} -->
 
 **Förderungsrichtlinie**
 § 3. (1) Die Bundesministerin für Digitalisierung und Wirtschaftsstandort wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eine Richtlinie für die Abwicklung der COVID-19 Investitionsprämie zu erlassen. Die Richtlinie hat insbesondere folgende Punkte zu enthalten:
@@ -52,14 +52,14 @@ language_status: "official"
 (2) Die Förderungsrichtlinie wird auf der Homepage des Bundesministeriums für Digitalisierung und Wirtschaftsstandort veröffentlicht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40225230","since":"2020-07-25"} -->
+<!-- {"label":"§ 4","id":"NOR40225230","since":"2020-07-25","until":"2029-12-30"} -->
 
 **Datenübermittlung zur Abwicklung und Kontrolle der COVID-19 Investitionsprämie**
 § 4. (1) Der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung sind zum Zwecke der Abwicklung und Kontrolle von Förderungen nach diesem Bundesgesetz von den Abgabenbehörden die erforderlichen Auskünfte zu erteilen.
 (2) Der Bundesminister für Finanzen hat der Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung – unter Beachtung der datenschutzrechtlichen Regelungen – auf ihre Anfrage unter Verwendung einer elektronischen Schnittstelle soweit verfügbar Daten zu übermitteln, die für die Kontrolle des Zuschusses notwendig sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273284","since":"2025-12-30","amended_by":"BGBl. I Nr. 108/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40273284","since":"2025-12-30","until":"2029-12-30","amended_by":"BGBl. I Nr. 108/2025"} -->
 
 **Schlussbestimmungen**
 § 5. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31.12.2029 außer Kraft.

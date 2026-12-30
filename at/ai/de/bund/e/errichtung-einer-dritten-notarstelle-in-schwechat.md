@@ -1,0 +1,10 @@
+# Errichtung einer dritten Notarstelle in Schwechat
+
+Ordinance, first published BGBl. II Nr. 191/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-schwechat.md)
+
+## Art. 1 Errichtung einer dritten Notarstelle in Schwechat
+Im Sprengel des Landesgerichtes Korneuburg wird mit Wirksamkeit vom 1. Oktober 2001 eine weitere Notarstelle mit dem Amtssitz in Schwechat errichtet.
+Version since 2001-05-18
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

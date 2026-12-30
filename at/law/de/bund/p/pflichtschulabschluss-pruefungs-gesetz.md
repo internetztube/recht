@@ -13,7 +13,7 @@ language_status: "official"
 # Pflichtschulabschluss-Prüfungs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40212137","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40212137","since":"2019-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279804","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Regelungsinhalt und Regelungszweck**
 § 1. (1) Dieses Bundesgesetz regelt den Erwerb der mit dem erfolgreichen Abschluss der 8. Schulstufe bzw. der erfolgreichen Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht verbundenen Berechtigungen durch Jugendliche und Erwachsene, welche den Pflichtschulabschluss nicht im Rahmen des Schulbesuches oder sonst durch Externistenprüfungen erlangt haben und die Voraussetzungen für die Zulassung zur Prüfung (§ 2) erfüllen.
@@ -26,7 +26,7 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
 (5) Nach erfolgreicher Absolvierung der Pflichtschulabschluss-Prüfung können zusätzliche Teilprüfungen über jene Prüfungsgebiete gemäß § 3 Abs. 1 Z 4 abgelegt werden, deren erfolgreiche Absolvierung gemäß der auf Grund des Abs. 4 ergangenen Verordnung im Hinblick auf den beabsichtigten weiterführenden Schulbesuch erforderlich ist. Auf zusätzliche Teilprüfungen zur Pflichtschulabschluss-Prüfung finden die nachstehenden Bestimmungen über die Pflichtschulabschluss-Prüfung bzw. über Teilprüfungen derselben sinngemäß Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230931","since":"2021-01-08","amended_by":"BGBl. I Nr. 20/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40230931","since":"2021-01-08","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279805","amended_by":"BGBl. I Nr. 20/2021"} -->
 
 **Zulassung zur Pflichtschulabschluss-Prüfung**
 § 2. (1) Zur Pflichtschulabschluss-Prüfung sind Personen auf Antrag zuzulassen, die am Tag des Antretens zur Pflichtschulabschluss-Prüfung oder zur ersten Teilprüfung derselben das 16. Lebensjahr vollendet und die 8. Schulstufe nach dem Lehrplan der Hauptschule, der Neuen Mittelschule, der Mittelschule, der Polytechnischen Schule oder der 4. oder einer höheren Klasse der allgemein bildenden höheren Schule nicht oder nicht erfolgreich abgeschlossen haben.
@@ -43,7 +43,7 @@ verbundenen Berechtigungen erlangt, wobei nach den Erfordernissen der verschiede
 (5) Nach der Zulassung zur Pflichtschulabschluss-Prüfung ist ein Wechsel der Prüfungskommission nicht mehr zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40280042","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40280042","since":"2026-07-30","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279806","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **Prüfungsgebiete der Pflichtschulabschluss-Prüfung**
 § 3. (1) Die Pflichtschulabschluss-Prüfung umfasst thematisch und didaktisch erwachsenengerecht abgefasste Aufgabenstellungen in folgenden Prüfungsgebieten:
@@ -73,7 +73,7 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (3) Die Prüfer oder Prüferinnen für die einzelnen Teilprüfungen sind vom Vorsitzenden oder von der Vorsitzenden zu bestellende Lehrer oder Lehrerinnen der betreffenden Schule.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40197029","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40197029","since":"2018-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279807","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Durchführung der Pflichtschulabschluss-Prüfung**
 § 5. (1) Die Pflichtschulabschluss-Prüfung kann nach Wahl des Prüfungskandidaten oder der Prüfungskandidatin an einem Prüfungstermin oder in Teilprüfungen an verschiedenen Prüfungsterminen abgelegt werden. Die Festlegung der Prüfungstermine hat durch den Vorsitzenden oder die Vorsitzende zu erfolgen, wobei Wünschen des Prüfungskandidaten oder der Prüfungskandidatin nach Möglichkeit zu entsprechen ist.
@@ -84,7 +84,7 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (6) Der Schulleiter oder die Schulleiterin oder bei Schulen, die an einem Schulcluster beteiligt sind, der Leiter oder die Leiterin des Schulclusters hat einen Schriftführer oder eine Schriftführerin mit der Protokollführung zu beauftragen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40212140","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40212140","since":"2020-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279808","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Beurteilung von Teilprüfungen sowie Gesamtbeurteilung der Pflichtschulabschluss-Prüfung**
 § 6. (1) Die Beurteilung der bei den einzelnen Teilprüfungen gemäß § 3 Abs. 1 Z 1 bis 4 erbrachten Leistungen hat durch den Vorsitzenden oder die Vorsitzende nach Einholen eines Beurteilungsvorschlages des Prüfers oder der Prüferin zu erfolgen. Die bei der Teilprüfung gemäß § 3 Abs. 1 Z 5 erbrachten Leistungen sind in Form einer Leistungsbeschreibung zu bewerten.
@@ -97,7 +97,7 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 - 2. im Rahmen des Prüfungsgebietes gemäß § 3 Abs. 1 Z 5 ein Portfolio vorgelegt und präsentiert wurde.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40141539","since":"2012-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40141539","since":"2012-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279809"} -->
 
 **Zeugnis über die Pflichtschulabschluss-Prüfung / Teilprüfungszeugnis**
 § 7. (1) Die Leistungen des Prüfungskandidaten oder der Prüfungskandidatin sind bei Ablegung von Teilprüfungen der Pflichtschulabschluss-Prüfung in Teilprüfungszeugnissen je absolvierter Teilprüfung zu beurkunden.
@@ -105,7 +105,7 @@ Die Prüfungsgebiete gemäß lit. a bis d können nach Wahl des Prüfungskandida
 (3) Die Teilprüfungszeugnisse gemäß Abs. 1 sowie das Zeugnis über die Pflichtschulabschluss-Prüfung gemäß Abs. 2 sind entsprechend den Anlagen 1 und 2 zu diesem Bundesgesetz auf dem für öffentliche Schulen vorgesehenen Unterdruckpapier zu gestalten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40212141","since":"2019-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40212141","since":"2019-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279810","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Lehrgänge zur Vorbereitung auf die Pflichtschulabschluss-Prüfung**
 § 8. (1) Auf Antrag einer Einrichtung der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt ist, oder einer öffentlichen Schule im Rahmen der Teilrechtsfähigkeit (Rechtsträger) kann das zuständige Regierungsmitglied einen Lehrgang als zur Vorbereitung auf die Pflichtschulabschluss-Prüfung geeignet anerkennen.
@@ -117,7 +117,7 @@ Als Vortragende in Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Pr
 (4) Die Anerkennung erfolgt durch Bescheid. Vor der Anerkennung ist die örtlich zuständige Bildungsdirektion zu hören. Die Anerkennung ist gemeinsam mit dem Lehr- oder Studienplan, der dem anerkannten Lehrgang zu Grunde liegt, durch den Rechtsträger gemäß Abs. 1 auf geeignete Weise kund zu machen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40197031","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40197031","since":"2019-01-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279811","amended_by":"BGBl. I Nr. 138/2017"} -->
 
 **Prüfungen an Lehrgängen zur Vorbereitung auf die Pflichtschulabschluss-Prüfung**
 § 9. (1) Die Abschlussprüfungen an anerkannten Lehrgängen gemäß § 8 finden vor einer Prüfungskommission unter der Vorsitzführung eines fachkundigen Experten oder einer fachkundigen Expertin des allgemeinbildenden Pflichtschulwesens statt. Der Rechtsträger des anerkannten Lehrganges hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin der Bildungsdirektion gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen. Die Bildungsdirektion hat binnen vier Wochen nach Einlangen des Vorschlages die namhaft gemachte Person oder einen anderen fachkundigen Experten oder eine andere fachkundige Expertin des öffentlichen Pflichtschulwesens mit der Vorsitzführung zu betrauen. Auf Antrag eines Rechtsträgers gemäß § 8 Abs. 1 hat die Bildungsdirektion auch fachkundige Experten oder Expertinnen des öffentlichen Schulwesens als Prüfer oder Prüferinnen beizustellen.
@@ -182,14 +182,14 @@ gebührt eine Abgeltung gemäß dem Prüfungstaxengesetz, BGBl. Nr. 314/1976, na
 § 14. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister oder die Bundesministerin für Bildung betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40212145","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40212145","since":"2020-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40280330","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Anlage 1**
 **Teilprüfungszeugnis**
 (Anm.: Anlage 1 als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40212146","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40212146","since":"2020-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40280331","amended_by":"BGBl. I Nr. 101/2018"} -->
 
 **Anlage 2**
 **Zeugnis über die Pflichtschulabschluss-Prüfung**

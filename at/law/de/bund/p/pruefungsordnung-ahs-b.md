@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen und mit Öffentlichkeitsrecht ausgestatteten als Sonderform für Berufstätige geführten allgemein bildenden höheren Schulen und regelt die Durchführung der Reifeprüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40266109","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40266109","since":"2024-11-01","until":"2029-08-31","next_from":"2029-09-01","next_id":"NOR40266110","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Formen und Umfang der Reifeprüfung**
 § 2. (1) Die Reifeprüfung besteht aus einer Hauptprüfung.
@@ -182,7 +182,7 @@ Anm. 1: Die Novellierungsanweisung Art. 2 Z 1 der Novelle BGBl. II Nr. 297/2024 
 (3) Für die Durchführung gilt § 22 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40266111","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
+<!-- {"label":"§ 19","id":"NOR40266111","since":"2024-11-01","until":"2029-08-31","next_from":"2029-09-01","next_id":"NOR40266112","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**

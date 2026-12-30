@@ -1,0 +1,14 @@
+# Afrikanischer Entwicklungsfonds - Beitrag
+
+Federal act, first published BGBl. Nr. 718/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005019) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/afrikanischer-entwicklungsfonds-beitrag-10005019.md)
+
+## § 1 Afrikanischer Entwicklungsfonds - Beitrag
+§ 1. Der Bund leistet an den Afrikanischen Entwicklungsfonds zur 7. allgemeinen Wiederauffüllung seiner Mittel einen Beitrag in Höhe von bis zu 199 921 927 Schilling.
+Version since 1996-12-14
+
+## § 2 Afrikanischer Entwicklungsfonds - Beitrag
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 1996-12-14
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

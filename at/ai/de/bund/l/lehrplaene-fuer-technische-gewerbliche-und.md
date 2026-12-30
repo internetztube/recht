@@ -1,0 +1,128 @@
+# Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016
+
+Ordinance, first published BGBl. II Nr. 240/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009628) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+
+Open the part you need:
+
+- [§ 1 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/1.md): Artikel 2
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/2.md): Anlage 1
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/3.md): Umsetzung des Lehrstoffs:
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/4.md): Sport
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/5.md): Lehrstoff:
+- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/6.md): Lehrstoff aller Bereiche:
+- [Anl. 1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/7.md): Lehrstoff:
+- [Anl. 1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/8.md)
+- [Anl. 1/1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/9.md): Anlage 1.1
+- [Anl. 1/1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/10.md): Infrastruktur:
+- [Anl. 1/1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/11.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/12.md): Anlage 1.10
+- [Anl. 1/10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/13.md): Lehrstoff:
+- [Anl. 1/10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/14.md): Lehrstoff:
+- [Anl. 1/11 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/15.md): Anlage 1.11
+- [Anl. 1/11 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/16.md): Ergänzung gemäß Stundentafel I.2:
+- [Anl. 1/11 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/17.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/18.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/12 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/19.md): Anlage 1.12
+- [Anl. 1/12 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/20.md): Holzbearbeitung und Holzverarbeitung:
+- [Anl. 1/12 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/21.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/12 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/22.md): Lehrstoff:
+- [Anl. 1/12 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/23.md): Lehrstoff:
+- [Anl. 1/13 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/24.md): Anlage 1.13
+- [Anl. 1/13 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/25.md): Lehrstoff:
+- [Anl. 1/13 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/26.md): Lehrstoff:
+- [Anl. 1/14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/27.md): Anlage 1.14
+- [Anl. 1/14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/28.md): V. DIDAKTISCHE GRUNDSÄTZE
+- [Anl. 1/14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/29.md): Lehrstoff:
+- [Anl. 1/14 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/30.md): Lehrstoff:
+- [Anl. 1/14 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/31.md): Lehrstoff:
+- [Anl. 1/15 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/32.md): Anlage 1.15
+- [Anl. 1/15 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/33.md): Oberflächentechnik – gemäß Stundentafel I.2:
+- [Anl. 1/15 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/34.md): Lehrstoff aller Bereiche:
+- [Anl. 1/15 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/35.md): Lehrstoff:
+- [Anl. 1/15 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/36.md): Lehrstoff:
+- [Anl. 1/16 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/37.md): Anlage 1.16
+- [Anl. 1/16 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/38.md): A. Allgemeinbildende Pflichtgegenstände
+- [Anl. 1/16 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/39.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/16 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/40.md): 3.b HOLZTECHNIK
+- [Anl. 1/16 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/41.md): Lehrstoff:
+- [Anl. 1/17 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/42.md): Anlage 1.17
+- [Anl. 1/17 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/43.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/18 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/44.md): Anlage 1.18
+- [Anl. 1/18 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/45.md): Ergänzung gemäß Stundentafel I.2:
+- [Anl. 1/18 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/46.md): Lehrstoff:
+- [Anl. 1/18 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/47.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/18 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/48.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/19 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/49.md): Anlage 1.19
+- [Anl. 1/19 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/50.md): B.3 Automatisierungstechnik:
+- [Anl. 1/19 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/51.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/19 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/52.md): 6.b FERTIGUNGSTECHNIK 2
+- [Anl. 1/19 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/53.md): Lehrstoff:
+- [Anl. 1/19 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/54.md): Lehrstoff:
+- [Anl. 1/2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/55.md): Anlage 1.2
+- [Anl. 1/2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/56.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/57.md): Lehrstoff:
+- [Anl. 1/20 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/58.md): Anlage 1.20
+- [Anl. 1/20 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/59.md): VI. UNTERRICHTSORGANISATION
+- [Anl. 1/20 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/60.md): Lehrstoff:
+- [Anl. 1/20 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/61.md): Lehrstoff:
+- [Anl. 1/20 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/62.md): Lehrstoff:
+- [Anl. 1/21 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/63.md): Anlage 1.21
+- [Anl. 1/21 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/64.md): 3. Berufsbezogene Lernergebnisse der Ausbildungsschwerpunkte gemäß Abschnitt B.1 – B.4:
+- [Anl. 1/21 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/65.md): Lehrstoff:
+- [Anl. 1/21 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/66.md): Lehrstoff:
+- [Anl. 1/21 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/67.md): Lehrstoff:
+- [Anl. 1/22 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/68.md): Anlage 1.22
+- [Anl. 1/22 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/69.md): 3. Berufsbezogene Lernergebnisse der Schwerpunktsetzung gemäß Abschnitt B.1 – B.2:
+- [Anl. 1/22 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/70.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/22 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/71.md): Lehrstoff:
+- [Anl. 1/22 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/72.md): Lehrstoff:
+- [Anl. 1/23 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/73.md): Anlage 1.23
+- [Anl. 1/23 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/74.md): Fertigungstechnologie und Prüftechnik:
+- [Anl. 1/23 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/75.md): Lehrstoff:
+- [Anl. 1/23 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/76.md): 6.b FERTIGUNGSTECHNOLOGIE UND PRÜFTECHNIK
+- [Anl. 1/23 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/77.md): Lehrstoff:
+- [Anl. 1/24 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/78.md): Anlage 1.24
+- [Anl. 1/24 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/79.md): 5. BEWEGUNG UND SPORT
+- [Anl. 1/24 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/80.md): Lehrstoff aller Bereiche:
+- [Anl. 1/25 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/81.md): Anlage 1.25
+- [Anl. 1/25 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/82.md): Ergänzung gemäß Stundentafel I.2:
+- [Anl. 1/25 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/83.md): Lehrstoff:
+- [Anl. 1/26 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/84.md): Anlage 1.26
+- [Anl. 1/26 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/85.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/26 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/86.md): Lehrstoff:
+- [Anl. 1/27 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/87.md): Anlage 1.27
+- [Anl. 1/27 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/88.md): Ergänzung gemäß Stundentafel I.2:
+- [Anl. 1/27 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/89.md): Lehrstoff:
+- [Anl. 1/28 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/90.md): Anlage 1.28
+- [Anl. 1/28 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/91.md): VI. UNTERRICHTSORGANISATION
+- [Anl. 1/28 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/92.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/28 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/93.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/28 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/94.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/95.md): Anlage 1.3
+- [Anl. 1/3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/96.md): IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- [Anl. 1/3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/97.md): Freigegenstände, Unverbindliche Übungen, Förderunterricht
+- [Anl. 1/4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/98.md): Anlage 1.4
+- [Anl. 1/4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/99.md): Lehrstoff:
+- [Anl. 1/4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/100.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/101.md): Lehrstoff:
+- [Anl. 1/5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/102.md): Anlage 1.5
+- [Anl. 1/5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/103.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/104.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/105.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/106.md): Anlage 1.6
+- [Anl. 1/6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/107.md): Ergänzung gemäß Stundentafel I.2:
+- [Anl. 1/6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/108.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/109.md): Lehrstoff:
+- [Anl. 1/7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/110.md): Anlage 1.7
+- [Anl. 1/7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/111.md): Softwaretechnik:
+- [Anl. 1/7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/112.md): 3.a NETZWERKTECHNIK – WERKSTÄTTE UND PRODUKTIONSTECHNIK
+- [Anl. 1/7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/113.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/114.md): Anlage 1.8
+- [Anl. 1/8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/115.md): Computerunterstützte Projektentwicklung:
+- [Anl. 1/8 (piece 3) to Anl. 1/9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/116.md): 4. AUTOMATISIERUNGSTECHNIK UND INDUSTRIEELEKTRONIK · Anlage 1.9
+- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/117.md): Anlage 2
+- [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/118.md): Kompetenzmodul 1:
+- [Anl. 2 (piece 3) to Anl. 2/1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und/119.md): Lehrstoff: · Anlage 2.1
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

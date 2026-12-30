@@ -553,7 +553,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 51. Wird ein Landeswahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 43 Abs. 4) zurückzuerstatten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40250839","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 52","id":"NOR40250839","since":"2024-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40250853","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **IV. HAUPTSTÜCK**
 **Abstimmungsverfahren**

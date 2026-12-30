@@ -13,20 +13,20 @@ language_status: "official"
 # Errichtung des COVID-19-Krisenbewältigungsfonds
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40221310","since":"2020-03-16"} -->
+<!-- {"label":"§ 1","id":"NOR40221310","since":"2020-03-16","until":"2028-12-31"} -->
 
 **COVID-19-Krisenbewältigungsfonds**
 § 1. (1) Mit diesem Bundesgesetz wird der „COVID-19-Krisenbewältigungsfonds“ (in weiterer Folge „Fonds“) errichtet. Er verfügt über keine eigene Rechtspersönlichkeit und wird beim Bundesminister für Finanzen eingerichtet und von diesem verwaltet.
 (2) Der Fonds verfolgt das Ziel, den Bundesministerien gemäß Art. 77 B-VG die notwendigen finanziellen Mittel zur Verfügung zu stellen, damit diesen auf effizientestem Wege ermöglicht wird, die erforderlichen Maßnahmen im Zusammenhang mit der Bewältigung der COVID-19 Krisensituation setzen zu können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40245646","since":"2022-07-29","amended_by":"BGBl. I Nr. 127/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40245646","since":"2022-07-29","until":"2028-12-31","amended_by":"BGBl. I Nr. 127/2022"} -->
 
 **Mittel des Fonds**
 § 2 Die Dotierung des Fonds erfolgt im Rahmen des jeweiligen Bundesfinanzrahmengesetzes und Bundesfinanzgesetzes. Die Mittel des Fonds werden aus Kreditoperationen des Bundes aufgebracht.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40228837","since":"2021-01-01","amended_by":"BGBl. I Nr. 4/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40228837","since":"2021-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279925","amended_by":"BGBl. I Nr. 4/2021"} -->
 
 **Verwendung der Mittel des Fonds**
 § 3. (1) Die finanziellen Mittel des Fonds können insbesondere für die folgenden Handlungsfelder verwendet werden:
@@ -48,7 +48,7 @@ language_status: "official"
 - 3. Investitionsprojekte (Art. Investitionsvolumen, Projektbeginn), für die Anträge gestellt oder für die ein Zweckzuschuss gewährt wurde.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40279926","since":"2026-07-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40279926","since":"2026-07-30","until":"2028-12-31","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **In- und Außerkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
@@ -59,7 +59,7 @@ language_status: "official"
 (6) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2028 außer Kraft.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228839","since":"2021-01-01","amended_by":"BGBl. I Nr. 4/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40228839","since":"2021-01-01","until":"2028-12-31","amended_by":"BGBl. I Nr. 4/2021"} -->
 
 **Vollziehung**
 § 5. Mit der Vollziehung dieses Bundesgesetzes sind betraut:

@@ -30,7 +30,7 @@ language_status: "official"
 - 3. die nach § 24 des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100/2005, zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind, soweit dieses Bundesgesetz nicht anderes bestimmt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40277979","since":"2026-08-07","amended_by":"BGBl. I Nr. 81/2026"} -->
+<!-- {"label":"§ 2","id":"NOR40277979","since":"2026-08-07","next_from":"open","next_id":"NOR40272845","amended_by":"BGBl. I Nr. 81/2026"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -532,7 +532,7 @@ notwendig und verhältnismäßig ist.
 (9) Die Behörden nach diesem Bundesgesetz sind ermächtigt, dem SIRENE-Büro (§ 4 Abs. 1 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) die nach diesem Bundesgesetz verarbeiteten personenbezogenen Daten zu übermitteln, soweit dies zum Zweck der Erfüllung der in der Verordnung SIS-Rückkehr und der Verordnung SIS-Grenze genannten Aufgaben erforderlich ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40278013","since":"2026-08-07","amended_by":"BGBl. I Nr. 81/2026"} -->
+<!-- {"label":"§ 37","id":"NOR40278013","since":"2026-08-07","next_from":"open","next_id":"NOR40272846","amended_by":"BGBl. I Nr. 81/2026"} -->
 
 **Mitteilungs- und Mitwirkungspflichten**
 § 37. (1) Die Behörden nach diesem Bundesgesetz sind verpflichtet, der nach dem Wohnsitz des Fremden zuständigen Landespolizeidirektion die in § 27 Abs. 1 BFA-VG genannten Daten zum Zweck der Weiterverarbeitung im Rahmen des Zentralen Fremdenregisters zu übermitteln, soweit sie nicht selbst technisch in der Lage sind, Daten im Rahmen des Zentralen Fremdenregisters zu verarbeiten.

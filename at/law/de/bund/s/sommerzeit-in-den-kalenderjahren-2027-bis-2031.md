@@ -13,7 +13,7 @@ language_status: "official"
 # Sommerzeit in den Kalenderjahren 2027 bis 2031
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40280761","since":"2026-09-23"} -->
+<!-- {"label":"Art. 1","id":"NOR40280761","since":"2026-09-23","until":"2031-12-31"} -->
 
 - 1. Im Kalenderjahr 2027 beginnt die Sommerzeit am 28. März 2027 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 31. Oktober 2027 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).
 - 2. Im Kalenderjahr 2028 beginnt die Sommerzeit am 26. März 2028 um 2.00 Uhr Mitteleuropäische Zeit (MEZ) und endet am 29. Oktober 2028 um 3.00 Uhr Mitteleuropäische Sommerzeit (MESZ).

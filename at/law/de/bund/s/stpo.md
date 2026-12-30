@@ -2436,7 +2436,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (3) Nach diesem Hauptstück darf im Fall des Missbrauchs der Amtsgewalt nach § 302 Abs. 1 StGB nur vorgegangen werden, soweit der Beschuldigte durch die Tat keine oder eine bloß geringfügige oder sonst unbedeutende Schädigung an Rechten herbeigeführt hat und die Tat nicht auch nach §§ 304 oder 307 StGB mit Strafe bedroht ist. Im Übrigen ist ein Vorgehen nach diesem Hauptstück ausgeschlossen, soweit es sich um eine im Zehnten Abschnitt des Besonderen Teils des StGB geregelte strafbare Handlung handelt, die mit mehr als dreijähriger Freiheitsstrafe bedroht ist.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR40189463","since":"2017-01-01","amended_by":"BGBl. I Nr. 121/2016"} -->
+<!-- {"label":"§ 199","id":"NOR40189463","since":"2017-01-01","until":"2028-12-31","amended_by":"BGBl. I Nr. 121/2016"} -->
 
 § 199. Nach Einbringen der Anklage wegen Begehung einer strafbaren Handlung, die von Amts wegen zu verfolgen ist, hat das Gericht die für die Staatsanwaltschaft geltenden Bestimmungen der §§ 198, 200 bis 209b sinngemäß anzuwenden und das Verfahren unter den für die Staatsanwaltschaft geltenden Voraussetzungen bis zum Schluss der Hauptverhandlung mit Beschluss einzustellen.
 
@@ -2529,7 +2529,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (3) Solange über eine Beschwerde gegen einen Beschluss, mit dem ein Antrag auf Einstellung des Strafverfahrens nach diesem Hauptstück abgewiesen wurde, noch nicht entschieden wurde, ist die Durchführung einer Hauptverhandlung nicht zulässig. Eine Beschwerde gegen die nachträgliche Fortsetzung des Strafverfahrens hat aufschiebende Wirkung.
 
 ## § 209a
-<!-- {"label":"§ 209a","id":"NOR40240951","since":"2022-01-01","amended_by":"BGBl. I Nr. 243/2021"} -->
+<!-- {"label":"§ 209a","id":"NOR40240951","since":"2022-01-01","until":"2028-12-31","amended_by":"BGBl. I Nr. 243/2021"} -->
 
 **Rücktritt von der Verfolgung wegen Zusammenarbeit mit der Staatsanwaltschaft**
 § 209a. (1) Der Täter einer Straftat,
@@ -2548,7 +2548,7 @@ kann die nach Abs. 4 vorbehaltene Verfolgung wieder aufgenommen werden, es sei d
 (7) Im Verfahren gegen Verbände nach dem Verbandsverantwortlichkeitsgesetz (VbVG), BGBl. I Nr. 151/2005, ist sinngemäß mit der Maßgabe vorzugehen, dass die Bestimmungen des § 19 Abs. 1 Z 1 bis 3 VbVG anzuwenden sind. Der zu entrichtende Geldbetrag darf abweichend von § 19 Abs. 1 Z 1 VbVG einer Verbandsgeldbuße von 100 Tagessätzen entsprechen.
 
 ## § 209b
-<!-- {"label":"§ 209b","id":"NOR40240952","since":"2022-01-01","amended_by":"BGBl. I Nr. 243/2021"} -->
+<!-- {"label":"§ 209b","id":"NOR40240952","since":"2022-01-01","until":"2028-12-31","amended_by":"BGBl. I Nr. 243/2021"} -->
 
 **Rücktritt von der Verfolgung wegen Zusammenarbeit mit der Staatsanwaltschaft im Zusammenhang mit einer kartellrechtlichen Zuwiderhandlung**
 § 209b. (1) Der Bundeskartellanwalt hat die Staatsanwaltschaft von einem Vorgehen der Bundeswettbewerbsbehörde nach § 11b Abs. 1 oder 2 des Wettbewerbsgesetzes, BGBl. I Nr. 62/2002, oder von einem solchen Vorgehen der Europäischen Kommission oder von Wettbewerbsbehörden der anderen Mitgliedstaaten (§ 84 des Kartellgesetzes, BGBl. I Nr. 61/2005) zu verständigen, wenn es im Hinblick auf das Gewicht des Beitrags des Unternehmens zur Aufklärung einer Zuwiderhandlung im Sinne von § 11b Abs. 1 Z 3 Wettbewerbsgesetz und die aktive Mitwirkung der einzelnen Mitarbeiter daran unverhältnismäßig wäre, diese Mitarbeiter, die für das Unternehmen an einer solchen Zuwiderhandlung beteiligt waren, wegen einer durch eine solche Zuwiderhandlung begangenen Straftat zu verfolgen.
@@ -3966,7 +3966,7 @@ Die Entscheidung steht im Ermittlungsverfahren der Staatsanwaltschaft, in der Ha
 (3) Die Verpflichtung zum Ersatz der Kosten trifft jedoch den rechtskräftig Verurteilten nur für seine Person; sie geht nicht auf die Erben über. Von mehreren Angeklagten ist jeder einzelne zur Tragung des Pauschalkostenbeitrages, der dem gegen ihn gefällten Erkenntnis entspricht, sowie der Kosten zu verurteilen, die durch seine Verteidigung oder durch besondere, nur bei ihm eingetretene Ereignisse oder durch sein besonderes Verschulden entstanden sind. Zur Bezahlung aller anderen Kosten des Strafverfahrens sind sämtliche Angeklagten zur ungeteilten Hand zu verurteilen, sofern das Gericht nicht besondere Gründe findet, eine Beschränkung dieser Haftung eintreten zu lassen.
 
 ## § 390
-<!-- {"label":"§ 390","id":"NOR40229383","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 390","id":"NOR40229383","since":"2021-01-01","until":"2026-12-30","next_from":"2026-12-31","next_id":"NOR40229388","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 § 390. (1) Wird das Strafverfahren auf andere Weise als durch einen Schuldspruch beendigt, so sind die Kosten in der Regel vom Bunde zu tragen. Soweit aber das Strafverfahren auf Begehren eines Privatanklägers oder gemäß § 72 lediglich auf Antrag des Privatbeteiligten stattgefunden hat, ist diesen der Ersatz aller infolge ihres Einschreitens aufgelaufenen Kosten in der das Verfahren für die Instanz erledigenden Entscheidung aufzutragen. Den Privatbeteiligten trifft jedoch kein Kostenersatz, wenn das Strafverfahren nach dem 11. Hauptstück beendet wird.
 (1a) In Strafverfahren wegen übler Nachrede (§ 111 StGB), Vorwurf einer schon abgetanen gerichtlich strafbaren Handlung (§ 113 StGB), oder Beleidigung (§ 115 StGB), die im Wege einer Telekommunikation oder unter Verwendung eines Computersystems begangen wurden, ist der Privatankläger oder Antragsteller (§ 71 Abs. 1) nur zum Kostenersatz verpflichtet, wenn er den Vorwurf wissentlich falsch erhoben hat.
@@ -3989,7 +3989,7 @@ Die Entscheidung steht im Ermittlungsverfahren der Staatsanwaltschaft, in der Ha
 (BGBl. Nr. 145/1969, Art. II Z. 4)
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40229384","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 393","id":"NOR40229384","since":"2021-01-01","until":"2026-12-30","next_from":"2026-12-31","next_id":"NOR40229389","amended_by":"BGBl. I Nr. 148/2020"} -->
 
 § 393. (1) Wer sich im Strafverfahren eines Vertreters bedient, hat in der Regel auch die für diese Vertretung auflaufenden Kosten, und zwar selbst in dem Falle zu zahlen, wenn ihm ein solcher Vertreter von Amts wegen beigegeben wird.
 (1a) Ein Angeklagter, dem ein Verteidiger nach § 61 Abs. 2 beigegeben wurde, hat einen Pauschalbeitrag zu dessen Kosten zu tragen, wenn ihm der Ersatz der Prozeßkosten überhaupt zur Last fällt und sein und seiner Familie, für deren Unterhalt er zu sorgen hat, zur einfachen Lebensführung notwendiger Unterhalt dadurch nicht beeinträchtigt wird. Für die Bemessung dieses Pauschalbeitrages gelten die im § 393a Abs. 1 angeführten Grundsätze und die dort genannten Höchstbeträge.

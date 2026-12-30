@@ -1,0 +1,10 @@
+# Sammelgesetz - Dienstrecht 2026 (SAMMELGESETZ-DIENSTRECHT-2026)
+
+State law, first published LGBl. Nr. 44/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001585) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sammelgesetz-dienstrecht-2026.md)
+
+## Art. 1 SAMMELGESETZ-DIENSTRECHT-2026
+(Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.)
+Version since 2026-06-03
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

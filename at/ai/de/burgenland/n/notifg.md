@@ -1,0 +1,11 @@
+# Burgenländisches Notifikationsgesetz (Bgld. NotifG)
+
+State law, first published LGBl. Nr. 6/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000763) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/notifg.md)
+
+Open the part you need:
+
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/notifg/1.md): § 1 · § 2 · § 3 · § 4 · § 5 · § 6 · § 7 · § 8 · § 9
+- [§ 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/notifg/2.md): § 10
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -541,7 +541,7 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 (3) Für Arbeitsmittel, auf die die Gewerbeordnung 1994, BGBl. Nr. 194/1994, nicht anzuwenden ist, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung die grundlegenden Sicherheitsanforderungen hinsichtlich Konstruktion, Bau und weiterer Schutzmaßnahmen einschließlich der Erstellung von Beschreibungen und Bedienungsanleitungen festlegen. In diesen Verordnungen können auch besondere Regelungen über die Prüfung, Übereinstimmungserklärung und über eine Zulassung durch Bescheid des Bundesministers für Arbeit, Soziales und Konsumentenschutz getroffen werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40170191","since":"2015-06-01","amended_by":"BGBl. I Nr. 60/2015"} -->
+<!-- {"label":"§ 40","id":"NOR40170191","since":"2015-06-01","until":"2027-05-31","next_from":"2027-06-01","next_id":"NOR40170211","amended_by":"BGBl. I Nr. 60/2015"} -->
 
 **4. Abschnitt**
 **Arbeitsstoffe**

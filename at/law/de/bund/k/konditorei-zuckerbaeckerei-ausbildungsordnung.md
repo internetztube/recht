@@ -491,7 +491,7 @@ Die Fachkraft für Konditorei (Zuckerbäckerei) wählt im Rahmen der rechtlichen
 § 8. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40236868","since":"2023-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40236868","since":"2023-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279420"} -->
 
 **Prüfarbeit**
 § 9. (1) Die Prüfung besteht aus einem praktischen und einem mündlichen Teil. Sie ist mit einer Note zu bewerten.
@@ -535,7 +535,7 @@ Sie hat
 (13) Die zur Prüfung antretende Person hat die ihr bekannt gegebenen Halbfertigteile zur Prüfung mitzubringen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40236869","since":"2023-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40236869","since":"2023-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279421"} -->
 
 **Fachgespräch**
 § 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -553,7 +553,7 @@ Sie hat
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40279422","since":"2026-07-14","amended_by":"BGBl. II Nr. 201/2026"} -->
+<!-- {"label":"§ 12","id":"NOR40279422","since":"2026-07-14","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279424","amended_by":"BGBl. II Nr. 201/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 12. (1) Diese Verordnung tritt mit Ausnahme der §§ 4 bis 11 mit 1. August 2021 in Kraft.

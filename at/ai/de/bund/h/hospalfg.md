@@ -1,0 +1,11 @@
+# Hospiz- und Palliativfondsgesetz (HosPalFG)
+
+Federal act, first published BGBl. I Nr. 29/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011850) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hospalfg.md)
+
+Open the part you need:
+
+- [§ 1 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hospalfg/1.md): Einrichtung und Ziele des Hospiz- und Palliativfonds · Begriffsbestimmungen · Mittelbereitstellung · Widmung der Zweckzuschüsse und Mittelverwendung · Bedingungen der Zweckzuschüsse · Qualitätsmanagement · Quantitativer Auf- und Ausbau · Tarife · Planungswesen …
+- [§ 12 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hospalfg/2.md): Überprüfung und Einsichtnahme · Abwicklung der Zweckzuschüsse · Abrechnung der Zweckzuschüsse · Verordnungsermächtigung · Vollziehung · Verweisungen · Inkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

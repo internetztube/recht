@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40269857","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40269857","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280219","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -54,7 +54,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 § 2. Für die Versicherung der in Heimarbeit beschäftigten Personen gilt § 1 Abs. 1 nur insoweit, als nicht durch Verordnung abweichende, die Eigenart dieser Beschäftigungsverhältnisse berücksichtigende Bestimmungen getroffen werden. Diese können sich auf die Meldungen, den Beginn und das Ende der Versicherungspflicht, die Berechnung, Einhebung und Einzahlung der Versicherungsbeiträge sowie auf die Voraussetzungen des Anspruches auf die Versicherungsleistungen beziehen. (BGBl. Nr. 17/1962, Art. I Z. 7; BGBl. Nr. 289/1976, Art. I Z. 2)
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40210694","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40210694","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280220","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Arbeitslosenversicherung selbständig Erwerbstätiger**
 § 3. (1) Erwerbstätige Personen, die auf Grund einer Erwerbstätigkeit der Pflichtversicherung in der Pensionsversicherung nach dem GSVG unterliegen oder gemäß § 5 GSVG von dieser Pflichtversicherung ausgenommen sind, können nach Maßgabe der folgenden Bestimmungen in die Arbeitslosenversicherung einbezogen werden, wenn diese nicht auf Grund ihres Lebensalters gemäß § 1 Abs. 2 lit. e von der Arbeitslosenversicherungspflicht ausgenommen sind.
@@ -407,7 +407,7 @@ Die Frist nach lit. a verlängert sich darüber hinaus um Zeiträume gemäß § 
 (3) Bei der Anwendung des Abs. 1 ist der tägliche Anrechnungsbetrag in der Weise zu ermitteln, dass das Nettoeinkommen um den der Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG entsprechenden Betrag zu vermindern und 90 vH des verbleibenden Betrages durch die Zahl der Tage im Kalendermonat zu teilen ist.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR40144548","since":"2013-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40144548","since":"2013-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280221","amended_by":"BGBl. I Nr. 3/2013"} -->
 
 **Ausschluss bei Anspruch auf Alterspension**
 § 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld. Die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß § 4 Abs. 2 APG steht dem Anspruch auf Leistungen nach diesem Bundesgesetz für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen, wenn die letzte Beschäftigung
@@ -631,7 +631,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (5) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld nach Altersteilzeit getroffen wurden, sind die für das Arbeitslosengeld getroffenen Regelungen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld nach Altersteilzeit anzuwenden.
 
 ## Art. 2 § 39b
-<!-- {"label":"Art. 2 § 39b","id":"NOR40269862","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"Art. 2 § 39b","id":"NOR40269862","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280224","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abschnitt 3b**
 **Besondere Leistung für gesundheitlich beeinträchtigte Personen**
@@ -678,7 +678,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (6) Personen, die in den Monaten November bis Dezember 2021 im Anschluss an Arbeitslosengeld oder Notstandshilfe Krankengeld gemäß § 41 für mindestens 32 Tage bezogen haben, erhalten zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Krise eine Einmalzahlung in Höhe von 150 Euro. § 66 Abs. 1 zweiter bis vierter Satz gelten sinngemäß auch für diese Einmalzahlung. Der Bund hat abweichend von § 42 Abs. 2 dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für die Einmalzahlung aus dem COVID-19 Krisenbewältigungsfonds, eingerichtet mit Bundesgesetz BGBl. I Nr. 12/2020, zu ersetzen.
 
 ## Art. 2 § 42
-<!-- {"label":"Art. 2 § 42","id":"NOR40269863","since":"2026-01-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"Art. 2 § 42","id":"NOR40269863","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40269908","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Beiträge und Meldungen zur Krankenversicherung**
 § 42. (1) Die Aufwendungen der Träger der Krankenversicherung für an Leistungsbezieher nach diesem Bundesgesetz zu erbringende Leistungen sind durch einen Krankenversicherungsbeitrag in der Höhe von 7,55 vH der bezogenen Leistung, ohne Berücksichtigung eines allfälligen Zusatzbetrages gemäß § 20 Abs. 6, abzugelten.
@@ -885,7 +885,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (5) Die gemäß Abs. 1 bis 4 gegenüber den regionalen Geschäftsstellen bestehenden Verpflichtungen bestehen auch gegenüber dem Bundesverwaltungsgericht, soweit die entsprechenden Daten eine wesentliche Voraussetzung zur Erfüllung seiner Aufgaben bilden.
 
 ## Art. 6 § 70
-<!-- {"label":"Art. 6 § 70","id":"NOR40174010","since":"2016-01-01","amended_by":"BGBl. I Nr. 106/2015"} -->
+<!-- {"label":"Art. 6 § 70","id":"NOR40174010","since":"2016-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280225","amended_by":"BGBl. I Nr. 106/2015"} -->
 
 **Stempel- und Gebührenfreiheit**
 § 70. (1) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und deren Beilagen, Ausfertigungen, Niederschriften, Entscheidungen, Vollmachten und Zeugnisse sind von den Stempel- und Rechtsgebühren befreit.

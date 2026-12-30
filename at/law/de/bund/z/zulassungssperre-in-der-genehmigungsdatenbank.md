@@ -40,7 +40,7 @@ language_status: "official"
 - 2. bei der Übertragung der Genehmigungsdaten oder der Typendaten im Falle des Reimportes von Kraftfahrzeugen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40276463","since":"2026-03-01","amended_by":"BGBl. II Nr. 37/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40276463","since":"2026-03-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40282301","amended_by":"BGBl. II Nr. 37/2026"} -->
 
 § 4. Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 2 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei Ausfuhrlieferungen gemäß § 3 Abs. 2 Z 1 NoVAG 1991,
@@ -59,7 +59,7 @@ language_status: "official"
 - 4. bei einer Erhöhung der Sitzplatzanzahl bei einem Kraftfahrzeug der Klasse N1 auf mehr als drei Sitzplätze.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40276468","since":"2026-07-01","amended_by":"BGBl. II Nr. 37/2026"} -->
+<!-- {"label":"§ 6","id":"NOR40276468","since":"2026-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40282302","amended_by":"BGBl. II Nr. 37/2026"} -->
 
 § 6. (1) Bei folgenden Vorgängen sind die Genehmigungsdaten oder Typendaten der Kraftfahrzeuge der in § 1 Z 1 bis 6 genannten Fahrzeugklassen durch die nach § 2 Z 4 Zuständigen in der Genehmigungsdatenbank mit einer Zulassungssperre zu versehen:
 - 1. bei Ausfuhrlieferungen gemäß § 3 Abs. 2 Z 1 NoVAG 1991, wenn die Zulassungssperre nicht bereits gemäß § 4 Z 1 erfolgt ist,
@@ -80,7 +80,7 @@ language_status: "official"
 § 8. Eine Freischaltung einer gemäß § 3, § 4, § 5 oder § 6 Abs. 1 vorgenommenen Zulassungssperre eines Kraftfahrzeuges in der Genehmigungsdatenbank kann nur durch die nach § 2 Z 1 Zuständigen, wenn diese gemäß § 11 Abs. 5 NoVAG 1991 als Parteienvertreter befugt wurden, sowie die nach § 2 Z 4 Zuständigen erfolgen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40235219","since":"2021-07-01","amended_by":"BGBl. II Nr. 272/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40235219","since":"2021-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40282303","amended_by":"BGBl. II Nr. 272/2021"} -->
 
 § 9. Der in Zusammenhang mit dem Liefern von Kraftfahrzeugen aus dem Inland gemäß § 6 Abs. 1 Z 1 und 5 zu stellende Antrag auf Sperre einer Fahrzeugidentifikationsnummer in der Genehmigungsdatenbank ist Teil des Buchnachweises im Sinne der Verordnung zu Art. 7 UStG, BGBl. Nr. 401/1996, und der Verordnung zu Art. 27 Abs. 2 UStG, BGBl. II Nr. 308/2003. Voraussetzung dafür ist eine rechtzeitige Antragstellung durch das liefernde Unternehmen.
 

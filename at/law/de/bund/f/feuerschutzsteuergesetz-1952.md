@@ -29,7 +29,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12056035","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12056035","since":"1997-11-29","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273402","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 **Steuerberechnung**
 § 3. (1) Die Steuer wird vom Gesamtbetrag der in jedem Kalendermonat vereinnahmten Versicherungsentgelte berechnet.
@@ -43,7 +43,7 @@ language_status: "official"
 § 4. Die Steuer beträgt 8 vH des Gesamtbetrages des Versicherungsentgeltes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40018868","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40018868","since":"2001-06-27","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273403","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Steuerschuldner**
 § 5. (1) Steuerschuldner ist der Versicherer.
@@ -52,7 +52,7 @@ language_status: "official"
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40217563","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40217563","since":"2020-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273404","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Steuererhebung**
 § 6. (1) Der Versicherer (§ 5 Abs. 1) oder der Bevollmächtigte (§ 5 Abs. 2) hat spätestens am 15. Tag (Fälligkeitstag) des auf einen Kalendermonat (Anmeldungszeitraum) zweitfolgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
@@ -61,7 +61,7 @@ language_status: "official"
 (4) Der Versicherer (§ 5 Abs. 1) oder der Bevollmächtigte (§ 5 Abs. 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichnungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 1 und 4), haben auf Anforderung dem Finanzamt Österreich ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12057818","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 7","id":"NOR12057818","since":"1999-07-15","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273405","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 **Erstattung der Steuer**
 § 7. Wird das Versicherungsentgelt ganz oder zum Teil zurückgewährt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre. Versicherer (§ 5 Abs. 1) und Bevollmächtigte (§ 5 Abs. 2) können den Erstattungsbetrag selbst berechnen und vom Gesamtsteuerbetrag absetzen.
@@ -73,7 +73,7 @@ language_status: "official"
 § 8. Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40273406","since":"2025-12-24","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 9","id":"NOR40273406","since":"2025-12-24","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273418","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Inkrafttreten**
 § 9. (1) Das Gesetz ist in seiner ursprünglichen Fassung am 1. April 1942 in Kraft getreten. Die durch die Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, bewirkten Änderungen sind am 1. April 1948 wirksam geworden.

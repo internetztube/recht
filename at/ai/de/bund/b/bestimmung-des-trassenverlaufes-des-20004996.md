@@ -1,0 +1,13 @@
+# Bestimmung des Trassenverlaufes des Teilabschnittes Schleife Selzthal im Zuge der Hochleistungsstrecke Bischofshofen – Selzthal
+
+Ordinance, first published BGBl. II Nr. 368/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004996) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-des-20004996.md)
+
+## Art. 1 Bestimmung des Trassenverlaufes des Teilabschnittes Schleife Selzthal im Zuge der Hochleistungsstrecke Bischofshofen – Selzthal
+- 1. Der Trassenverlauf des Abschnittes Schleife Selzthal im Zuge der Hochleistungsstrecke Bischofshofen – Selzthal im Bereich der Gemeinden Selzthal und Liezen wird wie folgt bestimmt:
+Die neu herzustellende Trasse beginnt bei km 96,437 der Strecke Bischofshofen – Selzthal und endet bei km 140,640 der Strecke Amstetten – Tarvis und hat eine Länge von 2,311 km. Diese Trasse beinhaltet die zweigleisige Einbindung West (Länge 1,172 km) in den Bahnhof Selzthal, von der das Schleifengleis bei Projekts-km 97,610 der Bestandstrecke Bischofshofen – Selzthal abzweigt und bei Projekts-km 98,748 in die Strecke Amstetten – Tarvis einmündet. Die Trasse der zweigleisigen Einbindung Süd (Länge 1,016 km) in den Bahnhof Selzthal beginnt bei km 136,634 und endet bei km 140,640 jeweils der Strecke Amstetten – Tarvis.
+- 2. Der Geländestreifen gemäß § 3 Abs. 2 HlG für den Verlauf der neu herzustellenden Trasse, der auch das Hochleistungsstrecken-Baugebiet gemäß § 5 Abs. 1 HlG darstellt, ist in den beim Bundesminister für Verkehr, Innovation und Technologie (Abt. IV/SCH2), beim Amt der Steiermärkischen Landesregierung sowie bei den Gemeinden Liezen und Selzthal aufliegenden Unterlagen, Einlagen „Verordnungsplan-Kataster“, Maßstab 1:5000, Plan Nr. SS00-00-51-001-00 und „Katasterlageplan mit Koordinaten“, Maßstab 1:1000, Plan Nr. SS00-00-51-002-00 ausgewiesen.
+- 3. Vor Erlassung der Verordnung wurde ein Feststellungsverfahren gemäß § 24 Abs. 3 Umweltverträglichkeitsprüfungsgesetz 2000, BGBl. Nr. 697/1993 idF BGBl. I Nr. 84/2004 mit dem Ergebnis durchgeführt, dass für das Vorhaben keine Umweltverträglichkeitsprüfung durchzuführen ist. Der wesentliche Inhalt dieser Entscheidung sowie die wesentlichen Entscheidungsgründe liegen bei den im Abs. 2 genannten Standortgemeinden zur öffentlichen Einsicht auf.
+Version since 2006-09-30
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

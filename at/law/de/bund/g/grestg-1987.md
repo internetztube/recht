@@ -218,7 +218,7 @@ der Erwerber,
 die am Erwerbsvorgang beteiligten Personen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40269933","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40269933","since":"2025-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273544","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Abgabenerklärung**
 § 10. (1) Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, sind bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt Österreich mit einer Abgabenerklärung anzuzeigen; die Abgabenerklärung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Hierzu sind die in § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb des Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb eines Grundstückes oder bei Übertragungen von Anteilen mitgewirkt haben, zur ungeteilten Hand verpflichtet. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen; in den Fällen des § 3 Abs. 1 Z 1 lit. b ist keine Abgabenerklärung vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluss, usw.) ausgefertigt worden, so ist sie unter Angabe des im automationsunterstützten Verfahren vergebenen Ordnungsbegriffes (Erfassungsnummer) dem Finanzamt Österreich in Abschrift zu übermitteln. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
@@ -230,7 +230,7 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40254516","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40254516","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273545","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Befugnis zur Selbstberechnung**
 § 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Diese Frist ist nicht erstreckbar. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
@@ -238,13 +238,13 @@ die am Erwerbsvorgang beteiligten Personen.
 (3) Der Steuerschuldner hat dem selbstberechnenden Parteienvertreter die Grundlagen für die Selbstberechnung anzugeben und deren Richtigkeit und Vollständigkeit schriftlich zu bestätigen. Entsprechen die der Selbstberechnung zugrundeliegenden Angaben nicht den tatsächlichen Gegebenheiten, haben die in § 9 genannten Personen die Verpflichtungen des § 10 zu erfüllen; § 10 Abs. 1 letzter Satz ist nicht anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40269934","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40269934","since":"2025-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273546","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Selbstberechnungserklärung**
 § 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang elektronisch zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz, soweit dieses die gemeinsame Entrichtung mit der Grunderwerbsteuer vorsieht, gemäß § 13 abgeführt werden. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40269935","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 13","id":"NOR40269935","since":"2025-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273547","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Erhebung der Steuer bei Selbstberechnung**
 § 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt Österreich vorzulegen; die Anmeldung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im Gerichtsgebührengesetz – die Eintragungsgebühren nach dem Gerichtsgebührengesetz selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
@@ -253,14 +253,14 @@ die am Erwerbsvorgang beteiligten Personen.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40218872","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40218872","since":"2020-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273548","amended_by":"BGBl. I Nr. 104/2019"} -->
 
 **Aufbewahrung, Überprüfung**
 § 15. (1) Der Parteienvertreter hat die Bestätigung gemäß § 11 Abs. 3 (Kopien), Abschriften (Kopien) der Erklärungen (§ 12) und die Abschriften (Kopien, Gleichschriften) der über den Erwerbsvorgang ausgefertigten Schriften sieben Jahre aufzubewahren. Die Verpflichtung zur Aufbewahrung dieser Unterlagen beim Parteienvertreter entfällt, wenn sie in den Urkundensammlungen des Grundbuchs und des Firmenbuchs (§ 91b GOG) oder Urkundenarchiven von Körperschaften des öffentlichen Rechts (§ 91c GOG) abrufbar sind. § 132 BAO ist anzuwenden.
 (2) Das Finanzamt Österreich ist befugt, Prüfungen hinsichtlich sämtlicher in der Anmeldung enthaltenen Angaben durchzuführen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40269936","since":"2025-07-01","amended_by":"BGBl. I Nr. 25/2025"} -->
+<!-- {"label":"§ 16","id":"NOR40269936","since":"2025-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273549","amended_by":"BGBl. I Nr. 25/2025"} -->
 
 **Mitteilungspflicht**
 § 16. (1) Stellt sich die Unrichtigkeit der Bemessungsgrundlage für die Selbstberechnung bei der Grunderwerbsteuer heraus, hat das Finanzamt Österreich ohne unnötigen Aufschub dem Grundbuchsgericht in elektronischer Form die richtige Bemessungsgrundlage mitzuteilen. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.

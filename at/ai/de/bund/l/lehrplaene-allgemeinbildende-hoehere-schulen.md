@@ -1,0 +1,142 @@
+# Lehrpläne – allgemeinbildende höhere Schulen
+
+Ordinance, first published BGBl. Nr. 88/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen.md)
+
+**Enacted changes:** Art. 1 § 1 (new from 2027-09-01), Art. 1 § 2 (new from 2027-09-01), Art. 3 § 4 (until 2027-08-31), Anl. 1 (new from 2027-09-01), Anl. 1/ThNa (new from 2027-09-01), Anl. 1/e (new from 2027-09-01), Anl. 1/lF (new from 2027-09-01), Anl. 1/m1 (new from 2027-09-01), Anl. 1/m2 (new from 2027-09-01), Anl. 1/m3 (new from 2027-09-01), Anl. 1/sl (new from 2027-09-01), Anl. 1/sp (new from 2027-09-01), Anl. 1/w (new from 2027-09-01), Anl. 1/zbrgo (new from 2027-09-01), Anl. 2 (new from 2027-09-01), Anl. 2/m1 (new from 2027-09-01), Anl. 2/m2 (new from 2027-09-01), Anl. 2/sp (new from 2027-09-01), Anl. 3 (until 2027-08-31)
+
+Open the part you need:
+
+- [Art. 1 § 1 to Art. 3 § 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/1.md): Artikel II · Artikel III
+- [Art. 3 § 2 to Art. 3 § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/2.md)
+- [Art. 3 § 4 to Art. 4](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/3.md): Artikel IV
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/4.md): Anlage A
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/5.md): 3. Spezifika der Oberstufe
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/6.md): 2. Entrepreneurship Education
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/7.md): 11. Umweltbildung für nachhaltige Entwicklung
+- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/8.md): In Physik und in Biologie und Umweltbildung
+- [Anl. 1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/9.md): SECHSTER TEIL
+- [Anl. 1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/10.md): Freigegenstände und unverbindliche Übungen:
+- [Anl. 1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/11.md): c) UNVERBINDLICHE ÜBUNGEN
+- [Anl. 1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/12.md): Kompetenzbereich Zuhören und Sprechen
+- [Anl. 1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/13.md): Kompetenzbereich Schreiben
+- [Anl. 1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/14.md): Hören
+- [Anl. 1 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/15.md): Kompetenzbereich Hören
+- [Anl. 1 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/16.md): Zentrale fachliche Konzepte (1. bis 4. Klasse):
+- [Anl. 1 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/17.md): Kompetenzbereich 1: Zahlen und Maße
+- [Anl. 1 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/18.md): Kompetenzbereich 3: Figuren und Körper
+- [Anl. 1 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/19.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
+- [Anl. 1 (piece 17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/20.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (4. Klasse):
+- [Anl. 1 (piece 18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/21.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (2. bis 4. Klasse):
+- [Anl. 1 (piece 19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/22.md): Didaktische Grundsätze (2. bis 4. Klasse):
+- [Anl. 1 (piece 20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/23.md): GEOGRAPHIE UND WIRTSCHAFTLICHE BILDUNG
+- [Anl. 1 (piece 21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/24.md): Kompetenzbereich Bildungswege und Arbeitswelten
+- [Anl. 1 (piece 22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/25.md): Kompetenzbereich Singen und Musizieren
+- [Anl. 1 (piece 23)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/26.md): Kompetenzbereich Bildsprachen und Kommunizieren
+- [Anl. 1 (piece 24)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/27.md): Zentrale fachliche Konzepte (1. bis 4. Klasse):
+- [Anl. 1 (piece 25)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/28.md): Lehrstoff
+- [Anl. 1 (piece 26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/29.md): LEBENDE FREMDSPRACHE (Erste, Zweite)
+- [Anl. 1 (piece 27)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/30.md): Bildungs- und Lehraufgabe, Lehrstoff:
+- [Anl. 1 (piece 28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/31.md): Zweite lebende Fremdsprache vierjährig
+- [Anl. 1 (piece 29)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/32.md): Reflektierender Sprachenvergleich
+- [Anl. 1 (piece 30)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/33.md): Österreichische Gebärdensprache II (Fortgeschrittene)
+- [Anl. 1 (piece 31)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/34.md): 6. Semester – Kompetenzmodul 6
+- [Anl. 1 (piece 32)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/35.md): Beitrag zu den Aufgabenbereichen der Schule
+- [Anl. 1 (piece 33)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/36.md): Bildungs- und Lehraufgabe, Lehrstoff:
+- [Anl. 1 (piece 34)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/37.md): MATHEMATIK
+- [Anl. 1 (piece 35)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/38.md): Beiträge zu den Bildungsbereichen
+- [Anl. 1 (piece 36)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/39.md): BIOLOGIE UND UMWELTBILDUNG
+- [Anl. 1 (piece 37)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/40.md): Mit instruktionaler Unterstützung lernen
+- [Anl. 1 (piece 38)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/41.md): Beiträge zu den Bildungsbereichen
+- [Anl. 1 (piece 39)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/42.md): Beiträge zu den Bildungsbereichen
+- [Anl. 1 (piece 40)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/43.md): 8. Semester
+- [Anl. 1 (piece 41)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/44.md): MUSIK
+- [Anl. 1 (piece 42)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/45.md): Beitrag zu den Aufgabenbereichen der Schule
+- [Anl. 1 (piece 43)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/46.md): ÖSTERREICHISCHE GEBÄRDENSPRACHE (I und II)
+- [Anl. 1 (piece 44)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/47.md): 6. Klasse:
+- [Anl. 1 (piece 45)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/48.md): ERNÄHRUNG UND HAUSHALT (Praktikum)
+- [Anl. 1 (piece 46)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/49.md): Didaktische Grundsätze (für alle Klassen):
+- [Anl. 1 (piece 47)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/50.md): Exemplarische Inhalte
+- [Anl. 1 (piece 48)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/51.md): Technik und Design:
+- [Anl. 1 (piece 49)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/52.md): Österreichische Gebärdensprache
+- [Anl. 1 (piece 50)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/53.md): D. UNVERBINDLICHE ÜBUNGEN
+- [Anl. 1 (piece 51)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/54.md): Didaktische Grundsätze:
+- [Anl. 1 (piece 52) to Anl. 1/ThNa](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/55.md): Weitere Pflichtgegenstände und verbindliche Übungen · Anlage A/ThNa
+- [Anl. 1/e (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/56.md): Anlage A/e
+- [Anl. 1/e (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/57.md): 8. Reflexive Geschlechterpädagogik und Gleichstellung
+- [Anl. 1/e (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/58.md): Zentrale fachliche Konzepte (1. bis 4. Klasse):
+- [Anl. 1/e (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/59.md): Natur und Technik
+- [Anl. 1/e (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/60.md): Textkompetenz
+- [Anl. 1/lF](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/61.md): Anlage A/lF
+- [Anl. 1/m1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/62.md): Anlage A/m1
+- [Anl. 1/m1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/63.md): 8. Reflexive Geschlechterpädagogik und Gleichstellung
+- [Anl. 1/m1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/64.md): 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+- [Anl. 1/m1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/65.md): Oberstufe
+- [Anl. 1/m1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/66.md): CHOR
+- [Anl. 1/m1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/67.md): ORCHESTER
+- [Anl. 1/m1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/68.md): KUNST UND GESTALTUNG
+- [Anl. 1/m1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/69.md): Beitrag zu den Aufgabenbereichen der Schule
+- [Anl. 1/m1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/70.md): Exemplarische Inhalte
+- [Anl. 1/m2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/71.md): Anlage A/m2
+- [Anl. 1/m2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/72.md): 8. Reflexive Geschlechterpädagogik und Gleichstellung
+- [Anl. 1/m2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/73.md): 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+- [Anl. 1/m2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/74.md): Kompetenzbereich Hören und Erfassen
+- [Anl. 1/m3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/75.md): Anlage A/m3
+- [Anl. 1/m3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/76.md): Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):
+- [Anl. 1/m3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/77.md): 6. Klasse, 3. Semester
+- [Anl. 1/sl (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/78.md): Anlage A/sl
+- [Anl. 1/sl (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/79.md): 7.2 Kompetenzziele am Ende der Sekundarstufe I
+- [Anl. 1/sl (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/80.md): 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
+- [Anl. 1/sl (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/81.md): Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):
+- [Anl. 1/sl (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/82.md): Didaktische Grundsätze (5. bis 8. Klasse):
+- [Anl. 1/sl (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/83.md): 6. Semester – Kompetenzmodul 6
+- [Anl. 1/sp (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/84.md): Anlage A/sp
+- [Anl. 1/sp (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/85.md): 8. Reflexive Geschlechterpädagogik und Gleichstellung
+- [Anl. 1/sp (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/86.md): 3. Deutschförderklassen
+- [Anl. 1/sp (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/87.md): Kompetenzbereich Methodenkompetenz
+- [Anl. 1/sp (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/88.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/w (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/89.md): Anlage A/w
+- [Anl. 1/w (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/90.md): Zentrale fachliche Konzepte (1. bis 4. Klasse):
+- [Anl. 1/w (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/91.md): Zweite lebende Fremdsprache
+- [Anl. 1/w (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/92.md): bb) zur Vertiefung und Erweiterung des Bildungsinhaltes von Pflichtgegenständen
+- [Anl. 1/w (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/93.md): 8. Semester – Kompetenzmodul 8
+- [Anl. 1/w (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/94.md): 6. Semester – Kompetenzmodul 6
+- [Anl. 1/w (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/95.md): 8. Semester – Kompetenzmodul 8
+- [Anl. 1/w (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/96.md): 4. Semester – Kompetenzmodul 4
+- [Anl. 1/w (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/97.md): 6. Klasse
+- [Anl. 1/zbrgo (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/98.md): Anlage A/zbrgo
+- [Anl. 1/zbrgo (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/99.md): 7.2 Kompetenzziele am Ende der Sekundarstufe I
+- [Anl. 1/zbrgo (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/100.md): Freigegenstände, unverbindliche Übungen, Förderunterricht:
+- [Anl. 1/zbrgo (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/101.md): Bildungs- und Lehraufgabe (1. bis 4. Klasse):
+- [Anl. 1/zbrgo (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/102.md): Beitrag zu den Aufgabenbereichen der Schule
+- [Anl. 1/zbrgo (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/103.md): Textkompetenz
+- [Anl. 1/zbrgo (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/104.md): Kompetenzbereich Lesen
+- [Anl. 1/zbrgo (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/105.md): Literarische Bildung
+- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/106.md): Anlage B
+- [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/107.md): LEBENDE FREMDSPRACHE
+- [Anl. 2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/108.md): BIOLOGIE UND UMWELTBILDUNG, CHEMIE
+- [Anl. 2 (piece 4) to Anl. 2/m1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/109.md): Weitere Pflichtgegenstände und Wahlpflichtgegenstände · Anlage B/m1
+- [Anl. 2/m2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/110.md): Anlage B/m2
+- [Anl. 2/m2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/111.md): LATEIN
+- [Anl. 2/m2 (piece 3) to Anl. 2/sp](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/112.md): 5. Klasse (1. und 2. Semester) · Anlage B/sp
+- [Anl. 3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/113.md): Anlage C
+- [Anl. 3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/114.md): LEBENDE FREMDSPRACHE (Zweite)
+- [Anl. 4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/115.md): Anlage D
+- [Anl. 4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/116.md): 5. Diversität und Inklusion
+- [Anl. 4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/117.md): 5. Öffnung der Schule
+- [Anl. 4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/118.md): Beiträge zu den Bildungsbereichen
+- [Anl. 4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/119.md): 8. Semester – Kompetenzmodul 8
+- [Anl. 4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/120.md): Kompetenzniveaus A1 – B2 des Europäischen Referenzrahmens (GER)
+- [Anl. 4 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/121.md): LATEIN
+- [Anl. 4 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/122.md): Themenbereiche
+- [Anl. 4 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/123.md): Lokal – regional – global: Vernetzungen – Wahrnehmungen – Konflikte
+- [Anl. 4 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/124.md)
+- [Anl. 4 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/125.md): BIOLOGIE UND UMWELTBILDUNG
+- [Anl. 4 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/126.md): Kompetenzmodell
+- [Anl. 4 (piece 13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/127.md): Sicherung des Unterrichtsertrages/Schularbeiten
+- [Anl. 4 (piece 14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/128.md): Erfahrungsorientierung
+- [Anl. 4 (piece 15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/129.md): MUSIK
+- [Anl. 4 (piece 16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/130.md): Kompetenzmodell für Ökonomie
+- [Anl. 4 (piece 17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen/131.md): DARSTELLENDE GEOMETRIE
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

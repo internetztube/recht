@@ -1,0 +1,94 @@
+# Eisenbahnschutzvorschriften (EisbSV)
+
+Ordinance, first published BGBl. II Nr. 219/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007900) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eisbsv.md)
+
+## § 1 EisbSV
+**Geltungsbereich**
+§ 1. (1) Diese Verordnung gilt für alle Eisenbahnen (Haupt- und Nebenbahnen, Straßenbahnen, Anschlussbahnen und Materialbahnen) gemäß § 1 EisbG in der jeweils geltenden Fassung und bestimmt das zum Schutze der Eisenbahnanlagen, des Betriebes einer Eisenbahn, des Betriebes von Schienenfahrzeugen auf einer Eisenbahn und des Verkehrs auf einer Eisenbahn gebotene Verhalten der Bahnbenützenden.
+(2) Bahnbenützende im Sinne dieser Verordnung sind Fahrgäste und Personen, die Fahrgäste begleiten oder abholen, sowie alle sonstigen Personen, die sich nicht für Zwecke der Abwicklung des Betriebes oder des Verkehrs der Eisenbahn auf Eisenbahnanlagen oder in Schienenfahrzeugen aufhalten (zB Güterverkehrskunden, Reinigungspersonal, Bauarbeiter von Nicht-Eisenbahnunternehmen).
+Version since 2012-09-01
+Decisions (1 of 1):
+- [OGH 2Ob243/16y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2017/08/JJT_20170817_OGH0002_0020OB00243_16Y0000_000.md) 2017-08-17: 2. Die übrigen vom Rechtsmittelwerber als Schutzgesetze angesehenen Bestimmungen sehen – soweit sie sich nicht ohnehin an Bahnbenützende bzw Arbeitnehmer und nicht an die Beklagte richten (vgl § 47 ff EisbG, § 1 EisbSV etc) – in ebenso genereller Form allgemeine Pflichten der Arbeitgeber für die Sicherheit und Gesundheit ihrer Arbeitnehmer zu sorgen (vgl § 3 Abs 1 ASchG) vor. …
+- [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisbSV%20%C2%A71)
+
+## § 2 EisbSV
+**Verhalten innerhalb der Eisenbahnanlagen**
+§ 2. (1) Eisenbahnanlagen dürfen – außer von den in den §§ 3 und 4 genannten Personen – nur an den hiefür bestimmten Stellen betreten werden; das sind solche, die dem allgemeinen Verkehrsgebrauch dienen oder diesen ermöglichen, wie zB Bahnsteige, Zu- und Abgänge, insbesondere schienengleiche Bahnsteigzugänge, Über- und Unterführungen, Warteräume, Sanitäranlagen, Parkplätze und Eisenbahnkreuzungen; im Übrigen ist das Betreten von Eisenbahnanlagen verboten.
+(2) Der Aufenthalt
+- 1. im durch Bahnsteigkante und Bodenmarkierung (Warnstreifen) gekennzeichneten Gefahrenraum sowie
+- 2. auf Bahnsteigen von Haupt- und Nebenbahnen, die über keinen durch Bodenmarkierungen (Warnstreifen) gekennzeichneten Gefahrenraum verfügen,
+ist auf jenes Ausmaß zu beschränken, das nach dem Anhalten von Zügen und vor dem Türschließwarnsignal oder der Abfertigungsansage für das Aus- und Einsteigen notwendig ist.
+(3) Bei schienengleichen Bahnsteigzugängen hat sich der Bahnbenützende zu vergewissern, dass ein gefahrloses Überqueren der Gleise möglich ist und dieselben so schnell wie möglich zu überqueren.
+(4) Absperrungen oder das Verbotszeichen „Zutritt für Unbefugte verboten“ gelten als Verbot, die Gleise zu überschreiten, wenn diese Absperrungen oder Gefahrenhinweise vor, zwischen oder nach den Gleisen angebracht sind.
+(5) Das Betreten von Eisenbahnanlagen an den hiefür bestimmten Stellen (gemäß Abs. 1) und der Aufenthalt dort innerhalb der öffentlich kundgemachten Sperrzeiten, sind verboten.
+(6) Abweichungen von den Bestimmungen der Abs. 1 bis 5 sind zulässig, wenn solche im Einzelfall durch Eisenbahnaufsichtsorgane angeordnet wurden, die sich überzeugt haben, dass diesen Anordnungen gefahrlos und unverzüglich nachgekommen werden kann (zB infolge technischer Gebrechen, Betriebsstörungen oder von Unfällen).
+(7) Abs. 1 bis 5 gilt nicht für
+- 1. Angehörige von Einsatzorganisationen und sonstige Hilfskräfte im Zuge eines Hilfseinsatzes oder
+- 2. Personen, die sich mit ausdrücklicher Zustimmung des Eisenbahnunternehmens im nicht dem allgemeinen Verkehrsgebrauch dienenden Bereichen aufhalten sollen,
+wenn durch betriebliche Maßnahmen und vor Ort anwesende geschulte Eisenbahnbedienstete ein gefahrloses Betreten gewährleistet wird.
+Version since 2012-09-01
+
+## § 3 EisbSV
+**Verhalten der im § 47 Abs. 2 EisbG genannten Personen**
+§ 3. (1) Die Organe der im § 47 Abs. 2 EisbG genannten Behörden, die durch diese Behörden bestellten Sachverständigen, sowie die Angehörigen des Österreichischen Bundesheeres dürfen Eisenbahnanlagen ohne Erlaubniskarten nur betreten, wenn und solange dies zur Ausübung ihrer Dienstobliegenheiten erforderlich ist.
+(2) Die in Abs. 1 genannten Personen haben beim Betreten von Eisenbahnanlagen, soweit dies mit der Ausübung ihrer Dienstobliegenheiten vereinbar ist, nachstehende Bedingungen zu beachten:
+- 1. vorherige Verständigung des Eisenbahnunternehmens von der beabsichtigten Betretung des Gefahrenraumes von Gleisen;
+- 2. sofern von einem Eisenbahnbediensteten auf sichere Verkehrswege hingewiesen wird, sind diese zu benützen;
+- 3. zur besseren Erkennbarkeit ist eine geeignete, der Bestimmung des § 102 Abs. 10 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 116/2010, entsprechende Warnkleidung mit weiß retroreflektierenden Streifen zu tragen.
+Version since 2012-09-01
+
+## § 4 EisbSV
+**Besondere Erlaubnis zum Betreten von Eisenbahnanlagen**
+§ 4. (1) Ein Eisenbahnunternehmen darf Erlaubniskarten zum Betreten von Eisenbahnanlagen nur Personen ausstellen, die die für Eisenbahnbedienstete erforderliche Ausbildungen für das Betreten von Gefahrenräumen nachweislich abgeschlossen haben.
+(2) Inhaber von Erlaubniskarten haben beim Betreten von Eisenbahnanlagen zu beachten:
+- 1. sofern vorhanden, sind ausschließlich die gemäß den örtlichen Richtlinien ausgewiesenen innerbetrieblichen Verkehrswege, die dazu dienen, Gebäude, Betriebsanlagen oder Arbeitsplätze sicher zu erreichen, zu benützen;
+- 2. der Gefahrenraum von Gleisen darf nur in unabdingbaren Fällen betreten werden;
+- 3. zur besseren Erkennbarkeit ist eine geeignete, der Bestimmung des § 102 Abs. 10 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 116/2010, entsprechende Warnkleidung mit weiß retroreflektierenden Streifen zu tragen.
+Version since 2012-09-01
+
+## § 5 EisbSV
+**Besondere Gefahrenbereiche**
+§ 5. Bei Hochspannungsanlagen ohne geeignete, isolierende Schutzvorrichtung ist vom Körper sowie den mitgeführten Gegenständen ein Schutzabstand einzuhalten, sofern nicht zweifelsfrei festgestellt wurde, dass diese Hochspannungsanlagen nicht unter Spannung stehen und geerdet sind.
+Version since 2012-09-01
+
+## § 6 EisbSV
+**Verhalten der Bahnbenützenden**
+§ 6. (1) Innerhalb der Eisenbahnanlagen ist ein den Betrieb einer Eisenbahn, den Betrieb von Schienenfahrzeugen auf einer Eisenbahn und den Verkehr auf einer Eisenbahn störendes Verhalten verboten. Insbesondere ist verboten, unbefugt
+- 1. Eisenbahnanlagen, eisenbahntechnische Einrichtungen und Schienenfahrzeuge zu bedienen, zu verwenden, zu beschädigen, zu besteigen oder zu verunreinigen;
+- 2. Gegenstände auf die Fahrbahn zu legen;
+- 3. sonstige Fahrthindernisse anzubringen;
+- 4. Weichen umzustellen;
+- 5. Fahrleitungsschalter zu betätigen;
+- 6. missbräuchlich Sicherheits- oder Noteinrichtungen zu verwenden, Alarm oder Signale zu geben.
+(2) Das Betreten von Eisenbahnanlagen ist, mit Ausnahme der hiefür bestimmten Stellen, nur mit einer vom Eisenbahnunternehmen ausgestellten Erlaubniskarte gestattet.
+(3) Bahnbenützende haben den dienstlichen Anordnungen der Eisenbahnaufsichtsorgane, sofern diese den nach § 30 Abs. 2 EisbG ausgestellten Ausweis vorweisen, umgehend Folge zu leisten.
+(4) Bahnbenützende haben sich bei Benützung der Eisenbahnanlagen und der Schienenfahrzeuge so zu verhalten, wie es die Sicherheit und Ordnung des Betriebes der Eisenbahn, des Betriebes von Schienenfahrzeugen auf der Eisenbahn, des Verkehrs auf der Eisenbahn sowie die Rücksicht auf andere gebieten. Hiebei sind die vom Eisenbahnunternehmen nach den Bestimmungen der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, kundgemachten Hinweise sowie die mit Lautsprechern oder Anzeigeeinrichtungen erteilten Anordnungen, zu beachten. Bahnbenützende haben sich im Bedarfsfall an die Eisenbahnbediensteten zu wenden oder sich gekennzeichneter Kommunikationsmittel zu bedienen. Insbesondere ist verboten,
+- 1. auf schienengleichen Bahnsteigzugängen zu verweilen;
+- 2. sich
+  - a) im durch Bahnsteigkante und Bodenmarkierung (Warnstreifen) gekennzeichneten Gefahrenraum oder
+  - b) auf Bahnsteigen von Haupt- und Nebenbahnen, die über keinen durch Bodenmarkierungen (Warnstreifen) gekennzeichneten Gefahrenraum verfügen
+aufzuhalten, soweit dies nicht nach dem Anhalten von Zügen und vor dem Türschließwarnsignal oder der Abfertigungsansage für das Aus- und Einsteigen notwendig ist;
+- 3. sich aus Schienenfahrzeugen hinauszulehnen;
+- 4. Tiere, die andere Bahnbenützende gefährden, behindern oder belästigen können, mitzunehmen; Hunde dürfen nur angeleint und mit Beißschutz versehen transportiert werden; ausgenommen hievon sind Hunde für Menschen mit Sehbehinderung; sonstige Heimtiere sind in bisssicheren Behältnissen zu befördern;
+- 5. gefährliche Gegenstände mitzunehmen, zB nicht verpackte Sägen, Beile, Glasscheiben oder geladene Schusswaffen;
+- 6. Rettungs- und Fluchtwege, Zugänge zu Aufzügen, Fahrtreppen oder Fahrsteige zu verstellen oder zu versperren;
+- 7. Fahrräder und andere Fahrzeuge außerhalb der dafür vorgesehenen Flächen abzustellen;
+- 8. Verstellen von oder unberechtigtes Verweilen auf Einrichtungen, die für Menschen mit Behinderung vorgesehen sind, wie Zugangsrampen, taktilen Blindenleitsystemen.
+(5) Bahnbenützende dürfen nur an den dazu bestimmten Stellen und nur an der dazu bestimmten Seite der Schienenfahrzeuge ein und aussteigen. Insbesondere ist auch verboten, Schienenfahrzeuge bei Haupt- und Nebenbahnen abseits von Bahnsteigen, Straßenbahnen außerhalb von Haltestellen zu verlassen.
+(6) Solange sich ein Schienenfahrzeug in Bewegung befindet, ist das Öffnen der Außentüren des Schienenfahrzeuges, das Betreten der Trittbretter und das Verweilen auf ungesicherten offenen Plattformen sowie das Ein und Aussteigen verboten.
+(7) Es ist verboten, Gegenstände aus dem Schienenfahrzeug zu werfen.
+(8) Nicht-öffentliche Eisenbahnübergänge dürfen nur von den hiezu Berechtigten und nur unter den vom Eisenbahnunternehmen aus Sicherheitsgründen vorzuschreibenden Bedingungen benützt werden.
+(9) Ausnahmen von den Verboten gemäß Abs. 1 bis 8 sind zulässig, wenn solche im Einzelfall durch Eisenbahnaufsichtsorgane angeordnet wurden, die sich überzeugt haben, dass diesen Anordnungen gefahrlos nachgekommen werden kann.
+(10) Die in § 3 Abs. 1 genannten Personen sind von der Einhaltung der Bestimmungen der Abs. 1 bis 7 ausgenommen, soweit dies zur Ausübung der Dienstobliegenheiten erforderlich ist. Staatliche Sicherheitsorgane dürfen darüber hinaus Schusswaffen im geladenen Zustand auch dann mit sich führen, wenn dies zur Ausübung der Dienstobliegenheiten nicht erforderlich ist.
+Version since 2012-09-01
+
+## § 7 EisbSV
+§ 7. Zuwiderhandlungen gegen die Gebots- und Verbotsbestimmungen dieser Verordnung sind nach § 162 Abs. 1 EisbG strafbar.
+Version since 2012-09-01
+
+## § 8 EisbSV
+§ 8. Diese Verordnung tritt mit 1. September 2012 in Kraft.
+Version since 2012-09-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

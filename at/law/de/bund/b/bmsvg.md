@@ -38,7 +38,7 @@ language_status: "official"
 § 2. Für Arbeitsverhältnisse, die dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (BUAG), BGBl. Nr. 414/1972, unterliegen, gelten die Bestimmungen des 1. Teiles sowie §§ 46, 48 und 49 dieses Bundesgesetzes nach Maßgabe der Bestimmungen des BUAG.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40280884","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40280884","since":"2026-10-17","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280895","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes sind:
@@ -198,7 +198,7 @@ Anm. 1: Art. 8 Z 1 der Novelle BGBl. I Nr. 64/2024 lautet: „Im § 7 Abs. 4 wir
 (2) Der Anwartschaftsberechtigte kann die BV-Kasse einmalig anweisen, die Durchführung von Verfügungen nach § 17 Abs. 1 Z 1, 3 oder 4 oder Abs. 2a ein bis sechs ganze Monate nach Fälligkeit gemäß Abs. 1 erster Satz vorzunehmen. An eine solche Anweisung ist die BV-Kasse nur dann gebunden, wenn sie spätestens 14 Tage vor der Auszahlung gemäß Abs. 1 bei ihr einlangt. Im Aufschubzeitraum ist die Abfertigung im Rahmen der Veranlagungsgemeinschaft weiter zu veranlagen. Mit dem Ende des letzten vollen Monats des Aufschubzeitraumes ist eine ergänzende Ergebniszuweisung vorzunehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40168637","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40168637","since":"2016-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280896","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Verfügungsmöglichkeiten des Anwartschaftsberechtigten über die Abfertigung**
 § 17. (1) Nach Beendigung des Arbeitsverhältnisses kann der Anwartschaftsberechtigte, ausgenommen in den in § 14 Abs. 2 genannten Fällen,
@@ -214,7 +214,7 @@ verlangen.
 (3) Die BV-Kasse hat nach dem Ablauf von drei Monaten ab dem Zeitpunkt der Verständigung nach § 27 Abs. 4 über die Inanspruchnahme einer Eigenpension aus der gesetzlichen Pensionsversicherung oder gleichartigen Rechtsvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes durch den Anwartschaftsberechtigten die Abfertigung als Kapitalbetrag zum Ende des Folgemonats (Fälligkeit der Abfertigung) auszuzahlen, sofern der Anwartschaftsberechtigte nicht vorher über die Abfertigung verfügt hat.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40210210","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40210210","since":"2020-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280897","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **2. Teil**
 **Betriebliches Vorsorgekassenrecht**
@@ -226,7 +226,7 @@ verlangen.
 (3) Die gesetzliche Interessenvertretung der BV-Kassen hat für jede BV-Kasse eine MVK-Leitzahl zu vergeben und diese sowie die Firma der BV-Kasse und allfällige Änderungen dieser Daten dem Dachverband bekannt zu geben.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40094100","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40094100","since":"2008-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280898","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Rechtsform und Geschäftsbeschränkungen**
 § 19. (1) Das Betriebliche Vorsorgekassengeschäft darf nur von Aktiengesellschaften oder von Gesellschaften mit beschränkter Haftung betrieben werden.
@@ -244,7 +244,7 @@ verlangen.
 (5) Sofern in der Bilanz der BV-Kasse ein Forderungsbetrag gemäß § 26 Abs. 3 Z 2 ausgewiesen wird, ist eine Ausschüttung nur in jenem Ausmaß zulässig, in dem die Summe aus freier Gewinnrücklage und Bilanzgewinn diesen Forderungsbetrag übersteigt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40094104","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40094104","since":"2008-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280899","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Aufsichtsrat**
 § 21. (1) Der Aufsichtsrat einer BV-Kasse besteht aus vier von der General-/Hauptversammlung gewählten Vertretern des Nennkapitals und aus zwei von einer kollektivvertragsfähigen freiwilligen Interessenvertretung der Arbeitnehmer nominierten Arbeitnehmervertreter.
@@ -265,7 +265,7 @@ verlangen.
 (3) Werbung einer BV-Kasse muss eindeutig als solche erkennbar, redlich sowie eindeutig sein und darf nicht irreführend sein.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40263100","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 22a","id":"NOR40263100","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280900","amended_by":"BGBl. I Nr. 119/2024"} -->
 
 **Nachhaltigkeitsbezogene Offenlegungspflichten**
 § 22a. (1) Die BV-Kasse hat die Art. 3 bis 13 der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und die Art. 5, 6 und 7 der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13, einzuhalten, so als ob die BV-Kasse ein Finanzmarktteilnehmer gemäß Art. 2 Z 1 der Verordnung (EU) 2019/2088 wäre.
@@ -326,7 +326,7 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 (7) Uneinbringliche Forderungen aus unterdeckten Konten in der BV-Kasse sind den Veranlagungserträgen gegenzurechnen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40210212","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40210212","since":"2020-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280901","amended_by":"BGBl. I Nr. 100/2018"} -->
 
 **Verwaltungskosten**
 § 26. (1) Die BV-Kassen sind berechtigt, von den hereingenommenen Abfertigungsbeiträgen Verwaltungskosten abzuziehen. Diese Verwaltungskosten müssen prozentmäßig für sämtliche Beitragszahler einer BV-Kasse gleich sein und in einer Bandbreite zwischen 1 vH und 3,5 vH der Abfertigungsbeiträge festgesetzt werden.
@@ -339,7 +339,7 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 (6) Die Sozialversicherungsträger sowie der Dachverband sind berechtigt, Investitionskosten sowie die laufenden Kosten für anfallende Investitionen für die Erstellung und Adaptierung der Software für die Verwaltung der Daten für die einzelnen BV-Kassen den BV-Kassen in Rechnung zu stellen, sofern vor der Erstellung oder Adaptierung im Einvernehmen mit den BV-Kassen die Notwendigkeit gemäß BMSVG, die Zweckmäßigkeit sowie die Kosten festgestellt und festgelegt wurden. Die BV-Kassen sind verpflichtet, diese festgestellten Kosten im Verhältnis ihrer Marktanteile ab Rechnungslegung binnen einem Monat zu ersetzen. Die einzelnen BV-Kassen können für diese Investitionskosten im Innenverhältnis im Wege der von ihnen gebildeten Plattform oder sonstiger gemeinsamer Einrichtungen die Modalitäten der Aufteilung nach den jeweiligen Marktanteilen festlegen, getrennt für Berechtigte nach dem 1. und 4. Teil sowie nach den Berechtigtengruppen gemäß § 62 Abs. 1 Z 1 bis 6 gesondert festlegen. Die Sozialversicherungsträger haben die notwendigen Daten der Plattform der Betrieblichen Vorsorgekassen zur Verfügung zu stellen.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40263101","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 26a","id":"NOR40263101","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40281040","amended_by":"BGBl. I Nr. 119/2024"} -->
 
 **Risikomanagement**
 § 26a. (1) Die BV-Kasse hat unbeschadet von § 39 Abs. 5 BWG ein wirksames Risikomanagement einzurichten, das der Größenordnung, der Art, dem Umfang und der Komplexität der Tätigkeiten der BV-Kasse angemessen ist. Im Falle einer Auslagerung gilt das Risikomanagement als wesentliche bankbetriebliche Aufgabe gemäß § 25 Abs. 1 BWG.
@@ -397,7 +397,7 @@ zu verletzen und wenn dies wesentliche Auswirkungen auf die Interessen der Anwar
 (8) Für den Beitrittsvertrag nach Abs. 6 gelten § 12 Abs. 2 oder gleichartige österreichische Rechtsvorschriften mit der Maßgabe, dass die Frist für die Kündigung des Beitrittsvertrags drei Monate beträgt. Dies gilt nur für die Kündigung des Beitrittsvertrags zum nächsten oder übernächsten Bilanzstichtag nach dem zu Stande kommen des Beitrittsvertrags.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40094112","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 28","id":"NOR40094112","since":"2008-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280902","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **3. Abschnitt**
 **Veranlagung**
@@ -414,7 +414,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Für jede Veranlagungsgemeinschaft sind Veranlagungsbestimmungen (§ 29) zu erstellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40263088","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 29","id":"NOR40263088","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280903","amended_by":"BGBl. I Nr. 119/2024"} -->
 
 **Veranlagungsbestimmungen**
 § 29. (1) Die BV-Kasse hat Veranlagungsbestimmungen aufzustellen, die das Rechtsverhältnis der Anwartschaftsberechtigten zur BV-Kasse sowie zur Depotbank regeln. Die Veranlagungsbestimmungen sowie deren Änderungen sind nach Zustimmung des Aufsichtsrates der BV-Kasse der Depotbank zur Zustimmung vorzulegen. Die Veranlagungsbestimmungen sowie deren Änderungen bedürfen der Bewilligung der FMA. Diese Bewilligung ist zu erteilen, wenn die Veranlagungsbestimmungen den berechtigten Interessen der Anwartschaftsberechtigten nicht widersprechen.
@@ -428,7 +428,7 @@ Verordnungen der FMA nach diesem Absatz bedürfen der Zustimmung des Bundesminis
 (3) Legt die BV-Kasse Bedingungen für eine genauere Zuweisung der Erträgnisse fest (§ 33 Abs. 2), so sind diese Bedingungen in die Veranlagungsbestimmungen aufzunehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40263089","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 30","id":"NOR40263089","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280904","amended_by":"BGBl. I Nr. 119/2024"} -->
 
 **Veranlagungsvorschriften**
 § 30. (1) Die BV-Kasse hat die Betrieblichen Vorsorgekassengeschäfte im Interesse der Anwartschaftsberechtigten zu führen und hiebei insbesondere auf die Sicherheit, Rentabilität und auf den Bedarf an flüssigen Mitteln sowie auf eine angemessene Mischung und Streuung und auf ökologische, soziale und die Unternehmensführung betreffende Kriterien unter Berücksichtigung von mit der Veranlagung verbundenen Risiken Bedacht zu nehmen.
@@ -486,7 +486,7 @@ dürfen im ersten Jahr seit Beginn ihrer Ausgabe erworben werden, wenn die Ausga
 (10) Sofern die BV-Kasse die Wahlrechte gemäß Abs. 7 und 8 nicht mehr in Anspruch nimmt, kann die Rücklage gemäß § 20 Abs. 2 planmäßig aufgelöst werden, bis 1 vH der Gesamtsumme der Abfertigungsanwartschaften erreicht ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40263090","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 31","id":"NOR40263090","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280905","amended_by":"BGBl. I Nr. 119/2024"} -->
 
 **Bewertungsregeln**
 § 31. (1) Die der Veranlagungsgemeinschaft zugeordneten Vermögenswerte sind mit folgenden Werten anzusetzen:
@@ -506,7 +506,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (2) Bei Ermittlung des Gesamtwertes der den Veranlagungsgemeinschaften zugeordneten Vermögenswerte zum Abschlussstichtag sind erkennbare Risiken und drohende Verluste, die in dem Geschäftsjahr oder in einem früheren Geschäftsjahr entstanden sind, zu berücksichtigen, selbst wenn diese Umstände erst zwischen dem Abschlussstichtag und dem Tag der Aufstellung des Jahresabschlusses bekannt geworden sind. Notwendige Wertberichtigungen sind bei der Bewertung der einzelnen Vermögensgegenstände selbst zu berücksichtigen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40094115","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40094115","since":"2008-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280906","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Depotbank**
 § 32. (1) Die BV-Kasse hat mit der Verwahrung der zu der Veranlagungsgemeinschaft gehörigen Wertpapiere und mit der Führung der zur Veranlagungsgemeinschaft gehörigen Konten eine Depotbank zu beauftragen. Als Depotbank kann nur ein Kreditinstitut, das zum Betrieb des Depotgeschäftes (§ 1 Abs. 1 Z 5 BWG) berechtigt ist oder eine gemäß § 9 Abs. 4 BWG errichtete inländische Zweigstelle eines EWR-Kreditinstitutes bestellt werden. Die Bestellung und der Wechsel der Depotbank bedarf der Bewilligung der FMA. Sie darf nur erteilt werden, wenn anzunehmen ist, dass das Kreditinstitut die Erfüllung der Aufgaben einer Depotbank gewährleistet. Die Bestellung und der Wechsel der Depotbank ist zu veröffentlichen, die Veröffentlichung hat den Bewilligungsbescheid anzuführen.
@@ -531,7 +531,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (2) Zur Sicherstellung oder Hereinbringung von Verbindlichkeiten, die von der BV-Kasse nicht für das der von ihr verwalteten Veranlagungsgemeinschaft zugeordnete Vermögen begründet wurden, kann auf dieses nicht Exekution geführt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40094118","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 35","id":"NOR40094118","since":"2008-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280907","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Verfügungsbeschränkungen**
 § 35. (1) Die in der Veranlagungsgemeinschaft zusammengefassten Vermögenswerte können rechtswirksam weder verpfändet oder sonst belastet noch zur Sicherung übereignet oder abgetreten werden.
@@ -539,14 +539,14 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (3) Forderungen gegen die BV-Kasse und Forderungen, die zu der Veranlagungsgemeinschaft gehören, können rechtswirksam nicht gegeneinander aufgerechnet werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40118812","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 36","id":"NOR40118812","since":"2010-07-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280908","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Insolvenz**
 § 36. (1) Die einer Veranlagungsgemeinschaft zugeordneten Vermögenswerte bilden im Konkurs eine Sondermasse (§ 48 Abs. 1 IO).
 (2) Durch die Konkurseröffnung enden die Vertragsverhältnisse aus den Beitrittsverträgen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40118813","since":"2010-07-01","amended_by":"BGBl. I Nr. 29/2010"} -->
+<!-- {"label":"§ 37","id":"NOR40118813","since":"2010-07-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280909","amended_by":"BGBl. I Nr. 29/2010"} -->
 
 **Kurator**
 § 37. (1) Das Konkursgericht hat bei Konkurseröffnung einen Kurator zur Geltendmachung der Ansprüche aus den Beitrittsverträgen gegen die BV-Kasse zu bestellen. Ansprüche aus den Beitrittsverträgen gegen die BV-Kasse können nur vom Kurator geltend gemacht werden. Der Kurator ist verpflichtet, die Begünstigten auf ihr Verlangen vor Anmeldung des Anspruches zu hören. Die aus den Büchern der BV-Kasse feststellbaren Ansprüche gelten als angemeldet.
@@ -554,7 +554,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (3) Der Kurator hat gegen die Konkursmasse Anspruch auf Ersatz seiner Barauslagen und auf eine angemessene Vergütung seiner Mühewaltung. § 125 IO gilt sinngemäß.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40033054","since":"2002-07-01"} -->
+<!-- {"label":"§ 38","id":"NOR40033054","since":"2002-07-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280910"} -->
 
 **Befriedigung der Ansprüche**
 § 38. (1) Das Konkursgericht hat eine abschließende Aufstellung der Konten (§ 25) für den Zeitpunkt der Konkurseröffnung zu veranlassen.
@@ -562,7 +562,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (3) Soweit die den Anwartschaftsberechtigten aus dem Beitrittsvertrag zustehenden Ansprüche gemäß Abs. 2 nicht zur Gänze befriedigt wurden, gehen sie den übrigen Konkursforderungen vor.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40114707","since":"2009-12-31","amended_by":"BGBl. I Nr. 152/2009"} -->
+<!-- {"label":"§ 39","id":"NOR40114707","since":"2009-12-31","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280911","amended_by":"BGBl. I Nr. 152/2009"} -->
 
 **5. Abschnitt**
 **Aufsichtsrechtliche Vorschriften**
@@ -574,7 +574,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (5) Vor Erlassung von Verordnungen gemäß Abs. 3 ist die Oesterreichische Nationalbank anzuhören.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40263091","since":"2024-10-01","amended_by":"BGBl. I Nr. 119/2024"} -->
+<!-- {"label":"§ 40","id":"NOR40263091","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280912","amended_by":"BGBl. I Nr. 119/2024"} -->
 
 **Jahresabschluss und Rechenschaftsbericht**
 § 40. (1) Das Geschäftsjahr der BV-Kasse und der Veranlagungsgemeinschaften ist das Kalenderjahr.
@@ -586,7 +586,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (7) Die Rechenschaftsberichte der Veranlagungsgemeinschaften sind bis spätestens 30. Juni des Folgejahres den Mitgliedern des Aufsichtsrates der BV-Kasse zu übermitteln sowie auf der Website der BV-Kasse zu veröffentlichen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40162575","since":"2014-06-13","amended_by":"BGBl. I Nr. 42/2014"} -->
+<!-- {"label":"§ 41","id":"NOR40162575","since":"2014-06-13","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280913","amended_by":"BGBl. I Nr. 42/2014"} -->
 
 **Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens**
 § 41. (1) Die FMA hat das einer Veranlagungsgemeinschaft zugeordnete Vermögen mittels Bescheid auf eine andere BV-Kasse nach Einholung von deren Zustimmung zu übertragen, wenn
@@ -600,18 +600,18 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 (5) Die FMA hat bis zur Durchführung der Übertragung des einer Veranlagungsgemeinschaft zugeordneten Vermögens dessen provisorische Verwaltung durch eine andere BV-Kasse nach Einholung deren Zustimmung anzuordnen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40064754","since":"2005-07-01","amended_by":"BGBl. I Nr. 36/2005"} -->
+<!-- {"label":"§ 42","id":"NOR40064754","since":"2005-07-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280914","amended_by":"BGBl. I Nr. 36/2005"} -->
 
 **Staatskommissär**
 § 42. Der Bundesminister für Finanzen hat einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Der Staatskommissär und dessen Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40185911","since":"2016-08-02"} -->
+<!-- {"label":"§ 42a","id":"NOR40185911","since":"2016-08-02","until":"2027-12-31"} -->
 
 § 42a. Der FMA stehen zur Durchsetzung der Einhaltung der Vorschriften der Verordnung (EU) 2015/2365 über die Transparenz von Wertpapierfinanzierungsgeschäften und der Weiterverwendung sowie zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 337 vom 23.12.2015 S. 1, durch Betriebliche Vorsorgekassen die Aufsichtsbefugnisse und –mittel aus dem BWG zur Verfügung.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40094125","since":"2008-01-01","amended_by":"BGBl. I Nr. 102/2007"} -->
+<!-- {"label":"§ 43","id":"NOR40094125","since":"2008-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280915","amended_by":"BGBl. I Nr. 102/2007"} -->
 
 **Verfahrens- und Strafbestimmungen**
 § 43. (1) Die FMA hat den BV-Kassen, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 BWG oder bei Überschuldung der BV-Kasse, für folgende Beträge Zinsen vorzuschreiben:
@@ -624,7 +624,7 @@ mit einer festen Laufzeit, wenn sie auf Grund einer gesonderten Widmung dazu bes
 unverzüglich bekannt zu geben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40263092","since":"2024-10-01"} -->
+<!-- {"label":"§ 44","id":"NOR40263092","since":"2024-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280916"} -->
 
 (Anm. § 44.) Wer als Verantwortlicher (§ 9 Verwaltungsstrafgesetz 1991 – VStG, BGBl. Nr. 52/1991) einer BV-Kasse
 - 1. seinen Meldepflichten gegenüber der FMA und der Oesterreichischen Nationalbank gemäß § 39 nicht nachkommt oder
@@ -635,7 +635,7 @@ unverzüglich bekannt zu geben.
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40195791","since":"2018-01-03"} -->
+<!-- {"label":"§ 45","id":"NOR40195791","since":"2018-01-03","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280917"} -->
 
 § 45. (1) Wer den Bestimmungen der §§ 22 und 23 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der FMA bei vorsätzlicher
 Begehung mit einer Geldstrafe bis zu 60 000 Euro, bei fahrlässiger
@@ -644,7 +644,7 @@ Begehung mit einer Geldstrafe bis zu 30 000 Euro zu bestrafen.
 (Anm.: Abs. 3 aufgehoben durch Art. 11 Z 6, BGBl. I Nr. 107/2017)
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR40153744","since":"2014-01-01","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 45a","id":"NOR40153744","since":"2014-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280918","amended_by":"BGBl. I Nr. 135/2013"} -->
 
 **Kosten**
 § 45a. (1) Die Kosten der FMA aus dem Rechnungskreis Wertpapieraufsicht (§ 19 Abs. 1 Z 3 und Abs. 4 FMABG) sind von BV-Kassen gemäß § 18 zu tragen. Die FMA hat zu diesem Zweck einen zusätzlichen gemeinsamen Subrechnungskreis für BV-Kassen, Verwaltungsgesellschaften (InvFG 2011), Kapitalanlagegesellschaften für Immobilien (ImmoInvFG) und AIFM (AIFMG) zu bilden.
@@ -669,7 +669,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (4) Wird das Dienstverhältnis eines Dienstnehmers nach dem Parlamentsmitarbeitergesetz, BGBl. Nr. 288/1992, nach dem 31. Dezember 2002 mit dem Ende der Gesetzgebungsperiode beendet und schließt dieser Dienstnehmer in den unmittelbar folgenden Gesetzgebungsperioden neuerlich ein solches Dienstverhältnis zum selben Mitglied des Nationalrates ab, gelten die Abfertigungsregelungen nach dem Angestelltengesetz weiter, es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40144759","since":"2013-01-01","amended_by":"BGBl. I Nr. 4/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40144759","since":"2013-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280919","amended_by":"BGBl. I Nr. 4/2013"} -->
 
 **Übergangsbestimmungen**
 § 47. (1) Für zum 31. Dezember 2002 bestehende Arbeitsverhältnisse kann ab 1. Jänner 2003 in einer schriftlichen Vereinbarung zwischen Arbeitgeber und Arbeitnehmer ab einem zu vereinbarenden Stichtag für die weitere Dauer des Arbeitsverhältnisses die Geltung dieses Bundesgesetzes anstelle der Abfertigungsregelungen nach dem Angestelltengesetz, dem Arbeiter-Abfertigungsgesetz, dem Gutsangestelltengesetz, dem ORF-Gesetz, den allgemeinen Vertragsbedingungen für Dienstverträge bei den Österreichischen Bundesbahnen (AVB) und dem Hausgehilfen- und Hausangestelltengesetz festgelegt werden.
@@ -710,7 +710,7 @@ es sei denn, es liegt eine Vereinbarung im Sinne des § 47 Abs. 1 vor.
 (4) § 27a ist mit der Maßgabe anzuwenden, dass jene Bestimmungen, die auf die Schlichtungsstelle verweisen, nicht gelten.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40280885","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+<!-- {"label":"§ 51","id":"NOR40280885","since":"2026-10-17","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280920","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Begriffsbestimmungen**
 § 51. Im Sinne des 4. Teiles ist
@@ -858,7 +858,7 @@ Der Selbständige kann sich im Rahmen der Selbständigenvorsorge nach diesem Tei
 (5) (Verfassungsbestimmung) Die Erlassung, Änderung und Aufhebung von Vorschriften, wie sie im 5. Teil dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in jenen Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes vorsieht. Die in diesen Bestimmungen geregelten Angelegenheiten können unmittelbar von Bundesbehörden vollzogen werden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40280886","since":"2026-10-17","amended_by":"BGBl. I Nr. 88/2026"} -->
+<!-- {"label":"§ 63","id":"NOR40280886","since":"2026-10-17","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280921","amended_by":"BGBl. I Nr. 88/2026"} -->
 
 **Begriffsbestimmungen**
 § 63. Im Sinne des 5. Teiles ist
@@ -972,7 +972,7 @@ Nach Zustimmung des Anwartschaftsberechtigten können die Informationen gemäß 
 § 71a. Die Versicherungsträger und der Dachverband haben die Aufgaben nach diesem Bundesgesetz im übertragenen Wirkungsbereich nach den Weisungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz zu vollziehen. In den Angelegenheiten des § 27 Abs. 4 bis 6 haben der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Finanzen hinsichtlich der Weisung das Einvernehmen herzustellen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40116307","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
+<!-- {"label":"§ 72","id":"NOR40116307","since":"2010-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280922","amended_by":"BGBl. I Nr. 147/2009"} -->
 
 **Vollziehung**
 § 72. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich
@@ -1079,7 +1079,7 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40094155","since":"2008-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40094155","since":"2008-01-01","until":"2027-12-31"} -->
 
 **Anlage 1**
 **zu § 40**
@@ -1182,7 +1182,7 @@ ____________________
 1) Die mit Fußnote „1)“ gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40094156","since":"2008-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40094156","since":"2008-01-01","until":"2027-12-31"} -->
 
 **Anlage 2**
 **zu § 40**

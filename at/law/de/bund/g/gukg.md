@@ -220,7 +220,7 @@ alle Auskünfte über die von ihnen gesetzten gesundheits- und krankenpflegerisc
 (2) Sie haben anderen Angehörigen der Gesundheitsberufe, die die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen behandeln oder pflegen, die für die Behandlung und Pflege erforderlichen Auskünfte über Maßnahmen gemäß Abs. 1 zu erteilen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40185020","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 11","id":"NOR40185020","since":"2016-08-02","until":"2032-12-31","next_from":"2033-01-01","next_id":"NOR40264585","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **2. Hauptstück**
 **Gehobener Dienst für Gesundheits- und Krankenpflege**
@@ -510,7 +510,7 @@ unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- 
 - 8. Beistand in der Auseinandersetzung mit Krankheit, Abschied, Sterben und Tod.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40192704","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 23","id":"NOR40192704","since":"2017-04-25","until":"2032-12-31","next_from":"2033-01-01","next_id":"NOR40264593","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 **Lehraufgaben**
 § 23. Lehraufgaben umfassen
@@ -518,7 +518,7 @@ unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- 
 - 2. Leitung von Gesundheits- und Krankenpflegeschulen, von Sonderausbildungen und von Lehrgängen für Pflegeassistenz.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40192705","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40192705","since":"2017-04-25","until":"2032-12-31","next_from":"2033-01-01","next_id":"NOR40264594","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 § 24. (1) Die Lehrtätigkeit in der Gesundheits- und Krankenpflege umfaßt die Planung, Durchführung und Auswertung des theoretischen und praktischen Unterrichts an Gesundheits- und Krankenpflegeschulen, an Lehrgängen für Pflegeassistenz, an sonstigen Ausbildungsgängen, in denen Gesundheits- und Krankenpflege gelehrt wird, sowie im Rahmen der Fort-, Weiter- und Sonderausbildung.
 (2) Hiezu zählen insbesondere:
@@ -529,7 +529,7 @@ unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- 
 - 5. pädagogische Betreuung der Auszubildenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40192706","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40192706","since":"2017-04-25","until":"2032-12-31","next_from":"2033-01-01","next_id":"NOR40264595","amended_by":"BGBl. I Nr. 54/2017"} -->
 
 § 25. (1) Die Leitung von
 - 1. Gesundheits- und Krankenpflegeschulen,
@@ -819,7 +819,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 
 (2) Über den Besuch einer Fortbildung ist eine Bestätigung auszustellen.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40185035","since":"2016-08-02","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 64","id":"NOR40185035","since":"2016-08-02","until":"2032-12-31","next_from":"2033-01-01","next_id":"NOR40264601","amended_by":"BGBl. I Nr. 75/2016"} -->
 
 **Weiterbildungen**
 § 64. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege sind berechtigt, Weiterbildungen zur Erweiterung der in der Ausbildung erworbenen Kenntnisse und Fertigkeiten zu absolvieren. Diese haben mindestens vier Wochen zu umfassen.
@@ -830,7 +830,7 @@ innerhalb von jeweils fünf Jahren Fortbildungen in der Dauer von mindestens 60 
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 11 Abs. 2.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40185068","since":"2017-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40185068","since":"2017-01-01","until":"2032-12-31"} -->
 
 **Spezialisierungen – Ausbildung**
 § 65. (1) Sonderausbildungen haben die für die Ausübung der entsprechenden Spezialisierung erforderlichen theoretischen und praktischen Kenntnisse und Fertigkeiten zu vermitteln.
@@ -893,7 +893,7 @@ festzulegen.
 (6) Der Gesundheits- und Krankenpflege-Beirat kann neben den Aufgaben gemäß Abs. 1 auch Gutachten betreffend ausländische Ausbildungen für Lehraufgaben und für Führungsaufgaben erstellen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12140637","since":"1997-09-01"} -->
+<!-- {"label":"§ 66","id":"NOR12140637","since":"1997-09-01","until":"2032-12-31"} -->
 
 **Sonderausbildung in der Kinder- und Jugendlichenpflege**
 § 66. (1) Die Sonderausbildung in der Kinder- und Jugendlichenpflege dauert mindestens ein Jahr und umfaßt mindestens 1 600 Stunden theoretische und praktische Ausbildung.
@@ -910,7 +910,7 @@ festzulegen.
 - 10. Berufsspezifische Rechtsgrundlagen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40204889","since":"2018-07-01"} -->
+<!-- {"label":"§ 67","id":"NOR40204889","since":"2018-07-01","until":"2032-12-31"} -->
 
 **Sonderausbildung in der psychiatrischen Gesundheits- und Krankenpflege**
 § 67. (1) Die Sonderausbildung in der psychiatrischen Gesundheits- und Krankenpflege dauert mindestens ein Jahr und umfaßt mindestens 1 600 Stunden theoretische und praktische Ausbildung.
@@ -933,7 +933,7 @@ festzulegen.
 - 16. Spezielle rechtliche Grundlagen in der Psychiatrie, insbesondere der Unterbringung und des Erwachsenenschutzes.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12140639","since":"1997-09-01"} -->
+<!-- {"label":"§ 68","id":"NOR12140639","since":"1997-09-01","until":"2032-12-31"} -->
 
 **Sonderausbildungen in der Intensivpflege, in der Anästhesiepflege und in der Pflege bei Nierenersatztherapie**
 § 68. (1) Die Sonderausbildungen in der
@@ -962,7 +962,7 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 2. Eliminationsverfahren.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40185039","since":"2016-08-02"} -->
+<!-- {"label":"§ 68a","id":"NOR40185039","since":"2016-08-02","until":"2032-12-31"} -->
 
 **Spezielle Sonderausbildung in der Kinderintensivpflege**
 § 68a. (1) Für die besonderen Bedürfnisse der Intensivpflege von Früh- und Neugeborenen, Kindern und Jugendlichen kann eine spezielle Sonderausbildung in der Kinderintensivpflege durchgeführt werden.
@@ -976,7 +976,7 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 (5) Die §§ 28a, 30 und 32 sind anzuwenden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12140640","since":"1997-09-01"} -->
+<!-- {"label":"§ 69","id":"NOR12140640","since":"1997-09-01","until":"2032-12-31"} -->
 
 **Sonderausbildung in der Pflege im Operationsbereich**
 § 69. (1) Die Sonderausbildung in der Pflege im Operationsbereich dauert mindestens sieben Monate und umfaßt mindestens 1 000 Stunden theoretische und praktische Ausbildung.
@@ -988,7 +988,7 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 5. Kommunikation.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12140641","since":"1997-09-01"} -->
+<!-- {"label":"§ 70","id":"NOR12140641","since":"1997-09-01","until":"2032-12-31"} -->
 
 **Sonderausbildung in der Krankenhaushygiene**
 § 70. (1) Die Sonderausbildung in der Krankenhaushygiene dauert mindestens sechs Monate und umfaßt mindestens 800 Stunden theoretische und praktische Ausbildung.
@@ -1001,7 +1001,7 @@ umfassen eine gemeinsame Basisausbildung und eine darauf aufbauende spezielle Zu
 - 6. Gesetzliche Grundlagen der Krankenhaushygiene.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40185040","since":"2016-08-02"} -->
+<!-- {"label":"§ 73","id":"NOR40185040","since":"2016-08-02","until":"2032-12-31"} -->
 
 **Weiterbildungs- und Sonderausbildungsverordnung**
 § 73. Der Bundesminister für Gesundheit und Frauen hat durch Verordnung nähere Vorschriften insbesondere über

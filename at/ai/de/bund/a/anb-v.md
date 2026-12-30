@@ -1,0 +1,11 @@
+# Befreiung von der motorbezogenen Versicherungssteuer und kostenlose digitale Vignette für Menschen mit Behinderung sowie automationsunterstützter Nachweis der Behinderung (ANB-V)
+
+Ordinance, first published BGBl. II Nr. 270/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010355) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anb-v.md)
+
+Open the part you need:
+
+- [§ 1 to § 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anb-v/1.md): Allgemeine Vorschriften und Datenschutz · Initialbefüllung · Zurverfügungstellung der Daten durch das Sozialministeriumservice · Ansuchen in der örtlich zuständigen Zulassungsstelle · Prüfung des Ansuchens durch die Zulassungsstelle · Zurverfügungstellung der  …
+- [§ 8 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anb-v/2.md): Zulassungsbesitzgemeinschaften · Inkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

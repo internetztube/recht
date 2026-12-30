@@ -41,28 +41,28 @@ language_status: "official"
 (4) Die Anlagen A bis D in der Fassung der Verordnung BGBl. II Nr. 390/2024 treten mit 1. Februar 2025 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40192048","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40267437","since":"2025-02-01","amended_by":"BGBl. II Nr. 390/2024"} -->
 
 **Anlage A**
 **SICHERHEITSERKLÄRUNG VERTRAULICH**
 (Anm.: Anlage A als PDF dokumentiert.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40192045","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"Anl. 2","id":"NOR40267438","since":"2025-02-01","amended_by":"BGBl. II Nr. 390/2024"} -->
 
 **Anlage B**
 **SICHERHEITSERKLÄRUNG GEHEIM**
 (Anm.: Anlage B als PDF dokumentiert.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40192046","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"Anl. 3","id":"NOR40267439","since":"2025-02-01","amended_by":"BGBl. II Nr. 390/2024"} -->
 
 **Anlage C**
 **SICHERHEITSERKLÄRUNG STRENG GEHEIM**
 (Anm.: Anlage C als PDF dokumentiert.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40192047","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
+<!-- {"label":"Anl. 4","id":"NOR40267440","since":"2025-02-01","amended_by":"BGBl. II Nr. 390/2024"} -->
 
 **Anlage D**
 **SICHERHEITSERKLÄRUNG BEZUGSPERSON – STRENG GEHEIM**

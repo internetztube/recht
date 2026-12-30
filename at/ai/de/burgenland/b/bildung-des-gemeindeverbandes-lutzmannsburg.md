@@ -1,0 +1,16 @@
+# Bildung des Gemeindeverbandes Lutzmannsburg - Frankenau- Unterpullendorf (BILDUNG-DES-GEMEINDEVERBANDES-LUTZMANNSBURG)
+
+State law, first published LGBl. Nr. 80/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000350) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-lutzmannsburg.md)
+
+## § 1 BILDUNG-DES-GEMEINDEVERBANDES-LUTZMANNSBURG
+**§ 1**
+Die Vereinbarung der Gemeinden Lutzmannsburg und Frankenau-Unterpullendorf vom 1. September 1993 über die Bildung des Gemeindeverbandes Lutzmannsburg - Frankenau-Unterpullendorf wird aufsichtsbehördlich genehmigt.
+Version since 1993-10-07
+
+## § 2 BILDUNG-DES-GEMEINDEVERBANDES-LUTZMANNSBURG
+**§ 2**
+Der Gemeindeverband Lutzmannsburg - Frankenau-Unterpullendorf hat seinen Sitz in Lutzmannsburg.
+Version since 1993-10-07
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

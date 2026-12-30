@@ -1,0 +1,13 @@
+# Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen
+
+Ordinance, first published BGBl. II Nr. 249/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001417) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien.md)
+
+Open the part you need:
+
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien/1.md): Geltungsbereich · Begriffe · Maßnahmen beim Ausstellen · Maßnahmen vor dem In-Verkehr-Bringen · Konformitätsbewertungsverfahren · Konformitätserklärung · Kennzeichnung · Notifizierung von Stellen · Mindestkriterien für notifizierte Stellen
+- [§ 10 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien/2.md): Geräte und Maschinen, für die Geräuschemissionsgrenzwerte gelten · Geräte und Maschinen, die nur der Kennzeichnungspflicht unterliegen · In-Kraft-Treten und Aufhebung von Rechtsvorschriften · Übergangsbestimmungen
+- [Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien/3.md): Anhang 1
+- [Anl. 2 to Anl. 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien/4.md): Anhang 2 · Anhang 4 · Anhang 5 · Anhang 6 · Anhang 7 · Anhang 8 · Anhang 9
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

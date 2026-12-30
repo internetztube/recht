@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Fischereikartenabgabenverordnung 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40028757","since":"2026-01-01","amended_by":"LGBl. Nr. 80/2026"} -->
+<!-- {"label":"§ 1","id":"LBG40028757","since":"2026-01-01","until":"2026-12-31","amended_by":"LGBl. Nr. 80/2026"} -->
 
 **§ 1**
 **Höhe der Fischereikartenabgabe**
@@ -24,14 +24,14 @@ Die Höhe der Fischereikartenabgabe wird mit folgenden Beträgen festgesetzt:
 - 2. für die Fischereigastkarte 15,20 Euro
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028758","since":"2026-01-01","amended_by":"LGBl. Nr. 80/2026"} -->
+<!-- {"label":"§ 2","id":"LBG40028758","since":"2026-01-01","until":"2026-12-31","amended_by":"LGBl. Nr. 80/2026"} -->
 
 **§ 2**
 **Geltungsbereich**
 Die Fischereikartenabgabe gilt für Fischereikarten des Kalenderjahres 2026, das ist vom 1. Jänner 2026 bis 31. Dezember 2026, bei dreijähriger Bezahlung für den Geltungszeitraum 2026 bis 2028.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40028759","since":"2026-01-01","amended_by":"LGBl. Nr. 80/2026"} -->
+<!-- {"label":"§ 3","id":"LBG40028759","since":"2026-01-01","until":"2026-12-31","amended_by":"LGBl. Nr. 80/2026"} -->
 
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**

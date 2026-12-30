@@ -1,0 +1,139 @@
+# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Oktober 2007
+
+Ordinance, first published BGBl. II Nr. 266/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005486) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20005486.md)
+
+## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Oktober 2007
+Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Oktober 2007 jeweils wie folgt festgesetzt:
+Abidjan 25
+Abu Dhabi -
+Abuja 4
+Addis Abeba -
+Agram 1
+Albacete 4
+Algier -
+Amman -
+Ankara 11
+Astana 8
+Athen 8
+Bagdad 40
+Bangkok -
+Barcelona 5
+Beirut -
+Belgrad -
+Berlin 8
+Bern 11
+Bogota -
+Bonn 5
+Brasilia -
+Brüssel 7
+Budapest 4
+Buenos Aires -
+Bukarest -
+Calgary -
+Canberra -
+Caracas -
+Casablanca -
+Chicago -
+Chisinau -
+Dakar 20
+Damaskus -
+Den Haag 12
+Dublin 16
+Duino 1
+Ferney-Voltaire 5
+Frankfurt 7
+Genf 13
+Givors 5
+Guangzhou -
+Guatemala -
+Hamburg 8
+Hanoi -
+Harare -
+Havanna -
+Helsinki 7
+Hongkong 3
+Islamabad -
+Istanbul 20
+Jakarta -
+Jeddah -
+Johannesburg -
+Kairo -
+Kapstadt -
+Kiew -
+Kopenhagen 30
+Krakau 1
+Kuala Lumpur -
+Kuwait -
+Lagos 3
+Laibach -
+Lemberg -
+Leon 4
+Lima -
+Lissabon 4
+London 30
+Los Angeles -
+Luxemburg 2
+Lyon 5
+Madrid 4
+Mailand 15
+Manila -
+Maskat -
+Mediasch -
+Mesöbereny -
+Mexiko -
+Montreal 2
+Moskau 40
+München 8
+Nairobi 4
+New Delhi -
+New York -
+Nikosia -
+Odessa -
+Oslo 34
+Ottawa -
+Padua 1
+Paris 13
+Peking 2
+Pessac 5
+Podgorica -
+Prag 10
+Pressburg 13
+Pretoria -
+Prishtina -
+Rabat -
+Riga 5
+Rio de Janeiro 7
+Riyadh -
+Rom 12
+Sankt Petersburg 19
+Santiago de Chile -
+Sao Paulo 3
+Sarajewo -
+Seoul 25
+Shanghai -
+Shkodra -
+Singapur 5
+Skopje -
+Sofia -
+Stockholm 10
+Strassburg 3
+Sydney 7
+Taipei -
+Tallinn -
+Teheran -
+Tel Aviv -
+Tirana -
+Tokio 15
+Toronto 3
+Tripolis -
+Tunis -
+Valletta -
+Warschau 1
+Washington -
+Wilna -
+Yverdon-les-Bains 13
+Zürich 16
+Version since 2007-10-06
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

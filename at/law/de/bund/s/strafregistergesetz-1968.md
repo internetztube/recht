@@ -136,7 +136,7 @@ alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeu
 (5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40217827","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40217827","since":"2020-01-01","next_from":"open","next_id":"NOR40270697","amended_by":"BGBl. I Nr. 105/2019"} -->
 
 **Strafregisterauskünfte**
 § 9. (1) Von den in anderen Bundesgesetzen und in zwischenstaatlichen Vereinbarungen vorgesehenen Fällen abgesehen, hat die Landespolizeidirektion Wien über Verlangen kostenfrei aus dem Strafregister Auskunft über die gemäß § 2 Abs. 1 Z 1 bis 6 aufgenommenen Daten zu erteilen:
@@ -229,7 +229,7 @@ benötigt wird.
 (3) Die nach § 10 für die Ausstellung einer Strafregisterbescheinigung zuständigen Behörden sind im Zusammenhang mit einem Auskunftsersuchen an den Herkunftsstaat, insbesondere bei der Feststellung der Identität der abgefragten Person, zur Mitwirkung verpflichtet. Die Zuständigkeit zur Mitwirkung richtet sich zunächst nach dem Hauptwohnsitz des Antragstellers im Inland, in Ermangelung eines solchen nach seinem Aufenthalt im Inland, dann nach seinem letzten Hauptwohnsitz im Inland und schließlich nach seinem letzten Aufenthalt im Inland.
 
 ## § 10b
-<!-- {"label":"§ 10b","id":"NOR40270703","since":"2025-11-01","amended_by":"BGBl. I Nr. 65/2025"} -->
+<!-- {"label":"§ 10b","id":"NOR40270703","since":"2025-11-01","next_from":"open","next_id":"NOR40270717","amended_by":"BGBl. I Nr. 65/2025"} -->
 
 **Beantwortung eines über die Zentralbehörde eines anderen Mitgliedstaates der Europäischen Union oder des Vereinigten Königreichs einlangenden Ersuchens um Information aus dem Strafregister**
 § 10b. (1) Die Landespolizeidirektion Wien hat von Zentralbehörden der anderen Mitgliedstaaten übermittelte Ersuchen um Abfrage aus dem Strafregister zum Zwecke der Auskunft an den betroffenen österreichischen Staatsbürger innerhalb von zwanzig Arbeitstagen ab Eingang des Ersuchens zu beantworten. Die inhaltlichen Beschränkungen des § 10 Abs. 1 in Bezug auf Daten gemäß § 2 Abs. 1 Z 7 bis 9 und der in § 10 Abs. 3 zweiter Satz geregelte Ablehnungsgrund sind dabei zu berücksichtigen.

@@ -39,7 +39,7 @@ Alterspensionen sind lebenslang, Hinterbliebenenpensionen entsprechend der im Pe
 - 3. Prämien für eine zugunsten des Arbeitnehmers und seiner Hinterbliebenen abgeschlossenen Lebensversicherung zu zahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40270654","since":"2026-01-01","amended_by":"BGBl. I Nr. 47/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40270654","since":"2026-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280847","amended_by":"BGBl. I Nr. 47/2025"} -->
 
 **ABSCHNITT 2**
 **Pensionskasse**
@@ -72,7 +72,7 @@ Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl
 § 4. Die Abtretung oder Verpfändung von Anwartschaften im Sinne der §§ 5 und 6 ist rechtsunwirksam. Für die Pfändung gilt die Exekutionsordnung, RGBl. Nr. 79/1896.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40168642","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40168642","since":"2016-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280848","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Unverfallbarkeit**
 § 5. (1) Bei Beendigung des Arbeitsverhältnisses vor Eintritt des Leistungsfalles wird die aus eigenen Beiträgen des Arbeitnehmers und Beiträgen des Arbeitgebers an eine Pensionskasse bisher erworbene Anwartschaft auf Alters- und Hinterbliebenenversorgung unverfallbar. In der Vereinbarung nach § 3 kann vorgesehen werden, daß die aus Arbeitgeberbeiträgen erworbene Anwartschaft erst nach Ablauf eines Zeitraumes von höchstens drei Jahren nach Beginn der Beitragszahlung des Arbeitgebers an die Pensionskasse unverfallbar wird. Diese Frist gilt nicht, wenn im Zeitpunkt einer allfälligen Übertragung einer Anwartschaft in die Pensionskasse bereits ein Rechtsanspruch auf diese Anwartschaft besteht oder die Beendigung des Arbeitsverhältnisses infolge der Insolvenz des Arbeitgebers oder infolge einer Betriebsstillegung erfolgt oder wenn im Zuge der Übertragung eines Unternehmens, Betriebes oder Betriebsteiles der neue Arbeitgeber eine Fortzahlung der Beiträge verweigert.
@@ -128,7 +128,7 @@ Für die Dauer einer Karenz im Sinne des Mutterschutzgesetzes 1979 (MSchG), BGBl
 (8) Durch Aussetzen oder Einschränken der Beiträge des Arbeitgebers oder Arbeitnehmers wird der Ablauf der Unverfallbarkeitsfrist (§ 5 Abs. 1 Satz 2) nicht berührt.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40168644","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 6a","id":"NOR40168644","since":"2016-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280849","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Abschnitt 2a**
 **Betriebliche Kollektivversicherung**
@@ -161,7 +161,7 @@ Für die Dauer einer Karenz im Sinne des MSchG oder des VKG, einer Bildungskaren
 § 6b. Die Abtretung oder Verpfändung von Anwartschaften im Sinne der §§ 6c und 6d ist rechtsunwirksam. Für die Pfändung gilt die Exekutionsordnung, RGBl. Nr. 79/1896.
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40168645","since":"2016-01-01","amended_by":"BGBl. I Nr. 34/2015"} -->
+<!-- {"label":"§ 6c","id":"NOR40168645","since":"2016-01-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40280850","amended_by":"BGBl. I Nr. 34/2015"} -->
 
 **Unverfallbarkeit**
 § 6c. (1) Bei Beendigung des Arbeitsverhältnisses vor Eintritt des Leistungsfalles wird der aus eigenen Beiträgen des Arbeitnehmers und Beiträgen des Arbeitgebers an ein Versicherungsunternehmen bisher erworbene Versicherungsanspruch aus dem Versicherungsvertrag (Alters- und Hinterbliebenenversorgung) unverfallbar. Der Unverfallbarkeitsbetrag entspricht der auf den einzelnen Versicherten entfallenden Deckungsrückstellung. Die Deckungsrückstellung ist nach den versicherungsmathematischen Grundlagen des Versicherungsunternehmens zu errechnen.

@@ -19,7 +19,7 @@ language_status: "official"
 Bei einer Expositur mit 1 bis 3 Klassen im Ausmaß von 8 Wochenstunden, mit 4 bis 7 Klassen im Ausmaß von 12 Wochenstunden, mit 8 Klassen im Ausmaß von 14 Wochenstunden, mit 9 bis 12 Klassen im Ausmaß von 16 Wochenstunden, mit mehr als 12 Klassen im Ausmaß von 18 Wochenstunden der Lehrverpflichtungsgruppe III.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40277810","since":"2026-09-01","amended_by":"BGBl. II Nr. 120/2026"} -->
+<!-- {"label":"§ 1a","id":"NOR40277810","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40277812","amended_by":"BGBl. II Nr. 120/2026"} -->
 
 § 1a. (1) Das mittlere Management dient der Unterstützung der Schulleitung und in weiterer Folge der Lehrpersonen an Praxisschulen.
 (2) Die Schulleitung hat die Funktion des mittleren Managements in geeigneter Weise schulintern bekannt zu machen. Die Bekanntmachung hat insbesondere die für die zu besetzende Funktion vorgesehenen Aufgaben und das für die jeweiligen Aufgaben vorgesehene Ausmaß an Werteinheiten, sowie die Bewerbungsfrist zu enthalten. Voraussetzung für die Besetzung der Funktion ist eine Beschäftigung im Ausmaß von mindestens 50% einer Vollbeschäftigung.

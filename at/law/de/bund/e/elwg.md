@@ -703,7 +703,7 @@ zu veröffentlichen. Für die Zwecke der Z 1 und 2 reicht die Angabe von Telefon
 (3) Endkundinnen und Endkunden haben ein Recht auf ein gutes Kundenservice und ein einfaches, faires sowie zügiges Beschwerdemanagement. Die Einhaltung dieser Bestimmung ist gemäß § 169 Abs. 1 Z 5 von der Regulierungsbehörde zu überwachen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40273951","since":"2026-04-01"} -->
+<!-- {"label":"§ 36","id":"NOR40273951","since":"2026-04-01","until":"2036-03-30"} -->
 
 **Gestützter Preis für begünstigte Haushalte**
 § 36. (1) Lieferanten, zu deren Tätigkeitsbereich die Belieferung von Haushaltskundinnen und Haushaltskunden zählt, sind verpflichtet, begünstigte Haushalte nach Maßgabe der nachfolgenden Bestimmungen mit Strom zu beliefern. Diese Verpflichtung bezieht sich auf jene Netzbereiche, in denen der Lieferant Haushaltskundinnen und Haushaltskunden beliefert.
@@ -723,7 +723,7 @@ zu veröffentlichen. Für die Zwecke der Z 1 und 2 reicht die Angabe von Telefon
 (10) Es gelten die Bestimmungen dieses Teils mit Ausnahme des § 22 und § 43 Abs. 2 und 3. § 21 ist mit der Maßgabe anzuwenden, dass Preisänderungen gemäß § 21 Abs. 1 und 2 nur im Einklang mit § 36 vorgenommen werden dürfen. Die Höhe des Teilzahlungsbetrags für begünstigte Haushalte ist spätestens bis zur nächsten Fälligkeit des Teilzahlungsbetrags unter Anwendung des § 42 Abs. 5 anzupassen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40273952","since":"2026-04-01"} -->
+<!-- {"label":"§ 37","id":"NOR40273952","since":"2026-04-01","until":"2036-03-30"} -->
 
 **Besondere Bestimmungen für die ORF-Beitrags Service GmbH**
 § 37. (1) Die ORFBeitrags Service GmbH hat den jeweiligen Lieferanten unverzüglich nach der Befreiung von der Beitragspflicht gemäß § 3 ORFBeitrags-Gesetz 2024 zu informieren. Die Information hat die Dauer der Befreiung, die Zählpunktbezeichnung, für welche der gestützte Preis gemäß § 36 Abs. 3 in Anspruch genommen wird, und allenfalls die Vertragspartnerin bzw. den Vertragspartner sowie zu berücksichtigende Pauschalbeträge gemäß § 36 Abs. 7 und 8 zu enthalten. Die ORFBeitrags Service GmbH darf die eben genannten für die Information an die Lieferanten erforderlichen Daten sowie Namen und Adresse der betroffenen Haushaltskundin bzw. des betroffenen Haushaltskunden abfragen. Die in dieser Bestimmung vorgesehene Datenübermittlung der ORFBeitrags Service GmbH an die Netzbetreiber und die Lieferanten sowie die Datenübermittlung der Netzbetreiber und Lieferanten an die ORFBeitrags Service GmbH unter Inanspruchnahme von bestehenden Datenverarbeitungsprozessen ist zulässig, wobei diese, soweit es für die Zwecke dieser Bestimmung erforderlich ist, auch weiterentwickelt werden bzw. gegebenenfalls umgestaltet werden können. Für die Abwicklung dieser Bestimmung erforderliche Abfragen beim Netzbetreiber sind zulässig. Lieferanten, Netzbetreiber und die ORFBeitrags Service GmbH haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die rasche und lückenlose Versorgung der betroffenen Haushalte mit dem gestützten Preis sowie etwaigen zu gewährenden Pauschalbeträgen gemäß § 36 Abs. 7 und 8 sicherzustellen. Die ORFBeitrags Service GmbH hat auf Verlangen des Lieferanten die Richtigkeit der Angaben erneut zu prüfen und diesem zu bestätigen.
@@ -736,7 +736,7 @@ zu veröffentlichen. Für die Zwecke der Z 1 und 2 reicht die Angabe von Telefon
 Die in Z 1 bis Z 4 genannten Daten sind nach Kategorie der Anspruchsberechtigten gemäß § 36 Abs. 2 sowie Bundesland und Versorgungsgebiet aufzuschlüsseln und auf der Website des Bundesministeriums für Wirtschaft, Energie und Tourismus zu veröffentlichen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40273953","since":"2026-04-01"} -->
+<!-- {"label":"§ 38","id":"NOR40273953","since":"2026-04-01","until":"2036-03-30"} -->
 
 **Besondere Bestimmungen für Lieferverträge mit gestütztem Preis**
 § 38. (1) Der gestützte Preis und der Pauschalbetrag gemäß § 36 Abs. 8 sind vom Lieferanten im Wege der Verrechnung mit der Zahlungsverpflichtung aus dem Liefervertrag ab dem der Übermittlung der Information gemäß § 37 Abs. 1 folgenden Monatsersten zu berücksichtigen und gesondert auf der Rechnung auszuweisen.
@@ -752,7 +752,7 @@ Die in Z 1 bis Z 4 genannten Daten sind nach Kategorie der Anspruchsberechtigten
 (6) Eine über Abs. 4 und 5 hinausgehende Abdeckung ist unzulässig. Die unzulässige Weiterverrechnung bereits abgegoltener Kosten an Haushaltskundinnen oder Haushaltskunden berechtigt den Bund, sofern Bundesmittel bereitgestellt wurden, zur Rückforderung der zur Verfügung gestellten Mittel.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40273954","since":"2026-04-01"} -->
+<!-- {"label":"§ 39","id":"NOR40273954","since":"2026-04-01","until":"2036-03-30"} -->
 
 **Betrauung einer Abwicklungsstelle für den gestützten Preis**
 § 39. (1) Zur Abwicklung des gestützten Preises wird eine Abwicklungsstelle eingerichtet. Der Bundesminister für Wirtschaft, Energie und Tourismus hat zur Besorgung der Aufgaben der Abwicklungsstelle (§ 40) mittels Vertrags eine Abwicklungsstelle zu betrauen.
@@ -766,7 +766,7 @@ Die in Z 1 bis Z 4 genannten Daten sind nach Kategorie der Anspruchsberechtigten
 (4) Die Abwicklungsstelle hat ihre Aufgaben gemäß § 40 unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit wahrzunehmen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40273955","since":"2026-04-01"} -->
+<!-- {"label":"§ 40","id":"NOR40273955","since":"2026-04-01","until":"2036-03-30"} -->
 
 **Aufgaben und Kontrolle der Abwicklungsstelle für den gestützten Preis**
 § 40. (1) Zu den Aufgaben der Abwicklungsstelle zählen insbesondere:
@@ -1238,7 +1238,7 @@ keine diskriminierenden Anforderungen, Verfahren oder Entgelte vorsehen. Der Lie
 (3) Betreiber von Stromerzeugungsanlagen mit einer Maximalkapazität von mehr als 20 MW sind verpflichtet, beabsichtigte Stilllegungen ihrer Anlage oder von Teilkapazitäten ihrer Anlage dem Regelzonenführer gemäß § 143 anzuzeigen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40273990","since":"2025-12-24"} -->
+<!-- {"label":"§ 75","id":"NOR40273990","since":"2025-12-24","until":"2029-03-31"} -->
 
 **Vorhaltung von Gasmengen für Stromerzeugungsanlagen**
 § 75. (1) Betreiber von Stromerzeugungsanlagen mit einer Engpassleistung von 50 MW oder mehr, die ans öffentliche Netz angeschlossen sind und überwiegend mit Erdgas betrieben werden, haben durch Vorhaltung von Gasmengen zu gewährleisten, dass ihre Stromerzeugungsanlagen vom 1. Oktober bis zum 1. März für einen Zeitraum von insgesamt 30 Tagen mit Erdgas versorgt werden können, soweit hiefür ausreichend Speicherkapazitäten verfügbar sind.
@@ -1960,7 +1960,7 @@ zu berücksichtigen.
 § 126. Der Bundesminister für Wirtschaft, Energie und Tourismus hat die Übertragungsnetzbetreiber aufzufordern, über die Ergebnisse der Forschung und Entwicklung im Bereich Erdkabel, einschließlich in Europa realisierter Projekte, regelmäßig zu berichten. Ein solcher Bericht ist jedenfalls innerhalb von drei Jahren zu erstatten.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40274043","since":"2025-12-24"} -->
+<!-- {"label":"§ 127","id":"NOR40274043","since":"2025-12-24","until":"2026-12-30","next_from":"2026-12-31","next_id":"NOR40274140"} -->
 
 **10. Teil**
 **Systemnutzungsentgelte**
@@ -2167,7 +2167,7 @@ Es besteht kein Rechtsanspruch auf Abschluss eines Netzreservevertrags. Im Netzr
 (6) Die Kosten sind über das durch die Verordnungen gemäß § 135 Abs. 1 und 2 zu bestimmende Entgelt aufzubringen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR40274062","since":"2025-12-24"} -->
+<!-- {"label":"§ 146","id":"NOR40274062","since":"2025-12-24","until":"2031-12-30","next_from":"2031-12-31","next_id":"NOR40274142"} -->
 
 **Änderungen**
 § 146. (1) Auf Ersuchen eines gemäß § 144 Abs. 7 oder 8 ausgewählten Betreibers einer Erzeugungsanlage kann der Regelzonenführer die Dauer des Vertrags einmalig verkürzen, soweit durch den Betreiber sichergestellt wird, dass die Anlage für das Engpassmanagement unter den gleichen Verfügbarkeitsbedingungen bis zum Ablauf der ursprünglichen Laufzeit zur Verfügung steht. Die Verkürzung ist der Regulierungsbehörde anzuzeigen. In diesem Fall sind dem Regelzonenführer alle für die Netzreserve bezogenen Entgelte rückzuerstatten, mit Ausnahme der von der Regulierungsbehörde festgestellten angemessenen Kosten.

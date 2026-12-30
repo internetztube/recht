@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Burgenland
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272934","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40272934","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für Hausbesorgerinnen und Hausbesorger – Burgenland**
@@ -26,7 +26,7 @@ language_status: "official"
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40272935","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40272935","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach §§ 3 und 4 Abs. 1 Hausbesorgergesetz**
 § 2. (1) Das monatliche Entgelt für die nach den §§ 3 und 4 Abs. 1 des Hausbesorgergesetzes zu erbringenden Dienstleistungen hat zu betragen:
@@ -38,7 +38,7 @@ language_status: "official"
 (4) Der sich aus Abs. 1 und 2 ergebende Auszahlungsbetrag ist kaufmännisch auf 10 Cent zu runden und von der Hauseigentümerin bzw. vom Hauseigentümer monatlich im Nachhinein zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40272936","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40272936","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach § 4 Abs. 3 Hausbesorgergesetz**
 § 3. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebührt neben dem Entgelt, das ihr bzw. ihm aufgrund der §§ 7 Abs. 1 und 12 des Hausbesorgergesetzes zugesichert ist, bei folgenden an einem Haus durchgeführten Arbeiten nachstehendes Entgelt, wobei sich dieses zusätzliche Entgelt aus der Summe für die Wohnnutzflächen, anderen Räumlichkeiten, Gehsteige, sonstigen begehbaren Flächen und der Aufzugsbetreuung zusammensetzt.
@@ -61,13 +61,13 @@ language_status: "official"
 (9) Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Mülltonnenabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40272937","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40272937","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Gehsteigbetreuung**
 § 4. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteigfläche die gemäß § 2 Abs. 1 Z 3 dazu festgesetzte Entlohnung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40272938","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40272938","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 5. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr außerdem ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -75,13 +75,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40272939","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40272939","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 6. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40272940","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40272940","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 7. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 6/2024/XXVI/99/6, BGBl. II Nr. 345/2024 , und tritt mit 1. Jänner 2026 in Kraft.

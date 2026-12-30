@@ -1,0 +1,13 @@
+# Friseur (Stylist)/Friseurin (Stylistin)-Ausbildungsordnung
+
+Ordinance, first published BGBl. II Nr. 135/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010654) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/friseur-stylist-friseurin-stylistin.md)
+
+**Enacted changes:** § 4 (new from 2027-01-01), § 9 (new from 2027-01-01), § 10 (new from 2027-01-01), § 11 (new from 2027-01-01), § 12 (new from 2027-01-01), § 13 (new from 2027-01-01)
+
+Open the part you need:
+
+- [§ 1 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/friseur-stylist-friseurin-stylistin/1.md): Lehrberuf Friseur (Stylist)/Friseurin (Stylistin) · Berufsprofil · Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Fachkunde · Fachzeichnen · Wirtschaftsrechnen · Praktische Prüfung
+- [§ 10 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/friseur-stylist-friseurin-stylistin/2.md): Fachgespräch · Wiederholungsprüfung · Verhältniszahlen · Inkrafttreten und Schlussbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

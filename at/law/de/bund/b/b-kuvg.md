@@ -403,7 +403,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 6 930,00 €)
 (3) Weist der Versicherte/die Versicherte für die geringfügige Tätigkeit bis zum 30. Juni des Kalenderjahres, das dem Jahr der Beitragsgrundlagenbildung gemäß den Abs. 1 und 2 folgt, die tatsächlichen allgemeinen monatlichen Beitragsgrundlagen für die einzelnen Kalendermonate nach, so sind diese für die Feststellung der Vollversicherungspflicht und für die Bemessung der Beiträge maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40269486","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 20","id":"NOR40269486","since":"2025-06-01","next_from":"open","next_id":"NOR40174620","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Allgemeine Beiträge**
 § 20. (1) Als allgemeiner Beitrag sind, sofern sich nicht aus den Abs. 1a bis 1d, 2 und 2a etwas anderes ergibt, 7,635% der Beitragsgrundlage (§ 19) zu leisten.
@@ -3169,7 +3169,7 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 § 262. § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40269491","since":"2025-04-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 263","id":"NOR40269491","since":"2025-04-01","until":"2027-03-30","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 263. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARSCoV2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Versicherungsanstalt durchzuführen.

@@ -13,13 +13,13 @@ language_status: "official"
 # Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40258738","since":"2024-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40258738","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Zweckzuschüsse**
 § 1. Der Bund gewährt der Gemeinde Graz für die Finanzierung von Straßenbahnausbauvorhaben in den Jahren 2023 bis 2027 Zweckzuschüsse in Höhe von insgesamt bis zu 38,165 Millionen Euro.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40258739","since":"2024-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40258739","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Vorhaben**
 § 2. (1) Der Straßenbahnausbau in Graz, in weiterer Folge kurz „Vorhaben“ genannt, hat unter besonderer Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit, Zweckmäßigkeit sowie Transparenz zu erfolgen, wobei der Bund entsprechend der nachfolgenden Bestimmungen das Vorhaben gemeinsam mit der Gemeinde Graz finanziert. Die Umsetzung des Vorhabens erfolgt durch die Gemeinde Graz gemäß den in § 4 dargestellten Zeiträumen.
@@ -32,7 +32,7 @@ Eine detaillierte Beschreibung des Vorhabens ergibt sich aus den Anlagen 1, 2 un
 (4) Die Projektabwicklung (Detailplanung, Projektprüfung, Ausschreibung, Baudurchführung und Bauüberwachung) für das Vorhaben erfolgt durch die Projektträger Gemeinde Graz und Holding Graz – Kommunale Dienstleistungen GmbH, FN 54309t.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40258740","since":"2024-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40258740","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Kosten**
 § 3. (1) Die Gesamtkosten des Vorhabens ergeben sich aus der Kostentabelle in der Anlage 3 und stellen sich in Summe wie folgt dar:
@@ -42,7 +42,7 @@ Eine detaillierte Beschreibung des Vorhabens ergibt sich aus den Anlagen 1, 2 un
 (3) Unter vorausvalorisierten Kosten im Sinn des Abs. 2 sind die voraussichtlich zu erwartenden Kosten des Vorhabens in Abhängigkeit vom geplanten Fortschritt der Ausführung des Vorhabens sowie den prognostizierten Indexsteigerungen zu verstehen. Diese stellen daher Prognosekosten dar und sind mit Schätzungenauigkeiten behaftet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40258741","since":"2024-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40258741","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Finanzierung**
 § 4. (1) Der Zweckzuschuss des Bundes beträgt 50 % der Gesamtkosten gemäß § 3, höchstens jedoch 38,165 Millionen Euro. Allfällige weitere Transfers durch Gebietskörperschaften an die Gemeinde Graz sind mit dieser Regelung vereinbar. Auf Basis der Gesamtkosten ergibt sich folgende jährliche Finanzierungsteilung:
@@ -95,7 +95,7 @@ Gesamtsumme der drei Teilvorhaben
 (6) Bedarfsgemäße Unter- oder Überzahlungen während eines oder mehrerer Jahre sind in begründeten Fällen möglich. Die für das Vorhaben gemäß Abs. 1 gewährte Zweckzuschuss darf jedoch nicht überschritten werden. Werden die veranschlagten Kosten des Vorhabens unterschritten, verringert sich der Zuschuss aliquot. Eine Erhöhung der Kosten des Vorhabens hat keine Erhöhung des Zuschusses des Bundes zur Folge.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40258742","since":"2024-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40258742","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Controllingausschuss**
 § 5. (1) Zur Begleitung des Vorhabens wird ein Controllingausschuss bestehend aus vier Mitgliedern, die je zur Hälfte vom Bund bzw. der Gemeinde Graz zu ernennen sind, eingerichtet. Je ein vom Bund zu ernennendes Mitglied ist durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie durch den Bundesminister für Finanzen zu ernennen.
@@ -113,7 +113,7 @@ Gesamtsumme der drei Teilvorhaben
 (9) Darüber hinaus hat die Gemeinde Graz dafür zu sorgen, dass der Bund laufend informiert wird und vier Mal pro Jahr einen schriftlichen Bericht über den Planungs- und Baufortschritt sowie über die finanzielle Gesamtsituation erhält.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40258743","since":"2024-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40258743","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Verrechnung, Schlussabrechnung**
 § 6. (1) Verrechenbar sind Ausgaben gemäß der Kostenschätzung in Anlage 3, die erstmalig getätigt werden und in einem sachlichen, örtlichen und zeitlichen Zusammenhang mit dem Vorhaben stehen.
@@ -121,7 +121,7 @@ Gesamtsumme der drei Teilvorhaben
 (3) Die Gemeinde Graz hat dem Bund bis spätestens 30. Juni 2028 eine Schlussabrechnung des Vorhabens vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40258744","since":"2024-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40258744","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Kontrolle der Mittelverwendung**
 § 7. (1) Der Bund behält sich das Recht vor, die Einhaltung der vorstehenden Bedingungen, insbesondere die widmungsgemäße Verwendung der gewährten Bundesmittel, selbst zu überprüfen oder durch einen zu benennenden Dritten überprüfen zu lassen.
@@ -129,31 +129,31 @@ Gesamtsumme der drei Teilvorhaben
 (3) Zuschüsse auf Basis von Ausgaben, die den Kriterien für die Verrechenbarkeit gemäß § 6 nicht entsprechen, sind an den Bund zu refundieren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40258745","since":"2024-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40258745","since":"2024-01-01","until":"2030-12-31"} -->
 
 **Vollziehung**
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40258746","since":"2024-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40258746","since":"2024-01-01","until":"2030-12-31"} -->
 
 **In- und Außerkrafttreten**
 § 9. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2030 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40258747","since":"2024-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40258747","since":"2024-01-01","until":"2030-12-31"} -->
 
 Anlage 1: Planskizze des Vorhabens
 (Anm.: Anlage 1 als PDF dokumentiert)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40258748","since":"2024-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40258748","since":"2024-01-01","until":"2030-12-31"} -->
 
 Anlage 2: Detaillierte Beschreibung einschließlich der Darstellung des Nutzens des Vorhabens
 (Anm.: Anlage 2 als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40258749","since":"2024-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40258749","since":"2024-01-01","until":"2030-12-31"} -->
 
 Anlage 3: Detaillierte Auflistung der Maßnahmen sowie Kostenschätzung des Vorhabens
 (Anm.: Anlage 3 als PDF dokumentiert)

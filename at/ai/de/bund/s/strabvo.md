@@ -1,0 +1,13 @@
+# Straßenbahnverordnung 1999 (StrabVO)
+
+Ordinance, first published BGBl. II Nr. 76/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000465) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strabvo.md)
+
+Open the part you need:
+
+- [§ 1 to § 14](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strabvo/1.md): 1. ABSCHNITT · Allgemeine Begriffsbestimmungen · Grundsätze · Allgemeine Anforderungen an den Bau · Allgemeine Anforderungen an den Betrieb · Barrierefreiheit · 2. ABSCHNITT · Betriebsleiter · Betriebsaufsicht · Anforderungen an den Betriebsleiter · 3. ABSCHNI …
+- [§ 15 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strabvo/2.md): 4. ABSCHNITT · Bahnkörper · Oberbau · Umgrenzung des lichten Raumes · Sicherheitsräume · Fahrsignalanlagen · Zugsicherungsanlagen · Nachrichtentechnische Anlagen · Energieversorgungsanlagen · Fahrleitungsanlagen · Rückleitungen · Beleuchtungsanlagen · Bahnbauw …
+- [§ 30 to § 49](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strabvo/3.md): Haltestellen · Aufzüge, Fahrtreppen und Fahrsteige · 5. ABSCHNITT · Fahrzeugmaße · Laufwerke · Bremseinrichtungen · Streumitteleinrichtungen · Antrieb · Fahrsteuerung · Stromabnehmer · Signaleinrichtungen · Bahnräumer und Schienenräumer · Kupplungseinrichtunge …
+- [§ 51 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strabvo/4.md): Ausrüstung für Notfälle · 6. ABSCHNITT · Zulässige Geschwindigkeiten · Signale · Einsatz von Betriebsbediensteten · Besetzen der Züge mit Fahrbediensteten · Fahrbetrieb · Teilnahme am Straßenverkehr · Verhalten bei Mängeln an Zügen · Benützung von Betriebsanla …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -35,7 +35,7 @@ language_status: "official"
 - 2. Fahrzeuge im Auftrag der Bundeswasserstraßenverwaltung sind, soweit es zur Durchführung von Arbeiten für den Bau, die Regulierung oder Instandhaltung der Wasserstraßen erforderlich ist, nicht an die Bestimmungen der §§ 30.01 Z 4 sowie 20.05 Z 3 lit. a, b und e sowie an die ausdrücklich nur in Österreich gültigen Bestimmungen der §§ 7.01, 7.03 und 7.04 gebunden.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40281798","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
+<!-- {"label":"§ 101","id":"NOR40281798","since":"2026-11-13","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281810","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 **2. Teil**
 **Grundsätzliche Bestimmungen für die Schifffahrt auf der Donau**
@@ -99,7 +99,7 @@ In dieser Verordnung gelten als:
   - 25. „DFND“: die „Grundsätzlichen Bestimmungen für die Schifffahrt auf der Donau“ der Donaukommission. Bestimmungen der DFND, die von den Bestimmungen der CEVNI abweichen, sind nur auf dem schiffbaren Teil der Donau sowie auf den Wasserflächen der Häfen, Schutzhäfen, Lade- und Entladestellen (im Folgenden als „Donauraum“ bezeichnet) unbeschadet der besonderen Bestimmungen der zuständigen Behörden, die für diese Häfen, Schutzhäfen, Lade- und Entladestellen im Hinblick auf die örtlichen Umstände und die Lade- und Entladevorgänge erlassen wurden, anwendbar; die Schiffsführer der Fahrzeuge auf der Donau und andere betroffene Personen müssen die Grundsätzlichen Bestimmungen für die Schifffahrt auf der Donau und die lokalen Vorschriften der Donauländer und der Stromsonderverwaltungen für die entsprechenden Abschnitte der Donau beachten. In Österreich schließt der Begriff „Donauraum“ alle Wasserstraßen gemäß § 0.01 Z 1 ein.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40212719","since":"2019-02-01"} -->
+<!-- {"label":"§ 102","id":"NOR40212719","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281811"} -->
 
 § 1.02 Schiffsführer
 - 1. Jedes Fahrzeug sowie jeder Schwimmkörper, ausgenommen die geschobenen Fahrzeuge eines Schubverbandes, muss unter der Führung einer Person mit entsprechender Qualifikation stehen. Diese Person wird als „Schiffsführer“ bezeichnet. Die dafür notwendige Qualifikation gilt als vorhanden, wenn er ein gültiges Schiffsführerzeugnis besitzt.
@@ -129,7 +129,7 @@ die Verantwortung für die Einhaltung dieser Verordnung.
 - 4. Die Mitglieder der diensthabenden Besatzung und sonstige Personen an Bord, die vorübergehend an der Führung des Fahrzeugs beteiligt sind, dürfen nicht durch Übermüdung oder infolge eines Rauschzustands beeinträchtigt sein.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40212721","since":"2019-02-01"} -->
+<!-- {"label":"§ 104","id":"NOR40212721","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281812"} -->
 
 § 1.04 Allgemeine Sorgfaltspflicht
 - 1. Fahrzeuge müssen jederzeit mit einer sicheren Geschwindigkeit fahren.
@@ -154,7 +154,7 @@ Zur Abwehr einer unmittelbar drohenden Gefahr müssen die Schiffsführer alle de
 Länge, Breite, Höhe, Tiefgang und Geschwindigkeit der Fahrzeuge, Verbände und Schwimmkörper müssen den Gegebenheiten der Wasserstraße und ihrer Anlagen angepasst sein. In Österreich haben Fahrzeuge, die auf Grund ihres Tiefgangs nicht die gesamte gekennzeichnete Fahrwasserbreite nutzen können, die durch Binnenschifffahrtsinformationsdienste auf www.doris.bmimi.gv.at bekannt gegebenen Fahrwassertiefen im Rahmen der allgemeinen Sorgfaltspflicht und insbesondere bei der Planung und Kommunikation des Begegnens und Überholens zu berücksichtigen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40212724","since":"2019-02-01"} -->
+<!-- {"label":"§ 107","id":"NOR40212724","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281813"} -->
 
 § 1.07 Höchstzulässige Beladung, Höchstzahl der Fahrgäste, Sicht
 - 1. Fahrzeuge dürfen nicht tiefer als bis zur Unterkante der Einsenkungsmarken abgeladen sein.
@@ -168,7 +168,7 @@ Länge, Breite, Höhe, Tiefgang und Geschwindigkeit der Fahrzeuge, Verbände und
 - 5. Fahrzeuge, die zur Beförderung von Fahrgästen bestimmt sind, dürfen nicht mehr Fahrgäste an Bord haben als von der zuständigen Behörde zugelassen sind. An Bord von schnellen Schiffen dürfen sich nicht mehr Personen befinden als Sitzplätze vorhanden sind.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40281800","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
+<!-- {"label":"§ 108","id":"NOR40281800","since":"2026-11-13","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281814","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 § 1.08 Bau, Ausrüstung und Besatzung der Fahrzeuge
 - 1. Fahrzeuge und Schwimmkörper müssen so gebaut und ausgerüstet sein, dass die Sicherheit der an Bord befindlichen Personen und der Schifffahrt gewährleistet ist und die Verpflichtungen aus dieser Verordnung erfüllt werden können.
@@ -189,7 +189,7 @@ In Österreich dürfen Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die f
 - 6. Die Mitglieder der Besatzung und die sonstigen Personen an Bord müssen beim Aufenthalt und bei Arbeiten an Deck und am Gangbord, bei Arbeiten außenbords sowie bei Benutzen des Beibootes oder Schwenkbaumes Rettungswesten tragen. Abweichend davon brauchen beim Aufenthalt und bei Arbeiten an Deck und am Gangbord Rettungswesten nicht getragen werden, wenn Schanzkleider von mindestens 0,9 m Höhe oder Geländer gemäß § 47 Abs. 1 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000 in der jeweils geltenden Fassung, durchgehend gesetzt sind. Diese Bestimmung gilt nicht für Sportfahrzeuge.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40253826","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 109","id":"NOR40253826","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281815","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 1.09 Besetzung des Ruders
 - 1. Auf jedem in Fahrt befindlichen Fahrzeug muss das Ruder mit einer hiefür qualifizierten Person im Alter von mindestens 16 Jahren besetzt sein.
@@ -201,7 +201,7 @@ In Österreich dürfen Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die f
 - 7. In Österreich bleibt die volle Verantwortung für Kurs und Geschwindigkeit des Fahrzeugs auch bei der Verwendung von Systemen, die den Kurs bzw. die Geschwindigkeit eines Fahrzeugs oder Verbandes auf Basis von georeferenzierten Daten ohne Eingriff der Schiffsführerin bzw. des Schiffsführers in den laufenden Betrieb bestimmen (Spurführungsassistenten), bei der Schiffsführerin bzw. beim Schiffsführer. Es muss jederzeit möglich sein, diesen Spurführungsassistenten bei jeder Ruderlage und auch bei fehlerhaft arbeitendem Spurführungsassistenten durch Betätigung des Steuerhebels einfach und sicher zu deaktivieren.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40253827","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 110","id":"NOR40253827","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281816","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 1.10 Schiffsurkunden und andere Dokumente
 - 1. Folgende ordnungsgemäß ausgefüllte Dokumente müssen an Bord der Fahrzeuge mitgeführt werden:
@@ -247,7 +247,7 @@ Diese Angaben müssen in gut lesbaren Schriftzeichen von mindestens 6 mm Höhe e
 Die Übereinstimmung der Angaben auf dem Schild mit denen im Schiffszeugnis des Schubleichters muss von der zuständigen Behörde durch ihr auf dem Schild eingeschlagenes Zeichen bestätigt sein. Schiffszeugnis und Eichschein sind vom Betreiber des Schubleichters aufzubewahren.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR40212728","since":"2019-02-01"} -->
+<!-- {"label":"§ 111","id":"NOR40212728","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281817"} -->
 
 § 1.11 Mitführen der Verordnung und der Handbücher
 - 1. An Bord jedes Fahrzeugs, ausgenommen unbemannte Fahrzeuge, offene Kleinfahrzeuge und Schwimmkörper, muss sich ein aktualisierter Abdruck der für den befahrenen Streckenabschnitt geltenden Verordnung befinden. Im Donauraum betrifft dies auch die vorübergehenden Anordnungen gemäß § 1.22.
@@ -292,7 +292,7 @@ Hat ein Fahrzeug oder ein Schwimmkörper eine Anlage (z. B. Schleuse, Brücke, B
 - 2. Wenn bei einem Unfall eines Fahrzeugs oder Schwimmkörpers Personen in Gefahr sind oder eine Sperrung des Fahrwassers droht, ist der Schiffsführer jedes in der Nähe befindlichen Fahrzeugs verpflichtet, unverzüglich Hilfe zu leisten, soweit dies mit der Sicherheit des von ihm geführten Fahrzeugs vereinbar ist.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40212734","since":"2019-02-01"} -->
+<!-- {"label":"§ 117","id":"NOR40212734","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281818"} -->
 
 § 1.17 Festgefahrene oder gesunkene Fahrzeuge
 - 1. Der Schiffsführer eines festgefahrenen oder gesunkenen Fahrzeugs oder eines festgefahrenen oder auseinandergerissenen Schwimmkörpers muss unverzüglich für die Meldung an die nächste zuständige Behörde sorgen. Falls ein Fahrzeug festgefahren oder gesunken ist, muss der Schiffsführer oder ein Mitglied der Besatzung an Bord oder in der Nähe der Unfallstelle bleiben, bis die zuständige Behörde ihm gestattet, sich zu entfernen.
@@ -356,7 +356,7 @@ In Österreich gilt § 11.08.
 Hindern im Donauraum Witterungsverhältnisse die Fahrzeuge an der Fortsetzung der Fahrt, können sie Häfen und Schutzhäfen aufsuchen, unter Beachtung der besonderen Bestimmungen der zuständigen Behörden, die für diese Häfen und Schutzhäfen im Hinblick auf die örtlichen Umstände und die Lade- und Entladevorgänge erlassen wurden.
 
 ## § 201
-<!-- {"label":"§ 201","id":"NOR40212742","since":"2019-02-01"} -->
+<!-- {"label":"§ 201","id":"NOR40212742","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281819"} -->
 
 **2. Kapitel**
 **Kennzeichen und Tiefgangsanzeiger der Fahrzeuge; Schiffseichung**
@@ -380,7 +380,7 @@ Die einheitliche europäische Schiffsnummer und die amtliche Schiffsnummer sind 
 In Österreich gilt die Verpflichtung zum Führen einer Nationalflagge nur auf der österreichisch-slowakischen Grenzstrecke.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40212743","since":"2019-02-01"} -->
+<!-- {"label":"§ 202","id":"NOR40212743","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281820"} -->
 
 § 2.02 Kennzeichen der Kleinfahrzeuge
 - 1. An Kleinfahrzeugen müssen die amtlichen Kennzeichen angebracht sein; sind diese nicht vorgeschrieben, müssen angebracht sein:
@@ -397,7 +397,7 @@ In Österreich gilt die Verpflichtung zum Führen einer Nationalflagge nur auf d
 Jedes Binnenschiff, das zur Güterbeförderung bestimmt ist, ausgenommen Kleinfahrzeuge, muss geeicht sein.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40253828","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 204","id":"NOR40253828","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281821","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 2.04 Einsenkungsmarken und Tiefgangsanzeiger
 - 1. An allen Fahrzeugen, ausgenommen Kleinfahrzeuge, müssen Marken angebracht sein, welche die Ebene der größten Einsenkung anzeigen. Für Binnenschiffe sind die Methoden zur Bestimmung der größten Einsenkung und die Bedingungen für die Anbringung der Einsenkungsmarken in der geltenden Richtlinie 2016/1629/EU festgelegt. Bei Seeschiffen ersetzt die „Sommer-Frischwassermarke“ die Einsenkungsmarken.
@@ -420,7 +420,7 @@ Jedes Binnenschiff, das zur Güterbeförderung bestimmt ist, ausgenommen Kleinfa
 - 4. Das Kennzeichen muss erforderlichenfalls beleuchtet werden, damit es bei Nacht deutlich sichtbar ist.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR40212747","since":"2019-02-01"} -->
+<!-- {"label":"§ 301","id":"NOR40212747","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281822"} -->
 
 **3. Kapitel**
 **Bezeichnung der Fahrzeuge**
@@ -444,7 +444,7 @@ Jedes Binnenschiff, das zur Güterbeförderung bestimmt ist, ausgenommen Kleinfa
 Soweit nichts anderes bestimmt ist, müssen die in dieser Verordnung vorgeschriebenen Lichter ununterbrochen und gleichmäßig strahlen.
 
 ## § 303
-<!-- {"label":"§ 303","id":"NOR40212749","since":"2019-02-01"} -->
+<!-- {"label":"§ 303","id":"NOR40212749","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281823"} -->
 
 § 3.03 Tafeln, Flaggen und Wimpel
 - 1. Soweit nichts anderes bestimmt ist, müssen die in dieser Verordnung vorgeschriebenen Flaggen und Tafeln rechteckig sein.
@@ -487,7 +487,7 @@ Wenn in dieser Verordnung vorgeschriebene Lichter ausfallen, müssen unverzügli
 - 2. Es ist verboten, Leuchten oder Scheinwerfer in einer Weise zu gebrauchen, dass sie blenden und dadurch die Schifffahrt oder den Verkehr an Land gefährden oder stören.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40212754","since":"2019-02-01"} -->
+<!-- {"label":"§ 308","id":"NOR40212754","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281824"} -->
 
 **2. Abschnitt**
 **Nacht- und Tagbezeichnung**
@@ -504,7 +504,7 @@ Bei Nacht:
 - 5. Die Bestimmungen dieses Paragraphen gelten nicht für Kleinfahrzeuge und Fähren.
 
 ## § 309
-<!-- {"label":"§ 309","id":"NOR40212755","since":"2019-02-01"} -->
+<!-- {"label":"§ 309","id":"NOR40212755","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281825"} -->
 
 § 3.09 Bezeichnung der Schleppverbände in Fahrt
 - 1. Ein Fahrzeug mit Maschinenantrieb an der Spitze eines Schleppverbandes und ein Vorspann, der ein anderes Fahrzeug mit Maschinenantrieb, einen Schub- oder Koppelverband schleppt, müssen führen:
@@ -560,7 +560,7 @@ die Masten für diese Lichter müssen auf der Längsachse des Fahrzeugs stehen, 
 - 5. Dieser Paragraph gilt nicht für Kleinfahrzeuge, die ausschließlich Kleinfahrzeuge schieben, und nicht für geschobene Kleinfahrzeuge.
 
 ## § 311
-<!-- {"label":"§ 311","id":"NOR40212757","since":"2019-02-01"} -->
+<!-- {"label":"§ 311","id":"NOR40212757","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281826"} -->
 
 § 3.11 Bezeichnung der Koppelverbände in Fahrt
 - 1. Koppelverbände müssen führen:
@@ -620,7 +620,7 @@ Beiboote müssen unter diesen Voraussetzungen dieses Licht nur bei der Annäheru
 einen schwarzen Kegel mit der Spitze nach unten, so hoch wie möglich an einer Stelle, an der er am besten sichtbar ist.
 
 ## § 314
-<!-- {"label":"§ 314","id":"NOR40212760","since":"2019-02-01"} -->
+<!-- {"label":"§ 314","id":"NOR40212760","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281827"} -->
 
 § 3.14 Zusätzliche Bezeichnung der Fahrzeuge in Fahrt bei Beförderung bestimmter gefährlicher Güter
 - 1. Fahrzeuge, die bestimmte entzündbare Stoffe nach ADN befördern, müssen außer der anderen nach dieser Verordnung vorgeschriebenen Bezeichnung folgende Bezeichnungen nach ADN Unterabschnitt 7.1.5.0 oder 7.2.5.0 führen:
@@ -648,7 +648,7 @@ wie in Kapitel 3.2, Tabelle A Spalte (12) des ADN angegeben. Diese Bezeichnungen
 - 5. Die Lichtstärke der in diesem Paragraphen vorgeschriebenen blauen Lichter muss mindestens derjenigen der gewöhnlichen blauen Lichter entsprechen.
 
 ## § 315
-<!-- {"label":"§ 315","id":"NOR40212761","since":"2019-02-01"} -->
+<!-- {"label":"§ 315","id":"NOR40212761","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281828"} -->
 
 § 3.15 Bezeichnung der Fahrzeuge für die Beförderung von mehr als 12 Fahrgästen und einer Länge von weniger als 20 m
 Fahrzeuge, die für die Beförderung von mehr als 12 Fahrgästen zugelassen sind und deren Schiffskörper eine Länge von weniger als 20 m aufweist, müssen führen:
@@ -684,7 +684,7 @@ Bei Tag:
 einen roten Wimpel auf dem Vorschiff und so hoch, dass er gut sichtbar ist.
 
 ## § 318
-<!-- {"label":"§ 318","id":"NOR40212764","since":"2019-02-01"} -->
+<!-- {"label":"§ 318","id":"NOR40212764","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281829"} -->
 
 § 3.18 Zusätzliche Bezeichnung manövrierunfähiger Fahrzeuge
 - 1. Ein manövrierunfähiges Fahrzeug muss erforderlichenfalls zusätzlich zu den nach anderen Bestimmungen dieser Verordnung vorgeschriebenen Bezeichnungen zeigen:
@@ -705,7 +705,7 @@ Bei Nacht:
 weiße helle, von allen Seiten sichtbare Lichter, in ausreichender Anzahl, um ihre Umrisse kenntlich zu machen.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR40212766","since":"2019-02-01"} -->
+<!-- {"label":"§ 320","id":"NOR40212766","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281830"} -->
 
 **2. B Bezeichnung beim Stillliegen**
 § 3.20 Bezeichnung der Fahrzeuge beim Stillliegen
@@ -745,7 +745,7 @@ Die Vorschriften des § 3.14 gelten für die dort genannten Fahrzeuge und Verbä
 - 3. In Österreich brauchen die Lichter gemäß Z 1 und 2 von Fähren nicht geführt werden, die unter den in § 3.20 Z 4 lit. b oder Z 5 genannten Voraussetzungen stillliegen; die Bestimmung der Z 5 lit. c gilt dabei auch für Fähren, deren Länge 20 m nicht überschreitet.
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40212769","since":"2019-02-01"} -->
+<!-- {"label":"§ 323","id":"NOR40212769","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281831"} -->
 
 § 3.23 Bezeichnung stillliegender Schwimmkörper und schwimmender Anlagen
 - 1. Unbeschadet der besonderen Auflagen nach § 1.21 müssen Schwimmkörper und schwimmende Anlagen führen:
@@ -759,7 +759,7 @@ In diesem Fall gilt § 3.20 Z 4.
   - d) die Anlage außerhalb des Fahrwassers am Ufer liegt und nicht mehr als 5 m in die Wasserstraße hineinragt.
 
 ## § 324
-<!-- {"label":"§ 324","id":"NOR40212770","since":"2019-02-01"} -->
+<!-- {"label":"§ 324","id":"NOR40212770","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281832"} -->
 
 § 3.24 Bezeichnung der Netze und Ausleger von stillliegenden Fahrzeugen
 Wenn Fahrzeuge ihre Netze oder Ausleger im Fahrwasser oder in dessen Nähe ausgelegt haben, müssen Netze und Ausleger beim Stillliegen führen.
@@ -822,7 +822,7 @@ Bei Tag:
 einen gelben Döpper mit Radarreflektor.
 
 ## § 327
-<!-- {"label":"§ 327","id":"NOR40212773","since":"2019-02-01"} -->
+<!-- {"label":"§ 327","id":"NOR40212773","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281833"} -->
 
 **3. Abschnitt**
 **Besondere Zeichen**
@@ -892,7 +892,7 @@ Die Tafeln sind je nach Bedarf an Bord oder am Laufsteg aufzustellen. Abweichend
 - 2. Die Tafeln müssen erforderlichenfalls so beleuchtet werden, dass sie bei Nacht an beiden Seiten des Fahrzeugs deutlich sichtbar sind.
 
 ## § 333
-<!-- {"label":"§ 333","id":"NOR40212779","since":"2019-02-01"} -->
+<!-- {"label":"§ 333","id":"NOR40212779","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281834"} -->
 
 § 3.33 Verbot des Stillliegens nebeneinander
 - 1. Sofern das seitliche Stillliegen in der Nähe eines Fahrzeugs (z. B. wegen der Art seiner Ladung) durch Vorschriften oder Sonderbestimmungen der zuständigen Behörden verboten ist, muss dieses Fahrzeug an Deck in der Längsachse führen:
@@ -903,7 +903,7 @@ Die dreieckige Zusatztafel ist auf beiden Seiten weiß und zeigt in schwarzen Za
 - 3. Dieser Paragraph gilt nicht für die in § 3.21 genannten Fahrzeuge, Schubverbände und Koppelverbände.
 
 ## § 334
-<!-- {"label":"§ 334","id":"NOR40212780","since":"2019-02-01"} -->
+<!-- {"label":"§ 334","id":"NOR40212780","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281835"} -->
 
 § 3.34 Zusätzliche Bezeichnung von Fahrzeugen mit eingeschränkter Manövrierfähigkeit
 - 1. Ein Fahrzeug, dessen Fähigkeit zum Ausweichen während der Ausführung von Arbeiten oder Tätigkeiten unter Wasser, wie z. B. Baggerarbeiten, Kabel- oder Bojenverlegung, gemäß den Bestimmungen dieser Verordnung eingeschränkt ist, und dessen Position die Schifffahrt behindern kann, muss zusätzlich zu der ansonsten vorgeschriebenen Bezeichnung führen:
@@ -948,7 +948,7 @@ eine mindestens 1 m hohe starre Nachbildung des Buchstabensignals “A” des In
 - 2. Erforderlichenfalls können sie statt der Bezeichnung Z 1 die Bezeichnung nach § 3.34 Z 1 führen.
 
 ## § 337
-<!-- {"label":"§ 337","id":"NOR40212783","since":"2019-02-01"} -->
+<!-- {"label":"§ 337","id":"NOR40212783","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281836"} -->
 
 § 3.37 Zusätzliche Bezeichnung der Fahrzeuge beim Minenräumen
 Ein Fahrzeug beim Minenräumen muss zusätzlich zu seiner Bezeichnung auf Grund anderer Bestimmungen dieser Verordnung führen:
@@ -965,7 +965,7 @@ Ein Fahrzeug im Lotsendienst muss zusätzlich zu seiner Bezeichnung auf Grund an
 an Stelle des Lichtes nach § 3.08 Z 1 lit. a zwei helle oder gewöhnliche, von allen Seiten sichtbare Lichter übereinander an oder in der Nähe der Mastspitze, das obere weiß, das untere rot.
 
 ## § 401
-<!-- {"label":"§ 401","id":"NOR40212785","since":"2019-02-01"} -->
+<!-- {"label":"§ 401","id":"NOR40212785","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281837"} -->
 
 **4. Kapitel**
 **Schallzeichen, Sprechfunk, Navigationsanlagen**
@@ -978,7 +978,7 @@ an Stelle des Lichtes nach § 3.08 Z 1 lit. a zwei helle oder gewöhnliche, von 
 - 4. Eine Gruppe von Glockenschlägen muss etwa vier Sekunden dauern. Sie kann durch wiederholte Schläge von Metall auf Metall von gleicher Dauer ersetzt werden.
 
 ## § 402
-<!-- {"label":"§ 402","id":"NOR40212786","since":"2019-02-01"} -->
+<!-- {"label":"§ 402","id":"NOR40212786","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281838"} -->
 
 § 4.02 Gebrauch der Schallzeichen
 - 1. Unbeschadet anderer Bestimmungen dieser Verordnung muss jedes Fahrzeug, ausgenommen Kleinfahrzeuge nach Z 2, erforderlichenfalls die Zeichen nach Anlage 6, Abschnitt III dieser Verordnung geben.
@@ -999,7 +999,7 @@ an Stelle des Lichtes nach § 3.08 Z 1 lit. a zwei helle oder gewöhnliche, von 
 - 2. Diese Schallzeichen ersetzen oder ergänzen die Sichtzeichen nach § 3.30.
 
 ## § 405
-<!-- {"label":"§ 405","id":"NOR40281801","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
+<!-- {"label":"§ 405","id":"NOR40281801","since":"2026-11-13","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281839","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 § 4.05 Sprechfunk
 - 1. Die Sprechfunkausrüstung an Bord eines Fahrzeugs muss der Regionalvereinbarung über den Binnenschifffahrtsfunk entsprechen und gemäß den Vorschriften dieser Vereinbarung betrieben werden. Diese Vorschriften sind im Handbuch Binnenschifffahrtsfunk (http://danubecommission.org/uploads/doc/publication/RADIO/Binnenschifffunk_2017/Binnenschifffunk_final_de.pdf) erläutert.
@@ -1016,7 +1016,7 @@ Die für den Binnenschifffahrtsfunk genutzte Funkstelle an Bord kann entweder au
 - 7. In Österreich gilt für Kleinfahrzeuge im Fall der Inbetriebnahme von freiwillig an Bord mitgeführten Sprechfunkanlagen Z 3 sinngemäß.
 
 ## § 406
-<!-- {"label":"§ 406","id":"NOR40253829","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 406","id":"NOR40253829","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281840","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 4.06 Radar
 - 1. Fahrzeuge dürfen nur dann Radar oder Inland ECDIS (Electronic Chart Display and Information System) Geräte, die für das Steuern des Fahrzeugs mit überlagertem Radarbild eingesetzt werden können (Navigationsmodus), benutzen, wenn
@@ -1029,7 +1029,7 @@ Im Donauraum gelten diese Bestimmungen nicht für die Benutzung der Geräte, son
 - 3. Schnelle Schiffe in Fahrt müssen ein Radargerät benutzen.
 
 ## § 407
-<!-- {"label":"§ 407","id":"NOR40253871","since":"2024-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 407","id":"NOR40253871","since":"2024-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281841","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 4.07 Automatisches Identifikationssystem für die Binnenschifffahrt (Inland-AIS) und System zur elektronischen Darstellung von Binnenschifffahrtskarten und von damit verbundenen Informationen (Inland ECDIS)
 - 1. Fahrzeuge müssen mit einem Inland-AIS-Gerät ausgerüstet sein, das den Vorschriften des Internationalen Standards für Schiffsverfolgung und Aufspürung in der Binnenschifffahrt (VTT) (Resolution Nr. 63) bzw. in der Europäischen Union der Durchführungsverordnung (EU) Nr. 415/2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG, ABl. L 105 vom 23.4.2007, S. 35, geändert durch die Durchführungsverordnung (EU) Nr. 689/2012, ABl. L 202 vom 28.7.2012, S. 5, und der Vollzugsordnung für den Funkdienst der ITU entspricht. Diese Geräte müssen gemäß den Vorschriften der zuständigen Behörde zertifiziert und installiert und in gutem Betriebszustand sein. Die zuständige Behörde kann die Seeschiffe von diesen Vorschriften befreien. In Österreich müssen die Geräte auch den diesbezüglichen Vorschriften der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe (Resolution 61) bzw. der geltenden Richtlinie 2016/1629/EU entsprechen. Die Bestimmungen dieser Z 1 gelten in Österreich auch für Seeschiffe.
@@ -1104,21 +1104,21 @@ Diese Vorschriften gelten nicht für folgende Fahrzeuge:
 - 2. Soweit nicht anders bestimmt ist, gelten die für Fahrzeuge anwendbaren Vorschriften dieses Kapitels auch für Verbände.
 
 ## § 601a
-<!-- {"label":"§ 601a","id":"NOR40212795","since":"2019-02-01"} -->
+<!-- {"label":"§ 601a","id":"NOR40212795","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281842"} -->
 
 § 6.01a Schnelle Schiffe
 - 1. Schnelle Schiffe müssen allen übrigen Fahrzeugen den für deren Kurs und zum Manövrieren notwendigen Raum lassen. Sie können nicht verlangen, dass diese ihnen ausweichen.
 - 2. Im Donauraum gilt Z 1 nicht gegenüber Kleinfahrzeugen.
 
 ## § 602
-<!-- {"label":"§ 602","id":"NOR40212796","since":"2019-02-01"} -->
+<!-- {"label":"§ 602","id":"NOR40212796","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281843"} -->
 
 § 6.02 Kleinfahrzeuge: allgemeine Vorschriften
 - 1. In diesem Kapitel bedeutet der Begriff „Kleinfahrzeuge“ einzeln fahrende Kleinfahrzeuge sowie Verbände, die ausschließlich aus Kleinfahrzeugen bestehen.
 - 2. Kleinfahrzeuge müssen allen anderen Fahrzeugen, die keine Kleinfahrzeuge sind, den für deren Kurs und zum Manövrieren notwendigen Raum lassen. Sie können nicht verlangen, dass diese Fahrzeuge ihnen ausweichen.
 
 ## § 603
-<!-- {"label":"§ 603","id":"NOR40212797","since":"2019-02-01"} -->
+<!-- {"label":"§ 603","id":"NOR40212797","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281844"} -->
 
 **2. Abschnitt**
 **Begegnen, Kreuzen und Überholen**
@@ -1143,7 +1143,7 @@ Dies gilt nicht für Kleinfahrzeuge gegenüber anderen Fahrzeugen.
 - 5. Abweichend von Z 1, 3 und 4 muss ein Fahrzeug, das den bezeichneten Fahrwasserrand an seiner Steuerbordseite hat und diesem folgt, seinen Kurs beibehalten, das andere Fahrzeug muss ihm ausweichen. Dies gilt nicht für Kleinfahrzeuge gegenüber anderen Fahrzeugen.
 
 ## § 604
-<!-- {"label":"§ 604","id":"NOR40212799","since":"2019-02-01"} -->
+<!-- {"label":"§ 604","id":"NOR40212799","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281845"} -->
 
 § 6.04 Begegnen: Grundregeln
 - 1. Begegnen zwei Fahrzeuge einander so, dass die Gefahr eines Zusammenstoßes besteht, muss jedes Fahrzeug nach Steuerbord ausweichen, damit sie einander an der Backbordseite passieren. Dies gilt nicht für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind.
@@ -1207,7 +1207,7 @@ Diese Bestimmung gilt nicht für Kleinfahrzeuge gegenüber anderen Fahrzeugen.
 - 2. Ist das Begegnen in einer Fahrwasserenge unvermeidlich, müssen die Fahrzeuge alle erforderlichen Maßnahmen treffen, damit das Begegnen an einer Stelle und unter Umständen stattfindet, die eine möglichst geringe Gefahr darstellen.
 
 ## § 608
-<!-- {"label":"§ 608","id":"NOR40212803","since":"2019-02-01"} -->
+<!-- {"label":"§ 608","id":"NOR40212803","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281846"} -->
 
 § 6.08 Durch Schifffahrtszeichen verbotenes Begegnen
 - 1. Auf Strecken, deren Grenzen durch das Tafelzeichen A.4 oder A.4.1 (Anlage 7) gekennzeichnet sind, ist das Begegnen und Überholen verboten. Das Verbot nach Satz 1 kann auf Fahrzeuge und Verbände ab einer bestimmten Länge oder Breite beschränkt werden; in diesem Fall werden die Länge oder Breite auf einem Zusatzzeichen angegeben, das unterhalb der Tafelzeichen A.4 und A.4.1 angebracht ist. Im Übrigen gelten die Regelungen von § 6.07 Z 1 entsprechend.
@@ -1268,7 +1268,7 @@ Wird ein Fahrzeug von einem Fahrzeug unter Segel überholt, muss der Vorausfahre
 - 2. Auf einer solchen Strecke dürfen Bergfahrer keinesfalls die Fahrt der Talfahrer behindern; insbesondere bei Annäherung an die Gebotszeichen B.4 müssen sie erforderlichenfalls ihre Geschwindigkeit vermindern oder anhalten, damit die Talfahrer ihr Manöver beenden können.
 
 ## § 613
-<!-- {"label":"§ 613","id":"NOR40212808","since":"2019-02-01"} -->
+<!-- {"label":"§ 613","id":"NOR40212808","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281847"} -->
 
 § 6.13 Wenden
 - 1. Fahrzeuge dürfen nur wenden, nachdem sie sich vergewissert haben, dass der übrige Verkehr dies ohne Gefahr zulässt und andere Fahrzeuge nicht gezwungen werden, unvermittelt ihren Kurs oder ihre Geschwindigkeit zu ändern.
@@ -1294,7 +1294,7 @@ Für Fahrzeuge, ausgenommen Fähren, die ihren Liege- oder Ankerplatz verlassen,
 Es ist verboten, in die Abstände zwischen den Teilen eines Schleppverbandes hinein zu fahren.
 
 ## § 616
-<!-- {"label":"§ 616","id":"NOR40212811","since":"2019-02-01"} -->
+<!-- {"label":"§ 616","id":"NOR40212811","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281848"} -->
 
 § 6.16 Häfen und Nebenwasserstraßen: Einfahrt und Ausfahrt, Ausfahrt mit Überqueren der Wasserstraße
 - 1. Fahrzeuge dürfen in einen Hafen oder eine Nebenwasserstraße nur einfahren oder aus ihnen nur ausfahren oder in die Hauptwasserstraße einfahren oder sie überqueren, nachdem sie sich vergewissert haben, dass diese Manöver ausgeführt werden können, ohne dass eine Gefahr entsteht und ohne dass andere Fahrzeuge unvermittelt ihren Kurs oder ihre Geschwindigkeit ändern müssen.
@@ -1316,7 +1316,7 @@ Fahrzeuge dürfen aus einem Hafen oder einer Nebenwasserstraße nicht ausfahren,
 - 7. Die Z 1 bis 3 gelten nicht für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind; Z 4 gilt nicht für Fahrzeuge, die nicht Kleinfahrzeuge sind, gegenüber Kleinfahrzeugen; Z 2 gilt nicht für Kleinfahrzeuge untereinander.
 
 ## § 617
-<!-- {"label":"§ 617","id":"NOR40212812","since":"2019-02-01"} -->
+<!-- {"label":"§ 617","id":"NOR40212812","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281849"} -->
 
 § 6.17 Fahrt auf gleicher Höhe und Verbot der Annäherung an Fahrzeuge
 - 1. Fahrzeuge dürfen auf gleicher Höhe nur fahren, wo es der verfügbare Raum ohne Störung oder Gefährdung der Schifffahrt gestattet.
@@ -1325,7 +1325,7 @@ Fahrzeuge dürfen aus einem Hafen oder einer Nebenwasserstraße nicht ausfahren,
 - 4. Wasserschifahrer und Personen, die Wassersport ohne Fahrzeug ausüben, müssen von Fahrzeugen und Schwimmkörpern in Fahrt und von schwimmenden Geräten in Betrieb ausreichend Abstand halten.
 
 ## § 618
-<!-- {"label":"§ 618","id":"NOR40212813","since":"2019-02-01"} -->
+<!-- {"label":"§ 618","id":"NOR40212813","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281850"} -->
 
 § 6.18 Verbot des Schleifenlassens von Ankern, Trossen oder Ketten
 - 1. Es ist verboten, Anker, Trossen oder Ketten schleifen zu lassen.
@@ -1335,7 +1335,7 @@ Fahrzeuge dürfen aus einem Hafen oder einer Nebenwasserstraße nicht ausfahren,
 - 3. Das Verbot nach Z 1 gilt nicht auf Strecken, die nach § 7.03 Z 2 durch das Hinweiszeichen E.6 (Anlage 7) gekennzeichnet sind.
 
 ## § 619
-<!-- {"label":"§ 619","id":"NOR40212814","since":"2019-02-01"} -->
+<!-- {"label":"§ 619","id":"NOR40212814","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281851"} -->
 
 § 6.19 Treibenlassen
 - 1. Das Treibenlassen ist ohne Genehmigung der zuständigen Behörde verboten.
@@ -1343,7 +1343,7 @@ Fahrzeuge dürfen aus einem Hafen oder einer Nebenwasserstraße nicht ausfahren,
 - 3. Fahrzeuge, die sich Bug zu Berg mit im Vorwärtsgang laufender Antriebsmaschine zu Tal bewegen, gelten nicht als treibende Fahrzeuge, sondern als Bergfahrer.
 
 ## § 620
-<!-- {"label":"§ 620","id":"NOR40212815","since":"2019-02-01"} -->
+<!-- {"label":"§ 620","id":"NOR40212815","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281852"} -->
 
 § 6.20 Vermeidung von Wellenschlag
 - 1. Fahrzeuge müssen ihre Geschwindigkeit so einrichten, dass Wellenschlag oder Sogwirkungen, die Schäden an stillliegenden oder in Fahrt befindlichen Fahrzeugen oder an Anlagen verursachen können, vermieden werden. Insbesondere müssen sie ihre Geschwindigkeit rechtzeitig vermindern, jedoch nicht unter das Maß, das zu ihrer sicheren Steuerung notwendig ist:
@@ -1358,7 +1358,7 @@ In Österreich besteht vorbehaltlich der Bestimmungen des § 1.04 die Verpflicht
 In Österreich kann auf Antrag des Verfügungsberechtigten für ein Fahrzeug, das wegen seines Zustandes oder seiner Verwendung eines besonderen Schutzes vor übermäßigem Wellenschlag oder übermäßiger Sogwirkung bedarf (z. B. Taucherarbeiten, Bohrungen in der Stromsohle), mit Bescheid die Erlaubnis zum Führen der Zeichen gemäß § 3.29 erteilt werden; diese Erlaubnis ist bei Inanspruchnahme des Schutzes an Bord mitzuführen.
 
 ## § 621
-<!-- {"label":"§ 621","id":"NOR40212816","since":"2019-02-01"} -->
+<!-- {"label":"§ 621","id":"NOR40212816","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281853"} -->
 
 § 6.21 Verbände
 - 1. Fahrzeuge mit Maschinenantrieb, die einen Verband fortbewegen, müssen über eine ausreichende Antriebsleistung verfügen, um die gute Manövrierfähigkeit des Verbandes zu gewährleisten.
@@ -1382,7 +1382,7 @@ Ein Schubleichter der nicht Teil eines Schubverbandes ist, darf nur fortbewegt w
   - d) längsseits gekuppelt an ein Fahrzeug mit einer Steuereinrichtung und ausreichender Besatzung.
 
 ## § 622
-<!-- {"label":"§ 622","id":"NOR40212818","since":"2019-02-01"} -->
+<!-- {"label":"§ 622","id":"NOR40212818","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281854"} -->
 
 § 6.22 Sperrung der Schifffahrt
 - 1. Wenn die zuständige Behörde durch ein allgemeines Verbotszeichen A.1 lit. a bis f (Anlage 7) bekannt gibt, dass die Schifffahrt vorübergehend gesperrt ist, müssen alle Fahrzeuge vor diesem Verbotszeichen anhalten.
@@ -1392,7 +1392,7 @@ Ein Schubleichter der nicht Teil eines Schubverbandes ist, darf nur fortbewegt w
   - c) A.1.1 (Anlage 7) gekennzeichnet sind, ist allen Fahrzeugen mit Ausnahme der Kleinfahrzeuge ohne Antriebsmaschine verboten.
 
 ## § 622a
-<!-- {"label":"§ 622a","id":"NOR40212819","since":"2019-02-01"} -->
+<!-- {"label":"§ 622a","id":"NOR40212819","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281855"} -->
 
 § 6.22a Vorbeifahrt an schwimmenden Geräten in Betrieb, an festgefahrenen oder gesunkenen Fahrzeugen sowie an Fahrzeugen mit eingeschränkter Manövrierfähigkeit
 Es ist verboten, an den im § 3.25 genannten Fahrzeugen an der Seite vorbeizufahren, an der sie das rote Licht oder rote Lichter nach § 3.25 Z 1 lit. b und d oder die Tafel mit dem Zeichen A.1 (Anlage 7), den roten Ball oder die rote Flagge nach § 3.25 Z 1 lit. b und d führen, oder an den in § 3.34 genannten Fahrzeugen an der Seite vorbeizufahren, an der sie die zwei roten Lichter oder die zwei schwarzen Bälle nach § 3.34 Z 2 lit. a führen.
@@ -1410,7 +1410,7 @@ Es ist verboten, an den im § 3.25 genannten Fahrzeugen an der Seite vorbeizufah
   - c) die Fähre darf sich nicht länger im Fahrwasser aufhalten, als der Betrieb es erfordert.
 
 ## § 624
-<!-- {"label":"§ 624","id":"NOR40212821","since":"2019-02-01"} -->
+<!-- {"label":"§ 624","id":"NOR40212821","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281856"} -->
 
 **5. Abschnitt**
 **Durchfahren von Brücken, Wehren und Schleusen**
@@ -1421,7 +1421,7 @@ Es ist verboten, an den im § 3.25 genannten Fahrzeugen an der Seite vorbeizufah
   - b) das Tafelzeichen D.2 (Anlage 7), wird der Schifffahrt empfohlen, sich in dem durch die beiden Tafeln oder Lichter dieses Zeichens begrenzten Raum zu halten.
 
 ## § 625
-<!-- {"label":"§ 625","id":"NOR40212822","since":"2019-02-01"} -->
+<!-- {"label":"§ 625","id":"NOR40212822","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281857"} -->
 
 § 6.25 Durchfahren fester Brücken
 - 1. Sind bestimmte Öffnungen fester Brücken durch ein oder mehrere rote Lichter oder rot-weiß-rote Tafeln (Zeichen A.1 – Anlage 7) gekennzeichnet, ist das Durchfahren dieser Öffnungen verboten.
@@ -1458,7 +1458,7 @@ Verbot der Durchfahrt, ausgenommen Fahrzeuge mit geringer Höhe; die Durchfahrt,
 - 6. Die Brückenaufsicht ist verpflichtet auf oder in der Nähe der Brücke ein Funkgerät nach § 4.05 zu betreiben. Während der gesamten Dauer der Fahrt durch die Brücke muss das Funkgerät eingeschaltet bleiben.
 
 ## § 627
-<!-- {"label":"§ 627","id":"NOR40212824","since":"2019-02-01"} -->
+<!-- {"label":"§ 627","id":"NOR40212824","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281858"} -->
 
 § 6.27 Durchfahren der Wehre
 - 1. Das Verbot, eine Wehröffnung zu durchfahren, kann durch ein oder mehrere rote Lichter oder rot-weiß-rote Tafeln (Tafelzeichen A.1 – Anlage 7) angezeigt sein.
@@ -1466,7 +1466,7 @@ Verbot der Durchfahrt, ausgenommen Fahrzeuge mit geringer Höhe; die Durchfahrt,
 - 3. Abweichend von Z 2 kann das Durchfahren der Wehröffnung bei Wehren mit einer darüber liegenden Brücke auch durch ein auf der Brücke über der Durchfahrt angebrachtes Tafelzeichen D.1 a) oder D.1 b) (Anlage 7) erlaubt sein.
 
 ## § 628
-<!-- {"label":"§ 628","id":"NOR40253831","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 628","id":"NOR40253831","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281859","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 6.28 Durchfahren der Schleusen
 - 1. Bei der Annäherung an die Schleusenvorhäfen müssen die Fahrzeuge ihre Fahrt vermindern. Können oder wollen sie nicht sogleich in die Schleuse einfahren, müssen sie, wenn am Ufer das Tafelzeichen B.5 (Anlage 7) aufgestellt ist, vor diesem anhalten.
@@ -1510,7 +1510,7 @@ In Österreich wird abweichend davon in der Reihenfolge der Einfahrt in den Schl
   - j) dürfen Kleinfahrzeuge die Schleuse nicht gemeinsam mit Fahrzeugen, die ein blaues Licht oder einen blauen Kegel gemäß § 3.14 Z 1 führen, benutzen.
 
 ## § 628a
-<!-- {"label":"§ 628a","id":"NOR40253832","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 628a","id":"NOR40253832","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281860","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 6.28a Einfahren in und Ausfahren aus Schleusen
 - 1. Die Einfahrt in die Schleuse wird bei Tag und bei Nacht durch Signallichter geregelt, die auf einer Seite oder auf beiden Seiten der Schleuse gezeigt werden. Diese Signallichter bedeuten:
@@ -1536,7 +1536,7 @@ Bei den Schleusen Ottensheim, Abwinden, Wallsee, Melk, Altenwörth, Greifenstein
 - 7. In Österreich dürfen Kleinfahrzeuge, die nicht geschleust werden wollen, nicht in den Vorhafen einfahren.
 
 ## § 629
-<!-- {"label":"§ 629","id":"NOR40212827","since":"2019-02-01"} -->
+<!-- {"label":"§ 629","id":"NOR40212827","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281861"} -->
 
 § 6.29 Vorrang bei der Schleusung
 - 1. Abweichend von § 6.28 Z 3 haben Vorrang bei der Schleusung:
@@ -1554,7 +1554,7 @@ Nach jeder Berg- oder Talschleusung von Fahrzeugen, die ihr Vorrecht geltend gem
 - 5. In Österreich kann für ein Fahrzeug auf Antrag des Verfügungsberechtigten ein Vorrecht bei der Schleusung erteilt werden, wenn dies im Interesse der Sicherheit der Schifffahrt oder von Personen, im öffentlichen Interesse oder im volkswirtschaftlichen Interesse liegt. Das Vorrecht wird durch eine Bescheinigung nach dem Muster des Anhangs 3 erteilt; diese gilt als Bescheid. Die Bescheinigung ist bei Inanspruchnahme des Vorrechtes an Bord mitzuführen.
 
 ## § 630
-<!-- {"label":"§ 630","id":"NOR40253833","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 630","id":"NOR40253833","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281862","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **6. Abschnitt**
 **Beschränkte Sichtverhältnisse; Radarfahrt**
@@ -1568,7 +1568,7 @@ Nach jeder Berg- oder Talschleusung von Fahrzeugen, die ihr Vorrecht geltend gem
 - 7. In Österreich ist das Begegnen Steuerbord zu Steuerbord in freien Fließstrecken sowie im Schleusenbereich gestattet, wenn eine eindeutige Absprache der Begegnung über Funk erfolgt ist.
 
 ## § 631
-<!-- {"label":"§ 631","id":"NOR40253834","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 631","id":"NOR40253834","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281863","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 6.31 Kommunikation beim Stillliegen
 - 1. Fahrzeuge und Schwimmkörper, die im Fahrwasser oder in dessen Nähe außerhalb der Häfen oder der durch die zuständigen Behörden bestimmten Liegestellen stillliegen, müssen bei beschränkten Sichtverhältnissen ihre Sprechfunkanlage im Verkehrskreis Schiff-Schiff auf Empfang geschaltet haben. Sobald sie über Sprechfunk vernehmen, dass sich andere Fahrzeuge nähern oder sobald und solange sie das nach § 6.32 Z 4 oder nach § 6.33 Z 1 lit. b vorgeschriebene Schallzeichen eines herankommenden Fahrzeugs vernehmen, müssen sie über Sprechfunk ihre Position (Stromkilometer) bekanntgeben.
@@ -1576,7 +1576,7 @@ Nach jeder Berg- oder Talschleusung von Fahrzeugen, die ihr Vorrecht geltend gem
 - 3. Dieser Paragraph gilt auch für Fahrzeuge, die im Fahrwasser oder in dessen Nähe festgefahren sind und andere Fahrzeuge gefährden können.
 
 ## § 632
-<!-- {"label":"§ 632","id":"NOR40212830","since":"2019-02-01"} -->
+<!-- {"label":"§ 632","id":"NOR40212830","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281864"} -->
 
 § 6.32 Radarfahrt
 - 1. In der Radarfahrt müssen sich eine Person, die für die zu befahrende Strecke ein von der zuständigen Behörde gefordertes und für die geführte Fahrzeugart erforderliches Schiffsführerzeugnis sowie ein Zeugnis nach § 4.06 Z 1 lit. b besitzt, und eine zweite Person, die mit der Verwendung von Radar in der Schifffahrt hinreichend vertraut ist, ständig im Steuerhaus aufhalten.
@@ -1619,7 +1619,7 @@ müssen andere Fahrzeuge ausweichen.
 - 3. Fahrzeuge dürfen sich dem Heck eines Fahrzeugs, das die Zeichen nach § 3.37 führt, nicht näher als 1000 m nähern.
 
 ## § 635
-<!-- {"label":"§ 635","id":"NOR40212833","since":"2019-02-01"} -->
+<!-- {"label":"§ 635","id":"NOR40212833","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281865"} -->
 
 § 6.35 Wasserschifahren und ähnliche Aktivitäten
 - 1. Wasserschifahren oder die Ausübung ähnlicher Aktivitäten ist nur bei Tag und klarer Sicht erlaubt. Die zuständigen Behörden legen die Bereiche fest, in denen diese Aktivitäten erlaubt oder verboten sind.
@@ -1629,7 +1629,7 @@ müssen andere Fahrzeuge ausweichen.
 - 5. In Österreich gilt zusätzlich § 16.03.
 
 ## § 636
-<!-- {"label":"§ 636","id":"NOR40212834","since":"2019-02-01"} -->
+<!-- {"label":"§ 636","id":"NOR40212834","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281866"} -->
 
 § 6.36 Verhalten der Fischereifahrzeuge und gegenüber Fischereifahrzeugen
 - 1. Das Schleppfischen mit mehreren Fahrzeugen nebeneinander ist verboten.
@@ -1662,7 +1662,7 @@ müssen andere Fahrzeuge ausweichen.
 - 4. In Österreich sind, wenn das Eistreiben im Durchschnitt drei Zehntel der Strombreite erreicht oder in Stauräumen die Eisdecke zuzufrieren droht, stillliegende Fahrzeuge, Schwimmkörper und erforderlichenfalls schwimmende Anlagen aus dem Fahrwasser und an Land oder in einen Hafen zu bringen. Ist dies nicht möglich, sind sie in Buchten, Nebenarme oder an schützende Uferstellen zu bringen und dort so sicher festzumachen, dass sie sich nicht losreißen können.
 
 ## § 702
-<!-- {"label":"§ 702","id":"NOR40253835","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 702","id":"NOR40253835","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281867","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 7.02 Stillliegen
 - 1. Fahrzeuge und Schwimmkörper sowie schwimmende Anlagen dürfen nicht stillliegen:
@@ -1688,7 +1688,7 @@ müssen andere Fahrzeuge ausweichen.
 - 5. Wenn in Österreich an öffentlichen Länden funktionsfähige und geeignete Landstromversorgungsanlagen vorhanden sind, gilt beim Stillliegen von mehr als einer Stunde ein Verbot der Nutzung von bordeigenen Anlagen zur Stromerzeugung; dies gilt nicht, wenn die Nutzung der bordeigenen Anlagen zur Stromerzeugung zur Abwendung einer akuten Gefahr im Falle von Havarien und in Notfällen erforderlich ist. Nicht funktionsfähige Landversorgungsanlagen sind vom Schiffsführer bzw. der Schiffsführerin an die vor Ort bekannt gemachte Kontaktstelle zu melden.
 
 ## § 703
-<!-- {"label":"§ 703","id":"NOR40212838","since":"2019-02-01"} -->
+<!-- {"label":"§ 703","id":"NOR40212838","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281868"} -->
 
 § 7.03 Ankern und Verwendung von Ankerpfählen
 - 1. Fahrzeuge und Schwimmkörper sowie schwimmende Anlagen dürfen nicht ankern:
@@ -1714,7 +1714,7 @@ müssen andere Fahrzeuge ausweichen.
 - 5. In Österreich ist es außer im Notfall oder zur Hilfeleistung anderen Personen als der Schiffsbesatzung verboten, die Festmacheeinrichtungen stillliegender Fahrzeuge oder Schwimmkörper zu lösen oder deren Anker zu heben. Die Bestimmungen des § 40.15 bleiben unberührt.
 
 ## § 705
-<!-- {"label":"§ 705","id":"NOR40212840","since":"2019-02-01"} -->
+<!-- {"label":"§ 705","id":"NOR40212840","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281869"} -->
 
 § 7.05 Liegestellen
 - 1. Auf Liegestellen, die durch das Tafelzeichen E.5 (Anlage 7) gekennzeichnet sind, dürfen Fahrzeuge und Schwimmkörper nur auf der Seite der Wasserstraße stillliegen, auf der das Tafelzeichen steht.
@@ -1728,13 +1728,13 @@ müssen andere Fahrzeuge ausweichen.
 Diese schwimmenden Zeichen trennen das Fahrwasser von den Liegestellen.
 
 ## § 706
-<!-- {"label":"§ 706","id":"NOR40212841","since":"2019-02-01"} -->
+<!-- {"label":"§ 706","id":"NOR40212841","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281870"} -->
 
 § 7.06 Liegestellen für bestimmte Arten von Fahrzeugen
 Auf Liegestellen, die durch eines der Tafelzeichen E.5.4 bis E.5.15 (Anlage 7) gekennzeichnet sind, dürfen nur die Arten von Fahrzeugen stillliegen, für die das Zeichen gilt, und nur auf der Seite der Wasserstraße, auf der das Zeichen steht.
 
 ## § 707
-<!-- {"label":"§ 707","id":"NOR40212842","since":"2019-02-01"} -->
+<!-- {"label":"§ 707","id":"NOR40212842","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281871"} -->
 
 § 7.07 Stillliegen im Fall der Beförderung gefährlicher Güter
 - 1. Zwischen Fahrzeugen, Schub- und Koppelverbänden sind beim Stillliegen folgende Mindestabstände einzuhalten:
@@ -1747,7 +1747,7 @@ Auf Liegestellen, die durch eines der Tafelzeichen E.5.4 bis E.5.15 (Anlage 7) g
 - 3. In besonderen Fällen kann die zuständige Behörde für das Stillliegen Ausnahmen zulassen.
 
 ## § 708
-<!-- {"label":"§ 708","id":"NOR40253836","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 708","id":"NOR40253836","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281872","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 7.08 Wache und Aufsicht
 - 1. An Bord von Fahrzeugen, die im Fahrwasser – in Österreich außerhalb gekennzeichneter Liegeplätze – stillliegen, muss sich ständig eine einsatzfähige Wache aufhalten.
@@ -1765,7 +1765,7 @@ In Österreich gilt dies für alle Fahrzeuge, auf denen sich Fahrgäste aufhalte
 - 7. In Österreich kann die Wache gemäß Z 1 und 2 mehrere Fahrzeuge bewachen, wenn diese so nebeneinander liegen, dass ein sicherer Übergang von Fahrzeug zu Fahrzeug möglich ist.
 
 ## § 801
-<!-- {"label":"§ 801","id":"NOR40212844","since":"2019-02-01"} -->
+<!-- {"label":"§ 801","id":"NOR40212844","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281873"} -->
 
 **8. Kapitel**
 **Signalisierungs- und Meldepflichten**
@@ -1790,7 +1790,7 @@ Ist das Fahrzeug zum Halten gebracht, sind alle noch in Betrieb befindlichen Mot
 - 8. Der Schiffsführer, der das Bleib-weg-Signal wahrnimmt, muss dies den nächsten erreichbaren Organen der zuständigen Behörde unter Nutzung aller Möglichkeiten unverzüglich melden.
 
 ## § 802
-<!-- {"label":"§ 802","id":"NOR40253837","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 802","id":"NOR40253837","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281874","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 8.02 Meldepflicht
 - 1. Die Schiffsführer von folgenden Fahrzeugen und Verbänden müssen sich vor der Einfahrt in eine Strecke oder vor der Vorbeifahrt an einem Verkehrsposten, einer Verkehrszentrale oder vor der Durchfahrt einer Schleuse, die von den zuständigen Behörden gekennzeichnet sind, gegebenenfalls mit Hilfe des Zeichens B.11 (Anlage 7), melden:
@@ -1840,7 +1840,7 @@ Zugänge und Öffnungen dürfen nur soweit notwendig für kurze Zeit mit Genehmi
 - 4. Nach der Bebunkerung mit verflüssigtem Erdgas (LNG) ist eine Lüftung aller von Deck aus zugänglichen Räume erforderlich.
 
 ## § 1001
-<!-- {"label":"§ 1001","id":"NOR40253838","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 1001","id":"NOR40253838","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281875","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **9. Kapitel**
 **(ohne Inhalt)**
@@ -1873,7 +1873,7 @@ Im Sinne dieses Kapitels bedeuten:
 Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verunreinigung der Wasserstraße zu vermeiden und um die Menge des erzeugten Abfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.
 
 ## § 1004
-<!-- {"label":"§ 1004","id":"NOR40281802","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
+<!-- {"label":"§ 1004","id":"NOR40281802","since":"2026-11-13","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281876","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 § 10.04 Beitrag zur Gewässerreinhaltung
 - 1. Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord haben sich
@@ -1908,7 +1908,7 @@ mit der im Sinne der §§ 1297 und 1299 des Allgemeinen bürgerlichen Gesetzbuch
 - 3. In Österreich muss Hausmüll, wenn möglich, nach den folgenden Kategorien getrennt gesammelt werden: Papier, Glas, andere wieder verwertbare Stoffe und Restmüll. Schifffahrtsaufsichtsorgane und Organe der Zulassungsbehörde können die Einrichtungen zur Aufnahme von Stoffen gemäß Z 1 kontrollieren und die Entsorgung dieser Stoffe in einem Hafen anordnen.
 
 ## § 1006
-<!-- {"label":"§ 1006","id":"NOR40212851","since":"2019-02-01"} -->
+<!-- {"label":"§ 1006","id":"NOR40212851","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281877"} -->
 
 § 10.06 Ölkontrollbuch, Abgabe an Annahmestellen
 - 1. Jedes Fahrzeug mit Maschinenantrieb, ausgenommen Kleinfahrzeuge, muss ein gültiges, von der zuständigen Behörde gemäß dem Muster der Anlage 9 ausgestelltes Ölkontrollbuch führen. Nach seiner Erneuerung muss das vorhergehende Ölkontrollbuch mindestens sechs Monate nach der letzten Eintragung an Bord aufbewahrt bleiben. Ausnahmen sind nur gemäß den auf der betreffenden Wasserstraße geltenden Bestimmungen über Gewässerschutz und Entsorgung von Schiffsbetriebsabfällen zugelassen.
@@ -1917,7 +1917,7 @@ mit der im Sinne der §§ 1297 und 1299 des Allgemeinen bürgerlichen Gesetzbuch
 - 4. Hausmüll und Klärschlamm sind an den dafür vorgesehenen Annahmestellen abzugeben.
 
 ## § 1007
-<!-- {"label":"§ 1007","id":"NOR40212852","since":"2019-02-01"} -->
+<!-- {"label":"§ 1007","id":"NOR40212852","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281878"} -->
 
 § 10.07 Sorgfaltspflicht beim Bunkern
 - 1. Beim Bunkern müssen Fahrzeuge mit Maschinenantrieb, ausgenommen Kleinfahrzeuge, Bunkerschiffe, Bunkerstellen oder von den zuständigen Behörden hiefür bestimmte Tankwagen nutzen. In Österreich dürfen Treibstoffe von Tankwagen nur an behördlich für diesen Zweck genehmigten Schifffahrtsanlagen übernommen werden.
@@ -1940,7 +1940,7 @@ Ein Muster der Prüfliste ist in Anlage 11 aufgeführt.
 - 7. Bei der Versorgung von an einer Schifffahrtsanlage stillliegenden Fahrzeugen durch Bunkerboote gilt das Herstellen einer Verbindung gemäß Z 2 für die Dauer des Bunkervorgangs in Österreich nicht als Benützung der Schifffahrtsanlage.
 
 ## § 1008
-<!-- {"label":"§ 1008","id":"NOR40212853","since":"2019-02-01"} -->
+<!-- {"label":"§ 1008","id":"NOR40212853","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281879"} -->
 
 § 10.08 Sammlung, Abgabe und Annahme von Abfällen aus dem Ladungsbereich
 Wenn in den Vorschriften gemäß § 10.02 vorgesehen, muss jedes Fahrzeug über jede Entladung eine gültige Entladebescheinigung gemäß dem in den geltenden Bestimmungen über Gewässerschutz und Entsorgung von Schiffsbetriebsabfällen der betreffenden Wasserstraße aufgeführten Muster an Bord mitführen. Wenn in diesen Bestimmungen nicht anders geregelt, muss die Bescheinigung mindestens sechs Monate nach ihrer Ausstellung an Bord aufbewahrt werden.
@@ -1958,7 +1958,7 @@ Wenn in den Vorschriften gemäß § 10.02 vorgesehen, muss jedes Fahrzeug über 
 Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernung und Ersatz der die oben angeführten Stoffe enthaltenden Antifoulingfarben mit einer Beschichtung versehen werden, die verhindert, dass die oben angeführten Stoffe aus den unter der Beschichtung liegenden Antifoulingfarben in das Gewässer gelangen.
 
 ## § 1010
-<!-- {"label":"§ 1010","id":"NOR40253842","since":"2023-06-30"} -->
+<!-- {"label":"§ 1010","id":"NOR40253842","since":"2023-06-30","until":"2027-02-11"} -->
 
 § 10.10 Sorgfaltspflicht beim Bunkern von verflüssigtem Erdgas (LNG)
 - 1. Die in § 10.07 Z 2 lit. b und c und Z 3 lit. a und e genannten Vorschriften gelten nicht beim Bunkern von verflüssigtem Erdgas (LNG).
@@ -2001,7 +2001,7 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 - 2. Für die österreichische Donaustrecke sind für den Sonnenauf- und untergang gemäß § 1.01 lit. d Z 6 und 7 die im Anhang 4 angegebenen Zeitpunkte maßgebend. Während der auf Grund des Zeitzählungsgesetzes, BGBl. Nr. 78/1976, durch Verordnung der Bundesregierung festgesetzten Sommerzeit ist zu den in der Tabelle des Anhanges angegebenen Zeiten eine Stunde hinzuzuzählen.
 
 ## § 1102
-<!-- {"label":"§ 1102","id":"NOR40281803","since":"2026-11-13","amended_by":"BGBl. II Nr. 326/2026"} -->
+<!-- {"label":"§ 1102","id":"NOR40281803","since":"2026-11-13","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281880","amended_by":"BGBl. II Nr. 326/2026"} -->
 
 § 11.02 Schifffahrtsaufsichtsorgane; Schleusenaufsichten; Hafenmeister; betraute Personen
 - 1. Schifffahrtsaufsichtsorgane sind Bedienstete des Bundesministeriums für Innovation, Mobilität und Infrastruktur, die mit schifffahrtspolizeilichen Aufgaben gemäß § 38 Abs. 1 des Schifffahrtsgesetzes betraut sind. Die zur Wahrnehmung dieser Aufgaben eingerichteten Außenstellen der Schifffahrtsaufsicht sind im Anhang 5 festgelegt.
@@ -2170,7 +2170,7 @@ von der Frist gemäß Z 1 sowie der Einholung von Stellungnahmen gemäß Z 3 abs
 Auf Fahrzeugen dürfen keine Schiffskraftstoffe verwendet werden, deren Schwefelgehalt 0,001 Massenhundertteile (10 mg/kg) überschreitet.
 
 ## § 1111
-<!-- {"label":"§ 1111","id":"NOR40253845","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 1111","id":"NOR40253845","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281881","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 11.11 Ausrüstung von Kleinfahrzeugen
 Unbeschadet der Bestimmungen des § 1.08 muss sich an Bord von Kleinfahrzeugen, die Motorfahrzeuge sind, sofern in der Zulassungsurkunde nichts anderes angegeben ist, folgende Mindestausrüstung befinden:
@@ -2260,7 +2260,7 @@ Auf der Wasserstraße Donau ist die Verwendung von Amphibienfahrzeugen in den St
   - b) Segelbretterführerinnen bzw. Segelbretterführer sich so verhalten, dass in Fahrt befindliche Fahrzeuge weder ihren Kurs ändern noch ihre Geschwindigkeit vermindern müssen.
 
 ## § 1603
-<!-- {"label":"§ 1603","id":"NOR40212872","since":"2019-02-01"} -->
+<!-- {"label":"§ 1603","id":"NOR40212872","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281882"} -->
 
 § 16.03 Wasserschifahren und ähnliche Sportarten
 - 1. Die Person gemäß § 6.35 Z 2 muss das 14. Lebensjahr vollendet haben und für diese Aufgabe geeignet sein. Außer dieser Person und dem Schiffsführer dürfen nur solche an Bord sein, die an der Sportausübung beteiligt sind. Das gleichzeitige Schleppen von mehr als zwei Personen durch ein Fahrzeug ist verboten. Die Verwendung unbemannter, mechanisch angetriebener Schleppgeräte und das Schleppen von Land aus sind verboten.
@@ -2851,7 +2851,7 @@ in Anspruch genommen werden, durch schifffahrtspolizeiliche Anordnung vorüberge
   - d) im Bereich von Windbruch.
 
 ## § 5003
-<!-- {"label":"§ 5003","id":"NOR40253853","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"§ 5003","id":"NOR40253853","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281883","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 50.03 Bezeichnung der Treppelwege
 - 1. Treppelwege sind durch quadratische Tafelzeichen F.1 (Anlage 7) zu bezeichnen. Sofern es auf Grund der Verkehrssituation geboten und aus Gründen der Verkehrssicherheit erforderlich erscheint, ist das Ende von Treppelwegen durch das Tafelzeichen F.2 (Anlage 7) zu bezeichnen.
@@ -2909,7 +2909,7 @@ Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers fü
 - 4. § 20.02 Z 10 bis 19 tritt mit 1. Dezember 2026 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40212926","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40212926","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281887"} -->
 
 **Anlage 1**
 **Unterscheidungsbuchstaben des Staates, in dem der Heimat- oder Registerort der Fahrzeuge liegt**
@@ -2952,7 +2952,7 @@ Die Teilung muss durch Zahlen gekennzeichnet sein, die neben den Streifen in Abs
 - 2. Trägt das Fahrzeug Eichskalen, die den Bestimmungen der Z 1 entsprechen, können diese Eichskalen die Tiefgangsanzeiger ersetzen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40253857","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"Anl. 3","id":"NOR40253857","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281888","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 3**
 **Bezeichnung der Fahrzeuge**
@@ -2978,14 +2978,14 @@ Die Lichter und die Farben von Signallichtern auf Fahrzeugen müssen den Bestimm
 Die Stärke und Tragweite der Signallichter auf Fahrzeugen müssen den Bestimmungen der Tabelle 1 der ÖNORM EN 14744:2005 11 01 entsprechen.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40212931","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40212931","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281889"} -->
 
 **Anlage 6**
 **Schallzeichen**
 (Anm.: Anlage 6 als PDF dokumentiert)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40253860","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"Anl. 7","id":"NOR40253860","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281890","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 7**
 **Schifffahrtszeichen**
@@ -2997,7 +2997,7 @@ Die Novellierungsanweisung der Novelle BGBl. II Nr. 204/2023 konnte nicht eingea
 “)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40253861","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
+<!-- {"label":"Anl. 8","id":"NOR40253861","since":"2023-06-30","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281891","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 8**
 **Bezeichnung der Wasserstraße**
@@ -3009,21 +3009,21 @@ Die Novellierungsanweisung der Novelle BGBl. II Nr. 204/2023 konnte nicht eingea
 “)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40212934","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 9","id":"NOR40212934","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281892"} -->
 
 **Anlage 9**
 **ÖLKONTROLLBUCH**
 (Anm.: Anlage 9 als PDF dokumentiert)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40212935","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 10","id":"NOR40212935","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281893"} -->
 
 **Anlage 10**
 **ALLGEMEINE TECHNISCHE ANFORDERUNGEN AN RADARANLAGEN**
 (ohne Inhalt)
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40212936","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 11","id":"NOR40212936","since":"2019-02-01","until":"2027-02-11","next_from":"2027-02-12","next_id":"NOR40281894"} -->
 
 **Anlage 11**
 **Prüfliste für das Bunkern von Treibstoff**

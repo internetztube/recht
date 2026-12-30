@@ -1,0 +1,14 @@
+# Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile
+
+Federal act, first published BGBl. Nr. 211/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003903) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationale-bank-fuer-wiederaufbau-und.md)
+
+## § 1 Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile
+§ 1. Das Bundesministerium für Finanzen wird ermächtigt, zur Durchführung der Erhöhung des Kapitals der Internationalen Bank für Wiederaufbau und Wirtschaftsförderung zusätzliche Kapitalanteile in Höhe von 50,000.000 $ zu zeichnen.
+Version since 1959-10-09
+
+## § 2 Internationale Bank für Wiederaufbau und Wirtschaftsförderung – Kapitalanteile
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+Version since 1959-10-09
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

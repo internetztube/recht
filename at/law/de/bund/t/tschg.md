@@ -263,7 +263,7 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 § 15. Weist ein Tier Anzeichen einer Krankheit oder Verletzung auf, so muss es unverzüglich ordnungsgemäß versorgt werden, erforderlichenfalls unter Heranziehung eines Tierarztes bzw. einer Tierärztin. Kranke oder verletzte Tiere sind diesen besonderen Ansprüchen angemessen und erforderlichenfalls gesondert unterzubringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40245987","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40245987","since":"2022-09-01","until":"2029-12-31","next_from":"2030-01-01","next_id":"NOR40246009","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Bewegungsfreiheit**
 § 16. (1) Die Bewegungsfreiheit eines Tieres darf nicht so eingeschränkt sein, dass dem Tier Schmerzen, Leiden oder Schäden zugefügt werden oder es in schwere Angst versetzt wird.

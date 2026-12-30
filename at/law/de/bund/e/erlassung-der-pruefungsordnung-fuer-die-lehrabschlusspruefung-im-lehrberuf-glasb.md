@@ -13,7 +13,7 @@ language_status: "official"
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12071363","since":"1976-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR12071363","since":"1976-09-01","until":"2027-06-30"} -->
 
 **Gliederung der Lehrabschlußprüfung**
 § 1. (1) Die Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger gliedert sich in eine praktische und in eine theoretische Prüfung.
@@ -28,7 +28,7 @@ Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
 (4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12071364","since":"1976-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR12071364","since":"1976-09-01","until":"2027-06-30"} -->
 
 **Durchführung der praktischen Prüfung**
 § 2. (1) Die Prüfung im Gegenstand „Prüfarbeit“ hat das Herstellen eines Teilstückes eines Apparates nach Angabe mit Ansetzen und Einschmelzen von geformten Teilen zu umfassen.
@@ -43,7 +43,7 @@ fachgerechte Ausführung,
 Verwenden der richtigen Werkzeuge und Geräte bei der Ausführung der Prüfarbeit.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12071365","since":"1976-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12071365","since":"1976-09-01","until":"2027-06-30"} -->
 
 **Durchführung der theoretischen Prüfung**
 § 3. (1) Die theoretische Prüfung kann für eine größere Anzahl von Prüflingen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist.
@@ -65,7 +65,7 @@ Auch die Anwendung eines programmierten Prüfungssystems ist zulässig.
 (10) Die Aufgabe ist so zu stellen, daß sie in der Regel in 40 Minuten durchgeführt werden kann. Die Prüfung in diesem Gegenstand ist nach 60 Minuten zu beenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12071366","since":"1976-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR12071366","since":"1976-09-01","until":"2027-06-30"} -->
 
 **Wiederholungsprüfung**
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
@@ -73,14 +73,14 @@ Auch die Anwendung eines programmierten Prüfungssystems ist zulässig.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12071367","since":"1976-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR12071367","since":"1976-09-01","until":"2027-06-30"} -->
 
 **Zusatzprüfung**
 § 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung in den Lehrberufen Glaser, Glasgraveur, Glasschleifer und Glasbeleger oder Hohlglasfeinschleifer (Kugler) kann eine Zusatzprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
 (2) Für die Zusatzprüfung gilt § 2 sinngemäß.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12071368","since":"1976-09-01"} -->
+<!-- {"label":"§ 6","id":"NOR12071368","since":"1976-09-01","until":"2027-06-30"} -->
 
 **Schlußbestimmungen**
 § 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Glasbläser und Glasinstrumentenerzeuger ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.

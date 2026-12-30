@@ -175,7 +175,7 @@ Wird entschieden, eine Sanktion oder eine andere Maßnahme in anonymisierter For
 (2) Kostenpflichtige Zentralverwahrer haben als Ersatz für die Aufwendungen aus der Aufsicht jeweils einen Pauschalbetrag von 100 000 Euro zu leisten, der von der FMA mit Bescheid vorzuschreiben ist und von den Kostenpflichtigen in vier gleichen Teilen jeweils bis spätestens 15. Jänner, April, Juli und Oktober des betreffenden Geschäftsjahres zu leisten ist. Die Vorschreibung einer Vorauszahlung gemäß § 19 Abs. 5 FMABG hat zu entfallen. Verbleibt im gemeinsamen Subrechnungskreis Marktinfrastruktur ein Fehlbetrag, so ist dieser gemäß § 19 Abs. 2 FMABG auf die einzelnen Rechnungskreise aufzuteilen; ein Überschuss ist einer Rückstellung zuzuführen, die im nächsten Geschäftsjahr aufzulösen und nur von den Kosten des Subrechnungskreises Marktinfrastruktur abzuziehen ist.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40270506","since":"2026-01-17","amended_by":"BGBl. I Nr. 49/2025"} -->
+<!-- {"label":"§ 12","id":"NOR40270506","since":"2026-01-17","next_from":"open","next_id":"NOR40270507","amended_by":"BGBl. I Nr. 49/2025"} -->
 
 **2. Teil**
 **Erbringung von bankartigen Nebendienstleistungen**

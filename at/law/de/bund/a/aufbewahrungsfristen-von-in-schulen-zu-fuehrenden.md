@@ -13,7 +13,7 @@ language_status: "official"
 # Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40199377","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40199377","since":"2016-09-01","until":"2076-08-31","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **Aufbewahrungsfristen**
 § 1. Es sind folgende Protokolle und Aufzeichnungen, die bis zum Ablauf des 31. August 2016 angefertigt wurden, aufzubewahren:
@@ -29,25 +29,25 @@ language_status: "official"
 Beilagen zu den in sublit. aa bis cc genannten Prüfungen jedoch nur drei Jahre nach Abschluß der Prüfung, sofern diese nicht allein die Prüfungsgebiete sowie die Beurteilungen in den Prüfungsgebieten sowie allfällige Gesamtbeurteilungen belegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40199378","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40199378","since":"2016-09-01","until":"2076-08-31","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **Aufzeichnungen, die den Inhalt mehrerer in § 1 genannten Aufzeichnungen enthalten**
 § 2. Soweit eine Aufzeichnung den Inhalt mehrerer im § 1 genannter Aufzeichnungen enthält, ist die jeweils längste Aufbewahrungsfrist anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40199379","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40199379","since":"2016-09-01","until":"2076-08-31","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **Auflassung einer Schule**
 § 3. Die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen einer öffentlichen Pflichtschule, die aufgelassen wird, sind von jener öffentlichen Pflichtschule zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen, in deren Schulsprengel der Schulsprengel der aufzulassenden Schule im überwiegenden Ausmaß eingegliedert wird. Die bis zum Ablauf des 31. August 2016 angefertigten Aufzeichnungen anderer Schulen, die aufgelassen werden, sind von der zuständigen Schulbehörde zur Aufbewahrung bis zum Ablauf der Aufbewahrungsfrist zu übernehmen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40199380","since":"2016-09-01","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40199380","since":"2016-09-01","until":"2076-08-31","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **Aufbewahrungsfristen für in dieser Verordnung nicht genannte Aufzeichnungen**
 § 4. Die Festlegung der Aufbewahrungsfristen für Erziehungsbögen, Gesundheitsblätter sowie in dieser Verordnung nicht genannte Aufzeichnungen, die bis zum Ablauf des 31. August 2016 angefertigt wurden, obliegt der zuständigen Schulbehörde.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40199382","since":"2017-12-05","amended_by":"BGBl. II Nr. 350/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40199382","since":"2017-12-05","until":"2076-08-31","amended_by":"BGBl. II Nr. 350/2017"} -->
 
 **In- und Außerkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. September 1978 in Kraft.

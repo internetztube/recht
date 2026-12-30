@@ -1,0 +1,25 @@
+# Veräußerung von unbeweglichem Bundesvermögen
+
+Federal act, first published BGBl. I Nr. 97/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006995) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-von-unbeweglichem-bundesvermoegen-20006995.md)
+
+## § 1 Veräußerung von unbeweglichem Bundesvermögen
+§ 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen ermächtigt. Die Veräußerung der angeführten Liegenschaften hat bestmöglich zu erfolgen.
+| BL: | EZ: | Grundstücke: | KG: |
+| W | 1445 | 5/1 | 01202 Breitensee |
+| W | 2256 | Teilung | 01107 Simmering |
+| W | 4423 | Teilung | 01006 Landstraße |
+| W | 1458 | 291/24 | 01202 Breitensee |
+| W | 3220 | Teilung | 01616 Stammersdorf |
+| W | 1699/1700 | alle | 01004 Innere Stadt |
+| S | 1890 | 960/62 und 960/181 | 56546 Wals I |
+| ST | 1 | alle | 63294 Zettling |
+| ST | 97 | alle | 63240 Kalsdorf |
+| ST | 229 | alle | 63241 Kasten |
+Version since 2016-12-21 (BGBl. I Nr. 109/2016)
+
+## § 2 Veräußerung von unbeweglichem Bundesvermögen
+§ 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 2010-12-03
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

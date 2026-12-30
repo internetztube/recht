@@ -1,0 +1,184 @@
+# Lehrpläne der Höheren technischen und gewerblichen Lehranstalten 2015 sowie Bekanntmachung der Lehrpläne für den Religionsunterricht
+
+Ordinance, first published BGBl. II Nr. 262/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-der-hoeheren-technischen-und.md)
+
+Open the part you need:
+
+- [Art. 1 § 1 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/1.md): Artikel 1 · Artikel 2
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/2.md): Anlage 1
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/3.md): LERNERGEBNISSE DES PFLICHTGEGENSTANDES ANGEWANDTE INFORMATIK
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/4.md): Integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL):
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/5.md): Sport
+- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/6.md): Bildungs- und Lehraufgabe:
+- [Anl. 1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/7.md): Lehrstoff:
+- [Anl. 1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/8.md): Bildungs- und Lehraufgabe:
+- [Anl. 1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/9.md): Lehrstoff:
+- [Anl. 1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/10.md): Lehrstoff:
+- [Anl. 1.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/11.md): Anlage 1.1
+- [Anl. 1.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/12.md): Design und Kommunikation in Ergänzung zu Abschnitt 2.1:
+- [Anl. 1.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/13.md): Atelier und Produktion:
+- [Anl. 1.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/14.md): Lehrstoff:
+- [Anl. 1.1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/15.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/16.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/17.md): Lehrstoff:
+- [Anl. 1.1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/18.md): Lehrstoff:
+- [Anl. 1.1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/19.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.1 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/20.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.1 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/21.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/22.md): Anlage 1.2
+- [Anl. 1.2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/23.md): 3. Berufsbezogene Lernergebnisse des Abschnittes B.1:
+- [Anl. 1.2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/24.md): IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+- [Anl. 1.2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/25.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/26.md): Lehrstoff:
+- [Anl. 1.2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/27.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.2 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/28.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.2 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/29.md): Lehrstoff:
+- [Anl. 1.3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/30.md): Anlage 1.3
+- [Anl. 1.3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/31.md): Biomedizinische Signalverarbeitung:
+- [Anl. 1.3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/32.md): Lehrstoff:
+- [Anl. 1.3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/33.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/34.md): Lehrstoff:
+- [Anl. 1.3 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/35.md): Lehrstoff:
+- [Anl. 1.3 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/36.md): Lehrstoff:
+- [Anl. 1.4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/37.md): Anlage 1.4
+- [Anl. 1.4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/38.md): Physikalische Chemie, Verfahrens-, Energie und Umwelttechnik:
+- [Anl. 1.4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/39.md): 9. Berufsbezogene Lernergebnisse des Abschnittes B.5:
+- [Anl. 1.4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/40.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.4 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/41.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.4 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/42.md): Lehrstoff:
+- [Anl. 1.4 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/43.md): Lehrstoff:
+- [Anl. 1.5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/44.md): Anlage 1.5
+- [Anl. 1.5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/45.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/46.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.5 (piece 4) to Anl. 1.6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/47.md): Anlage 1.6
+- [Anl. 1.6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/48.md): Robotik:
+- [Anl. 1.6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/49.md): Lehrstoff:
+- [Anl. 1.6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/50.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.6 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/51.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/52.md): Anlage 1.7
+- [Anl. 1.7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/53.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/54.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/55.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/56.md): Anlage 1.8
+- [Anl. 1.8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/57.md): Lehrstoff:
+- [Anl. 1.8 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/58.md): Lehrstoff:
+- [Anl. 1.8 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/59.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.9 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/60.md): Anlage 1.9
+- [Anl. 1.9 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/61.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.9 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/62.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.9 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/63.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/64.md): Anlage 1.10
+- [Anl. 1/10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/65.md): Lehrstoff:
+- [Anl. 1/10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/66.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/67.md): Anlage 1.11
+- [Anl. 1/11 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/68.md): IT-Sicherheit:
+- [Anl. 1/11 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/69.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/70.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/71.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/11 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/72.md): 1.4 SYSTEMTECHNIK
+- [Anl. 1/11 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/73.md): Lehrstoff:
+- [Anl. 1/12 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/74.md): Anlage 1.12
+- [Anl. 1/12 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/75.md): Fertigung und Produktion:
+- [Anl. 1/12 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/76.md): Lehrstoff:
+- [Anl. 1/12 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/77.md): Lehrstoff:
+- [Anl. 1/12 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/78.md): Lehrstoff:
+- [Anl. 1/13 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/79.md): Anlage 1.13
+- [Anl. 1/13 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/80.md): Lehrstoff:
+- [Anl. 1/13 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/81.md): Lehrstoff:
+- [Anl. 1/13 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/82.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/83.md): Anlage 1.14
+- [Anl. 1/14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/84.md): Lehrstoff:
+- [Anl. 1/14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/85.md): 5. LEBENSMITTELRECHT
+- [Anl. 1/14 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/86.md): Lehrstoff:
+- [Anl. 1/15 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/87.md): Anlage 1.15
+- [Anl. 1/15 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/88.md): B. Fachtheorie und Fachpraxis
+- [Anl. 1/15 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/89.md): Lehrstoff:
+- [Anl. 1/15 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/90.md): C. Verbindliche Übung
+- [Anl. 1/16 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/91.md): Anlage 1.16
+- [Anl. 1/16 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/92.md): Elektrotechnik und Elektronik:
+- [Anl. 1/16 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/93.md): V. DIDAKTISCHE GRUNDSÄTZE
+- [Anl. 1/16 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/94.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/16 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/95.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/16 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/96.md): Lehrstoff:
+- [Anl. 1/16 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/97.md): Lehrstoff:
+- [Anl. 1/16 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/98.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/16 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/99.md): Lehrstoff:
+- [Anl. 1/16 (piece 10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/100.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/16 (piece 11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/101.md): Lehrstoff:
+- [Anl. 1/16 (piece 12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/102.md): Lehrstoff:
+- [Anl. 1/17 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/103.md): Anlage 1.17
+- [Anl. 1/17 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/104.md): Lehrstoff:
+- [Anl. 1/17 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/105.md): Lehrstoff:
+- [Anl. 1/17 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/106.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/17 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/107.md): BEWEGUNG UND SPORT
+- [Anl. 1/18 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/108.md): Anlage 1.18
+- [Anl. 1/18 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/109.md): Lehrstoff:
+- [Anl. 1/18 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/110.md): Lehrstoff:
+- [Anl. 1/18 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/111.md): 4. Medienproduktion
+- [Anl. 1/18 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/112.md): 1.2 MEDIENTHEORIE UND KUNSTGESCHICHTE
+- [Anl. 1/18 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/113.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/18 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/114.md): Lehrstoff:
+- [Anl. 1/18 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/115.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/19 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/116.md): Anlage 1.19
+- [Anl. 1/19 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/117.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/19 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/118.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/19 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/119.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/19 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/120.md): Lehrstoff:
+- [Anl. 1/19 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/121.md): Lehrstoff:
+- [Anl. 1/20 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/122.md): Anlage 1.20
+- [Anl. 1/20 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/123.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/20 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/124.md): Lehrstoff:
+- [Anl. 1/21 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/125.md): Anlage 1.21
+- [Anl. 1/21 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/126.md): 1. KONSTRUKTION UND MECHANIK
+- [Anl. 1/21 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/127.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/22 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/128.md): Anlage 1.22
+- [Anl. 1/22 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/129.md): Lehrstoff:
+- [Anl. 1/22 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/130.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/22 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/131.md): Lehrstoff:
+- [Anl. 1/24 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/132.md): Anlage 1.24
+- [Anl. 1/24 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/133.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/24 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/134.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/24 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/135.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/25 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/136.md): Anlage 1.25
+- [Anl. 1/25 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/137.md): VI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 1/25 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/138.md): Lehrstoff:
+- [Anl. 1/25 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/139.md): Lehrstoff:
+- [Anl. 1/26 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/140.md): Anlage 1.26
+- [Anl. 1/26 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/141.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/26 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/142.md): Lehrstoff:
+- [Anl. 1/26 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/143.md): Lehrstoff:
+- [Anl. 1/27 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/144.md): Anlage 1.27
+- [Anl. 1/27 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/145.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/27 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/146.md): Lehrstoff:
+- [Anl. 1/27 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/147.md): 7. LABORATORIUM
+- [Anl. 1/28 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/148.md): Anlage 1.28
+- [Anl. 1/28 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/149.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/28 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/150.md): Lehrstoff:
+- [Anl. 1/28 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/151.md): Lehrstoff:
+- [Anl. 1/30 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/152.md): Anlage 1.30
+- [Anl. 1/30 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/153.md): Lehrstoff:
+- [Anl. 1/30 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/154.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/30 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/155.md): Lehrstoff – Konstruktions- und Verfahrenstechnik:
+- [Anl. 1/31 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/156.md): Anlage 1.31
+- [Anl. 1/31 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/157.md): Lehrstoff:
+- [Anl. 1/31 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/158.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/31 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/159.md): Lehrstoff:
+- [Anl. 1/31 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/160.md): H. Deutschförderklasse
+- [Anl. 1/32 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/161.md): Anlage 1.32
+- [Anl. 1/32 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/162.md): Lehrstoff:
+- [Anl. 1/32 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/163.md): Lehrstoff:
+- [Anl. 1/32 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/164.md): Lehrstoff:
+- [Anl. 1/32 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/165.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/33 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/166.md): Anlage 1.33
+- [Anl. 1/33 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/167.md): Nachhaltigkeit und Managementsysteme:
+- [Anl. 1/33 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/168.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/33 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/169.md): Lehrstoff:
+- [Anl. 1/33 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/170.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/34 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/171.md): Anlage 1.34
+- [Anl. 1/34 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/172.md): Lehrstoff:
+- [Anl. 1/34 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/173.md): Bildungs- und Lehraufgabe:
+- [Anl. 1/34 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/174.md): Lehrstoff:
+- [Anl. 1/34 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und/175.md): Lehrstoff:
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

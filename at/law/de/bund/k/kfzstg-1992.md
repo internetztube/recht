@@ -79,7 +79,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273400","since":"2026-01-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 5","id":"NOR40273400","since":"2026-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40273407","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei

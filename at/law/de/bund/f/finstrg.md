@@ -381,7 +381,7 @@ bewirkt und dies nicht nur für möglich, sondern für gewiß hält.
 (3) Die grob fahrlässige Abgabenverkürzung wird mit einer Geldstrafe bis zum Einfachen des maßgeblichen Verkürzungsbetrages (der ungerechtfertigten Abgabengutschrift) geahndet. § 33 Abs. 5 zweiter und dritter Satz sind sinngemäß anzuwenden.
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR40264217","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR40264217","since":"2024-07-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279948","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Schmuggel und Hinterziehung von Eingangs- oder Ausgangsabgaben.**
 § 35. (1) Des Schmuggels macht sich schuldig, wer
@@ -463,7 +463,7 @@ und der Einnahmenausfall an Umsatzsteuer im Gemeinschaftsgebiet (§ 1 Abs. 3 Ums
 (3) Die Strafschärfung gilt nur für diejenigen Beteiligten, bei denen die Voraussetzungen des Abs. 1 vorliegen.
 
 ## Art. 1 § 43
-<!-- {"label":"Art. 1 § 43","id":"NOR40264218","since":"2024-07-20","amended_by":"BGBl. I Nr. 107/2024"} -->
+<!-- {"label":"Art. 1 § 43","id":"NOR40264218","since":"2024-07-20","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279949","amended_by":"BGBl. I Nr. 107/2024"} -->
 
 **Verbotene Herstellung von Tabakwaren**
 § 43. (1) Der verbotenen Herstellung von Tabakwaren (§§ 2 und 3 Tabaksteuergesetz 2022 – TabStG 2022, BGBl. Nr. 704/1994) macht sich schuldig, wer vorsätzlich ohne die nach dem TabStG 2022 erforderliche Bewilligung gewerblich im Steuergebiet Tabakwaren herstellt.
@@ -472,7 +472,7 @@ und der Einnahmenausfall an Umsatzsteuer im Gemeinschaftsgebiet (§ 1 Abs. 3 Ums
 (4) Wer die im Abs. 1 bezeichnete Tat fahrlässig begeht, ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 
 ## Art. 1 § 44
-<!-- {"label":"Art. 1 § 44","id":"NOR40123231","since":"2011-01-01","amended_by":"BGBl. I Nr. 104/2010"} -->
+<!-- {"label":"Art. 1 § 44","id":"NOR40123231","since":"2011-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279950","amended_by":"BGBl. I Nr. 104/2010"} -->
 
 **Vorsätzliche Eingriffe in Monopolrechte**
 § 44. (1) Des vorsätzlichen Eingriffes in Monopolrechte macht sich schuldig, wer zu seinem oder eines anderen Vorteil vorsätzlich die in den Vorschriften über das Tabakmonopol enthaltenen Gebote oder Verbote hinsichtlich des Handels mit Monopolgegenständen verletzt; hievon ausgenommen ist der Handel mit Tabakerzeugnissen, für die Tabaksteuer entrichtet wurde oder die von der Tabaksteuer befreit sind.
@@ -487,7 +487,7 @@ und der Einnahmenausfall an Umsatzsteuer im Gemeinschaftsgebiet (§ 1 Abs. 3 Ums
 (2) Der grob fahrlässige Eingriff in Monopolrechte wird mit einer Geldstrafe bis zur Hälfte der Bemessungsgrundlage nach § 44 Abs. 2 geahndet.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR40216018","since":"2019-07-23","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR40216018","since":"2019-07-23","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279951","amended_by":"BGBl. I Nr. 62/2019"} -->
 
 **Monopolhehlerei.**
 § 46. (1) Der Monopolhehlerei macht sich schuldig wer vorsätzlich

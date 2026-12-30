@@ -90,7 +90,7 @@ Sonstige Schulgebühren dürfen nicht eingehoben werden.
 (3) Die Beiträge für Schülerheime und den Betreuungsteil ganztägiger Schulformen gemäß Abs. 2 Z 2 sind durch Verordnung festzulegen, wobei diese höchstens kostendeckend sein dürfen, auf die finanzielle Leistungsfähigkeit der Schüler und der Unterhaltspflichtigen Bedacht zu nehmen ist und eine Durchschnittsberechnung für alle in Betracht kommenden Schularten zulässig ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40244961","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40244961","since":"2022-07-01","until":"2027-07-31","next_from":"2027-08-01","next_id":"NOR40275483","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Lehrpläne**
 § 6. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne (einschließlich Deutschförderpläne für die 1. bis 4. Schulstufe und für die Sekundarstufe I sowie Betreuungspläne für ganztägige Schulformen) durch Verordnung festzusetzen. Die Bildungsdirektionen sind vor Erlassung solcher Verordnungen zu hören. In den Lehrplänen kann bei Bedarf vorgesehen werden, dass die Bildungsdirektionen zusätzliche Lehrplanbestimmungen zu erlassen haben; für Berufsschulen kann diese Ermächtigung generell, für die anderen Schularten nur in bestimmten Angelegenheiten sowie für den Fall der Aufhebung schulautonomer Lehrplanbestimmungen erfolgen.
@@ -583,7 +583,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (2) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf, die in die Unterstufe einer allgemeinbildenden höheren Schule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der allgemeinbildenden höheren Schule anzustreben sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40119287","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 35","id":"NOR40119287","since":"2010-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40275490","amended_by":"BGBl. I Nr. 44/2010"} -->
 
 **§ 35. Aufbau der allgemeinbildenden höheren Schulen**
 (1) Die allgemeinbildenden höheren Schulen mit Unter- und Oberstufe schließen an die 4. Stufe der Volksschule an und umfassen acht Schulstufen (5. bis 12. Schulstufe); die Unterstufe und die Oberstufe umfassen je vier Schulstufen.
@@ -605,7 +605,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 - 2. nur mit Oberstufe: das Oberstufenrealgymnasium.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40247630","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 37","id":"NOR40247630","since":"2022-11-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40275491","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 37. Sonderformen der allgemeinbildenden höheren Schulen**
 (1) Sonderformen der allgemeinbildenden höheren Schulen sind:
@@ -620,7 +620,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40279922","since":"2026-07-30","amended_by":"BGBl. I Nr. 76/2026"} -->
+<!-- {"label":"§ 39","id":"NOR40279922","since":"2026-07-30","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40279923","amended_by":"BGBl. I Nr. 76/2026"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der allgemein bildenden höheren Schulen und deren in § 36 genannten Formen sind als Pflichtgegenstände vorzusehen:
@@ -633,7 +633,7 @@ in der 3. und 4. Klasse Bildungs- und Berufsorientierung.
 (5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40247631","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 40","id":"NOR40247631","since":"2022-11-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40275493","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Aufnahmsvoraussetzungen**
 § 40. (1) Die Aufnahme in die 1. Klasse der allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen, Schreiben sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse der allgemeinbildenden höheren Schule voraus.
@@ -674,7 +674,7 @@ ist berechtigt, in die 5. Klasse einer allgemeinbildenden höheren Schule überz
 (3) Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirche (Religionsgesellschaft) durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen (Religionsgesellschaften) den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen (Religionsgesellschaften) zu bilden. Sind weniger als zehn Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, dann anderer Klassen der Schule und schließlich anderer Schulen zusammenzuziehen, bis die Zahl mindestens zehn beträgt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40074657","since":"2006-02-17","amended_by":"BGBl. I Nr. 20/2006"} -->
+<!-- {"label":"§ 45","id":"NOR40074657","since":"2006-02-17","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40275494","amended_by":"BGBl. I Nr. 20/2006"} -->
 
 **§ 45. Allgemeinbildende höhere Bundesschulen.**
 (1) Die öffentlichen allgemeinbildenden höheren Schulen sind als „Allgemeinbildende höhere Bundesschulen“ zu bezeichnen.
@@ -1295,7 +1295,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die §§ 40, 55 und 68 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
 ## § 130d
-<!-- {"label":"§ 130d","id":"NOR40275499","since":"2026-02-19","amended_by":"BGBl. I Nr. 2/2026"} -->
+<!-- {"label":"§ 130d","id":"NOR40275499","since":"2026-02-19","until":"2026-12-31","amended_by":"BGBl. I Nr. 2/2026"} -->
 
 **Übergangsbestimmung zur Festlegung der Schulstandorte der Sommerschule für das Schuljahr 2025/2026**
 § 130d. Abweichend von § 8i Abs. 1 vierter Satz sind die Schulstandorte für die Sommerschule mit Sprachförderung in Deutsch für das Schuljahr 2025/2026 spätestens zwei Wochen nach Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 2/2026 durch die zuständige Schulbehörde mit Verordnung festzulegen.

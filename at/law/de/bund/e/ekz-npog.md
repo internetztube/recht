@@ -13,7 +13,7 @@ language_status: "official"
 # Energiekostenzuschuss für Non-Profit-Organisationen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40257476","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40257476","since":"2024-01-01","until":"2031-12-31","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Energiekostenzuschuss für Non-Profit-Organisationen**
 § 1. (1) Mit diesem Bundesgesetz wird der „Energiekostenzuschuss für Non-Profit-Organisationen“ (in weiterer Folge „EKZ-NPO“) normiert.
@@ -23,7 +23,7 @@ language_status: "official"
 (3) Für den EKZ-NPO wird ein Betrag von bis zu 140 Millionen Euro inklusive der aus der Abwicklung gem. § 3 Abs. 3 entstehenden Kosten zur Verfügung gestellt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40254665","since":"2023-07-22"} -->
+<!-- {"label":"§ 2","id":"NOR40254665","since":"2023-07-22","until":"2031-12-31"} -->
 
 **Berechtigte**
 § 2. (1) Auf Förderungen nach § 1 Abs. 2 besteht kein Rechtsanspruch. Anträge auf Förderung sind entsprechend den Richtlinien nach diesem Bundesgesetz zu stellen.
@@ -33,7 +33,7 @@ language_status: "official"
 - 3. an beaufsichtigte Rechtsträger des Finanzsektors, welche im Inland, einem Mitgliedstaat (§ 2 Z 5 Bankwesengesetz, BGBl. Nr. 532/1993 (BWG)) oder einem Drittland (§ 2 Z 8 BWG) registriert oder zugelassen sind und hinsichtlich ihrer Tätigkeit prudentiellen Aufsichtsbestimmungen unterliegen; das sind für Österreich insbesondere Kreditinstitute gemäß BWG, Versicherungsunternehmen gemäß Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015, Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß Wertpapieraufsichtsgesetz 2018 (WAG 2018), BGBl. I Nr. 107/2017, sowie Pensionskassen gemäß Pensionskassengesetz (PKG), BGBl. Nr. 281/1990.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40254666","since":"2023-07-22"} -->
+<!-- {"label":"§ 3","id":"NOR40254666","since":"2023-07-22","until":"2031-12-31"} -->
 
 **Abwicklung**
 § 3. (1) Die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen mit Verordnung Richtlinien zu erlassen, mit denen insbesondere nähere Regelungen
@@ -51,21 +51,21 @@ festzulegen sind.
 (4) Die mit der Abwicklung beauftragte Stelle ist ermächtigt, von der Betreibung einer Rückforderung Abstand zu nehmen, sofern die Rückforderung weniger als 20 Euro beträgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40254667","since":"2023-07-22"} -->
+<!-- {"label":"§ 4","id":"NOR40254667","since":"2023-07-22","until":"2031-12-31"} -->
 
 **Auskünfte und Daten**
 § 4. (1) Der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport und der AWS sind zum Zwecke der Abwicklung und Kontrolle von Förderungen nach diesem Bundesgesetz von allen Organen des Bundes, der Länder und Gemeinden, die mit der Zuerkennung von Förderungen betraut sind, und von den Abgabenbehörden die erforderlichen Auskünfte zu erteilen.
 (2) Daten aus der Abwicklung der Förderung sind für die Dauer von sieben Jahren aufzubewahren und danach zu löschen, soweit diese nicht über diesen Zeitpunkt hinaus für die Erfüllung der Aufgaben nach diesem Bundesgesetz erforderlich sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40254668","since":"2023-07-22"} -->
+<!-- {"label":"§ 5","id":"NOR40254668","since":"2023-07-22","until":"2031-12-31"} -->
 
 **Gebühren und Abgaben**
 § 5. (1) Die zur Durchführung dieses Bundesgesetzes erforderlichen Rechtsgeschäfte, Schriften und Amtshandlungen sind von den bundesgesetzlich geregelten Abgaben, den Bundesverwaltungsabgaben sowie den im Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984, geregelten Gerichts- und Justizverwaltungsgebühren befreit.
 (2) Der Bund ist überdies von der Entrichtung der im GGG geregelten Gebühren in Verfahren vor den ordentlichen Gerichten befreit, die Angelegenheiten des Vollzugs dieses Bundesgesetzes zum Gegenstand haben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40257477","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40257477","since":"2023-12-23","until":"2031-12-31","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Vollziehung und Inkrafttreten**
 § 6. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, hinsichtlich § 5 Abs. 1, ausgenommen hinsichtlich der Gerichtsgebühren, der Bundesminister für Finanzen und hinsichtlich der Gerichtsgebühren in § 5 die Bundesministerin für Justiz betraut.

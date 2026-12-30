@@ -1,0 +1,11 @@
+# Meldegesetz-Durchführungsverordnung (MeldeV)
+
+Ordinance, first published BGBl. II Nr. 66/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001806) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldev.md)
+
+Open the part you need:
+
+- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldev/1.md): Begriffsbestimmungen · Belehrungspflicht · Zuständiger für Datensicherheitsmaßnahmen · Zugriffsberechtigung · Datensicherheitsmaßnahmen · Zeitpunkt für die Übermittlung aus Häftlingsevidenzen · Antrag auf Einräumung der Abfrageberechtigung · Abfrage durch sons …
+- [§ 18a to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldev/2.md): An- oder Ummeldung unter Verwendung der Funktion E-ID · Führung der Gästeverzeichnisse · Sprachliche Gleichbehandlung · Verweise · In- und Außer-Kraft-Treten sowie Übergangsbestimmungen · Anlage A
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

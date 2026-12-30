@@ -94,7 +94,7 @@ language_status: "official"
 (3) Soweit der OeNB bereits Meldeinhalte gemäß Abs. 1 vorliegen und diese Daten in den Meldesystemen der OeNB als vorliegend gekennzeichnet sind, kann von der Übermittlung dieser Daten abgesehen werden.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40266081","since":"2025-01-01","amended_by":"BGBl. II Nr. 295/2024"} -->
+<!-- {"label":"§ 10a","id":"NOR40266081","since":"2025-01-01","until":"2027-03-30","next_from":"2027-03-31","next_id":"NOR40281722","amended_by":"BGBl. II Nr. 295/2024"} -->
 
 **Verweise**
 § 10a. Für Verweise auf Rechtsakte in dieser Verordnung sowie in den Anlagen dazu gilt Folgendes:
@@ -117,7 +117,7 @@ language_status: "official"
 (6) § 10a sowie die Anlage 1 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 322/2026 treten mit 31. März 2027 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40266084","since":"2025-01-01","amended_by":"BGBl. II Nr. 295/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40266084","since":"2025-01-01","until":"2027-03-30","next_from":"2027-03-31","next_id":"NOR40281724","amended_by":"BGBl. II Nr. 295/2024"} -->
 
 **Anlage 1**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungsverordnung 2016 – StDMV 2016)**
@@ -248,7 +248,7 @@ Die nachfolgenden Informationen sind anzugeben für:
 | 143 | Technologievorstand gemäß Art. 3 Abs. 3 der Delegierten Verordnung (EU) Nr. 153/2013 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40266085","since":"2025-01-01","amended_by":"BGBl. II Nr. 295/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40266085","since":"2025-01-01","until":"2027-03-30","next_from":"2027-03-31","next_id":"NOR40281725","amended_by":"BGBl. II Nr. 295/2024"} -->
 
 **Anlage 2**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zur Stammdatenmeldung (Stammdatenmeldungsverordnung 2016 – StDMV 2016)**

@@ -1,0 +1,90 @@
+# Lehrpläne für Höhere land- und forstwirtschaftliche Lehranstalten
+
+Ordinance, first published BGBl. II Nr. 201/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009603) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-hoehere-land-und.md)
+
+Open the part you need:
+
+- [§ 1 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/1.md): Lehrpläne · Inkrafttreten · Außerkrafttreten · Artikel 2
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/2.md): Anlage 1
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/3.md): LERNERGEBNISSE IM LEHRPLANBEREICH FORSTWIRTSCHAFT UND NATURRAUMMANAGEMENT
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/4.md): Festlegung der Pflichtgegenstände betreffend Integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL):
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/5.md): Lehrstoff:
+- [Anl. 1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/6.md): Lehrstoff:
+- [Anl. 1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/7.md): Schularbeiten:
+- [Anl. 1 (piece 7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/8.md): Lehrstoff:
+- [Anl. 1 (piece 8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/9.md): Bildungs- und Lehraufgabe:
+- [Anl. 1 (piece 9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/10.md): Lehrstoff:
+- [Anl. 1.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/11.md): Anlage 1.1
+- [Anl. 1.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/12.md): Lehrstoff:
+- [Anl. 1.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/13.md): Lehrstoff:
+- [Anl. 1.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/14.md): Lehrstoff:
+- [Anl. 1.1 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/15.md): Lehrstoff:
+- [Anl. 1.1 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/16.md): Lehrstoff:
+- [Anl. 1.10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/17.md): Anlage 1.10
+- [Anl. 1.10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/18.md): Lehrstoff:
+- [Anl. 1.10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/19.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.10 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/20.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.10 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/21.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/22.md): Anlage 1.2
+- [Anl. 1.2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/23.md): 5.4 WEINBAU UND BIOLOGISCHE PRODUKTION
+- [Anl. 1.2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/24.md): Lehrstoff:
+- [Anl. 1.2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/25.md): Lehrstoff:
+- [Anl. 1.2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/26.md): 5.11 WEIN- UND OBSTBAUTECHNOLOGISCHES PRAKTIKUM
+- [Anl. 1.2 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/27.md): Lehrstoff:
+- [Anl. 1.3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/28.md): Anlage 1.3
+- [Anl. 1.3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/29.md): Lehrstoff:
+- [Anl. 1.3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/30.md): Lehrstoff:
+- [Anl. 1.3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/31.md): Lehrstoff:
+- [Anl. 1.3 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/32.md): Lehrstoff:
+- [Anl. 1.4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/33.md): Anlage 1.4
+- [Anl. 1.4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/34.md): Lehrstoff:
+- [Anl. 1.4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/35.md): Lehrstoff:
+- [Anl. 1.4 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/36.md): Lehrstoff:
+- [Anl. 1.5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/37.md): Anlage 1.5
+- [Anl. 1.5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/38.md): Schularbeiten:
+- [Anl. 1.5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/39.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/40.md): 5.8 LANDWIRTSCHAFTLICHE PRODUKTION
+- [Anl. 1.5 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/41.md): Lehrstoff:
+- [Anl. 1.5 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/42.md): Lehrstoff:
+- [Anl. 1.6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/43.md): Anlage 1.6
+- [Anl. 1.6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/44.md): Lehrstoff:
+- [Anl. 1.6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/45.md): Lehrstoff:
+- [Anl. 1.6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/46.md): 5.5 HOLZPRODUKTE UND BIOENERGIE
+- [Anl. 1.6 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/47.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.6 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/48.md): Lehrstoff:
+- [Anl. 1.7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/49.md): Anlage 1.7
+- [Anl. 1.7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/50.md): Lehrstoff:
+- [Anl. 1.7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/51.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.7 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/52.md): Lehrstoff:
+- [Anl. 1.7 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/53.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/54.md): Anlage 1.8
+- [Anl. 1.8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/55.md): Lehrstoff:
+- [Anl. 1.8 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/56.md): Lehrstoff:
+- [Anl. 1.8 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/57.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.8 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/58.md): Lehrstoff:
+- [Anl. 1.8 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/59.md): Lehrstoff:
+- [Anl. 1.9 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/60.md): Anlage 1.9
+- [Anl. 1.9 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/61.md): Lehrstoff:
+- [Anl. 1.9 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/62.md): Bildungs- und Lehraufgabe:
+- [Anl. 1.9 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/63.md): 5.10 LANDWIRTSCHAFTLICHES UND UMWELTTECHNOLOGISCHES PRAKTIKUM
+- [Anl. 1.9 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/64.md): Lehrstoff:
+- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/65.md): Anlage 2
+- [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/66.md): Schularbeiten:
+- [Anl. 2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/67.md): Schularbeiten:
+- [Anl. 2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/68.md): Lehrstoff:
+- [Anl. 2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/69.md): Lehrstoff:
+- [Anl. 2.1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/70.md): Anlage 2.1
+- [Anl. 2.1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/71.md): Lehrstoff:
+- [Anl. 2.1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/72.md): Lehrstoff:
+- [Anl. 2.1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/73.md): 6.3 PROJEKT- UND QUALITÄTSMANAGEMENT
+- [Anl. 2.2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/74.md): Anlage 2.2
+- [Anl. 2.2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/75.md): Lehrstoff:
+- [Anl. 2.2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/76.md): Lehrstoff:
+- [Anl. 2.2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/77.md): Lehrstoff:
+- [Anl. 2.2 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/78.md): Lehrstoff:
+- [Anl. 2.3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/79.md): Anlage 2.3
+- [Anl. 2.3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/80.md): Bildungs- und Lehraufgabe:
+- [Anl. 2.3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und/81.md): Lehrstoff:
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

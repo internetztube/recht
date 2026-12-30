@@ -918,7 +918,7 @@ Anm. 1: Art. 8 Z 11 lit. a der Novelle BGBl. I Nr. 91/2019 lautet: „Z 7 zweite
   - b) der in einer von der Europäischen Kommission veröffentlichten Liste angeführt ist.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40174239","since":"2016-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR40174239","since":"2016-01-01","until":"2027-07-09","next_from":"2027-07-10","next_id":"NOR40273362"} -->
 
 **Beherrschende Personen**
 § 92. (1) Der Ausdruck „beherrschende Personen“ bedeutet die natürlichen Personen, die einen Rechtsträger beherrschen.

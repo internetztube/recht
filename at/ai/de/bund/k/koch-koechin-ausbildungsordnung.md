@@ -1,0 +1,11 @@
+# Koch/Köchin-Ausbildungsordnung
+
+Ordinance, first published BGBl. II Nr. 137/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010656) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/koch-koechin-ausbildungsordnung.md)
+
+Open the part you need:
+
+- [§ 1 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/koch-koechin-ausbildungsordnung/1.md): Lehrberuf Koch/Köchin · Berufsprofil · Berufsbild
+- [§ 4 to § 13](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/koch-koechin-ausbildungsordnung/2.md): Lehrabschlussprüfung · Theoretische Prüfung · Küchenmanagement und Warenwirtschaft · Kochtechniken und Menügestaltung · Wirtschaftliche Kompetenz · Praktische Prüfung · Prüfarbeit · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

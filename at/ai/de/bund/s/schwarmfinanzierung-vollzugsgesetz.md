@@ -1,0 +1,11 @@
+# Schwarmfinanzierung-Vollzugsgesetz
+
+Federal act, first published BGBl. I Nr. 225/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011784) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schwarmfinanzierung-vollzugsgesetz.md)
+
+Open the part you need:
+
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schwarmfinanzierung-vollzugsgesetz/1.md): Zweck dieses Gesetzes · Zuständige Behörde · Befugnisse · Strafbestimmungen · Wahrnehmung der Aufsichts- und Sanktionsbefugnisse · Rechtsmittel
+- [§ 7 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schwarmfinanzierung-vollzugsgesetz/2.md): Veröffentlichung von Entscheidungen · Meldung von Sanktionen und verwaltungsrechtlichen Maßnahmen an die ESMA · Haftung für die in einem Anlagebasisinformationsblatt enthaltenen Informationen · Verordnungsermächtigung · Ausnahme · Verschwiegenheit · Besondere  …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

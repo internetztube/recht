@@ -1,0 +1,13 @@
+# Arbeiterkammer-Wahlordnung (AKWO)
+
+Ordinance, first published BGBl. II Nr. 340/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akwo.md)
+
+Open the part you need:
+
+- [§ 1 to § 18](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akwo/1.md): Festlegung des Termins zur Wahl der Vollversammlung (Anordnung der Wahl) · Zahl der Kammerräte · Wahlbehörden · Bildung der Hauptwahlkommission · Aufgaben der Hauptwahlkommission · Geschäftsführung der Hauptwahlkommission · Bildung der Zweigwahlkommissionen ·  …
+- [§ 19 to § 32](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akwo/2.md): Wahlberechtigung · Erfassung der wahlberechtigten umlagepflichtigen Arbeitnehmer · Erfassung der sonstigen Wahlberechtigten · Erstellung der Wählerliste · Auflage der Wählerliste und Einspruchsverfahren · Ausstellung einer Wahlkarte · Form der Wahlkarte · Auss …
+- [§ 33 to § 47](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akwo/3.md): Bestimmung der Wahllokale und der Wahlzeit · Ausstattung der Wahllokale · Verbotszone · Einrichtung der Wahlzellen · Anschlag der Wahlvorschläge · Wahlzeugen · Durchführung der Wahl im Betriebswahlsprengel und im Allgemeinen Wahlsprengel · Amtlicher Stimmzette …
+- [§ 48 to Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akwo/4.md): Beurkundung des Wahlablaufs in den Wahlsprengeln · Weiterleitung der Wahlunterlagen · Stimmenzählung in den Wahlkreisen · Stimmenzählung durch die Hauptwahlkommission · Stimmenzählung der im Postweg abgegebenen Stimmen · Feststellung des vorläufigen und des en …
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ language_status: "official"
 # Grenzkontrollgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272840","since":"2025-12-13","amended_by":"BGBl. I Nr. 87/2025"} -->
+<!-- {"label":"§ 1","id":"NOR40272840","since":"2025-12-13","next_from":"open","next_id":"NOR40272841","amended_by":"BGBl. I Nr. 87/2025"} -->
 
 **1. ABSCHNITT**
 **Begriffsbestimmungen**
@@ -195,7 +195,7 @@ den Grenzübertritt zu verwehren. Die Organe des öffentlichen Sicherheitsdienst
 (4) Eine Übertragung der Zuständigkeit gemäß Abs. 3 ist unzulässig, soweit diese Zuständigkeit die vertragliche Herbeiführung völkerrechtlicher Bindungen zum Gegenstand hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40239031","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40239031","since":"2023-03-07","next_from":"open","next_id":"NOR40272843","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Verarbeitung personenbezogener Daten**
 § 15. (1) Die Grenzkontrollbehörden sind ermächtigt, die im Zusammenhang mit der Grenzkontrolle ermittelten personenbezogenen Daten

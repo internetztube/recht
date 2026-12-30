@@ -1,0 +1,44 @@
+# Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen – Juli 2016
+
+Ordinance, first published BGBl. II Nr. 175/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20009583.md)
+
+## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen – Juli 2016
+Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Juli 2016 wie folgt festgesetzt:
+| Abu Dhabi | 22 | Djerba | – | Luxemburg | 6 | Rom | 13 |
+| Abuja | – | Doha | 3 | Lyon | 5 | Sankt Petersburg | 1 |
+| Addis Abeba | – | Dublin | 9 | Madrid | 4 | San Francisco | 17 |
+| Agram | – | Duino | 4 | Mailand | 16 | Santiago de Chile | 1 |
+| Algier | – | Ferney-Voltaire | 5 | Manila | 7 | Santo Domingo | – |
+| Almaty | – | Frankfurt | 7 | Maskat | 6 | Sao Paulo | 14 |
+| Amman | 18 | Genf | 51 | Mediasch | – | Sarajewo | – |
+| Ankara | – | Guangzhou | 36 | Mexiko | – | Seoul | 39 |
+| Astana | – | Guatemala | 8 | Minsk | – | Shanghai | 41 |
+| Athen | 2 | Hamburg | 4 | Montreal | 1 | Shkodra | – |
+| Bagdad | 40 | Hanoi | 8 | Moskau | 8 | Singapur | 50 |
+| Baku | – | Harare | 15 | Mostar | – | Skopje | – |
+| Bangkok | 8 | Havanna | – | München | 6 | Sofia | – |
+| Barcelona | 6 | Helsinki | 16 | Nairobi | 10 | Stockholm | 8 |
+| Beirut | 17 | Hongkong | 50 | Ndjamena | 37 | Strassburg | 4 |
+| Belgrad | – | Islamabad | – | New Delhi | – | Stuttgart | 2 |
+| Berlin | 6 | Istanbul | – | New York | 28 | Sydney | 18 |
+| Bern | 48 | Jakarta | 1 | Nikosia | – | Taipei | 21 |
+| Bogotá | – | Jeddah | – | Odessa | – | Tallinn | – |
+| Bonn | 3 | Johannesburg | – | Oslo | 22 | Teheran | – |
+| Brasilia | – | Kairo | – | Ottawa | – | Tel Aviv | 29 |
+| Brüssel | 8 | Kapstadt | – | Padua | 4 | Tiflis | – |
+| Budapest | – | Kiew | – | Paris | 12 | Tirana | – |
+| Buenos Aires | 33 | Kopenhagen | 34 | Peking | 42 | Tokio | 53 |
+| Bukarest | – | Krakau | – | Podgorica | – | Toronto | 4 |
+| Calgary | – | Kuala Lumpur | – | Prag | 4 | Tripolis | 1 |
+| Canberra | 13 | Kuwait | – | Pressburg | 6 | Tunis | – |
+| Caracas | – | Lagos | – | Pretoria | – | Valletta | 3 |
+| Casablanca | 2 | Laibach | – | Prishtina | – | Warschau | – |
+| Chicago | 18 | Lemberg | – | Querétaro | – | Washington | 16 |
+| Chişinău | – | Lima | 1 | Rabat | – | Wilna | 3 |
+| Dakar | 19 | Lissabon | 4 | Riga | 9 | Zürich | 54 |
+| Damaskus | – | London | 16 | Rio de Janeiro | 6 |
+| Den Haag | 9 | Los Angeles | 20 | Riyadh | – |
+Version since 2016-07-07
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

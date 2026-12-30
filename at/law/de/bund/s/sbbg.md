@@ -75,7 +75,7 @@ language_status: "official"
 (8) Der Beirat kann Vertreter/innen der Bundesarbeitskammer, der Wirtschaftskammer Österreich und des Österreichischen Gewerkschaftsbundes und der Vereinigung der Österreichischen Industrie sowie andere Experten/Expertinnen anhören. Für die im Abs. 5 Z 3 genannten Aufgaben des Beirates haben die angeführten Interessenvertretungen ein Anhörungsrecht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40263075","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40263075","since":"2024-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280112","amended_by":"BGBl. I Nr. 108/2024"} -->
 
 **Sozialbetrugsdatenbank – Datenaustausch**
 § 5. (1) Zur Bekämpfung von gerichtlich strafbarem Sozialbetrug im Sinne des § 2 durch Unternehmen haben bei Vorliegen eines solchen Sozialbetrugsverdachts sowie bei Verdacht auf Vorliegen eines Scheinunternehmens nach § 8 die Kooperationsstellen und die Staatsanwaltschaften einander alle für dessen Prüfung erforderlichen Informationen und Daten zur Verfügung zu stellen, soweit deren Kenntnis für die Erfüllung der gesetzmäßigen Aufgaben der jeweiligen Kooperationsstelle oder Staatsanwaltschaft im Rahmen ihrer gesetzmäßigen Zuständigkeit erforderlich ist. Der Datenaustausch hat über die Datenbank gemäß Abs. 2 zu erfolgen und ist auf die im Abs. 2 genannten Datenarten beschränkt.
@@ -100,7 +100,7 @@ language_status: "official"
 (2) Die im Abs. 1 genannten Behörden und Organe der Bundesfinanzverwaltung sind im Rahmen ihrer Aufgaben verpflichtet, Ermittlungen zu jedem ihnen zur Kenntnis gelangten Anfangsverdacht betreffend Straftaten nach Abs. 1 zu führen. In diesem Umfang werden sie im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 BVG) tätig und haben die in der Strafprozessordnung den Sicherheitsbehörden zukommenden Aufgaben und Befugnisse unter sinngemäßer Anwendung des § 196 Abs. 4 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, wahrzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40263077","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40263077","since":"2024-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280113","amended_by":"BGBl. I Nr. 108/2024"} -->
 
 **Privatbeteiligung**
 § 7. Den Trägern der Krankenversicherung, dem Amt für Betrugsbekämpfung und der Bauarbeiter-Urlaubs- und Abfertigungskasse kommen im Ermittlungsverfahren sowie im Haupt- und Rechtsmittelverfahren nach den §§ 153c bis 153e StGB kraft Gesetzes im Rahmen ihres jeweiligen Zuständigkeitsbereichs die Stellung eines Privatbeteiligten zu.
@@ -156,7 +156,7 @@ Das Amt für Betrugsbekämpfung kann – auch nachträglich – vorsehen, dass e
 (5) Auf das Verfahren sind die Vorschriften der BAO sinngemäß mit den vorgenannten und folgenden Besonderheiten anzuwenden: Gegen den Bescheid nach Abs. 1 steht den aus der Geschäftsverbindung verfügungsberechtigten Personen Beschwerde an das Bundesfinanzgericht zu. Die Beschwerde ist beim Amt für Betrugsbekämpfung einzubringen. Der Beschwerde kommt keine aufschiebende Wirkung zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40263079","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 9","id":"NOR40263079","since":"2024-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280114","amended_by":"BGBl. I Nr. 108/2024"} -->
 
 **Haftung für Entgelt**
 § 9. (1) Ab der rechtskräftigen Feststellung des Scheinunternehmens haftet der/die Auftrag gebende Unternehmer/in, wenn er/sie zum Zeitpunkt der Auftragserteilung wusste oder wissen musste, dass es sich beim Auftrag nehmenden Unternehmen oder einem nachfolgend beauftragten Unternehmen um ein Scheinunternehmen nach § 8 handelt, zusätzlich zum Scheinunternehmen als Bürg/e/in und Zahler/in nach § 1357 des Allgemeinen Bürgerlichen Gesetzbuches – ABGB, JGS Nr. 946/1811, für Ansprüche auf das gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt für Arbeitsleistungen im Rahmen der Beauftragung der beim Scheinunternehmen beschäftigten Arbeitnehmer/innen.
@@ -171,7 +171,7 @@ Das Amt für Betrugsbekämpfung kann – auch nachträglich – vorsehen, dass e
 § 10. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40263080","since":"2024-09-01","amended_by":"BGBl. I Nr. 108/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40263080","since":"2024-09-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280115","amended_by":"BGBl. I Nr. 108/2024"} -->
 
 **Vollziehung**
 § 11. Mit der Vollziehung dieses Bundesgesetzes sind betraut, hinsichtlich

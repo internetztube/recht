@@ -65,7 +65,7 @@ language_status: "official"
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 35/2012)
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40227682","since":"2021-01-01"} -->
+<!-- {"label":"§ 2a","id":"NOR40227682","since":"2021-01-01","until":"2026-12-31"} -->
 
 **Arbeitslosenversicherungsbeitrag bei geringem Einkommen**
 § 2a. (1) Abweichend von § 2 beträgt der vom Arbeitnehmer zu tragende Anteil des Arbeitslosenversicherungsbeitrages bei einer monatlichen Beitragsgrundlage
@@ -108,14 +108,14 @@ language_status: "official"
 (6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Beauftragte bei den Sozialversicherungsträgern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40257468","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40257468","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280209","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Zweckgebundene Gebarung, sonstige Beiträge und Überweisungen**
 § 6. (1) Zum Ausgleich der Gebarung Arbeitsmarktpolitik ist jener Betrag, um den in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen, der zweckgebundenen Rücklage Gebarung Arbeitsmarktpolitik im Sinne des § 36 Abs. 6 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, zuzuführen.
 (2) Der Bundesminister für Arbeit und Wirtschaft kann im Einvernehmen mit dem Bundesminister für Finanzen Mittel der zweckgebundenen Rücklage Gebarung Arbeitsmarktpolitik für Zwecke gemäß § 1 Abs. 2 Z 2 entnehmen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40248357","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 6a","id":"NOR40248357","since":"2023-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280210","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Überweisungsbetrag an den Sozial- und Weiterbildungsfonds**
 § 6a. Der Bund hat dem Sozial- und Weiterbildungsfonds gemäß § 22a des Arbeitskräfteüberlassungsgesetzes (AÜG) ab dem Jahr 2027 jährlich eineinhalb Mio. € für Zwecke der Weiterbildung der (ehemaligen) überlassenen Arbeitnehmer/innen zu überweisen.
@@ -283,7 +283,7 @@ language_status: "official"
 (4) Die Lehrlingsstellen haben dem Bund die gemäß § 13e IESG und § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 bereitgestellten Budgetmittel, die bis Jahresende 2022 nicht zweckentsprechend ausbezahlt worden sind, im Jahr 2023 zurückzuzahlen. Diese Mittel sind dem Insolvenz-Entgeltfonds zu überweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40248361","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40248361","since":"2023-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280828","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
 § 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Der Bundesminister für Arbeit wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1 000 Millionen Euro in den Jahren 2020 bis 2023 mit Verordnung an die Erfordernisse zur Bewältigung von besonderen wirtschaftlichen Schwierigkeiten anzupassen.
@@ -294,14 +294,14 @@ language_status: "official"
 (5) Über die Bestimmungen der Abs. (1) bis (4) hinaus, sind zusätzliche Ausgaben für Beihilfen, Maßnahmen und Beschäftigungsprojekte zur Schaffung und Förderung von Arbeitsplätzen für über 50jährige Arbeitslose insbesondere Langzeitbeschäftigungslose (Zielgruppe der Aktion 20.000) in den Jahren 2019 und 2020 zusammen bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem ALVG zu behandeln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40248362","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40248362","since":"2023-01-01","until":"2028-12-31","next_from":"2029-01-01","next_id":"NOR40280214","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Überweisung zum Zweck der Lehrlingsförderung**
 § 14. (1) Der Bundesminister für Arbeit und Wirtschaft hat den Lehrlingsstellen der Landeskammern der gewerblichen Wirtschaft als Beitrag zur Erfüllung ihrer Aufgaben gemäß § 19c des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, Mittel aus der Gebarung Arbeitsmarktpolitik im Jahr 2023 im Ausmaß von bis zu 270 Mio. € und ab dem Jahr 2024 im Ausmaß von bis zu 280 Mio. € zur Verfügung zu stellen. Diese Mittel dienen auch als Beitrag zur Bedeckung der Aufwendungen der Lehrberechtigten für die Tragung von Internatskosten für Lehrlinge während des Besuches der Berufsschule gemäß § 9 Abs. 5 BAG und § 130 Abs. 4a des Landarbeitsgesetzes 1984 (LAG), BGBl. Nr. 287/1984.
 (2) Die betreffenden Mittel sind im erforderlichen Ausmaß zu akontieren und im Folgejahr abzurechnen. Die Lehrlingsstellen haben dem Bund die gemäß Abs. 1 bereitgestellten Budgetmittel, die bis Jahresende nicht zweckentsprechend ausbezahlt worden sind, im Folgejahr zugunsten der Gebarung Arbeitsmarktpolitik zurückzuzahlen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40238978","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40238978","since":"2022-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280215","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Zuführung an die Arbeitsmarktrücklage**
 § 15. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat zur Sicherstellung der Finanzierung besonderer arbeitsmarktpolitischer Projekte insbesondere für Jugendliche, Frauen und Ältere Mittel im Ausmaß von jeweils 41 vH der auf Grund der Änderung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen der Arbeitsmarktrücklage gemäß § 50 AMSG zur Verfügung zu stellen.

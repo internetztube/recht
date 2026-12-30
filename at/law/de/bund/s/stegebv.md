@@ -13,6 +13,6 @@ language_status: "official"
 # StandorteintragungsgebührenV
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12138935","since":"1995-11-17"} -->
+<!-- {"label":"Art. 1","id":"NOR40020425","since":"2001-08-08","amended_by":"BGBl. I Nr. 96/2001"} -->
 
 Für die Eintragung eines Standortes in das Standorteverzeichnis gemäß § 16 Abs. 1 UGStVG ist von dem Eintragungswerber bzw. der Eintragungswerberin eine einmalige Verwaltungsabgabe in der Höhe von 7 000 Schilling zu entrichten.

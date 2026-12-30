@@ -410,7 +410,7 @@ durchgeführt werden;
 - 2. Anlage 1 Teil I Z 5 und Teil II Z 5 sowie Anlage 3 Teil II Z 5 treten mit 1. September 2032 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40279523","since":"2026-09-01","amended_by":"BGBl. II Nr. 210/2026"} -->
+<!-- {"label":"Anl. 1","id":"NOR40279523","since":"2026-09-01","until":"2032-08-31","next_from":"2032-09-01","next_id":"NOR40279525","amended_by":"BGBl. II Nr. 210/2026"} -->
 
 **Anlage 1**
 **zu § 5 Abs. 1, § 7 Abs. 1 und § 25**
@@ -946,7 +946,7 @@ Die technische Spezifikation wird durch die BRZ GmbH vorgegeben.
 | bemerkung | String (max. 500 Zeichen) | Nein | Bemerkungsfeld, entfällt bei der Meldung der Schulen bzw. der Schulcluster |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40276235","since":"2026-02-19","amended_by":"BGBl. II Nr. 26/2026"} -->
+<!-- {"label":"Anl. 3","id":"NOR40276235","since":"2026-02-19","until":"2032-08-31","next_from":"2032-09-01","next_id":"NOR40279524","amended_by":"BGBl. II Nr. 26/2026"} -->
 
 **Anlage 3**
 **zu § 10a**

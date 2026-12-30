@@ -13,7 +13,7 @@ language_status: "official"
 # Glasmacherei-Ausbildungsordnung
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40017294","since":"2001-03-03"} -->
+<!-- {"label":"§ 4","id":"NOR40017294","since":"2001-03-03","until":"2027-06-30"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
@@ -23,7 +23,7 @@ language_status: "official"
 (4) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40017295","since":"2001-03-03"} -->
+<!-- {"label":"§ 5","id":"NOR40017295","since":"2001-03-03","until":"2027-06-30"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -38,7 +38,7 @@ language_status: "official"
 - 3. Verwenden der richtigen Werkzeuge, Maschinen und Geräte.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017296","since":"2001-03-03"} -->
+<!-- {"label":"§ 6","id":"NOR40017296","since":"2001-03-03","until":"2027-06-30"} -->
 
 **Fachgespräch**
 § 6. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -47,7 +47,7 @@ language_status: "official"
 (4) Das Fachgespräch soll für jeden Prüfling zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens 15 Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüflings nicht möglich ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40017297","since":"2001-03-03"} -->
+<!-- {"label":"§ 7","id":"NOR40017297","since":"2001-03-03","until":"2027-06-30"} -->
 
 **Theoretische Prüfung**
 **Allgemeine Bestimmungen**
@@ -57,7 +57,7 @@ language_status: "official"
 (4) Die schriftlichen Arbeiten des Prüflings sind entsprechend zu kennzeichnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40017298","since":"2001-03-03"} -->
+<!-- {"label":"§ 8","id":"NOR40017298","since":"2001-03-03","until":"2027-06-30"} -->
 
 **Fachkunde**
 § 8. (1) Die Prüfung hat die stichwortartige Beantwortung je einer Frage aus sämtlichen nachstehenden Bereichen zu umfassen:
@@ -69,7 +69,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40017299","since":"2001-03-03"} -->
+<!-- {"label":"§ 9","id":"NOR40017299","since":"2001-03-03","until":"2027-06-30"} -->
 
 **Wiederholungsprüfung**
 § 9. (1) Die Lehrabschlussprüfung kann wiederholt werden.

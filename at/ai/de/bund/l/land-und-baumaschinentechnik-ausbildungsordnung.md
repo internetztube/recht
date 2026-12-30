@@ -1,0 +1,12 @@
+# Land- und Baumaschinentechnik-Ausbildungsordnung
+
+Ordinance, first published BGBl. II Nr. 119/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009166) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/land-und-baumaschinentechnik-ausbildungsordnung.md)
+
+Open the part you need:
+
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/land-und-baumaschinentechnik-ausbildungsordnung/1.md): Lehrberuf Land- und Baumaschinentechnik · Berufsprofil
+- [§ 3 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/land-und-baumaschinentechnik-ausbildungsordnung/2.md): Berufsbild · Lehrabschlussprüfung · Theoretische Prüfung · Technologie · Angewandte Mathematik · Fachzeichnen
+- [§ 9 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/land-und-baumaschinentechnik-ausbildungsordnung/3.md): Praktische Prüfung · Fachgespräch · Wiederholungsprüfung · Inkrafttreten und Schlussbestimmungen
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

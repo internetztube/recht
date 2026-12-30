@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für Hausbetreuerinnen und Hausbetreuer für Österreich
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272899","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40272899","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für Hausbetreuerinnen und Hausbetreuer für Österreich**
@@ -32,13 +32,13 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 - c) Fachlich: Für die unter lit. b Z 1 bis 4 genannten Tätigkeiten, unabhängig davon, ob diese von einer Arbeitnehmerin oder einem Arbeitnehmer auf einer Liegenschaft oder mehreren Liegenschaften verrichtet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40272900","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40272900","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Entlohnungssysteme**
 § 2. Die diesem Mindestlohntarif unterliegenden Arbeitnehmerinnen und Arbeitnehmer sind gemäß Abschnitt II (Entlohnungsschema A) bzw. Abschnitt III (Entlohnungsschema B) zu entlohnen. Die Entlohnung jeder vereinbarten Tätigkeit entweder nach Abschnitt II (Entlohnungsschema A) oder nach Abschnitt III (Entlohnungsschema B) ist schriftlich zu vereinbaren.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40272901","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40272901","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Einstufungsgruppen**
 § 3. Für die Durchführung der in Abschnitt II und III genannten Arbeiten werden folgende Einstufungsgruppen festgesetzt:
@@ -47,45 +47,45 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 | Einstufungsgruppe 3 | 20,57 € |
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40272902","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40272902","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Lohnzahlungszeitraum**
 § 4. Der der Arbeitnehmerin bzw. dem Arbeitnehmer gebührende Lohn ist monatlich im Nachhinein bis zum Dritten des Folgemonates zu bezahlen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40272903","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40272903","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Sonderzahlungen**
 § 5. Der Arbeitnehmerin bzw. dem Arbeitnehmer gebühren in jedem Jahr außerdem ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung; mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezuges. Der Urlaubszuschuss ist bei Antritt des Urlaubes, spätestens jedoch mit der Auszahlung des für den Juni zustehenden Lohnes auszuzahlen. Die Weihnachtsremuneration ist spätestens bis zum 30. November eines jeden Jahres auszuzahlen. Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40272904","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40272904","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Rufbereitschaft**
 § 6. Für jede Stunde einer vereinbarten Rufbereitschaft gebühren 25 % des Betrages nach § 11 Abs. 2.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40272905","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40272905","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Arbeitsmaterial**
 § 7. Das zur Erfüllung der Tätigkeiten erforderliche Material (z. B. Putzmittel, Streumittel) und notwendige Sacherfordernisse (z. B. Arbeitsgeräte, Werkzeug) sowie Schutzkleidung sind von der Arbeitgeberin bzw. vom Arbeitgeber zur Verfügung zu stellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40272906","since":"2026-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40272906","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Fahrtkosten und andere Aufwendungen**
 § 8. (1) Sämtliche Wegzeiten, die im Zusammenhang mit der Erbringung der Dienstleistung notwendig sind, sind mit Ausnahme der täglichen Wegstrecke vom Wohnort zum Dienstort und zurück, als Arbeitszeiten zu bezahlen und die tarifgünstigsten Fahrtkosten zu vergüten.
 (2) Wird die Erreichbarkeit der Arbeitnehmerin bzw. des Arbeitnehmers durch ein Mobiltelefon vereinbart, so ist der Arbeitnehmerin bzw. dem Arbeitnehmer entweder ein Mobiltelefon zur Verfügung zu stellen oder sind ihr bzw. ihm die Aufwendungen zu ersetzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40272907","since":"2026-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40272907","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieser Mindestlohntarif gilt für Dienstverhältnisse, die nach dem 30. September 2005 abgeschlossen werden. Bestehende günstigere Vereinbarungen bleiben von diesem Mindestlohntarif unberührt.
 (2) Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 1/2024/XXVI/99/1, BGBl. II Nr. 335/2024 und tritt mit 1. Jänner 2026 in Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40272908","since":"2026-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40272908","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Abschnitt II**
 **Entlohnungsschema A**
@@ -93,7 +93,7 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 § 10. Voraussetzung für die Anwendung dieses Abschnittes ist die Vereinbarung des Beginns und des Endes der täglichen und wöchentlichen Normalarbeitszeit zwischen Arbeitnehmerin bzw. Arbeitnehmer und Arbeitgeberin bzw. Arbeitgeber nach Maßgabe der vereinbarten Arbeitszeitverteilung (wie z. B. Gleitzeit, Durchrechnung).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40272909","since":"2026-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40272909","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Lohn**
 § 11. (1) Arbeitnehmerinnen und Arbeitnehmer, welche ausschließlich mit Reinigungstätigkeiten betraut sind, werden in Einstufungsgruppe 1 (§ 3) eingestuft.
@@ -102,7 +102,7 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 (4) Für die Durchführung der in Abs. 1 bis 3 genannten Arbeiten gilt der in § 3 für die jeweilige Einstufungsgruppe festgelegte Betrag zuzüglich eines Zuschlags von 7% als Stundenlohn.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40272910","since":"2026-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40272910","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Zuschläge**
 § 12. (1) Für Tätigkeiten in der Nachtzeit (22.00 bis 5.00 Uhr) gebührt ein Zuschlag von 100% des Stundenlohnes nach § 11.
@@ -117,7 +117,7 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 (10) Für jede Arbeitszeit außerhalb der vereinbarten Normalarbeitszeit und jeden Zuschlag gilt, dass pro angefangener halber Stunde eine halbe Stunde berechnet wird. Zuschläge stehen nebeneinander zu.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40272911","since":"2026-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40272911","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Abschnitt III**
 **Entlohnungsschema B**
@@ -125,7 +125,7 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 § 13. Voraussetzung für die Anwendung dieses Abschnittes ist, dass die Arbeitnehmerin bzw. der Arbeitnehmer den Beginn und das Ende der Normalarbeitszeit innerhalb des Zeitraumes von Montag 6.00 bis Samstag 13.00 Uhr selbstverantwortlich einseitig festlegen kann.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40272912","since":"2026-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40272912","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Zuschläge**
 § 14. (1) Für eine vereinbarte Reinigung von ekelerregenden Verschmutzungen (insbesondere Blut, Urin, Kot, Erbrochenes) in allgemein zugänglichen Räumen gebührt pro Reinigung ein Zuschlag in der Höhe von 83,38 €.
@@ -136,7 +136,7 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 (6) Für außerordentliche notwendige Arbeiten an Sonn- und Feiertagen oder während der Nachtstunden zwischen 22.00 und 5.00 Uhr gebührt ein Zuschlag von 100% des Stundenlohnes nach § 11 Abs. 4.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40272913","since":"2026-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40272913","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Entlohnung**
 § 15. (1) Zur Berechnung der Entlohnung für die nachstehenden Tätigkeiten in Abs. 3 wird jeweils der Multiplikator mal Rechenfaktor mal Einstufungsgruppe herangezogen. Das Ergebnis dient zur Lohnfindung, nicht aber der Ermittlung der Arbeitszeit.
@@ -176,7 +176,7 @@ und für deren Arbeitgeberinnen und Arbeitgeber, die in ihrer Eigenschaft als Ar
 | Grünflächenbetreuung nach Bedarf (Mähen und Schnittgutentfernen) für die darüber hinaus gehenden m2 | pro m2 | 0,03 | 2 |
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40272914","since":"2026-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40272914","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Andere Tätigkeiten**
 § 16. Alle zusätzlichen Tätigkeiten, die in § 15 keine Berücksichtigung gefunden haben, sind unter sinngemäßer Anwendung von § 11 Abs. 1 bis 3 einzustufen und zu entlohnen.

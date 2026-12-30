@@ -1,0 +1,11 @@
+# Fernseh-Exklusivrechtegesetz (FERG)
+
+Federal act, first published BGBl. I Nr. 85/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001413) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/ferg.md)
+
+Open the part you need:
+
+- [§ 1 to § 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ferg/1.md): Geltungsbereich · Ereignisse von erheblicher gesellschaftlicher Bedeutung · Verpflichtungen der Fernsehveranstalter · Verordnung über Ereignisse von erheblicher gesellschaftlicher Bedeutung · Kurzberichterstattung
+- [§ 6 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ferg/2.md): Berichterstattung bei beschränkt zugänglichen Ereignissen · Regulierungsbehörde · Strafbestimmungen und Verfahren · Verweisungen · Vollziehung · Umsetzungshinweis · In-Kraft-Treten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,0 +1,16 @@
+# Erneuerbaren-Ausbau-Beschleunigungsgesetz (EABG)
+
+Federal act, first published BGBl. I Nr. 47/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013209) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eabg.md)
+
+**Enacted changes:** § 1 (new from 2027-01-01), § 10 (new from 2027-01-01), § 35 (new from 2027-01-01), § 38 (new from 2027-01-01), § 47 (new from 2027-01-01), § 53 (new from 2027-01-01), § 62 (new from 2027-01-01)
+
+Open the part you need:
+
+- [§ 1 to § 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eabg/1.md): Kompetenzgrundlage und Vollziehung · Anwendungsbereich · Umsetzung und Durchführung von Unionsrecht · Ziele · Begriffsbestimmungen
+- [§ 35 to § 37](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eabg/2.md): Integrierter Netzinfrastrukturplan (NIP) · Strategische Umweltprüfung und Öffentlichkeitsbeteiligung · Grenzüberschreitende Konsultationen bei einer strategischen Umweltprüfung
+- [§ 38 to § 44](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eabg/3.md): Vorschläge für Trassenkorridore · Verpflichtung zur Trassenausweisung · Grundsätze und Ziele · Strategische Umweltprüfung und Öffentlichkeitsbeteiligung · Grenzüberschreitende Konsultationen bei einer strategischen Umweltprüfung · Verträglichkeitsprüfung · Tra …
+- [§ 45 to § 51](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eabg/4.md): Rechtswirkungen der Trassenfreihaltungsverordnung für elektrische Leitungsanlagen · Auskunftspflicht · Vorschläge für Trassenkorridore · Verpflichtung zur Trassenausweisung · Grundsätze und Ziele · Strategische Umweltprüfung und Öffentlichkeitsbeteiligung · Tr …
+- [§ 52 to § 62](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eabg/5.md): Rechtswirkungen der Trassenfreihaltungsverordnung für elektrische Leitungsanlagen · Festlegung der Erzeugungsbeitragswerte · Anrechenbare Mengen · Energiewendebeteiligung · Vollziehung · Verweisungen · Inkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

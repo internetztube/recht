@@ -62,7 +62,7 @@ language_status: "official"
 (8) Die Kosten für Betrieb und Wartung des eEKP sind zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40280230","since":"2026-10-01","amended_by":"BGBl. I Nr. 62/2026"} -->
+<!-- {"label":"§ 4","id":"NOR40280230","since":"2026-10-01","until":"2029-02-28","next_from":"2029-03-01","next_id":"NOR40280231","amended_by":"BGBl. I Nr. 62/2026"} -->
 
 **4. Abschnitt**
 **Elektronischer Eltern-Kind-Pass (eEKP)**
@@ -157,7 +157,7 @@ Die Zugriffsberechtigungen können mittels Verordnung des für das Gesundheitswe
 (7) Die aufgrund dieser Bestimmung vorzunehmenden Datenverarbeitungen erfüllen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere die in Abs. 2 genannten Gesundheitsdiensteanbieter keine Datenschutz-Folgenabschätzung durchführen müssen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40275000","since":"2026-10-01","amended_by":"BGBl. I Nr. 115/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40275000","since":"2026-10-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40274999","amended_by":"BGBl. I Nr. 115/2025"} -->
 
 **Zurverfügungstellung von Daten aus dem eEKP**
 § 6. (Anm.: Abs. 1 tritt mit 1.1.2028 in Kraft)

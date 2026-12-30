@@ -1,0 +1,15 @@
+# ADR - Widerruf von zwei Vereinbarungen
+
+Notice, first published BGBl. Nr. 578/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-zwei-vereinbarungen-10012319.md)
+
+## Art. 1 ADR - Widerruf von zwei Vereinbarungen
+Die Vereinbarungen zwischen dem Verkehrsminister der Bundesrepublik Deutschland und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich nach Rn. 2010 des ADR
+- - über die Beförderung von Peressigsäure in unterschiedlichen Zusammensetzungen (BGBl. Nr. 567/1988) und
+- - über die Beförderung von Raney-Nickel-Katalysatoren (Klasse 4.2, Ziff. 6a) in Stahlfässern (BGBl. Nr. 746/1990)
+sind aufgrund der mit 1. Jänner 1993 in Kraft getretenen Änderungen der Anlage A und B des Europäischen Übereinkommens über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) *1) obsolet und nach Herstellung des beiderseitigen Einvernehmens mit diesem Tag widerrufen worden.
+---------------------------------------------------------------------
+*1) Kundgemacht in BGBl. Nr. 164/1993
+Version since 1994-07-30
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

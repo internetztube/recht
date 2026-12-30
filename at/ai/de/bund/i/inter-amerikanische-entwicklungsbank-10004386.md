@@ -1,0 +1,16 @@
+# Inter-Amerikanische Entwicklungsbank - Kapitalanteile
+
+Federal act, first published BGBl. Nr. 573/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004386) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inter-amerikanische-entwicklungsbank-10004386.md)
+
+## § 1 Inter-Amerikanische Entwicklungsbank - Kapitalanteile
+§ 1. (1) Die Republik Österreich übernimmt bei der Inter-Amerikanischen Entwicklungsbank 976 zusätzliche Kapitalanteile in Höhe von je 10 000 US-Dollar mit dem Gewicht und Feingehalt vom 1. Jänner 1959 und erhöht ihren Beitrag zum Fonds für Sondergeschäfte um 33 845 175 S.
+(2) Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich bei der Inter-Amerikanischen Entwicklungsbank zusätzliche Kapitalanteile in der unter Abs. 1 genannten Höhe zu zeichnen sowie der Inter-Amerikanischen Entwicklungsbank gegenüber eine Verpflichtungserklärung zur Leistung eines weiteren Beitrages zum Fonds für Sondergeschäfte in der unter Abs. 1 genannten Höhe abzugeben.
+(3) Die Vorsorge für die finanzielle Bedeckung hat der Bundesminister für Finanzen zu treffen.
+Version since 1983-11-26
+
+## § 2 Inter-Amerikanische Entwicklungsbank - Kapitalanteile
+§ 2. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+Version since 1983-11-26
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

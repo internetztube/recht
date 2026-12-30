@@ -13,7 +13,7 @@ language_status: "official"
 # Gasversorgungsstandardverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40278976","since":"2026-07-03","amended_by":"BGBl. II Nr. 163/2026"} -->
+<!-- {"label":"§ 1","id":"NOR40278976","since":"2026-07-03","until":"2027-04-01","next_from":"2027-04-01","next_id":"NOR40278977","amended_by":"BGBl. II Nr. 163/2026"} -->
 
 **Regelungsgegenstand**
 § 1. Diese Verordnung regelt nähere Bestimmungen zur Durchführung der Überprüfung des Gasversorgungsstandards, zu den Erhebungsmodalitäten und zur Art der erforderlichen Nachweise gemäß § 121 Abs. 5 Gaswirtschaftsgesetz 2011 (GWG 2011), BGBl. I Nr. 107/2011. Weiters werden nähere Bestimmungen zur Vorhaltung von Gasmengen für Stromerzeugungsanlagen gemäß § 75 Elektrizitätswirtschaftsgesetz (ElWG), BGBl. I Nr. 91/2025, erlassen.
@@ -31,7 +31,7 @@ language_status: "official"
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40278978","since":"2026-07-03","amended_by":"BGBl. II Nr. 163/2026"} -->
+<!-- {"label":"§ 3","id":"NOR40278978","since":"2026-07-03","until":"2027-04-01","next_from":"2027-04-01","next_id":"NOR40278979","amended_by":"BGBl. II Nr. 163/2026"} -->
 
 **Überprüfung der Einhaltung der Standards**
 § 3. (1) Zur Überprüfung der Einhaltung der gemäß § 121 Abs. 5 GWG 2011 normierten Standards sind folgende Daten jährlich zum 15. Juli für den folgenden Winter (Erhebungszeitraum 1. Oktober bis 31. März) an die Regulierungsbehörde zu übermitteln:

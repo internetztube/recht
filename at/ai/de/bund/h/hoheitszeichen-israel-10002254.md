@@ -1,0 +1,10 @@
+# Hoheitszeichen - Israel
+
+Notice, first published BGBl. Nr. 554/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002254) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-israel-10002254.md)
+
+## Art. 1 Hoheitszeichen - Israel
+Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf ein staatliches Hoheitszeichen des israelischen Ministeriums für Tourismus, dessen Darstellung im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegt, Anwendung findet.
+Version since 1973-11-21
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

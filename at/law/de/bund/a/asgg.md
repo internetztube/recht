@@ -108,7 +108,7 @@ language_status: "official"
 § 6. Ist im Inland keiner der in den §§ 4 und 5 genannten Gerichtsstände gegeben, so ist auch das Gericht örtlich zuständig, in dessen Sprengel sich eine Zweigniederlassung des Unternehmens befindet.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119934","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 7","id":"NOR40119934","since":"2010-08-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279872","amended_by":"BGBl. I Nr. 58/2010"} -->
 
 **2. Unterabschnitt – Sozialrechtssachen**
 § 7. (1) Für die im § 65 Abs. 1 Z 1, 2, 4 bis 6 und 8 genannten Rechtsstreitigkeiten ist nur das Gericht örtlich zuständig, in dessen Sprengel der Wohnsitz oder gewöhnliche Aufenthalt des Versicherten liegt.

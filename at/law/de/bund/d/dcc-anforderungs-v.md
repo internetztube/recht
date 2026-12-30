@@ -13,19 +13,19 @@ language_status: "official"
 # DCC Anforderungs-V
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40217301","since":"2019-09-07"} -->
+<!-- {"label":"§ 1","id":"NOR40217301","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Regelungsgegenstand**
 § 1. In dieser Verordnung werden die allgemein geltenden Anforderungen, die in der Verordnung (EU) 2016/1388 zur Festlegung eines Netzkodex für den Lastanschluss, ABl. Nr. L 223 vom 18.08.2016 S. 10, nicht abschließend festgelegt sind, gemäß Art. 6 Abs. 1 der Verordnung (EU) 2016/1388 bestimmt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40217302","since":"2019-09-07"} -->
+<!-- {"label":"§ 2","id":"NOR40217302","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Anwendungsbereich**
 § 2. Diese Verordnung gilt im Sinne der Art. 3 bis 5 der Verordnung (EU) 2016/1388 für neue Verbrauchsanlagen mit Übertragungsnetzanschluss, neue Verteilernetzanlagen mit Übertragungsnetzanschluss, neue Verteilernetze einschließlich neuer geschlossener Verteilernetze, neue Verbrauchseinheiten, die von einer Verbrauchsanlage oder einem geschlossenen Verteilernetz genutzt werden, um für die relevanten Netzbetreiber und relevanten Übertragungsnetzbetreiber Laststeuerungsdienste zu erbringen. Neue Pumpanlagen innerhalb von Pump-Speicher-Kraftwerken, die ausschließlich im Pumpmodus betrieben werden, werden für die Zwecke dieser Verordnung gemäß Art. 5 Abs. 2 Verordnung (EU) 2016/1388 wie Verbrauchsanlagen behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40217303","since":"2019-09-07"} -->
+<!-- {"label":"§ 3","id":"NOR40217303","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Mindestfrequenzbereiche und -zeiträume**
 § 3. Ergänzend zu Art. 12 Abs. 1, Art. 28 Abs. 2 lit. a, Art. 29 Abs. 2 lit. a und Anhang I der Verordnung (EU) 2016/1388 werden die folgenden Mindestfrequenzbereiche und -zeiträume festgelegt:
@@ -33,7 +33,7 @@ language_status: "official"
 - 2. Frequenzbereich 48,5 – 49,0 Hz: 90 Minuten
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40217304","since":"2019-09-07"} -->
+<!-- {"label":"§ 4","id":"NOR40217304","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Mindestspannungsbereiche und -zeiträume**
 § 4. (1) Ergänzend zu Art. 13 Abs. 1 bis 2, Art. 28 Abs. 2 lit. b, Art. 29 Abs. 2 lit. b und Anhang II der Verordnung (EU) 2016/1388 werden die folgenden Mindestspannungsbereiche und -zeiträume festgelegt:
@@ -44,13 +44,13 @@ language_status: "official"
 (2) Ergänzend zu Art. 13 Abs. 7 der Verordnung (EU) 2016/1388 wird festgelegt, dass das Verteilernetz für einen Spannungsbereich von ± 10 % der Referenzspannung 1 p.u. (Per-Unit System) am Netzanschlusspunkt ausgelegt sein muss. In begründeten Fällen kann zwischen dem relevanten Übertragungsnetzbetreiber und dem Betreiber des Verteilernetzes ein abweichender Spannungsbereich festgelegt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40217305","since":"2019-09-07"} -->
+<!-- {"label":"§ 5","id":"NOR40217305","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Anforderungen hinsichtlich Spannungsqualität für Verbrauchsanlagen mit Übertragungsnetzanschluss und Verteilernetze mit Übertragungsnetzanschluss**
 § 5. Ergänzend zu Art. 20 der Verordnung (EU) 2016/1388 ist das zugestandene Ausmaß der Verzerrung projektspezifisch zwischen dem Übertragungsnetzbetreiber und dem Eigentümer der Verbrauchsanlage mit Übertragungsnetzanschluss oder dem Betreiber des Verteilernetzes mit Übertragungsnetzanschluss zu vereinbaren. Der relevante Übertragungsnetzbetreiber und der Eigentümer der Verbrauchsanlage mit Übertragungsnetzanschluss oder der Betreiber des Verteilernetzes mit Übertragungsnetzanschluss führen hierzu Beurteilungsrechnungen hinsichtlich Netzrückwirkungen in Anlehnung an die technischen und organisatorischen Regeln (TOR) in der geltenden Fassung durch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40217306","since":"2019-09-07"} -->
+<!-- {"label":"§ 6","id":"NOR40217306","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Anforderungen hinsichtlich der Blindleistung für Verbrauchsanlagen mit Übertragungsnetzanschluss**
 § 6. (1) Ergänzend zu Art. 15 Abs. 1 lit. a der Verordnung (EU) 2016/1388 darf für Verbrauchsanlagen mit Übertragungsnetzanschluss, wie durch den zulässigen Bereich in Abbildung 1 im Verbraucherzählpfeilsystem dargestellt,
@@ -65,7 +65,7 @@ Abbildung 1: Zulässiger Blindleistungsbereich für Verbrauchsanlagen mit Übert
 (5) Unbeschadet der Bestimmungen der Abs. 1 und Abs. 2 können abweichende Vorgaben vereinbart werden, wenn der Eigentümer der Verbrauchsanlage mit Übertragungsnetzanschluss technische oder finanzielle Vorteile nachweist und der relevante Übertragungsnetzbetreiber dies akzeptiert.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40217307","since":"2019-09-07"} -->
+<!-- {"label":"§ 7","id":"NOR40217307","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Anforderungen hinsichtlich der Blindleistung für Verteilernetze mit Übertragungsnetzanschluss**
 § 7. (1) Ergänzend zu Art. 15 Abs. 1 lit. b der Verordnung (EU) 2016/1388 wird für Verteilernetze mit Übertragungsnetzanschluss festgelegt, dass für jede Übergabestelle die Blindleistungsaufnahme und einspeisung für den zwischen dem relevanten Übertragungsnetzbetreiber und dem Verteilernetzbetreiber vereinbarten Schaltzustand innerhalb des zulässigen Blindleistungsbereichs gemäß Abs. 2 liegen muss.
@@ -104,14 +104,14 @@ Die dazugehörige P-Komponente (in MW) entspricht der Referenzscheinleistung Sre
 (3) Unbeschadet der Bestimmungen des Abs. 1 und Abs. 2 können bei Verteilernetzen mit Übertragungsnetzanschluss abweichende Vorgaben vereinbart werden, wenn der relevante Übertragungsnetzbetreiber und der Betreiber des Verteilernetzes mit Übertragungsnetzanschluss in einer gemeinsamen Analyse technische oder finanzielle Vorteile nachweisen oder besonderen netzbetrieblichen Gründen Rechnung getragen werden muss.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40217308","since":"2019-09-07"} -->
+<!-- {"label":"§ 8","id":"NOR40217308","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Anforderungen hinsichtlich Verbrauchseinheiten mit lastseitiger Steuerung zur Wirkleistungsregelung, zur Blindleistungsregelung sowie zum Engpassmanagement**
 § 8. (1) Ergänzend zu Art. 28 Abs. 2 lit. c der Verordnung (EU) 2016/1388 wird festgelegt, dass der Spannungsbetriebsbereich ± 10 % der Referenzspannung 1 p.u. am Netzanschlusspunkt beträgt. Der relevante Netzbetreiber kann mit dem Eigentümer der Verbrauchseinheit davon abweichende Werte vereinbaren. Sind breitere Spannungsbetriebsbereiche technisch und wirtschaftlich möglich, darf der Eigentümer der Verbrauchseinheit seine Zustimmung nicht ohne triftigen Grund verweigern.
 (2) Ergänzend zu Art. 28 Abs. 2 lit. k der Verordnung (EU) 2016/1388 wird festgelegt, dass die Verbindung mit dem Netz bei Frequenzgradienten bis zu einem Wert von 2,0 Hz/s aufrechtzuerhalten ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40217309","since":"2019-09-07"} -->
+<!-- {"label":"§ 9","id":"NOR40217309","since":"2019-09-07","until":"2028-09-30"} -->
 
 **Anforderungen hinsichtlich Verbrauchseinheiten mit lastseitiger Steuerung zur Netzfrequenzregelung**
 § 9. (1) Ergänzend zu Art. 29 Abs. 2 lit. c der Verordnung (EU) 2016/1388 wird festgelegt, dass der Spannungsbetriebsbereich ± 10 % der Referenzspannung 1 p.u. am Netzanschlusspunkt beträgt. Der relevante Netzbetreiber kann mit dem Eigentümer der Verbrauchseinheit davon abweichende Werte vereinbaren. Sind breitere Spannungsbetriebsbereiche technisch und wirtschaftlich möglich, darf der Eigentümer der Verbrauchseinheit seine Zustimmung nicht ohne triftigen Grund verweigern.
@@ -120,7 +120,7 @@ Die dazugehörige P-Komponente (in MW) entspricht der Referenzscheinleistung Sre
 (4) Ergänzend zu Art. 29 Abs. 2 lit. g der Verordnung (EU) 2016/1388 wird festgelegt, dass die Verbrauchseinheit in der Lage sein muss, Änderungen der Netzfrequenz innerhalb von 0,4 Sekunden zu erkennen und darauf zu reagieren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40261268","since":"2024-04-03","amended_by":"BGBl. II Nr. 94/2024"} -->
+<!-- {"label":"§ 10","id":"NOR40261268","since":"2024-04-03","until":"2028-09-30","amended_by":"BGBl. II Nr. 94/2024"} -->
 
 **Inkrafttreten und Befristung**
 § 10. (1) Diese Verordnung tritt mit 07.09.2019 in Kraft.

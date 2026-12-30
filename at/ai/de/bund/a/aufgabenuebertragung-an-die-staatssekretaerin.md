@@ -1,0 +1,11 @@
+# Aufgabenübertragung an die Staatssekretärin
+
+Notice, first published BGBl. II Nr. 270/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012700) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufgabenuebertragung-an-die-staatssekretaerin.md)
+
+## § 1 Aufgabenübertragung an die Staatssekretärin
+§ 1. Folgender Aufgabenbereich wurde mit Wirksamkeit vom 02.10.2024 gemäß Art. 78 Abs. 3 des Bundes-Verfassungsgesetzes der Staatssekretärin im Bundesministerium für Arbeit und Wirtschaft Mag. Susanne Kraus-Winkler, MRICS zur Besorgung übertragen:
+Angelegenheiten des Tourismus
+Version since 2024-10-05
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

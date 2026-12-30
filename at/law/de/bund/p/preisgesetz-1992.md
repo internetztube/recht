@@ -72,7 +72,7 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 (3) Im Verfahren gemäß Abs. 1 und 2 sind § 10 Abs. 1 dritter Satz, §§ 11, 13, 14 und 15 sinngemäß anzuwenden. Ist ein Verfahren gemäß § 5 Abs. 1 bereits eingeleitet, hat die Behörde allfällige Ergebnisse des Verfahrens dem Verfahren gemäß Abs. 1 und 2 zugrunde zu legen bzw. einzubeziehen.
 
 ## Art. 2 § 5aa
-<!-- {"label":"Art. 2 § 5aa","id":"NOR40276771","since":"2026-04-01","amended_by":"BGBl. I Nr. 13/2026"} -->
+<!-- {"label":"Art. 2 § 5aa","id":"NOR40276771","since":"2026-04-01","until":"2026-12-30","amended_by":"BGBl. I Nr. 13/2026"} -->
 
 § 5aa. (1) Sind die Preise bei Diesel und/oder Euro-Super in einem ungewöhnlichen Ausmaß angestiegen und hat dies zu volkswirtschaftlichen Verwerfungen bzw. einer Krise geführt, so kann die Bundesregierung, soweit der festgestellte Missstand durch marktkonforme Maßnahmen nicht, nicht rechtzeitig oder nur mit unverhältnismäßigen Mitteln abgewendet oder behoben werden kann, mit Verordnung unter Beachtung einschlägiger bundesgesetzlicher und europarechtlicher Vorschriften und nach Anhörung der Unternehmen der Treibstoffbranche, sowie der Bundeswettbewerbsbehörde und fachkundigen Forschungsinstituten volkswirtschaftlich gerechtfertigte Margen oder deren Reduktion bestimmen, die die Versorgungssicherheit nicht gefährden dürfen. Von einer volkswirtschaftlichen Verwerfung ist jedenfalls dann auszugehen, wenn die im Oil Bulletin der Europäischen Kommission jeweilig eingemeldeten Netto-Preise im Vergleich zu den Preisen zwei Monate vorher um mehr als 30 Prozent gestiegen sind.
 (2) Eine volkswirtschaftlich gerechtfertigte Marge nach Abs. 1 hat sich an den Vorgaben des § 6 Abs. 1 zu orientieren. Die Begrenzung der Margen darf die Versorgungssicherheit und den Wirtschaftsstandort nicht gefährden. Wenn sich die für die Preisbestimmung maßgeblichen Verhältnisse wesentlich ändern, ist die Margenbegrenzung entsprechend zu ändern oder aufzuheben. Der jeweilig maximale Zeitraum für eine Margenbegrenzung ist ein Monat. Eine Evaluierung über die Auswirkungen ist laufend durchzuführen. Nach Ablauf des Gesetzes wird seitens der Bundesregierung ein entsprechender Bericht über die Auswirkungen der Margenbegrenzung dem Nationalrat zugeleitet.
@@ -103,7 +103,7 @@ Eine solche Preisbestimmung ist nur während der Geltungsdauer einer Verordnung 
 § 7. Entfallen in den Preisen von Sachgütern oder Leistungen enthaltene Steuern, Abgaben oder Zollbeträge sowie Ausgleichsabgabebeträge für landwirtschaftliche Erzeugnisse und deren Verarbeitungsprodukte ganz oder teilweise, so sind die Preise um diese Beträge herabzusetzen.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR40276769","since":"2026-04-01","amended_by":"BGBl. I Nr. 13/2026"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR40276769","since":"2026-04-01","until":"2026-12-30","next_from":"2026-12-31","next_id":"NOR40276772","amended_by":"BGBl. I Nr. 13/2026"} -->
 
 **Behörden**
 § 8. (1) Für die Bestimmung volkswirtschaftlich gerechtfertigter Preise und für die Anordnung eines Preisstopps hinsichtlich von Strom und Gas sowie für Maßnahmen bei Diesel und Euro-Super ist jeweils unter Maßgabe besonderer bundesgesetzlicher und europarechtlicher Vorschriften die Bundesregierung zuständig. Hinsichtlich der Arzneimittel im Sinne des Arzneimittelgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz zuständig, im Übrigen der Bundesminister für Wirtschaft, Energie und Tourismus.

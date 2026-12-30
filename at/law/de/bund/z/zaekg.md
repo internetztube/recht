@@ -670,7 +670,7 @@ der Landeszahnärztekammer gewählt wurden.
 - 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40248310","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40248310","since":"2022-12-01","until":"2027-12-31","next_from":"2028-01-01","next_id":"NOR40279045","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **4. Hauptstück**
 **1. Abschnitt**

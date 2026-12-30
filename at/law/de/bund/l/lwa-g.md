@@ -13,7 +13,7 @@ language_status: "official"
 # Lebenshaltungs- und Wohnkosten-Ausgleichs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40277623","since":"2026-05-20","amended_by":"BGBl. I Nr. 30/2026"} -->
+<!-- {"label":"§ 1","id":"NOR40277623","since":"2026-05-20","until":"2029-12-30","next_from":"2029-12-31","next_id":"NOR40277624","amended_by":"BGBl. I Nr. 30/2026"} -->
 
 **1. Abschnitt**
 **Maßnahmen zur Bewältigung von teuerungsbedingten Mehraufwendungen**
@@ -24,7 +24,7 @@ language_status: "official"
 (2) Der Bundesministerin bzw. dem Bundesminister für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz werden für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 ab 2027 28 Millionen Euro jährlich und für Zuwendungen gemäß Abs. 1 Z 2 15 Millionen Euro jährlich zur Verfügung gestellt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253497","since":"2023-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40253497","since":"2023-07-01","until":"2029-12-30"} -->
 
 **Teuerungsausgleich Wohnen**
 § 2. (1) Zielgruppe von Unterstützungsleistungen zur Wohnungssicherung sind Personen mit Hauptwohnsitz in Österreich, die
@@ -43,7 +43,7 @@ geleistet werden.
 (4) Zuwendungen für die Zielgruppe gemäß Abs. 3 können in Form von Pauschalleistungen geleistet werden. Pro Haushalt kann eine Unterstützungsleistung zur Energiesicherung einmal pro Jahr gewährt werden. Die Höhe der Unterstützungsleistung richtet sich nach der Anzahl der Personen im Haushalt und wird in den Richtlinien des Bundes gemäß § 6 geregelt.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40253233","since":"2023-06-15"} -->
+<!-- {"label":"§ 3b","id":"NOR40253233","since":"2023-06-15","until":"2029-12-30"} -->
 
 **Sachzuwendungen für Schülerinnen und Schüler**
 § 3b. (1) Mit den gemäß § 1 Abs. 4 Z 2 bereitgestellten Mittel leistet der Bund für jede Schülerin und jeden Schüler ab der Primarstufe bis zum Ende der Sekundarstufe 2, die oder der in einem Haushalt mit Sozialhilfe- oder Mindestsicherungsbezug lebt und das 24. Lebensjahr noch nicht vollendet hat,

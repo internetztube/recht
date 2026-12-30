@@ -1599,7 +1599,7 @@ Kann eine unverzügliche oder fristgerechte Antwort nicht erteilt werden, so sin
 (4) Auf den Geschäftsverkehr ist § 14 Abs. 1 bis 5 sinngemäß anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40134738","since":"2012-04-27","amended_by":"BGBl. I Nr. 134/2011"} -->
+<!-- {"label":"§ 77","id":"NOR40134738","since":"2012-04-27","next_from":"open","next_id":"NOR40270881","amended_by":"BGBl. I Nr. 134/2011"} -->
 
 **Dritter Unterabschnitt**
 **Einholung von Strafregisterauskünften über Staatsangehörige anderer Mitgliedstaaten**

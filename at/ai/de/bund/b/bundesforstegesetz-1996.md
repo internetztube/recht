@@ -1,0 +1,11 @@
+# Bundesforstegesetz 1996
+
+Federal act, first published BGBl. Nr. 793/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007859) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesforstegesetz-1996.md)
+
+Open the part you need:
+
+- [§ 1 to § 12](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesforstegesetz-1996/1.md): Substanzerhaltungspflicht · Österreichische Bundesforste AG · Einschränkungen beim Eigentumsübergang · Aufgaben · Ziele · Jagd und Fischerei · Fruchtgenußrecht · Fruchtgenußentgelt · Satzung · Organe · Unternehmenskonzept, Bewertung · Abgaben- und Gerichtsgebü …
+- [§ 13 to Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesforstegesetz-1996/2.md): Personalregelungen · Vertretung durch die Finanzprokuratur · Mitwirkung der Bundesrechenzentrum GmbH · Generelle Verweisung · Außerkrafttreten · In-Kraft-Treten · Vollziehung · Anlage
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -134,7 +134,7 @@ Gemeindemitglieder sind jene österreichischen Staatsbürger, die im Stadtgebiet
 (5) Findet eine Gemeinderatswahl mangels Kundmachung eines Wahlvorschlags für die Wahl des Gemeinderats nicht statt, so endet die Funktionsperiode mit Ablauf des vorgesehenen Wahltags. In diesem Fall regelt die Landesregierung unter sinngemäßer Anwendung des § 90 die Fortführung der Geschäfte.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"LBG40018654","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 7a","id":"LBG40018654","since":"2017-10-02","until":"2027-06-30","next_from":"2027-07-01","next_id":"LBG40028823","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 7a**
 **Ersatzmitglieder**

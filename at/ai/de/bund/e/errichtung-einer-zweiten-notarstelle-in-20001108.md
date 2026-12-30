@@ -1,0 +1,10 @@
+# Errichtung einer zweiten Notarstelle in Mattersburg
+
+Ordinance, first published BGBl. II Nr. 34/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001108) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-zweiten-notarstelle-in-20001108.md)
+
+## Art. 1 Errichtung einer zweiten Notarstelle in Mattersburg
+Im Sprengel des Landesgerichtes Eisenstadt wird mit Wirksamkeit vom 1. Juli 2001 eine weitere Notarstelle mit dem Amtssitz in Mattersburg errichtet.
+Version since 2001-01-17
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -13,7 +13,7 @@ language_status: "official"
 # Finanzielle Ansprüche der Anspruchsberechtigten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40280188","since":"2026-07-24"} -->
+<!-- {"label":"§ 1","id":"NOR40280188","since":"2026-07-24","until":"2027-07-31"} -->
 
 § 1. Die finanziellen Ansprüche der Anspruchsberechtigten werden in folgenden betragsmäßigen Höhen festgestellt:
 - 1. Referenzbetrag
@@ -92,7 +92,7 @@ language_status: "official"
 | b) Höchstsatz der Entschädigung und der Fortzahlung der Bezüge ................................................................................ | 12 680,46 € |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40280189","since":"2026-07-24"} -->
+<!-- {"label":"§ 2","id":"NOR40280189","since":"2026-07-24","until":"2027-07-31"} -->
 
 § 2. (1) Die finanziellen Ansprüche gebühren ab 1. Juli 2026.
 (2) Diese Verordnung tritt mit Ablauf des 31. Juli 2027 außer Kraft.

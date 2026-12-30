@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung bestimmt Standards für Verteilernetzbetreiber bezüglich der Sicherheit, Zuverlässigkeit und Qualität der gegenüber den Netzbenutzern und anderen Marktteilnehmern zu erbringenden Dienstleistungen sowie Kennzahlen zur Überwachung der Einhaltung dieser Standards.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40258060","since":"2024-01-01","amended_by":"BGBl. II Nr. 394/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40258060","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279051","amended_by":"BGBl. II Nr. 394/2023"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
@@ -106,7 +106,7 @@ language_status: "official"
 (5) Der Verteilernetzbetreiber hat sicherzustellen, dass der Netzbetrieb eine Versorgungssicherheit aufweist, die einem durchschnittlichen leistungsgewichtet ermittelten Nichtverfügbarkeitswert (ASIDI, Average System Interruption Duration Index) basierend auf einem gleitenden 3-Jahres-Durchschnitt von jährlich weniger als 150 Minuten entspricht.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40145748","since":"2013-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40145748","since":"2013-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279052"} -->
 
 **Spannungsqualität**
 § 8. Der Verteilernetzbetreiber hat für jeden Netzbenutzer in seinem Netzgebiet die Spannungsqualität an der Übergabestelle entsprechend der Norm EN 50160 sicherzustellen.
@@ -165,7 +165,7 @@ language_status: "official"
 § 13. Die in §§ 3 bis 6, 7 Abs. 1 bis 3 sowie §§ 10 bis 12 festgelegten Standards gelten als erfüllt, wenn sie vom Verteilernetzbetreiber in 95 % oder mehr der entsprechenden Fälle je Standard eingehalten werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40258064","since":"2024-01-01","amended_by":"BGBl. II Nr. 394/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40258064","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279053","amended_by":"BGBl. II Nr. 394/2023"} -->
 
 **3. Abschnitt**
 **Kennzahlen**
@@ -197,7 +197,7 @@ language_status: "official"
 (4) § 2 Abs. 1 Z 6a, § 8, § 14 Abs. 3, mit Ausnahme der Z 4, sowie § 16 in der Fassung der Verordnung BGBl. II Nr. 177/2026 treten mit 1. Jänner 2027 in Kraft. § 14 Abs. 3 Z 4 in der Fassung der Verordnung BGBl. II Nr. 177/2026 tritt mit 1. Jänner 2028 in Kraft.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40152832","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
+<!-- {"label":"§ 16","id":"NOR40152832","since":"2013-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279055","amended_by":"BGBl. II Nr. 192/2013"} -->
 
 **Übergangsbestimmung**
 § 16. (1) Netzbetreiber haben der Verpflichtung zur Veröffentlichung und Übermittlung an die Regulierungsbehörde gemäß § 14 Abs. 1 Z 1 bis 6 sowie der Verpflichtung zur Übermittlung der in § 14 Abs. 2 und 3 genannten Kennzahlen erstmals am 31. März 2015 auf Basis der im Jahr 2014 erhobenen Daten nachzukommen. Die Kennzahlen gemäß § 14 Abs. 1 Z 7 und 8 sind erstmals bis 31. März 2015 auf Basis der Daten der Jahre 2012 bis 2014 zu veröffentlichen und an die Regulierungsbehörde zu übermitteln.

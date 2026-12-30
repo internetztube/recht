@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Wien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272925","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40272925","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für Hausbesorgerinnen und Hausbesorger – Wien**
@@ -26,7 +26,7 @@ language_status: "official"
   - b) wenn diese nach Inkrafttreten des Mindestlohntarifes die Kollektivvertragsfähigkeit erlangen oder einer kollektivvertragsfähigen Körperschaft beitreten, solange für sie kein Kollektivvertrag abgeschlossen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40272926","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40272926","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach §§ 3 und 4 Abs. 1 Hausbesorgergesetz**
 § 2. (1) Das monatliche Entgelt für die nach den §§ 3 und 4 Abs. 1 des Hausbesorgergesetzes zu erbringenden Dienstleistungen beträgt:
@@ -38,7 +38,7 @@ language_status: "official"
 (4) Die sich aus Abs. 1 und 2 ergebende Summe ist kaufmännisch auf Cent zu runden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40272927","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40272927","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Dienstleistungen nach § 4 Abs. 3 Hausbesorgergesetz**
 § 3. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebührt neben dem Entgelt, das ihr bzw. ihm aufgrund der §§ 7 Abs. 1 und 12 des Hausbesorgergesetzes zugesichert ist, bei folgenden an einem Haus durchgeführten Arbeiten nachstehendes Entgelt, wobei sich dieses zusätzliche Entgelt aus der Summe für die Wohnnutzflächen, anderen Räumlichkeiten, Gehsteige, sonstigen begehbaren Flächen und der Aufzugsbetreuung zusammensetzt.
@@ -60,19 +60,19 @@ language_status: "official"
 (7) Wird eine Anwesenheitspflicht der Hausbesorgerin bzw. des Hausbesorgers vereinbart, welche über die Bestimmungen des § 4 Abs. 1, 3 und 4 des Hausbesorgergesetzes hinausgeht, so gebührt hiefür ein Stundenlohn von 9,01 €, der sich an Sonn- und Feiertagen auf 18,02 € erhöht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40272928","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40272928","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Reinigung von Müllschachträumen**
 § 4. Für die Reinigung von Müllschachträumen sowie das Auffüllen und Auswechseln der Mülltonnen sowie für die Reinigung von Müllabstellplätzen gebührt ein monatliches Pauschale, dessen Höhe nach der tatsächlichen Arbeitsleistung und unter Zugrundelegung des unter § 3 Abs. 2 festgelegten Stundenlohnes zu errechnen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40272929","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40272929","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Gehsteigreinigung**
 § 5. Für die Reinigung von Gehsteigen und sonstigen begehbaren Flächen, sofern sie nicht schon in die Berechnung des Entgeltes nach § 2 Abs. 1 Z 3 einbezogen sind, gebührt je Quadratmeter Gehsteig bzw. Fläche die gemäß § 2 Abs. 1 Z 3 festgesetzte Entlohnung für die Reinigung von Gehsteigen sowie für die Bestreuung bei Glatteis.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40272930","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40272930","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 6. (1) Der Hausbesorgerin bzw. dem Hausbesorger gebühren in jedem Jahr ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -80,13 +80,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Hausbesorgerin bzw. dem Hausbesorger Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40272931","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40272931","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 7. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40272932","since":"2026-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40272932","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 8. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 2/2024/XXVI/99/2, BGBl. II Nr. 347/2024, und tritt mit 1. Jänner 2026 in Kraft.

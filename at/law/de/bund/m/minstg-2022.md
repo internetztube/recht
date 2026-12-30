@@ -925,7 +925,7 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (12) § 64 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2026 tritt mit 1. Oktober 2026 in Kraft und mit Ablauf des 30. November 2026 außer Kraft, ist aber auf Mineralöl weiter anzuwenden, für das die Steuerschuld vor dem 1. Dezember 2026 entsteht. Die Steuersätze gemäß § 64 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2026 finden auf Mineralöl Anwendung, für das die Steuerschuld während des Zeitraums entsteht, zu dem eine gemäß § 64 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2026 erlassene Verordnung Anwendung findet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40280882","since":"2026-12-01","amended_by":"BGBl. I Nr. 12/2026"} -->
+<!-- {"label":"§ 64","id":"NOR40280882","since":"2026-12-01","until":"2026-12-31","amended_by":"BGBl. I Nr. 12/2026"} -->
 
 **15. Temporärer Mechanismus zur Abfederung von übermäßigen Preissteigerungen bei Treibstoffen**
 § 64. (1) Unter der Voraussetzung, dass die Bundesregierung eine Verordnung gemäß § 5aa Preisgesetz 1992, BGBl. Nr. 145/1992, für das betreffende Kalendermonat erlassen hat, hat der Bundesminister für Finanzen die Steuersätze für

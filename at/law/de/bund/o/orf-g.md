@@ -670,7 +670,7 @@ Anm. 1: Art. 3 Z 24 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 15 Abs. 3 
 (10) Wenn der Stiftungsrat drei Monate nach Ausschreibung der Funktion des Generaldirektors (§ 27 Abs. 1) keinen Generaldirektor bestellt, ein Monat nach vorzeitiger Vakanz der Funktion des Generaldirektors keine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors betraut (§ 22 Abs. 1) oder in einer Angelegenheit des § 21 Abs. 1 Z 3 bis 6 und 7 bis 15 und Abs. 2 innerhalb von drei Monaten nach der erstmaligen Befassung nicht entscheidet, ist dies von der Regulierungsbehörde unverzüglich festzustellen. Ist innerhalb von vier Wochen nach dieser Feststellung noch immer keine Erledigung erfolgt, stellt die Regulierungsbehörde die Auflösung des Stiftungsrates fest. In diesem Fall sind die Mitglieder des Stiftungsrates unverzüglich neu zu bestellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40254110","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40254110","since":"2024-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279758","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Aufgaben des Stiftungsrates**
 § 21. (1) Dem Stiftungsrat obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
@@ -1014,7 +1014,7 @@ der Stiftung 45 vH beträgt.
 § 30p. Die Stiftung hat jährlich jeweils zum Stichtag 31. Oktober eine statistische Auswertung ihrer Personalstruktur zu erstellen und der Gleichstellungskommission sowie der Arbeitsgruppe für Gleichstellungsfragen zu übermitteln. Dabei sind insbesondere die Anteile der Geschlechter in Bezug auf Funktionen, Verwendungen, Entlohnung, Teilzeit, Verwendungsdauer und Bewerbungen darzustellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40277103","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
+<!-- {"label":"§ 31","id":"NOR40277103","since":"2026-04-24","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279759","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **6. Abschnitt**
 **Nettokosten, ORFBeitrag und Gebarungskontrolle**
@@ -1418,7 +1418,7 @@ Alle Vorhaben müssen solche sein, die sich deutlich von Vorhaben im Rahmen des 
 (28) Der Titel, § 21 Abs. 1 Z 7a, § 31 Abs. 3, 11, 19, 20, 20a und 21, § 50 Abs. 13 sowie § 50 Abs. 18 in der Fassung des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten mit 1. Jänner 2027 in Kraft. Gleichzeitig tritt § 31 Abs. 12 bis 16 außer Kraft.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40277107","since":"2026-04-24","amended_by":"BGBl. I Nr. 20/2026"} -->
+<!-- {"label":"§ 50","id":"NOR40277107","since":"2026-04-24","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279761","amended_by":"BGBl. I Nr. 20/2026"} -->
 
 **Übergangsbestimmungen**
 § 50. (1) Für das Sport-Spartenprogramm gemäß § 4b hat der Österreichische Rundfunk der Regulierungsbehörde ein Angebotskonzept (§ 5a) erstmals bis spätestens sechs Monate nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 50/2010 zu übermitteln. Bis zu diesem Zeitpunkt sowie bis zum Ablauf der in § 5a Abs. 2 genannten Frist nach Übermittlung des Angebotskonzeptes darf das Sport-Spartenprogramm jedenfalls bereitgestellt werden. Das Sport-Spartenprogramm ist im Rahmen von § 4b keiner Auftragsvorprüfung zu unterziehen.

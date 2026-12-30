@@ -13,7 +13,7 @@ language_status: "official"
 # Mauttarifverordnung 2025
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40273501","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40273501","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 1. Die Tarife zur Anlastung der Infrastrukturkosten werden nach folgenden Tarifgruppen differenziert:
 | Tarifgruppe | Kraftfahrzeuge |
@@ -21,7 +21,7 @@ language_status: "official"
 | A | andere CO2-Emissionsklassen |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40273502","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40273502","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 2. Die Tarife zur Anlastung der Infrastrukturkosten betragen in Cent ohne Umsatzsteuer:
 | Tarifgruppe | Kat. 2 | Kat. 3 | Kat. 4 |
@@ -32,12 +32,12 @@ Kat. 3 = Kraftfahrzeuge und Fahrzeugkombinationen mit drei Achsen
 Kat. 4 = Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40273503","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40273503","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 3. Die Tarife zur Anlastung der Infrastrukturkosten gemäß § 2 erhöhen sich gemäß § 9 Abs. 7 Z 2 des Bundesstraßen-Mautgesetzes 2002 – BStMG, BGBl. I Nr. 109/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2025, für die Strecke der A 12 zwischen der Staatsgrenze bei Kufstein und dem Knoten Innsbruck/Amras (A 13) um einen Aufschlag in der Höhe von 25 %.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273504","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40273504","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 4. Die Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten für folgende Mautabschnitte der in § 10 Abs. 2 BStMG genannten Mautstrecken betragen in Euro ohne Umsatzsteuer:
   - a) A 9, ASt Spital/Pyhrn bis ASt Ardning/Admont
@@ -111,7 +111,7 @@ Kat. 4 = Kraftfahrzeuge und Fahrzeugkombinationen mit vier und mehr Achsen
 ASt = Anschlussstelle, HASt = Halbanschlussstelle, Kn = Knoten
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40273505","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40273505","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 5. Die Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten für den Zeitraum zwischen 22 Uhr und 5 Uhr betragen abweichend von § 4 in Euro ohne Umsatzsteuer:
 | Strecke | Mautabschnitt | Kat. 4 |
@@ -127,12 +127,12 @@ ASt = Anschlussstelle, HASt = Halbanschlussstelle, Kn = Knoten
 | A 13 | ASt Brennersee bis Staatsgrenze Brennerpass | 0,9968 | 3,9886 |
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40273506","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40273506","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 6. Die Mautabschnitts-Teiltarife zur Anlastung der Infrastrukturkosten gemäß § 4 lit. h bis p und § 5 beinhalten einen Aufschlag gemäß § 9 Abs. 7 Z 2 BStMG in der Höhe von 25 %.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40273507","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40273507","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 7. Die Tarife zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und der verkehrsbedingten Lärmbelastung werden nach folgenden Tarifgruppen differenziert:
 | Tarifgruppe | Kraftfahrzeuge |
@@ -143,7 +143,7 @@ ASt = Anschlussstelle, HASt = Halbanschlussstelle, Kn = Knoten
 | D | EURO–Emissionsklassen 0 bis III |
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40273508","since":"2026-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40273508","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 8. Die Tarife zur Anlastung der Kosten der verkehrsbedingten Luftverschmutzung und der verkehrsbedingten Lärmbelastung betragen in Cent ohne Umsatzsteuer:
 | Tarifgruppe | Kat. 2 | Kat. 3 | Kat. 4 |
@@ -154,7 +154,7 @@ ASt = Anschlussstelle, HASt = Halbanschlussstelle, Kn = Knoten
 | D | 5,60 | 7,70 | 10,30 |
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40273509","since":"2026-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40273509","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 9. Die Tarife zur Anlastung der Kosten der verkehrsbedingten CO2-Emissionen betragen in Cent ohne Umsatzsteuer:
 - 1. Omnibusse
@@ -173,12 +173,12 @@ ASt = Anschlussstelle, HASt = Halbanschlussstelle, Kn = Knoten
 | 1 | 5,28 | 7,06 | 10,33 |
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40273510","since":"2026-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40273510","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 10. Das Vermittlungsentgelt gemäß § 8c Abs. 2 BStMG beträgt 28 456 Euro einschließlich Umsatzsteuer.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40273511","since":"2026-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40273511","since":"2026-01-01","until":"2026-12-31"} -->
 
 § 11. (1) Diese Verordnung tritt mit 1. Jänner 2026 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Mauttarifverordnung 2024, BGBl. II Nr. 410/2024, außer Kraft.

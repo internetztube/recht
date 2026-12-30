@@ -1,0 +1,10 @@
+# Errichtung einer Notarstelle in Traun
+
+Ordinance, first published BGBl. Nr. 18/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010393) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-notarstelle-in-traun.md)
+
+## Art. 1 Errichtung einer Notarstelle in Traun
+Im Sprengel des Landesgerichtes Linz wird mit Wirksamkeit vom 1. Juli 1972 eine Notarstelle mit dem Amtssitz in Traun errichtet.
+Version since 1972-01-29
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

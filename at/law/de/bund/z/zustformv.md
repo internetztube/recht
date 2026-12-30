@@ -68,7 +68,7 @@ language_status: "official"
 (9) § 1 Abs. 2, § 2 Abs. 2, § 3, § 3a Abs. 2 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 34/2018 treten mit Ablauf des Monats der Kundmachung dieser Verordnung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40200499","since":"2018-04-01","amended_by":"BGBl. II Nr. 34/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40219515","since":"2019-12-04","amended_by":"BGBl. II Nr. 374/2019"} -->
 
 **Anlage**
 Für das Formular 1 bestehen folgende technische Spezifikationen:

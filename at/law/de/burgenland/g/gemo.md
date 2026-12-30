@@ -168,7 +168,7 @@ Für die Bestimmung der Zahl der Mitglieder des Gemeinderats ist die Zahl der Wa
 (3) Die näheren Bestimmungen über die Wahl des Gemeinderats (einschließlich Regelungen über den Wohnsitz) sind durch die Gemeindewahlordnung zu treffen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"LBG40018460","since":"2017-10-02","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 15a","id":"LBG40018460","since":"2017-10-02","until":"2027-06-30","next_from":"2027-07-01","next_id":"LBG40028808","amended_by":"LGBl. Nr. 83/2016"} -->
 
 **§ 15a**
 **Ersatzmitglieder**

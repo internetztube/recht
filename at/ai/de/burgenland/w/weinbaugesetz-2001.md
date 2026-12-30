@@ -1,0 +1,42 @@
+# Weinbaugesetz 2001 (WEINBAUGESETZ-2001)
+
+State law, first published LGBl. Nr. 61/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/weinbaugesetz-2001.md)
+
+## § 11 WEINBAUGESETZ-2001
+**§ 11**
+**Weinbaukataster**
+(1) Die Bezirksverwaltungsbehörden haben ein Verzeichnis über alle im Verwaltungsbezirke liegenden Weinbaubetriebe, Weingärten und Sonderanlagen zu führen (Bezirksweinbaukataster).
+(2) Im Bezirksweinbaukataster sind die Weinbaubetriebe und Weingärten (Sonderanlagen) nach folgenden Merkmalen zu verzeichnen:
+- 1. Für den Weinbaubetrieb
+  - a) Name der Betriebsinhaberin oder des Betriebsinhabers, Anschrift der Hauptbetriebsstätte und Art ihres oder seines Rechts am Betrieb (Eigentümerin oder Eigentümer, Pächterin oder Pächter, Fruchtnießerin oder Fruchtnießer oder sonst Nutzungsberechtigte oder Nutzungsberechtigter);
+  - b) Zahl, Fläche und genaue Bezeichnung der zum Betrieb gehörenden Weingärten einschließlich der außerhalb des Verwaltungsbereiches liegenden;
+  - c) Betriebsnummer;
+  - d) Rechte auf Wiederbepflanzung und deren Erlöschen;
+  - e) gewährte Pflanzungsrechte aus der regionalen Reserve und deren Erlöschen.
+- 2. Für jedes Weingartengrundstück
+  - a) Katastralgemeinde und Riedbezeichnung;
+  - b) Grundstücknummer und Flächenausmaß; Ausmaß der Auspflanzung;
+  - c) Name und Anschrift der oder des Weinbautreibenden und Art ihres oder seines Rechts am Weingarten (Eigentümerin oder Eigentümer, Pächterin oder Pächter, Fruchtnießerin oder Fruchtnießer oder sonst Nutzungsberechtigte oder Nutzungsberechtigter);
+  - d) Name und Anschrift der Grundstückseigentümerin oder des Grundstückseigentümers;
+  - e) Zweck der Auspflanzung (Ertragsweingarten, Schnittweingarten; Vorstufen- oder Basisanlagen zur Gewinnung von Rebvermehrungsgut);
+  - f) Art des Anbaues (Nieder-, Mittel- oder Hochkultur);
+  - g) Rebsorten;
+  - h) Auspflanzjahr; bei Umveredelung das Jahr der Umveredelung;
+  - i) Rodungen und Anpflanzungen.
+(3) Die Bezirksverwaltungsbehörde hat außerdem für jedes Weingartengrundstück die Hangneigungen nach folgenden Neigungsklassen und die in die jeweiligen Neigungsklassen fallenden Flächen zu verzeichnen:
+| Neigungsklasse 1 | 0 bis 16 % |
+| Neigungsklasse 2 | über 16 % |
+| Neigungsklasse 3 | über 26 % |
+| Neigungsklasse 4 | über 40 % und für Terrassenweingärten, wenn ihre Terrassenabstützungen durch bauliche Vorkehrungen, wie zB durch Steinmauern, gesichert sind und die Hangneigung mehr als 26 % beträgt |
+| Neigungsklasse 5 | für Weingärten mit einer Hangneigung über 50 % und für Terrassenweingärten, wenn ihre Terrassenabstützungen durch bauliche Vorkehrungen, wie zB durch Steinmauern, gesichert sind und die Hangneigung mehr als 40 % beträgt. |
+Höhere Neigungsklassen, die auf Teilflächen in einer Länge von unter 30 m auftreten, sind der angrenzenden niedrigeren Neigungsklasse zuzuzählen.
+(4) Die im Bezirksweinbaukataster enthaltenen personenbezogenen Daten dürfen automationsunterstützt verarbeitet werden.
+(5) Die Weinbautreibenden haben bei der nach Lage der Weingarten- oder Rodungsflächen zuständigen Bezirksverwaltungsbehörde mittels Meldebogens die für die Fortführung des Bezirksweinbaukatasters erforderlichen Angaben gemäß Abs. 2 binnen dreier Monate nach Eintritt einer Änderung in den Weinbau-, Besitz- oder Bewirtschaftungsverhältnissen zu machen.
+Bei Änderung in den Besitz- oder Bewirtschaftungsverhältnissen ist die Meldung von jener Person zu erstatten, die den Weingarten in Hinkunft bewirtschaften wird. Ist sie nicht Eigentümerin des Weingartens, ist die Meldung von der Eigentümerin oder dem Eigentümer mit zu unterfertigen.
+(6) Die Betreiberinnen und Betreiber von Schnittweingärten zur Gewinnung von Unterlagsreben haben der Bezirksverwaltungsbehörde binnen dreier Monate nach dem Pflanzen Ort, Größe (und Rebsorten) des Schnittweingartens zu melden.
+(7) Unbeschadet einer allfälligen Bestrafung gemäß § 14 Abs. 1 Z 4 gilt eine Rodung als ordnungsgemäß gemeldet, wenn sie spätestens mit der Meldung der Wiederbepflanzung erstattet wird und an der Richtigkeit der gemachten Angaben keine Zweifel obwalten.
+(8) Die Landesregierung hat ein Muster des Meldebogens mit Verordnung kundzumachen.
+Version since 2018-11-30 (LGBl. Nr. 63/2018)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

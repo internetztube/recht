@@ -13,20 +13,20 @@ language_status: "official"
 # HVDC Anforderungs-V
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40247135","since":"2022-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40247135","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Regelungsgegenstand**
 § 1. In dieser Verordnung werden die allgemein geltenden Anforderungen, die in der Verordnung (EU) 2016/1447, ABl. Nr. L 241 vom 08.09.2016, S. 1, nicht abschließend bestimmt sind, gemäß Art. 5 Abs. 1 der Verordnung (EU) 2016/1447 festgelegt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40247136","since":"2022-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40247136","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Anwendungsbereich und Begriffsbestimmungen**
 § 2. (1) Diese Verordnung gilt für neue Hochspannungs-Gleichstrom-Übertragungssysteme (HGÜ) und neue nichtsynchrone Stromerzeugungsanlagen mit Gleichstromanbindung gemäß Art. 3 der Verordnung (EU) 2016/1447.
 (2) Für die Zwecke dieser Verordnung gelten die Begriffsbestimmungen des Art. 2 der Verordnung (EU) 2016/1447 und des § 7 des ElWOG 2010.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40247137","since":"2022-10-01"} -->
+<!-- {"label":"§ 3","id":"NOR40247137","since":"2022-10-01","until":"2027-09-30"} -->
 
 **1. Teil**
 **Allgemeine Anforderungen**
@@ -38,20 +38,20 @@ language_status: "official"
 - 4. Frequenzbereich 51,5-52,0 Hz: 30 Minuten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40247138","since":"2022-10-01"} -->
+<!-- {"label":"§ 4","id":"NOR40247138","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Maximal zulässige Verringerung der Wirkleistungsabgabe**
 § 4. Ergänzend zu Art. 11 Abs. 4 der Verordnung (EU) 2016/1447 wird festgelegt, dass die maximal zulässige Verringerung der Wirkleistungsabgabe unterhalb von 49 Hz 2 % der maximalen HGÜ-Wirkleistungskapazität bei 50 Hz je Hz beträgt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40247139","since":"2022-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40247139","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Regelbarkeit, Regelbereich und Rampengeschwindigkeit der Wirkleistung**
 § 5. (1) Ergänzend zu Art. 13 Abs. 1 lit. a sublit. iii) der Verordnung (EU) 2016/1447 wird festgelegt, dass die maximale Verzögerung, die ein HGÜ-System bei der Anpassung der Wirkleistungsübertragung nach einer entsprechenden Aufforderung durch den relevanten ÜNB aufweisen darf, 100 Millisekunden beträgt.
 (2) Ergänzend zu Art. 13 Abs. 1 lit. b der Verordnung (EU) 2016/1447 wird festgelegt, dass ein HGÜ-System die übertragene Wirkleistung bei Störungen in einem oder mehreren der angeschlossenen Drehstromnetze innerhalb von 10 Millisekunden anpassen können muss.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40247140","since":"2022-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40247140","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Spannungsbereiche**
 § 6. Ergänzend zu Art. 18 Abs. 1 in Verbindung mit Anhang III Tabelle 4 und 5 der Verordnung (EU) 2016/1447 werden die folgenden Spannungsbereiche und Mindestzeiträume festgelegt:
@@ -59,7 +59,7 @@ language_status: "official"
 - 2. Nennspannung 380 kV: 1,05-1,0875 p.u.: 60 Minuten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40247141","since":"2022-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40247141","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Bereitstellung einer dynamischen Blindstromstützung bei Fehlern**
 § 7. (1) Ergänzend zu Art. 19 Abs. 1 bis 3 lit. b und lit. c der Verordnung (EU) 2016/1447 wird festgelegt, dass HGÜ-Systeme bei symmetrischen und unsymmetrischen Fehlern unter den folgenden Bedingungen eine dynamische Blindstromstützung bereitstellen müssen:
@@ -76,7 +76,7 @@ k…Verstärkungsfaktor (2 ≤ k ≤ 6); einstellbar in Schritten von 0,5
 (2) Nach Fehlerende erfolgt der Übergang von der dynamischen Blindstromstützung zur statischen Spannungshaltung. Der Übergang hat kontinuierlich und nicht sprunghaft zu erfolgen. HGÜ-Systeme müssen in der Lage sein, einen Blindstrom von mindestens der Höhe des Bemessungsstromes einzuspeisen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40247142","since":"2022-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40247142","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Blindleistungskapazität**
 § 8. (1) Ergänzend zu Art. 20 Abs. 2 in Verbindung mit Anhang IV Abbildung 5 und Tabelle 6, Art. 40 Abs. 2 lit. b sublit. i in Verbindung mit Anhang VII Abbildung 7 und Tabelle 11 und Art. 48 Abs. 2 lit. b in Verbindung mit Anhang VIII und Tabelle 14 der Verordnung (EU) 2016/1447 wird folgende Fähigkeit zur Abgabe von Blindleistung bei Maximalkapazität festgelegt (auf der x-Achse ist das Verhältnis der Blindleistung Q zur Maximalkapazität Pmax, auf der y-Achse das Verhältnis des tatsächlichen Werts der Spannung U zu ihrem Referenzwert 1 p.u. dargestellt):
@@ -87,13 +87,13 @@ Abbildung 1: U-Q/Pmax Profil bei Maximalkapazität
 (4) Ergänzend zu Art. 20 Abs. 3 der Verordnung (EU) 2016/1447 wird festgelegt, dass ein HGÜ-System in der Lage sein muss, innerhalb von 1 Minute, jeden Betriebspunkt innerhalb ihres U-Q/Pmax-Profils zu erreichen
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40247143","since":"2022-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40247143","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Blindleistungsaustausch mit dem Netz**
 § 9. Ergänzend zu Art. 21 Abs. 2 der Verordnung (EU) 2016/1447 wird festgelegt, dass der maximal zulässige Spannungssprung Δu 2 % beträgt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40247144","since":"2022-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40247144","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Blindleistungsregelungsmodus**
 § 10. (1) Ergänzend zu Art. 22 Abs. 3 lit. b der Verordnung (EU) 2016/1447 wird festgelegt, dass das Totband für die Spannungsregelung in Schritten von 0,5 % bezogen auf den Referenzwert 1 p.u anpassbar sein muss.
@@ -106,20 +106,20 @@ Abbildung 1: U-Q/Pmax Profil bei Maximalkapazität
 (4) Ergänzend zu Art. 22 Abs. 4 der Verordnung (EU) 2016/1447 wird festgelegt, dass für den Blindleistungsregelungsmodus eine Schrittweite von 10 MVAr zu verwenden, außer der relevante Netzbetreiber gibt schriftlich eine anderwärtige Vorgabe vor.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40247145","since":"2022-10-01"} -->
+<!-- {"label":"§ 11","id":"NOR40247145","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Vorrang des Wirkleistungs- bzw. des Blindleistungsbeitrags**
 § 11. Ergänzend zu Art. 23 und Art. 40 Abs. 3 der Verordnung (EU) 2016/1447 wird festgelegt, dass bei Fehlern, die eine FRT-Fähigkeit erfordern, der Blindleistungsbeitrag gegenüber dem Wirkleistungsbeitrag Vorrang erhält. Der relevante Netzbetreiber kann in begründeten Fällen im Netzanschlussvertrag eine Abweichung von dieser Priorisierung vorsehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40247146","since":"2022-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40247146","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Spannungsqualität**
 § 12. (1) Ergänzend zu Art. 24, Art. 44 und Art. 50 der Verordnung (EU) 2016/1447 ist das zugestandene Ausmaß der Verzerrung projektspezifisch zwischen dem relevanten Netzbetreiber und dem Eigentümer zu vereinbaren.
 (2) Der relevante Netzbetreiber und der Eigentümer führen zur Beurteilung von Netzrückwirkungen auf die Spannungsqualität die in den technischen und organisatorischen Regeln (TOR) in der geltenden Fassung beschriebenen Berechnungen durch.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40247147","since":"2022-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR40247147","since":"2022-10-01","until":"2027-09-30"} -->
 
 **FRT-Fähigkeit**
 § 13. Ergänzend zu Art. 25 Abs. 1 und 6 der Verordnung (EU) 2016/1447 wird für HGÜ-Systeme festgelegt, dass das Spannungs-Zeit Profil für symmetrische und asymmetrische Fehler im Netz durch die Abbildung 2 festgelegt wird (die x-Achse entspricht der Zeit t in Sekunden, die y-Achse entspricht dem Verhältnis des tatsächlichen Werts der Spannung U zu ihrem Referenzwert 1 p.u.):
@@ -127,21 +127,21 @@ Abbildung 1: U-Q/Pmax Profil bei Maximalkapazität
 Abbildung 2 FRT-Fähigkeit
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40247148","since":"2022-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40247148","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Wiederkehr der Wirkleistungsabgabe nach einem Fehler**
 § 14. (1) Ergänzend zu Art. 26 der Verordnung (EU) 2016/1447 wird für HGÜ-Systeme festgelegt, dass falls sich die Netzspannung nach Fehlerklärung wieder innerhalb des zulässigen Spannungsbandes befindet und die Wirkleistungsabgabe während des Netzfehlers reduziert wurde, HGÜ-Systeme in der Lage sein müssen, diese so schnell wie technisch möglich wieder auf den Vorfehlerwert zu steigern.
 (2) Die Blindleistungsbereitstellung hat so schnell wie technisch möglich zu erfolgen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40247149","since":"2022-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40247149","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Fähigkeit zur Dämpfung von Leistungspendelungen**
 § 15. (1) Ergänzend zu Art. 30 der Verordnung (EU) 2016/1447 wird für HGÜ-Systeme festgelegt, dass diese in der Lage sein müssen, Leistungspendelungen mindestens im Frequenzbereich 0,1 bis 2,0 Hz aktiv zu dämpfen.
 (2) Die erstmaligen Einstellungen und nachfolgende Änderungen für die Regelungsparameter sind zwischen dem relevanten ÜNB und dem Eigentümer des HGÜ-Systems im Rahmen des Netzzugangsvertrags zu vereinbaren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40247150","since":"2022-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR40247150","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Robustheit von HGÜ-Systemen**
 § 16. Änderungen der Netzbedingungen im Rahmen des Art. 33 der Verordnung (EU) 2016/1447 bei denen HGÜ-Systeme einen stabilen Betrieb aufrechterhalten müssen, werden zwischen dem relevanten ÜNB und dem Eigentümer des HGÜ-Systems im Netzzugangsvertrag vereinbart. Ein stabiler Betrieb muss mindestens für folgende Änderungen der Netzbedingungen sichergestellt werden:
@@ -151,13 +151,13 @@ Abbildung 2 FRT-Fähigkeit
 - 4. Änderungen der Lastflussbedingungen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40247151","since":"2022-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40247151","since":"2022-10-01","until":"2027-09-30"} -->
 
 **Schwarzstartfähigkeit**
 § 17. Ergänzend zu Art. 37 Abs. 2 der Verordnung (EU) 2016/1447 wird festgelegt, dass der festgelegte Zeitraum kompatibel mit den Vorgaben der vertraglichen Modalitäten für Anbieter von Systemdienstleistungen zum Netzwiederaufbau gemäß Art. 4 Abs. 4 der Verordnung (EU) 2017/2196, ABl. Nr. L 312 vom 28.11.2017, S. 54 sein muss.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40247152","since":"2022-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40247152","since":"2022-10-01","until":"2027-09-30"} -->
 
 **2. Teil**
 **Besondere Anforderungen an Nichtsynchrone Stromerzeugungsanlagen mit Gleichstromanbindung**
@@ -167,7 +167,7 @@ Abbildung 2 FRT-Fähigkeit
 - 2. Nennspannung 380 kV: 1,05-1,15 p.u.: 30 Minuten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40247153","since":"2022-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR40247153","since":"2022-10-01","until":"2027-09-30"} -->
 
 **3. Teil**
 **Besondere Anforderungen an erzeugungsseitige HGÜ-Stromrichterstationen**
@@ -177,7 +177,7 @@ Abbildung 2 FRT-Fähigkeit
 - 2. Nennspannung 380 kV: 1,05-1,15 p.u.: 30 Minuten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40247154","since":"2022-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40247154","since":"2022-10-01","until":"2027-09-30"} -->
 
 **4. Teil**
 **Inkrafttreten und Befristung**

@@ -13,13 +13,13 @@ language_status: "official"
 # Gesundheitsreformfonds-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40274884","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40274884","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Errichtung und Aufgaben des Gesundheitsreformfonds**
 § 1. Bei der Österreichischen Gesundheitskasse, bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau und bei der Sozialversicherungsanstalt der Selbständigen ist jeweils ein Fonds zur Finanzierung von Maßnahmen der Träger der Krankenversicherung, die insbesondere der Sicherstellung und Verbesserung der Qualität, der Effizienz und der Effektivität der niedergelassenen Gesundheitsversorgung, der quantitativen und qualitativen Verbesserung der Gesundheitsversorgung des niedergelassenen Bereichs einschließlich telemedizinischer Leistungen, der Optimierung der Patientenströme- und -wege nach dem Prinzip „digital vor ambulant vor stationär“ zur Versorgung der Bevölkerung am „Best Point of Service“, der Sicherstellung eines ausreichenden niedergelassenen Leistungsangebots auch zu Tagesrandzeiten und an Wochenenden, der Stärkung altersspezifischer Gesundheitsvorsorge und Prävention, der Förderung psychischer Gesundheit sowie von Digitalisierung und Effizienzsteigerungen innerhalb der Krankenversicherungsträger dienen, zu errichten. Die Mittel des Fonds können auch für Maßnahmen im Einklang mit der Zielsteuerung-Gesundheit nach dem Bundesgesetz zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, verwendet werden. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des jeweiligen Trägers der Krankenversicherung zu verwalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40274885","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40274885","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Mittel des Gesundheitsreformfonds**
 § 2. Der Bund überweist aus den nach § 818 Abs. 4 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, § 295 Beamten-Kranken- und Unfallversicherungsgesetz, BGBl. Nr. 200/1967, und § 60 Selbstständigen- Sozialversicherungsgesetz, BGBl. I Nr. 100/2018, an ihn überwiesenen Beträgen bis zum 31. März des jeweiligen Jahres insgesamt folgende Beträge an die Gesundheitsreformfonds:
@@ -34,7 +34,7 @@ language_status: "official"
 - 3. Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau 4,805%.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40274886","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40274886","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Verwendung der Mittel**
 § 3. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz legt durch Verordnung bis 31. März 2026 die Mittelverwendung in den Jahren 2026 und 2027 und jeweils bis 31. Oktober der Jahre 2027 bis 2029 die Mittelverwendung im Folgejahr fest. Die Verordnung hat je Träger der Krankenversicherung die konkreten Zielvorgaben nach § 1 sowie die je Zielvorgabe zu verwendenden Mittel zu regeln. In der Verordnung kann festgelegt werden, welche Maßnahmen zur Zielerreichung zu setzen sind.
@@ -42,14 +42,14 @@ language_status: "official"
 (3) In den Fonds verbliebene Mittel, die bis zum 31. Dezember 2030 nicht verbraucht wurden, fließen an den jeweiligen Träger der Krankenversicherung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40274887","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40274887","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Beirat**
 § 4. (1) Zur Vorbereitung der Verordnung nach § 3 Abs. 1 wird ein Beirat eingerichtet. Diesem Beirat gehören fünf von der Bundesregierung bestellte Mitglieder, darunter zwei Expert/innen mit hervorragender fachlicher Qualifikation im Bereich des Gesundheits- und Sozialversicherungswesens, an. Der Beirat gibt bis 28. Februar 2026 eine Empfehlung über die Mittelverwendung in den Jahren 2026 und 2027 sowie jeweils bis 30. September der Jahre 2027 bis 2029 eine Empfehlung über die Mittelverwendung und auf Basis einer Evaluierung der bisherigen Zielerreichung über die Höhe der vor Zielerreichung auszuzahlenden Mittel im Folgejahr ab. Vor Abgabe der Empfehlung ist die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz über deren Inhalte zu informieren.
 (2) Beschlüsse des Beirats bedürfen der Mehrheit der Stimmen der anwesenden Mitglieder. Die Beschlussfähigkeit besteht bei der Anwesenheit von mindestens der Hälfte der Mitglieder. Zu den Beratungen des Beirats sind Expert/innen der Träger der Krankenversicherung beizuziehen. Das Nähere, insbesondere über die Sitzungen, die Beschlussfassung, die Beiziehung der Expert/innen der Träger der Krankenversicherung sowie die Information an die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40274888","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40274888","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Rechnungslegung und Transparenz**
 § 5. (1) Die Krankenversicherungsträger haben zum Abschluss eines jeden Jahres bis 31. März des Folgejahres einen Rechnungsabschluss über die Gebarung des jeweiligen Gesundheitsreformfonds zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres besteht, und einen Geschäftsbericht zu verfassen. Der Geschäftsbericht hat Angaben über den Grad der Erreichung der Zielvorgaben der jeweiligen Verordnung nach § 3 Abs. 1 zu enthalten.
@@ -57,13 +57,13 @@ language_status: "official"
 (3) Die Empfehlung des Beirats nach § 4 Abs. 1, die Rechnungsabschlüsse und die Geschäftsberichte nach Abs. 1 und die Evaluierung nach Abs. 2 sind jeweils binnen eines Monats nach der Vorlage an das Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz auf der Website des Bundesministeriums zu veröffentlichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40274889","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40274889","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Vollziehung**
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40274890","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40274890","since":"2026-01-01","until":"2031-12-30"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2026 in Kraft. Der Beirat nach § 4 ist binnen zwei Wochen nach dem Inkrafttreten einzurichten.

@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrpläne – allgemeinbildende höhere Schulen
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40264235","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40264235","since":"2024-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281733","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 § 1. Für die nachstehend genannten Formen und Sonderformen der allgemeinbildenden höheren Schulen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Lehrplan der allgemeinbildenden höheren Schule (Anlage A)
@@ -36,7 +36,7 @@ language_status: "official"
 (Anm.: Z 17 aufgehoben durch BGBl. II Nr. 190/2014)
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40186525","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40186525","since":"2017-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281734","amended_by":"BGBl. II Nr. 219/2016"} -->
 
 § 2. (1) Wird in den Anlagen hinsichtlich eines einzelnen Unterrichtsgegenstands auf einen Unterrichtsgegenstand einer anderen Anlage verwiesen und weisen diese beiden Unterrichtsgegenstände unterschiedliche (höhere oder niedrigere) Stundensummen auf oder weicht die Aufteilung der Wochenstunden dieser Unterrichtsgegenstände auf die Schulstufen voneinander ab, sind die Bildungs- und Lehraufgaben sowie der Lehrstoff, erforderlichenfalls auch die didaktischen Grundsätze, des ersten Unterrichtsgegenstandes schulautonom auf die einzelnen Schulstufen aufzuteilen sowie ab der 10. Schulstufe als Kompetenzmodule festzulegen und ist deren Aufteilung auf die jeweiligen Semester der betreffenden Schulstufe gemäß § 6 Abs. 2 des Schulorganisationsgesetzes (SchOG), BGBl. Nr. 242/1962, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 56/2016, sicherzustellen.
 (2) Soweit an der Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der zuständigen Schulbehörde zu erlassen.
@@ -167,7 +167,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 4. hinsichtlich der 8. Klasse mit 1. September 1996.
 
 ## Art. 3 § 4
-<!-- {"label":"Art. 3 § 4","id":"NOR40255194","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Art. 3 § 4","id":"NOR40255194","since":"2023-09-01","until":"2027-08-31","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 § 4. Bis zum Inkrafttreten
 - 1. der Anlagen A, A/m1, A/m2, A/sp, A/lF und A/ThNA gemäß Art. III § 2 Abs. 30 und
@@ -182,7 +182,7 @@ werden in den entsprechenden Anlagen in der Fassung vor der Verordnung BGBl. II 
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40264238","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1","id":"NOR40264238","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281732","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -9646,7 +9646,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/ThNa
-<!-- {"label":"Anl. 1/ThNa","id":"NOR40264304","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/ThNa","id":"NOR40264304","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281743","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/ThNa**
 **LEHRPLAN DES GYMNASIUMS MIT DIGITALEN, NATURWISSENSCHAFTLICHEN UND TECHNOLOGISCHEN KOMPETENZEN AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -9856,7 +9856,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/e
-<!-- {"label":"Anl. 1/e","id":"NOR40264302","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/e","id":"NOR40264302","since":"2024-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281736","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/e**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER ENGLISCHSPRACHIGEN AUSBILDUNG**
@@ -10510,7 +10510,7 @@ Wie Anlage der jeweiligen Schulform.
 Wie Anlage der jeweiligen Schulform.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40264303","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40264303","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281737","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -10834,7 +10834,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m1
-<!-- {"label":"Anl. 1/m1","id":"NOR40264297","since":"2024-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/m1","id":"NOR40264297","since":"2024-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281738","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/m1**
 **LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -12658,7 +12658,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jewei
 Für die unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m2
-<!-- {"label":"Anl. 1/m2","id":"NOR40264298","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/m2","id":"NOR40264298","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281739","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/m2**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -13422,7 +13422,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m3
-<!-- {"label":"Anl. 1/m3","id":"NOR40264299","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/m3","id":"NOR40264299","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281740","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/m3**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -13996,7 +13996,7 @@ Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in den Abs
 Für die Freigegenstände und unverbindlichen Übungen sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/sl
-<!-- {"label":"Anl. 1/sl","id":"NOR40255224","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
+<!-- {"label":"Anl. 1/sl","id":"NOR40255224","since":"2023-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281741","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage A/sl**
 **LEHRPLAN DES BUNDESGYMNASIUMS UND BUNDESREALGYMNASIUMS FÜR SLOWENEN**
@@ -14922,7 +14922,7 @@ Wie Anlage A.
 Wie Anlage A.
 
 ## Anl. 1/sp
-<!-- {"label":"Anl. 1/sp","id":"NOR40264301","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/sp","id":"NOR40264301","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281742","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/sp**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -15784,7 +15784,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände sind die jeweiligen Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40264295","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40264295","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281744","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
@@ -18067,7 +18067,7 @@ Die Festlegung der Bildungs- und Lehraufgaben, der Didaktischen Grundsätze sowi
 Die Festlegung der Bildungs- und Lehraufgaben, der Didaktischen Grundsätze sowie des Lehrstoffes hat schulautonom unter Berücksichtigung der Zulassungsvoraussetzungen gemäß Berufsausbildungsgesetz zu erfolgen.
 
 ## Anl. 1/zbrgo
-<!-- {"label":"Anl. 1/zbrgo","id":"NOR40264239","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 1/zbrgo","id":"NOR40264239","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281745","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage A/zbrgo**
 **LEHRPLAN DES ZWEISPRACHIGEN BUNDESGYMNASIUMS UND BUNDESREALGYMNASIUMS IN OBERWART**
@@ -19395,7 +19395,7 @@ Wie Anlage A.
 Wie Anlage A.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40264306","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2","id":"NOR40264306","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281746","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS**
@@ -20175,7 +20175,7 @@ Wie Anlage A mit folgenden Abweichungen:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/m1
-<!-- {"label":"Anl. 2/m1","id":"NOR40264308","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2/m1","id":"NOR40264308","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281747","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B/m1**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -20309,7 +20309,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/m2
-<!-- {"label":"Anl. 2/m2","id":"NOR40264309","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2/m2","id":"NOR40264309","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281748","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B/m2**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -20965,7 +20965,7 @@ Wie Anlage A/m3 für das Realgymnasium unter besonderer Berücksichtigung der mu
 Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/sp
-<!-- {"label":"Anl. 2/sp","id":"NOR40264311","since":"2026-09-01","amended_by":"BGBl. II Nr. 204/2024"} -->
+<!-- {"label":"Anl. 2/sp","id":"NOR40264311","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40281749","amended_by":"BGBl. II Nr. 204/2024"} -->
 
 **Anlage B/sp**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -21099,7 +21099,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in Abschnitt A anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40264312","since":"2026-09-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40264312","since":"2026-09-01","until":"2027-08-31"} -->
 
 **Anlage C**
 **LEHRPLAN DES AUFBAUGYMNASIUMS UND DES AUFBAUREALGYMNASIUMS**

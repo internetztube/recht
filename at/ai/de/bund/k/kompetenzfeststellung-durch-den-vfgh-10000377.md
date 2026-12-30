@@ -1,0 +1,13 @@
+# Kompetenzfeststellung durch den VfGH
+
+Notice, first published BGBl. Nr. 231/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kompetenzfeststellung-durch-den-vfgh-10000377.md)
+
+## Art. 1 Kompetenzfeststellung durch den VfGH
+„Die Erlassung von Vorschriften zur Durchführung der Genfer Abkommen zum Schutze der Opfer des Krieges vom 12. August 1949, BGBl. Nr. 155/1953, über die Verwendung
+- a) des Zeichens des Roten Kreuzes auf weißem Grund, der Worte „Rotes Kreuz“ oder „Genfer Kreuz“, des Zeichens des Roten Halbmondes auf weißem Grund, des Zeichens des Roten Löwen mit roter Sonne auf weißem Grund und der Worte „Roter Halbmond“ oder „Roter Löwe mit roter Sonne“ und
+- b) der ihnen ähnlichen Zeichen und Bezeichnungen
+ist gemäß Art. 10 Abs. 1 Z 15 B.-VG. in der Fassung von 1929 Bundessache in Gesetzgebung und Vollziehung“
+Version since 1963-09-14
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

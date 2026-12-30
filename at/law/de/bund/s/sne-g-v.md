@@ -13,14 +13,14 @@ language_status: "official"
 # Systemnutzungsentgelte-Grundsatzverordnung
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40281082","since":"2026-10-13"} -->
+<!-- {"label":"§ 6","id":"NOR40281082","since":"2026-10-13","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281083"} -->
 
 § 6. (Anm.: Abs. 1 bis 3a treten mit 1.1.2027 in Kraft)
 (3b) Die Netzbetreiber haben der Regulierungsbehörde ihre voraussichtliche Bereitschaft zur Verrechnung gemäß Abs. 2 und 3 auf der Netzebene 7 bis 11. November 2026 darzulegen. Die in Abs. 3a genannten Zeitpunkte können durch eine neue Verordnung oder Verordnungsnovelle gemäß § 135 Abs. 1 ElWG je nach Netzbereich im Zeitraum von 1. Jänner 2027 bis 30. Juni 2028 modifiziert werden. Die in der Tarifverordnung auf Grundlage von Abs. 3a festgelegten Entgelte sind diesfalls im modifizierten Zeitraum anzuwenden.
 (Anm.: Abs. 4 und 5 treten mit 1.1.2027 in Kraft)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40281084","since":"2026-10-13"} -->
+<!-- {"label":"§ 7","id":"NOR40281084","since":"2026-10-13","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40281085"} -->
 
 § 7. (Anm.: Abs. 1 bis 4a treten mit 1.1.2027 in Kraft)
 (4b) Die Netzbetreiber haben der Regulierungsbehörde ihre voraussichtliche Bereitschaft zur Verrechnung gemäß Abs. 2 bis 4 auf der Netzebene 7 bis 11. November 2026 darzulegen. Die in Abs. 4a genannten Zeitpunkte können durch eine neue Verordnung oder Verordnungsnovelle gemäß § 135 Abs. 1 ElWG je nach Netzbereich im Zeitraum von 1. Jänner 2027 bis 30. Juni 2028 modifiziert werden. Die in der Tarifverordnung auf Grundlage von Abs. 4a festgelegten Entgelte sind diesfalls im modifizierten Zeitraum anzuwenden.

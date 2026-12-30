@@ -13,7 +13,7 @@ language_status: "official"
 # Überwachung von Flüssiggas-Umbaubehältern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40138563","since":"2012-04-24"} -->
+<!-- {"label":"§ 1","id":"NOR40178062","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für Flüssiggas-Umbaubehälter und legt Bestimmungen bezüglich deren Überwachung und Betrieb fest.
@@ -21,7 +21,7 @@ language_status: "official"
 (3) Für Flüssiggas-Umbaubehälter ohne eingeschweißter Ronde und für Flüssiggas-Umbaubehälter, an denen die Rondeneinschweißung gegen eine massive Schweißbadsicherung (zB Einlegering) erfolgte, gelten die Bestimmungen der §§ 2 und 4 Abs. 1.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40138564","since":"2012-04-24"} -->
+<!-- {"label":"§ 2","id":"NOR40178063","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bedeutet:
@@ -32,7 +32,7 @@ language_status: "official"
 - 5. Wirtschaftsakteure: Hersteller, Bevollmächtigter, Einführer und Händler gemäß Art. 2 Z 3 bis 7 der Verordnung (EG) Nr. 765/2008.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40152092","since":"2013-06-18","amended_by":"BGBl. II Nr. 172/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40178064","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Überwachungsmaßnahmen und Fristen**
 § 3. (1) Flüssiggas-Umbaubehälter gemäß § 1 Abs. 2 dürfen entsprechend den Maßgaben der Druckgeräteüberwachungsverordnung, BGBl. II Nr. 420/2004, betrieben werden, wenn die qualitative Ausführung der Rondeneinschweißung nach einem dafür geeigneten, dem Stand der Technik entsprechenden Verfahren durch eine Kesselprüfstelle (§ 21 Kesselgesetz) beurteilt und als den Anforderungen der Druckgeräteverordnung DGVO, BGBl. II Nr. 426/1999, entsprechend bestätigt wurde. Für die Beurteilung der qualitativen Ausführung der Rondenschweißung ist eine Durchstrahlungsprüfung jedenfalls geeignet; die Ultraschallprüfung einer einseitigen Schweißung für Wanddicken mit weniger als 12 mm ist hierfür nicht ausreichend.
@@ -51,7 +51,7 @@ oder
 - 8. Werden bereits in Betrieb gestandene Flüssiggas-Umbaubehälter an einen anderen Aufstellungsort gebracht oder waren solche länger als ein Jahr nicht in Betrieb, so ist die vor Wiederaufnahme des Betriebes gemäß § 15 Abs. 5 Kesselgesetz durchzuführende Betriebsprüfung mit einer Beurteilung der qualitativen Ausführung der Rondeneinschweißung gemäß Abs. 1 zu ergänzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40152093","since":"2013-06-18","amended_by":"BGBl. II Nr. 172/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40178065","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Dokumentation**
 § 4. (1) Die Flüssiggas-Umbaubehälter sind im Prüfbuch (3. und 4. Hauptstück des 7. Teiles der Druckgeräteüberwachungsverordnung) von der Kesselprüfstelle als „Umbaubehälter“, unter Bezugnahme auf die Daten des Ursprungsbehälters (Hersteller, Baujahr, Nummer des Behälters), einzutragen.
@@ -60,7 +60,7 @@ oder
 (4) Die Ergebnisse der Gasspürprüfungen oder gleichwertiger Methoden gemäß § 3 Abs. 3 Z 4 und 5 sind zu dokumentieren und von der Kesselprüfstelle dem Prüfbuch anzuschließen. Im Falle der Prüfung gemäß § 3 Abs. 3 Z 4 lit. a sind die vom für die Füllung oder Montage der Flüssiggasanlage zuständigen Personal dokumentierten Prüfergebnisse vor deren Anschluss an das Prüfbuch von der Kesselprüfstelle zu kontrollieren und deren Plausibilität zu bestätigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40152094","since":"2013-06-18","amended_by":"BGBl. II Nr. 172/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40178066","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Verantwortliche Wirtschaftsakteure**
 § 5. Für die Veranlassung
@@ -70,7 +70,7 @@ oder
 sind jene Wirtschaftsakteure gemäß § 2 Z 5 verantwortlich, welche Flüssiggas-Umbaubehälter gemäß § 1 Abs. 2 auf dem österreichischen Markt für den Endbenutzer bereitgestellt haben oder bereitstellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40152095","since":"2013-06-18","amended_by":"BGBl. II Nr. 172/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40178067","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Anordnungen an Befüller von Flüssiggas-Umbaubehälter**
 § 6. Für
@@ -79,7 +79,7 @@ sind jene Wirtschaftsakteure gemäß § 2 Z 5 verantwortlich, welche Flüssiggas
 ist jeweils das Flüssiggasversorgungsunternehmen verantwortlich, welches die Befüllung vornimmt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40138569","since":"2012-04-24"} -->
+<!-- {"label":"§ 7","id":"NOR40178068","since":"2015-12-29","amended_by":"BGBl. I Nr. 161/2015"} -->
 
 **Informationsverpflichtung**
 § 7. Der für das Bereitstellen eines Flüssiggas-Umbaubehälters gemäß § 1 Abs. 2 auf dem österreichischen Markt für den Endbenutzer verantwortliche Wirtschaftsakteur hat der Behörde die kennzeichnenden Daten und die Standorte der bereitgestellten Flüssiggas-Umbaubehälter bekanntzugeben.

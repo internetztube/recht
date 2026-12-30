@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Für die Volksschule wird der in Anlage A enthaltene Lehrplan (mit Ausnahme der darin im Siebenten Teil wiedergegebenen Lehrpläne für den Religionsunterricht) erlassen.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR40265823","since":"2025-09-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR40265823","since":"2025-09-01","until":"2029-08-31"} -->
 
 § 3. (1) Für Sonderschulen werden (mit Ausnahme der darin wiedergegebenen Lehrpläne für den Religionsunterricht) folgende Lehrpläne erlassen:
 - 1. für die Allgemeine Sonderschule der in Anlage C/1 enthaltene Lehrplan,
@@ -45,7 +45,7 @@ language_status: "official"
 (9) Für Kurse zur Überprüfung des sonderpädagogischen Förderbedarfs gemäß § 25 Abs. 6 des Schulorganisationsgesetzes für Schüler an Volksschulen und Mittelschulen, bezüglich deren ein Verfahren gemäß § 8 des Schulpflichtgesetzes eingeleitet wurde, wird das Stundenausmaß mit zwei Wochenstunden je Kurs festgesetzt. Die Kursdauer darf den Zeitraum von der Antragstellung an die Bildungsdirektion bis zur Entscheidung über die Sonderschulaufnahme, längstens jedoch das Ausmaß von drei Monaten nicht überschreiten
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40265825","since":"2025-09-01","amended_by":"BGBl. II Nr. 280/2024"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40265825","since":"2025-09-01","until":"2029-08-31","next_from":"2029-09-01","next_id":"NOR40265826","amended_by":"BGBl. II Nr. 280/2024"} -->
 
 § 4. (1) Die Bildungsdirektionen werden gemäß § 6 Abs. 1 des Schulorganisationsgesetzes ermächtigt, im Rahmen der Bestimmungen des Lehrplans der Volksschule nach den örtlichen Erfordernissen zusätzliche Lehrplanbestimmungen zu erlassen. Insbesondere haben sie folgende Angelegenheiten zu regeln:
 - a) Soweit in den Lehrplänen für Schüler mit anderen Erstsprachen als Deutsch hinsichtlich des besonderen Förderunterrichtes, der unverbindlichen Übung „Erstsprachenunterricht“ und des Freigegenstandes „Erstsprachenunterricht“ nur die Mindest- und Höchstzahl des Wochenstundenausmaßes angegeben ist, haben sie das Stundenausmaß im Rahmen der vorgesehenen Grenzen zu bestimmen oder die Bestimmung den Schulforen der betreffenden Schulen zu übertragen;
@@ -3510,7 +3510,7 @@ Die Schülerinnen und Schüler können
 - – soziale Rollen wahrnehmen und Regeln des Miteinanders im Schulkontext einhalten.
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR40253200","since":"2023-09-01"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR40253200","since":"2023-09-01","until":"2029-08-31"} -->
 
 **Anlage C 1**
 **LEHRPLAN DER ALLGEMEINEN SONDERSCHULE**
@@ -6755,7 +6755,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie im 9. Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/2
-<!-- {"label":"Anl. 3/2","id":"NOR40253201","since":"2023-09-01"} -->
+<!-- {"label":"Anl. 3/2","id":"NOR40253201","since":"2023-09-01","until":"2029-08-31"} -->
 
 **Anlage C 2**
 **LEHRPLAN DER SONDERSCHULE FÜR GEHÖRLOSE KINDER**
@@ -8144,7 +8144,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie im Abschnitt 9 C des 9. Teils anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/3
-<!-- {"label":"Anl. 3/3","id":"NOR40253202","since":"2023-09-01"} -->
+<!-- {"label":"Anl. 3/3","id":"NOR40253202","since":"2023-09-01","until":"2029-08-31"} -->
 
 **Anlage C 3**
 **LEHRPLAN DER SONDERSCHULE FÜR BLINDE KINDER**
@@ -9545,7 +9545,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie im Abschnitt 9 C des 9. Teils anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/4
-<!-- {"label":"Anl. 3/4","id":"NOR40226206","since":"2020-09-01"} -->
+<!-- {"label":"Anl. 3/4","id":"NOR40226206","since":"2020-09-01","until":"2029-08-31"} -->
 
 **Anlage C 4**
 **LEHRPLAN DER SONDERSCHULE FÜR KINDER MIT ERHÖHTEM FÖRDERBEDARF**
@@ -10616,7 +10616,7 @@ Als Lerninhalte bieten sich an: Elemente der Musikalisch-rhythmischen Erziehung,
 Für die unverbindlichen Übungen ist der jeweilige Lehrstoff dieses Abschnittes anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3/5
-<!-- {"label":"Anl. 3/5","id":"NOR40226710","since":"2020-09-01"} -->
+<!-- {"label":"Anl. 3/5","id":"NOR40226710","since":"2020-09-01","until":"2029-08-31"} -->
 
 **Anlage C5**
 **LEHRPLAN DER SONDERERZIEHUNGSSCHULE**

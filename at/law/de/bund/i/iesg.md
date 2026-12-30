@@ -233,7 +233,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 § 10. Bei Streit über den Anspruch auf Insolvenz-Entgelt sind die Bestimmungen des Arbeits- und Sozialgerichtsgesetzes sinngemäß anzuwenden. Dabei tritt an die Stelle des Versicherungsträgers die IEFService GmbH. Die Gerichte erster Instanz haben den § 7 Abs. 4 sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40127936","since":"2011-05-01","amended_by":"BGBl. I Nr. 24/2011"} -->
+<!-- {"label":"§ 11","id":"NOR40127936","since":"2011-05-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280191","amended_by":"BGBl. I Nr. 24/2011"} -->
 
 **Übergang der Ansprüche**
 § 11. (1) Die diesem Bundesgesetz unterliegenden gesicherten Ansprüche gegen den Arbeitgeber (gegen die Insolvenzmasse) gehen, soweit sie nicht bestritten sind, auf den Insolvenz-Entgelt-Fonds mit der Antragstellung (§ 6 Abs. 1), sind die gesicherten Ansprüche nach § 1 Abs. 5 anzumelden, mit dieser Anmeldung über. Bestrittene Ansprüche gehen mit der Zahlung zuerkannten Insolvenz-Entgeltes auf den Insolvenz-Entgelt-Fonds über. Mit dem Forderungsübergang gehen auch sämtliche vertragliche Rechte des Anspruchsberechtigten gegenüber Dritten hinsichtlich der gesicherten Ansprüche unter Bedachtnahme auf Abs. 3 über, soweit für sie Insolvenz-Entgelt gewährt wurde. Mit dem Übergang ist unbeschadet § 47 Abs. 2 IO keine Änderung des Rechtsgrundes, des Ranges oder der Bevorrechtung der Forderung verbunden. Die gleichen Rechtsfolgen treten mit der Zustellung des rechtskräftigen Urteils (§ 10) ein.
@@ -241,7 +241,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Entgelt-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Insolvenzverfahrens erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Sanierungsplan, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Entgelt-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge), einschließlich solcher allenfalls noch aushaftender Masseforderungen, noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB), wegen betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (§ 153d StGB), wegen organisierter Schwarzarbeit (§ 153e StGB), wegen Sachwuchers (§ 155 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Entgelt-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40248364","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40248364","since":"2023-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280192","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Aufbringung der Mittel und Deckung des Aufwandes**
 § 12. (1) Die Ausgaben des Insolvenz-Entgelt-Fonds werden bestritten aus:
@@ -324,7 +324,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (2) Die Verrechnung hat zwischen der Gehaltskasse und dem Fonds direkt zu erfolgen. Die Bestimmungen des § 13a Abs. 3 und 4 sind sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40240777","since":"2022-07-01","amended_by":"BGBl. I Nr. 218/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40240777","since":"2022-07-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280193","amended_by":"BGBl. I Nr. 218/2021"} -->
 
 **Rechtshilfe und Auskunftspflicht**
 § 14. (1) Die Verwaltungsbehörden, die Träger der Sozialversicherung, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Pharmazeutische Gehaltskasse für Österreich sowie die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sind verpflichtet, die IEF-Service GmbH sowie die Gerichte bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Ebenso haben die IEF-Service GmbH und die Gerichte einander zu unterstützen.

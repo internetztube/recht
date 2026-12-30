@@ -1,0 +1,14 @@
+# Bevorrechtung eines Gläubigerschutzverbandes
+
+Ordinance, first published BGBl. II Nr. 323/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003607) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bevorrechtung-eines-glaeubigerschutzverbandes.md)
+
+## § 1 Bevorrechtung eines Gläubigerschutzverbandes
+§ 1. Dem Verein Insolvenzschutzverband für Arbeitnehmer (ISA) wird die Stellung eines bevorrechteten Gläubigerschutzverbandes zuerkannt.
+Version since 1999-04-01
+
+## § 2 Bevorrechtung eines Gläubigerschutzverbandes
+§ 2. Diese Verordnung tritt mit 1. April 1999 in Kraft.
+Version since 1999-04-01
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

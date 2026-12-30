@@ -106,7 +106,7 @@ language_status: "official"
 | 54. | Grundkenntnisse der arbeitsrechtlichen Gesetze, insbesondere des KJBG (samt KJBG-VO), des ASchG und des GlBG |
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40214827","since":"2020-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40214827","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279351"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
@@ -154,7 +154,7 @@ language_status: "official"
 (3) Die Prüfung ist nach 40 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40214832","since":"2020-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40214832","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279352"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -176,7 +176,7 @@ language_status: "official"
 (5) Die Prüfarbeit ist nach sechs Stunden, sofern Prüfungen vor einer Prüfungskommission der zuständigen Landesinnung gemäß Abs. 2 erfolgreich abgelegt wurden, nach vier Stunden zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40214833","since":"2020-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40214833","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279357"} -->
 
 **Fachgespräch**
 § 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -185,14 +185,14 @@ language_status: "official"
 (4) Das Fachgespräch soll für jeden Prüfungskandidaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40214834","since":"2020-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40214834","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279358"} -->
 
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40214835","since":"2019-06-01"} -->
+<!-- {"label":"§ 12","id":"NOR40214835","since":"2019-06-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279359"} -->
 
 **Verhältniszahlen**
 § 12. (1) Gemäß § 8 Abs. 12 des Berufsausbildungsgesetzes werden abweichend vom § 8 Abs. 5 des Berufsausbildungsgesetzes folgende Regelungen betreffend die Verhältniszahlen festgelegt.
@@ -218,7 +218,7 @@ language_status: "official"
 Die Verhältniszahl gemäß Abs. 2 darf jedoch nicht überschritten werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40279371","since":"2026-07-14","amended_by":"BGBl. II Nr. 196/2026"} -->
+<!-- {"label":"§ 13","id":"NOR40279371","since":"2026-07-14","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40279360","amended_by":"BGBl. II Nr. 196/2026"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 13. (1) Die Bestimmungen der §§ 1 bis 3 und 12 betreffend die Ausbildungsordnung für den Lehrberuf Friseur (Stylist)/Friseurin (Stylistin) treten mit 1. Juni 2019 in Kraft.

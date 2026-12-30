@@ -13,7 +13,7 @@ language_status: "official"
 # Installations- und Gebäudetechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40096613","since":"2008-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40096613","since":"2008-07-01","until":"2026-12-31"} -->
 
 **Lehrberuf Installations- und Gebäudetechnik**
 § 1. (1) Der Lehrberuf Installations- und Gebäudetechnik ist als Modullehrberuf eingerichtet.
@@ -50,7 +50,7 @@ __________________________________________________________________
 (7) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096614","since":"2008-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40096614","since":"2008-07-01","until":"2026-12-31"} -->
 
 **Berufsprofil**
 § 2. (1) Im Grundmodul Installations- und Gebäudetechnik und im Hauptmodul Gas- und Sanitärtechnik ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
@@ -98,7 +98,7 @@ __________________________________________________________________
 - 3. Planen, Kalkulieren, Ausführen, Dokumentieren und Abrechnen von Anlagen der Gas-, Sanitär-, Heizungs- und Lüftungstechnik.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40096615","since":"2008-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40096615","since":"2008-07-01","until":"2026-12-31"} -->
 
 **Berufsbild**
 § 3. (1) Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -624,7 +624,7 @@ ____________________________________________________________________
 ____________________________________________________________________
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40096616","since":"2010-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40096616","since":"2010-01-01","until":"2026-12-31"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
@@ -634,7 +634,7 @@ ____________________________________________________________________
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40096617","since":"2010-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40096617","since":"2010-01-01","until":"2026-12-31"} -->
 
 **Theoretische Prüfung**
 **Allgemeine Bestimmungen**
@@ -644,7 +644,7 @@ ____________________________________________________________________
 (4) Die schriftlichen Arbeiten des Prüfungskandidaten sind entsprechend zu kennzeichnen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40096618","since":"2010-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40096618","since":"2010-01-01","until":"2026-12-31"} -->
 
 **Grundlagen der Installations- und Gebäudetechnik**
 § 6. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
@@ -658,7 +658,7 @@ ____________________________________________________________________
 (2) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40096619","since":"2010-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40096619","since":"2010-01-01","until":"2026-12-31"} -->
 
 **Angewandte Mathematik**
 § 7. (1) Die Prüfung hat Aufgaben aus folgenden Bereichen zu umfassen:
@@ -670,14 +670,14 @@ ____________________________________________________________________
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 60 Minuten durchgeführt werden können. Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40096620","since":"2010-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40096620","since":"2010-01-01","until":"2026-12-31"} -->
 
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat die Anfertigung eines einfachen Rohrleitungsplans mit schematischer Darstellung von Sinnbildern des Rohrleitungsbaus zu umfassen.
 (2) Die Aufgabe ist so zu stellen, dass sie in 90 Minuten durchgeführt werden kann. Die Prüfung ist nach 105 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40096621","since":"2010-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40096621","since":"2010-01-01","until":"2026-12-31"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -692,7 +692,7 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (6) Die Prüfarbeit ist nach sieben Stunden, sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurden, nach neun Stunden zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40096622","since":"2010-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40096622","since":"2010-01-01","until":"2029-12-31"} -->
 
 **Fachgespräch**
 § 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -700,7 +700,7 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (3) Das Fachgespräch soll für jeden Kandidaten 15 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder ein Spezialmodul 25 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Kandidaten nicht möglich ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40096623","since":"2010-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40096623","since":"2010-01-01","until":"2029-12-31"} -->
 
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
@@ -708,13 +708,13 @@ Einen betrieblichen Arbeitsauftrag, welcher Kenntnisse und Fertigkeiten umfasst,
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40096624","since":"2010-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40096624","since":"2010-01-01","until":"2029-12-31"} -->
 
 **Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung in zumindest einem Hauptmodul des Lehrberufs Installations- und Gebäudetechnik oder nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Sanitär- und Klimatechnik - Gas- und Wasserinstallation, Sanitär- und Klimatechnik - Heizungsinstallation, Sanitär- und Klimatechnik - Lüftungsinstallation, Sanitär- und Klimatechnik – Ökoenergieinstallation, Gas- und Wasserleitungsinstallateur oder Zentralheizungsbauer kann eine Zusatzprüfung gemäß § 27 Abs. 1 des Berufsausbildungsgesetzes in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Installations- und Gebäudetechnik abgelegt werden. Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf die Gegenstände Prüfarbeit und Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten die §§ 9, 10 und 11 sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40096625","since":"2010-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40096625","since":"2010-01-01","until":"2029-12-31"} -->
 
 Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung
 anlässlich der Lehrabschlussprüfung
@@ -729,13 +729,13 @@ anlässlich der Lehrabschlussprüfung
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40096626","since":"2010-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40096626","since":"2010-01-01","until":"2029-12-31"} -->
 
 **Übergangsbestimmungen**
 § 14. Personen, die die Lehrabschlussprüfung im Lehrberuf Sanitär- und Klimatechnik - Gas- und Wasserinstallation, Sanitär- und Klimatechnik - Heizungsinstallation, Sanitär- und Klimatechnik - Lüftungsinstallation, Sanitär- und Klimatechnik - Ökoenergieinstallation, Gas- und Wasserleitungsinstallateur oder Zentralheizungsbauer abgelegt haben, sind auf Grund des § 24 Abs. 5 des Berufsausbildungsgesetzes unmittelbar zur Führung der Bezeichnung Installations- und Gebäudetechniker bzw. Installations- und Gebäudetechnikerin berechtigt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40096627","since":"2008-02-20"} -->
+<!-- {"label":"§ 15","id":"NOR40096627","since":"2008-02-20","until":"2029-12-31"} -->
 
 **Schlussbestimmungen und Inkrafttreten**
 § 15. (1) Die Bestimmungen der §§ 1 bis 3 betreffend die Ausbildungsordnung für den Lehrberuf Installations- und Gebäudetechnik treten mit 1. Juli 2008 in Kraft.

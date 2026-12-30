@@ -532,7 +532,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 (5) Wird im Rahmen der Datenübermittlung nach § 217 Abs. 2c eine Antragstellung bei der „Agrarmarkt-Austria“ festgestellt oder sind in einer Mitteilung nach § 217 Abs. 2 Z 6 Zuschläge enthalten, so sind diese Zuschläge abweichend von Abs. 1 Z 4 rückwirkend (ab dem Zeitpunkt des Wegfalls) zu berücksichtigen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40219099","since":"2020-01-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40219099","since":"2020-01-01","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280824","amended_by":"BGBl. I Nr. 103/2019"} -->
 
 **Beiträge zur Pflichtversicherung in der Krankenversicherung und Pensionsversicherung**
 § 24. (1) Die in der Krankenversicherung Pflichtversicherten haben, sofern sich nicht aus den Abs. 3 und 4 etwas anderes ergibt, für die Dauer der Beitragspflicht (§ 32) als Beitrag 7,65 % der Beitragsgrundlage zu leisten. Dieser Beitrag wird aufgebracht
@@ -568,7 +568,7 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Dachverband hiezu erlassenen Richtlinien (§ 30a Abs. 1 Z 16 ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 140 des (der) Versicherten den Richtsatz nach § 141 Abs. 1 lit. a sublit. aa nicht übersteigt.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40200488","since":"2018-04-01"} -->
+<!-- {"label":"§ 24d","id":"NOR40200488","since":"2018-04-01","until":"2026-12-31"} -->
 
 **Rückerstattung von Beiträgen**
 § 24d. (1) BetriebsführerInnen, die der Vollversicherung nach diesem Bundesgesetz unterliegen, haben unter folgenden Voraussetzungen Anspruch auf teilweise Rückerstattung der von ihnen für die nach § 2 Abs. 1 pflichtversicherten Personen zu leistenden Sozialversicherungsbeiträge, wenn der Einheitswert des Betriebes infolge der sozialversicherungsrechtlichen Wirksamkeit der Hauptfeststellung 2014/2015 (1. April 2018) im Vergleich zum Monat März 2018 eine Steigerung von mehr als 10% erfährt. Der Anspruch auf Beitragsrückerstattung besteht nur dann, wenn dem Versicherungsträger dafür gewidmete Bundesmittel zur Verfügung gestellt werden und gebührt ungeachtet der Anzahl der BetriebsführerInnen nur einmal pro Betrieb. Eine Rückerstattung ist für land(forst)wirtschaftliche Betriebe ausgeschlossen,
@@ -643,7 +643,7 @@ bei Einheitswerten
 (4) Die Abs. 1 und 2 sind auf nach § 8 Abs. 1 Z 1 lit. e ASVG Teilversicherte nicht anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40269485","since":"2025-06-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 26","id":"NOR40269485","since":"2025-06-01","next_from":"open","next_id":"NOR40174525","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 6% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse, die Ausgleichszulagenboni/Pensionsboni und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -2229,7 +2229,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 - 2. durch Berücksichtigung der Grundlagen dieser Beiträge zur freiwilligen Versicherung bei der Ermittlung der Teilgutschrift nach § 12 Abs. 1 APG das 420fache der täglichen Höchstbeitragsgrundlage im jeweiligen Kalenderjahr nicht überschritten wird.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40167819","since":"2015-01-01"} -->
+<!-- {"label":"§ 134","id":"NOR40167819","since":"2015-01-01","until":"2026-12-31"} -->
 
 **Besondere Höherversicherung für erwerbstätige PensionsbezieherInnen**
 § 134. (1) Wird neben dem Bezug einer Alterspension ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz oder dem ASVG oder dem GSVG begründende Erwerbstätigkeit ausgeübt oder ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes geleistet, so gebührt dem (der) Versicherten oder dem Organ nach § 12 Abs. 1 des Bundesbezügegesetzes ein besonderer Höherversicherungsbetrag, der nach Abs. 2 zu berechnen ist. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
@@ -5456,7 +5456,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger mitzuteilen, wenn dieser für die gesetzliche Pension leistungszuständig ist. Der Versicherungsträger hat sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
 ## § 363
-<!-- {"label":"§ 363","id":"NOR40200493","since":"2018-04-05","amended_by":"BGBl. I Nr. 7/2018"} -->
+<!-- {"label":"§ 363","id":"NOR40200493","since":"2018-04-05","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40280108","amended_by":"BGBl. I Nr. 7/2018"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 7/2018**
 § 363. (1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land- und forstwirtschaftlicher Betriebe heranzuziehen sind, sind in Verbindung mit § 86 Abs. 13 BewG. 1955 in der Fassung BGBl. I Nr. 112/2012, Änderungen dieser Einheitswerte anlässlich der Hauptfeststellung zum 1. Jänner 2014 für die Zeit vor dem 1. April 2018 nicht zu berücksichtigen. Dies gilt ebenso für nachfolgende Fortschreibungen dieser Einheitswerte und Nachfeststellungen (§§ 21 und 22 BewG. 1955) jeweils zum 1. Jänner 2015, 1. Jänner 2016, 1. Jänner 2017 und 1. Jänner 2018.
@@ -5594,7 +5594,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 (5) § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40269480","since":"2025-04-01","amended_by":"BGBl. I Nr. 20/2025"} -->
+<!-- {"label":"§ 378","id":"NOR40269480","since":"2025-04-01","until":"2027-03-30","amended_by":"BGBl. I Nr. 20/2025"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARSCoV2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.

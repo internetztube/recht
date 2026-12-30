@@ -86,7 +86,7 @@ language_status: "official"
 § 5. Soweit in diesem Bundesgesetz nicht Besonderes bestimmt ist, gilt das Sicherheitspolizeigesetz.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40271562","since":"2025-09-30","amended_by":"BGBl. I Nr. 54/2025"} -->
+<!-- {"label":"§ 6","id":"NOR40271562","since":"2025-09-30","until":"2029-12-31","next_from":"2030-01-01","next_id":"NOR40271573","amended_by":"BGBl. I Nr. 54/2025"} -->
 
 **2. Hauptstück**
 **Aufgaben auf dem Gebiet des Verfassungsschutzes**

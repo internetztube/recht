@@ -78,7 +78,7 @@ language_status: "official"
 - 10. Unrechtmäßiger Eingang: Der Eingang von Tabakwaren in das Zollgebiet der Union, welche nicht gemäß Art. 201 des Zollkodex in den zollrechtlich freien Verkehr überführt wurden und für die gemäß Art. 79 Abs. 1 des Zollkodex eine Einfuhrzollschuld entstanden ist oder entstanden wäre, wenn die Tabakwaren zollpflichtig gewesen wären.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40273490","since":"2026-04-01","amended_by":"BGBl. I Nr. 97/2025"} -->
+<!-- {"label":"§ 4","id":"NOR40273490","since":"2026-04-01","until":"2027-01-31","next_from":"2027-02-01","next_id":"NOR40273492","amended_by":"BGBl. I Nr. 97/2025"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:

@@ -13,7 +13,7 @@ language_status: "official"
 # Glasbautechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40119160","since":"2010-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40119160","since":"2010-07-01","until":"2026-12-31"} -->
 
 **Lehrberuf Glasbautechnik**
 § 1. (1) Der Lehrberuf Glasbautechnik ist als Modullehrberuf eingerichtet.
@@ -34,7 +34,7 @@ language_status: "official"
 (7) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40119161","since":"2010-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40119161","since":"2010-07-01","until":"2026-12-31"} -->
 
 **Berufsprofil**
 § 2. (1) Im Grundmodul und Hauptmodul Glasbau ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
@@ -58,7 +58,7 @@ language_status: "official"
 - 4. Beraten von Kunden in Fragen der Gestaltung von Glaskonstruktionen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119162","since":"2010-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40119162","since":"2010-07-01","until":"2026-12-31"} -->
 
 **Berufsbild**
 § 3. (1) Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -167,7 +167,7 @@ language_status: "official"
 | 15. | Über Grundkenntnisse des Projektmanagements und der Projektabwicklung verfügen |
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40119163","since":"2012-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40119163","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
@@ -177,7 +177,7 @@ language_status: "official"
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40119164","since":"2012-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40119164","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Theoretische Prüfung**
 **Allgemeine Bestimmungen**
@@ -187,7 +187,7 @@ language_status: "official"
 (4) Die schriftlichen Arbeiten des/der Prüfungskandidaten/in sind entsprechend zu kennzeichnen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40119165","since":"2012-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40119165","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Technologie**
 § 6. (1) Die Prüfung hat die stichwortartige Beantwortung von Fragen aus sämtlichen nachstehenden Bereichen zu umfassen:
@@ -199,7 +199,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40119166","since":"2012-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40119166","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Angewandte Mathematik**
 § 7. (1) Die Prüfung hat Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
@@ -212,7 +212,7 @@ language_status: "official"
 (4) Die Prüfung ist nach 60 Minuten zu beenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40119167","since":"2012-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40119167","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Fachzeichnen**
 § 8. (1) Die Prüfung hat das Anfertigen einer einschlägigen, maßstabsgerechten Skizze nach Angabe zu umfassen.
@@ -220,7 +220,7 @@ language_status: "official"
 (3) Die Prüfung ist nach 80 Minuten zu beenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40119168","since":"2012-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40119168","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
@@ -235,7 +235,7 @@ language_status: "official"
 (6) Die Prüfarbeit ist nach sechs Stunden, sofern ein weiteres Hauptmodul oder ein Spezialmodul vermittelt wurden, nach acht Stunden zu beenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40119169","since":"2012-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40119169","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Fachgespräch**
 § 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
@@ -243,7 +243,7 @@ language_status: "official"
 (3) Das Fachgespräch soll für jeden/jede Prüfungskandidaten/in 20 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder ein Spezialmodul 30 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des/der Prüfungskandidaten/in nicht möglich ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40119170","since":"2012-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40119170","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Wiederholungsprüfung**
 § 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
@@ -251,13 +251,13 @@ language_status: "official"
 (3) Wenn mehr als drei Gegenstände mit „Nicht genügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40119171","since":"2012-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40119171","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlussprüfung in zumindest einem Hauptmodul des Lehrberufs Glasbautechnik oder erfolgreich abgelegter Lehrabschlussprüfung im Lehrberuf Glaser kann eine Zusatzprüfung gemäß § 27 Abs. 1 des BAG in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Glasbautechnik abgelegt werden. Die Zusatzprüfung in einem Hauptmodul hat sich in diesem Fall auf die Gegenstände Prüfarbeit und Fachgespräch, in einem Spezialmodul auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für diese Zusatzprüfungen gelten §§ 9, 10 und 11 sinngemäß.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40119172","since":"2012-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40119172","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
 § 13. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit § 22a Abs. 1 des BAG kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen modularen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
@@ -271,13 +271,13 @@ language_status: "official"
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40119173","since":"2012-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40119173","since":"2012-01-01","until":"2027-12-31"} -->
 
 **Übergangsbestimmungen**
 § 14. Personen, die die Lehrabschlussprüfung im Lehrberuf Glaser abgelegt haben, sind gemäß § 24 Abs. 5 BAG unmittelbar zur Führung der Bezeichnung Glasbautechnik - Hauptmodul Glasbau berechtigt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40119174","since":"2010-06-26"} -->
+<!-- {"label":"§ 15","id":"NOR40119174","since":"2010-06-26","until":"2026-12-31"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
 § 15. (1) Die §§ 1 bis 3 betreffend Ausbildungsvorschriften treten mit 1. Juli 2010 in Kraft.

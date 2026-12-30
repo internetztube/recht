@@ -13,7 +13,7 @@ language_status: "official"
 # Festsetzung des Mindestlohntarifs für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften für Burgenland
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40272965","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40272965","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Mindestlohntarif**
 **für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften/Burgenland**
@@ -27,14 +27,14 @@ language_status: "official"
 - 3. fachlich: nur für die Betreuung und Bedienung von Anlagen und Einrichtungen auf Liegenschaften (Häuser mit Wohnungen und sonstigen Räumlichkeiten) durch die unter Z 2 genannten Personen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40272966","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40272966","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Betreuung von Aufzügen**
 § 2. (1) Die unter § 1 Z 2 genannten Personen erhalten, falls sie mit der Betreuung eines Aufzuges beauftragt wurden, monatlich von der Auftraggeberin bzw. vom Auftraggeber einen Pauschalbetrag von 154,86 €. Dieser Betrag erhöht sich in Häusern mit mehr als sieben Geschossen je weiteres Geschoß um 18,28 €.
 (2) Unter Betreuung eines Aufzuges ist die Überprüfung des Aufzuges sowie die allfällige notwendige Reinigung der Aufzugskabine und des Maschinenhauses zu verstehen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40272967","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40272967","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Freizeiteinrichtungen**
 § 3. (1) Für die Betreuung von Terrassenbädern, Hallenbädern und Saunen gebührt ein monatliches Pauschale, dessen Höhe nach der durchschnittlichen tatsächlichen Jahresarbeitsleistung und unter Zugrundelegung eines Stundenlohnes von 15,28 € zu errechnen ist. Für die Wasseraufbereitung mit Chemikalien gebührt ein Stundenlohn von 17,64 €. Für unbedingt notwendige Betreuung und Pflege, die auftragsgemäß an Sonn- oder Feiertagen durchgeführt werden muss, gebührt ein Zuschlag von 100%.
@@ -42,7 +42,7 @@ language_status: "official"
 (3) Wird von der Betreuerin bzw. vom Betreuer ein Inkasso für die Benützung der Einrichtungen durchgeführt, so gebührt außerdem ein Entgelt von 5% der einkassierten Summe.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40272968","since":"2026-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40272968","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Grünflächen und Gartenanlagen**
 § 4. (1) Für das Reinigen (z. B. Entfernen von Papierabfällen) gebühren je Quadratmeter Grünfläche 0,4687 € jährlich aufgeteilt auf zwölf Monatsbeträge.
@@ -52,7 +52,7 @@ language_status: "official"
 (5) Die sich aus Abs. 1 bis 3 ergebende Summe ist kaufmännisch auf 10 Cent zu runden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40272969","since":"2026-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40272969","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Betreuung von Warmwasser-, Zentralheizungs- und Fernheizanlagen**
 § 5. (1) Für die Betreuung von Warmwasser- und Zentralheizungsanlagen gebührt während der tatsächlichen Betriebsdauer ein Grundbezug von 347,36 € monatlich.
@@ -65,13 +65,13 @@ language_status: "official"
 (8) Für die Betreuung von Warmwasser- oder Zentralheizungsanlagen, die durch ein Fernheizwerk gespeist werden, gebührt während der tatsächlichen Betriebsdauer ein Betrag 346,56 € monatlich; pro jede weitere Anlage oder Umformer gebührt während der tatsächlichen Betriebsdauer ein weiterer Betrag von 95,94 € monatlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40272970","since":"2026-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40272970","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Tief- und Palettengaragen**
 § 6. Für die Reinigung der Tief- und Palettengaragen einschließlich der (allenfalls) notwendigen Wartung und Beaufsichtigung der in diesen Anlagen vorhandenen technischen Einrichtungen gebührt pro Quadratmeter der zu reinigenden Boden(Nutz)fläche monatlich ein Entgelt in der in § 2 Abs. 1 Z 2 des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger, M 6/2025/XXVI/99/6, festgesetzten Höhe.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40272971","since":"2026-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40272971","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Entgelt für Hausarbeiterinnen und Hausarbeiter**
 § 7. (1) Personen, die nicht dem Hausbesorgergesetz unterliegen, gebührt für die Durchführung von Arbeiten im Rahmen der Normalarbeitszeit (§ 3 Arbeitszeitgesetz) ein Stundenlohn, und zwar:
@@ -82,7 +82,7 @@ language_status: "official"
 (4) Wird eine Arbeitsbereitschaft vereinbart, gebühren pro Stunde 50% des jeweiligen Stundenlohnes.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40272972","since":"2026-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40272972","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Urlaubszuschuss und Weihnachtsremuneration**
 § 8. (1) Den unter § 1 Z 2 genannten Personen gebühren in jedem Jahr außerdem ein Urlaubszuschuss in der Höhe der für den Monat Mai gebührenden Entlohnung und eine Weihnachtsremuneration in der Höhe der für den Monat November gebührenden Entlohnung, mindestens jedoch ein Urlaubszuschuss und eine Weihnachtsremuneration in der Höhe von je einem Zwölftel des Jahresbezugs.
@@ -90,13 +90,13 @@ language_status: "official"
 (3) Beginnt oder endet das Arbeitsverhältnis während des Kalenderjahres, so gebühren der Arbeitnehmerin bzw. dem Arbeitnehmer Urlaubszuschuss und Weihnachtsremuneration entsprechend der in diesem Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40272973","since":"2026-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40272973","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Begünstigungsklausel**
 § 9. Bestehende günstigere Vereinbarungen werden durch diesen Mindestlohntarif nicht berührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40272974","since":"2026-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40272974","since":"2026-01-01","until":"2026-12-31"} -->
 
 **Geltungstermin**
 § 10. Dieser Mindestlohntarif ändert den Mindestlohntarif vom 29. November 2024, M 7/2024/XXVI/99/7, BGBl. II Nr. 346/2024, und tritt mit 1. Jänner 2026 in Kraft.

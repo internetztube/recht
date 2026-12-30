@@ -601,7 +601,7 @@ Der Dritte kann seinerseits diese Funktionen unter den gleichen Bedingungen weit
 - 2. die Gesamthöhe der Hebelfinanzierung des betreffenden AIF.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40171354","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 22","id":"NOR40171354","since":"2015-07-20","until":"2027-04-15","next_from":"2027-04-16","next_id":"NOR40279092","amended_by":"BGBl. I Nr. 68/2015"} -->
 
 **Informationspflichten gegenüber den zuständigen Behörden**
 § 22. (1) Der AIFM hat die FMA regelmäßig über die wichtigsten Märkte und Instrumente, auf oder mit denen er für Rechnung des von ihm verwalteten AIF handelt, zu unterrichten. Er hat Informationen zu den wichtigsten Instrumenten, mit denen er handelt, zu den Märkten, in denen er Mitglied ist oder am Handel aktiv teilnimmt, sowie zu den größten Risiken und Konzentrationen jedes von ihm verwalteten AIF vorzulegen.
@@ -841,13 +841,13 @@ betrieben werden.
 - 2. geeignete Vereinbarungen über die Zusammenarbeit zwischen der FMA als zuständiger Behörde des Herkunftsmitgliedstaats des AIFM und den Aufsichtsbehörden des Drittlands bestehen, in dem der Nicht-EU-AIF seinen Sitz hat, damit zumindest ein effizienter Informationsaustausch gewährleistet ist, der es der FMA als zuständiger Behörde des Herkunftsmitgliedstaats des AIFM ermöglicht, ihre Aufgaben gemäß diesem Bundesgesetz und der Richtlinie 2011/61/EU wahrzunehmen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40197256","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 35","id":"NOR40197256","since":"2017-01-01","next_from":"open","next_id":"NOR40216270","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 (Anm.: § 35.)
 - 2. das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40197257","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40197257","since":"2017-01-01","next_from":"open","next_id":"NOR40216271","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 (Anm.: § 36.)
 - 2. das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
@@ -879,13 +879,13 @@ betrieben werden.
 (11) Diese Bestimmung gilt gleichermaßen für EU-Feeder-AIF, die nicht die Anforderungen gemäß § 29 Abs. 1 zweiter Satz erfüllen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40197258","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40197258","since":"2017-01-01","next_from":"open","next_id":"NOR40189794","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 (Anm.: § 39.)
 - 4. das Drittland, in dem der Nicht-EU-AIFM seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40197261","since":"2017-01-01","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40197261","since":"2017-01-01","next_from":"open","next_id":"NOR40216275","amended_by":"BGBl. I Nr. 118/2016"} -->
 
 (Anm.: § 42.)
 - 2. das Drittland, in dem der Nicht-EU-AIF seinen Sitz hat, ist kein Drittland mit hohem Risiko gemäß § 2 Z 16 FM-GwG;

@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Jagdkartenabgabenverordnung 2026
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40028753","since":"2026-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40028753","since":"2026-01-01","until":"2026-12-31"} -->
 
 **§ 1**
 **Höhe der Jagdkartenabgabe**
@@ -24,14 +24,14 @@ Die Höhe der Jagdkartenabgabe wird mit folgenden Beträgen festgesetzt:
   - b) einen Monat 46,90 Euro
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40028754","since":"2026-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40028754","since":"2026-01-01","until":"2026-12-31"} -->
 
 **§ 2**
 **Geltungsbereich**
 Die Jagdkartenabgabe gilt für Jagdkarten des Jagdjahres 2026, das ist vom 1. Jänner 2026 bis 31. Dezember 2026.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40028755","since":"2026-01-01"} -->
+<!-- {"label":"§ 3","id":"LBG40028755","since":"2026-01-01","until":"2026-12-31"} -->
 
 **§ 3**
 **Inkrafttreten, Außerkrafttreten**

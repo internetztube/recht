@@ -212,7 +212,7 @@ Die Einteilung der Landesvertragslehrperson als Klassenlehrerin oder als Klassen
 zu dokumentieren. Ferner soll sich die Mentorin oder der Mentor bei Bedarf mit der die pädagogisch-praktischen Studien an der Universität bzw. Pädagogischen Hochschule betreuenden Universitäts- bzw. Hochschullehrperson über die Absolvierung der pädagogisch-praktischen Studien inhaltlich abstimmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40277192","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
+<!-- {"label":"§ 8","id":"NOR40277192","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40277198","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -365,7 +365,7 @@ an Dienstleistung entfallen.
 (8) Im Zuge der Planung der individuellen Fort- und Weiterbildungen hat die Schulleitung (Schulcluster-Leitung) bei Landesvertragslehrpersonen eine Beurteilung der digitalen Kompetenzen vorzunehmen und gegebenenfalls die Absolvierung entsprechender einschlägiger Fortbildungen anzuordnen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40277197","since":"2026-09-01","amended_by":"BGBl. I Nr. 22/2026"} -->
+<!-- {"label":"§ 16a","id":"NOR40277197","since":"2026-09-01","until":"2027-08-31","next_from":"2027-09-01","next_id":"NOR40277199","amended_by":"BGBl. I Nr. 22/2026"} -->
 
 **Mittleres Management an allgemeinbildenden Pflichtschulen**
 § 16a. (1) Das mittlere Management dient der Unterstützung der Schulleitung und in weiterer Folge der Landeslehrpersonen an allgemeinbildenden Pflichtschulen.

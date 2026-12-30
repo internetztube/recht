@@ -13,7 +13,7 @@ language_status: "official"
 # Ausfuhrförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40093623","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40093623","since":"2008-01-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Haftungen für die ordnungsgemäße Erfüllung von Rechtsgeschäften durch ausländische Vertragspartner sowie für den aufrechten Bestand der Rechte von Exportunternehmen zu übernehmen, die direkt oder indirekt der Verbesserung der Leistungsbilanz dienen; diesen Rechtsgeschäften und Rechten sind Projekte im Ausland gleichgestellt, deren Realisierung durch in- oder ausländische Unternehmen von österreichischem Interesse ist; es sind dies insbesondere Projekte in den Bereichen Umweltschutz, Entsorgung und Infrastruktur;
 - 1. betreffend die Lieferung von Gütern einschließlich ihrer Herstellung sowie die Erbringung sonstiger Leistungen;
@@ -25,22 +25,22 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen ist ferner ermächtigt, Haftungen für Forderungen aus Krediten oder aus dem Erwerb von Forderungen zu übernehmen, sofern für diese Forderungen bereits Haftungen gem. Abs. 1 übernommen wurden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40093624","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40093624","since":"2008-01-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 2. Der Bundesminister für Finanzen ist ferner ermächtigt, die Finanzierung von Rechtsgeschäften gemäß § 1 Abs. 1 dadurch zu erleichtern, daß er für den Aussteller oder für den Akzeptanten namens des Bundes die Bürgschaft auf Wechseln übernimmt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40067417","since":"2005-08-12","amended_by":"BGBl. I Nr. 95/2005"} -->
+<!-- {"label":"§ 2a","id":"NOR40067417","since":"2005-08-12","until":"2027-12-31","amended_by":"BGBl. I Nr. 95/2005"} -->
 
 § 2a. Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes Rechtsgeschäfte abzuschließen, durch die das Risiko des Gesamtportfolios aus Haftungen gemäß §§ 1 und 2 verbessert wird.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40145445","since":"2012-12-29","amended_by":"BGBl. I Nr. 121/2012"} -->
+<!-- {"label":"§ 2b","id":"NOR40145445","since":"2012-12-29","until":"2027-12-31","amended_by":"BGBl. I Nr. 121/2012"} -->
 
 § 2b. Der Bundesminister ist ferner ermächtigt, Haftungen für Verträge, welche zwischen Kreditunternehmungen zum Zwecke der Refinanzierung von Darlehens- und Kreditverträgen geschlossen werden, zu übernehmen, sofern für die zugrundeliegenden Darlehens- und Kreditverträge bereits Haftungen gemäß § 1 Abs. 1 Z 2 übernommen wurden (Verbriefung).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40191808","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40191808","since":"2017-04-25","until":"2027-12-31","amended_by":"BGBl. I Nr. 43/2017"} -->
 
 § 3. (1) Der jeweils ausstehende Gesamtbetrag der gemäß §§ 1 und 2 übernommenen Haftungen darf 40 Milliarden Euro nicht übersteigen.
 (2) Auf den Haftungsrahmen sind anzurechnen:
@@ -50,13 +50,13 @@ language_status: "official"
 (4) Die Haftungen können auf Euro, auf eine im Zeitpunkt des Vertragsabschlusses frei konvertierbare Währung oder auf eine Verrechnungswährung lauten. Werden Haftungen in fremder Währung übernommen, hat die Umrechnung in Euro zu dem von der Europäischen Zentralbank verlautbarten Referenzkurs für Devisen zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40248350","since":"2022-12-07","amended_by":"BGBl. I Nr. 193/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40248350","since":"2022-12-07","until":"2027-12-31","amended_by":"BGBl. I Nr. 193/2022"} -->
 
 § 4. (1) Der Bundesminister für Finanzen bestimmt mit Zustimmung des Hauptausschusses des Nationalrates durch Verordnung Richtlinien, nach denen Haftungen gemäß §§ 1 und 2 übernommen und abgewickelt werden können.
 (2) Die Richtlinien haben auf den Förderungszweck der Haftungsübernahmen entsprechend Bedacht zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40248351","since":"2022-12-07","amended_by":"BGBl. I Nr. 193/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40248351","since":"2022-12-07","until":"2027-12-31","amended_by":"BGBl. I Nr. 193/2022"} -->
 
 § 5. (1) Der Bundesminister für Finanzen wird ermächtigt, die banktechnische Behandlung (bankkaufmännische Beurteilung durch Bonitätsprüfung und Bearbeitung) der Ansuchen um Haftungsübernahme, die Ausfertigung der Haftungsverträge, den Abschluss von Rechtsgeschäften gemäß § 2a sowie die Wahrnehmung der Rechte des Bundes aus Haftungsverträgen, ausgenommen deren gerichtliche Geltendmachung, einem Bevollmächtigten des Bundes nach § 1002 ff ABGB zu übertragen. Der Bevollmächtigte muss über die entsprechende Berechtigung zum Betrieb von Bankgeschäften gemäß § 1 Abs. 1 Z 1, 3, 4, 7, 8, 10 und 18 BWG oder gemäß § 9 BWG in Österreich verfügen. Ferner muss er eine solide, zuverlässige und kostengünstige Führung des Ausfuhrförderungsverfahrens gewährleisten. Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im einzelnen vertraglich zu regeln. Bei Ansuchen um Haftungsübernahme durch den Bevollmächtigten selbst wird die banktechnische Behandlung, bei Ansuchen von inländischen Exportkreditversicherern wird die Bearbeitung der Oesterreichischen Nationalbank übertragen.
 (2) Zur Begutachtung von Ansuchen um Haftungsübernahme im Sinne der §§ 1 und 2, die im Einzelfall fünfhunderttausend Euro übersteigen, wird ein Beirat beim Bundesministerium für Finanzen eingerichtet. Mitglieder des Beirates, der diese Begutachtung unter gesamtwirtschaftlichen einschließlich ökologischen und beschäftigungspolitischen Aspekten vornimmt, sind:
@@ -70,12 +70,12 @@ language_status: "official"
 (6) Alle Personen, die mit der Behandlung und Begutachtung von Ansuchen um Haftungsübernahmen befaßt sind, sind verpflichtet, über alle ihnen in Ausübung dieser Tätigkeit bekanntgewordenen Amts-, Geschäfts- und Betriebsgeheimnisse Verschwiegenheit zu bewahren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40096183","since":"2008-01-11","amended_by":"BGBl. I Nr. 32/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40096183","since":"2008-01-11","until":"2027-12-31","amended_by":"BGBl. I Nr. 32/2008"} -->
 
 § 6. Über das Ausmaß der auf Grund dieses Bundesgesetzes übernommenen Haftungen, über die Abwicklung der infolge Inanspruchnahme von Haftungen geleisteten Zahlungen und Rückflüsse sowie über übernommene Garantien für Großprojekte mit erheblichen ökologischen Auswirkungen hat der Bundesminister für Finanzen dem Hauptausschuss vierteljährlich schriftlich zu berichten. Über die Tätigkeit des Beirates gemäß § 5 Abs. 2 hat der Bundesminister für Finanzen dem Hauptausschuss jährlich einen Bericht vorzulegen, der nach Kenntnisnahme vom Bundesministerium für Finanzen veröffentlicht wird. Der Bundesminister für Finanzen hat über Haftungen von Projekten der Entwicklungsbank gemäß § 9 dem Hauptausschuss jährlich einen Bericht vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40257425","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 7","id":"NOR40257425","since":"2023-12-23","until":"2027-12-31","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 § 7. (1) Das Haftungsentgelt sowie alle Eingänge zu Schadenszahlungen sind vom Bevollmächtigten des Bundes (§ 5 Abs. 1) zu vereinnahmen und laufend auf einem Konto des Bundes gut zu schreiben, das beim Bevollmächtigten des Bundes einzurichten ist. Der Bevollmächtigte ist ermächtigt, die ihm zustehende Entschädigung diesem Konto anzulasten.
 (2) Wird der Bund aus Haftungen gemäß §§ 1 und 2 in Anspruch genommen oder sind zur Abwendung von Haftungsfällen oder zur Schadensminimierung Zinsen und Kosten aufzuwenden, ist das jeweilige Guthaben auf dem Konto des Bundes für Zahlungen heranzuziehen. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
@@ -83,20 +83,20 @@ language_status: "official"
 (4) Übersteigt das Guthaben zum 31. Dezember eines Kalenderjahres 1 vH des gemäß § 3 Abs. 1 festgesetzten Haftungsrahmens oder eines allfällig höheren Rückstellungserfordernisses gemäß den haushaltsrechtlichen Bestimmungen des Bundes, ist bis zum 20. Jänner des folgenden Kalenderjahres die Hälfte des jeweils übersteigenden Betrages einer beim Bevollmächtigten gesondert einzurichtenden Risikodotation für Haftungsübernahmen gemäß § 1 und § 2 für Ukrainegeschäfte im AusfFG-Verfahren zuzuführen sowie zur Hälfte weiterhin an die Bundeskasse abzuführen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12073210","since":"1981-06-01"} -->
+<!-- {"label":"§ 8","id":"NOR12073210","since":"1981-06-01","until":"2027-12-31"} -->
 
 § 8. (1) Nach § 2 verbürgte Wechsel sind von der Wechselgebühr befreit.
 (2) Versicherungsverträge, für die eine Rückhaftung des Bundes gemäß § 1 Abs. 1 Z 4 erteilt wird, sind von der Versicherungssteuer ausgenommen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40043625","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 8a","id":"NOR40043625","since":"2003-08-21","until":"2027-12-31","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 8a. (1) Bis zum Abschluss eines Bevollmächtigungsvertrages gemäß § 5 Abs. 1 bleibt die Oesterreichische Kontrollbank Aktiengesellschaft weiterhin Bevollmächtigter des Bundes.
 (2) Wird ein neuer Bevollmächtigter gem. § 5 Abs. 1 beauftragt, sind die bis dahin von der Oesterreichischen Kontrollbank Aktiengesellschaft abgewickelten und noch nicht abgeschlossenen Geschäftsfälle von dieser gegen ein angemessenes Entgelt weiter zu bearbeiten.
 (3) Die Bundesregierung hat die Oesterreichische Kontrollbank Aktiengesellschaft zumindest zwei Jahre vor Einleitung eines geplanten Vergabeverfahrens gemäß § 5 Abs. 1 hievon in Kenntnis zu setzen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40191810","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40191810","since":"2017-04-25","until":"2027-12-31","amended_by":"BGBl. I Nr. 43/2017"} -->
 
 **Österreichische Entwicklungsbank**
 § 9. (1) Der Bundesminister für Finanzen ist ermächtigt, ausschließlich mit einer Tochtergesellschaft des Bevollmächtigten des Bundes gemäß § 5 Abs. 1 einen Vertrag über den Aufbau und die Leistungen einer Entwicklungsbank abzuschließen.
@@ -119,13 +119,13 @@ Das Gremium hat die Möglichkeit, Experten ohne Stimmrecht beizuziehen. Die Gesc
 (9) Der Bundesminister für Finanzen kann zur Wahrung seiner Interessen im Zusammenhang mit der Übernahme von Haftungen und bei der Abwicklung von Maßnahmen gemäß Abs. 2 einen Beauftragten und einen Stellvertreter des Beauftragten bei der Entwicklungsbank bestellen. Diesen Personen steht das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Hauptversammlungen und Sitzungen des Aufsichtsrates teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40248352","since":"2022-12-07","amended_by":"BGBl. I Nr. 193/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40248352","since":"2022-12-07","until":"2027-12-31","amended_by":"BGBl. I Nr. 193/2022"} -->
 
 § 10. (1) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 (2) Dieses Bundesgesetz tritt mit 31. Dezember 2027 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
 (Anm.: Abs. 3 aufgehoben durch Z 5, BGBl. I Nr. 43/2017)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40093627","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40093627","since":"2008-01-01","until":"2027-12-31","amended_by":"BGBl. I Nr. 2/2008"} -->
 
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.

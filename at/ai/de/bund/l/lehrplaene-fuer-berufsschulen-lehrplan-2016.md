@@ -1,0 +1,826 @@
+# Lehrpläne für Berufsschulen (Lehrplan 2016)
+
+Ordinance, first published BGBl. II Nr. 211/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009625) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016.md)
+
+Open the part you need:
+
+- [§ 1 to § 5a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/1.md): Lehrberufe · Rahmenlehrpläne · Zusätzliche Lehrplanbestimmungen · Verlängerte Lehre und Teilqualifikation gemäß § 8b Abs. 1 und 2 des Berufsausbildungsgesetzes · Verweisungen · Kundmachung von Verordnungen
+- [§ 6 to Anl. 0/Rel-LP](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/2.md): Inkrafttreten; Außerkraftreten · Artikel 2 · Anlage Rel-LP
+- [Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/3.md): Anlage 1
+- [Anl. 1 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/4.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 1 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/5.md): Lehrstoff:
+- [Anl. 1 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/6.md): Lehrstoff:
+- [Anl. 2 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/7.md): Anlage 2
+- [Anl. 2 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/8.md): Lehrstoff:
+- [Anl. 2 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/9.md): Lehrstoff:
+- [Anl. 2 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/10.md): Lehrstoff:
+- [Anl. 3 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/11.md): Anlage 3
+- [Anl. 3 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/12.md): Lehrstoff:
+- [Anl. 3 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/13.md): Lehrstoff:
+- [Anl. 3 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/14.md): Lehrstoff:
+- [Anl. 4 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/15.md): Anlage 4
+- [Anl. 4 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/16.md): Lehrstoff:
+- [Anl. 4 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/17.md): Lehrstoff:
+- [Anl. 5 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/18.md): Anlage 5
+- [Anl. 5 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/19.md): Lehrstoff:
+- [Anl. 5 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/20.md): Lehrstoff:
+- [Anl. 5 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/21.md): Bildungs- und Lehraufgabe:
+- [Anl. 6 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/22.md): Anlage 6
+- [Anl. 6 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/23.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 6 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/24.md): Lehrstoff:
+- [Anl. 6 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/25.md): Lehrstoff:
+- [Anl. 7 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/26.md): Anlage 7
+- [Anl. 7 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/27.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 7 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/28.md): Lehrstoff:
+- [Anl. 8 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/29.md): Anlage 8
+- [Anl. 8 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/30.md): Lehrstoff:
+- [Anl. 8 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/31.md): Lehrstoff:
+- [Anl. 8 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/32.md): Bildungs- und Lehraufgabe:
+- [Anl. 9 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/33.md): Anlage 9
+- [Anl. 9 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/34.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 9 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/35.md): Lehrstoff:
+- [Anl. 10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/36.md): Anlage 10
+- [Anl. 10 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/37.md): Lehrstoff:
+- [Anl. 10 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/38.md): Lehrstoff:
+- [Anl. 10 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/39.md): Kompetenzbereich Gesundheitsorientierte und ausgleichende Bewegungshandlungen
+- [Anl. 11 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/40.md): Anlage 11
+- [Anl. 11 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/41.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 11 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/42.md): Lehrstoff:
+- [Anl. 11 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/43.md): Lehrstoff:
+- [Anl. 12 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/44.md): Anlage 12
+- [Anl. 12 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/45.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 12 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/46.md): BETRIEBSWIRTSCHAFTLICHES PROJEKTPRAKTIKUM
+- [Anl. 12 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/47.md): UNVERBINDLICHE ÜBUNGEN
+- [Anl. 13 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/48.md): Anlage 13
+- [Anl. 13 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/49.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 13 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/50.md): Lehrstoff:
+- [Anl. 13 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/51.md): Lehrstoff:
+- [Anl. 14 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/52.md): Anlage 14
+- [Anl. 14 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/53.md): Lehrstoff:
+- [Anl. 14 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/54.md): Lehrstoff:
+- [Anl. 14 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/55.md): Lehrstoff:
+- [Anl. 15 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/56.md): Anlage 15
+- [Anl. 15 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/57.md): Lehrstoff:
+- [Anl. 15 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/58.md): Lehrstoff:
+- [Anl. 15 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/59.md): Lehrstoff:
+- [Anl. 17 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/60.md): Anlage 17
+- [Anl. 17 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/61.md): Lehrstoff:
+- [Anl. 17 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/62.md): Lehrstoff:
+- [Anl. 17 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/63.md): Lehrstoff:
+- [Anl. 18 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/64.md): Anlage 18
+- [Anl. 18 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/65.md): Lehrstoff:
+- [Anl. 18 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/66.md): Lehrstoff:
+- [Anl. 18 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/67.md): Kompetenzbereich Grundlagen zum Bewegungshandeln
+- [Anl. 19 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/68.md): Anlage 19
+- [Anl. 19 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/69.md): Lehrstoff:
+- [Anl. 19 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/70.md): Lehrstoff:
+- [Anl. 19 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/71.md): Lehrstoff:
+- [Anl. 20 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/72.md): Anlage 20
+- [Anl. 20 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/73.md): Lehrstoff:
+- [Anl. 20 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/74.md): Lehrstoff:
+- [Anl. 20 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/75.md): ANGEWANDTE MATHEMATIK
+- [Anl. 21 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/76.md): Anlage 21
+- [Anl. 21 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/77.md): Lehrstoff:
+- [Anl. 21 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/78.md): Lehrstoff:
+- [Anl. 21 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/79.md): Kompetenzbereich Schreiben
+- [Anl. 22 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/80.md): Anlage 22
+- [Anl. 22 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/81.md): Lehrstoff:
+- [Anl. 22 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/82.md): Lehrstoff:
+- [Anl. 22 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/83.md): Lehrstoff:
+- [Anl. 23 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/84.md): Anlage 23
+- [Anl. 23 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/85.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 23 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/86.md): Lehrstoff:
+- [Anl. 23 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/87.md): Lehrstoff:
+- [Anl. 24 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/88.md): Anlage 24
+- [Anl. 24 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/89.md): Lehrstoff:
+- [Anl. 24 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/90.md): Lehrstoff:
+- [Anl. 24 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/91.md): Lehrstoff:
+- [Anl. 25 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/92.md): Anlage 25
+- [Anl. 25 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/93.md): Lehrstoff:
+- [Anl. 25 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/94.md): Lehrstoff:
+- [Anl. 25 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/95.md): Lehrstoff:
+- [Anl. 26 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/96.md): Anlage 26
+- [Anl. 26 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/97.md): Lehrstoff:
+- [Anl. 26 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/98.md): Lehrstoff:
+- [Anl. 26 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/99.md): Kompetenzbereich Informationssysteme, Mensch und Gesellschaft
+- [Anl. 28 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/100.md): Anlage 28
+- [Anl. 28 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/101.md): Lehrstoff:
+- [Anl. 28 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/102.md): Lehrstoff:
+- [Anl. 28 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/103.md): Lehrstoff:
+- [Anl. 29 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/104.md): Anlage 29
+- [Anl. 29 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/105.md): Lehrstoff:
+- [Anl. 29 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/106.md): Lehrstoff:
+- [Anl. 29 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/107.md): Lehrstoff:
+- [Anl. 30 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/108.md): Anlage 30
+- [Anl. 30 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/109.md): Lehrstoff:
+- [Anl. 30 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/110.md): Lehrstoff:
+- [Anl. 30 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/111.md): Lehrstoff:
+- [Anl. 31 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/112.md): Anlage 31
+- [Anl. 31 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/113.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 31 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/114.md): Lehrstoff:
+- [Anl. 31 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/115.md): Lehrstoff:
+- [Anl. 32 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/116.md): Anlage 32
+- [Anl. 32 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/117.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 32 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/118.md): Fachunterricht
+- [Anl. 32 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/119.md): Lehrstoff:
+- [Anl. 32 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/120.md): Lehrstoff:
+- [Anl. 33 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/121.md): Anlage 33
+- [Anl. 33 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/122.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 33 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/123.md): Lehrstoff:
+- [Anl. 33 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/124.md): Lehrstoff der Vertiefung:
+- [Anl. 35 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/125.md): Anlage 35
+- [Anl. 35 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/126.md): Lehrstoff:
+- [Anl. 35 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/127.md): Lehrstoff:
+- [Anl. 35 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/128.md): Lehrstoff:
+- [Anl. 36 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/129.md): Anlage 36
+- [Anl. 36 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/130.md): Lehrstoff:
+- [Anl. 36 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/131.md): Lehrstoff:
+- [Anl. 36 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/132.md): Kompetenzbereich Tabellenkalkulation und Datenbanken
+- [Anl. 37 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/133.md): Anlage 37
+- [Anl. 37 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/134.md): Lehrstoff:
+- [Anl. 37 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/135.md): Lehrstoff:
+- [Anl. 37 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/136.md): Kompetenzbereich Textverarbeitung, Präsentation und Kommunikation
+- [Anl. 38 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/137.md): Anlage 38
+- [Anl. 38 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/138.md): Lehrstoff:
+- [Anl. 38 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/139.md): Lehrstoff der Vertiefung:
+- [Anl. 38 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/140.md): Lehrstoff:
+- [Anl. 39 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/141.md): Anlage 39
+- [Anl. 39 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/142.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 39 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/143.md): Lehrstoff:
+- [Anl. 39 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/144.md): Lehrstoff:
+- [Anl. 40 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/145.md): Anlage 40
+- [Anl. 40 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/146.md): Lehrstoff:
+- [Anl. 40 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/147.md): Lehrstoff:
+- [Anl. 40 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/148.md): Lehrstoff:
+- [Anl. 41 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/149.md): Anlage 41
+- [Anl. 41 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/150.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 41 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/151.md): Lehrstoff:
+- [Anl. 41 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/152.md): Lehrstoff:
+- [Anl. 42 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/153.md): Anlage 42
+- [Anl. 42 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/154.md): Lehrstoff:
+- [Anl. 42 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/155.md): Lehrstoff:
+- [Anl. 42 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/156.md): Bildungs- und Lehraufgabe:
+- [Anl. 43 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/157.md): Anlage 43
+- [Anl. 43 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/158.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 43 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/159.md): Lehrstoff der Vertiefung:
+- [Anl. 43 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/160.md): Lehrstoff:
+- [Anl. 44 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/161.md): Anlage 44
+- [Anl. 44 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/162.md): Lehrstoff:
+- [Anl. 44 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/163.md): Lehrstoff:
+- [Anl. 45 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/164.md): Anlage 45
+- [Anl. 45 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/165.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 45 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/166.md): Lehrstoff:
+- [Anl. 46 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/167.md): Anlage 46
+- [Anl. 46 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/168.md): Lehrstoff:
+- [Anl. 46 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/169.md): Lehrstoff:
+- [Anl. 46 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/170.md): Bildungs- und Lehraufgabe:
+- [Anl. 47 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/171.md): Anlage 47
+- [Anl. 47 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/172.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 47 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/173.md): Lehrstoff:
+- [Anl. 47 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/174.md): Bildungs- und Lehraufgabe:
+- [Anl. 48 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/175.md): Anlage 48
+- [Anl. 48 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/176.md): Lehrstoff:
+- [Anl. 48 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/177.md): Lehrstoff:
+- [Anl. 49 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/178.md): Anlage 49
+- [Anl. 49 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/179.md): Lehrstoff:
+- [Anl. 49 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/180.md): Lehrstoff der Vertiefung:
+- [Anl. 50 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/181.md): Anlage 50
+- [Anl. 50 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/182.md): Lehrstoff:
+- [Anl. 50 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/183.md): Lehrstoff:
+- [Anl. 50 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/184.md): Kompetenzbereich Stochastik
+- [Anl. 51 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/185.md): Anlage 51
+- [Anl. 51 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/186.md): Lehrstoff:
+- [Anl. 51 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/187.md): Lehrstoff:
+- [Anl. 51 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/188.md): Lehrstoff:
+- [Anl. 52 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/189.md): Anlage 52
+- [Anl. 52 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/190.md): Lehrstoff:
+- [Anl. 52 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/191.md): Lehrstoff der Vertiefung:
+- [Anl. 52 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/192.md): Lehrstoff:
+- [Anl. 53 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/193.md): Anlage 53
+- [Anl. 53 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/194.md): Lehrstoff:
+- [Anl. 53 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/195.md): Lehrstoff:
+- [Anl. 54 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/196.md): Anlage 54
+- [Anl. 54 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/197.md): Lehrstoff:
+- [Anl. 54 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/198.md): Lehrstoff:
+- [Anl. 55 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/199.md): Anlage 55
+- [Anl. 55 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/200.md): Lehrstoff:
+- [Anl. 55 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/201.md): Lehrstoff:
+- [Anl. 56 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/202.md): Anlage 56
+- [Anl. 56 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/203.md): XI. BESONDERE DIDAKTISCHE GRUNDSÄTZE FÜR DIE UNVERBINDLICHE ÜBUNG BEWEGUNG UND SPORT
+- [Anl. 56 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/204.md): Bildungs- und Lehraufgabe:
+- [Anl. 56 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/205.md): Lehrstoff:
+- [Anl. 57 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/206.md): Anlage 57
+- [Anl. 57 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/207.md): Lehrstoff:
+- [Anl. 57 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/208.md): Lehrstoff:
+- [Anl. 57 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/209.md): Lehrstoff:
+- [Anl. 58 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/210.md): Anlage 58
+- [Anl. 58 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/211.md): Lehrstoff:
+- [Anl. 58 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/212.md): Lehrstoff:
+- [Anl. 58 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/213.md): Lehrstoff:
+- [Anl. 59 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/214.md): Anlage 59
+- [Anl. 59 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/215.md): Lehrstoff:
+- [Anl. 59 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/216.md): Lehrstoff:
+- [Anl. 59 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/217.md): Kompetenzbereich Leistungsorientierte und spielerische Bewegungshandlungen
+- [Anl. 60 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/218.md): Anlage 60
+- [Anl. 60 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/219.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 60 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/220.md): Lehrstoff:
+- [Anl. 60 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/221.md): Kompetenzbereich Erlebnisorientierte Bewegungshandlungen
+- [Anl. 61 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/222.md): Anlage 61
+- [Anl. 61 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/223.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 61 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/224.md): Kompetenzbereich Unternehmensgründung und -führung
+- [Anl. 61 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/225.md): Lehrstoff:
+- [Anl. 64 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/226.md): Anlage 64
+- [Anl. 64 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/227.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 64 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/228.md): Lehrstoff:
+- [Anl. 64 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/229.md): Lehrstoff:
+- [Anl. 64 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/230.md): Lehrstoff:
+- [Anl. 65 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/231.md): Anlage 65
+- [Anl. 65 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/232.md): Lehrstoff:
+- [Anl. 65 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/233.md): Lehrstoff:
+- [Anl. 65 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/234.md): Kompetenzbereich Informationssysteme, Mensch und Gesellschaft
+- [Anl. 66 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/235.md): Anlage 66
+- [Anl. 66 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/236.md): Lehrstoff:
+- [Anl. 66 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/237.md): Lehrstoff der Vertiefung:
+- [Anl. 66 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/238.md): Lehrstoff:
+- [Anl. 67 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/239.md): Anlage 67
+- [Anl. 67 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/240.md): Lehrstoff:
+- [Anl. 67 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/241.md): Lehrstoff:
+- [Anl. 67 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/242.md): Lehrstoff:
+- [Anl. 68 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/243.md): Anlage 68
+- [Anl. 68 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/244.md): Lehrstoff:
+- [Anl. 68 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/245.md): Lehrstoff:
+- [Anl. 68 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/246.md): Lehrstoff:
+- [Anl. 69 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/247.md): Anlage 69
+- [Anl. 69 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/248.md): Lehrstoff:
+- [Anl. 69 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/249.md): Lehrstoff der Vertiefung:
+- [Anl. 70 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/250.md): Anlage 70
+- [Anl. 70 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/251.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 70 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/252.md): Lehrstoff:
+- [Anl. 71 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/253.md): Anlage 71
+- [Anl. 71 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/254.md): Lehrstoff:
+- [Anl. 71 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/255.md): Lehrstoff:
+- [Anl. 71 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/256.md): Bildungs- und Lehraufgabe:
+- [Anl. 72 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/257.md): Anlage 72
+- [Anl. 72 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/258.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 72 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/259.md): Lehrstoff:
+- [Anl. 72 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/260.md): Lehrstoff:
+- [Anl. 73 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/261.md): Anlage 73
+- [Anl. 73 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/262.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 73 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/263.md): Lehrstoff:
+- [Anl. 73 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/264.md): Lehrstoff:
+- [Anl. 73 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/265.md): Lehrstoff:
+- [Anl. 75 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/266.md): Anlage 75
+- [Anl. 75 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/267.md): Lehrstoff:
+- [Anl. 75 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/268.md): Lehrstoff:
+- [Anl. 75 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/269.md): Kompetenzbereich Gestaltende und darstellende Bewegungshandlungen
+- [Anl. 76 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/270.md): Anlage 76
+- [Anl. 76 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/271.md): Lehrstoff:
+- [Anl. 76 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/272.md): Lehrstoff der Vertiefung:
+- [Anl. 76 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/273.md): Lehrstoff:
+- [Anl. 77 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/274.md): Anlage 77
+- [Anl. 77 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/275.md): Lehrstoff:
+- [Anl. 77 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/276.md): Lehrstoff:
+- [Anl. 77 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/277.md)
+- [Anl. 78 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/278.md): Anlage 78
+- [Anl. 78 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/279.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 78 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/280.md): Lehrstoff:
+- [Anl. 78 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/281.md): Lehrstoff:
+- [Anl. 79 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/282.md): Anlage 79
+- [Anl. 79 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/283.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 79 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/284.md): Lehrstoff:
+- [Anl. 79 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/285.md)
+- [Anl. 80 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/286.md): Anlage 80
+- [Anl. 80 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/287.md): Lehrstoff:
+- [Anl. 80 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/288.md): Lehrstoff:
+- [Anl. 80 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/289.md): Lehrstoff:
+- [Anl. 80 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/290.md): Lehrstoff:
+- [Anl. 81 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/291.md): Anlage 81
+- [Anl. 81 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/292.md): Lehrstoff:
+- [Anl. 81 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/293.md): Lehrstoff:
+- [Anl. 81 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/294.md): Lehrstoff:
+- [Anl. 82 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/295.md): Anlage 82
+- [Anl. 82 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/296.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 82 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/297.md): Lehrstoff:
+- [Anl. 82 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/298.md): Lehrstoff:
+- [Anl. 84 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/299.md): Anlage 84
+- [Anl. 84 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/300.md): Kompetenzbereich Lernen und Arbeiten
+- [Anl. 84 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/301.md): Lehrstoff:
+- [Anl. 84 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/302.md): Lehrstoff:
+- [Anl. 85 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/303.md): Anlage 85
+- [Anl. 85 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/304.md): Lehrstoff:
+- [Anl. 85 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/305.md): Lehrstoff der Vertiefung:
+- [Anl. 86 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/306.md): Anlage 86
+- [Anl. 86 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/307.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 86 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/308.md): Lehrstoff:
+- [Anl. 86 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/309.md): Lehrstoff:
+- [Anl. 87 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/310.md): Anlage 87
+- [Anl. 87 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/311.md): Lehrstoff:
+- [Anl. 87 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/312.md): Lehrstoff:
+- [Anl. 87 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/313.md): Lehrstoff:
+- [Anl. 88 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/314.md): Anlage 88
+- [Anl. 88 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/315.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 88 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/316.md): Lehrstoff:
+- [Anl. 88 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/317.md): Lehrstoff:
+- [Anl. 88 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/318.md): Lehrstoff:
+- [Anl. 92 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/319.md): Anlage 92
+- [Anl. 92 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/320.md): Lehrstoff:
+- [Anl. 92 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/321.md): Lehrstoff:
+- [Anl. 92 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/322.md): Kompetenzbereich Stochastik
+- [Anl. 93 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/323.md): Anlage 93
+- [Anl. 93 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/324.md): Lehrstoff:
+- [Anl. 93 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/325.md): Lehrstoff der Vertiefung:
+- [Anl. 93 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/326.md): Lehrstoff:
+- [Anl. 94 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/327.md): Anlage 94
+- [Anl. 94 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/328.md): Lehrstoff:
+- [Anl. 94 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/329.md): Bildungs- und Lehraufgabe:
+- [Anl. 94 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/330.md): Lehrstoff:
+- [Anl. 95 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/331.md): Anlage 95
+- [Anl. 95 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/332.md): Lehrstoff:
+- [Anl. 95 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/333.md): Lehrstoff:
+- [Anl. 95 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/334.md): Lehrstoff:
+- [Anl. 96 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/335.md): Anlage 96
+- [Anl. 96 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/336.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 96 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/337.md): Lehrstoff:
+- [Anl. 96 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/338.md): Lehrstoff:
+- [Anl. 96 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/339.md): Lehrstoff:
+- [Anl. 96 (piece 6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/340.md): Bildungs- und Lehraufgabe:
+- [Anl. 97 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/341.md): Anlage 97
+- [Anl. 97 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/342.md): Lehrstoff:
+- [Anl. 97 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/343.md): Lehrstoff:
+- [Anl. 98 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/344.md): Anlage 98
+- [Anl. 98 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/345.md): Lehrstoff:
+- [Anl. 98 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/346.md): Lehrstoff:
+- [Anl. 98 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/347.md): Kompetenzbereich Projektpraktikum
+- [Anl. 98 (piece 5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/348.md): Lehrstoff:
+- [Anl. 99 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/349.md): Anlage 99
+- [Anl. 99 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/350.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 99 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/351.md): Lehrstoff:
+- [Anl. 99 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/352.md): Lehrstoff:
+- [Anl. 101 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/353.md): Anlage 101
+- [Anl. 101 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/354.md): Lehrstoff:
+- [Anl. 101 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/355.md): Lehrstoff:
+- [Anl. 101 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/356.md): Lehrstoff:
+- [Anl. 102 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/357.md): Anlage 102
+- [Anl. 102 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/358.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 102 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/359.md): Lehrstoff:
+- [Anl. 103 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/360.md): Anlage 103
+- [Anl. 103 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/361.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 103 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/362.md): Lehrstoff:
+- [Anl. 104 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/363.md): Anlage 104
+- [Anl. 104 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/364.md): Lehrstoff:
+- [Anl. 104 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/365.md): Lehrstoff:
+- [Anl. 104 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/366.md): UNVERBINDLICHE ÜBUNGEN
+- [Anl. 105 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/367.md): Anlage 105
+- [Anl. 105 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/368.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 105 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/369.md): Lehrstoff:
+- [Anl. 106 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/370.md): Anlage 106
+- [Anl. 106 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/371.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 106 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/372.md): Lehrstoff:
+- [Anl. 107 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/373.md): Anlage 107
+- [Anl. 107 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/374.md): Lehrstoff:
+- [Anl. 107 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/375.md): Lehrstoff:
+- [Anl. 107 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/376.md): Kompetenzbereich Gesundheitsorientierte und ausgleichende Bewegungshandlungen
+- [Anl. 108 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/377.md): Anlage 108
+- [Anl. 108 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/378.md): Lehrstoff:
+- [Anl. 108 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/379.md): Lehrstoff:
+- [Anl. 108 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/380.md): Lehrstoff:
+- [Anl. 109 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/381.md): Anlage 109
+- [Anl. 109 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/382.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 109 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/383.md): Kompetenzbereich Unternehmensgründung und -führung
+- [Anl. 109 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/384.md): Lehrstoff:
+- [Anl. 110 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/385.md): Anlage 110
+- [Anl. 110 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/386.md): Lehrstoff:
+- [Anl. 110 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/387.md): Lehrstoff:
+- [Anl. 110 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/388.md): Lehrstoff:
+- [Anl. 111 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/389.md): Anlage 111
+- [Anl. 111 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/390.md): Lehrstoff:
+- [Anl. 111 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/391.md): Kompetenzbereich Chemische Technologie
+- [Anl. 111 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/392.md): Bildungs- und Lehraufgabe:
+- [Anl. 112 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/393.md): Anlage 112
+- [Anl. 112 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/394.md): Lehrstoff:
+- [Anl. 112 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/395.md): Lehrstoff:
+- [Anl. 112 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/396.md): Lehrstoff:
+- [Anl. 113 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/397.md): Anlage 113
+- [Anl. 113 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/398.md): Lehrstoff:
+- [Anl. 113 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/399.md): Lehrstoff:
+- [Anl. 113 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/400.md): ANGEWANDTE INFORMATIK
+- [Anl. 114 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/401.md): Anlage 114
+- [Anl. 114 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/402.md): Lehrstoff:
+- [Anl. 114 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/403.md): Lehrstoff:
+- [Anl. 114 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/404.md): Lehrstoff:
+- [Anl. 115 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/405.md): Anlage 115
+- [Anl. 115 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/406.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 115 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/407.md): Lehrstoff:
+- [Anl. 116 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/408.md): Anlage 116
+- [Anl. 116 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/409.md): Lehrstoff:
+- [Anl. 116 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/410.md): Lehrstoff:
+- [Anl. 116 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/411.md): Bildungs- und Lehraufgabe:
+- [Anl. 117 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/412.md): Anlage 117
+- [Anl. 117 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/413.md): Lehrstoff:
+- [Anl. 117 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/414.md): Lehrstoff:
+- [Anl. 117 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/415.md): Kompetenzbereich Schreiben im Kompetenzniveau B1
+- [Anl. 120 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/416.md): Anlage 120
+- [Anl. 120 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/417.md): Lehrstoff:
+- [Anl. 120 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/418.md): Lehrstoff:
+- [Anl. 120 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/419.md): Lehrstoff:
+- [Anl. 121 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/420.md): Anlage 121
+- [Anl. 121 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/421.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 121 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/422.md): Lehrstoff:
+- [Anl. 121 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/423.md): Lehrstoff:
+- [Anl. 122 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/424.md): Anlage 122
+- [Anl. 122 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/425.md): Lehrstoff:
+- [Anl. 122 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/426.md): Kompetenzbereich Prophylaktische Schädlingsbekämpfung
+- [Anl. 122 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/427.md): Kompetenzbereich Gestaltende und darstellende Bewegungshandlungen
+- [Anl. 125 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/428.md): Anlage 125
+- [Anl. 125 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/429.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 125 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/430.md): Lehrstoff:
+- [Anl. 126 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/431.md): Anlage 126
+- [Anl. 126 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/432.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 126 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/433.md): Lehrstoff:
+- [Anl. 127 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/434.md): Anlage 127
+- [Anl. 127 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/435.md): Lehrstoff:
+- [Anl. 127 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/436.md): Lehrstoff der Vertiefung:
+- [Anl. 127 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/437.md): Lehrstoff:
+- [Anl. 128 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/438.md): Anlage 128
+- [Anl. 128 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/439.md): Lehrstoff:
+- [Anl. 128 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/440.md): Lehrstoff:
+- [Anl. 128 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/441.md): Lehrstoff:
+- [Anl. 129 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/442.md): Anlage 129
+- [Anl. 129 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/443.md): Lehrstoff:
+- [Anl. 129 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/444.md): Lehrstoff:
+- [Anl. 129 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/445.md): Lehrstoff:
+- [Anl. 130 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/446.md): Anlage 130
+- [Anl. 130 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/447.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 130 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/448.md): Kompetenzbereich Geschäftsprozesse
+- [Anl. 130 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/449.md): ANGEWANDTE MATHEMATIK
+- [Anl. 131 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/450.md): Anlage 131
+- [Anl. 131 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/451.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 131 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/452.md): BETRIEBSWIRTSCHAFTLICHES PROJEKTPRAKTIKUM
+- [Anl. 131 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/453.md): Kompetenzbereich Lesen
+- [Anl. 132 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/454.md): Anlage 132
+- [Anl. 132 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/455.md): Lehrstoff:
+- [Anl. 132 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/456.md): Lehrstoff:
+- [Anl. 132 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/457.md): Lehrstoff:
+- [Anl. 133 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/458.md): Anlage 133
+- [Anl. 133 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/459.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 133 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/460.md): Lehrstoff:
+- [Anl. 133 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/461.md): Lehrstoff:
+- [Anl. 134 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/462.md): Anlage 134
+- [Anl. 134 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/463.md): Lehrstoff:
+- [Anl. 134 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/464.md): Lehrstoff der Vertiefung:
+- [Anl. 134 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/465.md): Lehrstoff:
+- [Anl. 136 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/466.md): Anlage 136
+- [Anl. 136 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/467.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 136 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/468.md): Lehrstoff:
+- [Anl. 136 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/469.md): Lehrstoff:
+- [Anl. 137 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/470.md): Anlage 137
+- [Anl. 137 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/471.md): Lehrstoff:
+- [Anl. 137 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/472.md): Lehrstoff:
+- [Anl. 137 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/473.md): Kompetenzbereich Lesen im Kompetenzniveau A2
+- [Anl. 138 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/474.md): Anlage 138
+- [Anl. 138 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/475.md): Lehrstoff:
+- [Anl. 138 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/476.md): Kompetenzbereich Stuck-, Putz-, Wärmedämm- und Gerüstarbeiten
+- [Anl. 138 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/477.md): Lehrstoff:
+- [Anl. 139 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/478.md): Anlage 139
+- [Anl. 139 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/479.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 139 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/480.md): Lehrstoff:
+- [Anl. 139 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/481.md): Lehrstoff:
+- [Anl. 140 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/482.md): Anlage 140
+- [Anl. 140 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/483.md): Lehrstoff:
+- [Anl. 140 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/484.md): Lehrstoff:
+- [Anl. 140 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/485.md): Lehrstoff:
+- [Anl. 141 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/486.md): Anlage 141
+- [Anl. 141 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/487.md): Lehrstoff:
+- [Anl. 141 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/488.md): Lehrstoff:
+- [Anl. 141 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/489.md): Lehrstoff:
+- [Anl. 142 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/490.md): Anlage 142
+- [Anl. 142 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/491.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 142 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/492.md): Lehrstoff:
+- [Anl. 142 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/493.md): Lehrstoff:
+- [Anl. 143 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/494.md): Anlage 143
+- [Anl. 143 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/495.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 143 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/496.md): Lehrstoff:
+- [Anl. 143 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/497.md): Lehrstoff:
+- [Anl. 144 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/498.md): Anlage 144
+- [Anl. 144 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/499.md): Lehrstoff:
+- [Anl. 144 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/500.md): Lehrstoff:
+- [Anl. 144 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/501.md): Lehrstoff:
+- [Anl. 146 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/502.md): Anlage 146
+- [Anl. 146 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/503.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 146 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/504.md): Lehrstoff:
+- [Anl. 146 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/505.md): Lehrstoff:
+- [Anl. 147 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/506.md): Anlage 147
+- [Anl. 147 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/507.md): Lehrstoff:
+- [Anl. 147 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/508.md): Lehrstoff:
+- [Anl. 147 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/509.md): Lehrstoff:
+- [Anl. 148 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/510.md): Anlage 148
+- [Anl. 148 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/511.md): Lehrstoff:
+- [Anl. 148 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/512.md): Lehrstoff:
+- [Anl. 148 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/513.md): Lehrstoff:
+- [Anl. 149 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/514.md): Anlage 149
+- [Anl. 149 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/515.md): Lehrstoff:
+- [Anl. 149 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/516.md): Lehrstoff:
+- [Anl. 149 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/517.md): Kompetenzbereich Gestaltende und darstellende Bewegungshandlungen
+- [Anl. 150 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/518.md): Anlage 150
+- [Anl. 150 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/519.md): Lehrstoff:
+- [Anl. 150 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/520.md): Lehrstoff:
+- [Anl. 150 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/521.md): Lehrstoff:
+- [Anl. 151 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/522.md): Anlage 151
+- [Anl. 151 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/523.md): Lehrstoff:
+- [Anl. 151 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/524.md): Lehrstoff:
+- [Anl. 151 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/525.md): Kompetenzbereich Sprechen im Kompetenzniveau B1
+- [Anl. 152 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/526.md): Anlage 152
+- [Anl. 152 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/527.md): Lehrstoff:
+- [Anl. 152 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/528.md): Lehrstoff:
+- [Anl. 152 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/529.md): Lehrstoff:
+- [Anl. 153 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/530.md): Anlage 153
+- [Anl. 153 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/531.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 153 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/532.md): Lehrstoff der Vertiefung:
+- [Anl. 154 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/533.md): Anlage 154
+- [Anl. 154 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/534.md): Lehrstoff:
+- [Anl. 154 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/535.md): Lehrstoff:
+- [Anl. 154 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/536.md)
+- [Anl. 155 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/537.md): Anlage 155
+- [Anl. 155 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/538.md): Lehrstoff:
+- [Anl. 155 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/539.md): Lehrstoff:
+- [Anl. 155 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/540.md): Lehrstoff:
+- [Anl. 156 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/541.md): Anlage 156
+- [Anl. 156 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/542.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 156 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/543.md): Lehrstoff:
+- [Anl. 156 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/544.md): Bildungs- und Lehraufgabe:
+- [Anl. 157 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/545.md): Anlage 157
+- [Anl. 157 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/546.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 157 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/547.md): Lehrstoff:
+- [Anl. 157 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/548.md): Lehrstoff:
+- [Anl. 158 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/549.md): Anlage 158
+- [Anl. 158 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/550.md): Lehrstoff:
+- [Anl. 158 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/551.md): Lehrstoff:
+- [Anl. 158 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/552.md): Lehrstoff:
+- [Anl. 159 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/553.md): Anlage 159
+- [Anl. 159 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/554.md): Lehrstoff:
+- [Anl. 159 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/555.md): Lehrstoff:
+- [Anl. 160 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/556.md): Anlage 160
+- [Anl. 160 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/557.md): Lehrstoff:
+- [Anl. 160 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/558.md): Lehrstoff:
+- [Anl. 160 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/559.md): Bildungs- und Lehraufgabe:
+- [Anl. 161 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/560.md): Anlage 161
+- [Anl. 161 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/561.md): Lehrstoff:
+- [Anl. 161 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/562.md): Lehrstoff der Vertiefung:
+- [Anl. 162 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/563.md): Anlage 162
+- [Anl. 162 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/564.md): XI. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 162 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/565.md): Lehrstoff der Vertiefung:
+- [Anl. 163 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/566.md): Anlage 163
+- [Anl. 163 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/567.md): Lehrstoff:
+- [Anl. 163 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/568.md): Lehrstoff:
+- [Anl. 163 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/569.md): Lehrstoff:
+- [Anl. 164 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/570.md): Anlage 164
+- [Anl. 164 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/571.md): Lehrstoff:
+- [Anl. 164 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/572.md): Lehrstoff:
+- [Anl. 164 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/573.md): Kompetenzbereich Informationssysteme, Mensch und Gesellschaft
+- [Anl. 165 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/574.md): Anlage 165
+- [Anl. 165 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/575.md): Lehrstoff:
+- [Anl. 165 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/576.md): Lehrstoff der Vertiefung:
+- [Anl. 165 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/577.md): Lehrstoff:
+- [Anl. 166 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/578.md): Anlage 166
+- [Anl. 166 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/579.md): Lehrstoff:
+- [Anl. 166 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/580.md): Lehrstoff:
+- [Anl. 166 (piece 4) to Anl. 167 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/581.md): Anlage 167
+- [Anl. 167 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/582.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 167 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/583.md): Lehrstoff:
+- [Anl. 168 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/584.md): Anlage 168
+- [Anl. 168 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/585.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 168 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/586.md): Lehrstoff:
+- [Anl. 168 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/587.md): Lehrstoff:
+- [Anl. 170 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/588.md): Anlage 170
+- [Anl. 170 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/589.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 170 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/590.md): Kompetenzbereich Herstellung von Spirituosen
+- [Anl. 171 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/591.md): Anlage 171
+- [Anl. 171 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/592.md): Lehrstoff:
+- [Anl. 171 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/593.md): Lehrstoff:
+- [Anl. 171 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/594.md): Lehrstoff:
+- [Anl. 172 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/595.md): Anlage 172
+- [Anl. 172 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/596.md): X. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
+- [Anl. 172 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/597.md): Lehrstoff der Vertiefung:
+- [Anl. 172 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/598.md): Lehrstoff:
+- [Anl. 173 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/599.md): Anlage 173
+- [Anl. 173 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/600.md): Lehrstoff:
+- [Anl. 173 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/601.md): Lehrstoff:
+- [Anl. 173 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/602.md): Lehrstoff:
+- [Anl. 174 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/603.md): Anlage 174
+- [Anl. 174 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/604.md): Lehrstoff:
+- [Anl. 174 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/605.md): Lehrstoff:
+- [Anl. 174 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/606.md): Lehrstoff:
+- [Anl. 175 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/607.md): Anlage 175
+- [Anl. 175 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/608.md): Lehrstoff:
+- [Anl. 175 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/609.md): Lehrstoff:
+- [Anl. 175 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/610.md): Kompetenzbereich Tabellenkalkulation und Datenbanken
+- [Anl. 176 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/611.md): Anlage 176
+- [Anl. 176 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/612.md): Lehrstoff:
+- [Anl. 176 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/613.md): Lehrstoff:
+- [Anl. 176 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/614.md): FÖRDERUNTERRICHT
+- [Anl. 177 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/615.md): Anlage 177
+- [Anl. 177 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/616.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 177 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/617.md): Lehrstoff:
+- [Anl. 177 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/618.md): Lehrstoff:
+- [Anl. 178 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/619.md): Anlage 178
+- [Anl. 178 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/620.md): Lehrstoff:
+- [Anl. 178 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/621.md): Lehrstoff der Vertiefung:
+- [Anl. 178 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/622.md): Lehrstoff:
+- [Anl. 179 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/623.md): Anlage 179
+- [Anl. 179 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/624.md): Lehrstoff:
+- [Anl. 179 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/625.md): Lehrstoff:
+- [Anl. 179 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/626.md): Kompetenzbereich Schreiben im Kompetenzniveau B1
+- [Anl. 180 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/627.md): Anlage 180
+- [Anl. 180 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/628.md): Lehrstoff:
+- [Anl. 180 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/629.md): Lehrstoff:
+- [Anl. 180 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/630.md): Lehrstoff:
+- [Anl. 181 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/631.md): Anlage 181
+- [Anl. 181 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/632.md): Lehrstoff:
+- [Anl. 181 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/633.md): BETRIEBSWIRTSCHAFTLICHES PROJEKTPRAKTIKUM
+- [Anl. 181 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/634.md): Lehrstoff:
+- [Anl. 182 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/635.md): Anlage 182
+- [Anl. 182 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/636.md): Lehrstoff:
+- [Anl. 182 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/637.md): Lehrstoff:
+- [Anl. 182 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/638.md): Kompetenzbereich Textverarbeitung, Präsentation und Kommunikation
+- [Anl. 183 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/639.md): Anlage 183
+- [Anl. 183 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/640.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 183 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/641.md): Lehrstoff:
+- [Anl. 184 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/642.md): Anlage 184
+- [Anl. 184 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/643.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 184 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/644.md): Lehrstoff:
+- [Anl. 185 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/645.md): Anlage 185
+- [Anl. 185 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/646.md): Lehrstoff:
+- [Anl. 185 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/647.md): Lehrstoff:
+- [Anl. 185 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/648.md): Lehrstoff:
+- [Anl. 186 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/649.md): Anlage 186
+- [Anl. 186 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/650.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 186 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/651.md): Lehrstoff:
+- [Anl. 187 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/652.md): Anlage 187
+- [Anl. 187 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/653.md): Lehrstoff:
+- [Anl. 187 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/654.md): Lehrstoff:
+- [Anl. 187 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/655.md): Bildungs- und Lehraufgabe:
+- [Anl. 188 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/656.md): Anlage 188
+- [Anl. 188 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/657.md): Lehrstoff:
+- [Anl. 188 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/658.md): Lehrstoff:
+- [Anl. 188 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/659.md): Lehrstoff:
+- [Anl. 189 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/660.md): Anlage 189
+- [Anl. 189 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/661.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 189 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/662.md): Lehrstoff:
+- [Anl. 190 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/663.md): Anlage 190
+- [Anl. 190 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/664.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 190 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/665.md): Kompetenzbereich Präparationstechniken
+- [Anl. 190 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/666.md): Lehrstoff:
+- [Anl. 191 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/667.md): Anlage 191
+- [Anl. 191 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/668.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 191 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/669.md): Lehrstoff:
+- [Anl. 191 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/670.md): Lehrstoff:
+- [Anl. 192 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/671.md): Anlage 192
+- [Anl. 192 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/672.md): Lehrstoff:
+- [Anl. 192 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/673.md): Lehrstoff:
+- [Anl. 192 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/674.md): Kompetenzbereich Gesundheitsorientierte und ausgleichende Bewegungshandlungen
+- [Anl. 193 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/675.md): Anlage 193
+- [Anl. 193 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/676.md): Lehrstoff:
+- [Anl. 193 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/677.md): Bildungs- und Lehraufgabe:
+- [Anl. 193 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/678.md): Lehrstoff:
+- [Anl. 194 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/679.md): Anlage 194
+- [Anl. 194 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/680.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 194 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/681.md): Bildungs- und Lehraufgabe:
+- [Anl. 194 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/682.md)
+- [Anl. 195 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/683.md): Anlage 195
+- [Anl. 195 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/684.md): Lehrstoff:
+- [Anl. 195 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/685.md): Lehrstoff:
+- [Anl. 195 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/686.md): Lehrstoff:
+- [Anl. 196 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/687.md): Anlage 196
+- [Anl. 196 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/688.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 196 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/689.md): BETRIEBSWIRTSCHAFTLICHES PROJEKTPRAKTIKUM
+- [Anl. 196 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/690.md): Kompetenzbereich Gestaltende und darstellende Bewegungshandlungen
+- [Anl. 197 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/691.md): Anlage 197
+- [Anl. 197 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/692.md): Lehrstoff:
+- [Anl. 197 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/693.md): Lehrstoff:
+- [Anl. 197 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/694.md)
+- [Anl. 198 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/695.md): Anlage 198
+- [Anl. 198 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/696.md): Lehrstoff:
+- [Anl. 198 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/697.md): Lehrstoff:
+- [Anl. 198 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/698.md): Lehrstoff:
+- [Anl. 199 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/699.md): Anlage 199
+- [Anl. 199 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/700.md): Lehrstoff:
+- [Anl. 199 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/701.md): Lehrstoff:
+- [Anl. 199 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/702.md): Lehrstoff:
+- [Anl. 200 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/703.md): Anlage 200
+- [Anl. 200 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/704.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 200 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/705.md): Lehrstoff der Vertiefung:
+- [Anl. 200 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/706.md): Lehrstoff:
+- [Anl. 201 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/707.md): Anlage 201
+- [Anl. 201 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/708.md): Lehrstoff:
+- [Anl. 201 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/709.md): Lehrstoff:
+- [Anl. 201 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/710.md): Lehrstoff:
+- [Anl. 202 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/711.md): Anlage 202
+- [Anl. 202 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/712.md): Lehrstoff:
+- [Anl. 202 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/713.md): Lehrstoff:
+- [Anl. 202 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/714.md): Kompetenzbereich Hören im Kompetenzniveau A1
+- [Anl. 203 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/715.md): Anlage 203
+- [Anl. 203 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/716.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 203 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/717.md): Lehrstoff:
+- [Anl. 203 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/718.md): Lehrstoff:
+- [Anl. 204 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/719.md): Anlage 204
+- [Anl. 204 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/720.md): Lehrstoff:
+- [Anl. 204 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/721.md): Lehrstoff:
+- [Anl. 204 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/722.md): Lehrstoff:
+- [Anl. 205 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/723.md): Anlage 205
+- [Anl. 205 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/724.md): Lehrstoff:
+- [Anl. 205 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/725.md): Lehrstoff:
+- [Anl. 206 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/726.md): Anlage 206
+- [Anl. 206 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/727.md): Lehrstoff:
+- [Anl. 206 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/728.md): Zusätzliche Spezifikationen für den Schwerpunkt Betriebstechnik:
+- [Anl. 206 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/729.md): Lehrstoff:
+- [Anl. 207 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/730.md): Anlage 207
+- [Anl. 207 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/731.md): Lehrstoff:
+- [Anl. 207 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/732.md): Lehrstoff:
+- [Anl. 207 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/733.md): Lehrstoff:
+- [Anl. 208 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/734.md): Anlage 208
+- [Anl. 208 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/735.md): Lehrstoff:
+- [Anl. 208 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/736.md): Lehrstoff:
+- [Anl. 208 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/737.md): Lehrstoff:
+- [Anl. 209 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/738.md): Anlage 209
+- [Anl. 209 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/739.md): Lehrstoff:
+- [Anl. 209 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/740.md): Lehrstoff:
+- [Anl. 209 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/741.md): Lehrstoff:
+- [Anl. 210 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/742.md): Anlage 210
+- [Anl. 210 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/743.md): Lehrstoff:
+- [Anl. 210 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/744.md): Lehrstoff:
+- [Anl. 210 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/745.md): Kompetenzbereich Lesen
+- [Anl. 211 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/746.md): Anlage 211
+- [Anl. 211 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/747.md): Lehrstoff:
+- [Anl. 211 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/748.md): Lehrstoff:
+- [Anl. 211 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/749.md): Lehrstoff:
+- [Anl. 212 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/750.md): Anlage 212
+- [Anl. 212 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/751.md): Lehrstoff:
+- [Anl. 212 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/752.md): Lehrstoff:
+- [Anl. 212 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/753.md): Lehrstoff:
+- [Anl. 213 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/754.md): Anlage 213
+- [Anl. 213 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/755.md): Lehrstoff:
+- [Anl. 213 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/756.md): Lehrstoff:
+- [Anl. 213 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/757.md): Lehrstoff:
+- [Anl. 214 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/758.md): Anlage 214
+- [Anl. 214 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/759.md): Lehrstoff:
+- [Anl. 214 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/760.md): Lehrstoff:
+- [Anl. 214 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/761.md): Lehrstoff:
+- [Anl. 215 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/762.md): Anlage 215
+- [Anl. 215 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/763.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 215 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/764.md): BETRIEBSWIRTSCHAFTLICHES PROJEKTPRAKTIKUM
+- [Anl. 215 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/765.md): Bildungs- und Lehraufgabe:
+- [Anl. 216 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/766.md): Anlage 216
+- [Anl. 216 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/767.md): Lehrstoff:
+- [Anl. 216 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/768.md): Lehrstoff:
+- [Anl. 216 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/769.md): Lehrstoff:
+- [Anl. 217 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/770.md): Anlage 217
+- [Anl. 217 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/771.md): Lehrstoff:
+- [Anl. 217 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/772.md): Lehrstoff:
+- [Anl. 217 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/773.md): Lehrstoff:
+- [Anl. 218 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/774.md): Anlage 218
+- [Anl. 218 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/775.md): Lehrstoff:
+- [Anl. 218 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/776.md): Lehrstoff:
+- [Anl. 218 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/777.md): Lehrstoff:
+- [Anl. 219 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/778.md): Anlage 219
+- [Anl. 219 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/779.md): Lehrstoff:
+- [Anl. 219 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/780.md): Lehrstoff:
+- [Anl. 219 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/781.md): Lehrstoff:
+- [Anl. 220 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/782.md): Anlage 220
+- [Anl. 220 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/783.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 220 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/784.md): Lehrstoff:
+- [Anl. 220 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/785.md): Lehrstoff:
+- [Anl. 221 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/786.md): Anlage 221
+- [Anl. 221 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/787.md): Lehrstoff:
+- [Anl. 221 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/788.md): Lehrstoff:
+- [Anl. 221 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/789.md): Lehrstoff:
+- [Anl. 222 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/790.md): Anlage 222
+- [Anl. 222 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/791.md): Lehrstoff:
+- [Anl. 222 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/792.md): Lehrstoff:
+- [Anl. 222 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/793.md): Lehrstoff:
+- [Anl. 223 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/794.md): Anlage 223
+- [Anl. 223 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/795.md): Lehrstoff:
+- [Anl. 223 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/796.md): Lehrstoff:
+- [Anl. 223 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/797.md): Lehrstoff:
+- [Anl. 224 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/798.md): Anlage 224
+- [Anl. 224 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/799.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 224 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/800.md): Lehrstoff:
+- [Anl. 224 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/801.md): Lehrstoff:
+- [Anl. 225 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/802.md): Anlage 225
+- [Anl. 225 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/803.md): Lehrstoff:
+- [Anl. 225 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/804.md): Lehrstoff:
+- [Anl. 225 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/805.md): Kompetenzbereich Gestaltende und darstellende Bewegungshandlungen
+- [Anl. 226 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/806.md): Anlage 226
+- [Anl. 226 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/807.md): Lehrstoff:
+- [Anl. 226 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/808.md): Lehrstoff:
+- [Anl. 226 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/809.md): Lehrstoff:
+- [Anl. 227 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/810.md): Anlage 227
+- [Anl. 227 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/811.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 227 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/812.md): Kompetenzbereich Unternehmensgründung und -führung
+- [Anl. 227 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/813.md): Lehrstoff:
+- [Anl. 228 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/814.md): Anlage 228
+- [Anl. 228 (piece 2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/815.md): Kompetenzbereich Leben in der Gesellschaft
+- [Anl. 228 (piece 3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/816.md): Lehrstoff:
+- [Anl. 228 (piece 4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/817.md): Lehrstoff:
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,0 +1,13 @@
+# Netzreserve-Verordnung
+
+Ordinance, first published BGBl. II Nr. 35/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013112) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/netzreserve-verordnung.md)
+
+**Enacted changes:** § 1 (until 2031-12-30), § 2 (until 2031-12-30), § 3 (until 2031-12-30), § 4 (until 2031-12-30), § 5 (until 2031-12-30), § 6 (until 2031-12-30), § 7 (until 2031-12-30), § 8 (until 2031-12-30), § 9 (until 2031-12-30)
+
+Open the part you need:
+
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/netzreserve-verordnung/1.md): Regelungsgegenstand · Besondere Begriffsbestimmungen für die Netzreserve sowie Toleranzbandbreite · Anzeigepflichten gemäß § 143 ElWG · Jährliche Ausschreibung · Ausschreibungen über die Flexibilitätsplattform · Stilllegungsverbot gemäß § 145 ElWG
+- [§ 7 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/netzreserve-verordnung/2.md): Monitoring · Übergangsbestimmungen · Inkrafttreten
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

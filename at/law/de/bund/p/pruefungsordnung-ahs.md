@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die öffentlichen und mit Öffentlichkeitsrecht ausgestatteten allgemein bildenden höheren Schulen (einschließlich der Sonderformen, ausgenommen die als Sonderformen für Berufstätige geführten Schulen) und regelt die Durchführung der Reifeprüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40266113","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40266113","since":"2024-11-01","next_from":"2029-09-01","next_id":"NOR40266133","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **Formen und Umfang der Reifeprüfung**
 § 2. (1) Die Reifeprüfung besteht am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung, am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung sowie am Werkschulheim aus einer Vorprüfung und einer Hauptprüfung, an den übrigen Formen aus einer Hauptprüfung.
@@ -316,7 +316,7 @@ Anm. 1: Die Novellierungsanordnung Art. 1 Z 1 der Novelle BGBl. II Nr. 297/2024 
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40266125","since":"2024-11-01","amended_by":"BGBl. II Nr. 297/2024"} -->
+<!-- {"label":"§ 27","id":"NOR40266125","since":"2024-11-01","until":"2029-08-31","next_from":"2029-09-01","next_id":"NOR40266134","amended_by":"BGBl. II Nr. 297/2024"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**

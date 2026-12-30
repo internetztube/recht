@@ -77,7 +77,7 @@ language_status: "official"
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40273751","since":"2026-01-01","amended_by":"BGBl. I Nr. 112/2025"} -->
+<!-- {"label":"§ 10","id":"NOR40273751","since":"2026-01-01","until":"2033-12-31","next_from":"2034-01-01","next_id":"NOR40273755","amended_by":"BGBl. I Nr. 112/2025"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
 - 1. in Streitigkeiten über Besitzstörungsklagen, sofern sie nicht unter Z 1a fallen, mit 800 Euro;

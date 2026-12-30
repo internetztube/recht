@@ -1,0 +1,32 @@
+# Bildung des Standesamtsverbandes Bezirk Jennersdorf und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-JENNERSD)
+
+State law, first published LGBl. Nr. 98/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-jennersd.md)
+
+## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-JENNERSD
+**§ 1**
+(1) Die Gemeinden
+Deutsch Kaltenbrunn,
+Eltendorf,
+Heiligenkreuz im Lafnitztal
+Jennersdorf,
+Königsdorf,
+Minihof-Liebau,
+Mogersdorf,
+Mühlgraben,
+Neuhaus am Klausenbach,
+Rudersdorf,
+Sankt Martin an der Raab und
+Weichselbaum
+werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den Standesämtern obliegenden Aufgaben zu einem Gemeindeverband (Standesamtsverband) vereinigt.
+(2) Der Standesamtsverband nach Abs. 1 und der kraft gesetzlicher Anordnung des § 47 Abs. 1 des Staatsbürgerschaftsgesetzes 1985, BGBl. Nr. 311/1985, in der Fassung des Gesetzes BGBl. I Nr. 61/2018, gebildete Staatsbürgerschaftsverband werden als zusammengeschlossener Standesamts- und Staatsbürgerschaftsverband (§ 5 Abs. 5 des Personenstandsgesetzes 2013) geführt.
+(3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Bezirk Jennersdorf“ und hat seinen Sitz in Jennersdorf.
+Version since 2025-01-01 (LGBl. Nr. 112/2024)
+
+## § 2 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-JENNERSD
+**§ 2**
+(1) Diese Verordnung tritt am 1. Jänner 2020 in Kraft.
+(2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 112/2024 tritt mit 1. Jänner 2025 in Kraft.
+Version since 2025-01-01 (LGBl. Nr. 112/2024)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

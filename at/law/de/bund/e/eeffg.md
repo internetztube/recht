@@ -916,7 +916,7 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 (4) Die Bestimmungen des Bundesstatistikgesetzes 2000 über das Statistikgeheimnis sind bei der Erfüllung der Aufgaben nach Abs. 1 bis 3 von der Bundesanstalt „Statistik Österreich“ anzuwenden.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40261162","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
+<!-- {"label":"§ 74","id":"NOR40261162","since":"2024-04-18","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40253302","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **8. Abschnitt**
 **Übergangsbestimmungen**
@@ -926,7 +926,7 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 (3) Die Verpflichtung für juristische Personen des öffentlichen Rechts gemäß § 42 in Verbindung mit § 37 Z 34, deren vorrangiger Zweck auf wirtschaftliche Tätigkeit ausgerichtet ist, beginnt mit 1. Jänner 2025.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40253293","since":"2023-06-15","amended_by":"BGBl. I Nr. 59/2023"} -->
+<!-- {"label":"§ 75","id":"NOR40253293","since":"2023-06-15","until":"2026-12-31","amended_by":"BGBl. I Nr. 59/2023"} -->
 
 **Übergangsbestimmungen für die Kalenderjahre 2021, 2022 und 2023**
 § 75. (1) Fällt die Meldepflicht gemäß § 74 Abs. 1 auf einen Zeitraum vor Inkrafttreten dieses Bundesgesetzes oder bis zum Ende des Kalenderjahres 2023, hat die Meldung spätestens bis 30. November des dem Inkrafttreten folgenden Kalenderjahres zu erfolgen. Verpflichtete Unternehmen können für den Zeitraum vor Inkrafttreten dieses Bundesgesetzes ordnungsgemäß durchgeführte Energieaudits oder Managementsysteme gemäß §§ 9, 17 und 18 und Anhang II in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 melden. Für die Berechnung der nächsten Meldung ist bei diesen Unternehmen das Kalenderjahr 2023 heranzuziehen.
@@ -940,7 +940,7 @@ an die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovatio
 (9) Bis zum Inkrafttreten des § 59 Abs. 1 sind sämtliche Meldungen und sonstige Anbringen an die E-Control unter Verwendung der von der E-Control vorgegebenen Formate elektronisch zu übermitteln.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40261166","since":"2024-04-18","amended_by":"BGBl. I Nr. 29/2024"} -->
+<!-- {"label":"§ 76","id":"NOR40261166","since":"2024-04-18","until":"2026-12-31","next_from":"2027-01-01","next_id":"NOR40253303","amended_by":"BGBl. I Nr. 29/2024"} -->
 
 **Übergangsbestimmungen für Energiedienstleisterinnen und Energiedienstleister**
 § 76. (1) Die E-Control hat die im Register der nationalen Energieeffizienz-Monitoringstelle gemäß § 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2020 eingetragenen Energiedienstleisterinnen und Energiedienstleister in die elektronische Liste gemäß § 45 zu übernehmen.
