@@ -2,9 +2,9 @@
 
 [Festlegung von Obergrenzen für Honorarsätze für an geförderten Familienberatungsstellen tätige Berater/innen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-von-obergrenzen-fuer-honorarsaetze-fuer.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012503&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012503&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 2024-01-18 (BGBl. II Nr. 14/2024): [Festlegung von Obergrenzen für Honorarsätze für an geförderten Familienberatungsstellen tätige Berater/innen as it stood](https://raw.githubusercontent.com/internetztube/recht/e04bd43227625960d80203735086a94027458ebc/at/law/de/bund/f/festlegung-von-obergrenzen-fuer-honorarsaetze-fuer.md)
+- from 2024-01-18 (BGBl. II Nr. 14/2024): [Festlegung von Obergrenzen für Honorarsätze für an geförderten Familienberatungsstellen tätige Berater/innen as it stood](https://raw.githubusercontent.com/internetztube/recht/e04bd43227625960d80203735086a94027458ebc/at/law/de/bund/f/festlegung-von-obergrenzen-fuer-honorarsaetze-fuer.md) · [what changed](https://github.com/internetztube/recht/commit/e04bd43227625960d80203735086a94027458ebc.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

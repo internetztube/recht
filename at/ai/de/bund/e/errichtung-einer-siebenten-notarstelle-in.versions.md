@@ -2,9 +2,9 @@
 
 [Errichtung einer siebenten Notarstelle in Klagenfurt, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-siebenten-notarstelle-in.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003644&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003644&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 1998-08-20 (BGBl. II Nr. 275/1998): [Errichtung einer siebenten Notarstelle in Klagenfurt as it stood](https://raw.githubusercontent.com/internetztube/recht/297470728af48c35e88427f16a2a145ae84891f3/at/law/de/bund/e/errichtung-einer-siebenten-notarstelle-in.md)
+- from 1998-08-20 (BGBl. II Nr. 275/1998): [Errichtung einer siebenten Notarstelle in Klagenfurt as it stood](https://raw.githubusercontent.com/internetztube/recht/297470728af48c35e88427f16a2a145ae84891f3/at/law/de/bund/e/errichtung-einer-siebenten-notarstelle-in.md) · [what changed](https://github.com/internetztube/recht/commit/297470728af48c35e88427f16a2a145ae84891f3.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

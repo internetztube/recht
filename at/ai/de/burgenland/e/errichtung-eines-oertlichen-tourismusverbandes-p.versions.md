@@ -2,9 +2,9 @@
 
 [ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-P, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-p.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000448&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000448&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 1996-12-24 (LGBl. Nr. 85/1996): [ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-P as it stood](https://raw.githubusercontent.com/internetztube/recht/a810f7eede2fab027c08c1988187c9ee147d5aca/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-p.md)
+- from 1996-12-24 (LGBl. Nr. 85/1996): [ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-P as it stood](https://raw.githubusercontent.com/internetztube/recht/a810f7eede2fab027c08c1988187c9ee147d5aca/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-p.md) · [what changed](https://github.com/internetztube/recht/commit/a810f7eede2fab027c08c1988187c9ee147d5aca.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

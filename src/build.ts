@@ -90,6 +90,12 @@ class Writer {
     this.base = `${base.replace(/\/+$/, "")}/`;
   }
 
+  /** What a commit changed, as a plain diff, if the files are served from GitHub. */
+  diff(commit: string): string | undefined {
+    const m = this.base.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\//);
+    return m ? `https://github.com/${m[1]}/commit/${commit}.diff` : undefined;
+  }
+
   /** Address of a file as it was in a commit, if the files are served from GitHub. */
   past(commit: string, path: string): string | undefined {
     const m = this.base.match(/^(https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+)\//);
@@ -292,8 +298,8 @@ function buildCountry(w: Writer, country: Country): Status {
       if (past.length) {
         earlier = ` · ${w.link(`${path}.versions.md`, `earlier versions (${past.length})`)}`;
         w.parts(`${path}.versions`, `${head.title}: earlier versions`, `${name} versions`,
-          `${w.link(`${path}.md`, `${name}, version in force`)}\n\nFor events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: ${country.actUrlOn(level, head.source_id, "YYYY-MM-DD")} (put the day in place of YYYY-MM-DD).`,
-          past.map((c): Block => [c.day, `- from ${c.day}${c.gazette ? ` (${c.gazette})` : ""}: [${name} as it stood](${w.past(c.commit, file)})`]));
+          `${w.link(`${path}.md`, `${name}, version in force`)}\n\nFor events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: ${country.actUrlOn(level, head.source_id, "YYYY-MM-DD")} (put the day in place of YYYY-MM-DD).`,
+          past.map((c): Block => [c.day, `- from ${c.day}${c.gazette ? ` (${c.gazette})` : ""}: [${name} as it stood](${w.past(c.commit, file)}) · [what changed](${w.diff(c.commit)})`]));
       }
       index.push([name === head.title ? "" : name, head.title, type.label, level, `${w.base}${path}.md`].join("\t"));
       let top = `${note}${type.label}, first published ${head.first_published}. ${live}${earlier} · ${w.link(file, "whole act in one file, without decisions")}`;

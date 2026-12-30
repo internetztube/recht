@@ -2,9 +2,9 @@
 
 [AUFWERTUNGSFAKTOREN-UND-HOECHSTBEITRAGSGRUNDLAGE-0669, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufwertungsfaktoren-und-hoechstbeitragsgrundlage-0669.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000669&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000669&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 2008-01-01 (LGBl. Nr. 43/2008): [AUFWERTUNGSFAKTOREN-UND-HOECHSTBEITRAGSGRUNDLAGE-0669 as it stood](https://raw.githubusercontent.com/internetztube/recht/551a096e495f1a5df2c187e4bc5faee47bd9b319/at/law/de/burgenland/a/aufwertungsfaktoren-und-hoechstbeitragsgrundlage-0669.md)
+- from 2008-01-01 (LGBl. Nr. 43/2008): [AUFWERTUNGSFAKTOREN-UND-HOECHSTBEITRAGSGRUNDLAGE-0669 as it stood](https://raw.githubusercontent.com/internetztube/recht/551a096e495f1a5df2c187e4bc5faee47bd9b319/at/law/de/burgenland/a/aufwertungsfaktoren-und-hoechstbeitragsgrundlage-0669.md) · [what changed](https://github.com/internetztube/recht/commit/551a096e495f1a5df2c187e4bc5faee47bd9b319.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

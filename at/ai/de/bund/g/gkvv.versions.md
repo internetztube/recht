@@ -2,10 +2,10 @@
 
 [GKVV, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gkvv.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012271&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012271&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 2024-05-18 (BGBl. II Nr. 125/2024): [GKVV as it stood](https://raw.githubusercontent.com/internetztube/recht/c68cea2516716dcfd401284c669618a4e903ea69/at/law/de/bund/g/gkvv.md)
-- from 2023-06-03 (BGBl. II Nr. 161/2023): [GKVV as it stood](https://raw.githubusercontent.com/internetztube/recht/1b6663867caac0321f21a2ca183e47667f2f0d15/at/law/de/bund/g/gkvv.md)
+- from 2024-05-18 (BGBl. II Nr. 125/2024): [GKVV as it stood](https://raw.githubusercontent.com/internetztube/recht/c68cea2516716dcfd401284c669618a4e903ea69/at/law/de/bund/g/gkvv.md) · [what changed](https://github.com/internetztube/recht/commit/c68cea2516716dcfd401284c669618a4e903ea69.diff)
+- from 2023-06-03 (BGBl. II Nr. 161/2023): [GKVV as it stood](https://raw.githubusercontent.com/internetztube/recht/1b6663867caac0321f21a2ca183e47667f2f0d15/at/law/de/bund/g/gkvv.md) · [what changed](https://github.com/internetztube/recht/commit/1b6663867caac0321f21a2ca183e47667f2f0d15.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

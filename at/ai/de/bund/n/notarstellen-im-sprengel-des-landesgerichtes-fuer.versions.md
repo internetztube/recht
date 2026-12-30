@@ -2,9 +2,9 @@
 
 [Notarstellen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/notarstellen-im-sprengel-des-landesgerichtes-fuer.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010384&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010384&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 1959-04-08 (BGBl. Nr. 81/1959): [Notarstellen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien as it stood](https://raw.githubusercontent.com/internetztube/recht/0fbff91df9b44bcaadae24944067f1f9274b5d3f/at/law/de/bund/n/notarstellen-im-sprengel-des-landesgerichtes-fuer.md)
+- from 1959-04-08 (BGBl. Nr. 81/1959): [Notarstellen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien as it stood](https://raw.githubusercontent.com/internetztube/recht/0fbff91df9b44bcaadae24944067f1f9274b5d3f/at/law/de/bund/n/notarstellen-im-sprengel-des-landesgerichtes-fuer.md) · [what changed](https://github.com/internetztube/recht/commit/0fbff91df9b44bcaadae24944067f1f9274b5d3f.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

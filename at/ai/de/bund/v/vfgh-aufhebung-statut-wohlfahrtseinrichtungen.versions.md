@@ -2,9 +2,9 @@
 
 [VfGH-Aufhebung Statut Wohlfahrtseinrichtungen Bundesingenieurkammer, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-statut-wohlfahrtseinrichtungen.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000848&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000848&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 1987-06-01 (BGBl. Nr. 495/1986): [VfGH-Aufhebung Statut Wohlfahrtseinrichtungen Bundesingenieurkammer as it stood](https://raw.githubusercontent.com/internetztube/recht/81705c477cdd5c427d98ed045ec86d68ba7c44f3/at/law/de/bund/v/vfgh-aufhebung-statut-wohlfahrtseinrichtungen.md)
+- from 1987-06-01 (BGBl. Nr. 495/1986): [VfGH-Aufhebung Statut Wohlfahrtseinrichtungen Bundesingenieurkammer as it stood](https://raw.githubusercontent.com/internetztube/recht/81705c477cdd5c427d98ed045ec86d68ba7c44f3/at/law/de/bund/v/vfgh-aufhebung-statut-wohlfahrtseinrichtungen.md) · [what changed](https://github.com/internetztube/recht/commit/81705c477cdd5c427d98ed045ec86d68ba7c44f3.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

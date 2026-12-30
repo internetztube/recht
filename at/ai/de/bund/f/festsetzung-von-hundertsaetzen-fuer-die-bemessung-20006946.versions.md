@@ -2,9 +2,9 @@
 
 [Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Oktober 2010, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20006946.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006946&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006946&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 2010-09-30 (BGBl. II Nr. 312/2010): [Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Oktober 2010 as it stood](https://raw.githubusercontent.com/internetztube/recht/f3bb384b944e25047379234f002774414b570143/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20006946.md)
+- from 2010-09-30 (BGBl. II Nr. 312/2010): [Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - Oktober 2010 as it stood](https://raw.githubusercontent.com/internetztube/recht/f3bb384b944e25047379234f002774414b570143/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20006946.md) · [what changed](https://github.com/internetztube/recht/commit/f3bb384b944e25047379234f002774414b570143.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

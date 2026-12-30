@@ -2,10 +2,10 @@
 
 [Ofenbau- und Verlegetechnik-Ausbildungsordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/ofenbau-und-verlegetechnik-ausbildungsordnung.md)
 
-For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009177&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). "What changed" is the diff of that day's amendment; it covers every act amended by the same gazette on that day, so look for this act's file name in it. Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009177&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
 
-- from 2022-07-01 (BGBl. II Nr. 101/2022): [Ofenbau- und Verlegetechnik-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/b85e7bfd8a15aaf1929fb98f17b036e5ce5bd675/at/law/de/bund/o/ofenbau-und-verlegetechnik-ausbildungsordnung.md)
-- from 2015-06-01 (BGBl. II Nr. 123/2015): [Ofenbau- und Verlegetechnik-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/86f21485b2c334eda4873335921f24eb1f45669c/at/law/de/bund/o/ofenbau-und-verlegetechnik-ausbildungsordnung.md)
+- from 2022-07-01 (BGBl. II Nr. 101/2022): [Ofenbau- und Verlegetechnik-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/b85e7bfd8a15aaf1929fb98f17b036e5ce5bd675/at/law/de/bund/o/ofenbau-und-verlegetechnik-ausbildungsordnung.md) · [what changed](https://github.com/internetztube/recht/commit/b85e7bfd8a15aaf1929fb98f17b036e5ce5bd675.diff)
+- from 2015-06-01 (BGBl. II Nr. 123/2015): [Ofenbau- und Verlegetechnik-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/86f21485b2c334eda4873335921f24eb1f45669c/at/law/de/bund/o/ofenbau-und-verlegetechnik-ausbildungsordnung.md) · [what changed](https://github.com/internetztube/recht/commit/86f21485b2c334eda4873335921f24eb1f45669c.diff)
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.
