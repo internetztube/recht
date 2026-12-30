@@ -1,6 +1,6 @@
 # Durchführung von zeitlich begrenzten Sonderstützungsmaßnahmen für Erzeuger von bestimmtem Obst und Gemüse
 
-Ordinance, first published BGBl. II Nr. 271/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008972) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-von-zeitlich-begrenzten.md)
+Ordinance, first published BGBl. II Nr. 271/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008972) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-von-zeitlich-begrenzten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-von-zeitlich-begrenzten.md)
 
 ## § 1 Durchführung von zeitlich begrenzten Sonderstützungsmaßnahmen für Erzeuger von bestimmtem Obst und Gemüse
 **Anwendungsbereich**

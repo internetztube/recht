@@ -1,6 +1,6 @@
 # Lehrpläne - freikirchlicher Religionsunterricht an Pflichtschulen sowie mittleren und höheren Schulen
 
-Ordinance, first published BGBl. II Nr. 194/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008912) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-freikirchlicher-religionsunterricht-an.md)
+Ordinance, first published BGBl. II Nr. 194/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008912) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-freikirchlicher-religionsunterricht-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-freikirchlicher-religionsunterricht-an.md)
 
 Open the part you need:
 

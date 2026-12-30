@@ -1,6 +1,6 @@
 # Burgenländische Landeslehrer-Personalvertretungs-Wahlordnung (LANDESLEHRER-PERSONALVERTRETUNGS-WAHLORDNUNG)
 
-State law, first published LGBl. Nr. 28/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000064) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung.md)
+State law, first published LGBl. Nr. 28/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000064) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landeslehrer-personalvertretungs-wahlordnung.md)
 
 Open the part you need:
 

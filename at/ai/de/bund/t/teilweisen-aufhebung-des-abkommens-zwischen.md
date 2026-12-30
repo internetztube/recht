@@ -1,6 +1,6 @@
 # Teilweisen Aufhebung des Abkommens zwischen Österreich und der Türkei über die Aufhebung des Sichtvermerkszwanges
 
-Notice, first published BGBl. Nr. 222/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005706) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/teilweisen-aufhebung-des-abkommens-zwischen.md)
+Notice, first published BGBl. Nr. 222/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005706) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/teilweisen-aufhebung-des-abkommens-zwischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/teilweisen-aufhebung-des-abkommens-zwischen.md)
 
 ## Art. 1 Teilweisen Aufhebung des Abkommens zwischen Österreich und der Türkei über die Aufhebung des Sichtvermerkszwanges
 BUNDESMINISTERIUM FÜR

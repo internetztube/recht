@@ -1,6 +1,6 @@
 # Mindestabstände zu fremden Grundstücken (MINDESTABSTAENDE-ZU-FREMDEN-GRUNDSTUECKEN)
 
-State law, first published LGBl. Nr. 16/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000221) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/mindestabstaende-zu-fremden-grundstuecken.md)
+State law, first published LGBl. Nr. 16/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000221) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/mindestabstaende-zu-fremden-grundstuecken.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/mindestabstaende-zu-fremden-grundstuecken.md)
 
 ## § 1 MINDESTABSTAENDE-ZU-FREMDEN-GRUNDSTUECKEN
 **§ 1**

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre Bodenseeschiffahrt“
 
-Federal act, first published BGBl. Nr. 186/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-bodenseeschiffahrt.md)
+Federal act, first published BGBl. Nr. 186/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004418) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-bodenseeschiffahrt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-bodenseeschiffahrt.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre Bodenseeschiffahrt“
 § 1. Anläßlich des 100 Jahr-Jubiläums der Bodenseeschiffahrt werden ab dem 19. Juni 1984 Scheidemünzen zu 500 Schilling ausgegeben.

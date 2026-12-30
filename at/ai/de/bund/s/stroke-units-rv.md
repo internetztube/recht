@@ -1,6 +1,6 @@
 # Stroke-Units-Register-Verordnung (Stroke-Units-RV)
 
-Ordinance, first published BGBl. II Nr. 437/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006107) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stroke-units-rv.md)
+Ordinance, first published BGBl. II Nr. 437/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006107) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stroke-units-rv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stroke-units-rv.md)
 
 ## § 1 Stroke-Units-RV
 § 1. (1) Durch diese Verordnung wird ein Register für die Sicherung der Qualität von Stroke-Units eingerichtet.

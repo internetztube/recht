@@ -1,6 +1,6 @@
 # Grundsteuerbefreiungsgesetz 1995 (GRUNDSTEUERBEFREIUNGSGESETZ-1995)
 
-State law, first published LGBl. Nr. 58/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000392) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grundsteuerbefreiungsgesetz-1995.md)
+State law, first published LGBl. Nr. 58/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000392) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grundsteuerbefreiungsgesetz-1995.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grundsteuerbefreiungsgesetz-1995.md)
 
 ## § 1 GRUNDSTEUERBEFREIUNGSGESETZ-1995
 **§ 1**

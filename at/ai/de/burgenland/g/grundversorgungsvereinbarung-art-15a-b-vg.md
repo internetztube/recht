@@ -1,6 +1,6 @@
 # Grundversorgungsvereinbarung - Art. 15a B-VG (GRUNDVERSORGUNGSVEREINBARUNG-ART-15A-B-VG)
 
-State law, first published LGBl. Nr. 63/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000312) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grundversorgungsvereinbarung-art-15a-b-vg.md)
+State law, first published LGBl. Nr. 63/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000312) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grundversorgungsvereinbarung-art-15a-b-vg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grundversorgungsvereinbarung-art-15a-b-vg.md)
 
 Open the part you need:
 

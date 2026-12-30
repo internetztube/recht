@@ -1,6 +1,6 @@
 # Orientalisch-orthodoxes Kirchengesetz (OrientKG)
 
-Federal act, first published BGBl. I Nr. 20/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002664) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/orientkg.md)
+Federal act, first published BGBl. I Nr. 20/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002664) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/orientkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/orientkg.md)
 
 ## § 1 OrientKG
 **Gesetzlich anerkannte orientalisch-orthodoxe Kirchen**
@@ -18,7 +18,7 @@ Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Die orientalisch-orthodoxe Kirchenkommission hat ihre Beschlüsse einstimmig zu fassen.
 Version since 2003-04-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40040442)
 Decisions (1 of 1):
-- [VfGH B516/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/12/JFT_09908784_09B00516_00.md) 2009-12-16: Keine Bedenken gegen das Erfordernis einer Mindestanzahl von 2 Promille der Bevölkerung an Angehörigen einer Religionsgemeinschaft für die gesetzliche Anerkennung als Kirche oder Religionsgesellschaft im Hinblick auf das Gleichheitsrecht an … | cites: … e Armenisch-apostolische Kirche, ihre Anerkennung bereits durch ein Allerhöchstes Handschreiben vom 19. Juni 1783 erlangt hat, war dies beispielsweise für die Einrichtung einer orientalisch-orthodoxen Kirchenkommission (§2 OrientKG), die unter anderem für den Religionsunterricht zuständig ist und ihre Beschlüsse einstimmig zu fassen hat, zwingend notwendig.
+- [VfGH B516/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/12/JFT_09908784_09B00516_00.md) 2009-12-16: Keine Bedenken gegen das Erfordernis einer Mindestanzahl von 2 Promille der Bevölkerung an Angehörigen einer Religionsgemeinschaft für die gesetzliche Anerkennung als Kirche oder … | cites: … e Armenisch-apostolische Kirche, ihre Anerkennung bereits durch ein Allerhöchstes Handschreiben vom 19. Juni 1783 erlangt hat, war dies beispielsweise für die Einrichtung einer orientalisch-orthodoxen Kirchenkommission (§2 OrientKG), die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=OrientKG%20%C2%A72)
 
 ## § 3 OrientKG

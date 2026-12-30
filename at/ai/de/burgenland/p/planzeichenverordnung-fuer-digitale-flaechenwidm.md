@@ -1,6 +1,6 @@
 # Planzeichenverordnung für Digitale Flächenwidmungspläne 2008 (PLANZEICHENVERORDNUNG-FUER-DIGITALE-FLAECHENWIDM)
 
-State law, first published LGBl. Nr. 33/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000724) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/planzeichenverordnung-fuer-digitale-flaechenwidm.md)
+State law, first published LGBl. Nr. 33/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000724) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/planzeichenverordnung-fuer-digitale-flaechenwidm.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/planzeichenverordnung-fuer-digitale-flaechenwidm.md)
 
 ## § 1 PLANZEICHENVERORDNUNG-FUER-DIGITALE-FLAECHENWIDM
 **§ 1**

@@ -1,6 +1,6 @@
 # Vorzeitige Beendigung der XVII. Gesetzgebungsperiode des Burgenländischen Landtages (VORZEITIGE-BEENDIGUNG-DER-XVII-GESETZGEBUNGSPERI)
 
-State law, first published LGBl. Nr. 63/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000064) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vorzeitige-beendigung-der-xvii-gesetzgebungsperi.md)
+State law, first published LGBl. Nr. 63/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000064) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vorzeitige-beendigung-der-xvii-gesetzgebungsperi.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vorzeitige-beendigung-der-xvii-gesetzgebungsperi.md)
 
 ## § 1 VORZEITIGE-BEENDIGUNG-DER-XVII-GESETZGEBUNGSPERI
 § 1. Der Burgenländische Landtag wird gemäß Artikel 13 Abs. 1 L-VG vor Ablauf der XVII. Gesetzgebungsperiode aufgelöst.

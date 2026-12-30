@@ -1,6 +1,6 @@
 # Durchführung des Abkommens zur Regelung des Walfischfanges
 
-Federal act, first published BGBl. Nr. 69/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011330) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-abkommens-zur-regelung-des.md)
+Federal act, first published BGBl. Nr. 69/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011330) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-abkommens-zur-regelung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-abkommens-zur-regelung-des.md)
 
 ## § 1 Durchführung des Abkommens zur Regelung des Walfischfanges
 § 1. Die volle innerstaatliche Geltung des Abkommens zu Regelung des Walfischfanges vom 24. September 1931, BGBl. Nr. 55/1936, wird wiederhergestellt.

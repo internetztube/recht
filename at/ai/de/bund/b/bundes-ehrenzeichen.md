@@ -1,6 +1,6 @@
 # Bundes-Ehrenzeichen
 
-Ordinance, first published BGBl. II Nr. 375/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012436) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-ehrenzeichen.md)
+Ordinance, first published BGBl. II Nr. 375/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012436) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-ehrenzeichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-ehrenzeichen.md)
 
 ## § 1 Bundes-Ehrenzeichen
 § 1. (1) Das Bundes-Ehrenzeichen besteht aus einem an der Vorderseite gewellten, auf der Rückseite mit matt geätzten Linien versehenen Glasplättchen mit einem Durchmesser von 30 Millimetern. In der Mitte befindet sich eine Goldhalbkugel mit 3,3 Millimeter Radius. Das Glasplättchen liegt auf einer mit rotweißrotem Stoff überzogenen, quadratischen Platte von 28 Millimetern Seitenlänge.

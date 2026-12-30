@@ -1,6 +1,6 @@
 # APAB-Verwaltungskostenbeitragsverordnung (APAB-VKBV)
 
-Ordinance, first published BGBl. II Nr. 167/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013215) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apab-vkbv.md)
+Ordinance, first published BGBl. II Nr. 167/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013215) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apab-vkbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/apab-vkbv.md)
 
 ## § 1 APAB-VKBV
 § 1. Der Verwaltungskostenbeitrag gemäß § 21 Abs. 7 APAG beträgt:

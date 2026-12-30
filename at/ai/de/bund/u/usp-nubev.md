@@ -1,6 +1,6 @@
 # USP-Nutzungsbedingungenverordnung (USP-NuBeV)
 
-Ordinance, first published BGBl. II Nr. 34/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009467) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/usp-nubev.md)
+Ordinance, first published BGBl. II Nr. 34/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009467) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/usp-nubev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/usp-nubev.md)
 
 ## § 1 USP-NuBeV
 **1. Abschnitt**

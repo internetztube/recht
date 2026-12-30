@@ -1,6 +1,6 @@
 # VfGH-Aufhebung des § 2 Z 5b lit. j und Wort- und Zeichenfolgen in § 16 (zweiter) Abs. 12 des Parteiengesetzes 2012
 
-Notice, first published BGBl. I Nr. 103/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013329) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-des-par-2-z-5b-lit-j-und-wort-und.md)
+Notice, first published BGBl. I Nr. 103/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013329) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-des-par-2-z-5b-lit-j-und-wort-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-des-par-2-z-5b-lit-j-und-wort-und.md)
 
 ## Art. 1 VfGH-Aufhebung des § 2 Z 5b lit. j und Wort- und Zeichenfolgen in § 16 (zweiter) Abs. 12 des Parteiengesetzes 2012
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 6. Oktober 2026, G 136/202526, G 27/202617, dem Bundeskanzler zugestellt am 4. November 2026, zu Recht erkannt:

@@ -1,6 +1,6 @@
 # Lehrkurse für Krankenpflegefach- und medizinisch-technische Dienste
 
-Ordinance, first published BGBl. Nr. 376/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010336) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrkurse-fuer-krankenpflegefach-und-medizinisch.md)
+Ordinance, first published BGBl. Nr. 376/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010336) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrkurse-fuer-krankenpflegefach-und-medizinisch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrkurse-fuer-krankenpflegefach-und-medizinisch.md)
 
 ## § 1 Lehrkurse für Krankenpflegefach- und medizinisch-technische Dienste
 **Fortbildung**

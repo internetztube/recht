@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Praxiserfordernisse für Vertragsbedienstete im Pädagogischen Dienst und Entfall der ergänzenden Lehramtsausbildung in bestimmten Verwendungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praxiserfordernisse-fuer-vertragsbedienstete-im.md) (7 provisions)
 
-Ordinance, first published BGBl. II Nr. 296/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010027) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/praxiserfordernisse-fuer-vertragsbedienstete-im-paedagogischen-dienst-und-entfal.md)
+Ordinance, first published BGBl. II Nr. 296/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010027) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praxiserfordernisse-fuer-vertragsbedienstete-im-paedagogischen-dienst-und-entfal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/praxiserfordernisse-fuer-vertragsbedienstete-im-paedagogischen-dienst-und-entfal.md)
 
 ## § 1 Praxiserfordernisse für Vertragsbedienstete im Pädagogischen Dienst und Entfall der ergänzenden Lehramtsausbildung in bestimmten Verwendungen
 **Verwendung in Unterrichtsgegenständen der Fachtheorie an land- und forstwirtschaftlichen Berufs- und Fachschulen**

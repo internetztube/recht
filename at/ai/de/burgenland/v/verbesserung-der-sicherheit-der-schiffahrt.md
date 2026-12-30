@@ -1,6 +1,6 @@
 # Verbesserung der Sicherheit der Schiffahrt am Neusiedlersee (VERBESSERUNG-DER-SICHERHEIT-DER-SCHIFFAHRT)
 
-State law, first published LGBl. Nr. 13/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000456) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verbesserung-der-sicherheit-der-schiffahrt.md)
+State law, first published LGBl. Nr. 13/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000456) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verbesserung-der-sicherheit-der-schiffahrt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verbesserung-der-sicherheit-der-schiffahrt.md)
 
 ## § 1 VERBESSERUNG-DER-SICHERHEIT-DER-SCHIFFAHRT
 **§ 1**

@@ -1,6 +1,6 @@
 # Zulagenverordnung für Schulleiterinnen und Schulleiter an land- und forstwirtschaftlichen Berufs- und Fachschulen
 
-Ordinance, first published BGBl. II Nr. 175/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012281) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zulagenverordnung-fuer-schulleiterinnen-und-schulleiter-an-land-und-forstwirtsch.md)
+Ordinance, first published BGBl. II Nr. 175/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012281) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zulagenverordnung-fuer-schulleiterinnen-und-schulleiter-an-land-und-forstwirtsch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zulagenverordnung-fuer-schulleiterinnen-und-schulleiter-an-land-und-forstwirtsch.md)
 
 ## § 1 Zulagenverordnung für Schulleiterinnen und Schulleiter an land- und forstwirtschaftlichen Berufs- und Fachschulen
 **Anwendungsbereich**

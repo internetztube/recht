@@ -1,0 +1,10 @@
+# ADR - Widerruf von 5 Vereinbarungen betr. Beförderung v. Diphenylm.: earlier versions
+
+[ADR - Widerruf von 5 Vereinbarungen betr. Beförderung v. Diphenylm., version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-5-vereinbarungen-betr.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012764&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1997-04-23 (BGBl. III Nr. 68/1997): [ADR - Widerruf von 5 Vereinbarungen betr. Beförderung v. Diphenylm. as it stood](https://raw.githubusercontent.com/internetztube/recht/2f0931181aed60c3bdd6fcdefe7aa1b9189243c0/at/law/de/bund/a/adr-widerruf-von-5-vereinbarungen-betr.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

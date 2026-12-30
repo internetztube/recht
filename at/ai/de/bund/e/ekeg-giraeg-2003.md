@@ -1,6 +1,6 @@
 # Eigenkapitalersatz-Gesetz (EKEG (GIRÄG 2003))
 
-Federal act, first published BGBl. I Nr. 92/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002949) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ekeg-giraeg-2003.md)
+Federal act, first published BGBl. I Nr. 92/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002949) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekeg-giraeg-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ekeg-giraeg-2003.md)
 
 ## § 1 EKEG (GIRÄG 2003)
 **Grundtatbestand**

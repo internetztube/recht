@@ -1,6 +1,6 @@
 # Ernährungs- und Landwirtschafts-Organisation der UNO-Verfassung
 
-Notice, first published BGBl. III Nr. 38/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005291) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ernaehrungs-und-landwirtschafts-organisation-der.md)
+Notice, first published BGBl. III Nr. 38/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005291) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ernaehrungs-und-landwirtschafts-organisation-der.md)
 
 ## § 0 Ernährungs- und Landwirtschafts-Organisation der UNO-Verfassung
 *No text in this corpus, open it in RIS.*

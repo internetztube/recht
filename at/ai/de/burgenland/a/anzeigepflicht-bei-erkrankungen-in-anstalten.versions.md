@@ -1,0 +1,10 @@
+# Anzeigepflicht bei Erkrankungen in Anstalten und Internaten: earlier versions
+
+[ANZEIGEPFLICHT-BEI-ERKRANKUNGEN-IN-ANSTALTEN, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anzeigepflicht-bei-erkrankungen-in-anstalten.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000034&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1956-10-27 (LGBl. Nr. 13/1956): [ANZEIGEPFLICHT-BEI-ERKRANKUNGEN-IN-ANSTALTEN as it stood](https://raw.githubusercontent.com/internetztube/recht/d87af43b115a3afd5fcfcc49461b7066f6823a98/at/law/de/burgenland/a/anzeigepflicht-bei-erkrankungen-in-anstalten.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

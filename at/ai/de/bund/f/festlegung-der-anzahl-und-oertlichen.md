@@ -1,6 +1,6 @@
 # Festlegung der Anzahl und örtlichen Zuständigkeit der Geschäftsstellen
 
-Ordinance, first published BGBl. II Nr. 236/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009259) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-anzahl-und-oertlichen.md)
+Ordinance, first published BGBl. II Nr. 236/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009259) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-anzahl-und-oertlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-der-anzahl-und-oertlichen.md)
 
 ## § 1 Festlegung der Anzahl und örtlichen Zuständigkeit der Geschäftsstellen
 § 1. Für das Verfahren zur Entscheidung über Anträge auf Insolvenz-Entgelt sind die nachstehend angeführten Geschäftsstellen der IEF-Service GmbH samt der jeweiligen örtlichen Zuständigkeit eingerichtet:

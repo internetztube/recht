@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Verordnung Persönliche Schutzausrüstung (LF-PSA-V)
 
-Ordinance, first published BGBl. II Nr. 53/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012535) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lf-psa-v.md)
+Ordinance, first published BGBl. II Nr. 53/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012535) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-psa-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lf-psa-v.md)
 
 Open the part you need:
 

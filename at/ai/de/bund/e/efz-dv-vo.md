@@ -1,6 +1,6 @@
 # Entgeltfortzahlungs-Zuschuss- und Differenzvergütungs-Verordnung (EFZ-DV-VO)
 
-Ordinance, first published BGBl. II Nr. 146/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/efz-dv-vo.md)
+Ordinance, first published BGBl. II Nr. 146/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010237) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/efz-dv-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/efz-dv-vo.md)
 
 ## § 1 EFZ-DV-VO
 **Gegenstand**
@@ -15,7 +15,7 @@ Version since 2018-07-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (4) Als Dienstnehmer/innen im Sinne des Abs. 2 und 3 gelten Dienstnehmer/innen nach § 4 Abs. 2 ASVG, auch wenn sie geringfügig beschäftigt sind, sowie Lehrlinge; alle diese, wenn für sie die Allgemeine Unfallversicherungsanstalt zur Durchführung der Unfallversicherung zuständig ist.
 Version since 2020-01-01 (BGBl. II Nr. 304/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218557)
 Decisions (1 of 1):
-- [OGH 10ObS128/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_010OBS00128_25H0000_000.md) 2025-12-09: Nach Ansicht des Berufungsgerichts spreche der Wortlaut und der Aufbau des § 2 EFZ-DV-VO, insbesondere aber der Gesetzeszweck des § 53b ASVG dafür, dass der Dienstnehmerbegriff des § 4 Abs 2 ASVG nur für die Frage der Ermittlung der Betriebsgröße (Zahl der im Unternehmen beschäftigten Dienstnehmer) entscheidend sei, nicht jedoch für die Frage, fü …
+- [OGH 10ObS128/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_010OBS00128_25H0000_000.md) 2025-12-09: Nach Ansicht des Berufungsgerichts spreche der Wortlaut und der Aufbau des § 2 EFZ-DV-VO, insbesondere aber der Gesetzeszweck des § 53b ASVG dafür, dass der Dienstnehmerbegriff des § 4 Abs 2 ASVG nur für die Frage der Ermittlung der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EFZ-DV-VO%20%C2%A72)
 
 ## § 3 EFZ-DV-VO

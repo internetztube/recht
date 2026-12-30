@@ -1,6 +1,6 @@
 # Burgenländische Umweltprüfungsverordnung (Bgld. UPV)
 
-State law, first published LGBl. Nr. 1/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000916) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bgld-upv.md)
+State law, first published LGBl. Nr. 1/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000916) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bgld-upv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bgld-upv.md)
 
 ## § 1 Bgld. UPV
 **§ 1**

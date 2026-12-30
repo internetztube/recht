@@ -1,6 +1,6 @@
 # L-VG, Art. 62 to Art. 74c
 
-[L-VG overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000141) · [previous: Art. 42a to Art. 61](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art042a_art061.md) · [next: Art. 75 to Art. 90](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art075_art090.md)
+[L-VG overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000141) · [earlier versions (28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.versions.md) · [previous: Art. 42a to Art. 61](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art042a_art061.md) · [next: Art. 75 to Art. 90](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art075_art090.md)
 
 ## Art. 62 L-VG
 **Artikel 62**

@@ -1,6 +1,6 @@
 # Schieneninfrastrukturfinanzierungsgesetz (SCHIG)
 
-Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007804) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schig.md)
+Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007804) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schig.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schig.md)
 
 ## § 2 SCHIG
 **Gründung der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH**
@@ -23,7 +23,7 @@ Version since 2005-01-01 (BGBl. I Nr. 138/2003), [source](https://www.ris.bka.gv
 (2) Die zur Erfüllung ihrer gesetzlichen Aufgaben notwendigen Informationen und Daten sind von den betreffenden Unternehmen zeitgerecht, projektsbezogen, vollständig und unentgeltlich an die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH zu übermitteln. Davon umfasst sind jedenfalls sämtliche Informationen und Daten von Verkehrsinfrastrukturunternehmen und Verkehrsunternehmen, die die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH zur Erfüllung ihrer gesetzlichen Aufgaben benötigt. Soweit zweckmäßig, stellt die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hiefür eine Schnittstelle zur Verfügung, über die die Unternehmen die Daten zu übermitteln haben. Die Schieneninfrastruktur-Dienstleistungsgesellschaft mbH ist berechtigt Form und Umfang der Meldungen festzulegen, sofern sich diese Anforderungen nicht aus unmittelbar anzuwendenden unionsrechtlichen oder sonstigen bundesrechtlichen Rechtsvorschriften ergeben.
 Version since 2026-07-30 (BGBl. I Nr. 62/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280072)
 Decisions (1 of 1):
-- [VwGH Ra 2016/04/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/12/JWT_2016040139_20161221L00.md) 2016-12-21 [before current version]: Gemeinschaftsrecht Verordnung EURallg5 | cites: 27 Die Wortfolge "im Wege der" SCHIGmbH ist vor dem Hintergrund des SCHIG zu lesen: Nach § 3 Abs. 1 Z 9 SCHIG obliegt der SCHIGmbH (unter anderem) der Abschluss von Verträgen über die Bestellung gemeinwirtschaftlicher Leistungen gemäß § 48 des Bundesbahngesetzes und § 3 des Privatbahngesetzes 2004 im Zusammenhang mit § 7 des Öffentlicher Personennah- und Regionalverk …
+- [VwGH Ra 2016/04/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/12/JWT_2016040139_20161221L00.md) 2016-12-21 [before current version]: Gemeinschaftsrecht Verordnung EURallg5 | cites: 27 Die Wortfolge "im Wege der" SCHIGmbH ist vor dem Hintergrund des SCHIG zu lesen: Nach § 3 Abs. 1 Z 9 SCHIG obliegt der SCHIGmbH (unter anderem) der Abschluss von Verträgen über die Bestellung gemeinwirtschaftlicher Leistungen gemäß § 48 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SCHIG%20%C2%A73)
 
 ## § 4 SCHIG
@@ -39,7 +39,7 @@ Version since 2026-07-30 (BGBl. I Nr. 62/2026), [source](https://www.ris.bka.gv.
 (4) Der Bund, vertreten durch die Bundesministerin bzw. den Bundesminister für Innovation, Mobilität und Infrastruktur gemeinsam mit der Bundesministerin bzw. dem Bundesminister für Finanzen, hat dafür zu sorgen, dass der Schieneninfrastruktur-Dienstleistungsgesellschaft mbH die zur Erfüllung ihrer Aufgaben gemäß § 3 Abs. 1 Z 8, 9 und 10 und zur Aufrechterhaltung ihrer Liquidität und des Eigenkapitals erforderlichen Mittel im Zusammenhang mit der Erfüllung dieser Aufgaben zur Verfügung stehen.
 Version since 2026-07-30 (BGBl. I Nr. 62/2026), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40280074)
 Decisions (1 of 1):
-- [VwGH Ra 2016/04/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/12/JWT_2016040139_20161221L00.md) 2016-12-21 [before current version]: Gemeinschaftsrecht Verordnung EURallg5 | cites: Gemäß § 5 Abs. 4 SCHIG hat der Bund, vertreten durch das BMVIT gemeinsam mit dem Bundesminister für Finanzen dafür zu sorgen, dass der SCHIGmbH die zur Erfüllung ihrer Aufgabe gemäß § 3 Abs. 1 Z 9 SCHIG erforderlichen Mittel zur Verfügung stehen.
+- [VwGH Ra 2016/04/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/12/JWT_2016040139_20161221L00.md) 2016-12-21 [before current version]: Gemeinschaftsrecht Verordnung EURallg5 | cites: Gemäß § 5 Abs. 4 SCHIG hat der Bund, vertreten durch das BMVIT gemeinsam mit dem Bundesminister für Finanzen dafür zu sorgen, dass der SCHIGmbH die zur Erfüllung ihrer Aufgabe gemäß § 3 Abs. 1 Z 9 SCHIG erforderlichen Mittel zur Verfügung …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SCHIG%20%C2%A75)
 
 ## § 6 SCHIG

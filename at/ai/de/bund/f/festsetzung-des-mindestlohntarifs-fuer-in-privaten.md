@@ -1,6 +1,6 @@
 # Festsetzung des Mindestlohntarifs für in privaten Bildungseinrichtungen beschäftigte Arbeitnehmerinnen und Arbeitnehmer
 
-Ordinance, first published BGBl. II Nr. 270/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013030) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-in-privaten.md)
+Ordinance, first published BGBl. II Nr. 270/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013030) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-in-privaten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-in-privaten.md)
 
 ## § 1 Festsetzung des Mindestlohntarifs für in privaten Bildungseinrichtungen beschäftigte Arbeitnehmerinnen und Arbeitnehmer
 **Mindestlohntarif**

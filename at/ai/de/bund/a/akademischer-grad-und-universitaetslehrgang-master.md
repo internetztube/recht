@@ -1,6 +1,6 @@
 # Akademischer Grad und Universitätslehrgang „Master of Fine Arts in New Media“ der Donau-Universität Krems
 
-Ordinance, first published BGBl. II Nr. 73/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003961) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-und-universitaetslehrgang-master.md)
+Ordinance, first published BGBl. II Nr. 73/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003961) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-und-universitaetslehrgang-master.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-und-universitaetslehrgang-master.md)
 
 ## § 1 Akademischer Grad und Universitätslehrgang „Master of Fine Arts in New Media“ der Donau-Universität Krems
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat den Absolventinnen und Absolventen des Universitätslehrganges „Master of Fine Arts in New Media“ der Donau-Universität Krems den akademischen Grad „Master of Fine Arts (MFA) New Media“ zu verleihen.

@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenzen zwischen der Freistadt Eisenstadt und der Gemeinde Kleinhöflein (AENDERUNG-DER-GEMEINDEGRENZEN-ZWISCHEN-DER)
 
-State law, first published LGBl. Nr. 13/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000480) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenzen-zwischen-der.md)
+State law, first published LGBl. Nr. 13/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000480) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenzen-zwischen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenzen-zwischen-der.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZEN-ZWISCHEN-DER
 **§ 1**

@@ -1,6 +1,6 @@
 # Gemeinsame Beurteilung von Baustoffen, Bauteilen und Bauweisen (Bauarten), Aufhebung (GEMEINSAME-BEURTEILUNG-VON-BAUSTOFFEN-BAUTEILEN)
 
-State law, first published LGBl. Nr. 3/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000462) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinsame-beurteilung-von-baustoffen-bauteilen.md)
+State law, first published LGBl. Nr. 3/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000462) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinsame-beurteilung-von-baustoffen-bauteilen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinsame-beurteilung-von-baustoffen-bauteilen.md)
 
 ## Art. 1 GEMEINSAME-BEURTEILUNG-VON-BAUSTOFFEN-BAUTEILEN
 **Artikel 1**

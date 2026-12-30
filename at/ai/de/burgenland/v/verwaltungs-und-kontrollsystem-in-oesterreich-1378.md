@@ -1,6 +1,6 @@
 # Verwaltungs- und Kontrollsystem in Österreich für die Durchführung der Programme für die Periode 2021 bis 2027 (VERWALTUNGS-UND-KONTROLLSYSTEM-IN-OESTERREICH-1378)
 
-State law, first published LGBl. Nr. 64/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001378) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich-1378.md)
+State law, first published LGBl. Nr. 64/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001378) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich-1378.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich-1378.md)
 
 Open the part you need:
 

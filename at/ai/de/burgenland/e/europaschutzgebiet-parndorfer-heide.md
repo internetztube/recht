@@ -1,6 +1,6 @@
 # Europaschutzgebiet Parndorfer Heide (EUROPASCHUTZGEBIET-PARNDORFER-HEIDE)
 
-State law, first published LGBl. Nr. 33/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000663) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-parndorfer-heide.md)
+State law, first published LGBl. Nr. 33/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000663) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-parndorfer-heide.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-parndorfer-heide.md)
 
 ## § 1 EUROPASCHUTZGEBIET-PARNDORFER-HEIDE
 **§ 1**

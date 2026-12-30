@@ -1,6 +1,6 @@
 # Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 
-Federal act, first published BGBl. I Nr. 99/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-des-fonds-zur-instandsetzung-der.md)
+Federal act, first published BGBl. I Nr. 99/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007013) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-des-fonds-zur-instandsetzung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-des-fonds-zur-instandsetzung-der.md)
 
 ## § 1 Einrichtung des Fonds zur Instandsetzung der jüdischen Friedhöfe in Österreich
 **Einrichtung und Ziel des Fonds**

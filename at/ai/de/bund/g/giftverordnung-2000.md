@@ -1,6 +1,6 @@
 # Giftverordnung 2000
 
-Ordinance, first published BGBl. II Nr. 24/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001104) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/giftverordnung-2000.md)
+Ordinance, first published BGBl. II Nr. 24/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001104) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/giftverordnung-2000.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/giftverordnung-2000.md)
 
 Open the part you need:
 

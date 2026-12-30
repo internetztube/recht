@@ -1,6 +1,6 @@
 # Einstufungsprüfung als Voraussetzung für die Aufnahme in die Schule und die Aufnahmsprüfung als Voraussetzung für den Übertritt in eine andere Schulart
 
-Ordinance, first published BGBl. Nr. 347/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009419) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einstufungspruefung-als-voraussetzung-fuer-die.md)
+Ordinance, first published BGBl. Nr. 347/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009419) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einstufungspruefung-als-voraussetzung-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einstufungspruefung-als-voraussetzung-fuer-die.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Sammelstellen-Abgeltungsgesetz
 
-Federal act, first published BGBl. Nr. 150/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010358) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sammelstellen-abgeltungsgesetz.md)
+Federal act, first published BGBl. Nr. 150/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010358) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sammelstellen-abgeltungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sammelstellen-abgeltungsgesetz.md)
 
 ## § 1 Sammelstellen-Abgeltungsgesetz
 § 1. Zur Abgeltung der Ansprüche der „Sammelstellen“ gegen den Bund auf Rückstellung von erblos gebliebenen Vermögenswerten, die durch den Nationalsozialismus verfolgten Personen gehört haben, auf Rückstellung eines Teiles der im Eigentum des Bundes stehenden Aktien der Aktiengesellschaft Dynamit Nobel Wien, auf Rückstellung der Liegenschaft EZ. 864, KG. Josefstadt (Sanatorium Fürth), und auf Ersatzleistung für das Kontoguthaben Nr. 10551 bei der Landeshypothekenanstalt in Klagenfurt, ist den „Sammelstellen“ binnen zwei Monaten nach Inkrafttreten dieses Bundesgesetzes der Betrag von 22,700.000 S zu überweisen.

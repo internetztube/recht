@@ -1,6 +1,6 @@
 # Allgemeine Bergpolizeiverordnung
 
-Federal act, first published BGBl. Nr. 114/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/allgemeine-bergpolizeiverordnung.md)
+Federal act, first published BGBl. Nr. 114/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006244) · [earlier versions (22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/allgemeine-bergpolizeiverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/allgemeine-bergpolizeiverordnung.md)
 
 Open the part you need:
 

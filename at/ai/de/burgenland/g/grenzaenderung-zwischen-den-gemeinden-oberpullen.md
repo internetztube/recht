@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Oberpullendorf und Steinberg-Dörfl (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-OBERPULLEN)
 
-State law, first published LGBl. Nr. 3/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000318) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberpullen.md)
+State law, first published LGBl. Nr. 3/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000318) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberpullen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberpullen.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-OBERPULLEN
 **§ 1**

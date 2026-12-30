@@ -1,6 +1,6 @@
 # Pauschalierte Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992
 
-Ordinance, first published BGBl. II Nr. 103/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pauschalierte-hoehe-des-ersatzes-der-in-tarifpost.md)
+Ordinance, first published BGBl. II Nr. 103/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007213) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalierte-hoehe-des-ersatzes-der-in-tarifpost.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pauschalierte-hoehe-des-ersatzes-der-in-tarifpost.md)
 
 ## § 1 Pauschalierte Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992
 § 1. Die Höhe des Ersatzes der in Tarifpost 6 Abs. 7 in der Anlage zu § 1 des Konsulargebührengesetzes 1992 genannten Auslagen wird mit € 45 pro Reisedokument festgesetzt.

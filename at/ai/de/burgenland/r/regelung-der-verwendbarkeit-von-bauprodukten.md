@@ -1,6 +1,6 @@
 # Regelung der Verwendbarkeit von Bauprodukten (REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN)
 
-State law, first published LGBl. Nr. 51/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000543) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/regelung-der-verwendbarkeit-von-bauprodukten.md)
+State law, first published LGBl. Nr. 51/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000543) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/regelung-der-verwendbarkeit-von-bauprodukten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/regelung-der-verwendbarkeit-von-bauprodukten.md)
 
 ## Art. 1 REGELUNG-DER-VERWENDBARKEIT-VON-BAUPRODUKTEN
 **Abschnitt I**

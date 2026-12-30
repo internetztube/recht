@@ -1,6 +1,6 @@
 # Besamungstarif für die künstliche Besamung, Aufhebung (BESAMUNGSTARIF-FUER-DIE-KUENSTLICHE-BESAMUNG)
 
-State law, first published LGBl. Nr. 96/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001494) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/besamungstarif-fuer-die-kuenstliche-besamung.md)
+State law, first published LGBl. Nr. 96/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001494) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/besamungstarif-fuer-die-kuenstliche-besamung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/besamungstarif-fuer-die-kuenstliche-besamung.md)
 
 ## § 1 BESAMUNGSTARIF-FUER-DIE-KUENSTLICHE-BESAMUNG
 **§ 1**

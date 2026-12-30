@@ -1,6 +1,6 @@
 # Datensicherheitsverordnung (TKG-DSVO)
 
-Ordinance, first published BGBl. II Nr. 402/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007596) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tkg-dsvo.md)
+Ordinance, first published BGBl. II Nr. 402/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007596) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tkg-dsvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tkg-dsvo.md)
 
 Open the part you need:
 

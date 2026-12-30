@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Knowledge Management)“
 
-Ordinance, first published BGBl. II Nr. 386/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001032) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-knowledge-management.md)
+Ordinance, first published BGBl. II Nr. 386/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001032) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-knowledge-management.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-knowledge-management.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Knowledge Management)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an Absolventinnen und Absolventen des Universitätslehrganges „Wissensmanagement“ den akademischen Grad „Master of Advanced Studies (Knowledge Management)“, abgekürzt „MAS“, zu verleihen.

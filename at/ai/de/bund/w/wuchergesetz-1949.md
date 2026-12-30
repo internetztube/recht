@@ -1,6 +1,6 @@
 # Wuchergesetz 1949
 
-Federal act, first published BGBl. Nr. 271/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001899) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wuchergesetz-1949.md)
+Federal act, first published BGBl. Nr. 271/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001899) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wuchergesetz-1949.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wuchergesetz-1949.md)
 
 ## § 1 Wuchergesetz 1949
 **Nichtigkeit eines wucherischen Vertrages.**

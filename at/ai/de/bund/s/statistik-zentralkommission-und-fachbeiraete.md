@@ -1,6 +1,6 @@
 # Statistik - Zentralkommission und Fachbeiräte
 
-Ordinance, first published BGBl. Nr. 31/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005293) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statistik-zentralkommission-und-fachbeiraete.md)
+Ordinance, first published BGBl. Nr. 31/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005293) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statistik-zentralkommission-und-fachbeiraete.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statistik-zentralkommission-und-fachbeiraete.md)
 
 ## § 1 Statistik - Zentralkommission und Fachbeiräte
 § 1. (1) Die Statistische Zentralkommission besteht aus ordentlichen und außerordentlichen Mitgliedern.

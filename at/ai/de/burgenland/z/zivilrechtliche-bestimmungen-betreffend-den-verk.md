@@ -1,6 +1,6 @@
 # Zivilrechtliche Bestimmungen betreffend den Verkehr mit Baugrundstücken, Änderung (ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK)
 
-State law, first published LGBl. Nr. 45/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000340) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zivilrechtliche-bestimmungen-betreffend-den-verk.md)
+State law, first published LGBl. Nr. 45/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000340) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zivilrechtliche-bestimmungen-betreffend-den-verk.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zivilrechtliche-bestimmungen-betreffend-den-verk.md)
 
 ## Art. 1 ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK
 **Artikel I**

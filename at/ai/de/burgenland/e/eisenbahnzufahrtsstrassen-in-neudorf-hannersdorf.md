@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraßen in Neudorf, Hannersdorf und Oberschützen, Auflassung (EISENBAHNZUFAHRTSSTRASSEN-IN-NEUDORF-HANNERSDORF)
 
-State law, first published LGBl. Nr. 8/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrassen-in-neudorf-hannersdorf.md)
+State law, first published LGBl. Nr. 8/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000319) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrassen-in-neudorf-hannersdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrassen-in-neudorf-hannersdorf.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSEN-IN-NEUDORF-HANNERSDORF
 **§ 1**

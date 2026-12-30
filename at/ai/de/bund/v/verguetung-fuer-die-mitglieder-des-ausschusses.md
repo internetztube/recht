@@ -1,6 +1,6 @@
 # Vergütung für die Mitglieder des Ausschusses für Mediation
 
-Ordinance, first published BGBl. II Nr. 184/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004141) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verguetung-fuer-die-mitglieder-des-ausschusses.md)
+Ordinance, first published BGBl. II Nr. 184/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004141) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verguetung-fuer-die-mitglieder-des-ausschusses.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verguetung-fuer-die-mitglieder-des-ausschusses.md)
 
 ## § 1 Vergütung für die Mitglieder des Ausschusses für Mediation
 § 1. Die angemessene Vergütung für die Mitglieder des Ausschusses für Mediation beträgt, jeweils ohne Umsatzsteuer,

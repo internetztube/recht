@@ -1,6 +1,6 @@
 # Erklärung eines Teiles des Neusiedlersees zur Schutzzone (ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES)
 
-State law, first published LGBl. Nr. 36/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000487) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erklaerung-eines-teiles-des-neusiedlersees.md)
+State law, first published LGBl. Nr. 36/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000487) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erklaerung-eines-teiles-des-neusiedlersees.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erklaerung-eines-teiles-des-neusiedlersees.md)
 
 ## § 1 ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES
 Im Interesse der ungestörten Durchführung der Seefestspiele wird der zwischen dem Festspielgelände Mörbisch am See und der gegenüberliegenden Insel gelegene Teil des Neusiedlersees zur Schutzzone erklärt. Dort ist das Befahren dieses Gebietes und das Ankern ebendort mit Wasserfahrzeugen jeglicher Art am

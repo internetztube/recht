@@ -1,6 +1,6 @@
 # Befreiungstag
 
-Ordinance, first published BGBl. Nr. 89/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010326) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befreiungstag.md)
+Ordinance, first published BGBl. Nr. 89/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010326) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befreiungstag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befreiungstag.md)
 
 ## Art. 1 Befreiungstag
 Im Sinne der §§ 1 bis 5 und 12 der Befreiungsamnestie hat als Tag der Befreiung der einzelnen Bundesländer und der Stadt Wien zu gelten:

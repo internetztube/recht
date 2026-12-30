@@ -1,6 +1,6 @@
 # VfGH-Aufhebung zweier paß- und fremdenpolizeirechtlicher Erlässe
 
-Notice, first published BGBl. Nr. 510/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001132) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-zweier-pass-und.md)
+Notice, first published BGBl. Nr. 510/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001132) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-zweier-pass-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-zweier-pass-und.md)
 
 ## Art. 1 VfGH-Aufhebung zweier paß- und fremdenpolizeirechtlicher Erlässe
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 15. Juni 1991, V 603, 604/90, als gesetzwidrig aufgehoben:

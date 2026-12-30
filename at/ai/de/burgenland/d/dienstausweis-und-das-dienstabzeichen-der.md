@@ -1,6 +1,6 @@
 # Dienstausweis und das Dienstabzeichen der Feldschutzorgane (DIENSTAUSWEIS-UND-DAS-DIENSTABZEICHEN-DER)
 
-State law, first published LGBl. Nr. 35/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000727) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/d/dienstausweis-und-das-dienstabzeichen-der.md)
+State law, first published LGBl. Nr. 35/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000727) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/d/dienstausweis-und-das-dienstabzeichen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/d/dienstausweis-und-das-dienstabzeichen-der.md)
 
 ## § 1 DIENSTAUSWEIS-UND-DAS-DIENSTABZEICHEN-DER
 **§ 1**

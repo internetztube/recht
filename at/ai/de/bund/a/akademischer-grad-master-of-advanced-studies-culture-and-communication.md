@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Culture and Communication)“
 
-Ordinance, first published BGBl. II Nr. 14/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001098) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-culture-and-communication.md)
+Ordinance, first published BGBl. II Nr. 14/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001098) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-culture-and-communication.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-culture-and-communication.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Culture and Communication)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an Absolventinnen und Absolventen des Universitätslehrganges „Kulturkommunikation“ den akademischen Grad „Master of Advanced Studies (Culture and Communication)“, abgekürzt „MAS“, zu verleihen.

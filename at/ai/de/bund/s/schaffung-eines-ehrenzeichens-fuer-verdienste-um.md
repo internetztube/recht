@@ -1,6 +1,6 @@
 # Schaffung eines Ehrenzeichens für Verdienste um die Befreiung Österreichs
 
-Federal act, first published BGBl. Nr. 79/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005432) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaffung-eines-ehrenzeichens-fuer-verdienste-um.md)
+Federal act, first published BGBl. Nr. 79/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005432) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaffung-eines-ehrenzeichens-fuer-verdienste-um.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaffung-eines-ehrenzeichens-fuer-verdienste-um.md)
 
 ## § 1 Schaffung eines Ehrenzeichens für Verdienste um die Befreiung Österreichs
 § 1. Für Verdienste um die Befreiung der Republik Österreich von der nationalsozialistischen Gewaltherrschaft wird das Ehrenzeichen für Verdienste um die Befreiung Österreichs, im folgenden kurz Befreiungs-Ehrenzeichen genannt, geschaffen.

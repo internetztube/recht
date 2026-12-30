@@ -1,6 +1,6 @@
 # Mündelsicherheitsverordnung
 
-Ordinance, first published BGBl. Nr. 650/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004779) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/muendelsicherheitsverordnung.md)
+Ordinance, first published BGBl. Nr. 650/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004779) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/muendelsicherheitsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/muendelsicherheitsverordnung.md)
 
 ## § 1 Mündelsicherheitsverordnung
 § 1. (1) Sparurkunden über Spareinlagen zur Anlegung von Mündelgeld sind auf den Namen des Mündels auszustellen; sie haben neben dem Namen das Geburtsdatum des Mündels zu enthalten und sind mit einem deutlich sichtbaren Vermerk „Mündelgeld“ zu versehen.

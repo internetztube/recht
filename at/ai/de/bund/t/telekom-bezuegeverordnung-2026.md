@@ -1,6 +1,6 @@
 # Telekom-Bezügeverordnung 2026
 
-Ordinance, first published BGBl. II Nr. 211/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013242) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/telekom-bezuegeverordnung-2026.md)
+Ordinance, first published BGBl. II Nr. 211/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013242) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/telekom-bezuegeverordnung-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/telekom-bezuegeverordnung-2026.md)
 
 ## § 1 Telekom-Bezügeverordnung 2026
 § 1. Die in Geldbeträgen ausgedrückten Gehalts-, Dienstzulagen- und Verwendungszulagenansätze der Beamtinnen und Beamten, die gemäß § 17 Abs. 1a PTSG der Telekom Austria Aktiengesellschaft zur Dienstleistung zugewiesen sind, werden unter Bedachtnahme auf die am 09. Dezember 2025 vereinbarte kollektivvertragliche Gehaltsanpassung wie folgt geregelt:

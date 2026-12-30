@@ -1,0 +1,10 @@
+# VfGH-Aufhebung der Absätze 6 und 7 des § 10 des Statutes der Wohlfahrtseinrichtungen WE 2004: earlier versions
+
+[VfGH-Aufhebung der Absätze 6 und 7 des § 10 des Statutes der Wohlfahrtseinrichtungen WE 2004, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-der-absaetze-6-und-7-des-par-10-des.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005297&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2007-04-14 (BGBl. II Nr. 85/2007): [VfGH-Aufhebung der Absätze 6 und 7 des § 10 des Statutes der Wohlfahrtseinrichtungen WE 2004 as it stood](https://raw.githubusercontent.com/internetztube/recht/2fc092745194eea4e123799f507ee63c54d5fa3b/at/law/de/bund/v/vfgh-aufhebung-der-absaetze-6-und-7-des-par-10-des.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

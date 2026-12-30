@@ -1,6 +1,6 @@
 # Neutralitätsgesetz
 
-Federal constitutional act, first published BGBl. Nr. 211/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000267) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/neutralitaetsgesetz.md)
+Federal constitutional act, first published BGBl. Nr. 211/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000267) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/neutralitaetsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/neutralitaetsgesetz.md)
 
 ## Art. 1 Neutralitätsgesetz
 **Artikel I.**

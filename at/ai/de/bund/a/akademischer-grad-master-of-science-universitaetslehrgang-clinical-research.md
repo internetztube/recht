@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Science“, Universitätslehrgang „Clinical Research“
 
-Ordinance, first published BGBl. II Nr. 323/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002806) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-science-universitaetslehrgang-clinical-research.md)
+Ordinance, first published BGBl. II Nr. 323/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002806) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-universitaetslehrgang-clinical-research.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-science-universitaetslehrgang-clinical-research.md)
 
 ## § 1 Akademischer Grad „Master of Science“, Universitätslehrgang „Clinical Research“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an die Absolventinnen und Absolventen des Universitätslehrganges „Clinical Research“ der Donau-Universität Krems den akademischen Grad „Master of Science“, abgekürzt „MSc“, zu verleihen.

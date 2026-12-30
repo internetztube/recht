@@ -1,6 +1,6 @@
 # Tapezierer und Dekorateure-Verordnung
 
-Ordinance, first published BGBl. II Nr. 88/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tapezierer-und-dekorateure-verordnung.md)
+Ordinance, first published BGBl. II Nr. 88/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002503) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tapezierer-und-dekorateure-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tapezierer-und-dekorateure-verordnung.md)
 
 ## Art. 1 Tapezierer und Dekorateure-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Tapezierer und Dekorateure (§ 94 Z 68 GewO 1994) jedenfalls als erfüllt anzusehen:

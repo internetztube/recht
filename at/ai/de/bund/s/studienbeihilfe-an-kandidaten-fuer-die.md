@@ -1,6 +1,6 @@
 # Studienbeihilfe an Kandidaten für die Studienberechtigungsprüfung
 
-Ordinance, first published BGBl. Nr. 916/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009962) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienbeihilfe-an-kandidaten-fuer-die.md)
+Ordinance, first published BGBl. Nr. 916/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009962) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienbeihilfe-an-kandidaten-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienbeihilfe-an-kandidaten-fuer-die.md)
 
 ## § 1 Studienbeihilfe an Kandidaten für die Studienberechtigungsprüfung
 § 1. (1) Personen, die zur Studienberechtigungsprüfung an Pädagogischen Hochschulen gemäß dem Hochschul-Studienberechtigungsgesetz, BGBl. I Nr. 71/2008, oder zu einer dieser Prüfung entsprechenden Prüfung an anerkannten privaten Pädagogischen Hochschulen oder Studiengängen zugelassen wurden, werden ordentlichen Studierenden der betreffenden Pädagogischen Hochschule bzw. der betreffenden anerkannten privaten Pädagogischen Hochschule oder des Studienganges hinsichtlich des Anspruches auf Studienbeihilfe nach dem Studienförderungsgesetzes 1992, BGBl. Nr. 305, in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2008, gleichgestellt.

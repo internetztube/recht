@@ -1,6 +1,6 @@
 # Medizinisch-technischer Fachdienst und Sanitätshilfsdienste (MTF-SHD-G)
 
-Federal act, first published BGBl. Nr. 102/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010302) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mtf-shd-g.md)
+Federal act, first published BGBl. Nr. 102/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010302) · [earlier versions (31)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mtf-shd-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mtf-shd-g.md)
 
 Open the part you need:
 

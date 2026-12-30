@@ -1,6 +1,6 @@
 # Form der Drucksorte für den Leichenpaß (FORM-DER-DRUCKSORTE-FUER-DEN)
 
-State law, first published LGBl. Nr. 41/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000092) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/form-der-drucksorte-fuer-den.md)
+State law, first published LGBl. Nr. 41/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000092) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/form-der-drucksorte-fuer-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/form-der-drucksorte-fuer-den.md)
 
 ## § 1 FORM-DER-DRUCKSORTE-FUER-DEN
 **§ 1**

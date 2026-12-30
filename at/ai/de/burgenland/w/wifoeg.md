@@ -1,6 +1,6 @@
 # Landes-Wirtschaftsförderungsgesetz 1994 (WiföG)
 
-State law, first published LGBl. Nr. 33/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000371) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/wifoeg.md)
+State law, first published LGBl. Nr. 33/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000371) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/wifoeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/wifoeg.md)
 
 ## Art. 1 § 1 WiföG
 **Artikel I**

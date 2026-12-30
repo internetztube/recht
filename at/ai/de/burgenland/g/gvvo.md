@@ -1,6 +1,6 @@
 # Burgenländische Grundverkehrsverordnung (Bgld. GVVO)
 
-State law, first published LGBl. Nr. 45/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000629) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gvvo.md)
+State law, first published LGBl. Nr. 45/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000629) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gvvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gvvo.md)
 
 ## § 1 Bgld. GVVO
 **1. Abschnitt**

@@ -1,6 +1,6 @@
 # KDV 1967, Anl. 10b to Anl. 11
 
-[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [previous: Anl. 10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl010a.md)
+[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [earlier versions (164)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.versions.md) · [previous: Anl. 10a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl010a.md)
 
 ## Anl. 10b KDV 1967
 **Anlage 10b**

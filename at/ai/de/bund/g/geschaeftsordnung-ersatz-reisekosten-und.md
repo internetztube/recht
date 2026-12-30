@@ -1,6 +1,6 @@
 # Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 
-Ordinance, first published BGBl. II Nr. 11/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-ersatz-reisekosten-und.md)
+Ordinance, first published BGBl. II Nr. 11/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005217) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-ersatz-reisekosten-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-ersatz-reisekosten-und.md)
 
 ## § 1 Geschäftsordnung, Ersatz, Reisekosten und Barauslagen sowie die Vergütung des Zeit- und Arbeitsaufwandes der Schlichtungskommission
 **Zusammensetzung**

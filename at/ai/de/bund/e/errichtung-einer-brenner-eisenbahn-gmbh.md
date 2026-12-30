@@ -1,6 +1,6 @@
 # Errichtung einer „Brenner Eisenbahn GmbH“
 
-Federal act, first published BGBl. Nr. 502/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007732) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-brenner-eisenbahn-gmbh.md)
+Federal act, first published BGBl. Nr. 502/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007732) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-brenner-eisenbahn-gmbh.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-brenner-eisenbahn-gmbh.md)
 
 ## § 1 Errichtung einer „Brenner Eisenbahn GmbH“
 § 1. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 363 364 Euro, dem Firmenwortlaut „Brenner Eisenbahn GmbH“ – im folgenden als Gesellschaft bezeichnet – und dem Sitz in Innsbruck zu errichten.

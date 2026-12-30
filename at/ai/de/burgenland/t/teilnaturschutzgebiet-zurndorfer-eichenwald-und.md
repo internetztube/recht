@@ -1,6 +1,6 @@
 # Teilnaturschutzgebiet, Zurndorfer Eichenwald und die anschließende Hutweide (TEILNATURSCHUTZGEBIET-ZURNDORFER-EICHENWALD-UND)
 
-State law, first published LGBl. Nr. 27/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000573) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/teilnaturschutzgebiet-zurndorfer-eichenwald-und.md)
+State law, first published LGBl. Nr. 27/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000573) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/teilnaturschutzgebiet-zurndorfer-eichenwald-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/teilnaturschutzgebiet-zurndorfer-eichenwald-und.md)
 
 ## § 1 TEILNATURSCHUTZGEBIET-ZURNDORFER-EICHENWALD-UND
 **§ 1**

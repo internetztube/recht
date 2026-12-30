@@ -1,6 +1,6 @@
 # Institute zur Chargenprüfung von Veterinärarzneispezialitäten
 
-Ordinance, first published BGBl. II Nr. 10/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012826) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/institute-zur-chargenpruefung-von.md)
+Ordinance, first published BGBl. II Nr. 10/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012826) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/institute-zur-chargenpruefung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/institute-zur-chargenpruefung-von.md)
 
 ## § 1 Institute zur Chargenprüfung von Veterinärarzneispezialitäten
 § 1. Als zuständiges Institut für die Chargenprüfung von Veterinärarzneispezialitäten gemäß § 23 des Tierarzneimittelgesetzes (TAMG), BGBl. I Nr. 186/2023, wird das behördliche Arzneimittelkontrolllabor, Official Medicines Control Laboratory (OMCL), des Bundesamts für Sicherheit im Gesundheitswesen benannt.

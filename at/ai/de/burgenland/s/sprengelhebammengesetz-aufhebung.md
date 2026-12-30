@@ -1,6 +1,6 @@
 # Sprengelhebammengesetz, Aufhebung (SPRENGELHEBAMMENGESETZ-AUFHEBUNG)
 
-State law, first published LGBl. Nr. 28/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001067) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sprengelhebammengesetz-aufhebung.md)
+State law, first published LGBl. Nr. 28/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001067) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sprengelhebammengesetz-aufhebung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sprengelhebammengesetz-aufhebung.md)
 
 ## § 1 SPRENGELHEBAMMENGESETZ-AUFHEBUNG
 **§ 1**

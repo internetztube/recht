@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Eberau (AUFLOESUNG-DES-STANDESAMTSVERBANDES-EBERAU)
 
-State law, first published LGBl. Nr. 69/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-eberau.md)
+State law, first published LGBl. Nr. 69/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000013) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-eberau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-eberau.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-EBERAU
 **§ 1**

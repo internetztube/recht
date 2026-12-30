@@ -1,6 +1,6 @@
 # Amtszulagen der akademischen Funktionäre gemäß UOG 1993 und KUOG
 
-Ordinance, first published BGBl. II Nr. 377/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001616) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess.md)
+Ordinance, first published BGBl. II Nr. 377/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001616) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtszulagen-der-akademischen-funktionaere-gemaess.md)
 
 Open the part you need:
 

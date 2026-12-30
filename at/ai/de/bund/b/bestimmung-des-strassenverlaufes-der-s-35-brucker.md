@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße – Anschlußstelle Peggau im Bereich der Marktgemeinde Peggau
 
-Ordinance, first published BGBl. II Nr. 259/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012698) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker.md)
+Ordinance, first published BGBl. II Nr. 259/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012698) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße – Anschlußstelle Peggau im Bereich der Marktgemeinde Peggau
 Die Anschlußstelle Peggau der S 35 Brucker Schnellstraße wird im Bereich der Marktgemeinde Peggau wie folgt bestimmt:

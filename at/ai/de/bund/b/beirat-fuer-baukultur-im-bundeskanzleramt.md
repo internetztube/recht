@@ -1,6 +1,6 @@
 # Beirat für Baukultur im Bundeskanzleramt
 
-Ordinance, first published BGBl. II Nr. 377/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006056) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beirat-fuer-baukultur-im-bundeskanzleramt.md)
+Ordinance, first published BGBl. II Nr. 377/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006056) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beirat-fuer-baukultur-im-bundeskanzleramt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beirat-fuer-baukultur-im-bundeskanzleramt.md)
 
 ## § 1 Beirat für Baukultur im Bundeskanzleramt
 **Einsetzung des Beirats für Baukultur**

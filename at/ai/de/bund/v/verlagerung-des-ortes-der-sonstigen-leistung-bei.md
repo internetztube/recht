@@ -1,6 +1,6 @@
 # Verlagerung des Ortes der sonstigen Leistung bei Telekommunikationsdiensten sowie Rundfunk- und Fernsehdienstleistungen
 
-Ordinance, first published BGBl. II Nr. 383/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002893) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlagerung-des-ortes-der-sonstigen-leistung-bei.md)
+Ordinance, first published BGBl. II Nr. 383/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002893) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlagerung-des-ortes-der-sonstigen-leistung-bei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlagerung-des-ortes-der-sonstigen-leistung-bei.md)
 
 ## § 1 Verlagerung des Ortes der sonstigen Leistung bei Telekommunikationsdiensten sowie Rundfunk- und Fernsehdienstleistungen
 § 1. Liegt bei einer in § 3a Abs. 14 Z 12 und 13 des Umsatzsteuergesetzes 1994, BGBl. Nr. 663, in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2009, bezeichneten Leistung der Ort der Leistung gemäß § 3a des Umsatzsteuergesetzes 1994 außerhalb des Gemeinschaftsgebietes, so wird die Leistung im Inland ausgeführt, wenn sie dort genutzt oder ausgewertet wird.

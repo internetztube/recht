@@ -1,6 +1,6 @@
 # Verlauf der Staatsgrenze Österreich – Deutschland
 
-Federal act, first published BGBl. I Nr. 120/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003651) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlauf-der-staatsgrenze-oesterreich-deutschland.md)
+Federal act, first published BGBl. I Nr. 120/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003651) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlauf-der-staatsgrenze-oesterreich-deutschland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlauf-der-staatsgrenze-oesterreich-deutschland.md)
 
 ## § 1 Verlauf der Staatsgrenze Österreich – Deutschland
 **Begriffsbestimmungen**

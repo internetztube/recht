@@ -1,6 +1,6 @@
 # Journalistengesetz
 
-Federal act, first published StGBl. Nr. 88/1920. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/journalistengesetz.md)
+Federal act, first published StGBl. Nr. 88/1920. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008068) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/journalistengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/journalistengesetz.md)
 
 ## § 1 Journalistengesetz
 **Abschnitt 1**
@@ -10,8 +10,8 @@ Federal act, first published StGBl. Nr. 88/1920. [in force today (official)](htt
 (2) Die Vorschriften dieses Gesetzes gelten sinngemäß für die Mitarbeiter einer Nachrichtenagentur, einer Rundfunkunternehmung (Ton- oder Bildfunk) oder einer Filmunternehmung, die mit der Gestaltung des Textes oder mit der Herstellung von Bildern (Laufbildern) über aktuelles Tagesgeschehen betraut und mit festen Bezügen angestellt sind und diese Tätigkeit nicht bloß als Nebenbeschäftigung ausüben.
 Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161616)
 Decisions (2 of 2):
-- [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender österreichischer Rechtsvorschriften, Abgrenzung zwischen Dienstvertra …
-- [OGH 4Ob152/57](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1958/02/JJT_19580225_OGH0002_0040OB00152_5700000_000.md) 1958-02-25 [before current version]: Fachzeitschrift, Anwendung des Journalistengesetzes, Journalistengesetz, Mitarbeiter von Fachund Werbeschriften, Werbeschrift, Anwendung des Journalistengesetzes, Zeitschrift, Anwendung des Journalistengesetzes
+- [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender …
+- [OGH 4Ob152/57](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1958/02/JJT_19580225_OGH0002_0040OB00152_5700000_000.md) 1958-02-25 [before current version]: Fachzeitschrift, Anwendung des Journalistengesetzes, Journalistengesetz, Mitarbeiter von Fachund Werbeschriften, Werbeschrift, Anwendung des Journalistengesetzes, Zeitschrift, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Journalistengesetz%20%C2%A71)
 
 ## § 2 Journalistengesetz
@@ -46,7 +46,7 @@ Version since 1920-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (5) Besteht nach § 14 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/ 2002, Anspruch auf Verfügung über eine Abfertigung aus dem nach Abs. 1 beendeten Vertrag, ist diese auf die nach Abs. 2 gebührende Entschädigung anzurechnen.
 Version since 2008-01-01 (BGBl. I Nr. 102/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40094082)
 Decisions (1 of 1):
-- [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender österreichischer Rechtsvorschriften, Abgrenzung zwischen Dienstvertra …
+- [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Journalistengesetz%20%C2%A78)
 
 ## § 9 Journalistengesetz
@@ -81,7 +81,7 @@ Version since 2002-01-01 (BGBl. I Nr. 98/2001), [source](https://www.ris.bka.gv.
 Insoweit in diesem Gesetze nichts anderes bestimmt ist, bleiben die bestehenden Vorschriften über das Dienstverhältnis der Redakteure unberührt.
 Version since 1999-09-01 (BGBl. I Nr. 178/1999), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12161617)
 Decisions (1 of 1):
-- [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender österreichischer Rechtsvorschriften, Abgrenzung zwischen Dienstvertra …
+- [OGH 4Ob21/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680611_OGH0002_0040OB00021_6800000_000.md) 1968-06-11 [before current version]: Abgrenzung zwischen Dienstvertrag und Werkvertrag eines Journalisten Angestelltengesetz, subsidiäre Anwendung auf Journalisten Auslandskorrespondent, Anwendung zwingender …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Journalistengesetz%20%C2%A713)
 
 ## § 14 Journalistengesetz

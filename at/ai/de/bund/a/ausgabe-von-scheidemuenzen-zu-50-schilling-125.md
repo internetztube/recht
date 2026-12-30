@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 50 Schilling „125 Jahre Gendarmerie in Österreich“
 
-Federal act, first published BGBl. Nr. 307/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004185) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-125.md)
+Federal act, first published BGBl. Nr. 307/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004185) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-125.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-125.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 50 Schilling „125 Jahre Gendarmerie in Österreich“
 § 1. Anläßlich des 125jährigen Bestehens der Gendarmerie in Österreich werden ab dem 10. Juni 1974 Scheidemünzen zu 50 Schilling ausgegeben.

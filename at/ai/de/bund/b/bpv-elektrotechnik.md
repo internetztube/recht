@@ -1,6 +1,6 @@
 # Bergpolizeiverordnung für Elektrotechnik (BPV-Elektrotechnik)
 
-Federal act, first published BGBl. Nr. 737/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007773) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bpv-elektrotechnik.md)
+Federal act, first published BGBl. Nr. 737/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007773) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpv-elektrotechnik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bpv-elektrotechnik.md)
 
 ## § 1 BPV-Elektrotechnik
 **Anwendungsbereich, Beziehung zu Richtlinien der EU**

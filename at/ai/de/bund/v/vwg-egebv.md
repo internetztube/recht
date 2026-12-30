@@ -1,6 +1,6 @@
 # VwG-Eingabengebührverordnung (VwG-EGebV)
 
-Ordinance, first published BGBl. II Nr. 387/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009065) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vwg-egebv.md)
+Ordinance, first published BGBl. II Nr. 387/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009065) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwg-egebv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vwg-egebv.md)
 
 ## § 1 VwG-EGebV
 § 1. (1) Eingaben und Beilagen an die Verwaltungsgerichte unterliegen einer Pauschalgebühr nach dieser Verordnung, soweit nicht gesetzlich Gebührenfreiheit vorgesehen ist.

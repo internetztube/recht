@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass eine Wortfolge im § 25 Abs. 1 der Satzung der Steiermärkischen Gebietskrankenkasse 1995 als gesetzwidrig aufgehoben wird
 
-Notice, first published BGBl. II Nr. 172/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000729) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-eine-wortfolge-im-par-25-abs-1.md)
+Notice, first published BGBl. II Nr. 172/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000729) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-eine-wortfolge-im-par-25-abs-1.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-eine-wortfolge-im-par-25-abs-1.md)
 
 ## Art. 1 VfGH-Ausspruch, dass eine Wortfolge im § 25 Abs. 1 der Satzung der Steiermärkischen Gebietskrankenkasse 1995 als gesetzwidrig aufgehoben wird
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 18. März 2000, zu V 44/98, ausgesprochen, dass die Wortfolge:

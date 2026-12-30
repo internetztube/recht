@@ -1,6 +1,6 @@
 # Geschwindigkeitsbeschränkungen auf bestimmten Autobahnen zur Nachtzeit
 
-Ordinance, first published BGBl. Nr. 527/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011838) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschwindigkeitsbeschraenkungen-auf-bestimmten.md)
+Ordinance, first published BGBl. Nr. 527/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011838) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschwindigkeitsbeschraenkungen-auf-bestimmten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschwindigkeitsbeschraenkungen-auf-bestimmten.md)
 
 ## § 1 Geschwindigkeitsbeschränkungen auf bestimmten Autobahnen zur Nachtzeit
 § 1. Zur Sicherheit des Verkehrs und zur Fernhaltung von Gefahren und Belästigungen, insbesondere durch Lärm und Schadstoffe, wird für den Bereich der nachstehend angeführten Autobahnen in der Zeit von 22.00 Uhr bis 5.00 Uhr die erlaubte Höchstgeschwindigkeit

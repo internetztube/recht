@@ -1,6 +1,6 @@
 # Dienstrechtsverfahrens- und Personalstellenverordnung-Justiz (DVPV-Justiz)
 
-Ordinance, first published BGBl. II Nr. 471/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006138) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dvpv-justiz.md)
+Ordinance, first published BGBl. II Nr. 471/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006138) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dvpv-justiz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dvpv-justiz.md)
 
 ## § 1 DVPV-Justiz
 § 1. Nachgeordnete Dienstbehörden gemäß § 2 Abs. 3 DVG und nachgeordnete Personalstellen gemäß § 2e Abs. 1a VBG sind:

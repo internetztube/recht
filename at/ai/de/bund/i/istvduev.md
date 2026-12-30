@@ -1,6 +1,6 @@
 # Internationale Steuervergütung-Datenübermittlungsverordnung (IStVDÜV)
 
-Ordinance, first published BGBl. II Nr. 613/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003113) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/istvduev.md)
+Ordinance, first published BGBl. II Nr. 613/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003113) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/istvduev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/istvduev.md)
 
 ## § 1 IStVDÜV
 § 1. Die gemäß § 8 Abs. 2 IStVG, BGBl. I Nr. 613/2003, in der Fassung BGBl. I Nr. 3/2021 angeordnete Übermittlung der für die Vollziehung des IStVG erforderlichen Daten vom Bundesministerium für europäische und internationale Angelegenheiten an das Finanzamt für Großbetriebe erfolgt bis zum 15. Tag nach Ablauf jedes Kalendervierteljahres. Die zu übermittelnden Daten haben dem Stand zum Ende des Kalendermonats zu entsprechen.

@@ -1,6 +1,6 @@
 # Anerkennung des Qualitätsrahmens für die Erwachsenenbildung Ö-Cert (ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE)
 
-State law, first published LGBl. Nr. 69/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000905) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anerkennung-des-qualitaetsrahmens-fuer-die.md)
+State law, first published LGBl. Nr. 69/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000905) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anerkennung-des-qualitaetsrahmens-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anerkennung-des-qualitaetsrahmens-fuer-die.md)
 
 ## Art. 1 ANERKENNUNG-DES-QUALITAETSRAHMENS-FUER-DIE
 **Artikel 1**

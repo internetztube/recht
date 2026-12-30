@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes „Bildungscampus Pannonia“ (BILDUNG-DES-GEMEINDEVERBANDES-BILDUNGSCAMPUS-PAN)
 
-State law, first published LGBl. Nr. 38/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001365) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-bildungscampus-pan.md)
+State law, first published LGBl. Nr. 38/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001365) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-bildungscampus-pan.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-bildungscampus-pan.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-BILDUNGSCAMPUS-PAN
 **§ 1**

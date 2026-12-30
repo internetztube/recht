@@ -1,6 +1,6 @@
 # Zentralverwahrer-Vollzugsgesetz (ZvVG)
 
-Federal act, first published BGBl. I Nr. 69/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009202) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zvvg.md)
+Federal act, first published BGBl. I Nr. 69/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009202) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zvvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zvvg.md)
 
 **Enacted changes:** § 12 (new from open)
 

@@ -1,6 +1,6 @@
 # Schutzwaldverordnung
 
-Ordinance, first published BGBl. Nr. 398/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010385) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutzwaldverordnung.md)
+Ordinance, first published BGBl. Nr. 398/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010385) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutzwaldverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutzwaldverordnung.md)
 
 ## § 1 Schutzwaldverordnung
 § 1. (1) Auf Schutzwälder finden die Bestimmungen des § 85 Abs. 1 lit. a und b sowie des § 86 Abs. 2 des Forstgesetzes 1975 mit der Maßgabe Anwendung, daß die Flächengröße mit 0,20 ha festgesetzt wird.

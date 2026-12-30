@@ -1,6 +1,6 @@
 # Ausscheiden der Gemeinde Ollersdorf (AUSSCHEIDEN-DER-GEMEINDE-OLLERSDORF)
 
-State law, first published LGBl. Nr. 7/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausscheiden-der-gemeinde-ollersdorf.md)
+State law, first published LGBl. Nr. 7/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000458) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausscheiden-der-gemeinde-ollersdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausscheiden-der-gemeinde-ollersdorf.md)
 
 ## § 1 AUSSCHEIDEN-DER-GEMEINDE-OLLERSDORF
 **§ 1**

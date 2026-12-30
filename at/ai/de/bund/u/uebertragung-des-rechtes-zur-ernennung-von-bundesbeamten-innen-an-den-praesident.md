@@ -1,6 +1,6 @@
 # Übertragung des Rechtes zur Ernennung von Bundesbeamten/-innen an den Präsidenten/-in des Österreichischen Patentamtes
 
-Ordinance, first published BGBl. II Nr. 469/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003800) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-bundesbeamten-innen-an-den-praesident.md)
+Ordinance, first published BGBl. II Nr. 469/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003800) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-bundesbeamten-innen-an-den-praesident.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-bundesbeamten-innen-an-den-praesident.md)
 
 ## § 1 Übertragung des Rechtes zur Ernennung von Bundesbeamten/-innen an den Präsidenten/-in des Österreichischen Patentamtes
 § 1. Dem Präsidenten/der Präsidentin des Österreichischen Patentamtes wird das Recht übertragen, in seinem/ihrem Verwaltungsbereich Beamte/Beamtinnen auf folgende Planstellen zu ernennen:

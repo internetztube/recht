@@ -1,6 +1,6 @@
 # Lobbying- und Interessenvertretungs-Transparenz-Gesetz (LobbyG)
 
-Federal act, first published BGBl. I Nr. 64/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lobbyg.md)
+Federal act, first published BGBl. I Nr. 64/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lobbyg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lobbyg.md)
 
 ## § 1 LobbyG
 **1. Abschnitt**
@@ -45,7 +45,7 @@ Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 10. Funktionsträger: der Bundespräsident, Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder inländischer allgemeiner Vertretungskörper, Beamte, Vertragsbedienstete und andere Organe, soweit sie im Rahmen der Gesetzgebung, der Vollziehung oder der Privatwirtschaftsverwaltung des Bundes, der Länder, der Gemeinden und der Gemeindeverbände tätig sind.
 Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40141401)
 Decisions (1 of 1):
-- [OGH 3Ob207/24y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/04/JJT_20250416_OGH0002_0030OB00207_24Y0000_000.md) 2025-04-16: 1.2 Die von der Klägerin geschuldete Tätigkeit erinnert an eine Art „Lobbying-Tätigkeit“. Ein Lobbying-Auftrag im Sinn des § 4 Z 2 LobbyG liegt mangels Anwendbarkeit des Lobbying- und Interessenvertretungs-Transparenz-Gesetzes allerdings nicht vor, zumal dieses Gesetz gemäß § 1 Abs 1 nur Verhaltens- und Registrierungspflichten bei Tätigkeiten regelt, mit denen auf bestimmte Entscheidungsprozess …
+- [OGH 3Ob207/24y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/04/JJT_20250416_OGH0002_0030OB00207_24Y0000_000.md) 2025-04-16: 1.2 Die von der Klägerin geschuldete Tätigkeit erinnert an eine Art „Lobbying-Tätigkeit“. Ein Lobbying-Auftrag im Sinn des § 4 Z 2 LobbyG liegt mangels Anwendbarkeit des Lobbying- und Interessenvertretungs-Transparenz-Gesetzes allerdings …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LobbyG%20%C2%A74)
 
 ## § 5 LobbyG

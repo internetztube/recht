@@ -1,0 +1,48 @@
+# Wirtschaftskammergesetz 1998: earlier versions
+
+[WKG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wkg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007962&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2025-09-01 (BGBl. I Nr. 50/2025): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/93c93053bea01924c710e517af7d6e62531c116a/at/law/de/bund/w/wkg.md)
+- from 2025-07-25 (BGBl. I Nr. 50/2025): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/2224290545a59f2f63e701c1e8f34cd7001694d9/at/law/de/bund/w/wkg.md)
+- from 2022-12-31 (BGBl. I Nr. 113/2022): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/ce7526b0392fcc09d644dd80c234e70394e1e9ac/at/law/de/bund/w/wkg.md)
+- from 2022-07-20 (BGBl. I Nr. 113/2022): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/870f4eb8bb1620a47da5930ec7d52625528535f1/at/law/de/bund/w/wkg.md)
+- from 2022-07-01 (BGBl. I Nr. 113/2022): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/ecc5eb94d86c7ab2aa435a88daa221ffa63818de/at/law/de/bund/w/wkg.md)
+- from 2022-06-30 (BGBl. I Nr. 240/2021): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/5064021c6ff428a35bff7caccb3ee57f9ca3f07c/at/law/de/bund/w/wkg.md)
+- from 2022-01-01 (BGBl. I Nr. 240/2021): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/664e006ffbf2fa561197755918f7e51fe1b9cfa3/at/law/de/bund/w/wkg.md)
+- from 2021-12-31 (BGBl. I Nr. 27/2021): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/ffd25649efe2238d5c8f323f41fe3ce0670e1b58/at/law/de/bund/w/wkg.md)
+- from 2021-01-29 (BGBl. I Nr. 27/2021): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/e23db0270f0e791400450aa9a13fda9775e1e089/at/law/de/bund/w/wkg.md)
+- from 2020-03-16 (BGBl. I Nr. 15/2020): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/3ce1ded6109e70024e7ddc6ff5dbea10266742e8/at/law/de/bund/w/wkg.md)
+- from 2019-07-01 (BGBl. I Nr. 108/2018): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/bc1852db92ee7f3a0b6fecffe31bb8e7676756ee/at/law/de/bund/w/wkg.md)
+- from 2019-01-01 (BGBl. I Nr. 73/2017): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/1e5b042b791e56be183991986163742a9b55a2a1/at/law/de/bund/w/wkg.md)
+- from 2018-12-29 (BGBl. I Nr. 108/2018): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/c98e0ee1e30ec95018e25ebd0a9455fea78506e8/at/law/de/bund/w/wkg.md)
+- from 2018-05-25 (BGBl. I Nr. 32/2018): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/cf816f68877f5f718f351a430ad2f4c9bc9833dc/at/law/de/bund/w/wkg.md)
+- from 2018-05-18 (BGBl. I Nr. 32/2018): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/649012d8d434a1c3136d8e4bb77ec89f5e2339a9/at/law/de/bund/w/wkg.md)
+- from 2017-06-20 (BGBl. I Nr. 73/2017): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/5d97960184ae87ce529703dca39b82ca75f42e29/at/law/de/bund/w/wkg.md)
+- from 2016-07-09 (BGBl. I Nr. 50/2016): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/aa04995eaa4ca1e5d75c8895c0eb4e0b7ce88c01/at/law/de/bund/w/wkg.md)
+- from 2016-07-01 (BGBl. I Nr. 50/2016): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/47183b7e5f01c12aee7432eb518cf52d18d6e130/at/law/de/bund/w/wkg.md)
+- from 2015-01-01 (BGBl. I Nr. 46/2014): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/6840fb471bc228d9bd75efc1365f3ef4c2dc132f/at/law/de/bund/w/wkg.md)
+- from 2015-01-01 (BGBl. I Nr. 120/2013): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/bd2d5bf001717f2420a76d4f959b35887339ce2b/at/law/de/bund/w/wkg.md)
+- from 2014-07-10 (BGBl. I Nr. 46/2014): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/5efa6d153c13b196b973e033be1fd000c543b53f/at/law/de/bund/w/wkg.md)
+- from 2014-01-01 (text as recorded by the source): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/5cb91418fae0dae8de0a686d51b6275a852e7d6a/at/law/de/bund/w/wkg.md)
+- from 2014-01-01 (BGBl. I Nr. 120/2013): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/72a234be9015a902c15644849affd99111c7da4a/at/law/de/bund/w/wkg.md)
+- from 2014-01-01 (BGBl. I Nr. 3/2012): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/cb61f7e52613a2e41faacad56ffa268523b358b7/at/law/de/bund/w/wkg.md)
+- from 2013-07-12 (BGBl. I Nr. 120/2013): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/b2228941a6645d9ebc3df77e2d7a27908dac1acb/at/law/de/bund/w/wkg.md)
+- from 2012-01-11 (BGBl. I Nr. 3/2012): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/8b430e4ea7bc9dc0f60806ff995be0871673c0b3/at/law/de/bund/w/wkg.md)
+- from 2010-08-01 (BGBl. I Nr. 58/2010): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/af952e22fe5b267b83ddc0709fff9524e25874e0/at/law/de/bund/w/wkg.md)
+- from 2010-07-28 (BGBl. I Nr. 58/2010): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/5a9fee5b0be1ae75ea59cdcd4bc6f157099e7194/at/law/de/bund/w/wkg.md)
+- from 2010-01-01 (text as recorded by the source): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/f650af6aa09983503e9f32b02dc27f4b58753034/at/law/de/bund/w/wkg.md)
+- from 2010-01-01 (BGBl. I Nr. 78/2006): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/9cb7fa0be0ddb9c0af3bb828486815108e506195/at/law/de/bund/w/wkg.md)
+- from 2008-01-01 (BGBl. I Nr. 2/2008): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/0a02add7b88f1c67ea66304c46470e6518e5c5ef/at/law/de/bund/w/wkg.md)
+- from 2006-06-22 (BGBl. I Nr. 78/2006): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/9c2a34b9dc29efe3dcc68e4e5a55f6397468cd84/at/law/de/bund/w/wkg.md)
+- from 2006-06-01 (BGBl. I Nr. 78/2006): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/92a4ffc63e46e8cde9dcd0980cac8a8b44d5f716/at/law/de/bund/w/wkg.md)
+- from 2004-01-01 (text as recorded by the source): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/77f3a8092f537c164d84892350668b2a1d49331f/at/law/de/bund/w/wkg.md)
+- from 2003-01-01 (text as recorded by the source): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/4e64e25aa145304825c6be8b8578bed1460b26e9/at/law/de/bund/w/wkg.md)
+- from 2002-01-01 (BGBl. I Nr. 153/2001): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/b99869da8f829b604f69026e7fc379ac3657e5e9/at/law/de/bund/w/wkg.md)
+- from 2001-11-25 (BGBl. I Nr. 153/2001): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/fb603fe9b2d77c8e7b79cdccf63c0acaf39fdddb/at/law/de/bund/w/wkg.md)
+- from 2001-03-31 (BGBl. I Nr. 29/2001): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/bfd678b19cbefb9878964d8019a1f98cb3849e9b/at/law/de/bund/w/wkg.md)
+- from 1999-01-01 (BGBl. I Nr. 103/1998): [WKG as it stood](https://raw.githubusercontent.com/internetztube/recht/ca007b6254b798a4a782ab8ca8df8705cae0c78d/at/law/de/bund/w/wkg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

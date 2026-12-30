@@ -1,6 +1,6 @@
 # Einräumung von Privilegien und Immunitäten an zwischenstaatliche Organisationen
 
-Ordinance, first published BGBl. Nr. 40/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000272) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einraeumung-von-privilegien-und-immunitaeten-an.md)
+Ordinance, first published BGBl. Nr. 40/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000272) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einraeumung-von-privilegien-und-immunitaeten-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einraeumung-von-privilegien-und-immunitaeten-an.md)
 
 ## § 1 Einräumung von Privilegien und Immunitäten an zwischenstaatliche Organisationen
 § 1. Die Privilegien und Immunitäten im Umfange des Übereinkommens über die Privilegien und Immunitäten der Spezialorganisationen der Vereinten Nationen vom 21. November 1947 werden gemäß der Anlage zur Verordnung vom 28. März 1950, BGBl. Nr. 248, und der einen Bestandteil dieser Verordnung bildenden Anlage eingeräumt:

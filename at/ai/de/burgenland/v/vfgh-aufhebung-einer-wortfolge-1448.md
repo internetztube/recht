@@ -1,6 +1,6 @@
 # VfGH - Aufhebung einer Wortfolge in § 16 Burgenländisches Landesverwaltungsgerichtsgesetz (VFGH-AUFHEBUNG-EINER-WORTFOLGE-1448)
 
-State law, first published LGBl. Nr. 13/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001448) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vfgh-aufhebung-einer-wortfolge-1448.md)
+State law, first published LGBl. Nr. 13/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001448) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vfgh-aufhebung-einer-wortfolge-1448.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vfgh-aufhebung-einer-wortfolge-1448.md)
 
 ## Art. 1 VFGH-AUFHEBUNG-EINER-WORTFOLGE-1448
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 28. Februar 2024, G 2423/2023-8, zu Recht erkannt:

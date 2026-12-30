@@ -1,6 +1,6 @@
 # Blutspenderverordnung (BSV)
 
-Ordinance, first published BGBl. II Nr. 100/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011170) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bsv.md)
+Ordinance, first published BGBl. II Nr. 100/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011170) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bsv.md)
 
 Open the part you need:
 

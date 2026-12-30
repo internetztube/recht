@@ -1,6 +1,6 @@
 # EBITDA-Ermittlungs-VO
 
-Ordinance, first published BGBl. II Nr. 390/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011655) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ebitda-ermittlungs-vo.md)
+Ordinance, first published BGBl. II Nr. 390/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011655) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ebitda-ermittlungs-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ebitda-ermittlungs-vo.md)
 
 ## § 1 EBITDA-Ermittlungs-VO
 § 1. Bei der Ermittlung des steuerlichen EBITDA gemäß § 12a Abs. 4 des Körperschaftsteuergesetzes (KStG 1988) eines Wirtschaftsjahres gilt Folgendes:

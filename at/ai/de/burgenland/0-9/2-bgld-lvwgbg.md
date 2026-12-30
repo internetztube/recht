@@ -1,6 +1,6 @@
 # 2. Burgenländisches Landesverwaltungsgerichtsbarkeits-Begleitgesetz (2. Bgld. LVwgBG)
 
-State law, first published LGBl. Nr. 1/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000998) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/0-9/2-bgld-lvwgbg.md)
+State law, first published LGBl. Nr. 1/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000998) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/0-9/2-bgld-lvwgbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/0-9/2-bgld-lvwgbg.md)
 
 ## Art. 1 2. Bgld. LVwgBG
 **Artikel 1**

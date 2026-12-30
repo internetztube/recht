@@ -1,0 +1,11 @@
+# Standesbeamten-Prüfungsgesetz: earlier versions
+
+[STANDESBEAMTEN-PRUEFUNGSGESETZ, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesbeamten-pruefungsgesetz.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000267&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2014-01-01 (LGBl. Nr. 79/2013): [STANDESBEAMTEN-PRUEFUNGSGESETZ as it stood](https://raw.githubusercontent.com/internetztube/recht/54b6e5e3c66e9fc4995231c9652a79713686451d/at/law/de/burgenland/s/standesbeamten-pruefungsgesetz.md)
+- from 1991-07-26 (LGBl. Nr. 69/1991): [STANDESBEAMTEN-PRUEFUNGSGESETZ as it stood](https://raw.githubusercontent.com/internetztube/recht/3d7af3a1bedd0e3ef3d64f81114163bcfd87d283/at/law/de/burgenland/s/standesbeamten-pruefungsgesetz.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

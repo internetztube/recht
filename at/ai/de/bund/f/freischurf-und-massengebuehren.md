@@ -1,6 +1,6 @@
 # Freischurf- und Maßengebühren
 
-Federal act, first published BGBl. Nr. 224/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006528) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freischurf-und-massengebuehren.md)
+Federal act, first published BGBl. Nr. 224/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006528) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freischurf-und-massengebuehren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freischurf-und-massengebuehren.md)
 
 ## § 1 Freischurf- und Maßengebühren
 § 1. Die Freischurf- und Maßengebühren sind an das Bundesministerium für Handel, Gewerbe und Industrie im Wege der Einzahlung mit Erlagschein oder durch Überweisung auf ein Konto zu entrichten. Nur im Vollstreckungsverfahren ist Barzahlung zulässig.

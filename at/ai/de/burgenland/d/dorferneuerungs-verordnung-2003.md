@@ -1,6 +1,6 @@
 # Bgld. Dorferneuerungs-Verordnung 2003 (DORFERNEUERUNGS-VERORDNUNG-2003)
 
-State law, first published LGBl. Nr. 69/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/d/dorferneuerungs-verordnung-2003.md)
+State law, first published LGBl. Nr. 69/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000241) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/d/dorferneuerungs-verordnung-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/d/dorferneuerungs-verordnung-2003.md)
 
 ## § 1 DORFERNEUERUNGS-VERORDNUNG-2003
 **1. Abschnitt**

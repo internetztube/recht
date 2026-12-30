@@ -1,6 +1,6 @@
 # Tuberkulosegesetz-Meldeverordnung
 
-Ordinance, first published BGBl. II Nr. 101/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009847) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tuberkulosegesetz-meldeverordnung.md)
+Ordinance, first published BGBl. II Nr. 101/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009847) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tuberkulosegesetz-meldeverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tuberkulosegesetz-meldeverordnung.md)
 
 ## § 1 Tuberkulosegesetz-Meldeverordnung
 § 1. (1) Die im § 3 des Tuberkulosegesetzes vorgeschriebene Meldung ist innerhalb von drei Tagen nach Stellung der Diagnose an die Bezirksverwaltungsbehörde zu erstatten, in deren Sprengel die kranke, krankheitsverdächtige oder verstorbene Person ihren Wohnsitz hat bzw. hatte. Wenn kein Wohnsitz in Österreich besteht oder bestand, hat die Meldung an die Bezirksverwaltungsbehörde des Aufenthalts zu erfolgen.

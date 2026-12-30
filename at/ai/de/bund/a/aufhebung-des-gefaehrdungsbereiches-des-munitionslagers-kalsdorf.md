@@ -1,6 +1,6 @@
 # Aufhebung des Gefährdungsbereiches des Munitionslagers Kalsdorf
 
-Ordinance, first published BGBl. II Nr. 341/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006006) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-des-gefaehrdungsbereiches-des-munitionslagers-kalsdorf.md)
+Ordinance, first published BGBl. II Nr. 341/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006006) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-des-gefaehrdungsbereiches-des-munitionslagers-kalsdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-des-gefaehrdungsbereiches-des-munitionslagers-kalsdorf.md)
 
 ## § 1 Aufhebung des Gefährdungsbereiches des Munitionslagers Kalsdorf
 § 1. Die Verordnung des Bundesministers für Landesverteidigung vom 27. Juli 1987 über das Munitionslager KALSDORF, GZ 12.668/147-1.5/87, wird aufgehoben.

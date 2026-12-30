@@ -1,6 +1,6 @@
 # Melde-VO Seilb 2006
 
-Ordinance, first published BGBl. II Nr. 288/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004881) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/melde-vo-seilb-2006.md)
+Ordinance, first published BGBl. II Nr. 288/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004881) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/melde-vo-seilb-2006.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/melde-vo-seilb-2006.md)
 
 ## § 1 Melde-VO Seilb 2006
 **Gegenstand**

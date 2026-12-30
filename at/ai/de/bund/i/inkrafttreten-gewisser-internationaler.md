@@ -1,6 +1,6 @@
 # Inkrafttreten gewisser internationaler Kollektivverträge
 
-Notice, first published StGBl. Nr. 304/1920. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000043) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inkrafttreten-gewisser-internationaler.md)
+Notice, first published StGBl. Nr. 304/1920. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000043) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inkrafttreten-gewisser-internationaler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inkrafttreten-gewisser-internationaler.md)
 
 ## Art. 1 Inkrafttreten gewisser internationaler Kollektivverträge
 Unter Vorbehalt der in diesem Staatsvertrag enthaltenen Bestimmungen und nach Maßgabe des Artikels 381 dieses Vertrages haben die im folgenden aufgezählten Kollektiv-Verträge, -Übereinkommen und -Abmachungen wirtschaftlicher oder technischer Art zwischen Österreich und denjenigen alliierten und assoziierten Mächten, die daran als Vertragschließende beteiligt sind, Geltung:

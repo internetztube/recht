@@ -1,0 +1,48 @@
+# Fahrprüfungsverordnung: earlier versions
+
+[FSG-PV, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg-pv.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012725&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2020-12-01 (BGBl. II Nr. 415/2020): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/834953a946b24f84520130b612d0e05647d76092/at/law/de/bund/f/fsg-pv.md)
+- from 2020-09-30 (BGBl. II Nr. 415/2020): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/2e84351a8f848d7685ddc24c3bdb9170b0876078/at/law/de/bund/f/fsg-pv.md)
+- from 2019-10-10 (BGBl. II Nr. 299/2019): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/62e3a632ef4d90141dba19ea345c684584cb1c5f/at/law/de/bund/f/fsg-pv.md)
+- from 2019-10-01 (BGBl. II Nr. 229/2019): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/6174ea3694a9daedeca1b596d3f0d8b71a1d4359/at/law/de/bund/f/fsg-pv.md)
+- from 2019-07-30 (BGBl. II Nr. 229/2019): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/8e23778561b0bb18220cc7689690de38e2032a3f/at/law/de/bund/f/fsg-pv.md)
+- from 2019-01-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/19c164087127baa380da39b03edd9c8db2007065/at/law/de/bund/f/fsg-pv.md)
+- from 2016-01-01 (BGBl. II Nr. 187/2015): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/a5bbea8236c1bff413c98a1d769ecd55bc5e6df4/at/law/de/bund/f/fsg-pv.md)
+- from 2015-10-01 (BGBl. II Nr. 187/2015): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/61263697660dabe95ec463fdbfcfc705c8d24cbb/at/law/de/bund/f/fsg-pv.md)
+- from 2015-07-04 (BGBl. II Nr. 187/2015): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/bbe71e379cdc3ea56b02b219331694d4433fe919/at/law/de/bund/f/fsg-pv.md)
+- from 2014-01-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/71107ec8d29b9d49b0dbbb71d5ceabdbefbeca89/at/law/de/bund/f/fsg-pv.md)
+- from 2013-11-01 (BGBl. II Nr. 289/2013): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/079b9e4f8c7afff94a01e253c8c946d43aeb49bc/at/law/de/bund/f/fsg-pv.md)
+- from 2013-10-03 (BGBl. II Nr. 289/2013): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/c0be346993295fa8c3dbed4731bf38422baa43a1/at/law/de/bund/f/fsg-pv.md)
+- from 2013-01-30 (BGBl. II Nr. 41/2013): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/71012f9d4c372a0a7e6e4d1de3674c29fb948d81/at/law/de/bund/f/fsg-pv.md)
+- from 2013-01-19 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/95f7153e2212b3594c65d6c2cc953a67edfaff9c/at/law/de/bund/f/fsg-pv.md)
+- from 2013-01-19 (BGBl. II Nr. 41/2013): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/c9740016ee75d15ddc9474f3ad8f8f293430eb7a/at/law/de/bund/f/fsg-pv.md)
+- from 2013-01-19 (BGBl. II Nr. 244/2012): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/313cc9d6b67d64ef5522151e48ece58b75f2ebb7/at/law/de/bund/f/fsg-pv.md)
+- from 2012-09-01 (BGBl. II Nr. 244/2012): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/0f7683f6dbecdb1f94a910ba5fcf8e08ad55269b/at/law/de/bund/f/fsg-pv.md)
+- from 2012-07-06 (BGBl. II Nr. 244/2012): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/09a59839c63ed7190777ada8124170665ff56ece/at/law/de/bund/f/fsg-pv.md)
+- from 2012-07-05 (BGBl. II Nr. 244/2012): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/b90648db131919724c658c1175ce3ce86031077e/at/law/de/bund/f/fsg-pv.md)
+- from 2009-10-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/2146ea4e3b7ccc6cca5dab6cc534249624d1ab46/at/law/de/bund/f/fsg-pv.md)
+- from 2009-09-25 (BGBl. II Nr. 307/2009): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/6fa94abcd5e4f414dd14e5fa88aee4021c791d85/at/law/de/bund/f/fsg-pv.md)
+- from 2008-10-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/4b1b88adefb087d4503aa862dc7e4614e9ba1b8c/at/law/de/bund/f/fsg-pv.md)
+- from 2008-10-01 (BGBl. II Nr. 46/2008): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/84111f2f06431d383ef6419d43a884c6a0b0e10c/at/law/de/bund/f/fsg-pv.md)
+- from 2008-09-10 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/f957c452d7b4964f37f1902f88ae87724b7d7530/at/law/de/bund/f/fsg-pv.md)
+- from 2008-03-31 (BGBl. II Nr. 46/2008): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/d1537aa10a1ade68b199900efd73b6453cbabc8d/at/law/de/bund/f/fsg-pv.md)
+- from 2008-02-05 (BGBl. II Nr. 46/2008): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/3c99149d4a04a3c4948060bcc6789712b8ccc23a/at/law/de/bund/f/fsg-pv.md)
+- from 2006-10-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/07d6650b55f2718102c23678b47e177c9eb953fa/at/law/de/bund/f/fsg-pv.md)
+- from 2006-10-01 (BGBl. II Nr. 65/2006): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/f5c249557dd2cb9f68668dcfbbff62b75ab211c8/at/law/de/bund/f/fsg-pv.md)
+- from 2006-04-01 (BGBl. II Nr. 65/2006): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/def364c42469a55a3bff175f343d068d71f0b2d6/at/law/de/bund/f/fsg-pv.md)
+- from 2006-03-01 (BGBl. II Nr. 65/2006): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/487bd7b2de64ec3b37e94e223775a1f988823930/at/law/de/bund/f/fsg-pv.md)
+- from 2006-02-16 (BGBl. II Nr. 65/2006): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/c6e12ab253a8d83ccbb126fe1de3ff07f1cfb8f3/at/law/de/bund/f/fsg-pv.md)
+- from 2005-10-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/c893039695b77e20732052ed4964c37aec1cb50e/at/law/de/bund/f/fsg-pv.md)
+- from 2004-03-09 (BGBl. II Nr. 115/2004): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/7576e0e8effc0ddfc74f7c7d8ce9d5f350970295/at/law/de/bund/f/fsg-pv.md)
+- from 2002-01-12 (BGBl. II Nr. 15/2002): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/6cbf0cda6acf078b1224a35482e0f1e76625c8f6/at/law/de/bund/f/fsg-pv.md)
+- from 2000-08-03 (BGBl. II Nr. 246/2000): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/326f56ad57f8e3ed3636ed7b5c1a6a685cc87ca1/at/law/de/bund/f/fsg-pv.md)
+- from 1998-08-01 (text as recorded by the source): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/7c0c25ebf24821a4de43f6ef0f61dacc4dc0a464/at/law/de/bund/f/fsg-pv.md)
+- from 1998-05-25 (BGBl. II Nr. 111/1998): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/fa115ec3050a97a37f91665f45ec7db78252724b/at/law/de/bund/f/fsg-pv.md)
+- from 1998-04-01 (BGBl. II Nr. 111/1998): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/61f27dec8f9888168fe5ddc580b491d34b5c9857/at/law/de/bund/f/fsg-pv.md)
+- from 1997-11-01 (BGBl. II Nr. 321/1997): [FSG-PV as it stood](https://raw.githubusercontent.com/internetztube/recht/d3eeb97adfd8c708c87266c6f3b2a229fa296e6c/at/law/de/bund/f/fsg-pv.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Abstimmungsspendegesetz 2020
 
-Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011402) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abstimmungsspendegesetz-2020.md)
+Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011402) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abstimmungsspendegesetz-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abstimmungsspendegesetz-2020.md)
 
 ## § 1 Abstimmungsspendegesetz 2020
 § 1. Der Bund gewährt aus Anlass der 100. Wiederkehr des Jahrestages der Volksabstimmung, bei der sich die im Abstimmungsgebiet ansässige Wohnbevölkerung für den Verbleib bei der Republik Österreich entschieden hat, in den Jahren 2020 bis 2024 insgesamt vier Millionen Euro zur Förderung der slowenischsprachigen Bevölkerung und zur Unterstützung von Projekten, die dem harmonischen Zusammenleben sowie der kulturellen Vielfalt und der wirtschaftlichen und infrastrukturellen Entwicklung in den Gemeinden dienen.

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „ARLBERG-Straßentunnel“
 
-Federal act, first published BGBl. Nr. 566/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004281) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling.md)
+Federal act, first published BGBl. Nr. 566/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004281) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „ARLBERG-Straßentunnel“
 § 1. Anläßlich der Verkehrsübergabe des Arlberg-Straßentunnels werden ab dem 1. Dezember 1978 Scheidemünzen zu 100 Schilling ausgegeben.

@@ -1,6 +1,6 @@
 # Wappen des Schweizer Kantons Jura
 
-Notice, first published BGBl. II Nr. 338/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006004) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wappen-des-schweizer-kantons-jura.md)
+Notice, first published BGBl. II Nr. 338/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006004) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wappen-des-schweizer-kantons-jura.md)
 
 ## § 0 Wappen des Schweizer Kantons Jura
 *No text in this corpus, open it in RIS.*

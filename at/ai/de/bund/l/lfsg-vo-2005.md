@@ -1,6 +1,6 @@
 # Stmk. Land- und forstwirtschaftliche Sicherheits- und Gesundheitsschutzverordnung (LFSG-VO 2005)
 
-Ordinance, first published LGBlStmk. Nr. 100/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010997) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfsg-vo-2005.md)
+Ordinance, first published LGBlStmk. Nr. 100/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010997) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfsg-vo-2005.md)
 
 ## § 0 LFSG-VO 2005
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Burgenländisches Ehrungsgesetz (EHRUNGSGESETZ)
 
-State law, first published LGBl. Nr. 36/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000728) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/ehrungsgesetz.md)
+State law, first published LGBl. Nr. 36/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000728) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/ehrungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/ehrungsgesetz.md)
 
 ## § 1 EHRUNGSGESETZ
 **§ 1**

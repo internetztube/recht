@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 50 Schilling „350 Jahre Universität Salzburg“
 
-Federal act, first published BGBl. Nr. 136/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004126) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-350.md)
+Federal act, first published BGBl. Nr. 136/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004126) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-350.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-350.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 50 Schilling „350 Jahre Universität Salzburg“
 § 1. Anläßlich des 350jährigen Bestehens der Universität Salzburg werden ab dem 5. Juni 1972 Scheidemünzen zu 50 Schilling ausgegeben.

@@ -1,6 +1,6 @@
 # Ausführung des Gesetzes über die Aufhebung des Erbhofrechtes und des Landbewirtschaftungsrechtes
 
-Federal act, first published BGBl. Nr. 85/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001891) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausfuehrung-des-gesetzes-ueber-die-aufhebung-des.md)
+Federal act, first published BGBl. Nr. 85/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001891) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausfuehrung-des-gesetzes-ueber-die-aufhebung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausfuehrung-des-gesetzes-ueber-die-aufhebung-des.md)
 
 Open the part you need:
 

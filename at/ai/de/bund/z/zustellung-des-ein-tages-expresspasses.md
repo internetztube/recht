@@ -1,6 +1,6 @@
 # Zustellung des Ein – Tages – Expresspasses
 
-Ordinance, first published BGBl. II Nr. 76/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006690) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zustellung-des-ein-tages-expresspasses.md)
+Ordinance, first published BGBl. II Nr. 76/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006690) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zustellung-des-ein-tages-expresspasses.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zustellung-des-ein-tages-expresspasses.md)
 
 ## § 1 Zustellung des Ein – Tages – Expresspasses
 § 1. Der Auftragsverarbeiter gemäß § 3 Abs. 6 des Passgesetzes 1992, BGBl. Nr. 839/1992, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2018, wird mit 15. März 2010 gemäß § 17 Abs. 2 zweiter Satz ermächtigt, auf Verlangen des Antragsstellers mit der Zustellung des Ein-Tages-Expresspasses einen besonderen Zustelldienst zu beauftragen.

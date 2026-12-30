@@ -1,6 +1,6 @@
 # Halbleiterschutz-Verordnung (HlSchV)
 
-Ordinance, first published BGBl. Nr. 528/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002875) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hlschv.md)
+Ordinance, first published BGBl. Nr. 528/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002875) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hlschv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hlschv.md)
 
 ## § 1 HlSchV
 **Anmeldung**

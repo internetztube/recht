@@ -1,6 +1,6 @@
 # Jungfamilienfondsgesetz (JFFG)
 
-Federal act, first published BGBl. I Nr. 75/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010734) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/jffg.md)
+Federal act, first published BGBl. I Nr. 75/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010734) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jffg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/jffg.md)
 
 **Enacted changes:** § 1 (until 2027-12-31), § 2 (until 2027-12-31), § 3 (until 2027-12-31), § 4 (until 2027-12-31), § 5 (until 2027-12-31), § 6 (until 2027-12-31), § 7 (until 2027-12-31), § 8 (until 2027-12-31), § 9 (until 2027-12-31), § 10 (until 2027-12-31), § 11 (until 2027-12-31), § 12 (until 2027-12-31)
 
@@ -21,7 +21,7 @@ NOTE: in force only until 2027-12-31
 Version since 2019-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40216924)
 NOTE: in force only until 2027-12-31
 Decisions (1 of 1):
-- [OGH 10ObS119/21d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/10/JJT_20211019_OGH0002_010OBS00119_21D0000_000.md) 2021-10-19: … istung nach § 1 KBGG für ein von 1. 1. 2012 bis 28. 2. 2017 geborenes Kind bezogen wurde und ausschließlich aufgrund der Versäumung der Vorlagefrist nach § 8 Abs 1 und 2 KBGG zurückgezahlt wurde oder zurückzuzahlen ist (§ 2 JFFG).3.5 Mit 1. 8. 2019 trat das aufgrund eines Initiativantrags beschlossene Bundesgesetz BGBl I 2019/75 in Kraft, mit dem das Kinderbetreuungsgeldgesetz geändert und ein Gesetz über die Errichtung eines Jungfamilienfonds (Jungfamilienfondsgesetz) erlassen wurde …
+- [OGH 10ObS119/21d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/10/JJT_20211019_OGH0002_010OBS00119_21D0000_000.md) 2021-10-19: … istung nach § 1 KBGG für ein von 1. 1. 2012 bis 28. 2. 2017 geborenes Kind bezogen wurde und ausschließlich aufgrund der Versäumung der Vorlagefrist nach § 8 Abs 1 und 2 KBGG zurückgezahlt wurde oder zurückzuzahlen ist (§ 2 JFFG).3.5 Mit …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=JFFG%20%C2%A72)
 
 ## § 3 JFFG

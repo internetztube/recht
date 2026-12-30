@@ -1,6 +1,6 @@
 # Errichtung eines Rates für Fragen der österreichischen Integrations- und Außenpolitik
 
-Federal act, first published BGBl. Nr. 368/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001007) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-eines-rates-fuer-fragen-der.md)
+Federal act, first published BGBl. Nr. 368/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001007) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-eines-rates-fuer-fragen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-eines-rates-fuer-fragen-der.md)
 
 ## Art. 1 § 1 Errichtung eines Rates für Fragen der österreichischen Integrations- und Außenpolitik
 **Artikel I**

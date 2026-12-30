@@ -1,6 +1,6 @@
 # CEMT-Digitalisierungsgesetz (CEMT-DigiG)
 
-Federal act, first published BGBl. I Nr. 84/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013050) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/cemt-digig.md)
+Federal act, first published BGBl. I Nr. 84/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013050) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/cemt-digig.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/cemt-digig.md)
 
 ## § 1 CEMT-DigiG
 **1. Abschnitt**

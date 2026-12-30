@@ -1,6 +1,6 @@
 # Gesetz über die Teilung von Grundstücken, Aufhebung (GESETZ-UEBER-DIE-TEILUNG-VON)
 
-State law, first published LGBl. Nr. 68/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000904) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gesetz-ueber-die-teilung-von.md)
+State law, first published LGBl. Nr. 68/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000904) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-die-teilung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gesetz-ueber-die-teilung-von.md)
 
 ## § 1 GESETZ-UEBER-DIE-TEILUNG-VON
 **§ 1**

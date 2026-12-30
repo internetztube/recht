@@ -1,6 +1,6 @@
 # Österreichischer Beitrag zum vom Internationalen Währungsfonds verwalteten Treuhandfonds
 
-Federal act, first published BGBl. I Nr. 116/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004326) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oesterreichischer-beitrag-zum-vom-internationalen.md)
+Federal act, first published BGBl. I Nr. 116/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004326) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreichischer-beitrag-zum-vom-internationalen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oesterreichischer-beitrag-zum-vom-internationalen.md)
 
 ## § 1 Österreichischer Beitrag zum vom Internationalen Währungsfonds verwalteten Treuhandfonds
 § 1. Die Oesterreichische Nationalbank wird ermächtigt, beim Internationalen Währungsfonds auf ein Sonderkonto eine Einlage in Höhe von bis zu sieben Millionen Sonderziehungsrechten mit einer Verzinsung von 0,5 Prozent jährlich und einer Laufzeit von bis zu fünf Jahren zu tätigen.

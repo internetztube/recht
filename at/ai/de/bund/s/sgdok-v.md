@@ -1,6 +1,6 @@
 # Sbg. Sicherheits- und Gesundheitsschutzdokumente-Verordnung (SGDOK-V)
 
-Ordinance, first published LGBlSbg. Nr. 77/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010955) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sgdok-v.md)
+Ordinance, first published LGBlSbg. Nr. 77/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010955) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sgdok-v.md)
 
 ## § 0 SGDOK-V
 *No text in this corpus, open it in RIS.*

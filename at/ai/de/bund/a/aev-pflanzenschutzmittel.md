@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Pflanzenschutz- und Schädlingsbekämpfungsmitteln (AEV Pflanzenschutzmittel)
 
-Ordinance, first published BGBl. Nr. 668/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011005) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-pflanzenschutzmittel.md)
+Ordinance, first published BGBl. Nr. 668/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011005) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-pflanzenschutzmittel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-pflanzenschutzmittel.md)
 
 ## § 1 AEV Pflanzenschutzmittel
 § 1. (1) Pflanzenschutz- und Schädlingsbekämpfungsmittel im Sinne dieser Verordnung sind Stoffe, die dazu bestimmt sind:

@@ -1,6 +1,6 @@
 # Anzahl der für Vertragsbedienstete im Pädagogischen Dienst vorzusehenden Verwendungen gemäß § 46a Abs. 7 VBG und § 19 Abs. 7 LVG
 
-Ordinance, first published BGBl. II Nr. 370/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anzahl-der-fuer-vertragsbedienstete-im.md)
+Ordinance, first published BGBl. II Nr. 370/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009362) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anzahl-der-fuer-vertragsbedienstete-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anzahl-der-fuer-vertragsbedienstete-im.md)
 
 ## § 1 Anzahl der für Vertragsbedienstete im Pädagogischen Dienst vorzusehenden Verwendungen gemäß § 46a Abs. 7 VBG und § 19 Abs. 7 LVG
 **Anwendungsbereich**

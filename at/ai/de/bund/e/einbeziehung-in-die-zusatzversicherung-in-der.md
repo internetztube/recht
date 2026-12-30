@@ -1,6 +1,6 @@
 # Einbeziehung in die Zusatzversicherung in der Unfallversicherung
 
-Ordinance, first published BGBl. II Nr. 213/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einbeziehung-in-die-zusatzversicherung-in-der.md)
+Ordinance, first published BGBl. II Nr. 213/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013244) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einbeziehung-in-die-zusatzversicherung-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einbeziehung-in-die-zusatzversicherung-in-der.md)
 
 ## § 1 Einbeziehung in die Zusatzversicherung in der Unfallversicherung
 § 1. In die Zusatzversicherung in der Unfallversicherung nach § 22a ASVG werden einbezogen

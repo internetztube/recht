@@ -1,6 +1,6 @@
 # Meldung der Dauer des Präsenz- oder Ausbildungsdienstes
 
-Ordinance, first published BGBl. II Nr. 247/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009127) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldung-der-dauer-des-praesenz-oder.md)
+Ordinance, first published BGBl. II Nr. 247/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009127) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldung-der-dauer-des-praesenz-oder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/meldung-der-dauer-des-praesenz-oder.md)
 
 ## § 1 Meldung der Dauer des Präsenz- oder Ausbildungsdienstes
 § 1. Das Bundesministerium für Landesverteidigung hat auf automationsunterstütztem Wege nach Maßgabe der technischen Möglichkeiten in Abstimmung mit dem Dachverband der Sozialversicherungsträger diesem folgende Daten betreffend die im § 8 Abs. 1 Z 1 lit. c ASVG genannten Personen zu übermitteln:

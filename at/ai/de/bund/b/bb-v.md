@@ -1,6 +1,6 @@
 # Bohrlochbergbau-Verordnung (BB-V)
 
-Ordinance, first published BGBl. II Nr. 367/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bb-v.md)
+Ordinance, first published BGBl. II Nr. 367/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004416) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bb-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bb-v.md)
 
 Open the part you need:
 

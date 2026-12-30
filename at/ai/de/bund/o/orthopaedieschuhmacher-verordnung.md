@@ -1,6 +1,6 @@
 # Orthopädieschuhmacher-Verordnung
 
-Ordinance, first published BGBl. II Nr. 73/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002477) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/orthopaedieschuhmacher-verordnung.md)
+Ordinance, first published BGBl. II Nr. 73/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002477) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/orthopaedieschuhmacher-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/orthopaedieschuhmacher-verordnung.md)
 
 ## § 1 Orthopädieschuhmacher-Verordnung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Orthopädieschuhmacher (§ 94 Z 53 GewO 1994) als erfüllt anzusehen:

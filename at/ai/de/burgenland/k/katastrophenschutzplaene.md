@@ -1,6 +1,6 @@
 # Katastrophenschutzpläne (KATASTROPHENSCHUTZPLAENE)
 
-State law, first published LGBl. Nr. 30/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000198) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/katastrophenschutzplaene.md)
+State law, first published LGBl. Nr. 30/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000198) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/katastrophenschutzplaene.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/katastrophenschutzplaene.md)
 
 ## § 1 KATASTROPHENSCHUTZPLAENE
 **Richtlinien für die einheitliche Gestaltung der Katastrophenschutzpläne**

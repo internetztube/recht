@@ -1,6 +1,6 @@
 # Datenschutzgesetz, Landes-Hypothekenbank Burgenland, Anwendung (DATENSCHUTZGESETZ-LANDES-HYPOTHEKENBANK-BURGENLA)
 
-State law, first published LGBl. Nr. 65/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000136) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/d/datenschutzgesetz-landes-hypothekenbank-burgenla.md)
+State law, first published LGBl. Nr. 65/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000136) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/d/datenschutzgesetz-landes-hypothekenbank-burgenla.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/d/datenschutzgesetz-landes-hypothekenbank-burgenla.md)
 
 ## § 1 DATENSCHUTZGESETZ-LANDES-HYPOTHEKENBANK-BURGENLA
 **§ 1**

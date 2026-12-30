@@ -1,6 +1,6 @@
 # Fachkundebeurteilungsverordnung (FachKBV)
 
-Ordinance, first published BGBl. II Nr. 37/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005251) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fachkbv.md)
+Ordinance, first published BGBl. II Nr. 37/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005251) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fachkbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fachkbv.md)
 
 ## § 1 FachKBV
 **1. Abschnitt**

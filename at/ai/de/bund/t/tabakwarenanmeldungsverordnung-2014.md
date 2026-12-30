@@ -1,6 +1,6 @@
 # Tabakwarenanmeldungsverordnung 2014
 
-Ordinance, first published BGBl. II Nr. 53/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008800) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tabakwarenanmeldungsverordnung-2014.md)
+Ordinance, first published BGBl. II Nr. 53/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008800) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tabakwarenanmeldungsverordnung-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tabakwarenanmeldungsverordnung-2014.md)
 
 ## § 1 Tabakwarenanmeldungsverordnung 2014
 § 1. Zigaretten aus den in § 29a Tabaksteuergesetz 1995 genannten Mitgliedstaaten, die nicht tabaksteuerfrei sind, hat der Steuerschuldner unter Bekanntgabe der Menge, der Sortenbezeichnung sowie sonstiger für die Abgabenerhebung erforderlicher Angaben mündlich anzumelden.

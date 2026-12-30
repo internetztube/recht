@@ -1,6 +1,6 @@
 # Kraftfahrzeugsteuergesetz 1992 (KfzStG 1992)
 
-Federal act, first published BGBl. Nr. 449/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004742) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kfzstg-1992.md)
+Federal act, first published BGBl. Nr. 449/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004742) · [earlier versions (36)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kfzstg-1992.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kfzstg-1992.md)
 
 **Enacted changes:** § 5 (new from 2027-01-01)
 

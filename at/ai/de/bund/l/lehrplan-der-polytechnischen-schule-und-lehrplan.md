@@ -1,6 +1,6 @@
 # Lehrplan der Polytechnischen Schule und Lehrplan für das Berufsvorbereitungsjahr
 
-Ordinance, first published BGBl. II Nr. 236/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010046) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-der-polytechnischen-schule-und-lehrplan.md)
+Ordinance, first published BGBl. II Nr. 236/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010046) · [earlier versions (18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-polytechnischen-schule-und-lehrplan.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-der-polytechnischen-schule-und-lehrplan.md)
 
 ## Art. 1 Lehrplan der Polytechnischen Schule und Lehrplan für das Berufsvorbereitungsjahr
 **Artikel I**

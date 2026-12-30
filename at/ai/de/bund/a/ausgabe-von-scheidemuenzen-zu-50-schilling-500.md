@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 50 Schilling „500 Jahre Bummerlhaus in Steyr“
 
-Federal act, first published BGBl. Nr. 234/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004156) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-500.md)
+Federal act, first published BGBl. Nr. 234/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004156) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-500.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-500.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 50 Schilling „500 Jahre Bummerlhaus in Steyr“
 § 1. Anläßlich des 500jährigen Bestehens des Bummerlhauses in Steyr werden ab dem 4. Juni 1973 Scheidemünzen zu 50 Schilling ausgegeben.

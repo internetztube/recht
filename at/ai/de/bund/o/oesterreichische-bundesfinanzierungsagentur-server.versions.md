@@ -1,0 +1,10 @@
+# Österreichische Bundesfinanzierungsagentur Server-Verordnung: earlier versions
+
+[Österreichische Bundesfinanzierungsagentur Server-Verordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreichische-bundesfinanzierungsagentur-server.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006688&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2010-02-25 (BGBl. II Nr. 63/2010): [Österreichische Bundesfinanzierungsagentur Server-Verordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/e5dc09c4fd9799c46496a14764d6e84d22b72b24/at/law/de/bund/o/oesterreichische-bundesfinanzierungsagentur-server.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

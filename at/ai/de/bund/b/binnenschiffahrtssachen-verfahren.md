@@ -1,6 +1,6 @@
 # Binnenschiffahrtssachen – Verfahren
 
-Federal act, first published dRGBl. I S 97/1937. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/binnenschiffahrtssachen-verfahren.md)
+Federal act, first published dRGBl. I S 97/1937. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011231) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/binnenschiffahrtssachen-verfahren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/binnenschiffahrtssachen-verfahren.md)
 
 ## § 1 Binnenschiffahrtssachen – Verfahren
 § 1

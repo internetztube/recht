@@ -1,0 +1,10 @@
+# Teilnaturschutzgebiet, Feuchtwiesengebiet "Bachaue Lug" im Bereich der Ried Verwandtschaftsäcker in der KG. Neuberg: earlier versions
+
+[TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/teilnaturschutzgebiet-feuchtwiesengebiet-bachaue.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000265&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1991-01-10 (LGBl. Nr. 13/1991): [TEILNATURSCHUTZGEBIET-FEUCHTWIESENGEBIET-BACHAUE as it stood](https://raw.githubusercontent.com/internetztube/recht/2e43152bc1cd836812f0590a68072b82d6e8c640/at/law/de/burgenland/t/teilnaturschutzgebiet-feuchtwiesengebiet-bachaue.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

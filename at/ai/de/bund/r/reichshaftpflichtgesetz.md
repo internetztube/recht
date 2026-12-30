@@ -1,6 +1,6 @@
 # Reichshaftpflichtgesetz
 
-Federal act, first published dRGBl. S 207/1871. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001678) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/reichshaftpflichtgesetz.md)
+Federal act, first published dRGBl. S 207/1871. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001678) · [earlier versions (22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/reichshaftpflichtgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/reichshaftpflichtgesetz.md)
 
 ## § 1a Reichshaftpflichtgesetz
 **§. 1a**
@@ -13,8 +13,8 @@ Federal act, first published dRGBl. S 207/1871. [in force today (official)](http
 (4) Hat bei der Entstehung des Schadens ein Verschulden des Geschädigten mitgewirkt, so gilt § 1304 des Allgemeinen Bürgerlichen Gesetzbuchs; bei Beschädigung einer Sache steht das Verschulden desjenigen, der die tatsächliche Gewalt über die Sache ausübt, dem Verschulden des Geschädigten gleich.
 Version since 2000-12-02 (BGBl. I Nr. 121/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013092)
 Decisions (4 of 4):
-- [OGH 1Ob151/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680627_OGH0002_0010OB00151_6800000_000.md) 1968-06-27 [before current version]: Amtshaftung, Wasserversorgung Ausgleichsanspruch nach §§ 364, 364a ABGB. Betrieb, Wasserleitung als gefährlicher - Feuerwehr, Pflichten bei Wasserschäden Gefährlicher Betrieb, Wasserleitung Hoheitsverwaltung, Wasserversorgung Immission, Rec …
-- [OGH 2Ob237/61](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1961/10/JJT_19611006_OGH0002_0020OB00237_6100000_000.md) 1961-10-06 [before current version]: Elektrizitätsanlage nach § 1a RHG., Errichtung, Haftpflicht, Errichtung einer Leistungsanlage nach § 1a RHG., Leistungsanlage nach § 1a RHG., Richtung, Stromleitungsanlage nach § 1a RHG., Errichtung
+- [OGH 1Ob151/68](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1968/06/JJT_19680627_OGH0002_0010OB00151_6800000_000.md) 1968-06-27 [before current version]: Amtshaftung, Wasserversorgung Ausgleichsanspruch nach §§ 364, 364a ABGB. Betrieb, Wasserleitung als gefährlicher - Feuerwehr, Pflichten bei Wasserschäden Gefährlicher Betrieb, …
+- [OGH 2Ob237/61](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1961/10/JJT_19611006_OGH0002_0020OB00237_6100000_000.md) 1961-10-06 [before current version]: Elektrizitätsanlage nach § 1a RHG., Errichtung, Haftpflicht, Errichtung einer Leistungsanlage nach § 1a RHG., Leistungsanlage nach § 1a RHG., Richtung, Stromleitungsanlage nach § …
 - [OGH 1Ob353/61](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1961/08/JJT_19610830_OGH0002_0010OB00353_6100000_000.md) 1961-08-30 [before current version]: Betrieb, gefährlicher, Installationsunternehmen, Gefährlicher Betrieb, Installationsunternehmen, Installationsunternehmen, gefährlicher Betrieb
 - [OGH 2Ob362/53](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1953/05/JJT_19530529_OGH0002_0020OB00362_5300000_000.md) 1953-05-29 [before current version]: Frost, Rohrbruch, Gasrohrbruch, höhere Gewalt, Höhere Gewalt, Gasrohrbruch, Kälte, Gasrohrbruch, Rohrbruch höhere Gewalt, vis maior, Gasrohrbruch
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Reichshaftpflichtgesetz%20%C2%A71a)
@@ -24,7 +24,7 @@ Decisions (4 of 4):
 Wer ein Bergwerk, einen Steinbruch, eine Gräberei (Grube) oder eine Fabrik betreibt, haftet, wenn ein Bevollmächtigter oder ein Repräsentant oder eine zur Leitung oder Beaufsichtigung des Betriebes oder der Arbeiter angenommene Person durch ein Verschulden in Ausführung der Dienstverrichtungen den Tod oder die Körperverletzung eines Menschen herbeigeführt hat, für den dadurch entstandenen Schaden.
 Version since 1940-06-01 (dRGBl. I S 713/1940), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12019845)
 Decisions (1 of 1):
-- [OGH 2Ob71/55](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1955/03/JJT_19550302_OGH0002_0020OB00071_5500000_000.md) 1955-03-02: Baugewerbe, keine "Fabrik" nach dem RHG., Erfüllungsgehilfe Haftung auch für dessen Erfüllungsgehilfen, Fabrik, Haftpflichtrecht, Baugewerbe, Haftung für Erfüllungsgehilfen und dessen Erfüllungsgehilfen
+- [OGH 2Ob71/55](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1955/03/JJT_19550302_OGH0002_0020OB00071_5500000_000.md) 1955-03-02: Baugewerbe, keine "Fabrik" nach dem RHG., Erfüllungsgehilfe Haftung auch für dessen Erfüllungsgehilfen, Fabrik, Haftpflichtrecht, Baugewerbe, Haftung für Erfüllungsgehilfen und …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Reichshaftpflichtgesetz%20%C2%A72)
 
 ## § 3 Reichshaftpflichtgesetz
@@ -52,7 +52,7 @@ Version since 1998-07-01 (BGBl. I Nr. 140/1997), [source](https://www.ris.bka.gv
 (2) Die Geldrente ist für einen Monat im voraus zu zahlen. Statt der Rente kann der Ersatzberechtigte aus wichtigen Gründen eine Abfindung in Kapital verlangen, wenn die einmalige Zahlung dem Ersatzpflichtigen wirtschaftlich zumutbar ist. Der Anspruch auf die Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Verletzten Unterhalt zu gewähren hat. Für die Geldrente gilt § 1418 Satz 3 ABGB sinngemäß.
 Version since 1998-07-01 (BGBl. I Nr. 140/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039766)
 Decisions (1 of 1):
-- [OGH 1Ob435/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1951/08/JJT_19510822_OGH0002_0010OB00435_5100000_000.md) 1951-08-22 [before current version]: Abfindung des weichenden Erben, keine Wertsicherungsklausel bei, Festsetzung der -, Anerbe, keine Wertsicherungsklauseln für Abfindungsansprüche des, weichenden -, Anerbenrecht, keine Wertsicherungsklausel bei Abfindungsfestsetzung, Bauerng …
+- [OGH 1Ob435/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1951/08/JJT_19510822_OGH0002_0010OB00435_5100000_000.md) 1951-08-22 [before current version]: Abfindung des weichenden Erben, keine Wertsicherungsklausel bei, Festsetzung der -, Anerbe, keine Wertsicherungsklauseln für Abfindungsansprüche des, weichenden -, Anerbenrecht, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Reichshaftpflichtgesetz%20%C2%A77)
 
 ## § 7a Reichshaftpflichtgesetz
@@ -77,9 +77,9 @@ Version since 1998-07-01 (BGBl. I Nr. 140/1997), [source](https://www.ris.bka.gv
 Die gesetzlichen Vorschriften, nach welchen außer den in diesem Gesetze vorgesehenen Fällen der Unternehmer einer im § 2 bezeichneten Anlage oder eine andere Person, insbesondere wegen eines eigenen Verschuldens, für den bei dem Betriebe der Anlage durch Tödtung oder Körperverletzung eines Menschen entstandenen Schaden haftet, bleiben unberührt.
 Version since 1998-07-01 (BGBl. I Nr. 140/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039770)
 Decisions (3 of 3):
-- [OGH 2Ob10/55](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1955/01/JJT_19550119_OGH0002_0020OB00010_5500000_000.md) 1955-01-19 [before current version]: Eisenbahn Haftung für Verschulden ihrer Leute, Fremdverschulden, Haftung der Eisenbahn für -, Haftpflicht der Eisenbahn bei Verschulden ihrer Leute, Leutehaftung der Eisenbahn, Straßenbahn Haftung für Verschulden ihrer Leute
-- [OGH 2Ob468/50](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1950/10/JJT_19501003_OGH0002_0020OB00468_5000000_000.md) 1950-10-03 [before current version]: Automobil Schadensteilung mit Bahn Bahnübergang, nicht abgeschrankter Betriebsgefahr, Erhöhung durch Ausfall einer Lichtblinkanlage Blinkanlage, Ausfall als Unfallsursache Eisenbahn nicht abgeschrankter Bahnübergang Eisenbahn Schadensteilun …
-- [OGH 2Ob155/49](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1949/08/JJT_19490816_OGH0002_0020OB00155_4900000_000.md) 1949-08-16 [before current version]: Angestellte der Eisenbahn, Haftung für untüchtigen Schrankenwärter Besorgungsgehilfe untüchtiger, Schrankenwärter Betriebsgefahren, Haftung der Eisenbahn Culpa lata, Haftung der Eisenbahn für Schrankenwärter Dienstnehmer der Eisenbahn, Haft …
+- [OGH 2Ob10/55](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1955/01/JJT_19550119_OGH0002_0020OB00010_5500000_000.md) 1955-01-19 [before current version]: Eisenbahn Haftung für Verschulden ihrer Leute, Fremdverschulden, Haftung der Eisenbahn für -, Haftpflicht der Eisenbahn bei Verschulden ihrer Leute, Leutehaftung der Eisenbahn, …
+- [OGH 2Ob468/50](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1950/10/JJT_19501003_OGH0002_0020OB00468_5000000_000.md) 1950-10-03 [before current version]: Automobil Schadensteilung mit Bahn Bahnübergang, nicht abgeschrankter Betriebsgefahr, Erhöhung durch Ausfall einer Lichtblinkanlage Blinkanlage, Ausfall als Unfallsursache …
+- [OGH 2Ob155/49](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1949/08/JJT_19490816_OGH0002_0020OB00155_4900000_000.md) 1949-08-16 [before current version]: Angestellte der Eisenbahn, Haftung für untüchtigen Schrankenwärter Besorgungsgehilfe untüchtiger, Schrankenwärter Betriebsgefahren, Haftung der Eisenbahn Culpa lata, Haftung der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Reichshaftpflichtgesetz%20%C2%A79)
 
 ## § 9a Reichshaftpflichtgesetz
@@ -87,7 +87,7 @@ Decisions (3 of 3):
 Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs wonach der im § 1a bezeichnete Inhaber der Anlage für den Schaden in weiterem Umfang haftet oder die Haftung eines anderen begründet ist.
 Version since 1943-09-01 (dRGBl. I S 489/1943), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12019856)
 Decisions (1 of 1):
-- [OGH 2Ob155/49](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1949/08/JJT_19490816_OGH0002_0020OB00155_4900000_000.md) 1949-08-16: Angestellte der Eisenbahn, Haftung für untüchtigen Schrankenwärter Besorgungsgehilfe untüchtiger, Schrankenwärter Betriebsgefahren, Haftung der Eisenbahn Culpa lata, Haftung der Eisenbahn für Schrankenwärter Dienstnehmer der Eisenbahn, Haft …
+- [OGH 2Ob155/49](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1949/08/JJT_19490816_OGH0002_0020OB00155_4900000_000.md) 1949-08-16: Angestellte der Eisenbahn, Haftung für untüchtigen Schrankenwärter Besorgungsgehilfe untüchtiger, Schrankenwärter Betriebsgefahren, Haftung der Eisenbahn Culpa lata, Haftung der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Reichshaftpflichtgesetz%20%C2%A79a)
 
 ## § 9b Reichshaftpflichtgesetz

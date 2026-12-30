@@ -1,6 +1,6 @@
 # Stadterneuerungsgesetz
 
-Federal act, first published BGBl. Nr. 287/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011468) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stadterneuerungsgesetz.md)
+Federal act, first published BGBl. Nr. 287/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011468) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stadterneuerungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stadterneuerungsgesetz.md)
 
 Open the part you need:
 

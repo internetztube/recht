@@ -1,6 +1,6 @@
 # Aufwertungsfaktoren, Höchstbeitragsgrundlage und Geringfügigkeitsgrenze Angelegenheiten für das Jahr 2011 (AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0832)
 
-State law, first published LGBl. Nr. 21/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000832) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-0832.md)
+State law, first published LGBl. Nr. 21/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000832) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-0832.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-0832.md)
 
 ## § 1 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0832
 **§1**

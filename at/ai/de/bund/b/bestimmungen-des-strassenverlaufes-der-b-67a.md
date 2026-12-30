@@ -1,6 +1,6 @@
 # Bestimmungen des Straßenverlaufes der B 67a Grazer Ring Straße im Bereich der Stadt Graz
 
-Ordinance, first published BGBl. II Nr. 286/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001470) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmungen-des-strassenverlaufes-der-b-67a.md)
+Ordinance, first published BGBl. II Nr. 286/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001470) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmungen-des-strassenverlaufes-der-b-67a.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmungen-des-strassenverlaufes-der-b-67a.md)
 
 ## Art. 1 Bestimmungen des Straßenverlaufes der B 67a Grazer Ring Straße im Bereich der Stadt Graz
 Der Straßenverlauf eines Abschnittes der B 67a Grazer Ring Straße wird im Bereich der Stadt Graz wie folgt bestimmt:

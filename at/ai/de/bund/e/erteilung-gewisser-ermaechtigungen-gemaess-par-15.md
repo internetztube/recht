@@ -1,6 +1,6 @@
 # Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministeriengesetzes 1973 an das Bundesministerium für öffentliche Wirtschaft und Verkehr
 
-Ordinance, first published BGBl. Nr. 463/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000822) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erteilung-gewisser-ermaechtigungen-gemaess-par-15.md)
+Ordinance, first published BGBl. Nr. 463/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000822) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-gewisser-ermaechtigungen-gemaess-par-15.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erteilung-gewisser-ermaechtigungen-gemaess-par-15.md)
 
 ## § 1 Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministeriengesetzes 1973 an das Bundesministerium für öffentliche Wirtschaft und Verkehr
 § 1. Das Bundesministerium für öffentliche Wirtschaft und Verkehr wird in Angelegenheiten seines Wirkungsbereiches ermächtigt, soweit dadurch weder völkerrechtliche noch außenpolitische Fragen berührt werden und staatsvertragliche Regelungen dem nicht entgegenstehen, sowie unter Beachtung des § 15 Abs. 3 des Bundesministeriengesetzes 1973:

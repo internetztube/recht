@@ -1,6 +1,6 @@
 # Kombifreistellungs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 399/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007905) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kombifreistellungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 399/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007905) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kombifreistellungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kombifreistellungs-verordnung.md)
 
 ## § 1 Kombifreistellungs-Verordnung
 **Begriffsbestimmung**
@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 399/1997. [in force today (official)](ht
 (2) Grenzüberschreitender Kombinierter Verkehr liegt auch dann vor, wenn entweder der Vorlaufverkehr oder der Nachlaufverkehr auf der Straße entfällt.
 Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089266)
 Decisions (1 of 1):
-- [VwGH Ra 2021/03/0047](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/06/JWT_2021030047_20210628L00.md) 2021-06-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: [...]“ 10 Im gegenständlichen Fall ist nicht strittig, dass eine Güterbeförderung im Vorlaufverkehr (§ 1 Abs. 1 Z 1 Kombifreistellungs-Verordnung) im Rahmen des grenzüberschreitenden Kombinierten Verkehrs stattgefunden hat, bei der weder eine beglaubigte Abschrift der Konzessionsurkunde noch ein beglaubigter Auszug aus dem Gewerberegister des Güterbeförderungsunternehmens mitgeführt wurden.
+- [VwGH Ra 2021/03/0047](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/06/JWT_2021030047_20210628L00.md) 2021-06-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur … | cites: [...]“ 10 Im gegenständlichen Fall ist nicht strittig, dass eine Güterbeförderung im Vorlaufverkehr (§ 1 Abs. 1 Z 1 Kombifreistellungs-Verordnung) im Rahmen des grenzüberschreitenden Kombinierten Verkehrs stattgefunden hat, bei der weder …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kombifreistellungs-Verordnung%20%C2%A71)
 
 ## § 2 Kombifreistellungs-Verordnung
@@ -26,7 +26,7 @@ CEMT Resolution CEMT/CM(94)10 für den Zugang zum Beruf des Güterkraftverkehrsu
   - b) die Anwendbarkeit der CEMT Resolution CEMT/CM(97)22 in bilateralen Vereinbarungen festgelegt wird.
 Version since 1997-12-17, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089267)
 Decisions (1 of 1):
-- [VwGH Ra 2021/03/0047](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/06/JWT_2021030047_20210628L00.md) 2021-06-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: 16 Gestützt auf die genannte Verordnungsermächtigung befreit § 2 Abs. 1 Kombifreistellungs-Verordnung die Güterbeförderung im Rahmen des grenzüberschreitenden Kombinierten Verkehrs (vgl. dazu die Begriffsdefinition des § 1 der Verordnung) unter näher angeführten Voraussetzungen von der Bewilligungspflicht gemäß § 7 Abs. 1 GütbefG. Diese Befreiung bezieht sich …
+- [VwGH Ra 2021/03/0047](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/06/JWT_2021030047_20210628L00.md) 2021-06-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur … | cites: 16 Gestützt auf die genannte Verordnungsermächtigung befreit § 2 Abs. 1 Kombifreistellungs-Verordnung die Güterbeförderung im Rahmen des grenzüberschreitenden Kombinierten Verkehrs (vgl. dazu die Begriffsdefinition des § 1 der Verordnung) …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kombifreistellungs-Verordnung%20%C2%A72)
 
 ## § 3 Kombifreistellungs-Verordnung

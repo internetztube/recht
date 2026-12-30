@@ -1,6 +1,6 @@
 # Abgeltung stationärer medizinischer Versorgungsleistungen von öffentlichen Krankenanstalten für Insassen von Justizanstalten (ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS)
 
-State law, first published LGBl. Nr. 29/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000723) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/abgeltung-stationaerer-medizinischer-versorgungs.md)
+State law, first published LGBl. Nr. 29/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000723) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/abgeltung-stationaerer-medizinischer-versorgungs.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/abgeltung-stationaerer-medizinischer-versorgungs.md)
 
 ## Art. 1 ABGELTUNG-STATIONAERER-MEDIZINISCHER-VERSORGUNGS
 **Artikel 1**

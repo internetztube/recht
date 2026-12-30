@@ -1,6 +1,6 @@
 # Lehrberufslisteverordnung
 
-Ordinance, first published BGBl. II Nr. 41/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011024) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrberufslisteverordnung.md)
+Ordinance, first published BGBl. II Nr. 41/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011024) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrberufslisteverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrberufslisteverordnung.md)
 
 **Enacted changes:** Anl. 1 (new from 2027-01-01)
 

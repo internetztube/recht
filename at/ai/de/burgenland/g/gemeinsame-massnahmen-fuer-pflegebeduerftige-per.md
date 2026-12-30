@@ -1,6 +1,6 @@
 # Gemeinsame Maßnahmen für pflegebedürftige Personen (GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER)
 
-State law, first published LGBl. Nr. 3/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000368) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinsame-massnahmen-fuer-pflegebeduerftige-per.md)
+State law, first published LGBl. Nr. 3/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000368) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinsame-massnahmen-fuer-pflegebeduerftige-per.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinsame-massnahmen-fuer-pflegebeduerftige-per.md)
 
 ## Art. 1 GEMEINSAME-MASSNAHMEN-FUER-PFLEGEBEDUERFTIGE-PER
 **Artikel 1**

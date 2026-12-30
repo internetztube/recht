@@ -1,6 +1,6 @@
 # Burgenländische Jagdkartenabgabenverordnung 2026 (JAGDKARTENABGABENVERORDNUNG-2026)
 
-State law, first published LGBl. Nr. 84/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001537) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/j/jagdkartenabgabenverordnung-2026.md)
+State law, first published LGBl. Nr. 84/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001537) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdkartenabgabenverordnung-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/j/jagdkartenabgabenverordnung-2026.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31)
 

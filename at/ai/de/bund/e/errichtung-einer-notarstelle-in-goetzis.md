@@ -1,6 +1,6 @@
 # Errichtung einer Notarstelle in Götzis
 
-Ordinance, first published BGBl. II Nr. 311/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001489) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-notarstelle-in-goetzis.md)
+Ordinance, first published BGBl. II Nr. 311/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001489) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-notarstelle-in-goetzis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-notarstelle-in-goetzis.md)
 
 ## Art. 1 Errichtung einer Notarstelle in Götzis
 Im Sprengel des Landesgerichtes Feldkirch wird mit Wirksamkeit vom 1. Jänner 2002 eine weitere Notarstelle mit dem Amtssitz in Götzis errichtet.

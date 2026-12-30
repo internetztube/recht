@@ -1,6 +1,6 @@
 # Erhöhung der Ortstaxe nach dem Burgenländischen Tourismusgesetz (ERHOEHUNG-DER-ORTSTAXE-NACH-DEM)
 
-State law, first published LGBl. Nr. 49/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000219) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erhoehung-der-ortstaxe-nach-dem.md)
+State law, first published LGBl. Nr. 49/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000219) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erhoehung-der-ortstaxe-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erhoehung-der-ortstaxe-nach-dem.md)
 
 ## § 1 ERHOEHUNG-DER-ORTSTAXE-NACH-DEM
 **§ 1**

@@ -1,6 +1,6 @@
 # Fahrverbindungen im Zuge eines Betriebes an der A 4 Ost Autobahn
 
-Ordinance, first published BGBl. Nr. 96/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012607) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrverbindungen-im-zuge-eines-betriebes-an-der-a.md)
+Ordinance, first published BGBl. Nr. 96/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012607) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrverbindungen-im-zuge-eines-betriebes-an-der-a.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrverbindungen-im-zuge-eines-betriebes-an-der-a.md)
 
 ## Art. 1 Fahrverbindungen im Zuge eines Betriebes an der A 4 Ost Autobahn
 Der Straßenverlauf der Fahrverbindungen im Zuge des Betriebes „Nickelsdorf'' an der A 4 Ost Autobahn wird im Bereich der Gemeinde Nickelsdorf wie folgt bestimmt:

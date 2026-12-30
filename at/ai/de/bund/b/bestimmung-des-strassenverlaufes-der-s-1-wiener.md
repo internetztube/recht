@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße – Anschlussstelle „Schwechat/Süd“ (ursprünglich „Zwölfaxing“) im Bereich der Stadtgemeinde Schwechat
 
-Ordinance, first published BGBl. II Nr. 256/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002070) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener.md)
+Ordinance, first published BGBl. II Nr. 256/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002070) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße – Anschlussstelle „Schwechat/Süd“ (ursprünglich „Zwölfaxing“) im Bereich der Stadtgemeinde Schwechat
 Die Anschlussstelle “Schwechat/Süd” (ursprünglich “Zwölfaxing”) der S 1 Wiener Außenring Schnellstraße (bis 31. März 2002 B 301 Wiener Außenring Schnellstraße) wird im Bereich der Stadtgemeinde Schwechat wie folgt bestimmt:

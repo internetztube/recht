@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße im Bereich der Freistadt Eisenstadt
 
-Ordinance, first published BGBl. Nr. 249/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011895) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-im-bereich-d.md)
+Ordinance, first published BGBl. Nr. 249/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011895) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-im-bereich-d.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-im-bereich-d.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße im Bereich der Freistadt Eisenstadt
 Der Straßenabschnitt der S 31 Burgenland Schnellstraße wird im Bereich der Freistadt Eisenstadt wie folgt bestimmt:

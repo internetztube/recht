@@ -1,6 +1,6 @@
 # Landschaftsschutzgebiet, Umgebung von Bernstein, Lockenhaus und Rechnitz (LANDSCHAFTSSCHUTZGEBIET-UMGEBUNG-VON-BERNSTEIN-L)
 
-State law, first published LGBl. Nr. 19/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000569) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzgebiet-umgebung-von-bernstein-l.md)
+State law, first published LGBl. Nr. 19/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000569) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzgebiet-umgebung-von-bernstein-l.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzgebiet-umgebung-von-bernstein-l.md)
 
 ## § 1 LANDSCHAFTSSCHUTZGEBIET-UMGEBUNG-VON-BERNSTEIN-L
 **§ 1**

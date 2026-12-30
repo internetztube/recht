@@ -1,6 +1,6 @@
 # Nachkauf von Luftraumüberwachungsflugzeugen
 
-Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002871) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nachkauf-von-luftraumueberwachungsflugzeugen.md)
+Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002871) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nachkauf-von-luftraumueberwachungsflugzeugen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nachkauf-von-luftraumueberwachungsflugzeugen.md)
 
 ## § 1 Nachkauf von Luftraumüberwachungsflugzeugen
 § 1. Der Bundesminister für Landesverteidigung wird ermächtigt, für den Bund

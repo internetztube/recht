@@ -1,6 +1,6 @@
 # Saisonkontingenteverordnung 2027 und 2028
 
-Ordinance, first published BGBl. II Nr. 324/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013328) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/saisonkontingenteverordnung-2027-und-2028.md)
+Ordinance, first published BGBl. II Nr. 324/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013328) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/saisonkontingenteverordnung-2027-und-2028.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/saisonkontingenteverordnung-2027-und-2028.md)
 
 **Enacted changes:** § 1 (until 2028-11-30), § 2 (until 2028-11-30), § 3 (until 2028-11-30), § 4 (until 2028-11-30), § 5 (until 2028-11-30)
 

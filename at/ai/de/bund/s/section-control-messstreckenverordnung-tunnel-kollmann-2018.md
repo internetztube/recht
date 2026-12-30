@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung Tunnel Kollmann 2018
 
-Ordinance, first published BGBl. II Nr. 33/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010152) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-tunnel-kollmann-2018.md)
+Ordinance, first published BGBl. II Nr. 33/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010152) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-tunnel-kollmann-2018.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-tunnel-kollmann-2018.md)
 
 ## § 1 Section Control-Messstreckenverordnung Tunnel Kollmann 2018
 § 1. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecken), werden folgende Abschnitte der A 2 Süd Autobahn festgelegt:

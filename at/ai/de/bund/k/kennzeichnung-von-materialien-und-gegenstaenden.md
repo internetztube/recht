@@ -1,6 +1,6 @@
 # Kennzeichnung von Materialien und Gegenständen
 
-Ordinance, first published BGBl. II Nr. 262/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004267) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kennzeichnung-von-materialien-und-gegenstaenden.md)
+Ordinance, first published BGBl. II Nr. 262/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004267) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnung-von-materialien-und-gegenstaenden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kennzeichnung-von-materialien-und-gegenstaenden.md)
 
 ## § 1 Kennzeichnung von Materialien und Gegenständen
 **Kennzeichnung**

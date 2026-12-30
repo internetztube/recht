@@ -1,6 +1,6 @@
 # Bekämpfung der bakteriellen Ringfäule der Kartoffel (BEKAEMPFUNG-DER-BAKTERIELLEN-RINGFAEULE-DER)
 
-State law, first published LGBl. Nr. 25/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000513) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-der-bakteriellen-ringfaeule-der.md)
+State law, first published LGBl. Nr. 25/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000513) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-der-bakteriellen-ringfaeule-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-der-bakteriellen-ringfaeule-der.md)
 
 ## § 1 BEKAEMPFUNG-DER-BAKTERIELLEN-RINGFAEULE-DER
 **§ 1**

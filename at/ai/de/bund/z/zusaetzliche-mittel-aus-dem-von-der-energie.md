@@ -1,6 +1,6 @@
 # Zusätzliche Mittel aus dem von der Energie-Control Austria verwalteten Sondervermögen
 
-Federal act, first published BGBl. I Nr. 108/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009942) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zusaetzliche-mittel-aus-dem-von-der-energie.md)
+Federal act, first published BGBl. I Nr. 108/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009942) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusaetzliche-mittel-aus-dem-von-der-energie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zusaetzliche-mittel-aus-dem-von-der-energie.md)
 
 ## § 1 Zusätzliche Mittel aus dem von der Energie-Control Austria verwalteten Sondervermögen
 § 1. Von dem von der EnergieControl Austria verwalteten Sondervermögen, bestehend aus

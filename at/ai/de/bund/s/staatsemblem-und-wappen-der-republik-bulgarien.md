@@ -1,6 +1,6 @@
 # Staatsemblem und Wappen der Republik Bulgarien
 
-Notice, first published BGBl. II Nr. 113/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007773) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatsemblem-und-wappen-der-republik-bulgarien.md)
+Notice, first published BGBl. II Nr. 113/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007773) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatsemblem-und-wappen-der-republik-bulgarien.md)
 
 ## § 0 Staatsemblem und Wappen der Republik Bulgarien
 *No text in this corpus, open it in RIS.*

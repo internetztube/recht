@@ -1,6 +1,6 @@
 # Anpassungen des Burgenländischen Gemeinderechts anlässlich der COVID-19-Pandemie (ANPASSUNGEN-DES-BURGENLAENDISCHEN-GEMEINDERECHTS)
 
-State law, first published LGBl. Nr. 34/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001277) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anpassungen-des-burgenlaendischen-gemeinderechts.md)
+State law, first published LGBl. Nr. 34/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001277) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anpassungen-des-burgenlaendischen-gemeinderechts.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anpassungen-des-burgenlaendischen-gemeinderechts.md)
 
 ## Art. 1 ANPASSUNGEN-DES-BURGENLAENDISCHEN-GEMEINDERECHTS
 (Anm: Alle Änderungen wurden in den Gesetzen eingearbeitet.)

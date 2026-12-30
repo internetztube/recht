@@ -1,6 +1,6 @@
 # Burgenländisches Stiftungs- und Fondsgesetz (STIFTUNGS-UND-FONDSGESETZ)
 
-State law, first published LGBl. Nr. 37/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000396) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/stiftungs-und-fondsgesetz.md)
+State law, first published LGBl. Nr. 37/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000396) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/stiftungs-und-fondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/stiftungs-und-fondsgesetz.md)
 
 Open the part you need:
 

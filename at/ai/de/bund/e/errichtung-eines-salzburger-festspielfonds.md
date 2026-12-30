@@ -1,6 +1,6 @@
 # Errichtung eines „Salzburger Festspielfonds“
 
-Federal act, first published BGBl. Nr. 147/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009218) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-eines-salzburger-festspielfonds.md)
+Federal act, first published BGBl. Nr. 147/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009218) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-eines-salzburger-festspielfonds.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-eines-salzburger-festspielfonds.md)
 
 ## § 1 Errichtung eines „Salzburger Festspielfonds“
 § 1. Zur Veranstaltung von Festspielen in der Landeshauptstadt Salzburg wird ein Fonds errichtet, der die Bezeichnung „Salzburger Festspielfonds“, im folgenden kurz Fonds genannt, führt. Dieser Fonds genießt Rechtspersönlichkeit und hat seinen Sitz in der Stadt Salzburg.

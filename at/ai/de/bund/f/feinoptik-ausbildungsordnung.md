@@ -1,6 +1,6 @@
 # Feinoptik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 187/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000754) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feinoptik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 187/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000754) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feinoptik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feinoptik-ausbildungsordnung.md)
 
 ## § 1 Feinoptik-Ausbildungsordnung
 Lehrberuf Feinoptik

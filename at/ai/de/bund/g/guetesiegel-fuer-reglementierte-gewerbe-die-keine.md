@@ -1,6 +1,6 @@
 # Gütesiegel für reglementierte Gewerbe, die keine Handwerke sind
 
-Ordinance, first published BGBl. II Nr. 362/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010819) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/guetesiegel-fuer-reglementierte-gewerbe-die-keine.md)
+Ordinance, first published BGBl. II Nr. 362/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010819) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guetesiegel-fuer-reglementierte-gewerbe-die-keine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/guetesiegel-fuer-reglementierte-gewerbe-die-keine.md)
 
 ## § 1 Gütesiegel für reglementierte Gewerbe, die keine Handwerke sind
 **Gütesiegel**

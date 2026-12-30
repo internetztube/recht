@@ -1,6 +1,6 @@
 # Zusammenarbeit im Bauwesen sowie die Bereitstellung von Bauprodukten auf dem Markt und deren Verwendung (ZUSAMMENARBEIT-IM-BAUWESEN-SOWIE-DIE)
 
-State law, first published LGBl. Nr. 43/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000945) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zusammenarbeit-im-bauwesen-sowie-die.md)
+State law, first published LGBl. Nr. 43/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000945) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zusammenarbeit-im-bauwesen-sowie-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zusammenarbeit-im-bauwesen-sowie-die.md)
 
 Open the part you need:
 

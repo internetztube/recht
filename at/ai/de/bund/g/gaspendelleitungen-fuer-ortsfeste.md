@@ -1,6 +1,6 @@
 # Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 
-Ordinance, first published BGBl. Nr. 558/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007181) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gaspendelleitungen-fuer-ortsfeste.md)
+Ordinance, first published BGBl. Nr. 558/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007181) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gaspendelleitungen-fuer-ortsfeste.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gaspendelleitungen-fuer-ortsfeste.md)
 
 ## § 1 Gaspendelleitungen für ortsfeste Kraftstoffbehälter
 § 1. Diese Verordnung gilt für genehmigungspflichtige und nach Maßgabe des § 4 Abs. 2 für bereits genehmigte gewerbliche Betriebsanlagen mit ortsfesten Kraftstoffbehältern (§ 2 Z 1).

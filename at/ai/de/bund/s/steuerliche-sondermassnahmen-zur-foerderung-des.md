@@ -1,6 +1,6 @@
 # Steuerliche Sondermaßnahmen zur Förderung des Wohnbaus
 
-Federal act, first published BGBl. Nr. 253/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004820) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steuerliche-sondermassnahmen-zur-foerderung-des.md)
+Federal act, first published BGBl. Nr. 253/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004820) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/steuerliche-sondermassnahmen-zur-foerderung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steuerliche-sondermassnahmen-zur-foerderung-des.md)
 
 ## § 1 Steuerliche Sondermaßnahmen zur Förderung des Wohnbaus
 § 1. (1) Die Bestimmungen des § 18 des Einkommensteuergesetzes 1988 betreffend junge Aktien gelten auch für die Erstanschaffung junger Aktien, Wandelschuldverschreibungen und Partizipationsrechten im Sinne des Bankwesengesetzes zur Förderung des Wohnbaus. § 18 Abs. 4 Z 3 zweiter Satz des Einkommensteuergesetzes 1988 gilt sinngemäß für die Ausübung des in der Wandelschuldverschreibung eingeräumten Umtauschrechts.

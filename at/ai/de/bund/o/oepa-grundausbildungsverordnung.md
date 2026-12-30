@@ -1,6 +1,6 @@
 # ÖPA-Grundausbildungsverordnung
 
-Ordinance, first published BGBl. II Nr. 146/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004691) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oepa-grundausbildungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 146/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004691) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oepa-grundausbildungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oepa-grundausbildungsverordnung.md)
 
 ## § 1 ÖPA-Grundausbildungsverordnung
 **Anwendungsbereich**

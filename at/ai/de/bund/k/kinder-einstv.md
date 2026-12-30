@@ -1,6 +1,6 @@
 # Kinder-Einstufungsverordnung zum Bundespflegegeldgesetz (Kinder-EinstV)
 
-Ordinance, first published BGBl. II Nr. 236/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009626) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kinder-einstv.md)
+Ordinance, first published BGBl. II Nr. 236/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009626) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kinder-einstv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kinder-einstv.md)
 
 ## § 1 Kinder-EinstV
 **Anwendungsbereich und natürlicher Pflegebedarf**
@@ -72,7 +72,7 @@ Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 Abweichungen von diesen Zeitwerten sind nur dann zu berücksichtigen, wenn der tatsächliche Betreuungsaufwand diese Mindestwerte erheblich überschreitet. Bei einer erheblichen Unterschreitung sind diese Mindestwerte nicht mehr anzuwenden.
 Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186513)
 Decisions (1 of 1):
-- [OGH 10ObS107/23t](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/11/JJT_20231121_OGH0002_010OBS00107_23T0000_000.md) 2023-11-21: … Protokollieren des Auftretens von epileptischen Anfällen wird dort nicht genannt und ist daher keine Hilfsverrichtung im Sinn des Paragraph 4, Absatz 2, Kinder-EinstV. [14] 2.4 Unter Betreuung sind gemäß § 3 Abs 1 Kinder-EinstV alle in relativ kurzer Folge notwendigen Verrichtungen anderer Personen zu verstehen, die vornehmlich den persönlichen Lebensbereich betreffen und ohne die das pflegebedürftige Kind oder der pflegebedürftige Jugendliche der Verwahrlosung ausgesetzt wäre. § 3 …
+- [OGH 10ObS107/23t](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/11/JJT_20231121_OGH0002_010OBS00107_23T0000_000.md) 2023-11-21: … Protokollieren des Auftretens von epileptischen Anfällen wird dort nicht genannt und ist daher keine Hilfsverrichtung im Sinn des Paragraph 4, Absatz 2, Kinder-EinstV. [14] 2.4 Unter Betreuung sind gemäß § 3 Abs 1 Kinder-EinstV alle in …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kinder-EinstV%20%C2%A73)
 
 ## § 4 Kinder-EinstV
@@ -87,7 +87,7 @@ Decisions (1 of 1):
 (3) Für jede Hilfsverrichtung gemäß Abs. 2 kann ein – auf einen Monat bezogener – Zeitwert von bis zu 50 Stunden angenommen werden, wobei im Sinne des § 4 Abs. 7 Z 3 BPGG der gesamte Zeitaufwand für alle Hilfsverrichtungen mit insgesamt höchstens 50 Stunden pro Monat berücksichtigt werden kann. Der natürliche, alters- und entwicklungsabhängige Pflegeaufwand im Sinne des § 1 ist für jede Hilfsverrichtung – ausgenommen die Mobilitätshilfe im weiteren Sinn – bis zum vollendeten 15. Lebensjahr ein fixer Zeitwert von 10 Stunden pro Monat. Der natürliche, alters- und entwicklungsabhängige Pflegeaufwand im Sinne des § 1 für die Mobilitätshilfe im weiteren Sinn ist bis zum vollendeten 7. Lebensjahr ein fixer Zeitwert von 10 Stunden pro Monat.
 Version since 2016-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186514)
 Decisions (1 of 1):
-- [OGH 10ObS107/23t](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/11/JJT_20231121_OGH0002_010OBS00107_23T0000_000.md) 2023-11-21: Die Verordnung kann insbesondere auch eine Definition der Begriffe „Betreuung“ und „Hilfe“ festlegen (Paragraph 4, Absatz 7, Ziffer eins, BPGG). [13] 2.3 Unter Hilfe sind gemäß § 4 Abs 1 Kinder-EinstV, BGBl II 2016/236, aufschiebbare Verrichtungen anderer Personen zu verstehen, die den sachlichen Lebensbereich betreffen und zur Sicherung der Existenz erforderlich sind. § 4 Abs 2 Kinder-EinstV enthält einen taxativen Katalog an Hilfsverrichtungen (Greifened …
+- [OGH 10ObS107/23t](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/11/JJT_20231121_OGH0002_010OBS00107_23T0000_000.md) 2023-11-21: Die Verordnung kann insbesondere auch eine Definition der Begriffe „Betreuung“ und „Hilfe“ festlegen (Paragraph 4, Absatz 7, Ziffer eins, BPGG). [13] 2.3 Unter Hilfe sind gemäß § 4 Abs 1 Kinder-EinstV, BGBl II 2016/236, aufschiebbare …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kinder-EinstV%20%C2%A74)
 
 ## § 5 Kinder-EinstV

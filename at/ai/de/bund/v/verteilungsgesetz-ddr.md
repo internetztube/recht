@@ -1,6 +1,6 @@
 # Verteilungsgesetz DDR
 
-Federal act, first published BGBl. Nr. 189/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000936) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verteilungsgesetz-ddr.md)
+Federal act, first published BGBl. Nr. 189/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000936) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-ddr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verteilungsgesetz-ddr.md)
 
 Open the part you need:
 

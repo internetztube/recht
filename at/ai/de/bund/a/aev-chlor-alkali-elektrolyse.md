@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Chlor-Alkali-Elektrolyse (AEV Chlor-Alkali-Elektrolyse)
 
-Ordinance, first published BGBl. Nr. 672/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011009) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-chlor-alkali-elektrolyse.md)
+Ordinance, first published BGBl. Nr. 672/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011009) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-chlor-alkali-elektrolyse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-chlor-alkali-elektrolyse.md)
 
 ## § 1 AEV Chlor-Alkali-Elektrolyse
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen mit folgenden Tätigkeiten in ein Fließgewässer sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben:

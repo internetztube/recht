@@ -1,6 +1,6 @@
 # Elektrizitätswirtschaftsgesetz (ElWG)
 
-Federal act, first published BGBl. I Nr. 91/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013066) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elwg.md)
+Federal act, first published BGBl. I Nr. 91/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013066) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elwg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elwg.md)
 
 **Enacted changes:** § 36 (until 2036-03-30), § 37 (until 2036-03-30), § 38 (until 2036-03-30), § 39 (until 2036-03-30), § 40 (until 2036-03-30), § 75 (until 2029-03-31), § 127 (new from 2026-12-31), § 146 (new from 2031-12-31)
 

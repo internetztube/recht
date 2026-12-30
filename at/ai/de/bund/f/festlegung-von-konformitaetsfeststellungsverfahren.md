@@ -1,6 +1,6 @@
 # Festlegung von Konformitätsfeststellungsverfahren betreffend Nichtselbsttätige Waagen
 
-Ordinance, first published BGBl. II Nr. 30/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009466) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-von-konformitaetsfeststellungsverfahren.md)
+Ordinance, first published BGBl. II Nr. 30/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009466) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-von-konformitaetsfeststellungsverfahren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-von-konformitaetsfeststellungsverfahren.md)
 
 Open the part you need:
 

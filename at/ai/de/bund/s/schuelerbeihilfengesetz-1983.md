@@ -1,6 +1,6 @@
 # Schülerbeihilfengesetz 1983
 
-Federal act, first published BGBl. Nr. 455/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009531) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schuelerbeihilfengesetz-1983.md)
+Federal act, first published BGBl. Nr. 455/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009531) · [earlier versions (56)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schuelerbeihilfengesetz-1983.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schuelerbeihilfengesetz-1983.md)
 
 Open the part you need:
 

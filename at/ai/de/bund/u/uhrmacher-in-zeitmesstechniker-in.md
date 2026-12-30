@@ -1,6 +1,6 @@
 # Uhrmacher/in - Zeitmesstechniker/in-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 147/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uhrmacher-in-zeitmesstechniker-in.md)
+Ordinance, first published BGBl. II Nr. 147/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008426) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhrmacher-in-zeitmesstechniker-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uhrmacher-in-zeitmesstechniker-in.md)
 
 ## § 1 Uhrmacher/in - Zeitmesstechniker/in-Ausbildungsordnung
 **Lehrberuf Uhrmacher/in - Zeitmesstechniker/in**

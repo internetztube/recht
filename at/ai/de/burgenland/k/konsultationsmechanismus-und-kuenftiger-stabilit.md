@@ -1,6 +1,6 @@
 # Konsultationsmechanismus und künftiger Stabilitätspakt der Gebietskörperschaften (KONSULTATIONSMECHANISMUS-UND-KUENFTIGER-STABILIT)
 
-State law, first published LGBl. Nr. 2/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000517) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/konsultationsmechanismus-und-kuenftiger-stabilit.md)
+State law, first published LGBl. Nr. 2/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000517) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/konsultationsmechanismus-und-kuenftiger-stabilit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/konsultationsmechanismus-und-kuenftiger-stabilit.md)
 
 ## Art. 1 KONSULTATIONSMECHANISMUS-UND-KUENFTIGER-STABILIT
 **Artikel 1**

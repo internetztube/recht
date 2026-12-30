@@ -1,6 +1,6 @@
 # Gesundheits- und Krankenpflege-Spezialisierungsverordnung 2026 (GuK-SV 2026)
 
-Ordinance, first published BGBl. II Nr. 153/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013200) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/guk-sv-2026.md)
+Ordinance, first published BGBl. II Nr. 153/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013200) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-sv-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/guk-sv-2026.md)
 
 **Enacted changes:** § 6 (new from 2027-09-01)
 

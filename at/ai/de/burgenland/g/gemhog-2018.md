@@ -1,6 +1,6 @@
 # Burgenländisches Gemeinde-Haftungsobergrenzengesetz 2018 (Bgld. GemHOG 2018)
 
-State law, first published LGBl. Nr. 61/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001188) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemhog-2018.md)
+State law, first published LGBl. Nr. 61/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001188) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemhog-2018.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemhog-2018.md)
 
 ## § 1 Bgld. GemHOG 2018
 **§ 1**

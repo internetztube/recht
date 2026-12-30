@@ -1,0 +1,10 @@
+# Ursprungserzeugnisse für Anwendung der Vorzugszölle - Kündigung: earlier versions
+
+[Ursprungserzeugnisse für Anwendung der Vorzugszölle - Kündigung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ursprungserzeugnisse-fuer-anwendung-der.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004865&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1994-04-01 (BGBl. Nr. 255/1994): [Ursprungserzeugnisse für Anwendung der Vorzugszölle - Kündigung as it stood](https://raw.githubusercontent.com/internetztube/recht/8011c31e9e3b4c5b581de5135710dd58e3e2fe99/at/law/de/bund/u/ursprungserzeugnisse-fuer-anwendung-der.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

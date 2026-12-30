@@ -1,0 +1,10 @@
+# Bemessung des besonderen Steigerungsbetrages: earlier versions
+
+[Bemessung des besonderen Steigerungsbetrages, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bemessung-des-besonderen-steigerungsbetrages.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009493&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2016-04-01 (BGBl. II Nr. 64/2016): [Bemessung des besonderen Steigerungsbetrages as it stood](https://raw.githubusercontent.com/internetztube/recht/5f527458b674c59165bfe3f3a299472f2bc4cf7a/at/law/de/bund/b/bemessung-des-besonderen-steigerungsbetrages.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

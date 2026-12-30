@@ -1,6 +1,6 @@
 # Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 
-Federal act, first published BGBl. I Nr. 15/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012682) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oesterreichisches-forschungs-und-pruefzentrum.md)
+Federal act, first published BGBl. I Nr. 15/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012682) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreichisches-forschungs-und-pruefzentrum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oesterreichisches-forschungs-und-pruefzentrum.md)
 
 ## § 1 Österreichisches Forschungs- und Prüfzentrum Arsenal Gesellschaft mit beschränkter Haftung
 **Errichtung**

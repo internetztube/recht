@@ -1,6 +1,6 @@
 # Gefährdungsbereich des Munitionslagers Seetaler Alpe
 
-Ordinance, first published BGBl. Nr. 59/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005373) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gefaehrdungsbereich-des-munitionslagers-seetaler.md)
+Ordinance, first published BGBl. Nr. 59/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005373) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gefaehrdungsbereich-des-munitionslagers-seetaler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gefaehrdungsbereich-des-munitionslagers-seetaler.md)
 
 ## § 1 Gefährdungsbereich des Munitionslagers Seetaler Alpe
 § 1. Als Gefährdungsbereich des Munitionslagers SEETALER ALPE werden die im § 2 näher bezeichneten Teile der Katastralgemeinde Ossach (Gerichtsbezirk Judenburg) bestimmt. Die genaue Abgrenzung der vom Gefährdungsbereich erfaßten Teile ist aus den einen Bestandteil dieser Verordnung bildenden Anlagen 1 und 2 im einzelnen ersichtlich.

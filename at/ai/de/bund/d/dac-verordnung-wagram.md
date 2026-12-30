@@ -1,6 +1,6 @@
 # DAC-Verordnung „Wagram“
 
-Ordinance, first published BGBl. II Nr. 30/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011803) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-wagram.md)
+Ordinance, first published BGBl. II Nr. 30/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011803) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-wagram.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-wagram.md)
 
 ## § 1 DAC-Verordnung „Wagram“
 § 1. Der politische Bezirk Tulln, ausgenommen die Gemeinden Atzenbrugg, Sitzenberg-Reidling und Würmla, sowie die Gemeinde Stetteldorf am Wagram bilden das Weinbaugebiet Wagram.

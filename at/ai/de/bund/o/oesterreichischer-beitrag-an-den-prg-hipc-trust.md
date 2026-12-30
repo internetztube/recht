@@ -1,6 +1,6 @@
 # Österreichischer Beitrag an den PRG-HIPC Trust - Entschuldung Liberias
 
-Federal act, first published BGBl. I Nr. 23/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006238) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oesterreichischer-beitrag-an-den-prg-hipc-trust.md)
+Federal act, first published BGBl. I Nr. 23/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006238) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreichischer-beitrag-an-den-prg-hipc-trust.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oesterreichischer-beitrag-an-den-prg-hipc-trust.md)
 
 ## § 1 Österreichischer Beitrag an den PRG-HIPC Trust - Entschuldung Liberias
 § 1. Die Oesterreichische Nationalbank wird ermächtigt, für die Republik Österreich im Zuge der Entschuldung Liberias an den beim Internationalen Währungsfonds eingerichteten Treuhandfonds für hoch verschuldete arme Länder (PRG-HIPC Trust) einen Betrag in Höhe von 4,8 Millionen Sonderziehungsrechten zu überweisen.

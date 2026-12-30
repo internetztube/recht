@@ -1,6 +1,6 @@
 # Grenzänderungsgesetz Burgenland – Steiermark
 
-Federal act, first published BGBl. Nr. 411/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000450) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grenzaenderungsgesetz-burgenland-steiermark.md)
+Federal act, first published BGBl. Nr. 411/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000450) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grenzaenderungsgesetz-burgenland-steiermark.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grenzaenderungsgesetz-burgenland-steiermark.md)
 
 ## § 1 Grenzänderungsgesetz Burgenland – Steiermark
 § 1. Die Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark ist im Bereich der burgenländischen Gemeinde Deutsch-Kaltenbrunn (politischer Bezirk Jennersdorf) und der steiermärkischen Gemeinden Altenmarkt bei Fürstenfeld und Blumau in Steiermark (politischer Bezirk Fürstenfeld) zwischen den Grenzpunkten 1 und 5 durch die Mittellinie der Lafnitz, so wie diese im beiliegenden Plan (Anlage 1) dargestellt ist, ohne Rücksicht auf spätere Veränderungen dieser Mittellinie bestimmt.

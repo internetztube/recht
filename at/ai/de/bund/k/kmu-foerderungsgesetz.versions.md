@@ -1,0 +1,47 @@
+# KMU-Förderungsgesetz: earlier versions
+
+[KMU-Förderungsgesetz, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kmu-foerderungsgesetz.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007820&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-08-01 (BGBl. I Nr. 86/2024): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/37cda4eef594aa57ab4556e7dafd2964f514cacf/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2024-07-19 (BGBl. I Nr. 86/2024): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/76ecac51dee21b2489e6d97ff9aab1f51616490a/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2024-01-01 (text as recorded by the source): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/0d47407e5668a83fa222c68d8e6fe505854cee38/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2024-01-01 (BGBl. I Nr. 116/2020): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/bd6240707851bf89147ad444796e00b9bf11881a/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2023-01-01 (text as recorded by the source): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/fc28349d846eef2032d946f665e0d8ef39f7d786/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2023-01-01 (BGBl. I Nr. 111/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/0e73f54c3498d4acac9d6ff36e7756165baa27af/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2022-12-07 (BGBl. I Nr. 185/2022): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/47caf79a3a47c1d1087daedeadd817de072a0d99/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2022-07-28 (BGBl. I Nr. 114/2022): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/b15c650858e722fd0d818ae48c9dd9b8de9fe4cc/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2021-12-31 (BGBl. I Nr. 228/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/6d63f39a712bb01ed56e81a1e178f1af7766c8dd/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2021-12-14 (BGBl. I Nr. 207/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/9f04ce0897b20167d0ba66904013abe218850d75/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2021-07-28 (BGBl. I Nr. 166/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/d226770875239b9c74392154ad7f42e4a1bdb119/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2021-07-01 (BGBl. I Nr. 111/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/a6db639e1fd0b7df2eca927b7406eb9c6e5930f9/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2021-06-05 (BGBl. I Nr. 102/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/4b8cd8cf8bc1969da4e27bbc966b75f261c03b7a/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2021-01-08 (BGBl. I Nr. 6/2021): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/e81ea406d2c82600ef58dc4b5656bc9fd489b885/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2020-12-16 (BGBl. I Nr. 127/2020): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/c73d2bc69fb861179c5d1ad0cbb0fdf48d0f9724/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2020-11-15 (BGBl. I Nr. 116/2020): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/ab3ece4ac011555f6d31cb4223ac42213be2826b/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2020-07-03 (BGBl. I Nr. 57/2020): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/1910749d992bf8c18e0c2e07c53bbbba1db3577f/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2020-04-05 (BGBl. I Nr. 23/2020): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/f7064fdcfdfa8f8f24deaa6c94663c262b4aa121/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2020-03-22 (BGBl. I Nr. 16/2020): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/39d6ebe72f742dacd7258c612fc0db51dabdbee3/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2017-07-18 (BGBl. I Nr. 87/2017): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/5baedc43a6becd8bb8434e3d4523be85d3af548e/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2017-07-15 (BGBl. I Nr. 87/2017): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/c93a42ce7e31c71d990af54ecc62063621f2dbd5/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2014-07-01 (text as recorded by the source): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/f3790fde9bf81535c952075585fbbe1e3433d370/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2014-07-01 (BGBl. I Nr. 40/2014): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/ce9fe09d724833253cf44a0b801095a1b8a419bc/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2014-06-13 (BGBl. I Nr. 40/2014): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/6c33fa6ebb9fcc6a173e1b66fd5723894bfb323e/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2011-01-01 (BGBl. I Nr. 111/2010): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/3132a30021a571654c06d29ea81dcbd93e904e87/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2010-12-31 (BGBl. I Nr. 111/2010): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/8b0fae82deeec5e15728ee94995ec7f61e230146/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2009-07-01 (BGBl. I Nr. 52/2009): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/329e50163bbf6c02b0dc39b485ead2f247aede19/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2009-06-18 (BGBl. I Nr. 52/2009): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/f97d5f99856b895c4bf2369804cbb43f1cd21e22/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2008-11-11 (BGBl. I Nr. 137/2008): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/7ae219bb6b5e18e5280fcfa8957e9f28e2eb8783/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2008-10-31 (BGBl. I Nr. 137/2008): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/1fa91e3d0ce1e30e8d7994ab4617fb92365c9ae4/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2002-10-01 (BGBl. I Nr. 130/2002): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/d238e675300c966c6ac9bfd801760adc7d382ef7/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2002-08-14 (BGBl. I Nr. 130/2002): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/412c47615b0e1c7683f921498a648b18a9511eec/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2000-09-01 (BGBl. I Nr. 82/2000): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/d8fab05cad24810dd61257c72ce9225983a8f5f9/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 2000-08-09 (BGBl. I Nr. 82/2000): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/11c112e3c7a0658270098ca4f1c1a96d20d76ceb/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 1999-01-15 (BGBl. I Nr. 34/1999): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/5e92bb429e57bec2463e360defaec7968e8736b5/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 1999-01-01 (BGBl. I Nr. 34/1999): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/9d9c7a6b0eb8c9beba3441712714fdd2bcff42ac/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 1996-08-21 (BGBl. Nr. 432/1996): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/dd0a8981eeac697fed149eba4d5b8670f9344be1/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+- from 1995-01-01 (BGBl. Nr. 432/1996): [KMU-Förderungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/758c849afd54eed6b0357d44713f1cc6c5735f08/at/law/de/bund/k/kmu-foerderungsgesetz.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

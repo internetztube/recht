@@ -1,6 +1,6 @@
 # Veräußerung von Bundesanteilen an der Gemeinnützige Wohnbaugesellschaft mbH Villach und an der Entwicklungsgesellschaft Aichfeld-Murboden Gesellschaft m.b.H.
 
-Federal act, first published BGBl. I Nr. 136/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003815) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-von-bundesanteilen-an-der.md)
+Federal act, first published BGBl. I Nr. 136/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003815) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-von-bundesanteilen-an-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veraeusserung-von-bundesanteilen-an-der.md)
 
 ## § 1 Veräußerung von Bundesanteilen an der Gemeinnützige Wohnbaugesellschaft mbH Villach und an der Entwicklungsgesellschaft Aichfeld-Murboden Gesellschaft m.b.H.
 § 1. Der Bundesminister für Finanzen wird ermächtigt, den Geschäftsanteil des Bundes an der Gemeinnützige Wohnbaugesellschaft mbH Villach im Nominale von 729 207,43 Euro und an der Entwicklungsgesellschaft Aichfeld-Murboden Gesellschaft m. b.H. im Nominale von 1 234 834,29 Euro bestmöglich zu veräußern.

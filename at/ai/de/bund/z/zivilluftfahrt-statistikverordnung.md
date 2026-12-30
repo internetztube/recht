@@ -1,6 +1,6 @@
 # Zivilluftfahrt-Statistikverordnung
 
-Ordinance, first published BGBl. Nr. 538/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011490) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zivilluftfahrt-statistikverordnung.md)
+Ordinance, first published BGBl. Nr. 538/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011490) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zivilluftfahrt-statistikverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zivilluftfahrt-statistikverordnung.md)
 
 ## § 1 Zivilluftfahrt-Statistikverordnung
 § 1. Das Österreichische Statistische Zentralamt hat Erhebungen über die Verkehrs- und Transportleistungen des Fluglinien- und Bedarfsverkehrs sowie der Allgemeinen Luftfahrt vorzunehmen.

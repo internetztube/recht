@@ -1,6 +1,6 @@
 # Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut
 
-Ordinance, first published BGBl. Nr. 489/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007315) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/begrenzung-von-emissionen-aus-aufbereitungsanlagen.md)
+Ordinance, first published BGBl. Nr. 489/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007315) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begrenzung-von-emissionen-aus-aufbereitungsanlagen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/begrenzung-von-emissionen-aus-aufbereitungsanlagen.md)
 
 ## § 1 Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut
 § 1. Diese Verordnung gilt für genehmigungspflichtige und nach Maßgabe des § 3 Abs. 2 für bereits genehmigte gewerbliche Betriebsanlagen, in denen bituminöses Mischgut aufbereitet wird (Aufbereitungsanlagen).

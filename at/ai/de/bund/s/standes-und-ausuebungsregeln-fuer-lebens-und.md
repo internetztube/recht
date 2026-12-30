@@ -1,6 +1,6 @@
 # Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 
-Ordinance, first published BGBl. II Nr. 260/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007997) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/standes-und-ausuebungsregeln-fuer-lebens-und.md)
+Ordinance, first published BGBl. II Nr. 260/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007997) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standes-und-ausuebungsregeln-fuer-lebens-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/standes-und-ausuebungsregeln-fuer-lebens-und.md)
 
 ## § 1 Standes- und Ausübungsregeln für Lebens- und Sozialberatung
 **Wohl des Klienten**

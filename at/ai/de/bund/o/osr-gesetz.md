@@ -1,6 +1,6 @@
 # OSR-Gesetz
 
-Federal act, first published BGBl. I Nr. 70/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007382) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/osr-gesetz.md)
+Federal act, first published BGBl. I Nr. 70/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007382) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/osr-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/osr-gesetz.md)
 
 ## § 1 OSR-Gesetz
 § 1. Der/Die Bundesminister/in für Gesundheit hat beim Bundesministerium für Gesundheit einen Obersten Sanitätsrat einzurichten.

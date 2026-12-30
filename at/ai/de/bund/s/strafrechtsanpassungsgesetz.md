@@ -1,6 +1,6 @@
 # Strafrechtsanpassungsgesetz
 
-Federal act, first published BGBl. Nr. 422/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002297) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strafrechtsanpassungsgesetz.md)
+Federal act, first published BGBl. Nr. 422/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002297) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strafrechtsanpassungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strafrechtsanpassungsgesetz.md)
 
 ## Art. 1 Strafrechtsanpassungsgesetz
 **Artikel I**

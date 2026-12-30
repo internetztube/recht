@@ -1,6 +1,6 @@
 # Fernabsatz-Verordnung
 
-Ordinance, first published BGBl. II Nr. 105/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009158) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fernabsatz-verordnung.md)
+Ordinance, first published BGBl. II Nr. 105/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009158) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fernabsatz-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fernabsatz-verordnung.md)
 
 ## § 1 Fernabsatz-Verordnung
 **Geltungsbereich**
@@ -46,7 +46,7 @@ Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv
 (3) Jede Apotheke, die Arzneispezialitäten durch Fernabsatz abgibt, muss über ein Qualitätsrisikomanagement verfügen. Die Auswirkungen der Ergebnisse aus diesem Prozess, welche die Qualität der Arzneispezialitäten beeinflussen können, sind zu überwachen. Anschließend sind gegebenenfalls Korrektur- oder Vorbeugemaßnahmen zu ergreifen. Im Rahmen des Qualitätsrisikomanagements müssen entsprechende Aufzeichnungen geführt und in der Apotheke aufbewahrt werden.
 Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268131)
 Decisions (1 of 1):
-- [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03 [before current version]: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; Beschränkung der Erwerbsausübungsfreiheit im öffentlichen Inter … | cites: … s keine Mindestbestellmenge gibt (Z1), die Humanarzneispezialität ohne unnötigen Aufschub versendet (Z3) und nur gegen eine Empfangsbestätigung ausgefolgt wird (Z7). Durch ein pharmazeutisches Qualitätssicherungssystem (§4 Fernabsatz-Verordnung) ist insbesondere sicherzustellen, dass die Humanarzneispezialität zur Versendung geeignet ist und so verpackt, transportiert und geliefert wird, dass ihre Qualität und Wirksamkeit nachweislich nicht beeinträchtigt wird.
+- [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03 [before current version]: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; … | cites: … s keine Mindestbestellmenge gibt (Z1), die Humanarzneispezialität ohne unnötigen Aufschub versendet (Z3) und nur gegen eine Empfangsbestätigung ausgefolgt wird (Z7). Durch ein pharmazeutisches Qualitätssicherungssystem (§4 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fernabsatz-Verordnung%20%C2%A74)
 
 ## § 5 Fernabsatz-Verordnung
@@ -60,7 +60,7 @@ Decisions (1 of 1):
 (7) Die Bestellung ist von einer Apothekerin/einem Apotheker insbesondere im Hinblick auf die eindeutige Identifizierung der Arzneispezialität zu prüfen. Bei allfälligen Unklarheiten oder Bedenken ist die Kundin/der Kunde zu kontaktieren; sofern diesbezüglich keine Abklärung möglich ist, ist eine Abgabe durch Fernabsatz nicht zulässig.
 Version since 2025-01-29 (BGBl. II Nr. 10/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268132)
 Decisions (1 of 1):
-- [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03 [before current version]: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; Beschränkung der Erwerbsausübungsfreiheit im öffentlichen Inter … | cites: Darüber hinaus haben Apotheken eine entsprechende pharmazeutische Beratung (vgl §5 Fernabsatz-Verordnung) sicherzustellen.
+- [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03 [before current version]: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; … | cites: Darüber hinaus haben Apotheken eine entsprechende pharmazeutische Beratung (vgl §5 Fernabsatz-Verordnung) sicherzustellen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fernabsatz-Verordnung%20%C2%A75)
 
 ## § 6 Fernabsatz-Verordnung

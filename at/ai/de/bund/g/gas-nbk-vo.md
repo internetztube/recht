@@ -1,6 +1,6 @@
 # Bestimmungen näherer Kostenarten gemäß § 79 Abs. 6 Z 4 GWG 2011 ((GAS-NBK-VO))
 
-Ordinance, first published BGBl. II Nr. 39/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007690) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gas-nbk-vo.md)
+Ordinance, first published BGBl. II Nr. 39/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007690) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gas-nbk-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gas-nbk-vo.md)
 
 ## § 1 (GAS-NBK-VO)
 **Regelungsgegenstand**

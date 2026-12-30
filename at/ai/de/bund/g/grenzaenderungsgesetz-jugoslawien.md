@@ -1,6 +1,6 @@
 # Grenzänderungsgesetz Jugoslawien
 
-Federal act, first published BGBl. Nr. 230/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grenzaenderungsgesetz-jugoslawien.md)
+Federal act, first published BGBl. Nr. 230/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000416) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grenzaenderungsgesetz-jugoslawien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grenzaenderungsgesetz-jugoslawien.md)
 
 ## § 1 Grenzänderungsgesetz Jugoslawien
 § 1. Die Staatsgrenze zwischen der Republik Österreich (Land Burgenland) und der Sozialistischen Föderativen Republik Jugoslawien ist dort, wo sie der auf Grund des Artikels 48 des Staatsvertrages von Saint-Germain-en-Laye vom 10. September 1919, StGBl. Nr. 303/1920, gebildete Grenzregelungsausschuß in der Mitte des Klausenbaches festgelegt hat, durch die Lage der Mittellinie des Klausenbaches, die der Grenzregelungsausschuß seinerzeit durch Vermessung ermittelt hat, ohne Rücksicht auf spätere Veränderungen des Wasserlaufes endgültig bestimmt.

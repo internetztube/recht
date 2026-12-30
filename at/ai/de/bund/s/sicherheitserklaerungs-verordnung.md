@@ -1,6 +1,6 @@
 # Sicherheitserklärungs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 114/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000560) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitserklaerungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 114/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000560) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitserklaerungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitserklaerungs-verordnung.md)
 
 ## § 1 Sicherheitserklärungs-Verordnung
 § 1. Außer in den Fällen der §§ 2, 2a und 3 haben Sicherheitserklärungen einschließlich der Zustimmungserklärung nach dem Muster der Anlage A zu erfolgen.

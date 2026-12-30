@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Siedlungsgebiete (1. AEV für kommunales Abwasser)
 
-Ordinance, first published BGBl. Nr. 210/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010980) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-aev-fuer-kommunales-abwasser.md)
+Ordinance, first published BGBl. Nr. 210/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010980) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-aev-fuer-kommunales-abwasser.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-aev-fuer-kommunales-abwasser.md)
 
 ## § 1 1. AEV für kommunales Abwasser
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser oder Mischwasser aus Abwasserreinigungsanlagen für Siedlungsgebiete in ein Fließgewässer sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben. Diese Emissionsbegrenzungen gelten für Reinigungsanlagen von kommunalem Abwasser aus

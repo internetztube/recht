@@ -1,6 +1,6 @@
 # Buschenschankgesetz (BUSCHENSCHANKGESETZ)
 
-State law, first published LGBl. Nr. 57/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000132) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/buschenschankgesetz.md)
+State law, first published LGBl. Nr. 57/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000132) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/buschenschankgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/buschenschankgesetz.md)
 
 ## § 1 BUSCHENSCHANKGESETZ
 **§ 1**

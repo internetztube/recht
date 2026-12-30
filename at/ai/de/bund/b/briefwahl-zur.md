@@ -1,6 +1,6 @@
 # Briefwahl zur Zentrallehranstaltenschülervertretung
 
-Ordinance, first published BGBl. Nr. 242/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009777) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/briefwahl-zur.md)
+Ordinance, first published BGBl. Nr. 242/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009777) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/briefwahl-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/briefwahl-zur.md)
 
 ## § 1 Briefwahl zur Zentrallehranstaltenschülervertretung
 **Wahlberechtigung**

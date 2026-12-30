@@ -1,6 +1,6 @@
 # Weiterverleihung des Rechtes zur Führung der Bezeichnung "Marktgemeinde" an mehrere Gemeinden (WEITERVERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG)
 
-State law, first published LGBl. Nr. 5/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000420) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/weiterverleihung-des-rechtes-zur-fuehrung.md)
+State law, first published LGBl. Nr. 5/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000420) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weiterverleihung-des-rechtes-zur-fuehrung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/weiterverleihung-des-rechtes-zur-fuehrung.md)
 
 ## § 1 WEITERVERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG
 § 1. Nachstehenden Gemeinden wird das Recht zur Führung der Bezeichnung "Marktgemeinde" weiterverliehen:

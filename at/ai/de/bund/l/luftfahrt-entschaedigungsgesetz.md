@@ -1,6 +1,6 @@
 # Luftfahrt-Entschädigungsgesetz
 
-Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002869) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/luftfahrt-entschaedigungsgesetz.md)
+Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002869) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/luftfahrt-entschaedigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/luftfahrt-entschaedigungsgesetz.md)
 
 ## § 1 Luftfahrt-Entschädigungsgesetz
 § 1. Der Bundesminister für Finanzen wird ermächtigt, Entschädigungen an Luftfahrtunternehmen mit österreichischer Betriebsgenehmigung (Luftverkehrsbetreiberzeugnis) über deren Antrag für Schäden zu leisten, die auf Grund der durch die Behörden der Vereinigten Staaten von Amerika in der Zeit vom 11. bis 14. September 2001 verfügten Einstellung des Luftverkehrs entstanden sind.

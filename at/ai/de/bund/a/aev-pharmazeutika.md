@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Arzneimitteln und Kosmetika und deren Vorprodukten (AEV Pharmazeutika)
 
-Ordinance, first published BGBl. II Nr. 212/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000779) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-pharmazeutika.md)
+Ordinance, first published BGBl. II Nr. 212/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000779) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-pharmazeutika.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-pharmazeutika.md)
 
 ## § 1 AEV Pharmazeutika
 § 1. (1) Im Sinne dieser Verordnung sind:

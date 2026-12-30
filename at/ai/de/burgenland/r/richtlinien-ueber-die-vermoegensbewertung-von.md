@@ -1,6 +1,6 @@
 # Richtlinien über die Vermögensbewertung von Gemeindetrennungen (RICHTLINIEN-UEBER-DIE-VERMOEGENSBEWERTUNG-VON)
 
-State law, first published LGBl. Nr. 25/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/richtlinien-ueber-die-vermoegensbewertung-von.md)
+State law, first published LGBl. Nr. 25/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000213) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/richtlinien-ueber-die-vermoegensbewertung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/richtlinien-ueber-die-vermoegensbewertung-von.md)
 
 ## § 1 RICHTLINIEN-UEBER-DIE-VERMOEGENSBEWERTUNG-VON
 **§ 1**

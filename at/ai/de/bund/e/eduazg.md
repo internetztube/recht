@@ -1,6 +1,6 @@
 # Exekutivdienst- und Anerkennungszeichengesetz (EDuAZG)
 
-Federal act, first published BGBl. Nr. 521/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005581) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eduazg.md)
+Federal act, first published BGBl. Nr. 521/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005581) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eduazg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eduazg.md)
 
 ## § 1 EDuAZG
 § 1. (1) Zur Würdigung einer tatsächlichen einwandfreien Dienstleistung während 30 Jahren, die

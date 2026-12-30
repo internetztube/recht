@@ -1,6 +1,6 @@
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Loipersbach im Burgenland, örtliche Baupolizei (BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN-0360)
 
-State law, first published LGBl. Nr. 49/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000360) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen-0360.md)
+State law, first published LGBl. Nr. 49/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000360) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen-0360.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen-0360.md)
 
 ## § 1 BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN-0360
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

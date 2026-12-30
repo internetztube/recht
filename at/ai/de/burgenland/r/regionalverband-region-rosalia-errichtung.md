@@ -1,6 +1,6 @@
 # Regionalverband Region Rosalia, Errichtung (REGIONALVERBAND-REGION-ROSALIA-ERRICHTUNG)
 
-State law, first published LGBl. Nr. 54/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000352) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/regionalverband-region-rosalia-errichtung.md)
+State law, first published LGBl. Nr. 54/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000352) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/regionalverband-region-rosalia-errichtung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/regionalverband-region-rosalia-errichtung.md)
 
 ## Art. 1 REGIONALVERBAND-REGION-ROSALIA-ERRICHTUNG
 Es wird der Regionalverband Region Rosalia errichtet, dem die örtlichen Tourismusverbände der Gemeinden

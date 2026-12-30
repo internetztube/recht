@@ -1,0 +1,10 @@
+# Verkauf von Christbäumen an bestimmten Sonntagen im Gewerbebetrieb: earlier versions
+
+[VERKAUF-VON-CHRISTBAEUMEN-AN-BESTIMMTEN, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verkauf-von-christbaeumen-an-bestimmten.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000170&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1984-11-24 (LGBl. Nr. 48/1984): [VERKAUF-VON-CHRISTBAEUMEN-AN-BESTIMMTEN as it stood](https://raw.githubusercontent.com/internetztube/recht/e977634ba3ccd6ed8094eb965f4e1b7df1372288/at/law/de/burgenland/v/verkauf-von-christbaeumen-an-bestimmten.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

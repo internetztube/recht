@@ -1,0 +1,10 @@
+# Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Landtages: earlier versions
+
+[ZAHL-DER-AUF-JEDEN-WAHLKREIS, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zahl-der-auf-jeden-wahlkreis.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000314&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2004-12-16 (LGBl. Nr. 65/2004): [ZAHL-DER-AUF-JEDEN-WAHLKREIS as it stood](https://raw.githubusercontent.com/internetztube/recht/888ccb7bbc403f7481bb57b059560587cf1e4f8f/at/law/de/burgenland/z/zahl-der-auf-jeden-wahlkreis.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

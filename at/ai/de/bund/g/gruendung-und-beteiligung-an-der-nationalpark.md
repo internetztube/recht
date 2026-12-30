@@ -1,6 +1,6 @@
 # Gründung und Beteiligung an der Nationalpark Thayatal GmbH
 
-Federal act, first published BGBl. I Nr. 57/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011092) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gruendung-und-beteiligung-an-der-nationalpark.md)
+Federal act, first published BGBl. I Nr. 57/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011092) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gruendung-und-beteiligung-an-der-nationalpark.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gruendung-und-beteiligung-an-der-nationalpark.md)
 
 ## § 1 Gründung und Beteiligung an der Nationalpark Thayatal GmbH
 § 1. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen, unter der Beteiligung des Landes Niederösterreich, eine gemeinnützige Gesellschaft mit beschränkter Haftung mit dem Firmennamen „Nationalpark Thayatal GmbH“ (im folgenden als „Nationalparkgesellschaft“ bezeichnet) zu gründen, deren Aufgabe die Durchführung von Maßnahmen zur Errichtung und zur Erhaltung des Nationalparks Thayatal ist.

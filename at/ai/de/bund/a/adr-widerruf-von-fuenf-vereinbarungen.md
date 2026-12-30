@@ -1,6 +1,6 @@
 # ADR - Widerruf von fünf Vereinbarungen
 
-Notice, first published BGBl. Nr. 198/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012191) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-fuenf-vereinbarungen.md)
+Notice, first published BGBl. Nr. 198/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012191) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-fuenf-vereinbarungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-fuenf-vereinbarungen.md)
 
 ## Art. 1 ADR - Widerruf von fünf Vereinbarungen
 Die Vereinbarungen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich bzw. zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und der für das ADR zuständigen Behörde der Schweiz

@@ -1,6 +1,6 @@
 # Zuweisung von Gebietsteile an die Gemeinden Deutsch Schützen- Eisenberg, Bildein und Heiligenbrunn (ZUWEISUNG-VON-GEBIETSTEILE-AN-DIE)
 
-State law, first published LGBl. Nr. 70/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000646) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zuweisung-von-gebietsteile-an-die.md)
+State law, first published LGBl. Nr. 70/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000646) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zuweisung-von-gebietsteile-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zuweisung-von-gebietsteile-an-die.md)
 
 ## § 1 ZUWEISUNG-VON-GEBIETSTEILE-AN-DIE
 **§ 1**

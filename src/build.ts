@@ -8,13 +8,14 @@
  * - Every fetch costs time, so text, validity and case law of a provision are in one place.
  * - Every character costs tokens, so nothing is repeated and no link is without use.
  */
+import { execFileSync } from "node:child_process";
 import { existsSync, readFileSync, readdirSync, rmSync } from "node:fs";
 import { basename, join } from "node:path";
 import type { Caselaw } from "./caselaw.ts";
 import { countries, type Country, type PlannedItem } from "./countries/index.ts";
 import { identify, judgments, pathOf, type Judgment } from "./cjeu.ts";
 import { TREATIES, type EuAct } from "./eu.ts";
-import { CACHE, OUT, bucket, lawDir, loadJson, readAct, write, type Head, type Provision } from "./store.ts";
+import { CACHE, OUT, ROOT, bucket, lawDir, loadJson, readAct, write, type Head, type Provision } from "./store.ts";
 
 /** Characters per file, about 7,000 tokens. */
 const PART = 24_000;
@@ -27,10 +28,11 @@ const GUIDE = `${RULES}
 
 How to answer:
 
-1. Ask for facts that are missing: dates, state, consumer or business, running deadlines.
+1. Name the facts the answer depends on and ask for those that are missing: dates, state, consumer or business, running deadlines.
 2. Open the act, then the part with the provision. Answer only from text read here, never from memory. Heed every NOTE.
-3. Read the decisions under the provision and open the most relevant in full; excerpts are picked automatically. Check special acts, state law and EU law that may take precedence.
-4. Answer in the user's language, quote the law in its original language, give provision, case number and link, counter-arguments, deadlines and how certain you are. Never invent provisions or case numbers.`;
+3. For events in the past the law of that time applies: compare "Version since" with the date and open "earlier versions" of the act.
+4. Read the decisions under the provision and open the most relevant in full; excerpts are picked automatically. Check special acts, state law and EU law that may take precedence.
+5. Answer in the user's language, quote the law in its original language, give provision, case number and link, counter-arguments, deadlines and how certain you are. Never invent provisions or case numbers.`;
 
 type Block = [name: string, text: string];
 
@@ -82,16 +84,16 @@ export function chunks(blocks: Iterable<Block>, limit = PART): Block[][] {
 class Writer {
   count = 0;
   footer = "";
-  private base: string;
+  readonly base: string;
 
   constructor(base: string) {
     this.base = `${base.replace(/\/+$/, "")}/`;
   }
 
-  /** Link to the commits of a law file, if the files are served from GitHub. */
-  history(path: string): string {
-    const m = this.base.match(/^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\//);
-    return m ? ` · [earlier versions](https://github.com/${m[1]}/commits/main/${path})` : "";
+  /** Address of a file as it was in a commit, if the files are served from GitHub. */
+  past(commit: string, path: string): string | undefined {
+    const m = this.base.match(/^(https:\/\/raw\.githubusercontent\.com\/[^/]+\/[^/]+)\//);
+    return m ? `${m[1]}/${commit}/${path}` : undefined;
   }
 
   /** Full text of a decision: our copy if the files are served from GitHub, else the official page. */
@@ -186,8 +188,30 @@ export function keywords(block: string): string[] {
 }
 
 /** What a listed decision is about and where it cites the provision. */
-const about = (d: { summary?: string; quote: string }): string =>
-  (d.summary ? `: ${d.summary}` : "") + (d.quote ? `${d.summary ? " | cites:" : ":"} ${d.quote}` : "");
+const about = (d: { summary?: string; quote: string }): string => {
+  const cut = (s: string, n: number) => (s.length > n ? `${s.slice(0, n).replace(/\s\S*$/, "")} …` : s);
+  return (d.summary ? `: ${cut(d.summary, 180)}` : "") + (d.quote ? `${d.summary ? " | cites:" : ":"} ${cut(d.quote, 240)}` : "");
+};
+
+/** Every commit of the dated history that changed a file of the law book: path -> commits, newest first. */
+function commits(country: Country): Map<string, { commit: string; day: string; gazette: string }[]> {
+  const out = new Map<string, { commit: string; day: string; gazette: string }[]>();
+  let log = "";
+  try {
+    if (execFileSync("git", ["rev-parse", "--is-shallow-repository"], { cwd: ROOT, encoding: "utf8" }).trim() !== "false") return out;
+    log = execFileSync("git", ["-c", "core.quotePath=false", "log", "--no-renames", "--diff-filter=d", "--format=%x01%H%x09%s", "--name-only", "--", `${country.code}/law`], { cwd: ROOT, encoding: "utf8", maxBuffer: 1 << 30 });
+  } catch {
+    return out;
+  }
+  for (const entry of log.split("\x01").slice(1)) {
+    const [first, ...files] = entry.split("\n");
+    const [commit, subject] = first.split("\t");
+    const m = subject.match(/^(\d{4}-\d\d-\d\d): .*?(?:\(([^()]*)\))?$/);
+    if (!m) continue;
+    for (const f of files) if (f.endsWith(".md")) out.set(f, [...(out.get(f) ?? []), { commit, day: m[1], gazette: m[2] ?? "" }]);
+  }
+  return out;
+}
 
 function provisionMd(w: Writer, country: Country, head: Head, name: string, p: Provision, cases: Caselaw[string]): string {
   const t = [`## ${p.label} ${name}`, p.text, `Version since ${p.since}${p.amended_by ? ` (${p.amended_by})` : ""}, [source](${country.documentUrl(head.level, p.id)})`];
@@ -228,6 +252,8 @@ function buildCountry(w: Writer, country: Country): Status {
   const names: Record<string, string> = {};
   /** "level/act" -> label of a provision -> file that holds it */
   const where: Record<string, Map<string, string>> = {};
+  const amendments = commits(country);
+  const index: string[] = [];
   /** Acts that share their name with a principal act. */
   const secondary = new Set<string>();
   /** day -> "name\tpath\twhat" -> labels */
@@ -259,12 +285,23 @@ function buildCountry(w: Writer, country: Country): Status {
           : `> NOTE: This is not the principal act called ${name}. That is ${w.link(`${same[0].path}.md`, same[0].head.title)} (${same[0].provisions.length} provisions); this file has ${provisions.length}.\n\n`;
       const type = country.types[head.type] ?? { label: head.type };
       const live = `[in force today (official)](${country.actUrl(level, head.source_id)})`;
-      let top = `${note}${type.label}, first published ${head.first_published}. ${live}${w.history(`${country.code}/law/${country.language}/${level}/${bucket(act)}/${act}.md`)}`;
+      const file = `${country.code}/law/${country.language}/${level}/${bucket(act)}/${act}.md`;
+      // The act as it stood in the past: one entry per amendment, each the whole act of that day.
+      const past = (amendments.get(file) ?? []).filter((c) => w.past(c.commit, file));
+      let earlier = "";
+      if (past.length) {
+        earlier = ` · ${w.link(`${path}.versions.md`, `earlier versions (${past.length})`)}`;
+        w.parts(`${path}.versions`, `${head.title}: earlier versions`, `${name} versions`,
+          `${w.link(`${path}.md`, `${name}, version in force`)}\n\nFor events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: ${country.actUrlOn(level, head.source_id, "YYYY-MM-DD")} (put the day in place of YYYY-MM-DD).`,
+          past.map((c): Block => [c.day, `- from ${c.day}${c.gazette ? ` (${c.gazette})` : ""}: [${name} as it stood](${w.past(c.commit, file)})`]));
+      }
+      index.push([name === head.title ? "" : name, head.title, type.label, level, `${w.base}${path}.md`].join("\t"));
+      let top = `${note}${type.label}, first published ${head.first_published}. ${live}${earlier} · ${w.link(file, "whole act in one file, without decisions")}`;
       const changes = provisions.filter((p) => p.next_from || p.until).map((p) => `${p.label} (${p.next_from ? `new from ${p.next_from}` : `until ${p.until}`})`);
       if (changes.length) top += `\n\n**Enacted changes:** ${changes.slice(0, 60).join(", ")}${changes.length > 60 ? " and more" : ""}`;
       const actCases = main ? cases[act] ?? {} : {};
       where[`${level}/${act}`] = w.parts(path, head.title + (name !== head.title ? ` (${name})` : ""), name, top,
-        provisions.map((p): Block => [p.label, provisionMd(w, country, head, name, p, actCases)]), live);
+        provisions.map((p): Block => [p.label, provisionMd(w, country, head, name, p, actCases)]), live + earlier);
       (lists[main ? type.register ?? level : level] ??= []).push([name === head.title ? head.title : `${name}: ${head.title}`, `${path}.md`]);
       names[`${level}/${act}`] = name;
       for (const p of provisions) {
@@ -274,6 +311,7 @@ function buildCountry(w: Writer, country: Country): Status {
     }
   }
 
+  write(join(OUT, root, "index.tsv"), `short\ttitle\ttype\tlevel\turl\n${index.join("\n")}\n`);
   for (const [register, title] of Object.entries(country.registers)) w.register(`${root}/${register}`, title, lists[register] ?? []);
   const levels: string[] = [];
   for (const [level, name] of Object.entries(country.levels)) {
@@ -319,6 +357,8 @@ function buildCountry(w: Writer, country: Country): Status {
   w.write(`${root}/start.md`, `${country.name}: law for AI assistants`, `Law in force with court decisions under each provision. Language of the texts: ${country.language} (${country.languageStatus}). Law as of ${status.law[country.caselawLevel]}, decisions of ${Object.values(country.courts).join(", ")} up to ${lastDecision}.
 
 ${GUIDE}
+
+Find any act by name or abbreviation with a shell: \`curl -s ${w.base}${root}/index.tsv | grep -i <word>\` (one line per act: short name, title, type, level, address). Without a shell use the A to Z lists under "Everything".
 
 ## By topic
 

@@ -1,6 +1,6 @@
 # Sperrgebiet Hochfilzen
 
-Ordinance, first published BGBl. II Nr. 127/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001871) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-hochfilzen.md)
+Ordinance, first published BGBl. II Nr. 127/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001871) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-hochfilzen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-hochfilzen.md)
 
 ## § 1 Sperrgebiet Hochfilzen
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Hochfilzen werden, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt. Diese Gebiete liegen im Bereich der Gemeinden Leogang, St. Martin bei Lofer, Hochfilzen und St. Ulrich am Pillersee.

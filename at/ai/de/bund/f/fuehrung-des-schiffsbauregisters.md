@@ -1,6 +1,6 @@
 # Führung des Schiffsbauregisters
 
-Ordinance, first published DJ S 132/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuehrung-des-schiffsbauregisters.md)
+Ordinance, first published DJ S 132/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010503) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuehrung-des-schiffsbauregisters.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuehrung-des-schiffsbauregisters.md)
 
 ## Art. 1 Führung des Schiffsbauregisters
 Auf Grund des § 65 Abs. 1, § 1 Abs. 2 der Schiffsregisterverordnung vom 19. 12. 1940 (RGBl. I S. 1591) wird bis auf weiteres folgendes bestimmt:

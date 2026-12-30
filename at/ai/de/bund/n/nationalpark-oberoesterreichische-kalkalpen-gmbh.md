@@ -1,6 +1,6 @@
 # Nationalpark Oberösterreichische Kalkalpen GmbH
 
-Federal act, first published BGBl. I Nr. 50/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011070) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nationalpark-oberoesterreichische-kalkalpen-gmbh.md)
+Federal act, first published BGBl. I Nr. 50/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011070) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nationalpark-oberoesterreichische-kalkalpen-gmbh.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nationalpark-oberoesterreichische-kalkalpen-gmbh.md)
 
 ## § 1 Nationalpark Oberösterreichische Kalkalpen GmbH
 § 1. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen, unter der Beteiligung des Landes Oberösterreich, eine gemeinnützige Gesellschaft mit beschränkter Haftung mit dem Firmennamen „Nationalpark Oberösterreichische Kalkalpen Gesellschaft m. b. H.“ (im folgenden als „Nationalparkgesellschaft“ bezeichnet) zu gründen, deren Aufgabe die Durchführung von Maßnahmen zur Errichtung und der Betrieb des Nationalparks Oberösterreichische Kalkalpen ist.

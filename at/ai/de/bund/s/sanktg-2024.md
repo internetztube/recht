@@ -1,6 +1,6 @@
 # Sanktionengesetz 2024 (SanktG 2024)
 
-Federal act, first published BGBl. I Nr. 5/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012831) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sanktg-2024.md)
+Federal act, first published BGBl. I Nr. 5/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012831) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sanktg-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sanktg-2024.md)
 
 Open the part you need:
 

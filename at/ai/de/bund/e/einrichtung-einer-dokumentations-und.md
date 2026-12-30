@@ -1,6 +1,6 @@
 # Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 
-Federal act, first published BGBl. I Nr. 150/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010108) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-einer-dokumentations-und.md)
+Federal act, first published BGBl. I Nr. 150/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010108) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-einer-dokumentations-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-einer-dokumentations-und.md)
 
 ## § 1 Einrichtung einer Dokumentations- und Informationsstelle für Sektenfragen
 **Zweck des Gesetzes**

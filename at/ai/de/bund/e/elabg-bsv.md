@@ -1,6 +1,6 @@
 # Elektrizitätsabgabe-Bahnstromverordnung (ElAbg-BSV)
 
-Ordinance, first published BGBl. II Nr. 464/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011692) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elabg-bsv.md)
+Ordinance, first published BGBl. II Nr. 464/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011692) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elabg-bsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elabg-bsv.md)
 
 ## § 1 ElAbg-BSV
 **Allgemeines**

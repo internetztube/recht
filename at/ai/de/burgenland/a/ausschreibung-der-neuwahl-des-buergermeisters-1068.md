@@ -1,6 +1,6 @@
 # Ausschreibung der Neuwahl des Bürgermeisters für die Gemeinde Neuberg im Burgenland (AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1068)
 
-State law, first published LGBl. Nr. 30/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-1068.md)
+State law, first published LGBl. Nr. 30/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001068) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-1068.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-1068.md)
 
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1068
 **§ 1**

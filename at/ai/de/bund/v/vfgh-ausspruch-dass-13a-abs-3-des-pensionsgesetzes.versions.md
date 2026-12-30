@@ -1,0 +1,10 @@
+# VfGH-Ausspruch, dass 13a Abs. 3 des Pensionsgesetzes 1965 und § 5a des Nebengebührenzulagengesetzes verfassungswidrig waren: earlier versions
+
+[VfGH-Ausspruch, dass 13a Abs. 3 des Pensionsgesetzes 1965 und § 5a des Nebengebührenzulagengesetzes verfassungswidrig waren, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-13a-abs-3-des-pensionsgesetzes.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000368&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2000-02-09 (BGBl. I Nr. 10/2000): [VfGH-Ausspruch, dass 13a Abs. 3 des Pensionsgesetzes 1965 und § 5a des Nebengebührenzulagengesetzes verfassungswidrig waren as it stood](https://raw.githubusercontent.com/internetztube/recht/3deec82740442c99d04fa3556ff0df93c8d53b58/at/law/de/bund/v/vfgh-ausspruch-dass-13a-abs-3-des-pensionsgesetzes.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Nationaler Qualifikationsrahmen (NQR-Gesetz)
 
-Federal act, first published BGBl. I Nr. 14/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009496) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nqr-gesetz.md)
+Federal act, first published BGBl. I Nr. 14/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009496) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nqr-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nqr-gesetz.md)
 
 Open the part you need:
 

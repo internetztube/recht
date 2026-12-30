@@ -1,6 +1,6 @@
 # Verordnung über die Durchführung des Gesetzes, betreffend das Baurecht
 
-Ordinance, first published RGBl. Nr. 114/1912. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001733) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-durchfuehrung-des-gesetzes.md)
+Ordinance, first published RGBl. Nr. 114/1912. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001733) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-durchfuehrung-des-gesetzes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-durchfuehrung-des-gesetzes.md)
 
 ## § 6 Verordnung über die Durchführung des Gesetzes, betreffend das Baurecht
 **§ 6.**

@@ -1,6 +1,6 @@
 # Rechtsstellung ihrer Truppen - Parteien des Nordatlantikvertrags
 
-Notice, first published BGBl. III Nr. 135/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001552) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtsstellung-ihrer-truppen-parteien-des.md)
+Notice, first published BGBl. III Nr. 135/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001552) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtsstellung-ihrer-truppen-parteien-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtsstellung-ihrer-truppen-parteien-des.md)
 
 Open the part you need:
 

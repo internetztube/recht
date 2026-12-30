@@ -1,6 +1,6 @@
 # Auflösung des Gemeindeverbandes Neustift bei Güssing (AUFLOESUNG-DES-GEMEINDEVERBANDES-NEUSTIFT-BEI)
 
-State law, first published LGBl. Nr. 48/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001181) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-neustift-bei.md)
+State law, first published LGBl. Nr. 48/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001181) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-gemeindeverbandes-neustift-bei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-neustift-bei.md)
 
 ## § 1 AUFLOESUNG-DES-GEMEINDEVERBANDES-NEUSTIFT-BEI
 **§ 1**

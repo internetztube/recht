@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich.md) (7 provisions), [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009212.md) (8 provisions)
 
-Ordinance, first published GBlÖ. Nr. 45/1940. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009213.md)
+Ordinance, first published GBlÖ. Nr. 45/1940. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009213) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009213.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009213.md)
 
 ## § 1 Erhebung von Kirchenbeiträgen in Österreich
 § 1. Die Religionsfonds werden aufgelöst. Ihre Rechte und Pflichten gehen auf das ... (Anm.: gegenstandslos) über.

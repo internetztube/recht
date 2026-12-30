@@ -1,6 +1,6 @@
 # Feiertagsruhegesetz 1957
 
-Federal act, first published BGBl. Nr. 153/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008168) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feiertagsruhegesetz-1957.md)
+Federal act, first published BGBl. Nr. 153/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008168) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feiertagsruhegesetz-1957.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feiertagsruhegesetz-1957.md)
 
 ## Art. 1 § 1 Feiertagsruhegesetz 1957
 **Artikel I.**
@@ -33,7 +33,7 @@ Version since 1984-07-01 (BGBl. Nr. 144/1983), [source](https://www.ris.bka.gv.a
 Version since 1957-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12094416)
 Decisions (2 of 2):
 - [OGH 4Ob17/63](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1963/04/JJT_19630423_OGH0002_0040OB00017_6300000_000.md) 1963-04-23: Bäckerei, regelmäßiges Entgelt nach Feiertagsruhegesetz, Feiertag, der auf Werktag fällt, regelmäßiges Entgelt
-- [OGH 4Ob121/59](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1959/12/JJT_19591215_OGH0002_0040OB00121_5900000_000.md) 1959-12-15: Arbeiterurlaubsgesetz, Berechnungsgrundlage für die Urlaubsabfindung, Berechnungsgrundlage für Urlaubsabfindung und Feiertagsentgelt, Feiertagsarbeit, Berechnungsgrundlage für das Entgelt, Urlaubsabfindung, Berechnungsgrundlage
+- [OGH 4Ob121/59](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1959/12/JJT_19591215_OGH0002_0040OB00121_5900000_000.md) 1959-12-15: Arbeiterurlaubsgesetz, Berechnungsgrundlage für die Urlaubsabfindung, Berechnungsgrundlage für Urlaubsabfindung und Feiertagsentgelt, Feiertagsarbeit, Berechnungsgrundlage für das …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Feiertagsruhegesetz%201957%20%C2%A73)
 
 ## Art. 1 § 4 Feiertagsruhegesetz 1957

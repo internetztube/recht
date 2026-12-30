@@ -1,6 +1,6 @@
 # Leistung eines zusätzlichen Beitrages zur Internationalen Entwicklungsorganisation (IDA)
 
-Federal act, first published BGBl. Nr. 374/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004070) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistung-eines-zusaetzlichen-beitrages-zur.md)
+Federal act, first published BGBl. Nr. 374/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004070) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistung-eines-zusaetzlichen-beitrages-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistung-eines-zusaetzlichen-beitrages-zur.md)
 
 ## § 1 Leistung eines zusätzlichen Beitrages zur Internationalen Entwicklungsorganisation (IDA)
 § 1. Der Bundesminister für Finanzen wird ermächtigt, namens der Republik Österreich der Internationalen Entwicklungsorganisation als deren Mitglied einen zusätzlichen Beitrag in Höhe von 16,320.000 US-Dollar mit dem Gewicht und Feingehalt vom 1. Jänner 1960 zu leisten.

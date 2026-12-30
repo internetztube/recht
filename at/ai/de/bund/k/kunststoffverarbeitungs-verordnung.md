@@ -1,6 +1,6 @@
 # Kunststoffverarbeitungs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 66/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002470) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kunststoffverarbeitungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 66/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002470) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kunststoffverarbeitungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kunststoffverarbeitungs-verordnung.md)
 
 ## Art. 1 Kunststoffverarbeitungs-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Kunststoffverarbeitung (§ 94 Z 45 GewO 1994) als erfüllt anzusehen:

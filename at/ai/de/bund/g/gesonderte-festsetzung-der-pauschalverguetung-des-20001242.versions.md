@@ -1,0 +1,10 @@
+# Gesonderte Festsetzung der Pauschalvergütung des Bundes für die von Rechtsanwälten erbrachten Leistungen für das Jahr 1999: earlier versions
+
+[Gesonderte Festsetzung der Pauschalvergütung des Bundes für die von Rechtsanwälten erbrachten Leistungen für das Jahr 1999, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gesonderte-festsetzung-der-pauschalverguetung-des-20001242.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001242&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2001-03-24 (BGBl. II Nr. 129/2001): [Gesonderte Festsetzung der Pauschalvergütung des Bundes für die von Rechtsanwälten erbrachten Leistungen für das Jahr 1999 as it stood](https://raw.githubusercontent.com/internetztube/recht/bae1057fab4ecdc6c5a9d8a5f14562733204cd41/at/law/de/bund/g/gesonderte-festsetzung-der-pauschalverguetung-des-20001242.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

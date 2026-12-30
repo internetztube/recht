@@ -1,6 +1,6 @@
 # Schulkooperation Landwirtschaftlichen Fachschule Eisenstadt mit der HAK Neusiedl an See und HAK Eisenstadt (SCHULKOOPERATION-LANDWIRTSCHAFTLICHEN-FACHSCHULE)
 
-State law, first published LGBl. Nr. 15/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000524) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schulkooperation-landwirtschaftlichen-fachschule.md)
+State law, first published LGBl. Nr. 15/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000524) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schulkooperation-landwirtschaftlichen-fachschule.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schulkooperation-landwirtschaftlichen-fachschule.md)
 
 ## § 1 SCHULKOOPERATION-LANDWIRTSCHAFTLICHEN-FACHSCHULE
 **§ 1**

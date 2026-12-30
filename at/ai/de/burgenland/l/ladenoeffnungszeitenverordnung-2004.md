@@ -1,6 +1,6 @@
 # Bgld. Ladenöffnungszeitenverordnung 2004 (LADENOEFFNUNGSZEITENVERORDNUNG-2004)
 
-State law, first published LGBl. Nr. 18/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/ladenoeffnungszeitenverordnung-2004.md)
+State law, first published LGBl. Nr. 18/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000244) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/ladenoeffnungszeitenverordnung-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/ladenoeffnungszeitenverordnung-2004.md)
 
 ## § 1 LADENOEFFNUNGSZEITENVERORDNUNG-2004
 **§ 1**

@@ -1,6 +1,6 @@
 # Grubenwehrehrenzeichen – Ausstattung und Verleihungsverfahren
 
-Ordinance, first published BGBl. Nr. 198/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grubenwehrehrenzeichen-ausstattung-und.md)
+Ordinance, first published BGBl. Nr. 198/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grubenwehrehrenzeichen-ausstattung-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grubenwehrehrenzeichen-ausstattung-und.md)
 
 ## § 1 Grubenwehrehrenzeichen – Ausstattung und Verleihungsverfahren
 § 1. (1) Das Grubenwehrehrenzeichen besteht aus einer bronzenen Medaille, die auf der Vorderseite ein von Lorbeer umrahmtes Kreuz mit einem darüberliegenden „Schlägel und Eisen“ zeigt und auf der Rückseite auf dem Adler des österreichischen Bundeswappens die Inschrift „Für Verdienste im Grubenrettungsdienst“ trägt. Der Durchmesser der kreisrunden Medaille beträgt 40 Millimeter.

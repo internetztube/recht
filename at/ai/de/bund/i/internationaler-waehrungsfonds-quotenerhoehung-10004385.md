@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called Internationaler Währungsfonds - Quotenerhöhung. That is [Internationaler Währungsfonds - Quotenerhöhung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung-10004288.md) (2 provisions); this file has 2.
 
-Federal act, first published BGBl. Nr. 572/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004385) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung-10004385.md)
+Federal act, first published BGBl. Nr. 572/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004385) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung-10004385.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationaler-waehrungsfonds-quotenerhoehung-10004385.md)
 
 ## § 1 Internationaler Währungsfonds - Quotenerhöhung
 § 1. (1) Die Quote der Republik Österreich beim Internationalen Währungsfonds wird um 280,6 Millionen Sonderziehungsrechte auf 775,6 Millionen Sonderziehungsrechte erhöht.

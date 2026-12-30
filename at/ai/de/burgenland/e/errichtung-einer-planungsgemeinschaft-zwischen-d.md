@@ -1,6 +1,6 @@
 # Errichtung einer Planungsgemeinschaft zwischen den Ländern Burgenland, Niederösterreich und Wien (ERRICHTUNG-EINER-PLANUNGSGEMEINSCHAFT-ZWISCHEN-D)
 
-State law, first published LGBl. Nr. 20/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000126) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-einer-planungsgemeinschaft-zwischen-d.md)
+State law, first published LGBl. Nr. 20/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000126) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-einer-planungsgemeinschaft-zwischen-d.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-einer-planungsgemeinschaft-zwischen-d.md)
 
 ## Art. 1 ERRICHTUNG-EINER-PLANUNGSGEMEINSCHAFT-ZWISCHEN-D
 **Artikel I**

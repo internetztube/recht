@@ -1,6 +1,6 @@
 # Mandate für die Wahl des Landtages (MANDATE-FUER-DIE-WAHL-DES)
 
-State law, first published LGBl. Nr. 18/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000454) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/mandate-fuer-die-wahl-des.md)
+State law, first published LGBl. Nr. 18/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000454) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/mandate-fuer-die-wahl-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/mandate-fuer-die-wahl-des.md)
 
 ## § 1 MANDATE-FUER-DIE-WAHL-DES
 § 1. Auf Grund des Ergebnisses der Ordentlichen Volkszählung vom 15. Mai 1991 entfällt auf die im § 2 Abs. 2 LTWO 1995 angeführten Wahlkreise folgende Zahl von Mandaten:

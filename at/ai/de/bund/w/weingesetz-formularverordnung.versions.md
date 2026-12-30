@@ -1,0 +1,10 @@
+# Weingesetz-Formularverordnung: earlier versions
+
+[Weingesetz-Formularverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weingesetz-formularverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007648&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2012-01-13 (BGBl. II Nr. 13/2012): [Weingesetz-Formularverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/43605d9ec2be39fd1b8abe5db6c764fedc7a834c/at/law/de/bund/w/weingesetz-formularverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

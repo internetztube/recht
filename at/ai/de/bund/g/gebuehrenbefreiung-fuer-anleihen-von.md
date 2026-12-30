@@ -1,6 +1,6 @@
 # Gebührenbefreiung für Anleihen von Gebietskörperschaften
 
-Federal act, first published BGBl. Nr. 24/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003820) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebuehrenbefreiung-fuer-anleihen-von.md)
+Federal act, first published BGBl. Nr. 24/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003820) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehrenbefreiung-fuer-anleihen-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gebuehrenbefreiung-fuer-anleihen-von.md)
 
 ## § 1 Gebührenbefreiung für Anleihen von Gebietskörperschaften
 § 1. Anleihen (Darlehen, Kredite), die von Ländern, Bezirken (Gebietsgemeinden, Gemeindeverbänden), Gemeinden und anderen Gebietskörperschaften aufgenommen werden, sind nach Maßgabe der folgenden Vorschriften von den Stempel- und Rechtsgebühren und von den Gerichtsgebühren befreit.

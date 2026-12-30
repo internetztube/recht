@@ -1,6 +1,6 @@
 # Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 
-Federal constitutional act, first published BGBl. Nr. 215/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abaenderung-des-bundes-verfassungsgesetzes-in-der.md)
+Federal constitutional act, first published BGBl. Nr. 215/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000362) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abaenderung-des-bundes-verfassungsgesetzes-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abaenderung-des-bundes-verfassungsgesetzes-in-der.md)
 
 ## Art. 1 Abänderung des Bundes-Verfassungsgesetzes in der Fassung von 1929 hinsichtlich des Schulwesens
 **Artikel I.**

@@ -1,6 +1,6 @@
 # Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 
-Ordinance, first published BGBl. II Nr. 279/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013039) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-im-haushalt.md)
+Ordinance, first published BGBl. II Nr. 279/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013039) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-im-haushalt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-im-haushalt.md)
 
 ## § 1 Festsetzung des Mindestlohntarifs für im Haushalt Beschäftigte für Österreich
 **Mindestlohntarif**

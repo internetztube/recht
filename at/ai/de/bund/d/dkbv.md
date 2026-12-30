@@ -1,6 +1,6 @@
 # Dampfkesselbetriebsverordnung (DKBV)
 
-Ordinance, first published BGBl. Nr. 735/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012285) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dkbv.md)
+Ordinance, first published BGBl. Nr. 735/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012285) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dkbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dkbv.md)
 
 ## § 1 DKBV
 **Geltungsbereich und Definition**

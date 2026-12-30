@@ -1,6 +1,6 @@
 # Bestehende Gemeinden der Evangelischen Kirche
 
-Notice, first published BGBl. Nr. 242/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009256) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestehende-gemeinden-der-evangelischen-kirche.md)
+Notice, first published BGBl. Nr. 242/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009256) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestehende-gemeinden-der-evangelischen-kirche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestehende-gemeinden-der-evangelischen-kirche.md)
 
 ## Art. 1 Bestehende Gemeinden der Evangelischen Kirche
 **I.**

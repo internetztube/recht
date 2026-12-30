@@ -1,6 +1,6 @@
 # Bestimmung von Mindestpreisen für die Abnahme elektrischer Energie aus Öko- und KWK-Anlagen durch Verteilernetzbetreiber (BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE)
 
-State law, first published LGBl. Nr. 56/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000153) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bestimmung-von-mindestpreisen-fuer-die.md)
+State law, first published LGBl. Nr. 56/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000153) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bestimmung-von-mindestpreisen-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bestimmung-von-mindestpreisen-fuer-die.md)
 
 ## § 1 BESTIMMUNG-VON-MINDESTPREISEN-FUER-DIE
 **§ 1**

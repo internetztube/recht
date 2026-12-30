@@ -1,6 +1,6 @@
 # Anordnung einer Volksbefragung (ANORDNUNG-EINER-VOLKSBEFRAGUNG)
 
-State law, first published LGBl. Nr. 27/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000099) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anordnung-einer-volksbefragung.md)
+State law, first published LGBl. Nr. 27/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000099) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anordnung-einer-volksbefragung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anordnung-einer-volksbefragung.md)
 
 ## § 1 ANORDNUNG-EINER-VOLKSBEFRAGUNG
 **§ 1**

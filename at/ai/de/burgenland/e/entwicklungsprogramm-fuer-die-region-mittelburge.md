@@ -1,6 +1,6 @@
 # Entwicklungsprogramm für die Region „Mittelburgenland“ (ENTWICKLUNGSPROGRAMM-FUER-DIE-REGION-MITTELBURGE)
 
-State law, first published LGBl. Nr. 87/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001439) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/entwicklungsprogramm-fuer-die-region-mittelburge.md)
+State law, first published LGBl. Nr. 87/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001439) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/entwicklungsprogramm-fuer-die-region-mittelburge.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/entwicklungsprogramm-fuer-die-region-mittelburge.md)
 
 ## § 1 ENTWICKLUNGSPROGRAMM-FUER-DIE-REGION-MITTELBURGE
 **Abschnitt 1**

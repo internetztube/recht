@@ -1,6 +1,6 @@
 # Ausfuhrförderungsgesetz (AusfFG)
 
-Federal act, first published BGBl. Nr. 215/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006677) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausffg.md)
+Federal act, first published BGBl. Nr. 215/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006677) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausffg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausffg.md)
 
 **Enacted changes:** § 1 (until 2027-12-31), § 2 (until 2027-12-31), § 2a (until 2027-12-31), § 2b (until 2027-12-31), § 3 (until 2027-12-31), § 4 (until 2027-12-31), § 5 (until 2027-12-31), § 6 (until 2027-12-31), § 7 (until 2027-12-31), § 8 (until 2027-12-31), § 8a (until 2027-12-31), § 9 (until 2027-12-31), § 10 (until 2027-12-31), § 11 (until 2027-12-31)
 
@@ -16,8 +16,8 @@ Federal act, first published BGBl. Nr. 215/1981. [in force today (official)](htt
 Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093623)
 NOTE: in force only until 2027-12-31
 Decisions (3 of 3):
-- [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe ausschließlich durch bestimmte Beträge im rechtspolitischen  … | cites: 7. Verbindlichkeiten der 'Österreichischer Exportfonds' GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§1 und 2 AusfFG dienen;
-- [OGH 7Ob379/97d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1998/06/JJT_19980623_OGH0002_0070OB00379_97D0000_000.md) 1998-06-23 [before current version]: Dazu ist folgendes auszuführen: Die Beklagte übernimmt gemäß § 1 AusfFG 1981 (so auch schon nach § 1 AusfFG 1964) Haftungen ua für die ordnungsgemäße Erfüllung von Rechtsgeschäften durch ausländische Vertragspartner, die direkt oder indirekt der Verbesserung der Leistungsbilanz dienen.
+- [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe … | cites: 7. Verbindlichkeiten der 'Österreichischer Exportfonds' GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§1 und 2 AusfFG dienen;
+- [OGH 7Ob379/97d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1998/06/JJT_19980623_OGH0002_0070OB00379_97D0000_000.md) 1998-06-23 [before current version]: Dazu ist folgendes auszuführen: Die Beklagte übernimmt gemäß § 1 AusfFG 1981 (so auch schon nach § 1 AusfFG 1964) Haftungen ua für die ordnungsgemäße Erfüllung von Rechtsgeschäften durch ausländische Vertragspartner, die direkt oder …
 - [OGH 2Ob585/95](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1997/04/JJT_19970424_OGH0002_0020OB00585_9500000_000.md) 1997-04-24 [before current version]: Der dem § 1 AusfFG 1981 entnehmbare Zweck der Haftungsübernahme durch den Bund liege in der Verbesserung der Leistungbilanz durch eine vermehrte Anzahl von Geschäftsabschlüssen mit ausländischen Geschäftspartnern.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AusfFG%20%C2%A71)
 
@@ -26,7 +26,7 @@ Decisions (3 of 3):
 Version since 2008-01-01 (BGBl. I Nr. 2/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40093624)
 NOTE: in force only until 2027-12-31
 Decisions (1 of 1):
-- [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe ausschließlich durch bestimmte Beträge im rechtspolitischen  … | cites: 7. Verbindlichkeiten der 'Österreichischer Exportfonds' GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§1 und 2 AusfFG dienen;
+- [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe … | cites: 7. Verbindlichkeiten der 'Österreichischer Exportfonds' GmbH, die der Refinanzierung von Rechtsgeschäften mit Haftung des Bundes gemäß den §§1 und 2 AusfFG dienen;
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AusfFG%20%C2%A72)
 
 ## § 2a AusfFG

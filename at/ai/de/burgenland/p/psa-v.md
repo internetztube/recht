@@ -1,6 +1,6 @@
 # Bgld. Persönliche-Schutzausrüstungs-Verordnung (Bgld. PSA-V)
 
-State law, first published LGBl. Nr. 41/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001367) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/psa-v.md)
+State law, first published LGBl. Nr. 41/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001367) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/psa-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/psa-v.md)
 
 ## § 1 Bgld. PSA-V
 **§ 1**

@@ -1,6 +1,6 @@
 # Allgemeines Wasserbautengesetz.
 
-Federal act, first published LGBlVbg. Nr. 68/1923. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010189) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/allgemeines-wasserbautengesetz.md)
+Federal act, first published LGBlVbg. Nr. 68/1923. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010189) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/allgemeines-wasserbautengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/allgemeines-wasserbautengesetz.md)
 
 ## § 1 Allgemeines Wasserbautengesetz.
 **§ 1.**

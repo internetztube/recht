@@ -1,6 +1,6 @@
 # FH-Gesundheits- und Krankenpflege-Ausbildungsverordnung 2026 (FH-GuK-AV 2026)
 
-Ordinance, first published BGBl. II Nr. 152/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013199) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fh-guk-av-2026.md)
+Ordinance, first published BGBl. II Nr. 152/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013199) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-guk-av-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fh-guk-av-2026.md)
 
 Open the part you need:
 

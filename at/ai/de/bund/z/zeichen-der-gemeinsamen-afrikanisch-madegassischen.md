@@ -1,6 +1,6 @@
 # Zeichen der Gemeinsamen Afrikanisch-Madegassischen Organisation (O.C.A.M.)
 
-Notice, first published BGBl. Nr. 144/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002168) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-der-gemeinsamen-afrikanisch-madegassischen.md)
+Notice, first published BGBl. Nr. 144/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002168) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-der-gemeinsamen-afrikanisch-madegassischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-der-gemeinsamen-afrikanisch-madegassischen.md)
 
 ## Art. 1 Zeichen der Gemeinsamen Afrikanisch-Madegassischen Organisation (O.C.A.M.)
 Auf Grund des § 3 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1953, BGBl. Nr. 38 in der Fassung des Bundesgesetzes BGBl. Nr. 79/1969, wird kundgemacht, daß folgende Zeichen der Gemeinsamen Afrikanisch-Madegassischen Organisation (O.C.A.M.) von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind:

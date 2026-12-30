@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung Gleinalmtunnel 2017
 
-Ordinance, first published BGBl. II Nr. 289/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010023) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-gleinalmtunnel-2017.md)
+Ordinance, first published BGBl. II Nr. 289/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010023) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-gleinalmtunnel-2017.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-gleinalmtunnel-2017.md)
 
 ## § 1 Section Control-Messstreckenverordnung Gleinalmtunnel 2017
 § 1. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecken), werden – bei Führung des Verkehrs im Gegenverkehr auf der Richtungsfahrbahn Voralpenkreuz – jeweils folgende Abschnitte der Richtungsfahrbahn Voralpenkreuz der A 9 Pyhrn Autobahn festgelegt:

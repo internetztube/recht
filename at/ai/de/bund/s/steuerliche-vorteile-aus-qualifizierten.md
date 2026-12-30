@@ -1,6 +1,6 @@
 # Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gemäß § 39 Z 5 Mindestbesteuerungsgesetz
 
-Ordinance, first published BGBl. II Nr. 105/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012898) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steuerliche-vorteile-aus-qualifizierten.md)
+Ordinance, first published BGBl. II Nr. 105/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012898) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/steuerliche-vorteile-aus-qualifizierten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steuerliche-vorteile-aus-qualifizierten.md)
 
 ## § 1 Steuerliche Vorteile aus qualifizierten Eigenkapitalbeteiligungen gemäß § 39 Z 5 Mindestbesteuerungsgesetz
 **Allgemeines**

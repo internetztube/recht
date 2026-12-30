@@ -1,6 +1,6 @@
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches von Gemeinden aus dem Bereich der örtlichen Baupolizei (BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN-1106)
 
-State law, first published LGBl. Nr. 97/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001106) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen-1106.md)
+State law, first published LGBl. Nr. 97/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001106) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen-1106.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen-1106.md)
 
 ## Art. 1 BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN-1106
 Auf Antrag der nachstehenden Gemeinden wird gemäß § 51 Abs. 4 Burgenländische Gemeindeordnung die Besorgung folgender Angelegenheiten des eigenen Wirkungsbereiches dieser Gemeinden aus dem Bereich der örtlichen Baupolizei auf die jeweils angeführte örtlich zuständige Bezirkshauptmannschaft übertragen; diese Übertragung bezieht sich nicht auf bundeseigene Gebäude, die öffentlichen Zwecken dienen (Art. 15 Abs. 5 B-VG):

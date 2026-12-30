@@ -1,6 +1,6 @@
 # Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
 
-Ordinance, first published BGBl. II Nr. 584/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003093) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umsatzsteuerliche-behandlung-der-lieferungen-und.md)
+Ordinance, first published BGBl. II Nr. 584/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003093) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuerliche-behandlung-der-lieferungen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umsatzsteuerliche-behandlung-der-lieferungen-und.md)
 
 ## § 1 Umsatzsteuerliche Behandlung der Lieferungen und des Vorsteuerabzuges ausländische Unternehmer
 § 1. (1) Gelangt der Gegenstand der Lieferung im Rahmen eines Reihengeschäftes aus dem Drittlandsgebiet in das Inland und ist der letzte Abnehmer in der Reihe Schuldner der Einfuhrumsatzsteuer, so ist dieser und nicht der Unternehmer, für dessen Unternehmen der Gegenstand eingeführt worden ist, berechtigt, die entrichtete Einfuhrumsatzsteuer als Vorsteuer abzuziehen. Dies unter der Voraussetzung, dass die Lieferung an den letzten Abnehmer nach Abs. 2 steuerfrei ist.

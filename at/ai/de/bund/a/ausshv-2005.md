@@ -1,6 +1,6 @@
 # Außenhandelsverordnung 2005 (AußHV 2005)
 
-Federal act, first published BGBl. II Nr. 121/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004660) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausshv-2005.md)
+Federal act, first published BGBl. II Nr. 121/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004660) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausshv-2005.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausshv-2005.md)
 
 ## § 1 AußHV 2005
 **Bewilligungspflichten gemäß § 4 Abs. 2 AußHG 2005**

@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 359b Abs. 4 der Gewerbeordnung 1994 verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 52/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001308) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-359b-abs-4-der.md)
+Notice, first published BGBl. I Nr. 52/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001308) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-359b-abs-4-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-359b-abs-4-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 359b Abs. 4 der Gewerbeordnung 1994 verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 3. März 2001, G 87/00-13, dem Bundeskanzler zugestellt am 30. März 2001, ausgesprochen, dass § 359b Abs. 4 der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Bundesgesetzes BGBl. I Nr. 63/1997 verfassungswidrig war.

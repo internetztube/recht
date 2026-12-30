@@ -1,6 +1,6 @@
 # Stadterneuerungs-Verordnung 1987
 
-Ordinance, first published BGBl. Nr. 490/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011646) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stadterneuerungs-verordnung-1987.md)
+Ordinance, first published BGBl. Nr. 490/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011646) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stadterneuerungs-verordnung-1987.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stadterneuerungs-verordnung-1987.md)
 
 ## § 1 Stadterneuerungs-Verordnung 1987
 **Mittel**

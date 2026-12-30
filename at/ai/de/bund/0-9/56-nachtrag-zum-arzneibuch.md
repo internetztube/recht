@@ -1,6 +1,6 @@
 # 56. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 157/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009901) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/56-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 157/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009901) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/56-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/56-nachtrag-zum-arzneibuch.md)
 
 ## § 1 56. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des fünften Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.5, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

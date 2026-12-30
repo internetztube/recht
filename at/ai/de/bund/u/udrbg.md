@@ -1,6 +1,6 @@
 # Ermittlung der Umlaufgewichteten Durchschnittsrendite für Bundesanleihen (UDRBG)
 
-Federal act, first published BGBl. I Nr. 4/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009069) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/udrbg.md)
+Federal act, first published BGBl. I Nr. 4/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009069) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/udrbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/udrbg.md)
 
 ## § 1 UDRBG
 **Ersetzung der SMR-Bund durch die UDRB in Bundesgesetzen und Verordnungen**

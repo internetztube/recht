@@ -1,6 +1,6 @@
 # Stiftungseingangssteuergesetz (StiftEG)
 
-Federal act, first published BGBl. I Nr. 85/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005867) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stifteg.md)
+Federal act, first published BGBl. I Nr. 85/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005867) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stifteg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stifteg.md)
 
 ## § 1 StiftEG
 § 1. (1) Der Stiftungseingangssteuer nach diesem Bundesgesetz unterliegen unentgeltliche Zuwendungen an eine privatrechtliche Stiftung oder an damit vergleichbare Vermögensmassen.
@@ -35,8 +35,8 @@ Decisions (1 of 1):
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 112/2011)
 Version since 2026-01-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269910)
 Decisions (2 of 2):
-- [VwGH 2012/17/0055](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012170055_20130130X00.md) 2013-01-30 [before current version]: Mit dem nunmehr vor dem Verwaltungsgerichtshof angefochtenen Bescheid wurde der Berufung Folge gegeben und die Stiftungseingangssteuer gemäß § 2 Abs. 1 StiftEG mit 2,5 v.H. von EUR 70.000,-- (dem zugewendeten, hier nicht strittigen Barvermögen), sohin mit EUR 1.750,--, festgesetzt.
-- [VfGH G150/10](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889698_10G00150_00.md) 2011-03-02 [before current version]: Gleichheitswidrigkeit der Anknüpfung an die historischen Einheitswerte bei Zuwendung von Grundstücken bei der Bewertung von Stiftungsvermögen im Stiftungseingangssteuergesetz; unsachliche bemessungsrechtliche Differenzierung | cites: 2. Die Steuer beträgt nach §2 StiftEG grundsätzlich 2,5 vH der Zuwendungen.
+- [VwGH 2012/17/0055](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012170055_20130130X00.md) 2013-01-30 [before current version]: Mit dem nunmehr vor dem Verwaltungsgerichtshof angefochtenen Bescheid wurde der Berufung Folge gegeben und die Stiftungseingangssteuer gemäß § 2 Abs. 1 StiftEG mit 2,5 v.H. von EUR 70.000,-- (dem zugewendeten, hier nicht strittigen …
+- [VfGH G150/10](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889698_10G00150_00.md) 2011-03-02 [before current version]: Gleichheitswidrigkeit der Anknüpfung an die historischen Einheitswerte bei Zuwendung von Grundstücken bei der Bewertung von Stiftungsvermögen im Stiftungseingangssteuergesetz; … | cites: 2. Die Steuer beträgt nach §2 StiftEG grundsätzlich 2,5 vH der Zuwendungen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=StiftEG%20%C2%A72)
 
 ## § 3 StiftEG

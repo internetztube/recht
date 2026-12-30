@@ -1,6 +1,6 @@
 # Bestimmung der Aufwendungen für die Ausgleichsenergie der Ökostromabwicklungsstelle für die Jahre 2006 und 2007
 
-Ordinance, first published BGBl. II Nr. 378/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005019) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-der-aufwendungen-fuer-die.md)
+Ordinance, first published BGBl. II Nr. 378/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005019) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-der-aufwendungen-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-der-aufwendungen-fuer-die.md)
 
 ## § 1 Bestimmung der Aufwendungen für die Ausgleichsenergie der Ökostromabwicklungsstelle für die Jahre 2006 und 2007
 § 1. (1) Die aliquoten administrativen und finanziellen Aufwendungen (§ 21 Z 2 Ökostromgesetz) für Ökostromanlagen gemäß § 10 Z 4 Ökostromgesetz, die bei der Bestimmung des kontrahierbaren Einspeisetarifvolumens für das restliche Kalenderjahr 2006 zu berücksichtigen sind, betragen für Anlagen gemäß

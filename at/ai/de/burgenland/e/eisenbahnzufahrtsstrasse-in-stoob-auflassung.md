@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraße in Stoob, Auflassung (EISENBAHNZUFAHRTSSTRASSE-IN-STOOB-AUFLASSUNG)
 
-State law, first published LGBl. Nr. 106/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000184) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-stoob-auflassung.md)
+State law, first published LGBl. Nr. 106/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000184) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrasse-in-stoob-auflassung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-stoob-auflassung.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSE-IN-STOOB-AUFLASSUNG
 § 1

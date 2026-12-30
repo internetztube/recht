@@ -1,6 +1,6 @@
 # Tilgungsgesetz 1972
 
-Federal act, first published BGBl. Nr. 68/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002226) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tilgungsgesetz-1972.md)
+Federal act, first published BGBl. Nr. 68/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002226) · [earlier versions (34)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tilgungsgesetz-1972.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tilgungsgesetz-1972.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # 1. Rückstellungsanspruchsgesetz
 
-Federal act, first published BGBl. Nr. 256/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001661) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-rueckstellungsanspruchsgesetz.md)
+Federal act, first published BGBl. Nr. 256/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001661) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-rueckstellungsanspruchsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-rueckstellungsanspruchsgesetz.md)
 
 ## § 1 1. Rückstellungsanspruchsgesetz
 § 1. (1) Die „Allgemeine österreichische Konsumgenossenschaft, registrierte Genossenschaft mit beschränkter Haftung“ ist zur Geltendmachung der Ansprüche auf Rückstellung des Vermögens berechtigt, das den österreichischen Verbrauchergenossenschaften (Konsumvereinen) und verbrauchergenossenschaftlichen Einrichtungen, die auf Grund der Verordnung zur Anpassung der verbrauchergenossenschaftlichen Einrichtungen an die kriegswirtschaftlichen Verhältnisse vom 18. Februar 1941, Deutsches R. G. Bl. I S. 106, und der zu ihrer Durchführung erlassenen Anordnungen aufgelöst worden waren, entzogen worden ist; ihr kommen alle Rechte des geschädigten Eigentümers zu.

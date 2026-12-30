@@ -1,6 +1,6 @@
 # Privatisierungsgesetz
 
-Federal act, first published BGBl. I Nr. 97/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005077) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/privatisierungsgesetz.md)
+Federal act, first published BGBl. I Nr. 97/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005077) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatisierungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/privatisierungsgesetz.md)
 
 ## § 1 Privatisierungsgesetz
 § 1. Dieses Bundesgesetz gilt für Verfügungen über Beteiligungen des Bundes an Unternehmungen, soweit dafür die Zustimmung des Nationalrates gemäß § 63 Abs. 7 Bundeshaushaltsgesetz erforderlich ist.

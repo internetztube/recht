@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Milchbearbeitung und Milchverarbeitung (AEV Milchwirtschaft)
 
-Ordinance, first published BGBl. II Nr. 11/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011149) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-milchwirtschaft.md)
+Ordinance, first published BGBl. II Nr. 11/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011149) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-milchwirtschaft.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-milchwirtschaft.md)
 
 ## § 1 AEV Milchwirtschaft
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen mit den Tätigkeiten

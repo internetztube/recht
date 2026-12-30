@@ -1,6 +1,6 @@
 # MKS-Sofortmaßnahmenverordnung (MKS-SMV)
 
-Ordinance, first published BGBl. II Nr. 55/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012864) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mks-smv.md)
+Ordinance, first published BGBl. II Nr. 55/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012864) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mks-smv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mks-smv.md)
 
 ## § 1 MKS-SMV
 **Lebende Tiere**

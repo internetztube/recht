@@ -1,6 +1,6 @@
 # Erweiterung des Anwendungsbereiches des Arbeitsruhegesetzes auf Land- und Forstarbeiter des Bundes
 
-Federal act, first published BGBl. Nr. 657/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010173) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erweiterung-des-anwendungsbereiches-des.md)
+Federal act, first published BGBl. Nr. 657/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010173) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erweiterung-des-anwendungsbereiches-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erweiterung-des-anwendungsbereiches-des.md)
 
 ## Art. 10 Erweiterung des Anwendungsbereiches des Arbeitsruhegesetzes auf Land- und Forstarbeiter des Bundes
 **Artikel X**

@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Zucker- und Stärkeerzeugung (AEV Zucker- und Stärkeerzeugung)
 
-Ordinance, first published BGBl. Nr. 1073/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010853) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-zucker-und-staerkeerzeugung.md)
+Ordinance, first published BGBl. Nr. 1073/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010853) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-zucker-und-staerkeerzeugung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-zucker-und-staerkeerzeugung.md)
 
 Open the part you need:
 

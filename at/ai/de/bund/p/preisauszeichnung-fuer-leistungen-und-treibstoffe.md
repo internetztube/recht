@@ -1,6 +1,6 @@
 # Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 
-Ordinance, first published BGBl. Nr. 813/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007276) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/preisauszeichnung-fuer-leistungen-und-treibstoffe.md)
+Ordinance, first published BGBl. Nr. 813/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007276) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/preisauszeichnung-fuer-leistungen-und-treibstoffe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/preisauszeichnung-fuer-leistungen-und-treibstoffe.md)
 
 ## § 1 Preisauszeichnung für Leistungen und Treibstoffe bei Tankstellen
 **Preisauszeichnung für Leistungen**

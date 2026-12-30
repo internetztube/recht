@@ -1,6 +1,6 @@
 # Hörgeräteakustik-Verordnung
 
-Ordinance, first published BGBl. II Nr. 57/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002460) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoergeraeteakustik-verordnung.md)
+Ordinance, first published BGBl. II Nr. 57/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002460) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoergeraeteakustik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoergeraeteakustik-verordnung.md)
 
 ## § 1 Hörgeräteakustik-Verordnung
 § 1. Die fachliche Qualifikation zum Antritt des Handwerks der Hörgeräteakustik (§ 94 Z 34 GewO 1994) ist als erfüllt anzusehen durch

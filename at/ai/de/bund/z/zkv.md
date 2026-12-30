@@ -1,6 +1,6 @@
 # Zivildienst-Kompetenzbilanz-Verordnung (ZKV)
 
-Ordinance, first published BGBl. II Nr. 286/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008597) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zkv.md)
+Ordinance, first published BGBl. II Nr. 286/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008597) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zkv.md)
 
 ## § 1 ZKV
 **Anwendungsbereich**

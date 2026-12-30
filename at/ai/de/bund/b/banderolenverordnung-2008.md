@@ -1,6 +1,6 @@
 # Banderolenverordnung 2008
 
-Federal act, first published BGBl. II Nr. 167/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005821) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/banderolenverordnung-2008.md)
+Federal act, first published BGBl. II Nr. 167/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005821) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/banderolenverordnung-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/banderolenverordnung-2008.md)
 
 ## § 1 Banderolenverordnung 2008
 **Länge und Durchmesser der Banderole**

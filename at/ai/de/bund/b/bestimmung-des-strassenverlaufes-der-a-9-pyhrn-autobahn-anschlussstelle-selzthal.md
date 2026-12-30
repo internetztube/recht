@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn-Anschlussstelle Selzthal (Änderung des Zubringers) im Bereich der Stadtgemeinde Liezen
 
-Ordinance, first published BGBl. II Nr. 289/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000888) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-selzthal.md)
+Ordinance, first published BGBl. II Nr. 289/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000888) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-selzthal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-selzthal.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn-Anschlussstelle Selzthal (Änderung des Zubringers) im Bereich der Stadtgemeinde Liezen
 Die Anschlussstelle Selzthal (Änderung des Zubringers) der A 9 Pyhrn Autobahn wird im Bereich der Stadtgemeinde Liezen wie folgt bestimmt:

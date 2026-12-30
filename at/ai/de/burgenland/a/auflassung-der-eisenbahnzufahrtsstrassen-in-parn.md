@@ -1,6 +1,6 @@
 # Auflassung der Eisenbahnzufahrtsstraßen in Parndorf und Markt St. Martin (AUFLASSUNG-DER-EISENBAHNZUFAHRTSSTRASSEN-IN-PARN)
 
-State law, first published LGBl. Nr. 62/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000535) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrassen-in-parn.md)
+State law, first published LGBl. Nr. 62/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000535) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrassen-in-parn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrassen-in-parn.md)
 
 ## § 1 AUFLASSUNG-DER-EISENBAHNZUFAHRTSSTRASSEN-IN-PARN
 **§ 1**

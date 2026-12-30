@@ -1,6 +1,6 @@
 # Organisation und Finanzierung des Gesundheitswesens (ORGANISATION-UND-FINANZIERUNG-DES-GESUNDHEITSWES)
 
-State law, first published LGBl. Nr. 6/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001501) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/o/organisation-und-finanzierung-des-gesundheitswes.md)
+State law, first published LGBl. Nr. 6/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001501) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/o/organisation-und-finanzierung-des-gesundheitswes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/o/organisation-und-finanzierung-des-gesundheitswes.md)
 
 Open the part you need:
 

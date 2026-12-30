@@ -1,6 +1,6 @@
 # Sicherstellung der Arzneimittelversorgung
 
-Ordinance, first published BGBl. II Nr. 30/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010928) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherstellung-der-arzneimittelversorgung.md)
+Ordinance, first published BGBl. II Nr. 30/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010928) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherstellung-der-arzneimittelversorgung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherstellung-der-arzneimittelversorgung.md)
 
 ## § 1 Sicherstellung der Arzneimittelversorgung
 § 1. (1) Der Zulassungsinhaber hat dem Bundesamt für Sicherheit im Gesundheitswesen jede Einschränkung der Vertriebsfähigkeit einer verschreibungspflichtigen Arzneispezialität im Inland unverzüglich zu melden. Als Einschränkung der Vertriebsfähigkeit gilt eine über voraussichtlich zwei Wochen hinausgehende Nichtverfügbarkeit oder eine über voraussichtlich vier Wochen hinausgehende nicht ausreichende Verfügbarkeit einer verschreibungspflichtigen Arzneispezialität zur Deckung des Bedarfs der Patientinnen und Patienten im Inland.

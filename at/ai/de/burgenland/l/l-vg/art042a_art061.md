@@ -1,6 +1,6 @@
 # L-VG, Art. 42a to Art. 61
 
-[L-VG overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000141) · [previous: Art. 23 to Art. 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art023_art042.md) · [next: Art. 62 to Art. 74c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art062_art074c.md)
+[L-VG overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000141) · [earlier versions (28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.versions.md) · [previous: Art. 23 to Art. 42](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art023_art042.md) · [next: Art. 62 to Art. 74c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg/art062_art074c.md)
 
 ## Art. 42a L-VG
 **Artikel 42a**

@@ -1,6 +1,6 @@
 # Sozialversicherungs-Ergänzungsgesetz (SV-EG)
 
-Federal act, first published BGBl. Nr. 154/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008889) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sv-eg.md)
+Federal act, first published BGBl. Nr. 154/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008889) · [earlier versions (34)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sv-eg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sv-eg.md)
 
 Open the part you need:
 

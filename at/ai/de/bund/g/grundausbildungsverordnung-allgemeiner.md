@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 
-Ordinance, first published BGBl. II Nr. 115/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012580) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildungsverordnung-allgemeiner.md)
+Ordinance, first published BGBl. II Nr. 115/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012580) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildungsverordnung-allgemeiner.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildungsverordnung-allgemeiner.md)
 
 ## § 1 Grundausbildungsverordnung – Allgemeiner Verwaltungsdienst BMI
 **Anwendungsbereich**

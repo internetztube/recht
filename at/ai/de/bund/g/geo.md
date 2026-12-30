@@ -1,6 +1,6 @@
 # Geschäftsordnung für die Gerichte I. und II. Instanz (Geo.)
 
-Ordinance, first published BGBl. Nr. 264/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000240) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geo.md)
+Ordinance, first published BGBl. Nr. 264/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000240) · [earlier versions (69)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geo.md)
 
 Open the part you need:
 

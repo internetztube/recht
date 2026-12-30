@@ -1,6 +1,6 @@
 # Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 
-Federal act, first published BGBl. I Nr. 48/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007376) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-eines-bundeszuschusses-und-sonstiger.md)
+Federal act, first published BGBl. I Nr. 48/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007376) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-eines-bundeszuschusses-und-sonstiger.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-eines-bundeszuschusses-und-sonstiger.md)
 
 ## § 1 Gewährung eines Bundeszuschusses und sonstiger Förderungen - Kärnten
 § 1. Der Bund gewährt aus Anlass der 90. Wiederkehr des Jahrestages der Volksabstimmung, bei der sich die im Abstimmungsgebiet ansässige Wohnbevölkerung für den Verbleib bei der Republik Österreich entschieden hat, in den Jahren 2011 bis 2015 insgesamt vier Millionen Euro zur Förderung der slowenischsprachigen Bevölkerung, zur Unterstützung von Projekten, die dem harmonischen Zusammenleben und vertrauensbildenden Maßnahmen dienlich sind, für Projekte zur Förderung des Gemeindelebens sowie der wirtschaftlichen und kulturellen Entwicklung in den Gemeinden.

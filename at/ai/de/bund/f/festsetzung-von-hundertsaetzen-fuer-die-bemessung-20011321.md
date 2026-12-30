@@ -1,6 +1,6 @@
 # Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – November 2020
 
-Ordinance, first published BGBl. II Nr. 468/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011321) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20011321.md)
+Ordinance, first published BGBl. II Nr. 468/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011321) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20011321.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20011321.md)
 
 ## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – November 2020
 Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat November 2020 wie folgt festgesetzt:

@@ -1,6 +1,6 @@
 # Polizeibefugnis-Entschädigungsgesetz
 
-Federal act, first published BGBl. Nr. 735/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000978) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/polizeibefugnis-entschaedigungsgesetz.md)
+Federal act, first published BGBl. Nr. 735/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000978) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polizeibefugnis-entschaedigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/polizeibefugnis-entschaedigungsgesetz.md)
 
 ## § 1 Polizeibefugnis-Entschädigungsgesetz
 **I. ABSCHNITT**
@@ -14,7 +14,7 @@ Version since 1989-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Stehen Angehörigen eines fremden Staates auf Grund einer Verordnung gemäß § 7 des Amtshaftungsgesetzes keine Ansprüche nach jenem Bundesgesetz zu, so haben sie auch keinen Anspruch nach Abs. 1.
 Version since 1996-07-01 (BGBl. Nr. 201/1996), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12015837)
 Decisions (1 of 1):
-- [VfGH A6/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889690_09A00006_00.md) 2011-03-10: Zurückweisung einer Klage der Stadt Salzburg gegen den Bund auf Ersatz von Aufwendungen für die Suche nach Fliegerbomben(blindgängern) auf in ihrem Eigentum stehenden Grundstücken mangels Zuständigkeit des VfGH; vermögensrechtlicher Anspruc … | cites: Nach §9 Polizeibefugnis-Entschädigungsgesetz können Ansprüche nach §2 Polizeibefugnis-Entschädigungsgesetz durch Klage gegen den Bund verfolgt werden. §2 Polizeibefugnis-Entschädigungsgesetz betrifft jedoch den 'Schaden, der einer Person durch Verletzung am Körper oder durch Beschädigung einer körperlichen Sache entsteht.
+- [VfGH A6/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889690_09A00006_00.md) 2011-03-10: Zurückweisung einer Klage der Stadt Salzburg gegen den Bund auf Ersatz von Aufwendungen für die Suche nach Fliegerbomben(blindgängern) auf in ihrem Eigentum stehenden Grundstücken … | cites: Nach §9 Polizeibefugnis-Entschädigungsgesetz können Ansprüche nach §2 Polizeibefugnis-Entschädigungsgesetz durch Klage gegen den Bund verfolgt werden. §2 Polizeibefugnis-Entschädigungsgesetz betrifft jedoch den 'Schaden, der einer Person …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Polizeibefugnis-Entsch%C3%A4digungsgesetz%20%C2%A72)
 
 ## § 3 Polizeibefugnis-Entschädigungsgesetz
@@ -65,7 +65,7 @@ Version since 2014-01-01 (BGBl. I Nr. 161/2013), [source](https://www.ris.bka.gv
 (3) Für das gerichtliche Verfahren sind die §§ 9, 10, 12 Abs. 1, 13 und 14 des Amtshaftungsgesetzes anzuwenden. Mit Zurückziehung der Klage tritt im Falle des Abs. 1 Z 1 der Bescheid wieder in Kraft.
 Version since 2014-01-01 (BGBl. I Nr. 161/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40154742)
 Decisions (1 of 1):
-- [VfGH A6/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889690_09A00006_00.md) 2011-03-10 [before current version]: Zurückweisung einer Klage der Stadt Salzburg gegen den Bund auf Ersatz von Aufwendungen für die Suche nach Fliegerbomben(blindgängern) auf in ihrem Eigentum stehenden Grundstücken mangels Zuständigkeit des VfGH; vermögensrechtlicher Anspruc … | cites: Auf die Möglichkeit der Geltendmachung des Ersatzanspruches durch Klage gegen den Bund gemäß §9 Polizeibefugnis-Entschädigungsgesetz wird hingewiesen.' Mit diesem 'Hinweis' legt die Behörde der Partei geradezu eine Klagsführung nach §9 Polizeibefugnis-Entschädigungsgesetz nahe.
+- [VfGH A6/09](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2011/03/JFT_09889690_09A00006_00.md) 2011-03-10 [before current version]: Zurückweisung einer Klage der Stadt Salzburg gegen den Bund auf Ersatz von Aufwendungen für die Suche nach Fliegerbomben(blindgängern) auf in ihrem Eigentum stehenden Grundstücken … | cites: Auf die Möglichkeit der Geltendmachung des Ersatzanspruches durch Klage gegen den Bund gemäß §9 Polizeibefugnis-Entschädigungsgesetz wird hingewiesen.' Mit diesem 'Hinweis' legt die Behörde der Partei geradezu eine Klagsführung nach §9 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Polizeibefugnis-Entsch%C3%A4digungsgesetz%20%C2%A79)
 
 ## § 10 Polizeibefugnis-Entschädigungsgesetz

@@ -1,6 +1,6 @@
 # Keramik-Verordnung
 
-Ordinance, first published BGBl. Nr. 893/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010737) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/keramik-verordnung.md)
+Ordinance, first published BGBl. Nr. 893/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010737) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/keramik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/keramik-verordnung.md)
 
 ## § 1 Keramik-Verordnung
 § 1. Gegenstand dieser Verordnung sind Gebrauchsgegenstände gemäß § 6 lit. a LMG 1975 (eingeschränkt auf die Verwendung bei Lebensmitteln)

@@ -1,6 +1,6 @@
 # Bundes-Verfassungsgesetz-Novelle 1988
 
-Federal constitutional act, first published BGBl. Nr. 685/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000988) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-verfassungsgesetz-novelle-1988.md)
+Federal constitutional act, first published BGBl. Nr. 685/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000988) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-verfassungsgesetz-novelle-1988.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-verfassungsgesetz-novelle-1988.md)
 
 ## Art. 1 Bundes-Verfassungsgesetz-Novelle 1988
 **Artikel I**

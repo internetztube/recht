@@ -1,6 +1,6 @@
 # Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen – Februar 2018
 
-Ordinance, first published BGBl. II Nr. 26/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010148) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20010148.md)
+Ordinance, first published BGBl. II Nr. 26/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010148) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20010148.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20010148.md)
 
 ## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen – Februar 2018
 Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat Februar 2018 wie folgt festgesetzt:

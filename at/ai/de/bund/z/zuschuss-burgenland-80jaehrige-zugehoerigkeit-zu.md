@@ -1,6 +1,6 @@
 # Zuschuss - Burgenland - 80jährige Zugehörigkeit zu Österreich
 
-Federal act, first published BGBl. I Nr. 17/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001739) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zuschuss-burgenland-80jaehrige-zugehoerigkeit-zu.md)
+Federal act, first published BGBl. I Nr. 17/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001739) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zuschuss-burgenland-80jaehrige-zugehoerigkeit-zu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zuschuss-burgenland-80jaehrige-zugehoerigkeit-zu.md)
 
 ## § 1 Zuschuss - Burgenland - 80jährige Zugehörigkeit zu Österreich
 § 1. Dem Land Burgenland wird aus Anlass der 80-jährigen Zugehörigkeit zur Republik Österreich im Jahr 2001 aus Bundesmitteln ein einmaliger Zweckzuschuss von 55 Millionen Schilling gewährt, der wie folgt zu verwenden ist:

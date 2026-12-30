@@ -1,6 +1,6 @@
 # Sozialarbeits-Bezeichnungsgesetz 2024 (SozBezG 2024)
 
-Federal act, first published BGBl. I Nr. 25/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012560) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sozbezg-2024.md)
+Federal act, first published BGBl. I Nr. 25/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012560) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sozbezg-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sozbezg-2024.md)
 
 ## § 1 SozBezG 2024
 **Bezeichnung „Sozialarbeiterin“ oder „Sozialarbeiter“ oder „Sozialarbeiter:in“**

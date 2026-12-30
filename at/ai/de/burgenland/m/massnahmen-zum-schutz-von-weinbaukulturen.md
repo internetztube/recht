@@ -1,6 +1,6 @@
 # Maßnahmen zum Schutz von Weinbaukulturen vor Schädigungen durch Stare (MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN)
 
-State law, first published LGBl. Nr. 46/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001417) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/massnahmen-zum-schutz-von-weinbaukulturen.md)
+State law, first published LGBl. Nr. 46/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001417) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/massnahmen-zum-schutz-von-weinbaukulturen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/massnahmen-zum-schutz-von-weinbaukulturen.md)
 
 ## § 1 MASSNAHMEN-ZUM-SCHUTZ-VON-WEINBAUKULTUREN
 **§ 1**

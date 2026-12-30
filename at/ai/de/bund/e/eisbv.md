@@ -1,6 +1,6 @@
 # Eisenbahnbuchverordnung (EisBV)
 
-Ordinance, first published BGBl. Nr. 183/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000128) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eisbv.md)
+Ordinance, first published BGBl. Nr. 183/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000128) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eisbv.md)
 
 ## § 1 EisBV
 **I. Allgemeine Bestimmungen.**
@@ -17,7 +17,7 @@ Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Im übrigen soll nach Möglichkeit (§ 44 Abs. 2 EAG) für jeden in einem Bundesland gelegenen Teil einer Bahn eine besondere Einlage errichtet werden. Diese Einlagen sollen nicht mehr als 99 Teileinlagen (§ 3a) aufweisen; für die weiteren Teileinlagen ist ebenfalls eine besondere Einlage zu errichten.
 Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014390)
 Decisions (1 of 1):
-- [VwGH 2005/03/0137](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2005030137_20050906X00.md) 2005-09-06: Begründung Begründungsmangel Begründungspflicht und Verfahren vor dem VwGH Begründungsmangel als wesentlicher Verfahrensmangel Besondere Rechtsgebiete Diverses Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4
+- [VwGH 2005/03/0137](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2005030137_20050906X00.md) 2005-09-06: Begründung Begründungsmangel Begründungspflicht und Verfahren vor dem VwGH Begründungsmangel als wesentlicher Verfahrensmangel Besondere Rechtsgebiete Diverses Rechtsgrundsätze …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisBV%20%C2%A73)
 
 ## § 3a EisBV
@@ -29,7 +29,7 @@ Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.a
 § 4. Die Grundeinlage und die Teileinlagen bestehen aus dem Bahnbestandblatt (A-Blatt), dem Eigentumsblatt (B-Blatt) und dem Lastenblatt (C-Blatt; § 8 Abs. 1 EAG).
 Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12014392)
 Decisions (1 of 1):
-- [VwGH 2005/03/0137](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2005030137_20050906X00.md) 2005-09-06: Begründung Begründungsmangel Begründungspflicht und Verfahren vor dem VwGH Begründungsmangel als wesentlicher Verfahrensmangel Besondere Rechtsgebiete Diverses Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4
+- [VwGH 2005/03/0137](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/09/JWT_2005030137_20050906X00.md) 2005-09-06: Begründung Begründungsmangel Begründungspflicht und Verfahren vor dem VwGH Begründungsmangel als wesentlicher Verfahrensmangel Besondere Rechtsgebiete Diverses Rechtsgrundsätze …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisBV%20%C2%A74)
 
 ## § 5 EisBV
@@ -93,7 +93,7 @@ Version since 1993-03-13 (BGBl. Nr. 183/1993), [source](https://www.ris.bka.gv.a
 § 22. Auf Ab- und Zuschreibungen zwischen dem Eisenbahnbuch und anderen öffentlichen Büchern sind die Bestimmungen des LiegTeilG. nur dann anzuwenden, wenn in dem betreffenden Gerichtssprengel die Erhebungen zur Ermittlung der Eisenbahngrundstücke schon beendet (§ 40 EAG.), das heißt die in das Eisenbahnbuch aufzunehmenden Liegenschaften gemäß § 31 EAG. abgeschrieben worden sind.
 Version since 1930-04-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12002344)
 Decisions (1 of 1):
-- [OGH 5Ob218/02y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/09/JJT_20020912_OGH0002_0050OB00218_02Y0000_000.md) 2002-09-12: Dies ergibt sich aus § 9 Abs 2, § 40 Abs 2 EAG sowie - noch deutlicher - aus § 22 EisBV. Da das EAG kein Veräußerungsverbot für im Eisenbahnbuch eingetragene Grundstücke kennt, besteht auch kein Anlass für die angeregte Anfechtung von Bestimmungen des EAG beim Verfassungsgerichtshof.
+- [OGH 5Ob218/02y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/09/JJT_20020912_OGH0002_0050OB00218_02Y0000_000.md) 2002-09-12: Dies ergibt sich aus § 9 Abs 2, § 40 Abs 2 EAG sowie - noch deutlicher - aus § 22 EisBV. Da das EAG kein Veräußerungsverbot für im Eisenbahnbuch eingetragene Grundstücke kennt, besteht auch kein Anlass für die angeregte Anfechtung von …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisBV%20%C2%A722)
 
 ## § 23 EisBV

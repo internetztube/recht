@@ -1,6 +1,6 @@
 # VfGH-Aufhebung § 9b RL-BA 1977 und Statuts der Treuhandrevision der Rechtsanwaltskammer NÖ
 
-Notice, first published BGBl. II Nr. 13/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006172) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-par-9b-rl-ba-1977-und-statuts-der.md)
+Notice, first published BGBl. II Nr. 13/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006172) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-par-9b-rl-ba-1977-und-statuts-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-par-9b-rl-ba-1977-und-statuts-der.md)
 
 ## Art. 1 VfGH-Aufhebung § 9b RL-BA 1977 und Statuts der Treuhandrevision der Rechtsanwaltskammer NÖ
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 4.Dezember 2008, G 15/08-12, V 304, 305/08-12, dem Bundesminister für Justiz zugestellt am 24.Dezember 2008,

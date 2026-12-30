@@ -1,6 +1,6 @@
 # Entschädigung bestimmter Vermögensverluste in Italien
 
-Federal act, first published BGBl. Nr. 636/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010335) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entschaedigung-bestimmter-vermoegensverluste-in.md)
+Federal act, first published BGBl. Nr. 636/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010335) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entschaedigung-bestimmter-vermoegensverluste-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entschaedigung-bestimmter-vermoegensverluste-in.md)
 
 ## § 1 Entschädigung bestimmter Vermögensverluste in Italien
 **I. Allgemeine Bestimmungen**

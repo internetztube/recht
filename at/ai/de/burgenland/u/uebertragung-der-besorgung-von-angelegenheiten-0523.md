@@ -1,6 +1,6 @@
 # Übertragung der Besorgung von Angelegenheiten des eigenen Wirkungsbereiches einzelner Gemeinden auf die Landesregierung (UEBERTRAGUNG-DER-BESORGUNG-VON-ANGELEGENHEITEN-0523)
 
-State law, first published LGBl. Nr. 34/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000523) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-der-besorgung-von-angelegenheiten-0523.md)
+State law, first published LGBl. Nr. 34/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000523) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-der-besorgung-von-angelegenheiten-0523.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-der-besorgung-von-angelegenheiten-0523.md)
 
 ## § 1 UEBERTRAGUNG-DER-BESORGUNG-VON-ANGELEGENHEITEN-0523
 **§ 1**

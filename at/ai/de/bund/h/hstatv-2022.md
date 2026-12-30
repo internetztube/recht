@@ -1,6 +1,6 @@
 # Handelsstatistikverordnung 2022 (HStatV 2022)
 
-Ordinance, first published BGBl. II Nr. 17/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011790) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hstatv-2022.md)
+Ordinance, first published BGBl. II Nr. 17/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011790) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hstatv-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hstatv-2022.md)
 
 ## § 1 HStatV 2022
 § 1. Die Assimilationsschwelle für die Statistik des Warenverkehrs zwischen den Mitgliedstaaten der Europäischen Union wird für den Eingang mit fünf Millionen Euro pro Jahr und für die Versendung mit 1,2 Millionen Euro pro Jahr festgesetzt.

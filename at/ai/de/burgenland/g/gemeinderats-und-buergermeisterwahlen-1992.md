@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahlen 1992 (GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-1992)
 
-State law, first published LGBl. Nr. 63/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000303) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-1992.md)
+State law, first published LGBl. Nr. 63/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000303) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-1992.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-1992.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-1992
 § 1. Im Burgenland werden mit Ausnahme der im § 4 angeführten Gemeinden die allgemeinen Wahlen des Gemeinderates und des Bürgermeisters ausgeschrieben.

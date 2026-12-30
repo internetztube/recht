@@ -1,6 +1,6 @@
 # Land- und Forstwirtschaft-Pauschalierungsverordnung 2015 (LuF-PauschVO 2015)
 
-Ordinance, first published BGBl. II Nr. 125/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008404) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/luf-pauschvo-2015.md)
+Ordinance, first published BGBl. II Nr. 125/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008404) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/luf-pauschvo-2015.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/luf-pauschvo-2015.md)
 
 Open the part you need:
 

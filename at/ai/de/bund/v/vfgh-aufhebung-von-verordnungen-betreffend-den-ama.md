@@ -1,6 +1,6 @@
 # VfGH-Aufhebung von Verordnungen betreffend den AMA-Marketingbeitrag für Wein
 
-Notice, first published BGBl. II Nr. 106/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005330) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-von-verordnungen-betreffend-den-ama.md)
+Notice, first published BGBl. II Nr. 106/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005330) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-verordnungen-betreffend-den-ama.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-von-verordnungen-betreffend-den-ama.md)
 
 ## Art. 1 VfGH-Aufhebung von Verordnungen betreffend den AMA-Marketingbeitrag für Wein
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 28. Februar 2007, V 97-100/06-8, dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zugestellt am 3. April 2007, ausgesprochen:

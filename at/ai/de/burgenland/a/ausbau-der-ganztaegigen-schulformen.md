@@ -1,6 +1,6 @@
 # Ausbau der ganztägigen Schulformen (AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN)
 
-State law, first published LGBl. Nr. 69/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000865) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausbau-der-ganztaegigen-schulformen.md)
+State law, first published LGBl. Nr. 69/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000865) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausbau-der-ganztaegigen-schulformen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausbau-der-ganztaegigen-schulformen.md)
 
 ## Art. 1 AUSBAU-DER-GANZTAEGIGEN-SCHULFORMEN
 **Artikel 1**

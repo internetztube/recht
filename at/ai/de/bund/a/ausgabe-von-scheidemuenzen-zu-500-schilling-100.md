@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre österreichisches Rotes Kreuz“
 
-Federal act, first published BGBl. Nr. 443/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100.md)
+Federal act, first published BGBl. Nr. 443/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004323) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre österreichisches Rotes Kreuz“
 § 1. Anläßlich der 100. Wiederkehr des Gründungstages des Österreichischen Roten Kreuzes werden ab dem 20. November 1980 Scheidemünzen zu 500 Schilling ausgegeben.

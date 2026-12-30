@@ -1,6 +1,6 @@
 # Leistungsbeurteilungsverordnung für land- und forstwirtschaftliche Lehrer
 
-Ordinance, first published BGBl. Nr. 183/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008468) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistungsbeurteilungsverordnung-fuer-land-und.md)
+Ordinance, first published BGBl. Nr. 183/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008468) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung-fuer-land-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistungsbeurteilungsverordnung-fuer-land-und.md)
 
 ## § 1 Leistungsbeurteilungsverordnung für land- und forstwirtschaftliche Lehrer
 § 1. Diese Verordnung findet auf die in einem öffentlich-rechtlichen Dienstverhältnis stehenden Bundeslehrer und Erzieher an den dem Bundesminister für Land- und Forstwirtschaft unterstehenden Schulen und Schülerheimen und auf die in einem öffentlich-rechtlichen Dienstverhältnis stehenden land- und forstwirtschaftlichen Landeslehrer Anwendung.

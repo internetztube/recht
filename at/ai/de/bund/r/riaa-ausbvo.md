@@ -1,6 +1,6 @@
 # Richteramtsanwärter/innen-Ausbildungsverordnung (RiAA-AusbVO)
 
-Ordinance, first published BGBl. II Nr. 279/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007955) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/riaa-ausbvo.md)
+Ordinance, first published BGBl. II Nr. 279/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007955) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/riaa-ausbvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/riaa-ausbvo.md)
 
 ## § 1 RiAA-AusbVO
 **Anwendungsbereich**
@@ -61,7 +61,7 @@ besonders geschult werden.
 (4) Den Richteramtsanwärterinnen und Richteramtsanwärtern ist der nötige Einblick in den Behördenaufbau im Allgemeinen sowie den Aufbau und die Organisation der österreichischen Justiz einschließlich des Strafvollzugs im Besonderen zu geben. Dabei sind auch die Strukturen der Justizverwaltung sowie die Grundzüge der Personal- und Wirtschaftsverwaltung zu vermitteln, weiters die wesentlichen Grundlagen der Dienstaufsicht und der inneren Revision sowie der Justizstatistiken und der Informationstechnik-Anwendungen in der Justiz.
 Version since 2012-10-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40142088)
 Decisions (1 of 1):
-- [VfGH G264/2018 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2018/09/JFT_20180924_18G00264_00.md) 2018-09-24: Zurückweisung eines Parteiantrags auf Aufhebung von Bestimmungen der RAO und ZPO; prozessleitende Entscheidung eines Landesgerichtes über die Nichtzulassung der Vornahme von Prozesshandlungen durch einen nicht substitutionsberechtigten Rech … | cites: Da es sich dabei jedoch nicht um eine Vertretung des Anwaltes handle, sei §15 RAO nicht anzuwenden, sondern es müsse analog §4 RiAA-AusbVO herangezogen werden; dieser regle die Ausbildung von Rechtsanwaltsanwärtern.
+- [VfGH G264/2018 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2018/09/JFT_20180924_18G00264_00.md) 2018-09-24: Zurückweisung eines Parteiantrags auf Aufhebung von Bestimmungen der RAO und ZPO; prozessleitende Entscheidung eines Landesgerichtes über die Nichtzulassung der Vornahme von … | cites: Da es sich dabei jedoch nicht um eine Vertretung des Anwaltes handle, sei §15 RAO nicht anzuwenden, sondern es müsse analog §4 RiAA-AusbVO herangezogen werden; dieser regle die Ausbildung von Rechtsanwaltsanwärtern.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=RiAA-AusbVO%20%C2%A74)
 
 ## § 5 RiAA-AusbVO

@@ -1,6 +1,6 @@
 # Staatliche Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen Maltas
 
-Notice, first published BGBl. Nr. 482/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002990) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatliche-hoheitszeichen-und-amtliche-pruefungs-und-gewaehrzeichen-maltas.md)
+Notice, first published BGBl. Nr. 482/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002990) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatliche-hoheitszeichen-und-amtliche-pruefungs-und-gewaehrzeichen-maltas.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatliche-hoheitszeichen-und-amtliche-pruefungs-und-gewaehrzeichen-maltas.md)
 
 ## Art. 1 Staatliche Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen Maltas
 - 1. Staatswappen Maltas

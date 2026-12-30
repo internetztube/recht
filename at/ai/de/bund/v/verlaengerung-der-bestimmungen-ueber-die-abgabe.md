@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Verlängerung der Bestimmungen über die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung durch öffentliche Apotheken](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-bestimmungen-ueber-die-abgabe-von-sars-cov-2-antigentests-zur.md) (2 provisions)
 
-Ordinance, first published BGBl. II Nr. 370/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011639) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-bestimmungen-ueber-die-abgabe.md)
+Ordinance, first published BGBl. II Nr. 370/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011639) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-bestimmungen-ueber-die-abgabe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-der-bestimmungen-ueber-die-abgabe.md)
 
 ## § 1 Verlängerung der Bestimmungen über die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung durch öffentliche Apotheken
 § 1. Das Außerkrafttreten der §§ 742b ASVG, 380b GSVG, 374b BSVG und 261b B-KUVG samt Überschriften wird bis 31. Oktober 2021 verschoben.

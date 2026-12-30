@@ -1,6 +1,6 @@
 # Zweites Rückgabegesetz
 
-Federal act, first published BGBl. Nr. 165/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010373) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweites-rueckgabegesetz.md)
+Federal act, first published BGBl. Nr. 165/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010373) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweites-rueckgabegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweites-rueckgabegesetz.md)
 
 ## § 1 Zweites Rückgabegesetz
 § 1. Gegenstand dieses Bundesgesetzes sind Bestandrechte an Wohn- und Geschäftsräumen, bebauten und unbebauten Grundstücken, die demokratischen Organisationen auf politischem, wirtschaftlichem oder kulturellem Gebiete zustanden. Der Inhaber des Bestandgegenstandes hat diesen nach Maßgabe der folgenden Bestimmungen zu räumen, wenn die genannten Organisationen in der Zeit zwischen dem 5. März 1933 und dem 13. März 1938 in der Ausübung ihrer Rechte auf Grund von Maßnahmen behindert worden sind, die mit den am 5. März 1933 geltenden Rechtsvorschriften nicht vereinbar waren.

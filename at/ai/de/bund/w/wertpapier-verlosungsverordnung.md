@@ -1,6 +1,6 @@
 # Wertpapier-Verlosungsverordnung
 
-Ordinance, first published BGBl. Nr. 112/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001956) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wertpapier-verlosungsverordnung.md)
+Ordinance, first published BGBl. Nr. 112/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001956) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wertpapier-verlosungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wertpapier-verlosungsverordnung.md)
 
 ## § 1 Wertpapier-Verlosungsverordnung
 § 1. (1) Die Durchführung der besonderen Verlosung für durch Verlosung tilgbare Wertpapiere wird der Österreichischen Kontrollbank Aktiengesellschaft übertragen.

@@ -1,6 +1,6 @@
 # Grenzänderung zwischen Deutsch Schützen-Eisenberg und Hannersdorf (GRENZAENDERUNG-ZWISCHEN-DEUTSCH-SCHUETZEN-EISENB)
 
-State law, first published LGBl. Nr. 1/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000247) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-deutsch-schuetzen-eisenb.md)
+State law, first published LGBl. Nr. 1/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000247) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-deutsch-schuetzen-eisenb.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-deutsch-schuetzen-eisenb.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEUTSCH-SCHUETZEN-EISENB
 § 1

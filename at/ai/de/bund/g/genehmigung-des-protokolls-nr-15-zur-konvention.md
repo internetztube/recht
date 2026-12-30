@@ -1,6 +1,6 @@
 # Genehmigung des Protokolls Nr. 15 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten und dessen Erklärung zum BVG
 
-Federal constitutional act, first published BGBl. I Nr. 112/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009945) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-des-protokolls-nr-15-zur-konvention.md)
+Federal constitutional act, first published BGBl. I Nr. 112/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009945) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-des-protokolls-nr-15-zur-konvention.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-des-protokolls-nr-15-zur-konvention.md)
 
 ## § 1 Genehmigung des Protokolls Nr. 15 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten und dessen Erklärung zum BVG
 § 1. Die Genehmigung des Protokolls Nr. 15 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten gemäß Art. 50 des Bundes-Verfassungsgesetzes durch den Nationalrat und den Bundesrat bedarf der Anwesenheit von mindestens der Hälfte der Mitglieder und einer Mehrheit von zwei Dritteln der abgegebenen Stimmen.

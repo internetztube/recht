@@ -1,6 +1,6 @@
 # Forstliche Kennzeichnungsverordnung
 
-Ordinance, first published BGBl. Nr. 179/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010380) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/forstliche-kennzeichnungsverordnung.md)
+Ordinance, first published BGBl. Nr. 179/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010380) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/forstliche-kennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/forstliche-kennzeichnungsverordnung.md)
 
 ## § 1 Forstliche Kennzeichnungsverordnung
 § 1. (1) Zur Kennzeichnung von Waldflächen, die von der Benützung zu Erholungszwecken gemäß § 34 des Gesetzes ausgenommen wurden oder deren Betreten gemäß den §§ 28, 33 Abs. 2 lit. b und 44 des Gesetzes untersagt ist (Forstliche Sperrgebiete), sind die in den Abs. 2 bis 9 näher beschriebenen Tafeln zu verwenden.

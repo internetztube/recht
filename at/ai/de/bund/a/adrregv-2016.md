@@ -1,6 +1,6 @@
 # Adressregisterverordnung 2016 (AdrRegV 2016)
 
-Ordinance, first published BGBl. II Nr. 51/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009481) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adrregv-2016.md)
+Ordinance, first published BGBl. II Nr. 51/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009481) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adrregv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adrregv-2016.md)
 
 ## § 1 AdrRegV 2016
 § 1. (1) Die geocodierten (raumbezogenen) Adressen haben die im § 9a Abs. 2 des Vermessungsgesetzes – VermG, BGBl. Nr. 306/1968, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 129/2013, festgelegten Angaben zu enthalten. Bestandteile dieser Angaben sind die in der nachfolgenden Tabelle angeführten Inhalte und Merkmale.

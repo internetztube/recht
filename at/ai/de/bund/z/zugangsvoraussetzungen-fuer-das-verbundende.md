@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundende Handwerk der Bandagisten, der Orthopädietechnik und der Miederwarenerzeugung
 
-Ordinance, first published BGBl. II Nr. 29/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002420) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundende.md)
+Ordinance, first published BGBl. II Nr. 29/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002420) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundende.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundende.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundende Handwerk der Bandagisten, der Orthopädietechnik und der Miederwarenerzeugung
 § 1. Die fachliche Qualifikation zum Antritt des Handwerks der Bandagisten (§ 94 Z 4 GewO 1994) ist als erfüllt anzusehen durch Zeugnisse über

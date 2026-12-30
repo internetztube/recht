@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Tierkörperverwertung (AEV Tierkörperverwertung)
 
-Ordinance, first published BGBl. Nr. 891/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010941) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-tierkoerperverwertung.md)
+Ordinance, first published BGBl. Nr. 891/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010941) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-tierkoerperverwertung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-tierkoerperverwertung.md)
 
 ## § 1 AEV Tierkörperverwertung
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.

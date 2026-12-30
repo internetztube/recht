@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Teil der Zitzmannsdorfer Wiesen in der KG. Neusiedl am See (VOLLNATURSCHUTZGEBIET-TEIL-DER-ZITZMANNSDORFER-W)
 
-State law, first published LGBl. Nr. 18/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000572) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-teil-der-zitzmannsdorfer-w.md)
+State law, first published LGBl. Nr. 18/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000572) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-teil-der-zitzmannsdorfer-w.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-teil-der-zitzmannsdorfer-w.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-TEIL-DER-ZITZMANNSDORFER-W
 **§ 1.**

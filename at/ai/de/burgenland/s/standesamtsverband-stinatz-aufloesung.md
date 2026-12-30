@@ -1,6 +1,6 @@
 # Standesamtsverband Stinatz, Auflösung (STANDESAMTSVERBAND-STINATZ-AUFLOESUNG)
 
-State law, first published LGBl. Nr. 70/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001052) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-stinatz-aufloesung.md)
+State law, first published LGBl. Nr. 70/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001052) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-stinatz-aufloesung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-stinatz-aufloesung.md)
 
 ## § 1 STANDESAMTSVERBAND-STINATZ-AUFLOESUNG
 **§ 1**

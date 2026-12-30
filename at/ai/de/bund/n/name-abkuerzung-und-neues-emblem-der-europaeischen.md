@@ -1,6 +1,6 @@
 # Name, Abkürzung und neues Emblem der Europäischen Zentralbank (EZB)
 
-Notice, first published BGBl. II Nr. 389/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006568) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-abkuerzung-und-neues-emblem-der-europaeischen.md)
+Notice, first published BGBl. II Nr. 389/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006568) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-abkuerzung-und-neues-emblem-der-europaeischen.md)
 
 ## § 0 Name, Abkürzung und neues Emblem der Europäischen Zentralbank (EZB)
 *No text in this corpus, open it in RIS.*

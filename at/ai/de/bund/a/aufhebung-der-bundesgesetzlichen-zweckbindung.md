@@ -1,6 +1,6 @@
 # Aufhebung der bundesgesetzlichen Zweckbindung betreffend Erträgnisse aus dem Bundesanteil am Kunstförderungsbeitrag
 
-Federal act, first published BGBl. I Nr. 25/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012912) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-der-bundesgesetzlichen-zweckbindung.md)
+Federal act, first published BGBl. I Nr. 25/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012912) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-der-bundesgesetzlichen-zweckbindung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-der-bundesgesetzlichen-zweckbindung.md)
 
 ## § 1 Aufhebung der bundesgesetzlichen Zweckbindung betreffend Erträgnisse aus dem Bundesanteil am Kunstförderungsbeitrag
 **Aufhebung der bundesgesetzlichen Zweckbindung**

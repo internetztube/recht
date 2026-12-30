@@ -1,6 +1,6 @@
 # Vorarlberger Grundbuchsanlegungsreichsgesetz
 
-Federal act, first published BGBl. I Nr. 98/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001711) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorarlberger-grundbuchsanlegungsreichsgesetz.md)
+Federal act, first published BGBl. I Nr. 98/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001711) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorarlberger-grundbuchsanlegungsreichsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorarlberger-grundbuchsanlegungsreichsgesetz.md)
 
 ## Art. 2 Vorarlberger Grundbuchsanlegungsreichsgesetz
 **Artikel II.**

@@ -1,0 +1,10 @@
+# Verleihung der Bezeichnung „Fachhochschule“ an die „Wiener Neustädter Bildungs- und Forschungs-Gesellschaft m. b. H.“: earlier versions
+
+[Verleihung der Bezeichnung „Fachhochschule“ an die „Wiener Neustädter Bildungs- und Forschungs-Gesellschaft m. b. H.“, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010141&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1999-09-01 (BGBl. II Nr. 302/1999): [Verleihung der Bezeichnung „Fachhochschule“ an die „Wiener Neustädter Bildungs- und Forschungs-Gesellschaft m. b. H.“ as it stood](https://raw.githubusercontent.com/internetztube/recht/0b4251d2f8cd74117663432b66ee5ea60710131c/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

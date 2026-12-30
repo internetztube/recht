@@ -1,6 +1,6 @@
 # Sicherheitsrat der Vereinten Nationen - Resolution 827 (1993)
 
-Notice, first published BGBl. Nr. 37/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-827-1993.md)
+Notice, first published BGBl. Nr. 37/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001377) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-827-1993.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-827-1993.md)
 
 Open the part you need:
 

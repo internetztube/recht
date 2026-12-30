@@ -1,6 +1,6 @@
 # Bau-Übertragungs-Verordnung St. Michael im Burgenland (BAU-UEBERTRAGUNGS-VERORDNUNG-ST-MICHAEL-IM-BURGE)
 
-State law, first published LGBl. Nr. 33/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001573) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bau-uebertragungs-verordnung-st-michael-im-burge.md)
+State law, first published LGBl. Nr. 33/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001573) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bau-uebertragungs-verordnung-st-michael-im-burge.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bau-uebertragungs-verordnung-st-michael-im-burge.md)
 
 ## Art. 1 BAU-UEBERTRAGUNGS-VERORDNUNG-ST-MICHAEL-IM-BURGE
 - 1. Für Bauten in Grünflächen (§ 40 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, LGBl. Nr. 49/2019, in der Fassung des Gesetzes LGBl. Nr. 106/2025): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;

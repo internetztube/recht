@@ -1,6 +1,6 @@
 # Brucellose-Verordnung
 
-Ordinance, first published BGBl. Nr. 391/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010902) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/brucellose-verordnung.md)
+Ordinance, first published BGBl. Nr. 391/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010902) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brucellose-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/brucellose-verordnung.md)
 
 ## § 1 Brucellose-Verordnung
 **1. Abschnitt**

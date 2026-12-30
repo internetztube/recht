@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling „Schloß Grafenegg“
 
-Federal act, first published BGBl. Nr. 100/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004417) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-schloss.md)
+Federal act, first published BGBl. Nr. 100/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004417) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-schloss.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-schloss.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling „Schloß Grafenegg“
 § 1. Ab dem 20. März 1984 werden Scheidemünzen zu 20 Schilling mit der Abbildung des Schlosses Grafenegg ausgegeben.

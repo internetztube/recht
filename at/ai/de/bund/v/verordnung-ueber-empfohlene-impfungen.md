@@ -1,6 +1,6 @@
 # Verordnung über empfohlene Impfungen
 
-Ordinance, first published BGBl. II Nr. 526/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005199) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-empfohlene-impfungen.md)
+Ordinance, first published BGBl. II Nr. 526/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005199) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-empfohlene-impfungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-empfohlene-impfungen.md)
 
 ## § 1 Verordnung über empfohlene Impfungen
 § 1. Impfungen im Sinne des § 1b Abs. 2 des Impfschadengesetzes sind Impfungen – auch in Kombination – gegen

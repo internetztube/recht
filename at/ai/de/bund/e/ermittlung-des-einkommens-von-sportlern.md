@@ -1,6 +1,6 @@
 # Ermittlung des Einkommens von Sportlern
 
-Ordinance, first published BGBl. II Nr. 418/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001070) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermittlung-des-einkommens-von-sportlern.md)
+Ordinance, first published BGBl. II Nr. 418/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001070) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermittlung-des-einkommens-von-sportlern.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermittlung-des-einkommens-von-sportlern.md)
 
 ## § 1 Ermittlung des Einkommens von Sportlern
 § 1. Auf Antrag hat die Ermittlung des in Österreich steuerpflichtigen Anteils der Einkünfte von selbständig tätigen Sportlern pauschal zu erfolgen. Die pauschale Ermittlung ist nur zulässig, wenn der Sportler in Österreich unbeschränkt steuerpflichtig ist und im Kalenderjahr überwiegend im Rahmen von Sportveranstaltungen (Wettkämpfen, Turnieren) im Ausland auftritt. Die pauschale Ermittlung hat die Einkünfte aus der Tätigkeit als Sportler einschließlich der Werbetätigkeit zu umfassen.

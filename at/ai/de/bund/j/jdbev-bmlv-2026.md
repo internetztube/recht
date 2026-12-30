@@ -1,6 +1,6 @@
 # Journaldienstzulagen- und Bereitschaftsentschädigungsverordnung – BMLV 2026 (JDBEV BMLV 2026)
 
-Ordinance, first published BGBl. II Nr. 99/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013154) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/jdbev-bmlv-2026.md)
+Ordinance, first published BGBl. II Nr. 99/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013154) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jdbev-bmlv-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/jdbev-bmlv-2026.md)
 
 ## § 1 JDBEV BMLV 2026
 **Allgemeines**

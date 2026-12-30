@@ -1,6 +1,6 @@
 # Lehrpläne für Minderheiten-Volksschulen und für den Unterricht in Minderheitensprachen in Volksschulen in den Bundesländern Burgenland und Kärnten
 
-Ordinance, first published BGBl. Nr. 118/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009286) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-minderheiten-volksschulen-und-fuer.md)
+Ordinance, first published BGBl. Nr. 118/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009286) · [earlier versions (20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-minderheiten-volksschulen-und-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-fuer-minderheiten-volksschulen-und-fuer.md)
 
 Open the part you need:
 

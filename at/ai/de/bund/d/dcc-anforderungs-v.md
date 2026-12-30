@@ -1,6 +1,6 @@
 # DCC Anforderungs-V
 
-Ordinance, first published BGBl. II Nr. 268/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010756) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dcc-anforderungs-v.md)
+Ordinance, first published BGBl. II Nr. 268/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010756) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dcc-anforderungs-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dcc-anforderungs-v.md)
 
 **Enacted changes:** § 1 (until 2028-09-30), § 2 (until 2028-09-30), § 3 (until 2028-09-30), § 4 (until 2028-09-30), § 5 (until 2028-09-30), § 6 (until 2028-09-30), § 7 (until 2028-09-30), § 8 (until 2028-09-30), § 9 (until 2028-09-30), § 10 (until 2028-09-30)
 

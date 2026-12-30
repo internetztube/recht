@@ -1,6 +1,6 @@
 # Gemeinden für Entscheidungen nach § 36 Mietengesetz
 
-Notice, first published BGBl. Nr. 299/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002461) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gemeinden-fuer-entscheidungen-nach-par-36.md)
+Notice, first published BGBl. Nr. 299/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002461) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gemeinden-fuer-entscheidungen-nach-par-36.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gemeinden-fuer-entscheidungen-nach-par-36.md)
 
 ## Art. 1 Gemeinden für Entscheidungen nach § 36 Mietengesetz
 1. Auf Grund des § 36 Abs. 2 des Mietengesetzes, BGBl. Nr. 210/1929, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, wird im Einvernehmen mit dem Bundesminister für Bauten und Technik festgestellt, daß die im § 36 Abs. 2 des Mietengesetzes genannten Voraussetzungen bei folgenden Gemeinden zutreffen:

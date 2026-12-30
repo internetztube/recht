@@ -1,6 +1,6 @@
 # Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2019 und 2020
 
-Federal act, first published BGBl. I Nr. 95/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010782) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweckzuschuss-aufgrund-der-abschaffung-des-20010782.md)
+Federal act, first published BGBl. I Nr. 95/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010782) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweckzuschuss-aufgrund-der-abschaffung-des-20010782.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweckzuschuss-aufgrund-der-abschaffung-des-20010782.md)
 
 ## § 1 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2019 und 2020
 **Mittelbereitstellung aufgrund des Verbots des Pflegeregresses**

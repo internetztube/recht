@@ -1,6 +1,6 @@
 # Kategoriebeträge nach dem Mietrechtsgesetz
 
-Notice, first published BGBl. Nr. 245/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003236) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kategoriebetraege-nach-dem-mietrechtsgesetz.md)
+Notice, first published BGBl. Nr. 245/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003236) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kategoriebetraege-nach-dem-mietrechtsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kategoriebetraege-nach-dem-mietrechtsgesetz.md)
 
 ## Art. 1 Kategoriebeträge nach dem Mietrechtsgesetz
 Die Kategoriebeträge nach dem Mietrechtsgesetz (§ 16 Abs. 2 MRG in der Fassung des Bundesgesetzes BGBl. Nr. 520/1981 sowie der Kundmachungen BGBl. Nr. 167/1984, BGBl. Nr. 563/1988 und BGBl. Nr. 570/1991, § 15a Abs. 3 MRG in der Fassung des Bundesgesetzes BGBl. Nr. 800/1993) lauten - je Quadratmeter der Nutzfläche und Monat

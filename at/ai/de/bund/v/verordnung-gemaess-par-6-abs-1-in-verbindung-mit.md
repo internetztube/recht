@@ -1,6 +1,6 @@
 # Verordnung gemäß § 6 Abs. 1 in Verbindung mit § 7 Abs. 1 des Bundesgesetzes über die Förderung von Handwerkerleistungen
 
-Ordinance, first published BGBl. II Nr. 154/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009561) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-gemaess-par-6-abs-1-in-verbindung-mit.md)
+Ordinance, first published BGBl. II Nr. 154/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009561) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-gemaess-par-6-abs-1-in-verbindung-mit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-gemaess-par-6-abs-1-in-verbindung-mit.md)
 
 ## § 1 Verordnung gemäß § 6 Abs. 1 in Verbindung mit § 7 Abs. 1 des Bundesgesetzes über die Förderung von Handwerkerleistungen
 **Festlegung der Abwicklungsstelle sowie der zur Annahme ermächtigten Stellen**

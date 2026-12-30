@@ -1,6 +1,6 @@
 # Postbus-Wendezeiten-Pauschalvergütungs-Verordnung 2015
 
-Ordinance, first published BGBl. II Nr. 319/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/postbus-wendezeiten-pauschalverguetungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 319/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009013) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/postbus-wendezeiten-pauschalverguetungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/postbus-wendezeiten-pauschalverguetungs-verordnung.md)
 
 ## § 1 Postbus-Wendezeiten-Pauschalvergütungs-Verordnung 2015
 **§ 1. Verlängerung des Dienstplans um die Wendezeiten**
@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 319/2014. [in force today (official)](ht
 (2) Wendezeit im Sinne des Abs. 1 ist die Zeit zwischen der Ankunft an der Zielhaltestelle und der Abfahrt von dieser Haltestelle. Keine Wendezeit liegt vor, wenn die Weiter(Rück)fahrt von der Zielhaltestelle erst nach Inanspruchnahme einer Ruhezeit erfolgt. Der Dienst gilt im solchen Fall mit dem Erreichen der Zielhaltestelle als beendet.
 Version since 2015-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40166122)
 Decisions (1 of 1):
-- [OGH 8ObA35/20k](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/05/JJT_20200527_OGH0002_008OBA00035_20K0000_000.md) 2020-05-27: … nen Fahrplänen ist aber insoweit nicht „fahrplanmäßig“ (vgl dazu, dass regelmäßig die Ruhezeit zwischen dem ersten und zweiten Teil des geteilten Dienstes offenkundig nicht als Steh- oder Umkehrzeit angesehen wird, etwa § 1 Abs 2 Satz 2 Postbus-Wendezeiten-Pauschalvergütungs-Verordnung 2015, wonach keine Wendezeit vorliegt, „wenn die Weiter(Rück)fahrt von der Zielhaltestelle erst nach Inanspruchnahme einer Ruhezeit erfolgt“). Die Ansicht der Revision, dass immer dann wenn der Fahrplan eines Busses endet und der Fahrplan eines anderen Busses begi …
+- [OGH 8ObA35/20k](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/05/JJT_20200527_OGH0002_008OBA00035_20K0000_000.md) 2020-05-27: … nen Fahrplänen ist aber insoweit nicht „fahrplanmäßig“ (vgl dazu, dass regelmäßig die Ruhezeit zwischen dem ersten und zweiten Teil des geteilten Dienstes offenkundig nicht als Steh- oder Umkehrzeit angesehen wird, etwa § 1 Abs 2 Satz 2 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Postbus-Wendezeiten-Pauschalverg%C3%BCtungs-Verordnung%202015%20%C2%A71)
 
 ## § 2 Postbus-Wendezeiten-Pauschalvergütungs-Verordnung 2015

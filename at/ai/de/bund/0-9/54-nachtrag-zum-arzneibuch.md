@@ -1,6 +1,6 @@
 # 54. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 176/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009587) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/54-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 176/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009587) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/54-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/54-nachtrag-zum-arzneibuch.md)
 
 ## § 1 54. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des dritten Nachtrags zum Europäischen Arzneibuch, achte Ausgabe 2014, Nachtrag 8.3, Amtliche Österreichische Ausgabe, wird in Kraft gesetzt.

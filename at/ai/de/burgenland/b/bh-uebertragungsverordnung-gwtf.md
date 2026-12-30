@@ -1,6 +1,6 @@
 # Bgld. BH-Übertragungsverordnung GWTF (BH-UEBERTRAGUNGSVERORDNUNG-GWTF)
 
-State law, first published LGBl. Nr. 86/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001539) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bh-uebertragungsverordnung-gwtf.md)
+State law, first published LGBl. Nr. 86/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001539) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bh-uebertragungsverordnung-gwtf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bh-uebertragungsverordnung-gwtf.md)
 
 ## § 1 BH-UEBERTRAGUNGSVERORDNUNG-GWTF
 **§ 1**

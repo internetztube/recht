@@ -1,6 +1,6 @@
 # Zeichen der Europäischen Freihandelsassoziation und der Assoziation zwischen deren Mitgliedern und Finnland (EFTA)
 
-Notice, first published BGBl. Nr. 115/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002292) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-der-europaeischen-freihandelsassoziation.md)
+Notice, first published BGBl. Nr. 115/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002292) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-der-europaeischen-freihandelsassoziation.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-der-europaeischen-freihandelsassoziation.md)
 
 ## Art. 1 Zeichen der Europäischen Freihandelsassoziation und der Assoziation zwischen deren Mitgliedern und Finnland (EFTA)
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, wird kundgemacht, daß folgende Zeichen der Europäischen Freihandelsassoziation und der Assoziation zwischen deren Mitgliedern und Finnland von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind:

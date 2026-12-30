@@ -1,6 +1,6 @@
 # Museumsordnung für das Kunsthistorische Museum mit Museum für Völkerkunde und Österreichischem Theatermuseum
 
-Ordinance, first published BGBl. II Nr. 395/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006557) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/museumsordnung-fuer-das-kunsthistorische-museum.md)
+Ordinance, first published BGBl. II Nr. 395/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006557) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/museumsordnung-fuer-das-kunsthistorische-museum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/museumsordnung-fuer-das-kunsthistorische-museum.md)
 
 Open the part you need:
 

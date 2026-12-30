@@ -1,6 +1,6 @@
 # Erlassung einer Geschäftsordnung der Wettbewerbskommission
 
-Ordinance, first published BGBl. II Nr. 314/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002148) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-einer-geschaeftsordnung-der.md)
+Ordinance, first published BGBl. II Nr. 314/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002148) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-einer-geschaeftsordnung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-einer-geschaeftsordnung-der.md)
 
 ## § 1 Erlassung einer Geschäftsordnung der Wettbewerbskommission
 **Geschäftsordnung der Wettbewerbskommission Rechtsgrundlage**

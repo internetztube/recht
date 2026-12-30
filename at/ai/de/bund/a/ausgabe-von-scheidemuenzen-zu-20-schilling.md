@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling
 
-Federal act, first published BGBl. Nr. 494/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004324) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling.md)
+Federal act, first published BGBl. Nr. 494/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004324) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling
 § 1. Ab dem 10. Dezember 1980 werden Scheidemünzen zu 20 Schilling ausgegeben.

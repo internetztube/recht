@@ -1,6 +1,6 @@
 # Betriebliche Vorsorgekassen-Quartalsausweisverordnung (BVQA-V)
 
-Ordinance, first published BGBl. II Nr. 253/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003415) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bvqa-v.md)
+Ordinance, first published BGBl. II Nr. 253/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003415) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bvqa-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bvqa-v.md)
 
 ## § 1 BVQA-V
 **Übermittlung**

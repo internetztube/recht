@@ -1,0 +1,10 @@
+# Pauschalfördermodell-Abwicklungsstelleverordnung: earlier versions
+
+[Pauschalfördermodell-Abwicklungsstelleverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalfoerdermodell-abwicklungsstelleverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012305&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-06-29 (BGBl. II Nr. 203/2023): [Pauschalfördermodell-Abwicklungsstelleverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/7708e1458a8c3f3c877e7d4e9fb4f3a1fbbcc495/at/law/de/bund/p/pauschalfoerdermodell-abwicklungsstelleverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

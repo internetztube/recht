@@ -1,6 +1,6 @@
 # Aussehen und Art des Tragens des Anerkennungszeichens
 
-Ordinance, first published BGBl. II Nr. 22/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008774) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aussehen-und-art-des-tragens-des.md)
+Ordinance, first published BGBl. II Nr. 22/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008774) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aussehen-und-art-des-tragens-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aussehen-und-art-des-tragens-des.md)
 
 ## § 1 Aussehen und Art des Tragens des Anerkennungszeichens
 § 1. Das Anerkennungszeichen ist nach der in der Anlage enthaltenen Beschreibung zu gestalten.

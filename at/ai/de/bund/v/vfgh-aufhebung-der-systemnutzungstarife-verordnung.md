@@ -1,6 +1,6 @@
 # VfGH-Aufhebung der Systemnutzungstarife-Verordnung 2006 und der Systemnutzungstarife-Verordnung 2010
 
-Notice, first published BGBl. II Nr. 454/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007627) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-der-systemnutzungstarife-verordnung.md)
+Notice, first published BGBl. II Nr. 454/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007627) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-der-systemnutzungstarife-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-der-systemnutzungstarife-verordnung.md)
 
 ## Art. 1 VfGH-Aufhebung der Systemnutzungstarife-Verordnung 2006 und der Systemnutzungstarife-Verordnung 2010
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. September 2011, V 59/09-14, ua., dem Bundesminister für Wirtschaft, Familie und Jugend zugestellt am 22. November 2011, zu Recht erkannt:

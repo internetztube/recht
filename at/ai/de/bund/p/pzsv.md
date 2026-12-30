@@ -1,6 +1,6 @@
 # Polizeizeichenschutzverordnung (PZSV)
 
-Ordinance, first published BGBl. II Nr. 94/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008359) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pzsv.md)
+Ordinance, first published BGBl. II Nr. 94/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008359) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pzsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pzsv.md)
 
 ## § 1 PZSV
 § 1. Diese Verordnung bezeichnet in den Anhängen A1 bis A3, B, C, D, E1 bis E6 die grafischen Darstellungen der Sicherheitsbehörden und Polizeikommanden, deren unbefugte Verwendung gemäß § 83b Abs. 1 SPG verboten ist.
@@ -10,7 +10,7 @@ Version since 2019-08-28 (BGBl. II Nr. 255/2019), [source](https://www.ris.bka.g
 § 2. Die Anhänge A1 bis A3 enthalten die geschützten grafischen Darstellungen des Begriffs „POLIZEI“ sowie des von den Sicherheitsbehörden und Polizeikommanden geführten „BUNDESADLERS“.
 Version since 2013-04-06, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149169)
 Decisions (1 of 1):
-- [VwGH Fe 2016/01/0001](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/09/JWT_2016010001_20160913H00.md) 2016-09-13: … rsiflierende Darstellung des von der Bundespolizei bereits im Tatzeitpunkt verwendeten Logos, wie es nunmehr auch im "Logo-Bildbestandteil - Bundesadler für Sicherheitsbehörden und Polizeikommanden" gemäß Anhang "A3" zu § 2 der PZSV dargestellt ist.
+- [VwGH Fe 2016/01/0001](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2016/09/JWT_2016010001_20160913H00.md) 2016-09-13: … rsiflierende Darstellung des von der Bundespolizei bereits im Tatzeitpunkt verwendeten Logos, wie es nunmehr auch im "Logo-Bildbestandteil - Bundesadler für Sicherheitsbehörden und Polizeikommanden" gemäß Anhang "A3" zu § 2 der PZSV …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PZSV%20%C2%A72)
 
 ## § 3 PZSV

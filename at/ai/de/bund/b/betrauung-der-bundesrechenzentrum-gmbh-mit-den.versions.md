@@ -1,0 +1,10 @@
+# Betrauung der Bundesrechenzentrum GmbH mit den Aufgaben einer Übermittlungs- und Verrechnungsstelle: earlier versions
+
+[Betrauung der Bundesrechenzentrum GmbH mit den Aufgaben einer Übermittlungs- und Verrechnungsstelle, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betrauung-der-bundesrechenzentrum-gmbh-mit-den.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002161&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2002-08-21 (BGBl. II Nr. 317/2002): [Betrauung der Bundesrechenzentrum GmbH mit den Aufgaben einer Übermittlungs- und Verrechnungsstelle as it stood](https://raw.githubusercontent.com/internetztube/recht/2416b1c6ff39ad5684f23cb394f37cc3bfad705e/at/law/de/bund/b/betrauung-der-bundesrechenzentrum-gmbh-mit-den.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

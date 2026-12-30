@@ -1,6 +1,6 @@
 # Ermächtigung zur Veräußerung und Belastung von unbeweglichem Bundesvermögen sowie Anhebungsverzicht
 
-Federal act, first published BGBl. I Nr. 125/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-zur-veraeusserung-und-belastung-von.md)
+Federal act, first published BGBl. I Nr. 125/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009323) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-zur-veraeusserung-und-belastung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigung-zur-veraeusserung-und-belastung-von.md)
 
 ## Art. 1 Ermächtigung zur Veräußerung und Belastung von unbeweglichem Bundesvermögen sowie Anhebungsverzicht
 **Artikel 1**

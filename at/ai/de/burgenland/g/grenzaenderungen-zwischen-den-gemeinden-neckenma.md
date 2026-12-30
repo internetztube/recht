@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Neckenmarkt, Horitschon und Ritzing (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-NECKENMA)
 
-State law, first published LGBl. Nr. 57/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000460) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-neckenma.md)
+State law, first published LGBl. Nr. 57/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000460) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-neckenma.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-neckenma.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-NECKENMA
 **§ 1**

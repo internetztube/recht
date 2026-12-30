@@ -1,6 +1,6 @@
 # Energiekostenzuschuss für Non-Profit-Organisationen (EKZ-NPOG)
 
-Federal act, first published BGBl. I Nr. 102/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ekz-npog.md)
+Federal act, first published BGBl. I Nr. 102/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012323) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekz-npog.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ekz-npog.md)
 
 **Enacted changes:** § 1 (until 2031-12-31), § 2 (until 2031-12-31), § 3 (until 2031-12-31), § 4 (until 2031-12-31), § 5 (until 2031-12-31), § 6 (until 2031-12-31)
 

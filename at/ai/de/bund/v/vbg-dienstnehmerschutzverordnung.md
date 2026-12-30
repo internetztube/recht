@@ -1,6 +1,6 @@
 # Vbg. Dienstnehmerschutzverordnung
 
-Ordinance, first published LGBlVbg. Nr. 57/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011033) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vbg-dienstnehmerschutzverordnung.md)
+Ordinance, first published LGBlVbg. Nr. 57/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011033) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vbg-dienstnehmerschutzverordnung.md)
 
 ## § 0 Vbg. Dienstnehmerschutzverordnung
 *No text in this corpus, open it in RIS.*

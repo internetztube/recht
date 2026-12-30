@@ -1,6 +1,6 @@
 # Richtlinien über den Einsatz von Finanzinstrumenten der Gemeinden (RICHTLINIEN-UEBER-DEN-EINSATZ-VON)
 
-State law, first published LGBl. Nr. 6/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000712) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/richtlinien-ueber-den-einsatz-von.md)
+State law, first published LGBl. Nr. 6/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000712) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/richtlinien-ueber-den-einsatz-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/richtlinien-ueber-den-einsatz-von.md)
 
 ## § 1 RICHTLINIEN-UEBER-DEN-EINSATZ-VON
 **1. Abschnitt**

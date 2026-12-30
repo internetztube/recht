@@ -1,6 +1,6 @@
 # Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
 
-Ordinance, first published BGBl. II Nr. 195/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008490) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/satzung-des-rahmen-kollektivvertrags-fuer.md)
+Ordinance, first published BGBl. II Nr. 195/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008490) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/satzung-des-rahmen-kollektivvertrags-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/satzung-des-rahmen-kollektivvertrags-fuer.md)
 
 ## § 1 Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
 **Satzung des Rahmen-Kollektivvertrags für Orthopädieschuhmacher**

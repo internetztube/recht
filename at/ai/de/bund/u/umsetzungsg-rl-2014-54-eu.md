@@ -1,6 +1,6 @@
 # UmsetzungsG-RL 2014/54/EU
 
-Federal act, first published BGBl. I Nr. 119/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009767) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umsetzungsg-rl-2014-54-eu.md)
+Federal act, first published BGBl. I Nr. 119/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009767) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsetzungsg-rl-2014-54-eu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umsetzungsg-rl-2014-54-eu.md)
 
 ## § 1 UmsetzungsG-RL 2014/54/EU
 **1. Abschnitt**

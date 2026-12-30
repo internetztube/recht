@@ -1,6 +1,6 @@
 # Pauschalierung einer Aufwandsentschädigung für Betriebsprüfer-Zoll und für Hausbeschauen außerhalb der vorgeschriebenen Dienstzeit sowie für Bedienstete im Bereich der Kontrolle der illegalen Ausländerbeschäftigung (KIAB)
 
-Ordinance, first published BGBl. Nr. 403/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008671) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pauschalierung-einer-aufwandsentschaedigung-fuer.md)
+Ordinance, first published BGBl. Nr. 403/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008671) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalierung-einer-aufwandsentschaedigung-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pauschalierung-einer-aufwandsentschaedigung-fuer.md)
 
 ## Art. 1 § 1 Pauschalierung einer Aufwandsentschädigung für Betriebsprüfer-Zoll und für Hausbeschauen außerhalb der vorgeschriebenen Dienstzeit sowie für Bedienstete im Bereich der Kontrolle der illegalen Ausländerbeschäftigung (KIAB)
 **Artikel I**

@@ -1,6 +1,6 @@
 # Veröffentlichung von Schnittstellenbeschreibungen
 
-Ordinance, first published BGBl. II Nr. 336/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002831) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veroeffentlichung-von-schnittstellenbeschreibungen.md)
+Ordinance, first published BGBl. II Nr. 336/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002831) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veroeffentlichung-von-schnittstellenbeschreibungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veroeffentlichung-von-schnittstellenbeschreibungen.md)
 
 ## § 1 Veröffentlichung von Schnittstellenbeschreibungen
 **Geltungsbereich**

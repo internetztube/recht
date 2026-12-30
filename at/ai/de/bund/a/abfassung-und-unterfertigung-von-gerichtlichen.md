@@ -1,6 +1,6 @@
 # Abfassung und Unterfertigung von gerichtlichen Entscheidungen in Zivil- und Strafsachen und von Protokollen bei dauernder Verhinderung des Richters oder des Schriftführers
 
-Federal act, first published RGBl. Nr. 372/1915. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000032) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abfassung-und-unterfertigung-von-gerichtlichen.md)
+Federal act, first published RGBl. Nr. 372/1915. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000032) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abfassung-und-unterfertigung-von-gerichtlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abfassung-und-unterfertigung-von-gerichtlichen.md)
 
 ## § 8 Abfassung und Unterfertigung von gerichtlichen Entscheidungen in Zivil- und Strafsachen und von Protokollen bei dauernder Verhinderung des Richters oder des Schriftführers
 **II. Strafsachen.**

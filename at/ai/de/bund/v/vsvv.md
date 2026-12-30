@@ -1,6 +1,6 @@
 # Verschmelzungsvertrags- und Spaltungsplan-Veröffentlichungsverordnung (VSVV)
 
-Ordinance, first published BGBl. II Nr. 256/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007410) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vsvv.md)
+Ordinance, first published BGBl. II Nr. 256/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007410) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vsvv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vsvv.md)
 
 ## § 1 VSVV
 § 1. Die Veröffentlichung von Verschmelzungsverträgen (deren Entwürfen) und Spaltungsplänen in der Ediktsdatei hat durch einen Rechtsanwalt oder Notar über die auf der Internetseite www.edikte.justiz.gv.at im Bereich „Kundmachungen der Justiz“ bekannt gegebenen Zugangspunkte zu erfolgen.

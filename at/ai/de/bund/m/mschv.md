@@ -1,6 +1,6 @@
 # Mutterschutzverordnung (MSchV)
 
-Ordinance, first published BGBl. II Nr. 310/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010035) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mschv.md)
+Ordinance, first published BGBl. II Nr. 310/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010035) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mschv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mschv.md)
 
 ## § 1 MSchV
 **Allgemeines**
@@ -31,8 +31,8 @@ Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Auch bei Vorliegen von in Abs. 1 genannten medizinischen Indikationen ist die Ausstellung eines Freistellungszeugnisses vor Ablauf der 15. Schwangerschaftswoche nur zulässig, wenn besondere Umstände vorliegen, die eine frühere Freistellung zwingend erforderlich machen. Dies ist von dem/der das Freistellungszeugnis ausstellenden Facharzt/Fachärztin im Freistellungszeugnis zu begründen.
 Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198881)
 Decisions (2 of 2):
-- [OGH 10ObS85/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/11/JJT_20241119_OGH0002_010OBS00085_24H0000_000.md) 2024-11-19: Sie liefert auch keine Begründung für ihre Behauptung, das Freistellungszeugnis habe lediglich „deklatorischen Bescheinigungscharakter“. Abgesehen davon übergeht sie, dass nach § 2 Abs 1 Z 8 MSchV eine Plazenta praevia totalis bzw partialis ohnedies erst ab der 20. Schwangerschaftswoche eine medizinische Indikation iSd § 3 Abs 3 Z 1 MSchG darstellt.
-- [OGH 10ObS78/23b](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/01/JJT_20240116_OGH0002_010OBS00078_23B0000_000.md) 2024-01-16: … is (geplant) 20. Jänner 2023. [3] Am 14. Dezember 2021 erfuhr die Klägerin von einer weiteren Mehrlingsschwangerschaft; an diesem Tag trat deshalb ein individuelles Beschäftigungsverbot (§ 3 Abs 3 MSchG iVm § 2 Abs 1 Z 6 MSchV) und ein neuer Versicherungsfall der Mutterschaft ein, der zu einem Wochengeldbezug (in Höhe des bis dahin bezogenen pauschalen Kinderbetreuungsgeldes) sowie zum Ruhen des Kinderbetreuungsgeldbezugs führte.
+- [OGH 10ObS85/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/11/JJT_20241119_OGH0002_010OBS00085_24H0000_000.md) 2024-11-19: Sie liefert auch keine Begründung für ihre Behauptung, das Freistellungszeugnis habe lediglich „deklatorischen Bescheinigungscharakter“. Abgesehen davon übergeht sie, dass nach § 2 Abs 1 Z 8 MSchV eine Plazenta praevia totalis bzw …
+- [OGH 10ObS78/23b](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/01/JJT_20240116_OGH0002_010OBS00078_23B0000_000.md) 2024-01-16: … is (geplant) 20. Jänner 2023. [3] Am 14. Dezember 2021 erfuhr die Klägerin von einer weiteren Mehrlingsschwangerschaft; an diesem Tag trat deshalb ein individuelles Beschäftigungsverbot (§ 3 Abs 3 MSchG iVm § 2 Abs 1 Z 6 MSchV) und ein …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MSchV%20%C2%A72)
 
 ## § 3 MSchV
@@ -40,7 +40,7 @@ Decisions (2 of 2):
 § 3. Nur Fachärzte/Fachärztinnen für Frauenheilkunde und Fachärzte/Fachärztinnen für Innere Medizin dürfen fachärztliche Freistellungszeugnisse ausstellen.
 Version since 2018-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40198882)
 Decisions (2 of 2):
-- [OGH 10ObS85/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/11/JJT_20241119_OGH0002_010OBS00085_24H0000_000.md) 2024-11-19: Es wird demgemäß auch erst mit Vorlage des Zeugnisses nach § 3 MSchV wirksam (10 ObS 77/11p ErwGr 2.1.; RS0070675; Ercher/Stech/Langer, MSchG und VKG, § 3 MSchG Rz 22; Wolfsgruber-Ecker in Neumayr/Reissner, ZellKomm3 § 3 MSchG Rz 15 ua; vgl RS0070672). Wie ihre Ansicht, die „medizinisch-sachliche Situation“, also der rein fak …
+- [OGH 10ObS85/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/11/JJT_20241119_OGH0002_010OBS00085_24H0000_000.md) 2024-11-19: Es wird demgemäß auch erst mit Vorlage des Zeugnisses nach § 3 MSchV wirksam (10 ObS 77/11p ErwGr 2.1.; RS0070675; Ercher/Stech/Langer, MSchG und VKG, § 3 MSchG Rz 22; Wolfsgruber-Ecker in Neumayr/Reissner, ZellKomm3 § 3 MSchG Rz 15 ua; …
 - [OGH 10ObS154/20z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/01/JJT_20210119_OGH0002_010OBS00154_20Z0000_000.md) 2021-01-19: 3.1 Die Klägerin vertritt in der Revision den Standpunkt, dass das Gesetz nicht ausschließlich schriftliche Bestätigungen und Zeugnisse verlange, sondern auch ein mündliches Zeugnis einer nach § 3 MSchV berechtigten Person genüge.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MSchV%20%C2%A73)
 

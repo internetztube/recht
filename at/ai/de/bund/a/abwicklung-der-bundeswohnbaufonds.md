@@ -1,6 +1,6 @@
 # Abwicklung der Bundeswohnbaufonds
 
-Federal act, first published BGBl. Nr. 301/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011900) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abwicklung-der-bundeswohnbaufonds.md)
+Federal act, first published BGBl. Nr. 301/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011900) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abwicklung-der-bundeswohnbaufonds.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abwicklung-der-bundeswohnbaufonds.md)
 
 ## § 1 Abwicklung der Bundeswohnbaufonds
 **I. ABSCHNITT**

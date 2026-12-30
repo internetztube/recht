@@ -1,6 +1,6 @@
 # Gesundheitstelematikverordnung 2013 (GTelV 2013)
 
-Ordinance, first published BGBl. II Nr. 506/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008732) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gtelv-2013.md)
+Ordinance, first published BGBl. II Nr. 506/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008732) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gtelv-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gtelv-2013.md)
 
 ## § 1 GTelV 2013
 **1. Abschnitt**
@@ -49,7 +49,7 @@ Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv
 Anm. 1: Art. 1 Z 6 der Novelle BGBl. II Nr. 11/2025 lautet: „In § 3 Abs. 3 Z 1, Z 2 und Z 4 wird jeweils die Wort- und Zeichenfolge „Antragstellerin/des Antragstellers“ durch die Wendung „antragstellenden Person“ ersetzt.“ In Abs. 3 Z 4 konnte diese Anweisung nicht eingearbeitet werden.)
 Version since 2025-01-29 (BGBl. II Nr. 11/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40267986)
 Decisions (1 of 1):
-- [VwGH Ro 2025/11/0002](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/11/JWT_2025110002_20251111J00.md) 2025-11-11: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 Gemeinschaftsrecht Verordnung EURallg5 | cites: So hätten gemäß § 3 Abs. 1 GTelV 2013 Auftraggeber oder Dienstleister, die zur Auffassung gelangten, dass ihre Tätigkeit keiner der in Anlage 1 der GTelV 2013 genannten Rollen zugeordnet werden könne, bei einer Registrierungsstelle gemäß § 9 Abs. 3 GTelG 2012 die Eintragung einer neuen Rolle zu b …
+- [VwGH Ro 2025/11/0002](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/11/JWT_2025110002_20251111J00.md) 2025-11-11: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 … | cites: So hätten gemäß § 3 Abs. 1 GTelV 2013 Auftraggeber oder Dienstleister, die zur Auffassung gelangten, dass ihre Tätigkeit keiner der in Anlage 1 der GTelV 2013 genannten Rollen zugeordnet werden könne, bei einer Registrierungsstelle gemäß § …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=GTelV%202013%20%C2%A73)
 
 ## § 5 GTelV 2013

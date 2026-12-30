@@ -1,6 +1,6 @@
 # Übertragung von Zuständigkeiten auf dem Gebiet der Grenzkontrolle
 
-Ordinance, first published BGBl. II Nr. 500/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008726) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-zustaendigkeiten-auf-dem-gebiet.md)
+Ordinance, first published BGBl. II Nr. 500/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008726) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-zustaendigkeiten-auf-dem-gebiet.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-von-zustaendigkeiten-auf-dem-gebiet.md)
 
 ## § 1 Übertragung von Zuständigkeiten auf dem Gebiet der Grenzkontrolle
 **Grenzkontrolle in Verkehrsmitteln**

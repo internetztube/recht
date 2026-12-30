@@ -1,6 +1,6 @@
 # Bewirtschaftung beim Weinbau sowie die Errichtung einer gemeinsamen Weinbaukommission, Auflösung (BEWIRTSCHAFTUNG-BEIM-WEINBAU-SOWIE-DIE)
 
-State law, first published LGBl. Nr. 12/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000430) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bewirtschaftung-beim-weinbau-sowie-die.md)
+State law, first published LGBl. Nr. 12/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000430) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bewirtschaftung-beim-weinbau-sowie-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bewirtschaftung-beim-weinbau-sowie-die.md)
 
 ## Art. 1 BEWIRTSCHAFTUNG-BEIM-WEINBAU-SOWIE-DIE
 **Artikel 1**

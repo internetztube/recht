@@ -1,6 +1,6 @@
 # Geschäftsordnung der Bundesentschädigungskommission
 
-Ordinance, first published BGBl. Nr. 202/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000327) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-der.md)
+Ordinance, first published BGBl. Nr. 202/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000327) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-der.md)
 
 ## § 1 Geschäftsordnung der Bundesentschädigungskommission
 Geschäftsordnung der Bundesentschädigungskommission.

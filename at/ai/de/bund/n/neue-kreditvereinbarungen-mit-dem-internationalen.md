@@ -1,6 +1,6 @@
 # Neue Kreditvereinbarungen mit dem Internationalen Währungsfonds
 
-Federal act, first published BGBl. I Nr. 137/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011411) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/neue-kreditvereinbarungen-mit-dem-internationalen.md)
+Federal act, first published BGBl. I Nr. 137/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011411) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/neue-kreditvereinbarungen-mit-dem-internationalen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/neue-kreditvereinbarungen-mit-dem-internationalen.md)
 
 ## § 1 Neue Kreditvereinbarungen mit dem Internationalen Währungsfonds
 § 1. Die Oesterreichische Nationalbank wird ermächtigt, im Namen der Republik dem Internationalen Währungsfonds im Rahmen der Neuen Kreditvereinbarungen (New Arrangements to Borrow, NAB) einen Kreditrahmen von höchstens 3.636,98 Mio. Sonderziehungsrechten einzuräumen.

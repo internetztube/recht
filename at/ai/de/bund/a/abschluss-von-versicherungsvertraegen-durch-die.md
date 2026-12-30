@@ -1,6 +1,6 @@
 # Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 
-Ordinance, first published BGBl. II Nr. 26/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abschluss-von-versicherungsvertraegen-durch-die.md)
+Ordinance, first published BGBl. II Nr. 26/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008220) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abschluss-von-versicherungsvertraegen-durch-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abschluss-von-versicherungsvertraegen-durch-die.md)
 
 ## § 1 Abschluss von Versicherungsverträgen durch die Bundesverwaltung gemäß § 70 Abs. 5 BHG 2013
 **1. Abschnitt**

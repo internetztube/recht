@@ -1,6 +1,6 @@
 # Lehrplan der Fachschule für pädagogische Assistenzberufe (einschließlich der Fachschule für Berufstätige)
 
-Ordinance, first published BGBl. II Nr. 127/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010645) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-der-fachschule-fuer-paedagogische.md)
+Ordinance, first published BGBl. II Nr. 127/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010645) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-fachschule-fuer-paedagogische.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-der-fachschule-fuer-paedagogische.md)
 
 Open the part you need:
 

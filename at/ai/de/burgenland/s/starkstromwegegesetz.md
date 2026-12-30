@@ -1,6 +1,6 @@
 # Bgld. Starkstromwegegesetz (STARKSTROMWEGEGESETZ)
 
-State law, first published LGBl. Nr. 10/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/starkstromwegegesetz.md)
+State law, first published LGBl. Nr. 10/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000091) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/starkstromwegegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/starkstromwegegesetz.md)
 
 Open the part you need:
 

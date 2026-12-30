@@ -1,6 +1,6 @@
 # Änderung von Teilstrecken der Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark (AENDERUNG-VON-TEILSTRECKEN-DER-LANDESGRENZE)
 
-State law, first published LGBl. Nr. 16/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000076) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-von-teilstrecken-der-landesgrenze.md)
+State law, first published LGBl. Nr. 16/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000076) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-von-teilstrecken-der-landesgrenze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-von-teilstrecken-der-landesgrenze.md)
 
 ## § 1 AENDERUNG-VON-TEILSTRECKEN-DER-LANDESGRENZE
 **§ 1**

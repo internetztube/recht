@@ -1,6 +1,6 @@
 # Mitwirkungsrechte der Länder und Gemeinden in Angelegenheiten der europäischen Integration (MITWIRKUNGSRECHTE-DER-LAENDER-UND-GEMEINDEN)
 
-State law, first published LGBl. Nr. 3/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000343) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/mitwirkungsrechte-der-laender-und-gemeinden.md)
+State law, first published LGBl. Nr. 3/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000343) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/mitwirkungsrechte-der-laender-und-gemeinden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/mitwirkungsrechte-der-laender-und-gemeinden.md)
 
 ## Art. 1 MITWIRKUNGSRECHTE-DER-LAENDER-UND-GEMEINDEN
 **Art. 1**

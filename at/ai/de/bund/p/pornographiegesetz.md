@@ -1,6 +1,6 @@
 # Pornographiegesetz
 
-Federal act, first published BGBl. Nr. 97/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005226) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pornographiegesetz.md)
+Federal act, first published BGBl. Nr. 97/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005226) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pornographiegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pornographiegesetz.md)
 
 ## Art. 1 § 1 Pornographiegesetz
 **Artikel I.**
@@ -56,7 +56,7 @@ Version since 2008-01-01 (BGBl. I Nr. 112/2007), [source](https://www.ris.bka.gv
 (3) Aus Gründen, die in dem politischen, sozialen oder religiösen Inhalt liegen, darf eine Verbreitungsbeschränkung nicht angeordnet werden.
 Version since 1972-02-17 (BGBl. Nr. 46/1972), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12058555)
 Decisions (2 of 2):
-- [VfGH G3/78](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1978/12/JFT_19781216_78G00003_00.md) 1978-12-16: Jugendschutz Meinungsäußerungsfreiheit Pressefreiheit Zensurfreiheit Hausrecht Verfassungsgerichtshof Art. 140 B-VG Sachentscheidung Einzelfälle Menschenrechtskonvention Prozeßvoraussetzungen und Prozeß
+- [VfGH G3/78](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1978/12/JFT_19781216_78G00003_00.md) 1978-12-16: Jugendschutz Meinungsäußerungsfreiheit Pressefreiheit Zensurfreiheit Hausrecht Verfassungsgerichtshof Art. 140 B-VG Sachentscheidung Einzelfälle Menschenrechtskonvention …
 - [VfGH G31/71](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1971/12/JFT_19711216_71G00031_00.md) 1971-12-16 [before current version]: Jugendschutz Schmutz und Schund Meinungsäußerungsfreiheit Pressefreiheit Zensurverbot Presse Kompetenzverteilung Verfassungsgerichtshof Art. 140 B-VG
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Pornographiegesetz%20%C2%A710)
 
@@ -81,7 +81,7 @@ Version since 1950-05-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Im Straferkenntnis können die Stücke des Druckwerkes, auf die sich die strafbare Handlung bezieht, für verfallen erklärt werden, sofern sie dem Täter oder einem Mitschuldigen gehören oder ihnen vom Verfügungsberechtigten überlassen worden sind.
 Version since 2012-09-01 (BGBl. I Nr. 50/2012), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40139302)
 Decisions (1 of 1):
-- [VfGH B5/66, B6/66](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1966/02/JFT_19660228_66B00005_00.md) 1966-02-28 [before current version]: Jugendschutz gegen sittliche Gefährdung Schmutz und Schund Meinungsäußerungsfreiheit Pressefreiheit Zensurverbot Strafrecht Strafprozeßrecht Verwaltungsstrafsachen Verfassungsfragen
+- [VfGH B5/66, B6/66](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1966/02/JFT_19660228_66B00005_00.md) 1966-02-28 [before current version]: Jugendschutz gegen sittliche Gefährdung Schmutz und Schund Meinungsäußerungsfreiheit Pressefreiheit Zensurverbot Strafrecht Strafprozeßrecht Verwaltungsstrafsachen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Pornographiegesetz%20%C2%A714)
 
 ## Art. 3 § 15 Pornographiegesetz

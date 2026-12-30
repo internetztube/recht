@@ -1,6 +1,6 @@
 # Emblem der Arab Satellite Communications Organization
 
-Ordinance, first published BGBl. II Nr. 6/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/emblem-der-arab-satellite-communications.md)
+Ordinance, first published BGBl. II Nr. 6/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008186) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/emblem-der-arab-satellite-communications.md)
 
 ## § 0 Emblem der Arab Satellite Communications Organization
 *No text in this corpus, open it in RIS.*

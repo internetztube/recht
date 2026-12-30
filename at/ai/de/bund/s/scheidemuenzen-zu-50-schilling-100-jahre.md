@@ -1,6 +1,6 @@
 # Scheidemünzen zu 50 Schilling „100 Jahre Donauwalzer“
 
-Federal act, first published BGBl. Nr. 113/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004018) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/scheidemuenzen-zu-50-schilling-100-jahre.md)
+Federal act, first published BGBl. Nr. 113/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004018) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/scheidemuenzen-zu-50-schilling-100-jahre.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/scheidemuenzen-zu-50-schilling-100-jahre.md)
 
 ## § 1 Scheidemünzen zu 50 Schilling „100 Jahre Donauwalzer“
 § 1. Die Münzen sind aus einer Legierung von 900 Tausendteilen Silber und 100 Tausendteilen Kupfer herzustellen. Ihr Durchmesser hat 34 mm, ihr Rauhgewicht 20 g, ihr Feingehalt 18 g Feinsilber zu betragen. Abweichungen dürfen im Feingehalt 5/1000 und im Rauhgewicht 10/1000 nicht übersteigen.

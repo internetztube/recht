@@ -1,6 +1,6 @@
 # Beamte des Rechenzentrums
 
-Federal act, first published BGBl. Nr. 287/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008647) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beamte-des-rechenzentrums.md)
+Federal act, first published BGBl. Nr. 287/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008647) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beamte-des-rechenzentrums.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beamte-des-rechenzentrums.md)
 
 ## Art. 6 Beamte des Rechenzentrums
 **Artikel VI**

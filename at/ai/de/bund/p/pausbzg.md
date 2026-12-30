@@ -1,13 +1,13 @@
 # Pflegeausbildungs-Zweckzuschussgesetz (PAusbZG)
 
-Federal act, first published BGBl. I Nr. 105/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pausbzg.md)
+Federal act, first published BGBl. I Nr. 105/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011968) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pausbzg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pausbzg.md)
 
 ## § 1 PAusbZG
 **Ziele der Zweckzuschüsse**
 § 1. Die Zweckzuschüsse an die Länder dienen der Unterstützung im Bereich von Ausbildungen zu den Gesundheits- und Krankenpflegeberufen nach dem Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997, sowie den Sozialbetreuungsberufen nach Art. 1 Abs. 2 Z 1 und 2 der Vereinbarung gemäß Art. 15a BVG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, mit dem Ziel, strukturelle und finanzielle Anreize zu setzen, um diese Ausbildungen attraktiver zu gestalten.
 Version since 2022-12-07 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248410)
 Decisions (1 of 1):
-- [OGH 3Ob147/23y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/09/JJT_20230906_OGH0002_0030OB00147_23Y0000_000.md) 2023-09-06: 4.3 Aus § 1 PAusbZG sowie den Ausführungen in den Gesetzesmaterialien und den Bestimmungen der NÖ-Förderrichtlinie folgt ohne jeden Zweifel, dass der Pflegeausbildungszuschuss ein besonderer finanzieller Anreiz sein soll, einen Pflegeberuf zu wählen und sich darin ausbilden zu l …
+- [OGH 3Ob147/23y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/09/JJT_20230906_OGH0002_0030OB00147_23Y0000_000.md) 2023-09-06: 4.3 Aus § 1 PAusbZG sowie den Ausführungen in den Gesetzesmaterialien und den Bestimmungen der NÖ-Förderrichtlinie folgt ohne jeden Zweifel, dass der Pflegeausbildungszuschuss ein besonderer finanzieller Anreiz sein soll, einen Pflegeberuf …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PAusbZG%20%C2%A71)
 
 ## § 2 PAusbZG
@@ -31,8 +31,8 @@ Version since 2023-12-31 (BGBl. I Nr. 170/2023), [source](https://www.ris.bka.gv
 - 3. sonstige Maßnahmen zur Attraktivierung der Ausbildung für Auszubildende zu den Gesundheits- und Krankenpflegeberufen, sofern diese Maßnahmen ab 1. Jänner 2023 eingeführt werden.
 Version since 2022-12-07 (BGBl. I Nr. 185/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248412)
 Decisions (2 of 2):
-- [OGH 3Ob92/25p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/06/JJT_20250624_OGH0002_0030OB00092_25P0000_000.md) 2025-06-24: 2.3. Auf die von der Betreibenden in diesem Zusammenhang als erheblich relevierte Rechtsfrage, ob der ihr gewährte Zuschuss analog zu § 3 Abs 2 PAusbZG (vgl dazu 3 Ob 147/23y) nicht als Einkommen nach bundesgesetzlichen Vorschriften gilt und daher auch im Unterhaltsverfahren nicht als Eigeneinkommen zu berücksichtigen ist, kommt es hier nicht an.
-- [OGH 3Ob147/23y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/09/JJT_20230906_OGH0002_0030OB00147_23Y0000_000.md) 2023-09-06: … en von Bedeutung führte es aus, dass die Antragstellerin seit September 2022 die NÖ Pflegeausbildungsprämie in Höhe von monatlich 600 EUR (12 x jährlich) beziehe, die aufgrund der ausdrücklichen gesetzlichen Regelung in § 3 Abs 2 PAusbZG jedoch nicht als Eigeneinkommen zu werten sei.
+- [OGH 3Ob92/25p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/06/JJT_20250624_OGH0002_0030OB00092_25P0000_000.md) 2025-06-24: 2.3. Auf die von der Betreibenden in diesem Zusammenhang als erheblich relevierte Rechtsfrage, ob der ihr gewährte Zuschuss analog zu § 3 Abs 2 PAusbZG (vgl dazu 3 Ob 147/23y) nicht als Einkommen nach bundesgesetzlichen Vorschriften gilt …
+- [OGH 3Ob147/23y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/09/JJT_20230906_OGH0002_0030OB00147_23Y0000_000.md) 2023-09-06: … en von Bedeutung führte es aus, dass die Antragstellerin seit September 2022 die NÖ Pflegeausbildungsprämie in Höhe von monatlich 600 EUR (12 x jährlich) beziehe, die aufgrund der ausdrücklichen gesetzlichen Regelung in § 3 Abs 2 PAusbZG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PAusbZG%20%C2%A73)
 
 ## § 4 PAusbZG

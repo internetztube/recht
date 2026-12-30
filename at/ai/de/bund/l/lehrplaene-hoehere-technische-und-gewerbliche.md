@@ -1,6 +1,6 @@
 # Lehrpläne - Höhere technische und gewerbliche Lehranstalten
 
-Ordinance, first published BGBl. Nr. 412/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008618) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-hoehere-technische-und-gewerbliche.md)
+Ordinance, first published BGBl. Nr. 412/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008618) · [earlier versions (40)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-hoehere-technische-und-gewerbliche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-hoehere-technische-und-gewerbliche.md)
 
 ## Art. 3 Lehrpläne - Höhere technische und gewerbliche Lehranstalten
 Artikel III

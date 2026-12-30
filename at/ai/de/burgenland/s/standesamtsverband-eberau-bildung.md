@@ -1,6 +1,6 @@
 # Standesamtsverband Eberau, Bildung (STANDESAMTSVERBAND-EBERAU-BILDUNG)
 
-State law, first published LGBl. Nr. 85/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000321) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-eberau-bildung.md)
+State law, first published LGBl. Nr. 85/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000321) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-eberau-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-eberau-bildung.md)
 
 ## § 1 STANDESAMTSVERBAND-EBERAU-BILDUNG
 **§ 1**

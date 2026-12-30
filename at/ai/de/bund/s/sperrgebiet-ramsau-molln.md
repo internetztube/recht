@@ -1,6 +1,6 @@
 # Sperrgebiet Ramsau-Molln
 
-Ordinance, first published BGBl. II Nr. 128/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001872) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-ramsau-molln.md)
+Ordinance, first published BGBl. II Nr. 128/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001872) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-ramsau-molln.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-ramsau-molln.md)
 
 ## § 1 Sperrgebiet Ramsau-Molln
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Ramsau-Molln werden, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt. Diese Gebiete liegen in der Gemeinde Molln.

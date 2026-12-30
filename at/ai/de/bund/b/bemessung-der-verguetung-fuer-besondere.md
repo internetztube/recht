@@ -1,6 +1,6 @@
 # Bemessung der Vergütung für besondere Gefährdung der Beamten des Exekutivdienstes
 
-Ordinance, first published BGBl. II Nr. 201/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004152) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bemessung-der-verguetung-fuer-besondere.md)
+Ordinance, first published BGBl. II Nr. 201/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004152) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bemessung-der-verguetung-fuer-besondere.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bemessung-der-verguetung-fuer-besondere.md)
 
 ## § 1 Bemessung der Vergütung für besondere Gefährdung der Beamten des Exekutivdienstes
 § 1. Die monatliche Vergütung für besondere Gefährdung beträgt für die innerhalb des Dienstplanes erbrachten Dienstleistungen der Exekutivbediensteten,

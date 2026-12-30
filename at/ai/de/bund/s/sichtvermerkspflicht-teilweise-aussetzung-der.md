@@ -1,6 +1,6 @@
 # Sichtvermerkspflicht - teilweise Aussetzung der Aufhebung
 
-Notice, first published BGBl. Nr. 485/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005640) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sichtvermerkspflicht-teilweise-aussetzung-der.md)
+Notice, first published BGBl. Nr. 485/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005640) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sichtvermerkspflicht-teilweise-aussetzung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sichtvermerkspflicht-teilweise-aussetzung-der.md)
 
 ## Art. 1 Sichtvermerkspflicht - teilweise Aussetzung der Aufhebung
 „Die Österreichische Botschaft Warschau entbietet dem Außenministerium der Volksrepublik Polen den Ausdruck ihrer vorzüglichen Hochachtung und beehrt sich, folgendes mitzuteilen:

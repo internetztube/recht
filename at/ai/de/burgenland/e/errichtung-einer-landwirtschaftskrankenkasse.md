@@ -1,6 +1,6 @@
 # Errichtung einer Landwirtschaftskrankenkasse (ERRICHTUNG-EINER-LANDWIRTSCHAFTSKRANKENKASSE)
 
-State law, first published LGBl. Nr. 20/1924. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000002) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-einer-landwirtschaftskrankenkasse.md)
+State law, first published LGBl. Nr. 20/1924. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000002) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-einer-landwirtschaftskrankenkasse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-einer-landwirtschaftskrankenkasse.md)
 
 ## § 1 ERRICHTUNG-EINER-LANDWIRTSCHAFTSKRANKENKASSE
 § 1. Im Sinne des § 5 der VII. Novelle zum K.B.G. (Bundesgesetz vom 21. Oktober 1921, B.G.Bl. Nr. 581 über die Ausdehnung der Krankenversicherung) und der Verordnung des Bundesministers für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Land- und Forstwirtschaft vom 11. April 1924, B.G.Bl. Nr. 27 (VII. Durchführungsverordnung zur VII. Krankenversicherungsnovelle) wird eine Landwirtschaftskrankenkasse für das Burgenland mit dem Sitze in Sauerbrunn mit Wirksamkeit vom 1. Mai 1924 errichtet.

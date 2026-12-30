@@ -1,6 +1,6 @@
 # Diensthunde-Ausbildungsverordnung (Diensthunde-AusbV)
 
-Ordinance, first published BGBl. II Nr. 494/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003826) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/diensthunde-ausbv.md)
+Ordinance, first published BGBl. II Nr. 494/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003826) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/diensthunde-ausbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/diensthunde-ausbv.md)
 
 ## § 1 Diensthunde-AusbV
 **Anwendungsbereich**

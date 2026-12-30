@@ -1,6 +1,6 @@
 # Richtlinien über die Gewährung von Zuschüssen zur Deckung von Fixkosten durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG)
 
-Ordinance, first published BGBl. II Nr. 225/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011180) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/richtlinien-ueber-die-gewaehrung-von-zuschuessen.md)
+Ordinance, first published BGBl. II Nr. 225/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011180) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-gewaehrung-von-zuschuessen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/richtlinien-ueber-die-gewaehrung-von-zuschuessen.md)
 
 Open the part you need:
 

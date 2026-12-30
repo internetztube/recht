@@ -1,0 +1,10 @@
+# Gewährung eines Zweckzuschusses an das Bundesland Burgenland: earlier versions
+
+[Gewährung eines Zweckzuschusses an das Bundesland Burgenland, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-eines-zweckzuschusses-an-das-bundesland.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007375&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2011-07-27 (BGBl. I Nr. 47/2011): [Gewährung eines Zweckzuschusses an das Bundesland Burgenland as it stood](https://raw.githubusercontent.com/internetztube/recht/f4d2ee14acb99915e1d9552d92843996b2c613e2/at/law/de/bund/g/gewaehrung-eines-zweckzuschusses-an-das-bundesland.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

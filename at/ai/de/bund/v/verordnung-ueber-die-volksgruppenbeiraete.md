@@ -1,6 +1,6 @@
 # Verordnung über die Volksgruppenbeiräte
 
-Ordinance, first published BGBl. Nr. 38/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000614) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-volksgruppenbeiraete.md)
+Ordinance, first published BGBl. Nr. 38/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000614) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-volksgruppenbeiraete.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-volksgruppenbeiraete.md)
 
 ## § 1 Verordnung über die Volksgruppenbeiräte
 § 1. Für die kroatische Volksgruppe, die slowenische Volksgruppe, die ungarische Volksgruppe, die tschechische Volksgruppe, die slowakische Volksgruppe und die Volksgruppe der Roma werden Volksgruppenbeiräte eingerichtet.

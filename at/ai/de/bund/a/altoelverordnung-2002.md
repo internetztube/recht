@@ -1,6 +1,6 @@
 # Altölverordnung 2002
 
-Ordinance, first published BGBl. II Nr. 389/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002240) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/altoelverordnung-2002.md)
+Ordinance, first published BGBl. II Nr. 389/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002240) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/altoelverordnung-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/altoelverordnung-2002.md)
 
 ## Art. 5 § 1 Altölverordnung 2002
 **Artikel 5**

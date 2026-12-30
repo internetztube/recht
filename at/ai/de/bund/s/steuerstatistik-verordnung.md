@@ -1,6 +1,6 @@
 # Steuerstatistik-Verordnung
 
-Ordinance, first published BGBl. II Nr. 229/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002678) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steuerstatistik-verordnung.md)
+Ordinance, first published BGBl. II Nr. 229/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002678) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/steuerstatistik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steuerstatistik-verordnung.md)
 
 ## § 1 Steuerstatistik-Verordnung
 **Anordnung der statistischen Erhebungen und Statistiken**

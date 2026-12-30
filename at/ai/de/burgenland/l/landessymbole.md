@@ -1,6 +1,6 @@
 # Burgenländische Landessymbole (LANDESSYMBOLE)
 
-State law, first published LGBl. Nr. 36/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000252) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landessymbole.md)
+State law, first published LGBl. Nr. 36/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000252) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landessymbole.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landessymbole.md)
 
 ## § 1 LANDESSYMBOLE
 **I. Abschnitt**

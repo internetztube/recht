@@ -1,6 +1,6 @@
 # Sanktionen bei Zuwiderhandlungen gegen Verordnung (EG) Nr. 2271/96
 
-Federal act, first published BGBl. I Nr. 117/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007869) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sanktionen-bei-zuwiderhandlungen-gegen-verordnung.md)
+Federal act, first published BGBl. I Nr. 117/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007869) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sanktionen-bei-zuwiderhandlungen-gegen-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sanktionen-bei-zuwiderhandlungen-gegen-verordnung.md)
 
 ## § 1 Sanktionen bei Zuwiderhandlungen gegen Verordnung (EG) Nr. 2271/96
 § 1. Wer gegen Art. 2 oder Art. 5 der Verordnung (EG) Nr. 2271/96 des Rates vom 22. November 1996, ABl. Nr. L 309 vom 29. November 1996, S 1, verstößt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu einer Million Schilling durch den Bundesminister für auswärtige Angelegenheiten zu bestrafen.

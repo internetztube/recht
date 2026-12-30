@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Rechte an eingetragenen Schiffen und Schiffsbauwerken](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechte-an-eingetragenen-schiffen-und.md) (84 provisions), [Rechte an eingetragenen Schiffen und Schiffsbauwerken](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechte-an-eingetragenen-schiffen-und-10011241.md) (72 provisions)
 
-Ordinance, first published dRGBl. I S 283/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechte-an-eingetragenen-schiffen-und-10011244.md)
+Ordinance, first published dRGBl. I S 283/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011244) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechte-an-eingetragenen-schiffen-und-10011244.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechte-an-eingetragenen-schiffen-und-10011244.md)
 
 ## § 1 Rechte an eingetragenen Schiffen und Schiffsbauwerken
 **§ 1**

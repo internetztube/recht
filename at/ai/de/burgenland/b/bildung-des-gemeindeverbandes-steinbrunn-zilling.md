@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes Steinbrunn-Zillingtal (BILDUNG-DES-GEMEINDEVERBANDES-STEINBRUNN-ZILLING)
 
-State law, first published LGBl. Nr. 1/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000279) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-steinbrunn-zilling.md)
+State law, first published LGBl. Nr. 1/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000279) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-steinbrunn-zilling.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-steinbrunn-zilling.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-STEINBRUNN-ZILLING
 **§ 1**

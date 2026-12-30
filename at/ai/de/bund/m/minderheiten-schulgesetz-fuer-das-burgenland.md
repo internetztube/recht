@@ -1,6 +1,6 @@
 # Minderheiten-Schulgesetz für das Burgenland
 
-Federal act, first published BGBl. Nr. 641/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009948) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/minderheiten-schulgesetz-fuer-das-burgenland.md)
+Federal act, first published BGBl. Nr. 641/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009948) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/minderheiten-schulgesetz-fuer-das-burgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/minderheiten-schulgesetz-fuer-das-burgenland.md)
 
 Open the part you need:
 

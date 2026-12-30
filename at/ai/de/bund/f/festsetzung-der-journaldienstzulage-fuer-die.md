@@ -1,6 +1,6 @@
 # Festsetzung der Journaldienstzulage für die Ärzte an den Universitätskliniken der Medizinischen Fakultäten
 
-Ordinance, first published BGBl. II Nr. 202/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000770) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-journaldienstzulage-fuer-die.md)
+Ordinance, first published BGBl. II Nr. 202/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000770) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-journaldienstzulage-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-journaldienstzulage-fuer-die.md)
 
 ## Art. 1 § 1 Festsetzung der Journaldienstzulage für die Ärzte an den Universitätskliniken der Medizinischen Fakultäten
 **Artikel I**

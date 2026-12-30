@@ -1,6 +1,6 @@
 # Fürsorge für Kriegsgräber aus dem ersten und zweiten Weltkrieg
 
-Federal act, first published BGBl. Nr. 175/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuersorge-fuer-kriegsgraeber-aus-dem-ersten-und.md)
+Federal act, first published BGBl. Nr. 175/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005217) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuersorge-fuer-kriegsgraeber-aus-dem-ersten-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuersorge-fuer-kriegsgraeber-aus-dem-ersten-und.md)
 
 ## § 1 Fürsorge für Kriegsgräber aus dem ersten und zweiten Weltkrieg
 § 1. Die im Gebiete der Republik Österreich befindlichen Kriegsgräber werden dauernd erhalten. Die Sorge für die würdige und geziemende Erhaltung dieser Gräber obliegt in Ergänzung einer Pflege von anderer Seite dem Bund.

@@ -1,6 +1,6 @@
 # Verzeichnis jener Goldmünzen, die die Kriterien der Steuerbefreiung gemäß § 6 Abs. 1 Z 8 lit. j Umsatzsteuergesetz 1994 im Kalenderjahr 2026 jedenfalls erfüllen
 
-Ordinance, first published BGBl. II Nr. 19/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013098) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verzeichnis-jener-goldmuenzen-die-die-kriterien.md)
+Ordinance, first published BGBl. II Nr. 19/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013098) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verzeichnis-jener-goldmuenzen-die-die-kriterien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verzeichnis-jener-goldmuenzen-die-die-kriterien.md)
 
 ## § 1 Verzeichnis jener Goldmünzen, die die Kriterien der Steuerbefreiung gemäß § 6 Abs. 1 Z 8 lit. j Umsatzsteuergesetz 1994 im Kalenderjahr 2026 jedenfalls erfüllen
 § 1. (1) Die in der Anlage genannten Goldmünzen gelten als Münzen, die während des Kalenderjahres 2026 die Kriterien des § 6 Abs. 1 Z 8 lit. j sublit. bb des Umsatzsteuergesetzes 1994 erfüllen. Die Steuerbefreiung gilt für alle Emissionen eines in der Anlage verzeichneten Stücks, außer für Münzen mit einer Reinheit von weniger als 900 Tausendstel.

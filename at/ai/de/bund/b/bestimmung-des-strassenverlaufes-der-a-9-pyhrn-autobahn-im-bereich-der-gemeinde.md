@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn im Bereich der Gemeinde Micheldorf in Oberösterreich
 
-Ordinance, first published BGBl. II Nr. 351/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000972) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-im-bereich-der-gemeinde.md)
+Ordinance, first published BGBl. II Nr. 351/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000972) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-im-bereich-der-gemeinde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-im-bereich-der-gemeinde.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn im Bereich der Gemeinde Micheldorf in Oberösterreich
 Der Straßenverlauf des Abschnittes “Umfahrung Micheldorf” im Zuge der A 9 Pyhrn Autobahn wird im Bereich der Gemeinde Micheldorf in Oberösterreich wie folgt bestimmt:

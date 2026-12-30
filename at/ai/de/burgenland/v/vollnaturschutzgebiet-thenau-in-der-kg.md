@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, „Thenau“ in der KG. Breitenbrunn (VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG)
 
-State law, first published LGBl. Nr. 30/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000551) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-thenau-in-der-kg.md)
+State law, first published LGBl. Nr. 30/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000551) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-thenau-in-der-kg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-thenau-in-der-kg.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-THENAU-IN-DER-KG
 **§ 1**

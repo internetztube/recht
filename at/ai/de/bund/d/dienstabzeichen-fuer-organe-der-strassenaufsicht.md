@@ -1,6 +1,6 @@
 # Dienstabzeichen für Organe der Straßenaufsicht, ausgenommen Organe der Bundesgendarmerie, der Bundes- oder einer Gemeindesicherheitswache
 
-Ordinance, first published BGBl. Nr. 95/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011453) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstabzeichen-fuer-organe-der-strassenaufsicht.md)
+Ordinance, first published BGBl. Nr. 95/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011453) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstabzeichen-fuer-organe-der-strassenaufsicht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstabzeichen-fuer-organe-der-strassenaufsicht.md)
 
 ## § 1 Dienstabzeichen für Organe der Straßenaufsicht, ausgenommen Organe der Bundesgendarmerie, der Bundes- oder einer Gemeindesicherheitswache
 § 1. Für das Dienstabzeichen der Organe der Straßenaufsicht, ausgenommen die Organe der Bundesgendarmerie, der Bundes- oder einer Gemeindesicherheitswache, wird folgende Form und Ausstattung bestimmt:

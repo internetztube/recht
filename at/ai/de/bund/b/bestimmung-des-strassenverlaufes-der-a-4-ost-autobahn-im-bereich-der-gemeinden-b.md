@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gemeinden Bruck an der Leitha, Höflein, Rohrau, Bruckneudorf und Parndorf
 
-Ordinance, first published BGBl. Nr. 326/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011821) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-im-bereich-der-gemeinden-b.md)
+Ordinance, first published BGBl. Nr. 326/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011821) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-im-bereich-der-gemeinden-b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-im-bereich-der-gemeinden-b.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gemeinden Bruck an der Leitha, Höflein, Rohrau, Bruckneudorf und Parndorf
 Der Straßenverlauf eines Abschnittes der A 4 Ost Autobahn wird im Bereich der Gemeinden Bruck an der Leitha, Höflein, Rohrau, Bruckneudorf und Parndorf wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Buchführung
 
-Ordinance, first published BGBl. Nr. 51/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/land-und-forstwirtschaftliche-buchfuehrung.md)
+Ordinance, first published BGBl. Nr. 51/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003944) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/land-und-forstwirtschaftliche-buchfuehrung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/land-und-forstwirtschaftliche-buchfuehrung.md)
 
 ## § 1 Land- und forstwirtschaftliche Buchführung
 § 1. Buchführende Land- und Forstwirte haben für steuerliche Zwecke nach den folgenden Bestimmungen besondere Verzeichnisse über die Grundstücke, den Anbau und die Ernte anzufertigen sowie Viehregister und Naturalienregister zu führen.

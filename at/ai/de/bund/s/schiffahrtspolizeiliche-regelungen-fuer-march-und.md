@@ -1,6 +1,6 @@
 # Schiffahrtspolizeiliche Regelungen für March und Thaya
 
-Ordinance, first published BGBl. Nr. 1055/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012457) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schiffahrtspolizeiliche-regelungen-fuer-march-und.md)
+Ordinance, first published BGBl. Nr. 1055/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012457) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schiffahrtspolizeiliche-regelungen-fuer-march-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schiffahrtspolizeiliche-regelungen-fuer-march-und.md)
 
 ## § 1 Schiffahrtspolizeiliche Regelungen für March und Thaya
 **Geltungsbereich**

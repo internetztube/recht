@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 8 Innkreis Autobahn im Bereich der Gemeinden Sattledt, Steinerkirchen an der Traun, Steinhaus und Wels
 
-Ordinance, first published BGBl. Nr. 464/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012025) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-8-innkreis.md)
+Ordinance, first published BGBl. Nr. 464/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012025) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-8-innkreis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-8-innkreis.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 8 Innkreis Autobahn im Bereich der Gemeinden Sattledt, Steinerkirchen an der Traun, Steinhaus und Wels
 Der Straßenverlauf eines Abschnittes der A 8 Innkreis Autobahn wird im Bereich der Gemeinden Sattledt, Steinerkirchen an der Traun, Steinhaus und Wels wie folgt bestimmt:

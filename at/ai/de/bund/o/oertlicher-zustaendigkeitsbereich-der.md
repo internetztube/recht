@@ -1,6 +1,6 @@
 # Örtlicher Zuständigkeitsbereich der Österreichischen Agentur für Gesundheit und Ernähungssicherheit GmbH
 
-Ordinance, first published BGBl. II Nr. 209/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004767) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oertlicher-zustaendigkeitsbereich-der.md)
+Ordinance, first published BGBl. II Nr. 209/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004767) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oertlicher-zustaendigkeitsbereich-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oertlicher-zustaendigkeitsbereich-der.md)
 
 ## § 1 Örtlicher Zuständigkeitsbereich der Österreichischen Agentur für Gesundheit und Ernähungssicherheit GmbH
 § 1. Der örtliche Zuständigkeitsbereich der Institute für Lebensmitteluntersuchung der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH zur Übernahme von amtlichen Proben gemäß § 36 Abs. 9 LMSVG wird wie folgt festgelegt:

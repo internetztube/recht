@@ -1,6 +1,6 @@
 # Koalitionsgesetz
 
-Federal act, first published RGBl. Nr. 43/1870. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001676) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/koalitionsgesetz.md)
+Federal act, first published RGBl. Nr. 43/1870. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001676) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/koalitionsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/koalitionsgesetz.md)
 
 ## § 1 Koalitionsgesetz
 § 1. Die Bestimmungen der §§. 479, 480 und 481 des allgemeinen Strafgesetzes vom 27. Mai 1852, R. G. Bl. Nr. 117, treten außer Wirksamkeit.

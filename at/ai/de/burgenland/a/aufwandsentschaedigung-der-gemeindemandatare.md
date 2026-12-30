@@ -1,6 +1,6 @@
 # Aufwandsentschädigung der Gemeindemandatare (AUFWANDSENTSCHAEDIGUNG-DER-GEMEINDEMANDATARE)
 
-State law, first published LGBl. Nr. 38/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000329) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufwandsentschaedigung-der-gemeindemandatare.md)
+State law, first published LGBl. Nr. 38/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000329) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufwandsentschaedigung-der-gemeindemandatare.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufwandsentschaedigung-der-gemeindemandatare.md)
 
 ## § 1 AUFWANDSENTSCHAEDIGUNG-DER-GEMEINDEMANDATARE
 **§ 1**

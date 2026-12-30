@@ -1,6 +1,6 @@
 # Für die Durchführung von Heilvorkommen-Analysen zugelassenen Institute, Laboratorien und Untersuchungsanstalten (FUER-DIE-DURCHFUEHRUNG-VON-HEILVORKOMMEN-ANALYSE)
 
-State law, first published LGBl. Nr. 33/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000842) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/fuer-die-durchfuehrung-von-heilvorkommen-analyse.md)
+State law, first published LGBl. Nr. 33/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000842) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fuer-die-durchfuehrung-von-heilvorkommen-analyse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/fuer-die-durchfuehrung-von-heilvorkommen-analyse.md)
 
 ## § 1 FUER-DIE-DURCHFUEHRUNG-VON-HEILVORKOMMEN-ANALYSE
 **§ 1**

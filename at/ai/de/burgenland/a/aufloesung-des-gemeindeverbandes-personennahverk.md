@@ -1,6 +1,6 @@
 # Auflösung des Gemeindeverbandes „Personennahverkehr Unteres Pinka- und Stremtal” (AUFLOESUNG-DES-GEMEINDEVERBANDES-PERSONENNAHVERK)
 
-State law, first published LGBl. Nr. 91/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001543) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-personennahverk.md)
+State law, first published LGBl. Nr. 91/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001543) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-gemeindeverbandes-personennahverk.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-personennahverk.md)
 
 ## § 1 AUFLOESUNG-DES-GEMEINDEVERBANDES-PERSONENNAHVERK
 **§ 1**

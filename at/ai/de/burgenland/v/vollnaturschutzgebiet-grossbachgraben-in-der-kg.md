@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, „Großbachgraben“ in der KG. Hammerteich (VOLLNATURSCHUTZGEBIET-GROSSBACHGRABEN-IN-DER-KG)
 
-State law, first published LGBl. Nr. 45/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000549) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-grossbachgraben-in-der-kg.md)
+State law, first published LGBl. Nr. 45/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000549) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-grossbachgraben-in-der-kg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-grossbachgraben-in-der-kg.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GROSSBACHGRABEN-IN-DER-KG
 **§ 1**

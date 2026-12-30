@@ -1,6 +1,6 @@
 # VKI-Finanzierungsgesetz 2021 (VKI-FinanzG 2021)
 
-Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011400) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vki-finanzg-2021.md)
+Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011400) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vki-finanzg-2021.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vki-finanzg-2021.md)
 
 ## § 1 VKI-FinanzG 2021
 § 1. (1) Der Bund hat dem Verein für Konsumenteninformation (VKI) im Jahr 2021 für den laufenden Betrieb und für die Erfüllung des Vereinszwecks insgesamt fünf Mio. € zur Verfügung zu stellen. Quartalsweise Vorschusszahlungen sind zulässig.

@@ -1,6 +1,6 @@
 # Chocolatier/Chocolatière-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 334/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011617) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/chocolatier-chocolati-re-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 334/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011617) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chocolatier-chocolati-re-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/chocolatier-chocolati-re-ausbildungsordnung.md)
 
 Open the part you need:
 

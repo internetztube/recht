@@ -1,6 +1,6 @@
 # Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 
-Ordinance, first published BGBl. II Nr. 123/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005768) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erzeugung-und-vermarktung-von-bruteiern-und-kueken.md)
+Ordinance, first published BGBl. II Nr. 123/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005768) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erzeugung-und-vermarktung-von-bruteiern-und-kueken.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erzeugung-und-vermarktung-von-bruteiern-und-kueken.md)
 
 ## § 1 Erzeugung und Vermarktung von Bruteiern und Küken von Hausgeflügel
 **Geltungsbereich**

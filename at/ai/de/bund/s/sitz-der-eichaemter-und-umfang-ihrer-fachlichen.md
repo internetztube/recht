@@ -1,6 +1,6 @@
 # Sitz der Eichämter und Umfang ihrer fachlichen Befugnisse
 
-Ordinance, first published BGBl. II Nr. 390/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012694) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sitz-der-eichaemter-und-umfang-ihrer-fachlichen.md)
+Ordinance, first published BGBl. II Nr. 390/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012694) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sitz-der-eichaemter-und-umfang-ihrer-fachlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sitz-der-eichaemter-und-umfang-ihrer-fachlichen.md)
 
 ## § 1 Sitz der Eichämter und Umfang ihrer fachlichen Befugnisse
 § 1. Der Sitz der Eichämter wird wie folgt bestimmt:

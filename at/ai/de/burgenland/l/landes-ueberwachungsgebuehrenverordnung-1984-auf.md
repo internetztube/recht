@@ -1,6 +1,6 @@
 # Landes-Überwachungsgebührenverordnung 1984, Aufhebung (LANDES-UEBERWACHUNGSGEBUEHRENVERORDNUNG-1984-AUF)
 
-State law, first published LGBl. Nr. 10/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landes-ueberwachungsgebuehrenverordnung-1984-auf.md)
+State law, first published LGBl. Nr. 10/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001163) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landes-ueberwachungsgebuehrenverordnung-1984-auf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landes-ueberwachungsgebuehrenverordnung-1984-auf.md)
 
 ## § 1 LANDES-UEBERWACHUNGSGEBUEHRENVERORDNUNG-1984-AUF
 **§ 1**

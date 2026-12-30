@@ -1,6 +1,6 @@
 # Burgenländische Pflegegebührenverordnung 2026 (PFLEGEGEBUEHRENVERORDNUNG-2026)
 
-State law, first published LGBl. Nr. 36/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001575) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/pflegegebuehrenverordnung-2026.md)
+State law, first published LGBl. Nr. 36/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001575) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/pflegegebuehrenverordnung-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/pflegegebuehrenverordnung-2026.md)
 
 ## § 1 PFLEGEGEBUEHRENVERORDNUNG-2026
 **§ 1**

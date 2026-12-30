@@ -1,6 +1,6 @@
 # Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 
-Ordinance, first published BGBl. Nr. 1027/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012455) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausnahmen-vom-nachtfahrverbot-fuer-fahrten-im.md)
+Ordinance, first published BGBl. Nr. 1027/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012455) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausnahmen-vom-nachtfahrverbot-fuer-fahrten-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausnahmen-vom-nachtfahrverbot-fuer-fahrten-im.md)
 
 ## § 1 Ausnahmen vom Nachtfahrverbot für Fahrten im Rahmen des Kombinierten Verkehrs
 § 1. (1) Vom Nachtfahrverbot des § 42 Abs. 6 StVO sind Fahrten im Rahmen des Kombinierten Verkehrs im Sinne des § 2 Z 40 KFG 1967 zu und von den nachstehend angeführten Bahnhöfen und Häfen auf folgenden Straßen und Straßenstrecken in beiden Fahrtrichtungen ausgenommen:

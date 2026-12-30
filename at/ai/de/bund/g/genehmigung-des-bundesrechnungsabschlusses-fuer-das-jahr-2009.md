@@ -1,6 +1,6 @@
 # Genehmigung des Bundesrechnungsabschlusses für das Jahr 2009
 
-Federal act, first published BGBl. I Nr. 87/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006967) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2009.md)
+Federal act, first published BGBl. I Nr. 87/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006967) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2009.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2009.md)
 
 ## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 2009
 Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluss für das Jahr 2009 wird die Genehmigung erteilt.

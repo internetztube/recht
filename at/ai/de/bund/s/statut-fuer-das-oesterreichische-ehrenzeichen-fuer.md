@@ -1,6 +1,6 @@
 # Statut für das Österreichische Ehrenzeichen für Wissenschaft und Kunst und das Österreichische Ehrenkreuz für Wissenschaft und Kunst
 
-Ordinance, first published BGBl. II Nr. 37/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012522) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statut-fuer-das-oesterreichische-ehrenzeichen-fuer.md)
+Ordinance, first published BGBl. II Nr. 37/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012522) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statut-fuer-das-oesterreichische-ehrenzeichen-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statut-fuer-das-oesterreichische-ehrenzeichen-fuer.md)
 
 ## § 1 Statut für das Österreichische Ehrenzeichen für Wissenschaft und Kunst und das Österreichische Ehrenkreuz für Wissenschaft und Kunst
 § 1. (1) Aufgaben der bzw. des Vorsitzenden der Kurien für die Verleihung des Österreichischen Ehrenzeichens für Wissenschaft und Kunst, die Art der Abstimmung innerhalb der Kurien und die Protokollführung sind nach den Bestimmungen der Anlage durchzuführen.

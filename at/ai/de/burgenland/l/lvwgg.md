@@ -1,6 +1,6 @@
 # Burgenländisches Landesverwaltungsgerichtsgesetz (Bgld. LVwGG)
 
-State law, first published LGBl. Nr. 44/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000946) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lvwgg.md)
+State law, first published LGBl. Nr. 44/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000946) · [earlier versions (39)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lvwgg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lvwgg.md)
 
 Open the part you need:
 

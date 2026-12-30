@@ -1,6 +1,6 @@
 # Standortverordnung (Standort-V)
 
-Ordinance, first published BGBl. II Nr. 216/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013248) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/standort-v.md)
+Ordinance, first published BGBl. II Nr. 216/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013248) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standort-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/standort-v.md)
 
 ## § 1 Standort-V
 **Zweck**

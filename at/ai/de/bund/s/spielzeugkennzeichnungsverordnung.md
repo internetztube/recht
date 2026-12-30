@@ -1,6 +1,6 @@
 # Spielzeugkennzeichnungsverordnung
 
-Ordinance, first published BGBl. Nr. 1029/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003278) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/spielzeugkennzeichnungsverordnung.md)
+Ordinance, first published BGBl. Nr. 1029/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003278) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/spielzeugkennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/spielzeugkennzeichnungsverordnung.md)
 
 ## § 1 Spielzeugkennzeichnungsverordnung
 § 1. (1) Spielzeug im Sinne der Spielzeugverordnung, BGBl. II Nr. 203/2011, darf im Inland nur gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden, wenn es nach den Bestimmungen dieser Verordnung gekennzeichnet ist.

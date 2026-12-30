@@ -1,6 +1,6 @@
 # E-Government-Bereichsabgrenzungsverordnung (E-Gov-BerAbgrV)
 
-Ordinance, first published BGBl. II Nr. 289/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003476) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-gov-berabgrv.md)
+Ordinance, first published BGBl. II Nr. 289/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003476) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-gov-berabgrv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/e-gov-berabgrv.md)
 
 ## § 1 E-Gov-BerAbgrV
 **Zuordnung von Datenanwendungen**

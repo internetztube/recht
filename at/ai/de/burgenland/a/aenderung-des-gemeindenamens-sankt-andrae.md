@@ -1,6 +1,6 @@
 # Änderung des Gemeindenamens Sankt Andrä bei Frauenkirchen in Sankt Andrä am Zicksee (AENDERUNG-DES-GEMEINDENAMENS-SANKT-ANDRAE)
 
-State law, first published LGBl. Nr. 33/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000429) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-des-gemeindenamens-sankt-andrae.md)
+State law, first published LGBl. Nr. 33/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000429) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-des-gemeindenamens-sankt-andrae.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-des-gemeindenamens-sankt-andrae.md)
 
 ## § 1 AENDERUNG-DES-GEMEINDENAMENS-SANKT-ANDRAE
 **§ 1**

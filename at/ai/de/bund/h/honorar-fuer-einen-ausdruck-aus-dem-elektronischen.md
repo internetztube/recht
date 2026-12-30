@@ -1,6 +1,6 @@
 # Honorar für einen Ausdruck aus dem Elektronischen Impfpass bzw. die Ausstellung eines Impfzertifikats
 
-Ordinance, first published BGBl. II Nr. 288/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/honorar-fuer-einen-ausdruck-aus-dem-elektronischen.md)
+Ordinance, first published BGBl. II Nr. 288/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011583) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/honorar-fuer-einen-ausdruck-aus-dem-elektronischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/honorar-fuer-einen-ausdruck-aus-dem-elektronischen.md)
 
 ## § 1 Honorar für einen Ausdruck aus dem Elektronischen Impfpass bzw. die Ausstellung eines Impfzertifikats
 **Voraussetzung für die Abrechenbarkeit**

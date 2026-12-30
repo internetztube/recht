@@ -1,6 +1,6 @@
 # Zivilluftfahrt-Vorfall- und Notfall-Maßnahmen-Verordnung (ZNV)
 
-Ordinance, first published BGBl. II Nr. 318/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005536) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/znv.md)
+Ordinance, first published BGBl. II Nr. 318/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005536) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/znv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/znv.md)
 
 Open the part you need:
 

@@ -1,0 +1,11 @@
+# Veräußerung von unbeweglichem Bundesvermögen: earlier versions
+
+[Veräußerung von unbeweglichem Bundesvermögen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-von-unbeweglichem-bundesvermoegen-20006221.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006221&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2016-12-21 (BGBl. I Nr. 109/2016): [Veräußerung von unbeweglichem Bundesvermögen as it stood](https://raw.githubusercontent.com/internetztube/recht/e10a71bb4685bfc0c2d8caac3c5d9fb7516fa9d8/at/law/de/bund/v/veraeusserung-von-unbeweglichem-bundesvermoegen-20006221.md)
+- from 2009-03-07 (BGBl. I Nr. 9/2009): [Veräußerung von unbeweglichem Bundesvermögen as it stood](https://raw.githubusercontent.com/internetztube/recht/ff9be336cceb9a53440667a67a76bc5c29dd15a5/at/law/de/bund/v/veraeusserung-von-unbeweglichem-bundesvermoegen-20006221.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

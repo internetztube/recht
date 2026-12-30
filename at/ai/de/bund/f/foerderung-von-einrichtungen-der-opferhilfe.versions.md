@@ -1,0 +1,10 @@
+# Förderung von Einrichtungen der Opferhilfe: earlier versions
+
+[Förderung von Einrichtungen der Opferhilfe, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foerderung-von-einrichtungen-der-opferhilfe.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010324&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2000-01-01 (BGBl. I Nr. 55/1999): [Förderung von Einrichtungen der Opferhilfe as it stood](https://raw.githubusercontent.com/internetztube/recht/97601bdf0ed13d18c1372af46495e6e83928ee5d/at/law/de/bund/f/foerderung-von-einrichtungen-der-opferhilfe.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

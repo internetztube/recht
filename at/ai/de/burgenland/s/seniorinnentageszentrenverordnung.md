@@ -1,6 +1,6 @@
 # Burgenländische SeniorInnentageszentrenverordnung (SENIORINNENTAGESZENTRENVERORDNUNG)
 
-State law, first published LGBl. Nr. 72/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001291) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/seniorinnentageszentrenverordnung.md)
+State law, first published LGBl. Nr. 72/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001291) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/seniorinnentageszentrenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/seniorinnentageszentrenverordnung.md)
 
 ## § 1 SENIORINNENTAGESZENTRENVERORDNUNG
 **§ 1**

@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen der Gemeinde Neutal und der Marktgemeinde Unterfrauenhaid (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1088)
 
-State law, first published LGBl. Nr. 77/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001088) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1088.md)
+State law, first published LGBl. Nr. 77/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001088) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1088.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1088.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1088
 **§ 1**

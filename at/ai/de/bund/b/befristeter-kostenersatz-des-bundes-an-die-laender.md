@@ -1,6 +1,6 @@
 # Befristeter Kostenersatz des Bundes an die Länder für finanzielle Aufwendungen als Teuerungsausgleich im Rahmen der Grundversorgung
 
-Federal act, first published BGBl. I Nr. 28/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012207) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befristeter-kostenersatz-des-bundes-an-die-laender.md)
+Federal act, first published BGBl. I Nr. 28/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012207) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befristeter-kostenersatz-des-bundes-an-die-laender.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befristeter-kostenersatz-des-bundes-an-die-laender.md)
 
 ## § 1 Befristeter Kostenersatz des Bundes an die Länder für finanzielle Aufwendungen als Teuerungsausgleich im Rahmen der Grundversorgung
 **Befristeter Kostenersatz**

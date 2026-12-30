@@ -1,6 +1,6 @@
 # Kostenvergütungsverordnung
 
-Ordinance, first published BGBl. II Nr. 429/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000228) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kostenverguetungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 429/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000228) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kostenverguetungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kostenverguetungsverordnung.md)
 
 ## § 1 Kostenvergütungsverordnung
 § 1. Den Gebietskrankenkassen, der Versicherungsanstalt der österreichischen Eisenbahnen, der Versicherungsanstalt des österreichischen Bergbaues und der Versicherungsanstalt öffentlich Bediensteter gebührt

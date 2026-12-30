@@ -1,6 +1,6 @@
 # Wiederherstellung des österreichischen Testamentsrechtes
 
-Federal act, first published BGBl. Nr. 30/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001890) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wiederherstellung-des-oesterreichischen.md)
+Federal act, first published BGBl. Nr. 30/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001890) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiederherstellung-des-oesterreichischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wiederherstellung-des-oesterreichischen.md)
 
 ## § 1 Wiederherstellung des österreichischen Testamentsrechtes
 § 1. (1) Das Gesetz über die Errichtung von Testamenten und Erbverträgen vom 31. Juli 1938, Deutsches R. G. Bl. I S. 973 (G. Bl. f. d. L. Ö. Nr. 346/1938) wird, soweit es in der Republik Österreich noch in Geltung steht, aufgehoben.

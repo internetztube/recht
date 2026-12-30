@@ -1,6 +1,6 @@
 # Umstellung der Urkundensammlung des Grundbuchs des Bezirksgerichtes Innere Stadt Wien
 
-Ordinance, first published BGBl. II Nr. 387/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004434) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umstellung-der-urkundensammlung-des-grundbuchs-des-bezirksgerichtes-innere-stadt.md)
+Ordinance, first published BGBl. II Nr. 387/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004434) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umstellung-der-urkundensammlung-des-grundbuchs-des-bezirksgerichtes-innere-stadt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umstellung-der-urkundensammlung-des-grundbuchs-des-bezirksgerichtes-innere-stadt.md)
 
 ## § 1 Umstellung der Urkundensammlung des Grundbuchs des Bezirksgerichtes Innere Stadt Wien
 § 1. Die Umstellung der Urkundensammlung des Grundbuchs des Bezirksgerichtes Innere Stadt Wien auf automationsunterstützte Datenverarbeitung wird für diejenigen Urkunden angeordnet, die mit nach dem 31. Oktober 2005 einlangenden Grundbuchsanträgen vorgelegt werden.

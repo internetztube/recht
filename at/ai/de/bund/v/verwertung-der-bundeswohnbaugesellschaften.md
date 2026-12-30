@@ -1,6 +1,6 @@
 # Verwertung der Bundeswohnbaugesellschaften
 
-Federal act, first published BGBl. I Nr. 46/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002836) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwertung-der-bundeswohnbaugesellschaften.md)
+Federal act, first published BGBl. I Nr. 46/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002836) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwertung-der-bundeswohnbaugesellschaften.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verwertung-der-bundeswohnbaugesellschaften.md)
 
 ## § 1 Verwertung der Bundeswohnbaugesellschaften
 **Bundesgesetz betreffend Verwertung der Bundeswohnbaugesellschaften**

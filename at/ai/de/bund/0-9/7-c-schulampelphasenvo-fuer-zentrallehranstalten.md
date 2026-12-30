@@ -1,6 +1,6 @@
 # 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 
-Ordinance, first published BGBl. II Nr. 450/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011310) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/7-c-schulampelphasenvo-fuer-zentrallehranstalten.md)
+Ordinance, first published BGBl. II Nr. 450/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011310) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/7-c-schulampelphasenvo-fuer-zentrallehranstalten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/7-c-schulampelphasenvo-fuer-zentrallehranstalten.md)
 
 ## § 1 7. C-SchulampelphasenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten
 **Ampelphase „Gelb“**

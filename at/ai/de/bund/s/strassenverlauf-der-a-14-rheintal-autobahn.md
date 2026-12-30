@@ -1,6 +1,6 @@
 # Straßenverlauf der A 14 Rheintal Autobahn – Bauvorhaben „Pfändertunnel“
 
-Ordinance, first published BGBl. II Nr. 405/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004443) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassenverlauf-der-a-14-rheintal-autobahn.md)
+Ordinance, first published BGBl. II Nr. 405/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004443) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassenverlauf-der-a-14-rheintal-autobahn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassenverlauf-der-a-14-rheintal-autobahn.md)
 
 ## Art. 1 Straßenverlauf der A 14 Rheintal Autobahn – Bauvorhaben „Pfändertunnel“
 Der Straßenverlauf der A 14 Rheintal Autobahn wird im Bereich der Gemeinden Bregenz, Lochau und Kennelbach wie folgt bestimmt:

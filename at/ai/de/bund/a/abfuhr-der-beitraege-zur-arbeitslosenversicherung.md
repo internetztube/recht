@@ -1,6 +1,6 @@
 # Abfuhr der Beiträge zur Arbeitslosenversicherung für Strafgefangene
 
-Ordinance, first published BGBl. Nr. 61/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008899) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abfuhr-der-beitraege-zur-arbeitslosenversicherung.md)
+Ordinance, first published BGBl. Nr. 61/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008899) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abfuhr-der-beitraege-zur-arbeitslosenversicherung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abfuhr-der-beitraege-zur-arbeitslosenversicherung.md)
 
 ## § 1 Abfuhr der Beiträge zur Arbeitslosenversicherung für Strafgefangene
 § 1. Die Dienststellen der Justiz haben die Beiträge zur Arbeitslosenversicherung über eine zentrale Stelle monatlich summarisch auf Grund der in den einzelnen Vergütungsstufen zurückgelegten Versicherungszeiten mit der Niederösterreichischen Gebietskrankenkasse abzurechnen.

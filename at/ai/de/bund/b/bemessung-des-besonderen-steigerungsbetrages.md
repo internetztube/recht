@@ -1,6 +1,6 @@
 # Bemessung des besonderen Steigerungsbetrages
 
-Ordinance, first published BGBl. II Nr. 64/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009493) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bemessung-des-besonderen-steigerungsbetrages.md)
+Ordinance, first published BGBl. II Nr. 64/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009493) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bemessung-des-besonderen-steigerungsbetrages.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bemessung-des-besonderen-steigerungsbetrages.md)
 
 ## § 1 Bemessung des besonderen Steigerungsbetrages
 § 1. Als Faktoren im Sinne der §§ 248 Abs. 4 ASVG, 141 Abs. 6 GSVG und 132 Abs. 6 BSVG werden die in der Anlage genannten Werte festgesetzt.

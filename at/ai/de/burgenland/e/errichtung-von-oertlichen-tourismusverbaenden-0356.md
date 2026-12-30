@@ -1,6 +1,6 @@
 # Errichtung von örtlichen Tourismusverbänden (ERRICHTUNG-VON-OERTLICHEN-TOURISMUSVERBAENDEN-0356)
 
-State law, first published LGBl. Nr. 99/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-von-oertlichen-tourismusverbaenden-0356.md)
+State law, first published LGBl. Nr. 99/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000356) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-von-oertlichen-tourismusverbaenden-0356.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-von-oertlichen-tourismusverbaenden-0356.md)
 
 ## § 1 ERRICHTUNG-VON-OERTLICHEN-TOURISMUSVERBAENDEN-0356
 | Gemeinde | Ortsklasse |

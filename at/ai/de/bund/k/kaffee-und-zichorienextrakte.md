@@ -1,6 +1,6 @@
 # Kaffee- und Zichorienextrakte
 
-Ordinance, first published BGBl. II Nr. 391/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001036) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kaffee-und-zichorienextrakte.md)
+Ordinance, first published BGBl. II Nr. 391/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001036) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kaffee-und-zichorienextrakte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kaffee-und-zichorienextrakte.md)
 
 ## § 1 Kaffee- und Zichorienextrakte
 **Geltungsbereich**

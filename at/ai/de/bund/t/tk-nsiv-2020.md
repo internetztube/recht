@@ -1,6 +1,6 @@
 # Telekom-Netzsicherheitsverordnung 2020 (TK-NSiV 2020)
 
-Ordinance, first published BGBl. II Nr. 301/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011212) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tk-nsiv-2020.md)
+Ordinance, first published BGBl. II Nr. 301/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011212) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tk-nsiv-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tk-nsiv-2020.md)
 
 ## § 1 TK-NSiV 2020
 **Zweck und Anwendungsbereich**

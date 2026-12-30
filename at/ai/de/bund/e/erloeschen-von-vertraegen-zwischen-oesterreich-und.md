@@ -1,6 +1,6 @@
 # Erlöschen von Verträgen zwischen Österreich und DDR
 
-Notice, first published BGBl. Nr. 220/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001337) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erloeschen-von-vertraegen-zwischen-oesterreich-und.md)
+Notice, first published BGBl. Nr. 220/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001337) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erloeschen-von-vertraegen-zwischen-oesterreich-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erloeschen-von-vertraegen-zwischen-oesterreich-und.md)
 
 ## Art. 1 Erlöschen von Verträgen zwischen Österreich und DDR
 Das Auswärtige Amt der Bundesrepublik Deutschland hat mit Note 50 A - 505.22 DDR/Ost vom 10. Juni 1992 festgestellt, daß die nachstehend angeführten völkerrechtlichen Verträge zwischen Österreich und der Deutschen Demokratischen Republik mit Herstellung der Einheit Deutschlands am 3. Oktober 1990 erloschen sind:

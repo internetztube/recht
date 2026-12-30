@@ -1,6 +1,6 @@
 # Pfandbrief-Meldeverordnung (PB-MV)
 
-Ordinance, first published BGBl. II Nr. 355/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012020) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pb-mv.md)
+Ordinance, first published BGBl. II Nr. 355/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012020) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pb-mv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pb-mv.md)
 
 ## § 1 PB-MV
 **1. Abschnitt**

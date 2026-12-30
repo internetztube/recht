@@ -1,6 +1,6 @@
 # Überleitungsregelungen über die Errichtung des Landesverwaltungsgerichtes Burgenland, Aufhebung (UEBERLEITUNGSREGELUNGEN-UEBER-DIE-ERRICHTUNG-DES)
 
-State law, first published LGBl. Nr. 21/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001024) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/ueberleitungsregelungen-ueber-die-errichtung-des.md)
+State law, first published LGBl. Nr. 21/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001024) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/ueberleitungsregelungen-ueber-die-errichtung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/ueberleitungsregelungen-ueber-die-errichtung-des.md)
 
 ## § 1 UEBERLEITUNGSREGELUNGEN-UEBER-DIE-ERRICHTUNG-DES
 **§ 1**

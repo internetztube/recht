@@ -1,6 +1,6 @@
 # Schulbau- und Einrichtungsverordnung (SCHULBAU-UND-EINRICHTUNGSVERORDNUNG)
 
-State law, first published LGBl. Nr. 50/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000209) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schulbau-und-einrichtungsverordnung.md)
+State law, first published LGBl. Nr. 50/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000209) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schulbau-und-einrichtungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schulbau-und-einrichtungsverordnung.md)
 
 Open the part you need:
 

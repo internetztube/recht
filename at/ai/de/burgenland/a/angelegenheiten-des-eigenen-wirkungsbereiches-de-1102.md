@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Moschendorf aus dem Bereich der örtlichen Baupolizei (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1102)
 
-State law, first published LGBl. Nr. 27/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1102.md)
+State law, first published LGBl. Nr. 27/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001102) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1102.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1102.md)
 
 ## Art. 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1102
 - 1. Erteilung von Baubewilligungen und Benützungsbewilligungen in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baus der gewerbebehördlichen Genehmigungspflicht unterliegt;

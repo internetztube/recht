@@ -1,6 +1,6 @@
 # Bemessungsgrundlage für die Berechnung der Windkraft- und Photovoltaikabgabe (BEMESSUNGSGRUNDLAGE-FUER-DIE-BERECHNUNG-DER)
 
-State law, first published LGBl. Nr. 47/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bemessungsgrundlage-fuer-die-berechnung-der.md)
+State law, first published LGBl. Nr. 47/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001418) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bemessungsgrundlage-fuer-die-berechnung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bemessungsgrundlage-fuer-die-berechnung-der.md)
 
 ## § 1 BEMESSUNGSGRUNDLAGE-FUER-DIE-BERECHNUNG-DER
 **§ 1**

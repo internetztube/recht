@@ -1,6 +1,6 @@
 # Systemsicherheit von Zahlungssystemen
 
-Ordinance, first published BGBl. II Nr. 198/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012300) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/systemsicherheit-von-zahlungssystemen.md)
+Ordinance, first published BGBl. II Nr. 198/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012300) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/systemsicherheit-von-zahlungssystemen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/systemsicherheit-von-zahlungssystemen.md)
 
 ## § 1 Systemsicherheit von Zahlungssystemen
 **1. Teil**

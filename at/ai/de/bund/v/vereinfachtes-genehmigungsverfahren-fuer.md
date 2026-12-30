@@ -1,6 +1,6 @@
 # Vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 
-Ordinance, first published BGBl. Nr. 850/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007570) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vereinfachtes-genehmigungsverfahren-fuer.md)
+Ordinance, first published BGBl. Nr. 850/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007570) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vereinfachtes-genehmigungsverfahren-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vereinfachtes-genehmigungsverfahren-fuer.md)
 
 ## § 1 Vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 § 1. Folgende Arten von Betriebsanlagen sind dem vereinfachten Verfahren gemäß § 359b Abs. 1 GewO 1994 zu unterziehen:

@@ -1,6 +1,6 @@
 # Teilweise Aussetzung des Abkommens zwischen Österreich und der Türkei über die Aufhebung des Sichtvermerkszwanges durch die Türkei
 
-Notice, first published BGBl. Nr. 269/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005715) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/teilweise-aussetzung-des-abkommens-zwischen.md)
+Notice, first published BGBl. Nr. 269/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005715) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/teilweise-aussetzung-des-abkommens-zwischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/teilweise-aussetzung-des-abkommens-zwischen.md)
 
 ## Art. 1 Teilweise Aussetzung des Abkommens zwischen Österreich und der Türkei über die Aufhebung des Sichtvermerkszwanges durch die Türkei
 (Übersetzung)

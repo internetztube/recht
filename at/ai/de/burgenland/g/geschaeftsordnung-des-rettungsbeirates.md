@@ -1,6 +1,6 @@
 # Geschäftsordnung des Rettungsbeirates (GESCHAEFTSORDNUNG-DES-RETTUNGSBEIRATES)
 
-State law, first published LGBl. Nr. 74/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000438) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftsordnung-des-rettungsbeirates.md)
+State law, first published LGBl. Nr. 74/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000438) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftsordnung-des-rettungsbeirates.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftsordnung-des-rettungsbeirates.md)
 
 ## § 1 GESCHAEFTSORDNUNG-DES-RETTUNGSBEIRATES
 **§ 1**

@@ -1,6 +1,6 @@
 # Befugnis zur Vornahme medizinisch-diagnostischer Untersuchungen und die hiebei und bei Arbeiten mit Krankheitserregern zu beobachtenden Vorsichtsmaßnahmen
 
-Ordinance, first published BGBl. Nr. 63/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010254) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befugnis-zur-vornahme-medizinisch-diagnostischer.md)
+Ordinance, first published BGBl. Nr. 63/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010254) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befugnis-zur-vornahme-medizinisch-diagnostischer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befugnis-zur-vornahme-medizinisch-diagnostischer.md)
 
 ## § 1 Befugnis zur Vornahme medizinisch-diagnostischer Untersuchungen und die hiebei und bei Arbeiten mit Krankheitserregern zu beobachtenden Vorsichtsmaßnahmen
 **I. Allgemeine Bestimmungen.**

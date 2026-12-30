@@ -1,0 +1,10 @@
+# VfGH-Ausspruch, dass Wortfolgen in § 1 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren: earlier versions
+
+[VfGH-Ausspruch, dass Wortfolgen in § 1 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-1-der.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011528&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2021-04-24 (BGBl. II Nr. 184/2021): [VfGH-Ausspruch, dass Wortfolgen in § 1 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren as it stood](https://raw.githubusercontent.com/internetztube/recht/3af0a04f55d4296d366021699f668153675bdf6e/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-1-der.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

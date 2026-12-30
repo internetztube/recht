@@ -1,6 +1,6 @@
 # IUU-Fischerei-Verordnung
 
-Ordinance, first published BGBl. II Nr. 382/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006544) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/iuu-fischerei-verordnung.md)
+Ordinance, first published BGBl. II Nr. 382/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006544) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/iuu-fischerei-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/iuu-fischerei-verordnung.md)
 
 ## § 1 IUU-Fischerei-Verordnung
 **Geltungsbereich**

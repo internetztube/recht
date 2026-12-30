@@ -1,6 +1,6 @@
 # Naturschutzgebiet „Siegendorfer Pußta, Heide und Rochus“ (NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND)
 
-State law, first published LGBl. Nr. 77/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001534) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturschutzgebiet-siegendorfer-pussta-heide-und.md)
+State law, first published LGBl. Nr. 77/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001534) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturschutzgebiet-siegendorfer-pussta-heide-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturschutzgebiet-siegendorfer-pussta-heide-und.md)
 
 ## § 1 NATURSCHUTZGEBIET-SIEGENDORFER-PUSSTA-HEIDE-UND
 **§ 1**

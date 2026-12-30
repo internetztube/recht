@@ -1,6 +1,6 @@
 # Verordnung optische Strahlung Bund (B-VOPST)
 
-Ordinance, first published BGBl. II Nr. 291/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007444) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-vopst.md)
+Ordinance, first published BGBl. II Nr. 291/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007444) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-vopst.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-vopst.md)
 
 ## § 1 B-VOPST
 **Anwendungsbereich**

@@ -1,6 +1,6 @@
 # Arzneiwareneinfuhrgesetz 2002
 
-Federal act, first published BGBl. I Nr. 28/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001742) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arzneiwareneinfuhrgesetz-2002.md)
+Federal act, first published BGBl. I Nr. 28/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001742) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arzneiwareneinfuhrgesetz-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arzneiwareneinfuhrgesetz-2002.md)
 
 ## § 2 Arzneiwareneinfuhrgesetz 2002
 **Einfuhrbewilligung und Meldung**

@@ -1,6 +1,6 @@
 # Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 
-Ordinance, first published BGBl. II Nr. 258/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007412) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitsmanagement-fuer-die.md)
+Ordinance, first published BGBl. II Nr. 258/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007412) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitsmanagement-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitsmanagement-fuer-die.md)
 
 ## § 1 Sicherheitsmanagement für die Straßenverkehrsinfrastruktur
 **Berücksichtigung der Bedürfnisse ungeschützter Verkehrsteilnehmer**

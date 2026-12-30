@@ -1,6 +1,6 @@
 # Wirtschaftsgüter, deren Anschaffung oder Herstellung für Zwecke des Investitionsfreibetrags dem Bereich Ökologisierung zuzuordnen ist (Öko-IFB-VO)
 
-Ordinance, first published BGBl. II Nr. 155/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012269) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oeko-ifb-vo.md)
+Ordinance, first published BGBl. II Nr. 155/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012269) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeko-ifb-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oeko-ifb-vo.md)
 
 ## § 1 Öko-IFB-VO
 § 1. (1) Der Investitionsfreibetrag beträgt nach Maßgabe des § 11 EStG 1988 15% für Wirtschaftsgüter, deren Anschaffung oder Herstellung dem Bereich Ökologisierung zuzuordnen ist (Öko-IFB).

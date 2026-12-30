@@ -1,6 +1,6 @@
 # VO Ausfallsbonus II
 
-Ordinance, first published BGBl. II Nr. 342/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011621) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-ausfallsbonus-ii.md)
+Ordinance, first published BGBl. II Nr. 342/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011621) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-ausfallsbonus-ii.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-ausfallsbonus-ii.md)
 
 Open the part you need:
 

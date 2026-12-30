@@ -1,6 +1,6 @@
 # Hochschul-Qualitätssicherungsagenturenverordnung 2015
 
-Ordinance, first published BGBl. II Nr. 47/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009110) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hochschul-qualitaetssicherungsagenturenverordnung.md)
+Ordinance, first published BGBl. II Nr. 47/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009110) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hochschul-qualitaetssicherungsagenturenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hochschul-qualitaetssicherungsagenturenverordnung.md)
 
 ## § 1 Hochschul-Qualitätssicherungsagenturenverordnung 2015
 § 1. Nachstehende Qualitätssicherungsagenturen sind berechtigt, Audits an Universitäten und Fachhochschulen gemäß § 22 Abs. 2 HS-QSG durchzuführen:

@@ -1,6 +1,6 @@
 # Mitteilungen gemäß § 109a EStG 1988
 
-Ordinance, first published BGBl. II Nr. 417/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001654) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mitteilungen-gemaess-par-109a-estg-1988.md)
+Ordinance, first published BGBl. II Nr. 417/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001654) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mitteilungen-gemaess-par-109a-estg-1988.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mitteilungen-gemaess-par-109a-estg-1988.md)
 
 ## § 1 Mitteilungen gemäß § 109a EStG 1988
 § 1. (1) Unternehmer sowie Körperschaften des öffentlichen und privaten Rechts haben für folgende natürliche Personen und Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit die in § 109a Abs. 1 Z 1 bis 4 EStG 1988 genannten Daten mitzuteilen, soweit diese die folgenden Leistungen außerhalb eines Dienstverhältnisses (§ 47 EStG 1988) erbringen:

@@ -1,6 +1,6 @@
 # Übergangsbestimmungen für das COVID-19-Maßnahmengesetz
 
-Federal act, first published BGBl. I Nr. 69/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012308) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebergangsbestimmungen-fuer-das-covid-19.md)
+Federal act, first published BGBl. I Nr. 69/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012308) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebergangsbestimmungen-fuer-das-covid-19.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebergangsbestimmungen-fuer-das-covid-19.md)
 
 ## § 1 Übergangsbestimmungen für das COVID-19-Maßnahmengesetz
 § 1. Die Bestimmungen des COVID-19-Maßnahmengesetzes – COVID-19-MG, BGBl. I Nr. 12/2020 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2022, sind auf Sachverhalte, die sich bis zum Ablauf des 30. Juni 2023 ereignet haben, weiterhin anwendbar.

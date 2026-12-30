@@ -1,6 +1,6 @@
 # Lebensmittelgutachterverordnung
 
-Ordinance, first published BGBl. II Nr. 161/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011042) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lebensmittelgutachterverordnung.md)
+Ordinance, first published BGBl. II Nr. 161/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011042) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lebensmittelgutachterverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lebensmittelgutachterverordnung.md)
 
 ## § 1 Lebensmittelgutachterverordnung
 § 1. Personen, die für die eigenverantwortliche Ausarbeitung von Gutachten in der Agentur gemäß § 65 LMSVG herangezogen werden dürfen, müssen die in den §§ 2 bis 4 enthaltenen Voraussetzungen der wissenschaftlichen Berufsvorbildung und praktischen Ausbildung erfüllen.

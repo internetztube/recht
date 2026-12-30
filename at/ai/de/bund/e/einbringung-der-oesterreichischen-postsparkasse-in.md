@@ -1,6 +1,6 @@
 # Einbringung der Österreichischen Postsparkasse in eine Aktiengesellschaft
 
-Federal act, first published BGBl. Nr. 742/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005053) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einbringung-der-oesterreichischen-postsparkasse-in.md)
+Federal act, first published BGBl. Nr. 742/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005053) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einbringung-der-oesterreichischen-postsparkasse-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einbringung-der-oesterreichischen-postsparkasse-in.md)
 
 ## Art. 1 § 1 Einbringung der Österreichischen Postsparkasse in eine Aktiengesellschaft
 **Einbringung**

@@ -1,6 +1,6 @@
 # Höhe der Gebühren für das diagnostische Verfahren (HOEHE-DER-GEBUEHREN-FUER-DAS)
 
-State law, first published LGBl. Nr. 35/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000138) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/hoehe-der-gebuehren-fuer-das.md)
+State law, first published LGBl. Nr. 35/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000138) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hoehe-der-gebuehren-fuer-das.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/hoehe-der-gebuehren-fuer-das.md)
 
 ## § 1 HOEHE-DER-GEBUEHREN-FUER-DAS
 **§ 1**

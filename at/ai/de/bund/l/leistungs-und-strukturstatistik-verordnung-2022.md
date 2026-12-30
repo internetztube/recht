@@ -1,6 +1,6 @@
 # Leistungs- und Strukturstatistik-Verordnung 2022
 
-Ordinance, first published BGBl. II Nr. 305/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011990) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistungs-und-strukturstatistik-verordnung-2022.md)
+Ordinance, first published BGBl. II Nr. 305/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011990) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungs-und-strukturstatistik-verordnung-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistungs-und-strukturstatistik-verordnung-2022.md)
 
 Open the part you need:
 

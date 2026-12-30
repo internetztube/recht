@@ -1,6 +1,6 @@
 # Wappen, Flaggen, Staatsembleme und amtliche Prüfungs- und Gewährzeichen der Republik Island
 
-Notice, first published BGBl. II Nr. 387/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006551) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wappen-flaggen-staatsembleme-und-amtliche.md)
+Notice, first published BGBl. II Nr. 387/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006551) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wappen-flaggen-staatsembleme-und-amtliche.md)
 
 ## § 0 Wappen, Flaggen, Staatsembleme und amtliche Prüfungs- und Gewährzeichen der Republik Island
 *No text in this corpus, open it in RIS.*

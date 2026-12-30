@@ -1,6 +1,6 @@
 # Afrikanischer Entwicklungsfonds - Beitrag (AfEF)
 
-Federal act, first published BGBl. Nr. 690/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004572) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/afef.md)
+Federal act, first published BGBl. Nr. 690/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004572) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/afef.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/afef.md)
 
 ## § 1 AfEF
 § 1. Die Republik Österreich leistet an den Afrikanischen Entwicklungsfonds einen zusätzlichen Beitrag in Höhe von 427 322 472 S.

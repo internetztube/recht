@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße im Bereich der Gemeinden Pians, Grins und Strengen
 
-Ordinance, first published BGBl. II Nr. 317/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012683) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg-schnellstrasse-im-bereich-der.md)
+Ordinance, first published BGBl. II Nr. 317/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012683) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg-schnellstrasse-im-bereich-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg-schnellstrasse-im-bereich-der.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße im Bereich der Gemeinden Pians, Grins und Strengen
 Der Straßenverlauf der S 16 Arlberg Schnellstraße im Bereich der Gemeinden Pians, Grins und Strengen wird wie folgt bestimmt:

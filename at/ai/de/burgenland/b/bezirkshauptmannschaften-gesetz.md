@@ -1,6 +1,6 @@
 # Burgenländisches Bezirkshauptmannschaften-Gesetz (BEZIRKSHAUPTMANNSCHAFTEN-GESETZ)
 
-State law, first published LGBl. Nr. 42/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bezirkshauptmannschaften-gesetz.md)
+State law, first published LGBl. Nr. 42/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001220) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bezirkshauptmannschaften-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bezirkshauptmannschaften-gesetz.md)
 
 ## § 1 BEZIRKSHAUPTMANNSCHAFTEN-GESETZ
 **§ 1**

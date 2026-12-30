@@ -1,6 +1,6 @@
 # Bundeszuschuß zur Waldbrandversicherung
 
-Ordinance, first published BGBl. Nr. 590/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundeszuschuss-zur-waldbrandversicherung.md)
+Ordinance, first published BGBl. Nr. 590/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010377) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundeszuschuss-zur-waldbrandversicherung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundeszuschuss-zur-waldbrandversicherung.md)
 
 ## § 1 Bundeszuschuß zur Waldbrandversicherung
 § 1. Die Höhe des aus Förderungsmitteln des Bundes zu gewährenden Bundeszuschusses beträgt fünfundzwanzig vom Hundert der Waldbrandversicherungsprämie. Allfällige sonstige Zuschüsse haben hiebei unberücksichtigt zu bleiben.

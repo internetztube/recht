@@ -1,6 +1,6 @@
 # Emblem - ,,Registrar of Companies & Official Receiver, Intellectual and Industrial Property Section"
 
-Notice, first published BGBl. II Nr. 338/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004352) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/emblem-registrar-of-companies-official-receiver.md)
+Notice, first published BGBl. II Nr. 338/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004352) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/emblem-registrar-of-companies-official-receiver.md)
 
 ## § 0 Emblem - ,,Registrar of Companies & Official Receiver, Intellectual and Industrial Property Section"
 *No text in this corpus, open it in RIS.*

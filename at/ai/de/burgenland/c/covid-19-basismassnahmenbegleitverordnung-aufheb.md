@@ -1,6 +1,6 @@
 # Burgenländische COVID-19-Basismaßnahmenbegleitverordnung, Aufhebung (COVID-19-BASISMASSNAHMENBEGLEITVERORDNUNG-AUFHEB)
 
-State law, first published LGBl. Nr. 95/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001389) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/c/covid-19-basismassnahmenbegleitverordnung-aufheb.md)
+State law, first published LGBl. Nr. 95/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001389) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/c/covid-19-basismassnahmenbegleitverordnung-aufheb.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/c/covid-19-basismassnahmenbegleitverordnung-aufheb.md)
 
 ## § 1 COVID-19-BASISMASSNAHMENBEGLEITVERORDNUNG-AUFHEB
 **§ 1**

@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Kundmachung gemäß § 16 Abs. 4 des Mietrechtsgesetzes](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-16-abs-4-des-20010316.md) (1 provisions), [Kundmachung gemäß § 16 Abs. 4 des Mietrechtsgesetzes](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-16-abs-4-des.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 167/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010315) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kundmachung-gemaess-par-16-abs-4-des-20010315.md)
+Notice, first published BGBl. Nr. 167/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010315) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-16-abs-4-des-20010315.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kundmachung-gemaess-par-16-abs-4-des-20010315.md)
 
 ## Art. 1 Kundmachung gemäß § 16 Abs. 4 des Mietrechtsgesetzes
 In Z 1 von 22 S auf 24,40 S,

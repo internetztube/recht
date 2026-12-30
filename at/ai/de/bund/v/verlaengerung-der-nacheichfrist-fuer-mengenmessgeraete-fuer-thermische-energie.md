@@ -1,6 +1,6 @@
 # Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 
-Ordinance, first published BGBl. II Nr. 254/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002716) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-nacheichfrist-fuer-mengenmessgeraete-fuer-thermische-energie.md)
+Ordinance, first published BGBl. II Nr. 254/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002716) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-nacheichfrist-fuer-mengenmessgeraete-fuer-thermische-energie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-der-nacheichfrist-fuer-mengenmessgeraete-fuer-thermische-energie.md)
 
 ## § 1 Verlängerung der Nacheichfrist für Mengenmessgeräte für thermische Energie
 § 1. (1) Für die in § 15 Z 5 lit. f des Maß- und Eichgesetzes (MEG), BGBl. Nr. 152/1950, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 72/2017 angeführten Mengenmessgeräte für thermische Energie (im Folgenden kurz als Zähler bezeichnet) wird die dort festgelegte Nacheichfrist

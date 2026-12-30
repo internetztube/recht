@@ -1,6 +1,6 @@
 # Ausschreibung der Wahl zum Nationalrat, Festsetzung des Wahltages und des Stichtages
 
-Ordinance, first published BGBl. II Nr. 169/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012619) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausschreibung-der-wahl-zum-nationalrat-festsetzung.md)
+Ordinance, first published BGBl. II Nr. 169/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012619) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausschreibung-der-wahl-zum-nationalrat-festsetzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausschreibung-der-wahl-zum-nationalrat-festsetzung.md)
 
 ## § 1 Ausschreibung der Wahl zum Nationalrat, Festsetzung des Wahltages und des Stichtages
 § 1. Die Wahl für den Nationalrat wird ausgeschrieben.

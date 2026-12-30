@@ -1,6 +1,6 @@
 # 65. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 384/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010839) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/65-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 384/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010839) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/65-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/65-nachtrag-zum-arzneibuch.md)
 
 ## § 1 65. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des sechsten Nachtrags zum Europäischen Arzneibuch, neunte Ausgabe 2017, Nachtrag 9.6, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

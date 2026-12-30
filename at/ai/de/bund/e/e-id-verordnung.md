@@ -1,6 +1,6 @@
 # E-ID-Verordnung
 
-Ordinance, first published BGBl. II Nr. 181/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011896) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-id-verordnung.md)
+Ordinance, first published BGBl. II Nr. 181/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011896) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-id-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/e-id-verordnung.md)
 
 ## § 1 E-ID-Verordnung
 **Registrierung eines Elektronischen Identitätsnachweises (E-ID)**

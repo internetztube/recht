@@ -1,6 +1,6 @@
 # Aufteilung der Mittel der „Sammelstellen“
 
-Federal act, first published BGBl. Nr. 108/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001662) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufteilung-der-mittel-der-sammelstellen.md)
+Federal act, first published BGBl. Nr. 108/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001662) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufteilung-der-mittel-der-sammelstellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufteilung-der-mittel-der-sammelstellen.md)
 
 ## § 1 Aufteilung der Mittel der „Sammelstellen“
 § 1. Die Geschäftsführung der „Sammelstellen“ (§ 1 und § 3 a des Auffangorganisationengesetzes, BGBl. Nr. 73/1957, in der Fassung der Novelle BGBl. Nr. 285/1958) hat von den den „Sammelstellen“ bei Inkrafttreten dieses Bundesgesetzes zur Verfügung stehenden Mitteln 5 Millionen Schilling für die auf Grund eines besonderen Bundesgesetzes zu regelnden Ansprüche nach § 8 Abs. 3 des Siebenten Rückstellungsgesetzes, BGBl. Nr. 207/1949, abzusondern und bis zu dieser gesetzlichen Regelung gesondert zu verwalten.

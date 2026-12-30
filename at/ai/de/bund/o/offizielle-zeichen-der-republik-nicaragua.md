@@ -1,6 +1,6 @@
 # Offizielle Zeichen der Republik Nicaragua
 
-Notice, first published BGBl. II Nr. 337/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006003) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/offizielle-zeichen-der-republik-nicaragua.md)
+Notice, first published BGBl. II Nr. 337/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006003) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/offizielle-zeichen-der-republik-nicaragua.md)
 
 ## § 0 Offizielle Zeichen der Republik Nicaragua
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # KRAZAF-Abwicklungsgesetz
 
-Federal act, first published BGBl. I Nr. 33/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009547) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krazaf-abwicklungsgesetz.md)
+Federal act, first published BGBl. I Nr. 33/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009547) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krazaf-abwicklungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krazaf-abwicklungsgesetz.md)
 
 ## § 1 KRAZAF-Abwicklungsgesetz
 § 1. Dieses Bundesgesetz dient der Abwicklung des gemäß § 4 des Bundesgesetzes über die Errichtung des Krankenanstalten-Zusammenarbeitsfonds, BGBl. Nr. 700/1991, zuletzt geändert durch BGBl. Nr. 853/1995, errichteten Krankenanstalten-Zusammenarbeitsfonds (im Folgenden: KRAZAF).

@@ -1,6 +1,6 @@
 # Bgld. Verlautbarungsgesetz 2015 (Bgld. VerlautG 2015)
 
-State law, first published LGBl. Nr. 65/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001010) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlautg-2015.md)
+State law, first published LGBl. Nr. 65/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001010) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlautg-2015.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlautg-2015.md)
 
 ## § 1 Bgld. VerlautG 2015
 **I. Abschnitt**

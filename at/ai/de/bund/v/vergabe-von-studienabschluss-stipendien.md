@@ -1,6 +1,6 @@
 # Vergabe von Studienabschluss-Stipendien
 
-Ordinance, first published BGBl. II Nr. 99/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009846) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vergabe-von-studienabschluss-stipendien.md)
+Ordinance, first published BGBl. II Nr. 99/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009846) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vergabe-von-studienabschluss-stipendien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vergabe-von-studienabschluss-stipendien.md)
 
 ## § 1 Vergabe von Studienabschluss-Stipendien
 **Zweck**

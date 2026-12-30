@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 
-Ordinance, first published BGBl. II Nr. 72/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002476) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene.md)
+Ordinance, first published BGBl. II Nr. 72/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002476) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundene Handwerk der Orgelbauer, der Harmonikamacher, der Klaviermacher, der Streich- und Saiteninstrumenteerzeuger, der Holzblasinstrumenteerzeuger und der Blechblasinstrumenteerzeuger
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Orgelbauer (§ 94 Z 52 GewO 1994) als erfüllt anzusehen:

@@ -1,6 +1,6 @@
 # Vereinbarung über die Kinder- und Jugendhilfe (VEREINBARUNG-UEBER-DIE-KINDER-UND)
 
-State law, first published LGBl. Nr. 93/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001245) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vereinbarung-ueber-die-kinder-und.md)
+State law, first published LGBl. Nr. 93/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001245) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vereinbarung-ueber-die-kinder-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vereinbarung-ueber-die-kinder-und.md)
 
 ## Art. 1 VEREINBARUNG-UEBER-DIE-KINDER-UND
 **Artikel 1**

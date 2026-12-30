@@ -1,6 +1,6 @@
 # Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes und der Vorsteuerbeträge der nichtbuchführenden Drogisten
 
-Ordinance, first published BGBl. II Nr. 229/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005148) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-10005148.md)
+Ordinance, first published BGBl. II Nr. 229/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005148) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-10005148.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-10005148.md)
 
 ## § 1 Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes und der Vorsteuerbeträge der nichtbuchführenden Drogisten
 § 1. Für die Ermittlung des Gewinnes und des Abzugs von Vorsteuern bei Betrieben von Drogisten, deren Inhaber hinsichtlich dieser Betriebe weder zur Buchführung verpflichtet sind noch freiwillig Bücher führen, gelten die folgenden Bestimmungen.

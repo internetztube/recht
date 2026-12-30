@@ -1,6 +1,6 @@
 # Überwachungskostenverordnung (ÜKVO)
 
-Ordinance, first published BGBl. II Nr. 322/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003507) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uekvo.md)
+Ordinance, first published BGBl. II Nr. 322/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003507) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uekvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uekvo.md)
 
 ## § 1 ÜKVO
 **1. Abschnitt**
@@ -67,7 +67,7 @@ Version since 2009-09-01 (BGBl. II Nr. 261/2009), [source](https://www.ris.bka.g
   - c) Plandarstellung/Landkarte pro Abfrage Euro 16,00
 Version since 2004-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40054627)
 Decisions (1 of 1):
-- [OGH 12Os93/14i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/03/JJT_20150305_OGH0002_0120OS00093_14I0000_000.md) 2015-03-05: … , dass auch das Bundesministerium für Justiz als Verordnungsgeber weiterhin von der - seinerzeit vom Obersten Gerichtshof zu 13 Os 68/98 ausdrücklich bejahten - Zulässigkeit der Funkzellen-auswertung ausging, weil es in § 7 Z 1 ÜKVO einen Kostenansatz dafür vorsah.
+- [OGH 12Os93/14i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/03/JJT_20150305_OGH0002_0120OS00093_14I0000_000.md) 2015-03-05: … , dass auch das Bundesministerium für Justiz als Verordnungsgeber weiterhin von der - seinerzeit vom Obersten Gerichtshof zu 13 Os 68/98 ausdrücklich bejahten - Zulässigkeit der Funkzellen-auswertung ausging, weil es in § 7 Z 1 ÜKVO …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=%C3%9CKVO%20%C2%A77)
 
 ## § 8 ÜKVO

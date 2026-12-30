@@ -1,6 +1,6 @@
 # Kundmachung über die Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Landtages (KUNDMACHUNG-UEBER-DIE-ZAHL-DER)
 
-State law, first published LGBl. Nr. 109/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kundmachung-ueber-die-zahl-der.md)
+State law, first published LGBl. Nr. 109/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000186) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kundmachung-ueber-die-zahl-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kundmachung-ueber-die-zahl-der.md)
 
 ## § 1 KUNDMACHUNG-UEBER-DIE-ZAHL-DER
 § 1

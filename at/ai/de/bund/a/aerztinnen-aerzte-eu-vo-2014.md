@@ -1,6 +1,6 @@
 # Ärztinnen-/Ärzte-EU-Qualifikationsnachweis-Verordnung 2014 (Ärztinnen-/Ärzte-EU-VO 2014)
 
-Ordinance, first published BGBl. II Nr. 283/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008980) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aerztinnen-aerzte-eu-vo-2014.md)
+Ordinance, first published BGBl. II Nr. 283/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008980) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aerztinnen-aerzte-eu-vo-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aerztinnen-aerzte-eu-vo-2014.md)
 
 Open the part you need:
 

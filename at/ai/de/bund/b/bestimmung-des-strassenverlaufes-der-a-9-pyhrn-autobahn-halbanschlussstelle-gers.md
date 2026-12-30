@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Halbanschlußstelle Gersdorf im Bereich der Marktgemeinde Straß in Steiermark
 
-Ordinance, first published BGBl. Nr. 610/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011724) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-halbanschlussstelle-gers.md)
+Ordinance, first published BGBl. Nr. 610/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011724) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-halbanschlussstelle-gers.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-halbanschlussstelle-gers.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Halbanschlußstelle Gersdorf im Bereich der Marktgemeinde Straß in Steiermark
 Die Halbanschlußstelle Gersdorf der A 9 Pyhrn Autobahn wird im Bereich der Marktgemeinde Straß in Steiermark wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Jennersdorf, Doiber, St. Martin a. d. R. und Gritsch (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-JENNERSD-0477)
 
-State law, first published LGBl. Nr. 30/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000477) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-jennersd-0477.md)
+State law, first published LGBl. Nr. 30/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000477) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-jennersd-0477.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-jennersd-0477.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-JENNERSD-0477
 **§ 1**

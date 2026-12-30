@@ -1,6 +1,6 @@
 # Fernsprechentgeltzuschussverordnung (FEZVO)
 
-Ordinance, first published BGBl. II Nr. 90/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001184) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fezvo.md)
+Ordinance, first published BGBl. II Nr. 90/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001184) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fezvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fezvo.md)
 
 ## § 1 FEZVO
 **Höhe der Zuschussleistung sowie Höhe des als Wohnaufwand anzurechnenden Pauschalbetrages**

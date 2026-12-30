@@ -1,6 +1,6 @@
 # Dienstrechtsverfahrens- und Personalstellenverordnung – BMWA 2008 (DVPV-BMWA 2008)
 
-Ordinance, first published BGBl. II Nr. 22/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005637) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dvpv-bmwa-2008.md)
+Ordinance, first published BGBl. II Nr. 22/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005637) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dvpv-bmwa-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dvpv-bmwa-2008.md)
 
 ## § 1 DVPV-BMWA 2008
 § 1. Im Bereich des Bundesministeriums für Wirtschaft und Arbeit sind als nachgeordnete Dienststellen gemäß § 2 Abs. 2 zweiter Satz DVG (Dienstbehörden erster Instanz)

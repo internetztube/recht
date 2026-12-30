@@ -1,6 +1,6 @@
 # Zweckzuschuss anlässlich der Hochwasserkatastrophe im September 2024
 
-Federal act, first published BGBl. I Nr. 158/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012798) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweckzuschuss-anlaesslich-der.md)
+Federal act, first published BGBl. I Nr. 158/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012798) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweckzuschuss-anlaesslich-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweckzuschuss-anlaesslich-der.md)
 
 ## § 1 Zweckzuschuss anlässlich der Hochwasserkatastrophe im September 2024
 **Zweckzuschuss**

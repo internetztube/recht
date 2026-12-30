@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Druck in Oesterreich“
 
-Federal act, first published BGBl. Nr. 185/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004364) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500.md)
+Federal act, first published BGBl. Nr. 185/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004364) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Druck in Oesterreich“
 § 1. Anläßlich des Jubiläums 500 Jahre Druck in Oesterreich werden ab dem 7. Mai 1982 Scheidemünzen zu 500 Schilling ausgegeben.

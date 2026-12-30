@@ -1,6 +1,6 @@
 # Schiffahrtsverbot, Seebadanlage der Stadtgemeinde Neusiedl am See (SCHIFFAHRTSVERBOT-SEEBADANLAGE-DER-STADTGEMEINDE)
 
-State law, first published LGBl. Nr. 16/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schiffahrtsverbot-seebadanlage-der-stadtgemeinde.md)
+State law, first published LGBl. Nr. 16/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000163) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schiffahrtsverbot-seebadanlage-der-stadtgemeinde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schiffahrtsverbot-seebadanlage-der-stadtgemeinde.md)
 
 ## § 1 SCHIFFAHRTSVERBOT-SEEBADANLAGE-DER-STADTGEMEINDE
 Während der Badesaison (vom 1. Mai bis 30. September) ist das Fahren mit Wasserfahrzeugen jeglicher Art, sowie mit Schwimmkörpern innerhalb des Seebades der Stadtgemeinde Neusiedl am See, das ist der Bereich 37 m vom östlichen Ufer des Segelboothafens (Gendarmeriehafen) bis 40 m vor dem Steg der Bootsvermietung Baumgartner, entlang der Badeanlage bis zu einer Tiefe von 80 m in Richtung offener See, verboten.

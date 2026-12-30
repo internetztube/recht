@@ -1,6 +1,6 @@
 # Durchführung des Europäischen Übereinkommens über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts
 
-Federal act, first published BGBl. I Nr. 112/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002701) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-europaeischen-uebereinkommens.md)
+Federal act, first published BGBl. I Nr. 112/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002701) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-europaeischen-uebereinkommens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-europaeischen-uebereinkommens.md)
 
 ## § 1 Durchführung des Europäischen Übereinkommens über die Anerkennung und Vollstreckung von Entscheidungen über das Sorgerecht für Kinder und die Wiederherstellung des Sorgerechts
 **Zentrale Behörde**

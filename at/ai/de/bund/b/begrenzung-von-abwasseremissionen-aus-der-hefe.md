@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 
-Ordinance, first published BGBl. Nr. 1080/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010860) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/begrenzung-von-abwasseremissionen-aus-der-hefe.md)
+Ordinance, first published BGBl. Nr. 1080/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010860) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begrenzung-von-abwasseremissionen-aus-der-hefe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/begrenzung-von-abwasseremissionen-aus-der-hefe.md)
 
 ## § 1 Begrenzung von Abwasseremissionen aus der Hefe-, Spiritus- und Zitronensäureerzeugung
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.

@@ -1,6 +1,6 @@
 # Versicherungsunternehmen Kapitalanlageverordnung (VU-KAV)
 
-Ordinance, first published BGBl. II Nr. 423/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009401) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vu-kav.md)
+Ordinance, first published BGBl. II Nr. 423/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009401) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vu-kav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vu-kav.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Vertrauenswürdigkeitsprüfungs-Verordnung (VWP-V)
 
-Ordinance, first published BGBl. II Nr. 402/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vwp-v.md)
+Ordinance, first published BGBl. II Nr. 402/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011280) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwp-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vwp-v.md)
 
 ## § 1 VWP-V
 § 1. Die Vertrauenswürdigkeitsprüfung umfasst die Verarbeitung personenbezogener Daten ausschließlich zu den folgenden Themenbereichen:

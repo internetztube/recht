@@ -1,6 +1,6 @@
 # Beschleunigte Zustellung von bei bestimmten Vertretungsbehörden im Ausland beantragten Reisepässen
 
-Ordinance, first published BGBl. II Nr. 98/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009845) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschleunigte-zustellung-von-bei-bestimmten.md)
+Ordinance, first published BGBl. II Nr. 98/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009845) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschleunigte-zustellung-von-bei-bestimmten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschleunigte-zustellung-von-bei-bestimmten.md)
 
 ## § 1 Beschleunigte Zustellung von bei bestimmten Vertretungsbehörden im Ausland beantragten Reisepässen
 § 1. (1) Ein Antragsteller kann vorbehaltlich § 2 im Zuge der Beantragung eines Reisepasses bei der zuständigen Vertretungsbehörde im Ausland erklären, dass er eine beschleunigte Zustellung des beantragten Reisepasses wünscht.

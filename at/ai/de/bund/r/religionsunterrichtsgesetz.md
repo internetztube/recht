@@ -1,6 +1,6 @@
 # Religionsunterrichtsgesetz
 
-Federal act, first published BGBl. Nr. 190/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/religionsunterrichtsgesetz.md)
+Federal act, first published BGBl. Nr. 190/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009217) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/religionsunterrichtsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/religionsunterrichtsgesetz.md)
 
 ## § 1 Religionsunterrichtsgesetz
 § 1. (1) Für alle Schüler, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, ist der Religionsunterricht ihres Bekenntnisses Pflichtgegenstand an den öffentlichen und den mit dem Öffentlichkeitsrecht ausgestatteten

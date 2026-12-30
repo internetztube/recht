@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beruecksichtigung-von-berufspraxiszeiten-fuer-vertragsbedienstete-im-paedagogisc.md) (7 provisions)
 
-Ordinance, first published BGBl. II Nr. 105/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009851) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beruecksichtigung-von-berufspraxiszeiten-fuer.md)
+Ordinance, first published BGBl. II Nr. 105/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009851) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beruecksichtigung-von-berufspraxiszeiten-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beruecksichtigung-von-berufspraxiszeiten-fuer.md)
 
 ## § 1 Berücksichtigung von Berufspraxiszeiten für Vertragsbedienstete im Pädagogischen Dienst
 **Anwendungsbereich und Begriffsbestimmungen**

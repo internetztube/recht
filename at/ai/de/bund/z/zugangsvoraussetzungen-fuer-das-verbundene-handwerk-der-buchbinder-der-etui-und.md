@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundene Handwerk der Buchbinder, der Etui- und Kassettenerzeugung und der Kartonagewarenerzeugung
 
-Ordinance, first published BGBl. II Nr. 34/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002425) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-buchbinder-der-etui-und.md)
+Ordinance, first published BGBl. II Nr. 34/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002425) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-buchbinder-der-etui-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-buchbinder-der-etui-und.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundene Handwerk der Buchbinder, der Etui- und Kassettenerzeugung und der Kartonagewarenerzeugung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Buchbinder (§ 94 Z 8 GewO 1994) als erfüllt anzusehen:

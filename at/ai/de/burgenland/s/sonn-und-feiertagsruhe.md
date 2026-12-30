@@ -1,6 +1,6 @@
 # Sonn- und Feiertagsruhe (SONN-UND-FEIERTAGSRUHE)
 
-State law, first published LGBl. Nr. 11/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000027) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sonn-und-feiertagsruhe.md)
+State law, first published LGBl. Nr. 11/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000027) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sonn-und-feiertagsruhe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sonn-und-feiertagsruhe.md)
 
 ## § 1 SONN-UND-FEIERTAGSRUHE
 **§ 1**

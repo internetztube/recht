@@ -1,6 +1,6 @@
 # 2. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 
-Ordinance, first published BGBl. Nr. 116/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006228) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-durchfuehrungsverordnung-zum-ersten.md)
+Ordinance, first published BGBl. Nr. 116/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006228) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-durchfuehrungsverordnung-zum-ersten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-durchfuehrungsverordnung-zum-ersten.md)
 
 ## § 1 2. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 § 1. Die Höhe der Grundentschädigung nach § 10 Abs. 1 des Ersten Verstaatlichungs-Entschädigungsgesetzes, BGBl. Nr. 189/1954, wird in den im § 2 genannten Fällen mit dem dort bestimmten Vielfachen des Nennwertes, auf den die verstaatlichten Anteilsrechte am 10. Mai 1947 gelautet haben, in Schillingen festgesetzt.

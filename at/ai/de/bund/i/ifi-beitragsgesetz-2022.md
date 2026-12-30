@@ -1,6 +1,6 @@
 # IFI-Beitragsgesetz 2022
 
-Federal act, first published BGBl. I Nr. 99/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011965) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ifi-beitragsgesetz-2022.md)
+Federal act, first published BGBl. I Nr. 99/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011965) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ifi-beitragsgesetz-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ifi-beitragsgesetz-2022.md)
 
 ## § 1 IFI-Beitragsgesetz 2022
 § 1. Der Bund beteiligt sich an den Wiederauffüllungen der Mittel internationaler Finanzinstitutionen, bei denen die Republik Österreich Mitglied ist, mit folgenden Beträgen:

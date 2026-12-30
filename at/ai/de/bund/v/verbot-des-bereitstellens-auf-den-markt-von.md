@@ -1,6 +1,6 @@
 # Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 
-Ordinance, first published BGBl. II Nr. 229/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006398) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-des-bereitstellens-auf-den-markt-von.md)
+Ordinance, first published BGBl. II Nr. 229/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006398) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-des-bereitstellens-auf-den-markt-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-des-bereitstellens-auf-den-markt-von.md)
 
 ## § 1 Verbot des Bereitstellens auf den Markt von Tierarzneimitteln oder Arzneimitteln, die bestimmte Stoffe mit hormonaler oder thyreostatischer Wirkung oder ß-Agonisten enthalten
 § 1. Im Sinne dieser Verordnung bedeuten:

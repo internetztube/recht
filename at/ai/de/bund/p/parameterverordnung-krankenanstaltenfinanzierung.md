@@ -1,6 +1,6 @@
 # Parameterverordnung - Krankenanstaltenfinanzierung
 
-Ordinance, first published BGBl. II Nr. 329/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008009) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/parameterverordnung-krankenanstaltenfinanzierung.md)
+Ordinance, first published BGBl. II Nr. 329/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008009) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/parameterverordnung-krankenanstaltenfinanzierung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/parameterverordnung-krankenanstaltenfinanzierung.md)
 
 ## § 1 Parameterverordnung - Krankenanstaltenfinanzierung
 § 1. Als Parameter für den variablen Bereich der Krankenanstaltenfinanzierung (§ 1 Z 4 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) werden die Auszahlungen für Zweckzuschüsse nach dem Bundesgesetz über Krankenanstalten und Kuranstalten (KAKuG), BGBl. Nr. 1/1957, in der Untergliederung 24 festgelegt.

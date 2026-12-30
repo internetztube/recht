@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Communication and Management Development)“
 
-Ordinance, first published BGBl. II Nr. 275/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001460) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-communication-and-management-develo.md)
+Ordinance, first published BGBl. II Nr. 275/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001460) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-communication-and-management-develo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-communication-and-management-develo.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Communication and Management Development)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an Absolventinnen und Absolventen des Universitätslehrganges „Kommunikation und Management Development“ den akademischen Grad „Master of Advanced Studies (Communication and Management Development)“, abgekürzt „MAS“, zu verleihen.

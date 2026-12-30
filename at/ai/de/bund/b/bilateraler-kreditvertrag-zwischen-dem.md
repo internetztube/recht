@@ -1,6 +1,6 @@
 # Bilateraler Kreditvertrag zwischen dem Internationalen Währungsfonds und der Oesterreichischen Nationalbank
 
-Federal act, first published BGBl. I Nr. 101/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008461) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bilateraler-kreditvertrag-zwischen-dem.md)
+Federal act, first published BGBl. I Nr. 101/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008461) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bilateraler-kreditvertrag-zwischen-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bilateraler-kreditvertrag-zwischen-dem.md)
 
 ## § 1 Bilateraler Kreditvertrag zwischen dem Internationalen Währungsfonds und der Oesterreichischen Nationalbank
 § 1. Die Oesterreichische Nationalbank wird ermächtigt, im Namen der Republik dem Internationalen Währungsfonds im Rahmen eines bilateralen Vertrages einen Kredit im Umfang von höchstens 6,13 Milliarden Euro zu gewähren.

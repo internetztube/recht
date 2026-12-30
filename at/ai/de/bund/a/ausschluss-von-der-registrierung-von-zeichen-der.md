@@ -1,6 +1,6 @@
 # Ausschluss von der Registrierung von Zeichen der Vereinigten Internationalen Büros zum Schutz des geistigen Eigentums in Genf
 
-Ordinance, first published BGBl. Nr. 207/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002054) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausschluss-von-der-registrierung-von-zeichen-der.md)
+Ordinance, first published BGBl. Nr. 207/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002054) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausschluss-von-der-registrierung-von-zeichen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausschluss-von-der-registrierung-von-zeichen-der.md)
 
 ## § 1 Ausschluss von der Registrierung von Zeichen der Vereinigten Internationalen Büros zum Schutz des geistigen Eigentums in Genf
 § 1. Auf Grund des § 3 Abs. 1 Z 1 lit. d des Markenschutzgesetzes 1953, BGBl. Nr. 38, werden folgende Zeichen der Vereinigten Internationalen Büros zum Schutz des geistigen Eigentums in Genf von der Registrierung nach dem Markenschutzgesetz ausgeschslossen (Anm.: richtig: ausgeschlossen):

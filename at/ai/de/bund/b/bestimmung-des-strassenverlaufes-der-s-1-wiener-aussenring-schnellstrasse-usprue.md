@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße (usprünglich B 301 Wiener Südrand Straße) – Anschlussstelle „Laxenburgerstraße“
 
-Ordinance, first published BGBl. II Nr. 225/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003384) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-aussenring-schnellstrasse-usprue.md)
+Ordinance, first published BGBl. II Nr. 225/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003384) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-aussenring-schnellstrasse-usprue.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-aussenring-schnellstrasse-usprue.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße (usprünglich B 301 Wiener Südrand Straße) – Anschlussstelle „Laxenburgerstraße“
 Die Anschlussstelle “Laxenburgerstraße” der S 1 Wiener Außenringschnellstraße wird wie folgt bestimmt:

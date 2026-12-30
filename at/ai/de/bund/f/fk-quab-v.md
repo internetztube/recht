@@ -1,6 +1,6 @@
 # Finanzkonglomeratsquartalsberichts-Verordnung (FK-QUAB-V)
 
-Ordinance, first published BGBl. II Nr. 101/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005321) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fk-quab-v.md)
+Ordinance, first published BGBl. II Nr. 101/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005321) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fk-quab-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fk-quab-v.md)
 
 ## § 1 FK-QUAB-V
 **1. Abschnitt**
@@ -12,7 +12,7 @@ Ordinance, first published BGBl. II Nr. 101/2007. [in force today (official)](ht
 (4) Die Meldungen der Quartalsberichte sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Dies gilt gleichfalls für eine Leermeldung und das Übersichtsblatt.
 Version since 2010-03-19 (BGBl. II Nr. 88/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40116892)
 Decisions (1 of 1):
-- [VwGH 2012/17/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2012170255_20141117X00.md) 2014-11-17: Weiters trug die belangte Behörde der Beschwerdeführerin mit Spruchpunkt II. des angefochtenen Bescheides gemäß § 104 Abs. 1 VAG in Verbindung mit § 16 Abs. 1 FKG "zusätzlich" auf, "dass die gemäß § 1 Abs. 1 FK-QUAB-V gemeldete gewichtete Kreditrisikokonzentration gegenüber der Gegenpartei Republik Kroatien (OeNB-Id-Nr 01969641) bis 31. Dezember 2013 planmäßig zu reduzieren" sei und zu keinem Zeitpunkt mehr als TEUR 250.000,-- betragen dürfe, "solange damit eine Überschrei …
+- [VwGH 2012/17/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2012170255_20141117X00.md) 2014-11-17: Weiters trug die belangte Behörde der Beschwerdeführerin mit Spruchpunkt II. des angefochtenen Bescheides gemäß § 104 Abs. 1 VAG in Verbindung mit § 16 Abs. 1 FKG "zusätzlich" auf, "dass die gemäß § 1 Abs. 1 FK-QUAB-V gemeldete gewichtete …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=FK-QUAB-V%20%C2%A71)
 
 ## § 2 FK-QUAB-V
@@ -41,7 +41,7 @@ Version since 2014-01-01 (BGBl. II Nr. 358/2013), [source](https://www.ris.bka.g
 (3) Kreditversicherungsverträge sind mit dem Gewicht des versicherten Risikos zu gewichten.
 Version since 2014-01-01 (BGBl. II Nr. 358/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158474)
 Decisions (1 of 1):
-- [VwGH 2012/17/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2012170255_20141117X00.md) 2014-11-17: Nach Wiedergabe des Wortlauts des § 4 Abs. 1 FK-QUAB-V und einem Hinweis auf § 5 Abs. 1 FK-QUAB-V führte die belangte Behörde aus, eine Analyse der Gesetzesstellen des § 27 Abs. 6 BWG in Verbindung mit § 22a Abs. 4 BWG erhelle die Situation wie folgt:Nach Wiedergabe des Wortlauts des Paragraph 4, Absatz eins, FK- …
+- [VwGH 2012/17/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2012170255_20141117X00.md) 2014-11-17: Nach Wiedergabe des Wortlauts des § 4 Abs. 1 FK-QUAB-V und einem Hinweis auf § 5 Abs. 1 FK-QUAB-V führte die belangte Behörde aus, eine Analyse der Gesetzesstellen des § 27 Abs. 6 BWG in Verbindung mit § 22a Abs. 4 BWG erhelle die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=FK-QUAB-V%20%C2%A74)
 
 ## § 5 FK-QUAB-V
@@ -54,7 +54,7 @@ Decisions (1 of 1):
 - 4. § 103 Z 21 lit. d BWG ist mit der Maßgabe anzuwenden, dass an Stelle des Wortes „Großveranlagung“ das Wort Kreditrisikokonzentration tritt.
 Version since 2014-01-01 (BGBl. II Nr. 358/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158475)
 Decisions (1 of 1):
-- [VwGH 2012/17/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2012170255_20141117X00.md) 2014-11-17: … die zum 31. Dezember 2010, 31. März 2011, 30. Juni 2011 und 30. September 2011 für die Beschwerdeführerin erhobenen Daten für "25 % der anrechenbaren Eigenmittel auf Ebene des Finanzkonglomerats (= absolutes Limit gemäß § 5 Z 1 FK-QUAB-V)", die "gewichtete Veranlagung Republik Kroatien" und jeweils in einer weiteren eigenen Zeile die damit gegebene Überschreitung bzw. "Steigerung der Überschreitung" (in Prozent) an.
+- [VwGH 2012/17/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/11/JWT_2012170255_20141117X00.md) 2014-11-17: … die zum 31. Dezember 2010, 31. März 2011, 30. Juni 2011 und 30. September 2011 für die Beschwerdeführerin erhobenen Daten für "25 % der anrechenbaren Eigenmittel auf Ebene des Finanzkonglomerats (= absolutes Limit gemäß § 5 Z 1 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=FK-QUAB-V%20%C2%A75)
 
 ## § 6 FK-QUAB-V

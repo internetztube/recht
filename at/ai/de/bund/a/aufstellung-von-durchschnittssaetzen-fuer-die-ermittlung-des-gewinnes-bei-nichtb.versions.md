@@ -1,0 +1,14 @@
+# Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden: earlier versions
+
+[Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004643&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2018-08-29 (text as recorded by the source): [Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden as it stood](https://raw.githubusercontent.com/internetztube/recht/9ace1a62c64a2fc1f33b620b97715f2936498a34/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+- from 2018-08-29 (BGBl. II Nr. 215/2018): [Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden as it stood](https://raw.githubusercontent.com/internetztube/recht/1bd33a7678b60de92e2962abeb7af04ae98df0dd/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+- from 2018-04-28 (BGBl. II Nr. 81/2018): [Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden as it stood](https://raw.githubusercontent.com/internetztube/recht/625e5d82ba9b77d30bf27884318ed5f6f1dc3338/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+- from 2018-01-01 (BGBl. II Nr. 215/2018): [Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden as it stood](https://raw.githubusercontent.com/internetztube/recht/cc7b059ee9ce06f67a207705faa9b72a2262d278/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+- from 1990-02-01 (BGBl. Nr. 55/1990): [Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden as it stood](https://raw.githubusercontent.com/internetztube/recht/70ab6d3836d2262c12ef5bcd68f5964da3b08e45/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

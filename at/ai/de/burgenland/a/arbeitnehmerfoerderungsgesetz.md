@@ -1,6 +1,6 @@
 # Burgenländisches Arbeitnehmerförderungsgesetz (ARBEITNEHMERFOERDERUNGSGESETZ)
 
-State law, first published LGBl. Nr. 36/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000201) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/arbeitnehmerfoerderungsgesetz.md)
+State law, first published LGBl. Nr. 36/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000201) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/arbeitnehmerfoerderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/arbeitnehmerfoerderungsgesetz.md)
 
 ## § 1 ARBEITNEHMERFOERDERUNGSGESETZ
 **I. Abschnitt**

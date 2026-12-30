@@ -1,6 +1,6 @@
 # Bgld. Jagdverordnung (JAGDVERORDNUNG)
 
-State law, first published LGBl. Nr. 23/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000330) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/j/jagdverordnung.md)
+State law, first published LGBl. Nr. 23/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000330) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/j/jagdverordnung.md)
 
 Open the part you need:
 

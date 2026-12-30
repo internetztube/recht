@@ -1,6 +1,6 @@
 # Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Hochspannungsschaltanlagen
 
-Ordinance, first published BGBl. II Nr. 235/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006848) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/q/qualifizierungs-und-zertifizierungsmassnahmen-im-zusammenhang-mit-hochspannungss.md)
+Ordinance, first published BGBl. II Nr. 235/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006848) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/q/qualifizierungs-und-zertifizierungsmassnahmen-im-zusammenhang-mit-hochspannungss.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/q/qualifizierungs-und-zertifizierungsmassnahmen-im-zusammenhang-mit-hochspannungss.md)
 
 ## § 1 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Hochspannungsschaltanlagen
 **Regelungsbereich**

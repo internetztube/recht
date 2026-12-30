@@ -1,6 +1,6 @@
 # Verordnung über die Schulzeit an Bundessportakademien
 
-Ordinance, first published BGBl. Nr. 396/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009497) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-schulzeit-an.md)
+Ordinance, first published BGBl. Nr. 396/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009497) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-schulzeit-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-schulzeit-an.md)
 
 ## § 1 Verordnung über die Schulzeit an Bundessportakademien
 § 1. Gemäß § 10 Abs. 3 des Bundessportakademiengesetzes gelten für die Bundessportakademien hinsichtlich der Unterrichtszeit die Bestimmungen des Schulzeitgesetzes, BGBl. Nr. 77/1985, für die berufsbildenden mittleren Schulen nach Maßgabe der folgenden Abweichungen.

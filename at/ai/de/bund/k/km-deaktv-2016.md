@@ -1,6 +1,6 @@
 # Kriegsmaterial-Deaktivierungsverordnung 2016 (KM-DeaktV 2016)
 
-Ordinance, first published BGBl. II Nr. 78/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009504) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/km-deaktv-2016.md)
+Ordinance, first published BGBl. II Nr. 78/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009504) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/km-deaktv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/km-deaktv-2016.md)
 
 ## § 1 KM-DeaktV 2016
 **Deaktivierung**

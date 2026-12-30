@@ -7,24 +7,27 @@ The files are meant to be read word for word. If you have a shell, fetch them wi
 
 How to answer:
 
-1. Ask for facts that are missing: dates, state, consumer or business, running deadlines.
+1. Name the facts the answer depends on and ask for those that are missing: dates, state, consumer or business, running deadlines.
 2. Open the act, then the part with the provision. Answer only from text read here, never from memory. Heed every NOTE.
-3. Read the decisions under the provision and open the most relevant in full; excerpts are picked automatically. Check special acts, state law and EU law that may take precedence.
-4. Answer in the user's language, quote the law in its original language, give provision, case number and link, counter-arguments, deadlines and how certain you are. Never invent provisions or case numbers.
+3. For events in the past the law of that time applies: compare "Version since" with the date and open "earlier versions" of the act.
+4. Read the decisions under the provision and open the most relevant in full; excerpts are picked automatically. Check special acts, state law and EU law that may take precedence.
+5. Answer in the user's language, quote the law in its original language, give provision, case number and link, counter-arguments, deadlines and how certain you are. Never invent provisions or case numbers.
+
+Find any act by name or abbreviation with a shell: `curl -s https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/index.tsv | grep -i <word>` (one line per act: short name, title, type, level, address). Without a shell use the A to Z lists under "Everything".
 
 ## By topic
 
 ### Renting and housing
 
-- [MRG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg.md): tenancy: rent limits [§ 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p016_p016a.md), deposit [§ 16b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p016b_p018.md), forbidden agreements [§ 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p024_p027.md), end and fixed terms [§ 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p028_p030.md), protection against termination [§ 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p028_p030.md)
-- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 1090](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p1082_p1090.md) ff lease where the MRG does not apply
+- [MRG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg.md): tenancy: rent limits [§ 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p016_p016b.md), deposit [§ 16b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p016_p016b.md), forbidden agreements [§ 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p027_p029.md), end and fixed terms [§ 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p027_p029.md), protection against termination [§ 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mrg/p030_p032.md)
+- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 1090](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p1088_p1093.md) ff lease where the MRG does not apply
 - [WEG 2002](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weg-2002.md): condominiums
 - [WGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wgg.md): non-profit housing
 - [HeizKG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heizkg.md): heating costs
 
 ### Buying, warranty, consumer protection
 
-- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 922](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p918_p922.md) ff warranty, [§§ 871](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p870_p874.md) ff mistake
+- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 922](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p922_p929.md) ff warranty, [§§ 871](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p865_p871.md) ff mistake
 - [KSchG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg.md): consumer protection: withdrawal [§ 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/p001_p003a.md), unfair terms [§ 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kschg/p005c_p006.md)
 - [VGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgg.md): warranty for goods and digital services
 - [FAGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fagg.md): distance and doorstep contracts, 14 days withdrawal
@@ -35,7 +38,7 @@ How to answer:
 - [AngG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angg.md): white-collar employees: notice, dismissal, sick pay
 - [AZG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/azg.md): working time and overtime
 - [ARG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arg.md): rest periods
-- [URLG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urlg.md): annual leave [§ 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urlg/p001_p003.md), pay in lieu when the employment ends [§ 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urlg/p008_p014.md)
+- [URLG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urlg.md): annual leave [§ 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urlg/p001_p004.md), pay in lieu when the employment ends [§ 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urlg/p005_p010.md)
 - [ArbVG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arbvg.md): works council, challenging a dismissal [§§ 105](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arbvg/p105_p107.md) ff
 - [AVRAG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avrag.md): written terms, transfer of business, non-compete
 - [DHG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dhg.md): liability of employees
@@ -45,23 +48,23 @@ How to answer:
 
 ### Family and inheritance
 
-- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 137](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p098_p138.md) ff children, [§§ 531](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p530_p534.md) ff succession, [§§ 89](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p044_p089.md) ff marriage
-- [EheG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg.md): divorce for fault [§ 49](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg/p047_p054.md), after separation [§ 55](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg/p055_p057.md), division of assets [§ 81](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg/p078_p082.md), spousal maintenance
+- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 137](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p100_p140.md) ff children, [§§ 531](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p529_p534.md) ff succession, [§§ 89](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p043_p089.md) ff marriage
+- [EheG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg.md): divorce for fault [§ 49](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg/p045_p052.md), after separation [§ 55](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg/p054_p057.md), division of assets [§ 81](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eheg/p077_p082.md), spousal maintenance
 - [EPG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/epg.md): registered partnership
 - [AußStrG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aussstrg.md): custody, maintenance and probate proceedings
 
 ### Damages and insurance
 
-- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 1293](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p1289_p1296.md) ff damages, [§ 1489](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p1486a_p1492.md) limitation
+- [ABGB](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb.md): [§§ 1293](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p1286_p1295.md) ff damages, [§ 1489](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgb/p1488_p1495.md) limitation
 - [EKHG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekhg.md): road accidents
 - [VersVG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/versvg.md): insurance contracts
 - [AHG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ahg.md): state liability
 
 ### Road traffic
 
-- [StVO 1960](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stvo-1960.md): traffic rules, fines [§ 99](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stvo-1960/p098h_p099.md)
+- [StVO 1960](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stvo-1960.md): traffic rules, fines [§ 99](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stvo-1960/p099_p099b.md)
 - [KFG 1967](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kfg-1967.md): vehicles
-- [FSG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg.md): driving licence, its withdrawal [§ 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg/p024_p025.md) and [§ 26](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg/p026_p028.md)
+- [FSG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg.md): driving licence, its withdrawal [§ 24](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg/p024_p025.md) and [§ 26](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg/p026_p029.md)
 
 ### Criminal law
 
@@ -107,7 +110,7 @@ How to answer:
 
 ### Authorities and administrative procedure
 
-- [AVG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avg.md): administrative procedure: access to files [§ 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avg/p015_p017a.md), duty to decide within six months [§ 73](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avg/p071_p074.md)
+- [AVG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avg.md): administrative procedure: access to files [§ 17](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avg/p014_p017.md), duty to decide within six months [§ 73](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/avg/p070_p074.md)
 - [VStG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vstg.md): administrative penalties
 - [VwGVG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgvg.md): appeal to the administrative court
 - [ZustG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zustg.md): service of documents
@@ -116,7 +119,7 @@ How to answer:
 
 ### Courts and enforcement
 
-- [ZPO](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zpo.md): civil procedure, costs [§ 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zpo/p039_p042.md), time limit for appeal [§ 464](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zpo/p461_p465.md)
+- [ZPO](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zpo.md): civil procedure, costs [§ 41](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zpo/p038_p042.md), time limit for appeal [§ 464](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zpo/p464_p468.md)
 - [JN](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jn.md): which court has jurisdiction
 - [EO](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eo.md): enforcement, interim injunctions
 - [GGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/ggg.md): court fees
@@ -128,7 +131,7 @@ How to answer:
 - [AsylG 2005](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asylg-2005.md): asylum
 - [FPG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fpg.md): entry and removal
 - [AuslBG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auslbeg.md): work permits
-- [StbG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg.md): citizenship: by descent [§ 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p006_p008.md), legitimation [§ 7a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p006_p008.md), naturalisation [§ 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p009_p010.md) and [§ 11a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p010a_p011a.md), loss on acquiring a foreign nationality [§ 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p023_p027.md), keeping it [§ 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p028_p033.md), wrongly treated as a citizen [§ 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p056a_p057.md), descendants of persecuted persons [§ 58c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p058c_p063c.md)
+- [StbG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg.md): citizenship: by descent [§ 7](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p007_p009.md), legitimation [§ 7a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p007_p009.md), naturalisation [§ 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p010_p010a.md) and [§ 11a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p011_p013.md), loss on acquiring a foreign nationality [§ 27](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p024_p028.md), keeping it [§ 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p024_p028.md), wrongly treated as a citizen [§ 57](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p056a_p058c.md), descendants of persecuted persons [§ 58c](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg/p056a_p058c.md)
 
 ### Constitution and fundamental rights
 

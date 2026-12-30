@@ -1,6 +1,6 @@
 # Evidenthaltung und Kennzeichnung der Hunde im Burgenland (EVIDENTHALTUNG-UND-KENNZEICHNUNG-DER-HUNDE)
 
-State law, first published LGBl. Nr. 20/1923. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000001) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/evidenthaltung-und-kennzeichnung-der-hunde.md)
+State law, first published LGBl. Nr. 20/1923. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000001) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/evidenthaltung-und-kennzeichnung-der-hunde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/evidenthaltung-und-kennzeichnung-der-hunde.md)
 
 ## § 1 EVIDENTHALTUNG-UND-KENNZEICHNUNG-DER-HUNDE
 Jedermann, der im Gebiete einer burgenländischen Gemeinde einen dem Säuglingsalter entwachsenen Hund hält, ist verpflichtet, hievon unverweilt zwecks Aufnahme des Tieres in das Hundestandsverzeichnis der zuständigen Gemeindeverordnung die mündliche oder schriftliche Anzeige zu erstatten.

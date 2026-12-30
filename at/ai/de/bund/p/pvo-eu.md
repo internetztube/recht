@@ -1,6 +1,6 @@
 # Parameterverordnung (PVO-EU)
 
-Ordinance, first published BGBl. II Nr. 330/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008010) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pvo-eu.md)
+Ordinance, first published BGBl. II Nr. 330/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008010) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pvo-eu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pvo-eu.md)
 
 ## § 1 PVO-EU
 § 1. Der Auszahlungsrahmen der variablen Auszahlungen im Bereich der EU-Gebarung (§ 1 Z 5 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) erhöht sich in jenem Ausmaß, in dem diese Mehrauszahlungen im selben oder in einem künftigen Finanzjahr von der Europäischen Union im Rahmen der geteilten Mittelverwaltung refundiert werden.

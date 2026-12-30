@@ -1,6 +1,6 @@
 # Vergabebekanntmachungsverordnung (VergBmV)
 
-Ordinance, first published BGBl. II Nr. 317/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013325) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vergbmv.md)
+Ordinance, first published BGBl. II Nr. 317/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013325) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vergbmv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vergbmv.md)
 
 ## § 1 VergBmV
 **Anforderungen an und Bereitstellung von Metadaten**

@@ -1,6 +1,6 @@
 # Grenzwerteverordnung 2025 (GKV)
 
-Ordinance, first published BGBl. II Nr. 253/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gkv.md)
+Ordinance, first published BGBl. II Nr. 253/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001418) · [earlier versions (21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gkv.md)
 
 Open the part you need:
 

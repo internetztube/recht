@@ -1,6 +1,6 @@
 # Sanitäre Regelung des Ammenwesens
 
-Federal act, first published BGBl. Nr. 71/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010199) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sanitaere-regelung-des-ammenwesens.md)
+Federal act, first published BGBl. Nr. 71/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010199) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sanitaere-regelung-des-ammenwesens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sanitaere-regelung-des-ammenwesens.md)
 
 ## § 1 Sanitäre Regelung des Ammenwesens
 § 1. Eine Frau, die ein anderes als ihr eigenes Kind gegen Entgelt zu stillen übernimmt (Amme), muß sich bei Übernahme des Kindes durch ein Zeugnis ausweisen, daß sie mit keiner auf das zu stillende Kind (Stillkind) übertragbaren Krankheit behaftet ist und daß sie, wenn ihr eigenes Kind am Leben und noch nicht vier Monate alt ist, das Stillkind neben dem eigenen Kinde stillen kann. Das Zeugnis darf nicht mehr als einen Monat vor der Übernahme des Stillkindes ausgestellt sein.

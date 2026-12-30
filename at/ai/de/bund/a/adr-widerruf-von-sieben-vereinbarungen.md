@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [ADR - Widerruf von sieben Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-sieben-vereinbarungen-10012347.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 749/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012287) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-sieben-vereinbarungen.md)
+Notice, first published BGBl. Nr. 749/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012287) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-sieben-vereinbarungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-sieben-vereinbarungen.md)
 
 ## Art. 1 ADR - Widerruf von sieben Vereinbarungen
 Die Vereinbarungen zwischen dem Verkehrsminister des Königreiches Belgien und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich

@@ -1,6 +1,6 @@
 # Bundes-Personalvertretungs-Wahlordnung (PVWO)
 
-Ordinance, first published BGBl. Nr. 215/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008219) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pvwo.md)
+Ordinance, first published BGBl. Nr. 215/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008219) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pvwo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pvwo.md)
 
 Open the part you need:
 

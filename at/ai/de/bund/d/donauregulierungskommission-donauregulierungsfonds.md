@@ -1,6 +1,6 @@
 # Donauregulierungskommission, Donauregulierungsfonds
 
-Federal act, first published BGBl. Nr. 371/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010202) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/donauregulierungskommission-donauregulierungsfonds.md)
+Federal act, first published BGBl. Nr. 371/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010202) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/donauregulierungskommission-donauregulierungsfonds.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/donauregulierungskommission-donauregulierungsfonds.md)
 
 ## § 1 Donauregulierungskommission, Donauregulierungsfonds
 § 1. (1) Das diesem Gesetze angeschlossene, zwischen dem Bunde, dem Bundeslande Niederösterreich, dem Bundeslande Wien und der Gemeinde Wien getroffene Übereinkommen über die Beendigung der Tätigkeit der Donauregulierungskommission, die Aufteilung des Donauregulierungsfonds und die künftige Durchführung der bisher von der Donauregulierungskommission besorgten Arbeiten wird genehmigt.

@@ -1,6 +1,6 @@
 # Washingtoner Artenschutzübereinkommen (WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN)
 
-State law, first published LGBl. Nr. 28/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/washingtoner-artenschutzuebereinkommen.md)
+State law, first published LGBl. Nr. 28/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000249) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/washingtoner-artenschutzuebereinkommen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/washingtoner-artenschutzuebereinkommen.md)
 
 ## § 1 WASHINGTONER-ARTENSCHUTZUEBEREINKOMMEN
 **§ 1**

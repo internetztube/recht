@@ -1,6 +1,6 @@
 # Studienförderung für Studierende an Konservatorien
 
-Ordinance, first published BGBl. II Nr. 390/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003653) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienfoerderung-fuer-studierende-an.md)
+Ordinance, first published BGBl. II Nr. 390/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003653) · [earlier versions (21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienfoerderung-fuer-studierende-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienfoerderung-fuer-studierende-an.md)
 
 ## § 1 Studienförderung für Studierende an Konservatorien
 **Hauptstudiengänge**

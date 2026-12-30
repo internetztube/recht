@@ -1,6 +1,6 @@
 # Burgenländische Gemeinderechts-Sammelnovelle (GEMEINDERECHTS-SAMMELNOVELLE)
 
-State law, first published LGBl. Nr. 83/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001205) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderechts-sammelnovelle.md)
+State law, first published LGBl. Nr. 83/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001205) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderechts-sammelnovelle.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderechts-sammelnovelle.md)
 
 ## Art. 1 GEMEINDERECHTS-SAMMELNOVELLE
 (Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.)

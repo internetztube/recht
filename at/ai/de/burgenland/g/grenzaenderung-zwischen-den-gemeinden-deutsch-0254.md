@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Deutsch Schützen-Eisenberg und Hannersdorf (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-DEUTSCH-0254)
 
-State law, first published LGBl. Nr. 8/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000254) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-deutsch-0254.md)
+State law, first published LGBl. Nr. 8/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000254) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-deutsch-0254.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-deutsch-0254.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-DEUTSCH-0254
 § 1

@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called FK-V. That is [Fachkenntnisnachweis-Verordnung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fk-v.md) (22 provisions); this file has 4.
 
-Ordinance, first published BGBl. Nr. 671/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005950) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrtkosten-verordnung-fuer-zivildienstleistende.md)
+Ordinance, first published BGBl. Nr. 671/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005950) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrtkosten-verordnung-fuer-zivildienstleistende.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrtkosten-verordnung-fuer-zivildienstleistende.md)
 
 ## § 1 FK-V
 § 1. Für Fahrten nach § 31 Abs. 1 Z 6 ZDG gebührt ein monatlicher Pauschalbetrag von 21,80 €, sofern sich nicht bei einem im Bereich eines Verkehrsverbundes gelegenen Dienstort durch die Möglichkeit der Inanspruchnahme einer Zeitkarte ein anderer Vergütungsbetrag ergibt.

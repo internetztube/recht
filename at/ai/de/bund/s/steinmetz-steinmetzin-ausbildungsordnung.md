@@ -1,6 +1,6 @@
 # Steinmetz/Steinmetzin-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 159/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010257) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steinmetz-steinmetzin-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 159/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010257) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/steinmetz-steinmetzin-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steinmetz-steinmetzin-ausbildungsordnung.md)
 
 ## § 1 Steinmetz/Steinmetzin-Ausbildungsordnung
 **Lehrberuf Steinmetz/Steinmetzin**

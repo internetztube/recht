@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Umsatz-, Einkommen- und Körperschaftsteuererklärungen
 
-Ordinance, first published BGBl. II Nr. 192/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003333) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von-umsatz-einkommen.md)
+Ordinance, first published BGBl. II Nr. 192/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003333) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von-umsatz-einkommen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von-umsatz-einkommen.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 4 (until 2026-12-31), § 5 (until 2026-12-31)
 

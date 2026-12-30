@@ -1,6 +1,6 @@
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Lebzelter und Wachszieher
 
-Ordinance, first published BGBl. Nr. 333/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006449) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-lebze.md)
+Ordinance, first published BGBl. Nr. 333/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006449) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-lebze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-lebze.md)
 
 ## § 1 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Lebzelter und Wachszieher
 **Gliederung der Lehrabschlußprüfung**

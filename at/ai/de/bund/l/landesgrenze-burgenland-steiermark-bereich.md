@@ -1,6 +1,6 @@
 # Landesgrenze Burgenland, Steiermark - Bereich Lafnitzfluss
 
-Federal act, first published BGBl. Nr. 159/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000908) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/landesgrenze-burgenland-steiermark-bereich.md)
+Federal act, first published BGBl. Nr. 159/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000908) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landesgrenze-burgenland-steiermark-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/landesgrenze-burgenland-steiermark-bereich.md)
 
 ## § 1 Landesgrenze Burgenland, Steiermark - Bereich Lafnitzfluss
 § 1. (1) Die Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark verläuft im Bereich des Lafnitzflusses (burgenländische Gemeinde Deutsch-Kaltenbrunn, politischer Bezirk Jennersdorf - steiermärkische Gemeinde Blumau in Steiermark, politischer Bezirk Fürstenfeld) vom Grenzpunkt Nr. 8957 in der Mitte des Lafnitzflusses geradlinig von einem Grenzpunkt zum nächsten bis zum Grenzpunkt Nr. 20146.

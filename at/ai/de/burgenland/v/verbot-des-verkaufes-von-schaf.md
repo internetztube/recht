@@ -1,6 +1,6 @@
 # Verbot des Verkaufes von Schaf- und Ziegenmilch und deren Produkte (VERBOT-DES-VERKAUFES-VON-SCHAF)
 
-State law, first published LGBl. Nr. 54/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000182) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verbot-des-verkaufes-von-schaf.md)
+State law, first published LGBl. Nr. 54/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000182) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verbot-des-verkaufes-von-schaf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verbot-des-verkaufes-von-schaf.md)
 
 ## § 1 VERBOT-DES-VERKAUFES-VON-SCHAF
 **§ 1**

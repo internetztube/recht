@@ -1,6 +1,6 @@
 # Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 
-Ordinance, first published BGBl. Nr. 353/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010316) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-des-wasservorkommens-im-schneeberg-rax-und.md)
+Ordinance, first published BGBl. Nr. 353/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010316) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-des-wasservorkommens-im-schneeberg-rax-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-des-wasservorkommens-im-schneeberg-rax-und.md)
 
 ## § 1 Schutz des Wasservorkommens im Schneeberg-, Rax- und Schneealpengebiet
 § 1. Das Quell- und Grundwasservorkommen des im § 2 umschriebenen Gebietes wird – unbeschadet bestehender Rechte – vorzüglich der Trinkwasserversorgung gewidmet.

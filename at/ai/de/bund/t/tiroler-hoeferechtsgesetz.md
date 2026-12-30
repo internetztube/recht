@@ -1,6 +1,6 @@
 # Tiroler Höferechtsgesetz
 
-Federal act, first published GVBlTirVbg.Nr. 47/1900. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001710) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tiroler-hoeferechtsgesetz.md)
+Federal act, first published GVBlTirVbg.Nr. 47/1900. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001710) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiroler-hoeferechtsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tiroler-hoeferechtsgesetz.md)
 
 Open the part you need:
 

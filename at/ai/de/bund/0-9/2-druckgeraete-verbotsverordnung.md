@@ -1,6 +1,6 @@
 # 2. Druckgeräte-Verbotsverordnung
 
-Federal act, first published BGBl. II Nr. 96/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005315) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-druckgeraete-verbotsverordnung.md)
+Federal act, first published BGBl. II Nr. 96/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005315) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-druckgeraete-verbotsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-druckgeraete-verbotsverordnung.md)
 
 ## § 1 2. Druckgeräte-Verbotsverordnung
 § 1. Gegenstand dieser Verordnung sind aufgrund unzureichender Dimensionierung mangelhafte Druckgeräte, welche folgende Indentifikationsmerkmale aufweisen:

@@ -1,6 +1,6 @@
 # Übernahme von Geschäftsanteilen der GKE (GKE-G)
 
-Federal act, first published BGBl. I Nr. 79/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005109) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gke-g.md)
+Federal act, first published BGBl. I Nr. 79/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005109) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gke-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gke-g.md)
 
 ## § 1 GKE-G
 § 1. Der Bundesminister für Wissenschaft und Verkehr wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen für den Bund die Geschäftsanteile der Graz-Köflacher-Eisenbahn G. m. b. H. (GKE), nach Abspaltung des Bergbaubereiches per 1. Jänner 1998 gemäß SpaltG, Art. XIII des EU-GesRÄG, BGBl. Nr. 304/1996, unentgeltlich zu übernehmen. Die Verwaltung der Anteilsrechte des Bundes an der Gesellschaft obliegt dem Bundesminister für Wissenschaft und Verkehr.

@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Pöttelsdorf (TRENNUNG-DER-GEMEINDE-POETTELSDORF)
 
-State law, first published LGBl. Nr. 68/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000299) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-poettelsdorf.md)
+State law, first published LGBl. Nr. 68/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000299) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-poettelsdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-poettelsdorf.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-POETTELSDORF
 **§ 1**

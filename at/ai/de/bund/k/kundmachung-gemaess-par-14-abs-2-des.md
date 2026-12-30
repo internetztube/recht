@@ -1,6 +1,6 @@
 # Kundmachung gemäß § 14 Abs. 2 des Parteiengesetzes 2012
 
-Notice, first published BGBl. II Nr. 53/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010162) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kundmachung-gemaess-par-14-abs-2-des.md)
+Notice, first published BGBl. II Nr. 53/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010162) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-14-abs-2-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kundmachung-gemaess-par-14-abs-2-des.md)
 
 ## Art. 1 Kundmachung gemäß § 14 Abs. 2 des Parteiengesetzes 2012
 Entsprechend der durch § 14 Abs. 2 des Bundesgesetzes über die Finanzierung politischer Parteien, BGBl. I Nr. 56/2012, nach derzeit geltender Rechtslage auferlegten Verpflichtung wird kundgemacht, dass sich die in § 4 und § 6 Abs. 4 und 5 sowie Abs. 6 Z 6 bis 9 PartG genannten Beträge infolge der von der Bundesanstalt Statistik Österreich am 23. Februar 2018 verlautbarten Indexzahl kraft Gesetzes wie folgt erhöht haben:

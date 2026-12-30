@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Kommunalsteuererklärungen
 
-Ordinance, first published BGBl. II Nr. 257/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004238) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von.md)
+Ordinance, first published BGBl. II Nr. 257/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004238) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von.md)
 
 ## § 1 Elektronische Übermittlung von Kommunalsteuererklärungen
 § 1. (1) Die elektronische Übermittlung der Kommunalsteuererklärungen an die Gemeinden hat nach der FinanzOnline Verordnung 2006, BGBl. II Nr. 97/2006, im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen. Der Bund (Bundesministerium für Finanzen) ist dabei Auftragsverarbeiter (Art. 4 Z 8 Datenschutz-Grundverordnung, ABl. Nr. L 119 vom 4. 5. 2016 S. 1) der Gemeinden.

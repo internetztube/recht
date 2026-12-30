@@ -1,0 +1,47 @@
+# Bauarbeiterschutzverordnung: earlier versions
+
+[BauV, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bauv.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008904&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2017-09-06 (BGBl. II Nr. 241/2017): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/215d0220bdfb5b8c1ec3857940163e67d5a75c55/at/law/de/bund/b/bauv.md)
+- from 2017-07-01 (BGBl. II Nr. 241/2017): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/32299bcf877017a1a23e7bcc1686840e22a25159/at/law/de/bund/b/bauv.md)
+- from 2014-05-01 (BGBl. II Nr. 77/2014): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/d4e2adeeaa8283e99a31d89c1f1ee687da3f14ad/at/law/de/bund/b/bauv.md)
+- from 2014-04-12 (BGBl. II Nr. 77/2014): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/c56e2bd864fb021e487132205b9271cd0fc1668b/at/law/de/bund/b/bauv.md)
+- from 2012-03-01 (BGBl. II Nr. 33/2012): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/a683d85c5538aa97533cfba1a19fe44b4a6f645a/at/law/de/bund/b/bauv.md)
+- from 2012-02-07 (BGBl. II Nr. 33/2012): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/659cae8a66a4b7b289ab53cbde24ec121d425180/at/law/de/bund/b/bauv.md)
+- from 2011-02-01 (BGBl. II Nr. 3/2011): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/93c144739827d39782ad49d8d6053c32aedf97b8/at/law/de/bund/b/bauv.md)
+- from 2011-01-11 (BGBl. II Nr. 3/2011): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/f21dc2511c0c397cc9ddaac34977d766a4458339/at/law/de/bund/b/bauv.md)
+- from 2011-01-01 (BGBl. II Nr. 416/2010): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/22fed9f4c322333f51e98a275b71156e6861728f/at/law/de/bund/b/bauv.md)
+- from 2010-12-14 (BGBl. II Nr. 416/2010): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/4bdbaeac5c4d3a048dd36b0d838f215930add787/at/law/de/bund/b/bauv.md)
+- from 2010-02-01 (BGBl. II Nr. 21/2010): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/2b63a9b3a50b1394c47e74f1ea1dfef64a2c2fff/at/law/de/bund/b/bauv.md)
+- from 2010-01-20 (BGBl. II Nr. 21/2010): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/f9b53f0d4afbc39042e06254a2cc9f1921c9fcf8/at/law/de/bund/b/bauv.md)
+- from 2010-01-01 (BGBl. II Nr. 408/2009): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/5ea0a141932a6bf78c2bf49931c89fee709dcc4b/at/law/de/bund/b/bauv.md)
+- from 2010-01-01 (BGBl. II Nr. 256/2009): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/6699c796c1a0c13c35149bb803151df3decb9a4a/at/law/de/bund/b/bauv.md)
+- from 2009-12-04 (BGBl. II Nr. 408/2009): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/ce05697e9589580161fa56c007d2b476b03ed8bd/at/law/de/bund/b/bauv.md)
+- from 2009-08-08 (BGBl. II Nr. 256/2009): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/d49a7ee7a05ad74c5bb7a09c38f141619863b506/at/law/de/bund/b/bauv.md)
+- from 2007-02-01 (BGBl. II Nr. 13/2007): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/6fc22eb0a938ecff8e856db4cb5b07e9319fd8df/at/law/de/bund/b/bauv.md)
+- from 2007-01-11 (BGBl. II Nr. 13/2007): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/f25cc892126bae209de26d785d8fdf9cbdd9c036/at/law/de/bund/b/bauv.md)
+- from 2006-07-01 (BGBl. II Nr. 242/2006): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/953ee9d91ef65078beca73441c4e1728d4c3abc9/at/law/de/bund/b/bauv.md)
+- from 2006-01-26 (text as recorded by the source): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/9b223115e40836a48bf7348fe606135df8707490/at/law/de/bund/b/bauv.md)
+- from 2006-01-26 (BGBl. II Nr. 22/2006): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/0e6d1616f06ee722e5bbbaf73163452afdc87614/at/law/de/bund/b/bauv.md)
+- from 2005-01-22 (BGBl. II Nr. 17/2005): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/27861a1a5b6b38f1ad237eb06c9bbe257f69940f/at/law/de/bund/b/bauv.md)
+- from 2004-10-01 (BGBl. II Nr. 358/2004): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/58f48b961baaa16f15ebafe2c2dfe136d80dab84/at/law/de/bund/b/bauv.md)
+- from 2004-08-01 (BGBl. II Nr. 309/2004): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/7b297589383fae9db8d9dad0b60169bc0927f80f/at/law/de/bund/b/bauv.md)
+- from 2003-09-13 (BGBl. II Nr. 425/2003): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/961b6f9b529c46933413fe39c23f725504b0086a/at/law/de/bund/b/bauv.md)
+- from 2002-08-10 (text as recorded by the source): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/abf841271075687ab14b9e1021fbbf932d14134b/at/law/de/bund/b/bauv.md)
+- from 2002-08-10 (BGBl. II Nr. 313/2002): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/c1d248b78103633b9ae80557cb7b57a56ff42cb6/at/law/de/bund/b/bauv.md)
+- from 2000-07-28 (BGBl. II Nr. 232/2000): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/0635ac6d4481a6e2b1b3c140d3a4e09ae7c8c610/at/law/de/bund/b/bauv.md)
+- from 2000-07-01 (text as recorded by the source): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/1e05edab4aad1330da7e53d77592a60871f741cd/at/law/de/bund/b/bauv.md)
+- from 2000-07-01 (BGBl. II Nr. 313/2000): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/0f77e8288da227a56ad119c864f1bec0c06d6c65/at/law/de/bund/b/bauv.md)
+- from 2000-07-01 (BGBl. II Nr. 164/2000): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/c6f2bf9b97e4d4c21c4924800c880b4439252d66/at/law/de/bund/b/bauv.md)
+- from 1999-01-01 (BGBl. II Nr. 368/1998): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/8ebb6322b4a6c2caffd8a27d6fc8a9c07186b8b5/at/law/de/bund/b/bauv.md)
+- from 1998-05-01 (BGBl. II Nr. 121/1998): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/dfa859b882a29d622ed96e32e39551398f5ffe84/at/law/de/bund/b/bauv.md)
+- from 1998-04-16 (BGBl. II Nr. 121/1998): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/c9fe674b77e9add33edc30383037d8f5f0405eb8/at/law/de/bund/b/bauv.md)
+- from 1995-10-26 (BGBl. Nr. 706/1995): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/4f9088d28e3ca217b562b9affc3bb3c304821cb1/at/law/de/bund/b/bauv.md)
+- from 1995-01-01 (text as recorded by the source): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/7f11e776898c24bfa16e516872ab20520ab976ca/at/law/de/bund/b/bauv.md)
+- from 1995-01-01 (BGBl. Nr. 450/1994): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/8149e02a186d371b080f77a4a8aa7b9e1a004dbc/at/law/de/bund/b/bauv.md)
+- from 1995-01-01 (BGBl. Nr. 340/1994): [BauV as it stood](https://raw.githubusercontent.com/internetztube/recht/c572fa130299ed6eba46607145be9b9713b03d83/at/law/de/bund/b/bauv.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

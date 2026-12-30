@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 74 Abs. 1 letzter Satz der Exekutionsordnung verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 140/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004380) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-74-abs-1-letzter-satz-der-20004380.md)
+Notice, first published BGBl. I Nr. 140/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004380) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-74-abs-1-letzter-satz-der-20004380.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-74-abs-1-letzter-satz-der-20004380.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 74 Abs. 1 letzter Satz der Exekutionsordnung verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 28. September 2005, G 175/04 7, G 176/04-7, G 22/05-6 und G 74/05-6, dem Bundeskanzler zugestellt am 14. November 2005, zu Recht erkannt:

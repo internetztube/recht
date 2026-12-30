@@ -1,6 +1,6 @@
 # Austro Control-Gebührenverordnung (ACGV)
 
-Ordinance, first published BGBl. Nr. 2/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007498) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/acgv.md)
+Ordinance, first published BGBl. Nr. 2/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007498) · [earlier versions (30)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/acgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/acgv.md)
 
 Open the part you need:
 

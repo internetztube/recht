@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling „200 Jahre Diözese Linz“
 
-Federal act, first published BGBl. Nr. 31/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004435) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-200.md)
+Federal act, first published BGBl. Nr. 31/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004435) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-200.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-200.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling „200 Jahre Diözese Linz“
 § 1. Ab dem 19. März 1985 werden Scheidemünzen zu 20 Schilling zum 200 Jahr-Jubiläum der Diözese Linz ausgegeben.

@@ -1,6 +1,6 @@
 # Lehrpläne – Bildungsanstalt für Sozialpädagogik
 
-Ordinance, first published BGBl. Nr. 355/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008880) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-bildungsanstalt-fuer-sozialpaedagogik.md)
+Ordinance, first published BGBl. Nr. 355/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008880) · [earlier versions (23)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-bildungsanstalt-fuer-sozialpaedagogik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-bildungsanstalt-fuer-sozialpaedagogik.md)
 
 Open the part you need:
 

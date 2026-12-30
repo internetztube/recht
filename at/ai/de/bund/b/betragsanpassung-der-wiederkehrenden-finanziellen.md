@@ -1,6 +1,6 @@
 # Betragsanpassung der wiederkehrenden finanziellen Leistungen an die Evangelische Kirche, die Altkatholische Kirche und die Israelitische Religionsgesellschaft
 
-Ordinance, first published BGBl. II Nr. 327/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012393) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/betragsanpassung-der-wiederkehrenden-finanziellen.md)
+Ordinance, first published BGBl. II Nr. 327/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012393) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betragsanpassung-der-wiederkehrenden-finanziellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/betragsanpassung-der-wiederkehrenden-finanziellen.md)
 
 ## § 1 Betragsanpassung der wiederkehrenden finanziellen Leistungen an die Evangelische Kirche, die Altkatholische Kirche und die Israelitische Religionsgesellschaft
 **Evangelische Kirche**

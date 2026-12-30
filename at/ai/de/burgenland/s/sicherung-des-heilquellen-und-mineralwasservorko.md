@@ -1,6 +1,6 @@
 # Sicherung des Heilquellen- und Mineralwasservorkommens (SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO)
 
-State law, first published LGBl. Nr. 15/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000110) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sicherung-des-heilquellen-und-mineralwasservorko.md)
+State law, first published LGBl. Nr. 15/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000110) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sicherung-des-heilquellen-und-mineralwasservorko.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sicherung-des-heilquellen-und-mineralwasservorko.md)
 
 ## § 1 SICHERUNG-DES-HEILQUELLEN-UND-MINERALWASSERVORKO
 **§ 1**

@@ -1,6 +1,6 @@
 # Vergütung für Prüfer und Schriftführer
 
-Ordinance, first published BGBl. II Nr. 98/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012925) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verguetung-fuer-pruefer-und-schriftfuehrer.md)
+Ordinance, first published BGBl. II Nr. 98/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012925) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verguetung-fuer-pruefer-und-schriftfuehrer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verguetung-fuer-pruefer-und-schriftfuehrer.md)
 
 ## § 1 Vergütung für Prüfer und Schriftführer
 § 1. Dem Vorsitzenden der Funkerprüfungskommission gebührt für jeden zur Prüfung angetretenen Kandidaten eine Vergütung von 25,44 Euro.

@@ -1,6 +1,6 @@
 # Zoo-Verordnung
 
-Ordinance, first published BGBl. II Nr. 491/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003823) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zoo-verordnung.md)
+Ordinance, first published BGBl. II Nr. 491/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003823) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zoo-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zoo-verordnung.md)
 
 ## § 1 Zoo-Verordnung
 **Anwendungsbereich**
@@ -104,7 +104,7 @@ Version since 2005-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Zoos der Kategorie C müssen mindestens eine der in § 2 Abs. 1 Z 5 angeführten Aufgaben erfüllen.
 Version since 2006-01-28 (BGBl. II Nr. 30/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40074598)
 Decisions (1 of 1):
-- [VfGH G32/06](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2007/03/JFT_09929695_06G00032_00.md) 2007-03-05: Zurückweisung des Antrags auf Aufhebung der Begriffsdefinition von Schalenwild im Tierschutzgesetz mangels eigenständiger normativer Bedeutung der angefochtenen Wortfolge | cites: 2. Zur Präjudizialität der angefochtenen Wortfolge weist der UVS darauf hin, dass er im Zuge des - dem Antrag zugrunde liegenden - Berufungsverfahrens zunächst §7 Zoo-Verordnung anzuwenden habe. §7 Abs1 Z1 Zoo-Verordnung knüpfe wiederum an die Legaldefinition des §4 Z5 TSchG an, sodass auch diese Bestimmung im vorliegenden Fall anzuwenden sei.
+- [VfGH G32/06](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2007/03/JFT_09929695_06G00032_00.md) 2007-03-05: Zurückweisung des Antrags auf Aufhebung der Begriffsdefinition von Schalenwild im Tierschutzgesetz mangels eigenständiger normativer Bedeutung der angefochtenen Wortfolge | cites: 2. Zur Präjudizialität der angefochtenen Wortfolge weist der UVS darauf hin, dass er im Zuge des - dem Antrag zugrunde liegenden - Berufungsverfahrens zunächst §7 Zoo-Verordnung anzuwenden habe. §7 Abs1 Z1 Zoo-Verordnung knüpfe wiederum an …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Zoo-Verordnung%20%C2%A77)
 
 ## § 8 Zoo-Verordnung

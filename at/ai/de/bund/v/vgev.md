@@ -1,6 +1,6 @@
 # Verordnung genehmigungsfreier Eisenbahn-Vorhaben (VgEV)
 
-Ordinance, first published BGBl. II Nr. 425/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vgev.md)
+Ordinance, first published BGBl. II Nr. 425/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006583) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vgev.md)
 
 ## § 1 VgEV
 **Geltungsbereich**

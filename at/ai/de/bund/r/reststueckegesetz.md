@@ -1,6 +1,6 @@
 # Reststückegesetz
 
-Federal act, first published BGBl. Nr. 134/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/reststueckegesetz.md)
+Federal act, first published BGBl. Nr. 134/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001968) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/reststueckegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/reststueckegesetz.md)
 
 ## § 1 Reststückegesetz
 § 1. (1) Sind Reststücke einer Wertpapierart (§ 19 Abs. 3 des Wertpapierbereinigungsgesetzes) vorhanden, so stehen 40 v. H. der Reststücke den Eigentümern, die weder in der Anmeldefrist (§ 1 Abs. 1 des Wertpapierbereinigungsgesetzes) noch in der Nachzüglerfrist (§ 19 Abs. 1 des Wertpapierbereinigungsgesetzes) angemeldet haben, zur Verfügung.

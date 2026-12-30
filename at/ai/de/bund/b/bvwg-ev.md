@@ -1,6 +1,6 @@
 # BVwG-Entschädigungsverordnung (BVwG-EV)
 
-Ordinance, first published BGBl. II Nr. 516/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008722) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bvwg-ev.md)
+Ordinance, first published BGBl. II Nr. 516/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008722) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bvwg-ev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bvwg-ev.md)
 
 ## § 1 BVwG-EV
 § 1. Die Entschädigung des fachkundigen Laienrichters bzw. des Ersatzrichters umfasst den Ersatz der notwendigen Kosten, die durch die Reise an den Ort der (fortgesetzten) Verhandlung oder der Sitzung eines Senates des Bundesverwaltungsgerichtes, durch den Aufenthalt an diesem Ort und durch die Rückreise verursacht werden.

@@ -1,6 +1,6 @@
 # Schädlingsbekämpfungs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 78/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002484) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaedlingsbekaempfungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 78/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002484) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaedlingsbekaempfungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaedlingsbekaempfungs-verordnung.md)
 
 ## Art. 1 Schädlingsbekämpfungs-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Schädlingsbekämpfung (§ 94 Z 58 GewO 1994) als erfüllt anzusehen:

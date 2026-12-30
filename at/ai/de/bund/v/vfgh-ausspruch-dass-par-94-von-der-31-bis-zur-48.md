@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 94 von der 31. bis zur 48. Novelle zum ASVG verfassungswidrig war und § 94 in der Fassung der 49. Novelle zum ASVG aufgehoben wird
 
-Notice, first published BGBl. Nr. 15/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-94-von-der-31-bis-zur-48.md)
+Notice, first published BGBl. Nr. 15/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001091) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-94-von-der-31-bis-zur-48.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-94-von-der-31-bis-zur-48.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 94 von der 31. bis zur 48. Novelle zum ASVG verfassungswidrig war und § 94 in der Fassung der 49. Novelle zum ASVG aufgehoben wird
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 15. Dezember 1990, G 33,34/89-30, G 35, 36/89-26, G 37/89-28, G 38/89-26, G 46, 47/89-26, G 48,49/89-26, G 50/89-26, G 51/89-26, G 58, 59/89-25,

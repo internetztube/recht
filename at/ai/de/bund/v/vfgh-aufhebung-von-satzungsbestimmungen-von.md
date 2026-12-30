@@ -1,6 +1,6 @@
 # VfGH-Aufhebung von Satzungsbestimmungen von Universitäten
 
-Notice, first published BGBl. II Nr. 346/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008644) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-von-satzungsbestimmungen-von.md)
+Notice, first published BGBl. II Nr. 346/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008644) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-satzungsbestimmungen-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-von-satzungsbestimmungen-von.md)
 
 ## Art. 1 VfGH-Aufhebung von Satzungsbestimmungen von Universitäten
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 23. September 2013, GZ 35-40/2013-22, V 32-36/2013-22, V 71/2012-18, dem Bundesminister für Wissenschaft und Forschung zugestellt am 30. Oktober 2013, zu Recht erkannt:

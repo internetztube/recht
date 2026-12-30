@@ -1,6 +1,6 @@
 # Abgabenrechtliche Sondermaßnahmen für Opfer von Naturkatastrophen
 
-Federal act, first published BGBl. I Nr. 112/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004332) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abgabenrechtliche-sondermassnahmen-fuer-opfer-von.md)
+Federal act, first published BGBl. I Nr. 112/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004332) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgabenrechtliche-sondermassnahmen-fuer-opfer-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abgabenrechtliche-sondermassnahmen-fuer-opfer-von.md)
 
 ## § 1 Abgabenrechtliche Sondermaßnahmen für Opfer von Naturkatastrophen
 § 1. Werden als Folge von Katastrophen (insbesondere Hochwasser, Erdrutsch, Vermurung und Lawinen) Zahlungsfristen oder Fristen zur Einreichung von Abgabenerklärungen versäumt, so ist auf Antrag des Abgabepflichtigen (§ 77 BAO) von

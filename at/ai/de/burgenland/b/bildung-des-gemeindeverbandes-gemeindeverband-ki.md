@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes „Gemeindeverband Kinderbildungs- und -betreuungseinrichtung Lackendorf-Unterfrauenhaid“ (BILDUNG-DES-GEMEINDEVERBANDES-GEMEINDEVERBAND-KI)
 
-State law, first published LGBl. Nr. 87/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001488) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-gemeindeverband-ki.md)
+State law, first published LGBl. Nr. 87/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001488) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-gemeindeverband-ki.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-gemeindeverband-ki.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-GEMEINDEVERBAND-KI
 **§ 1**

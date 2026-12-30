@@ -1,6 +1,6 @@
 # Anmeldegesetz
 
-Federal act, first published BGBl. Nr. 375/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000367) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anmeldegesetz.md)
+Federal act, first published BGBl. Nr. 375/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000367) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anmeldegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anmeldegesetz.md)
 
 ## § 1 Anmeldegesetz
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes regeln die Anmeldung der im § 2 genannten Sachschäden, die Umsiedlern (§ 3) oder Vertriebenen (§ 4) entstanden sind, durch

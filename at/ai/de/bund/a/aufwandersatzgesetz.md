@@ -1,6 +1,6 @@
 # Aufwandersatzgesetz
 
-Federal act, first published BGBl. Nr. 28/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufwandersatzgesetz.md)
+Federal act, first published BGBl. Nr. 28/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001231) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufwandersatzgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufwandersatzgesetz.md)
 
 ## § 1 Aufwandersatzgesetz
 **Pauschalierter Aufwandersatz**

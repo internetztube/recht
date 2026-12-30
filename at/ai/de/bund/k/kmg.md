@@ -1,6 +1,6 @@
 # Kriegsmaterialgesetz (KMG)
 
-Federal act, first published BGBl. Nr. 540/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000609) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kmg.md)
+Federal act, first published BGBl. Nr. 540/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000609) · [earlier versions (21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kmg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kmg.md)
 
 Open the part you need:
 

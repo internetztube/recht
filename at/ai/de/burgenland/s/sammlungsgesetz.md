@@ -1,6 +1,6 @@
 # Burgenländisches Sammlungsgesetz (SAMMLUNGSGESETZ)
 
-State law, first published LGBl. Nr. 15/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000086) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sammlungsgesetz.md)
+State law, first published LGBl. Nr. 15/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000086) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sammlungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sammlungsgesetz.md)
 
 ## § 1 SAMMLUNGSGESETZ
 **§ 1**

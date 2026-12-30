@@ -1,6 +1,6 @@
 # Aufhebung der Gefährdungsbereiche der Munitionslager Haschendorf, Pinkafeld, Siegersdorf und Untereggendorf
 
-Ordinance, first published BGBl. II Nr. 137/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-der-gefaehrdungsbereiche-der.md)
+Ordinance, first published BGBl. II Nr. 137/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004684) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-der-gefaehrdungsbereiche-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-der-gefaehrdungsbereiche-der.md)
 
 ## § 1 Aufhebung der Gefährdungsbereiche der Munitionslager Haschendorf, Pinkafeld, Siegersdorf und Untereggendorf
 § 1. Es werden aufgehoben:

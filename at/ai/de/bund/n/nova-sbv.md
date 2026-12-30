@@ -1,6 +1,6 @@
 # NoVA-Selbstberechnungsverordnung (NoVA-SBV)
 
-Ordinance, first published BGBl. II Nr. 157/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013206) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nova-sbv.md)
+Ordinance, first published BGBl. II Nr. 157/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013206) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nova-sbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nova-sbv.md)
 
 ## § 1 NoVA-SBV
 **Allgemeine Vorschriften**

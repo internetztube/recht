@@ -1,6 +1,6 @@
 # Ersichtlichmachung bei Chemischputzerarbeiten
 
-Ordinance, first published BGBl. Nr. 185/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006633) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ersichtlichmachung-bei-chemischputzerarbeiten.md)
+Ordinance, first published BGBl. Nr. 185/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006633) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ersichtlichmachung-bei-chemischputzerarbeiten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ersichtlichmachung-bei-chemischputzerarbeiten.md)
 
 ## § 1 Ersichtlichmachung bei Chemischputzerarbeiten
 § 1. (1) Jedes Anbieten der Ausführung oder der Übernahme bestimmter Chemischputzerarbeiten hat derart zu erfolgen, daß hiebei die Leistungen einzeln ersichtlich zu machen sind, die im Rahmen der angebotenen Chemischputzerarbeit erbracht werden.

@@ -1,6 +1,6 @@
 # Arbeitsmedizinische Ausbildung von Ärztinnen und Ärzten
 
-Ordinance, first published BGBl. Nr. 489/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010877) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arbeitsmedizinische-ausbildung-von-aerztinnen-und.md)
+Ordinance, first published BGBl. Nr. 489/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010877) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arbeitsmedizinische-ausbildung-von-aerztinnen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arbeitsmedizinische-ausbildung-von-aerztinnen-und.md)
 
 ## § 1 Arbeitsmedizinische Ausbildung von Ärztinnen und Ärzten
 § 1. Bei allen personenbezogenen Bezeichnungen (Ärzte, Lehrgangsteilnehmer usw.) gilt die gewählte Form für beide Geschlechter.

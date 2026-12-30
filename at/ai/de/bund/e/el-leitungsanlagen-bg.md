@@ -1,6 +1,6 @@
 # Elektrische Leitungsanlagen, die sich nicht auf zwei oder mehrere Bundesländer erstrecken (EL-LEITUNGSANLAGEN-BG)
 
-Federal act, first published BGBl. Nr. 71/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006275) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/el-leitungsanlagen-bg.md)
+Federal act, first published BGBl. Nr. 71/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006275) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/el-leitungsanlagen-bg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/el-leitungsanlagen-bg.md)
 
 ## § 1 EL-LEITUNGSANLAGEN-BG
 **TEIL I**

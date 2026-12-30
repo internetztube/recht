@@ -1,6 +1,6 @@
 # Österreichische Arzneitaxe 1962
 
-Ordinance, first published BGBl. Nr. 128/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010306) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oesterreichische-arzneitaxe-1962.md)
+Ordinance, first published BGBl. Nr. 128/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010306) · [earlier versions (103)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreichische-arzneitaxe-1962.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oesterreichische-arzneitaxe-1962.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Bildung des Gemeindebedienstetenverbandes Inzenhof (BILDUNG-DES-GEMEINDEBEDIENSTETENVERBANDES-INZENH)
 
-State law, first published LGBl. Nr. 49/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001182) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindebedienstetenverbandes-inzenh.md)
+State law, first published LGBl. Nr. 49/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001182) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindebedienstetenverbandes-inzenh.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindebedienstetenverbandes-inzenh.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEBEDIENSTETENVERBANDES-INZENH
 **§ 1**

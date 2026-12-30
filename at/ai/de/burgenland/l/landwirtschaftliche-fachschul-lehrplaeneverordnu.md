@@ -1,6 +1,6 @@
 # Landwirtschaftliche Fachschul-Lehrpläneverordnung 2017 (LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU)
 
-State law, first published LGBl. Nr. 76/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landwirtschaftliche-fachschul-lehrplaeneverordnu.md)
+State law, first published LGBl. Nr. 76/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001157) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landwirtschaftliche-fachschul-lehrplaeneverordnu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landwirtschaftliche-fachschul-lehrplaeneverordnu.md)
 
 ## § 1 LANDWIRTSCHAFTLICHE-FACHSCHUL-LEHRPLAENEVERORDNU
 **1. Abschnitt**

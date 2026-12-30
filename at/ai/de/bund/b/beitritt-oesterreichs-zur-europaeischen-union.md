@@ -1,6 +1,6 @@
 # Beitritt Österreichs zur Europäischen Union
 
-Federal constitutional act, first published BGBl. Nr. 744/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001317) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beitritt-oesterreichs-zur-europaeischen-union.md)
+Federal constitutional act, first published BGBl. Nr. 744/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001317) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beitritt-oesterreichs-zur-europaeischen-union.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beitritt-oesterreichs-zur-europaeischen-union.md)
 
 ## Art. 1 Beitritt Österreichs zur Europäischen Union
 **Artikel I**

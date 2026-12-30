@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus Wasch- und Chemischreinigungsprozessen von Textilien (AEV Wasch- und Chemischreinigungsprozesse)
 
-Ordinance, first published BGBl. II Nr. 267/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002738) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-wasch-und-chemischreinigungsprozesse.md)
+Ordinance, first published BGBl. II Nr. 267/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002738) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-wasch-und-chemischreinigungsprozesse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-wasch-und-chemischreinigungsprozesse.md)
 
 Open the part you need:
 

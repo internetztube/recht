@@ -1,6 +1,6 @@
 # Zahntechniker-Verordnung
 
-Ordinance, first published BGBl. II Nr. 101/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002525) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zahntechniker-verordnung.md)
+Ordinance, first published BGBl. II Nr. 101/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002525) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zahntechniker-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zahntechniker-verordnung.md)
 
 ## § 1 Zahntechniker-Verordnung
 § 1. Die fachliche Qualifikation zum Antritt des Handwerks der Zahntechniker (§ 94 Z 81 GewO 1994) ist als erfüllt anzusehen durch Zeugnisse über

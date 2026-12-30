@@ -1,6 +1,6 @@
 # Anpassungen der in Bundesgesetzen festgesetzten Geldbeträge
 
-Notice, first published BGBl. II Nr. 94/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013152) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anpassungen-der-in-bundesgesetzen-festgesetzten.md)
+Notice, first published BGBl. II Nr. 94/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013152) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anpassungen-der-in-bundesgesetzen-festgesetzten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anpassungen-der-in-bundesgesetzen-festgesetzten.md)
 
 ## Art. 1 Anpassungen der in Bundesgesetzen festgesetzten Geldbeträge
 **Artikel 1**

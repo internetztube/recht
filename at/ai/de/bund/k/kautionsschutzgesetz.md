@@ -1,6 +1,6 @@
 # Kautionsschutzgesetz
 
-Federal act, first published BGBl. Nr. 229/1937. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kautionsschutzgesetz.md)
+Federal act, first published BGBl. Nr. 229/1937. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008102) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kautionsschutzgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kautionsschutzgesetz.md)
 
 ## § 1 Kautionsschutzgesetz
 § 1. (1) Ein Dienstgeber darf sich von seinem Dienstnehmer oder für diesen von einem Dritten eine Kaution nur zur Sicherung von Schadenersatzansprüchen bestellen lassen, die ihm gegen den Dienstnehmer aus dem Dienstverhältnis erwachsen können. Als Kaution können nur bestellt werden:

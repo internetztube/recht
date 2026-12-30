@@ -1,6 +1,6 @@
 # Verwaltungs- und Kontrollsystem in Österreich für die EU-Strukturfonds in der Periode 2007-2013 (VERWALTUNGS-UND-KONTROLLSYSTEM-IN-OESTERREICH)
 
-State law, first published LGBl. Nr. 51/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000673) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich.md)
+State law, first published LGBl. Nr. 51/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000673) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich.md)
 
 Open the part you need:
 

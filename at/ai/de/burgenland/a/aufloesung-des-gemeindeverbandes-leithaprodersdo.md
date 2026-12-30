@@ -1,6 +1,6 @@
 # Auflösung des Gemeindeverbandes Leithaprodersdorf-Wimpassing an der Leitha (AUFLOESUNG-DES-GEMEINDEVERBANDES-LEITHAPRODERSDO)
 
-State law, first published LGBl. Nr. 83/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001343) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-leithaprodersdo.md)
+State law, first published LGBl. Nr. 83/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001343) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-gemeindeverbandes-leithaprodersdo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-leithaprodersdo.md)
 
 ## § 1 AUFLOESUNG-DES-GEMEINDEVERBANDES-LEITHAPRODERSDO
 **§ 1**

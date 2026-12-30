@@ -1,6 +1,6 @@
 # Flugsicherungsan- und Abfluggebührenverordnung 2008 – FSAG-V 2008 (FSAG-V 2008)
 
-Ordinance, first published BGBl. II Nr. 80/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005715) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fsag-v-2008.md)
+Ordinance, first published BGBl. II Nr. 80/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005715) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsag-v-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fsag-v-2008.md)
 
 ## § 1 FSAG-V 2008
 **Grundsatz und Geltungsbereich**
@@ -27,7 +27,7 @@ Version since 2008-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Der Gebührensatz wird jeweils bis spätestens 15. Dezember des vor seinem Inkrafttreten liegenden Jahres in luftfahrtüblicher Weise verlautbart.
 Version since 2008-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096877)
 Decisions (1 of 1):
-- [OGH 6Ob1503/96](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1996/06/JJT_19960620_OGH0002_0060OB01503_9600000_000.md) 1996-06-20 [before current version]: … idung 7 Ob 9/84 bereits dargelegt (siehe auch die ausführlichen Anmerkungen von Halbmayer/Wiesenwasser, Österreichisches Luftfahrtrecht zu § 51 LVR 51. 1.1). Zutreffend haben die Vorinstanzen auch ausgeführt, daß die im § 4 Abs 7 FSAG-V in der hier anzuwendenden Fassung für die Inanspruchnahme von Diensten oder Einrichtungen der Flugsicherung auf Flughäfen durch Segelflugzeuge festgelegte Pauschalgebühr nicht für Motorsegler zur Anwendung kommt.
+- [OGH 6Ob1503/96](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1996/06/JJT_19960620_OGH0002_0060OB01503_9600000_000.md) 1996-06-20 [before current version]: … idung 7 Ob 9/84 bereits dargelegt (siehe auch die ausführlichen Anmerkungen von Halbmayer/Wiesenwasser, Österreichisches Luftfahrtrecht zu § 51 LVR 51. 1.1). Zutreffend haben die Vorinstanzen auch ausgeführt, daß die im § 4 Abs 7 FSAG-V …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=FSAG-V%202008%20%C2%A74)
 
 ## § 5 FSAG-V 2008
@@ -53,7 +53,7 @@ Version since 2008-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Der im Geltungsbereich der Verordnung über die Festlegung und Einziehung von Gebühren für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung beim An- und Abflug, BGBl. Nr. 423/1993 festgelegte Gebührensatz für das Jahr 2008 gilt als genehmigter Gebührensatz im Sinne des § 4 dieser Verordnung.
 Version since 2008-03-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40096880)
 Decisions (1 of 1):
-- [OGH 10Nd510/01](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2001/07/JJT_20010731_OGH0002_0100ND00510_0100000_000.md) 2001-07-31 [before current version]: … hme von Diensten und Einrichtungen der Flugsicherung sind die durch Verordnung festzulegenden Gebühren dem Halter des Luftfahrzeuges vorzuschreiben (§ 122 Abs 2 LFG). Die Gebührenforderung ist gemäß § 122 Abs 2a LFG und § 7 FSAG-V idF BGBl 1995/425 auf dem Zivilrechtsweg einzubringen.
+- [OGH 10Nd510/01](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2001/07/JJT_20010731_OGH0002_0100ND00510_0100000_000.md) 2001-07-31 [before current version]: … hme von Diensten und Einrichtungen der Flugsicherung sind die durch Verordnung festzulegenden Gebühren dem Halter des Luftfahrzeuges vorzuschreiben (§ 122 Abs 2 LFG). Die Gebührenforderung ist gemäß § 122 Abs 2a LFG und § 7 FSAG-V idF …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=FSAG-V%202008%20%C2%A77)
 
 ---

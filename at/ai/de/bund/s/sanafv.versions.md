@@ -1,0 +1,10 @@
+# Sanitäter-Ausweis- und Fortbildungspass-Verordnung: earlier versions
+
+[SanAFV, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sanafv.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002920&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2003-09-13 (BGBl. II Nr. 421/2003): [SanAFV as it stood](https://raw.githubusercontent.com/internetztube/recht/c749756f4aa5ed3e61df8f647a2421472a88b57b/at/law/de/bund/s/sanafv.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

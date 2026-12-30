@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 3 Südost Autobahn im Bereich der Marktgemeinden Trumau und Ebreichsdorf
 
-Ordinance, first published BGBl. Nr. 670/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011851) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-3-suedost.md)
+Ordinance, first published BGBl. Nr. 670/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011851) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-3-suedost.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-3-suedost.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 3 Südost Autobahn im Bereich der Marktgemeinden Trumau und Ebreichsdorf
 Der Straßenverlauf eines Abschnittes der A 3 Südost Autobahn wird im Bereich der Marktgemeinden Trumau und Ebreichsdorf wie folgt bestimmt:

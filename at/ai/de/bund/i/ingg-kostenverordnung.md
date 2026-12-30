@@ -1,6 +1,6 @@
 # IngG-Kostenverordnung
 
-Ordinance, first published BGBl. II Nr. 73/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009833) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ingg-kostenverordnung.md)
+Ordinance, first published BGBl. II Nr. 73/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009833) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ingg-kostenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ingg-kostenverordnung.md)
 
 ## § 1 IngG-Kostenverordnung
 § 1. Diese Verordnung legt die Höhe der bei Antragstellung auf Verleihung der Qualifikationsbezeichnung „Ingenieur“ bzw. „Ingenieurin“ zu entrichtenden Zertifizierungstaxe sowie der Funktionsentschädigung gemäß § 9 Ingenieurgesetz 2017 (IngG) fest.

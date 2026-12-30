@@ -1,6 +1,6 @@
 # Herkunftsnachweispreis-Verordnung (HKN-V)
 
-Ordinance, first published BGBl. II Nr. 472/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012116) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hkn-v.md)
+Ordinance, first published BGBl. II Nr. 472/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012116) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hkn-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hkn-v.md)
 
 ## § 1 HKN-V
 § 1. Als Preis für die von der Ökostromabwicklungsstelle gemäß § 37 Abs. 1 Z 3 ÖSG 2012, BGBl. I Nr. 75/2011, zuzuweisenden Herkunftsnachweise wird festgelegt:

@@ -1,6 +1,6 @@
 # Forschungsfinanzierungsgesetz (FoFinaG)
 
-Federal act, first published BGBl. I Nr. 75/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fofinag.md)
+Federal act, first published BGBl. I Nr. 75/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011237) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fofinag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fofinag.md)
 
 ## § 1 FoFinaG
 **Zielsetzungen und Gegenstand**

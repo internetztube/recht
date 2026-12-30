@@ -1,6 +1,6 @@
 # Veräußerung der Anteile des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft
 
-Federal act, first published BGBl. Nr. 415/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004664) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-der-anteile-des-bundes-an-der-expo.md)
+Federal act, first published BGBl. Nr. 415/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004664) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-der-anteile-des-bundes-an-der-expo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veraeusserung-der-anteile-des-bundes-an-der-expo.md)
 
 ## § 1 Veräußerung der Anteile des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft
 § 1. Der Bundesminister für Finanzen wird ermächtigt, den Aktienanteil des Bundes an der EXPO-VIENNA Wiener Weltausstellungs-Aktiengesellschaft im Nominale von 5 Millionen Schilling an die Stadt Wien um 5 Millionen Schilling zu veräußern.

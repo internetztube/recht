@@ -1,6 +1,6 @@
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 
-Ordinance, first published BGBl. Nr. 273/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006429) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-buech.md)
+Ordinance, first published BGBl. Nr. 273/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006429) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-buech.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-buech.md)
 
 ## § 1 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Büchsenmacher
 **Gliederung der Lehrabschlußprüfung**

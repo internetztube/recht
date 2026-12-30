@@ -1,6 +1,6 @@
 # Heimarbeitstarif für die Herstellung oder Bearbeitung von Drechsler- und sonstigen Holzwaren durch Heimarbeiterinnen und Heimarbeiter
 
-Ordinance, first published BGBl. II Nr. 250/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heimarbeitstarif-fuer-die-herstellung-oder-bearbeitung-von-drechsler-und-sonstig.md)
+Ordinance, first published BGBl. II Nr. 250/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013280) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heimarbeitstarif-fuer-die-herstellung-oder-bearbeitung-von-drechsler-und-sonstig.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heimarbeitstarif-fuer-die-herstellung-oder-bearbeitung-von-drechsler-und-sonstig.md)
 
 ## § 1 Heimarbeitstarif für die Herstellung oder Bearbeitung von Drechsler- und sonstigen Holzwaren durch Heimarbeiterinnen und Heimarbeiter
 **Heimarbeitstarif**

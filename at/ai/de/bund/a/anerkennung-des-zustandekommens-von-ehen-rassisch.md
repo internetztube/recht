@@ -1,6 +1,6 @@
 # Anerkennung des Zustandekommens von Ehen rassisch oder politisch verfolgter Verlobter
 
-Federal act, first published BGBl. Nr. 14/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010363) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anerkennung-des-zustandekommens-von-ehen-rassisch.md)
+Federal act, first published BGBl. Nr. 14/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010363) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-des-zustandekommens-von-ehen-rassisch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anerkennung-des-zustandekommens-von-ehen-rassisch.md)
 
 ## § 1 Anerkennung des Zustandekommens von Ehen rassisch oder politisch verfolgter Verlobter
 § 1. (1) War es Verlobten in der Zeit vom 13. März 1938 bis 31. März 1945 nur aus rassischen oder politischen Gründen unmöglich, die Ehe miteinander zu schließen, so hat das Gericht auf Antrag auszusprechen, daß zwischen ihnen eine Ehe dennoch als zustandegekommen gilt. Voraussetzung für diesen Ausspruch ist, daß

@@ -1,6 +1,6 @@
 # 2. Hochleistungsstrecken-Verordnung
 
-Ordinance, first published BGBl. Nr. 675/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006971) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-hochleistungsstrecken-verordnung.md)
+Ordinance, first published BGBl. Nr. 675/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006971) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-hochleistungsstrecken-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-hochleistungsstrecken-verordnung.md)
 
 ## Art. 1 2. Hochleistungsstrecken-Verordnung
 Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendigen Eisenbahnanlagen) werden zu Hochleistungsstrecken erklärt:

@@ -1,6 +1,6 @@
 # Regelung über die Erhaltung von Wärmebereitungsgeräten im Teilanwendungsbereich des § 1 Abs. 4 MRG
 
-Federal act, first published BGBl. I Nr. 100/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009038) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regelung-ueber-die-erhaltung-von.md)
+Federal act, first published BGBl. I Nr. 100/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009038) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regelung-ueber-die-erhaltung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regelung-ueber-die-erhaltung-von.md)
 
 ## § 1 Regelung über die Erhaltung von Wärmebereitungsgeräten im Teilanwendungsbereich des § 1 Abs. 4 MRG
 § 1. Bei Wohnungsmietverträgen, die dem Teilanwendungsbereich des § 1 Abs. 4 MRG unterliegen, kann die Erhaltungspflicht des Vermieters nach § 1096 Abs. 1 ABGB durch vertragliche Vereinbarungen nicht ausgeschlossen oder eingeschränkt werden, soweit es sich um die Erhaltung einer mitvermieteten Heiztherme, eines mitvermieteten Warmwasserboilers oder eines sonstigen mitvermieteten Wärmebereitungsgeräts in der Wohnung handelt.

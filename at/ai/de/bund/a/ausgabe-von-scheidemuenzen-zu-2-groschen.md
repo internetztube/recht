@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 2 Groschen
 
-Federal act, first published BGBl. Nr. 121/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003827) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-2-groschen.md)
+Federal act, first published BGBl. Nr. 121/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003827) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-2-groschen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-2-groschen.md)
 
 ## Art. 1 Ausgabe von Scheidemünzen zu 2 Groschen
 Das 2-Groschen-Stück wird aus Aluminium mit einem Magnesiumgehalt von 1'5 v. H. geprägt. Es hat ein Stückgewicht von 0'9 g und einen Durchmesser von 18 mm. Auf der Vorderseite zeigt es das Bundeswappen, auf der Rückseite in der Mitte die Wertziffer „2“, darunter das Wort „Groschen“, beide umgeben von einem kreisförmigen Perlenkranz. In dem ringförmigen Raum außerhalb des Perlenkranzes befindet sich die Umschrift „Republik Österreich“ und die Jahreszahl der Prägung. Die äußere Einfassung besteht auf beiden Seiten aus einem flachen Stäbchen. Der Rand der Münze ist glatt.

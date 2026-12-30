@@ -1,6 +1,6 @@
 # Entwicklungsprogramm für die Region „Eisenstadt und Umgebung - Mattersburg“ (ENTWICKLUNGSPROGRAMM-FUER-DIE-REGION-EISENSTADT)
 
-State law, first published LGBl. Nr. 82/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001487) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/entwicklungsprogramm-fuer-die-region-eisenstadt.md)
+State law, first published LGBl. Nr. 82/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001487) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/entwicklungsprogramm-fuer-die-region-eisenstadt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/entwicklungsprogramm-fuer-die-region-eisenstadt.md)
 
 ## § 1 ENTWICKLUNGSPROGRAMM-FUER-DIE-REGION-EISENSTADT
 **Abschnitt 1**

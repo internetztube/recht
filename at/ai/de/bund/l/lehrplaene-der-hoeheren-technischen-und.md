@@ -1,6 +1,6 @@
 # Lehrpläne der Höheren technischen und gewerblichen Lehranstalten 2015 sowie Bekanntmachung der Lehrpläne für den Religionsunterricht
 
-Ordinance, first published BGBl. II Nr. 262/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-der-hoeheren-technischen-und.md)
+Ordinance, first published BGBl. II Nr. 262/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009288) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-der-hoeheren-technischen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-der-hoeheren-technischen-und.md)
 
 Open the part you need:
 

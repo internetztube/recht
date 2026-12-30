@@ -1,6 +1,6 @@
 # Burgenländische Sonn- und Feiertagsruhe Verordnung 1997 (SONN-UND-FEIERTAGSRUHE-VERORDNUNG-1997)
 
-State law, first published LGBl. Nr. 20/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000468) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sonn-und-feiertagsruhe-verordnung-1997.md)
+State law, first published LGBl. Nr. 20/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000468) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sonn-und-feiertagsruhe-verordnung-1997.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sonn-und-feiertagsruhe-verordnung-1997.md)
 
 ## § 1 SONN-UND-FEIERTAGSRUHE-VERORDNUNG-1997
 **§ 1**

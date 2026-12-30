@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 301 Wiener Südrand Straße im Bereich der Gemeinden Vösendorf, Hennersdorf, Lanzendorf, Leopoldsdorf, Schwechat und Wien
 
-Ordinance, first published BGBl. II Nr. 352/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000973) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-301-wiener.md)
+Ordinance, first published BGBl. II Nr. 352/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000973) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-301-wiener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-301-wiener.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 301 Wiener Südrand Straße im Bereich der Gemeinden Vösendorf, Hennersdorf, Lanzendorf, Leopoldsdorf, Schwechat und Wien
 Der Straßenverlauf des Abschnittes “Vösendorf-Schwechat” im Zuge der B 301 Wiener Südrand Straße wird im Bereich der Gemeinden Vösendorf, Hennersdorf, Lanzendorf, Leopoldsdorf, Schwechat und Wien wie folgt bestimmt:

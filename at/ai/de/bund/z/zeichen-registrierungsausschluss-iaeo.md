@@ -1,6 +1,6 @@
 # Zeichen, Registrierungsausschluß - IAEO
 
-Ordinance, first published BGBl. Nr. 48/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002000) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-registrierungsausschluss-iaeo.md)
+Ordinance, first published BGBl. Nr. 48/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002000) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-registrierungsausschluss-iaeo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-registrierungsausschluss-iaeo.md)
 
 ## § 1 Zeichen, Registrierungsausschluß - IAEO
 § 1. Auf Grund des § 3 Abs. 1 Z 1 lit. d des Markenschutzgesetzes 1953, BGBl. Nr. 38, wird das in der Anlage abgebildete Zeichen der Internationalen Atomenergiebehörde von der Registrierung nach dem Markenschutzgesetz ausgeschlossen.

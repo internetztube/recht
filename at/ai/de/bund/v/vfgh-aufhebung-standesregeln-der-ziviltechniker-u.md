@@ -1,6 +1,6 @@
 # VfGH-Aufhebung Standesregeln der Ziviltechniker u. and. Vorschriften
 
-Notice, first published BGBl. Nr. 789/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001042) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-standesregeln-der-ziviltechniker-u.md)
+Notice, first published BGBl. Nr. 789/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001042) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-standesregeln-der-ziviltechniker-u.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-standesregeln-der-ziviltechniker-u.md)
 
 ## Art. 1 VfGH-Aufhebung Standesregeln der Ziviltechniker u. and. Vorschriften
 - 1. Die Wortfolge „und die gesetzmäßigen Beschlüsse der Kammerorgane zu befolgen'' in Punkt 5.1. der Standesregeln der Ziviltechniker, Verordnung der Bundes-Ingenieurkammer vom 27. Juni 1972, Z 1130/72, bzw. vom 30. Oktober 1973, Z 2090/73, kundgemacht in den Amtlichen Nachrichten der Bundeskammer und der Länderkammern am 19. März 1974, wird als gesetzwidrig aufgehoben.

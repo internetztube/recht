@@ -1,0 +1,10 @@
+# Aufteilungsschlüssel in der Krankenversicherung der Pensionisten (Kalenderjahr 1994): earlier versions
+
+[Aufteilungsschlüssel in der Krankenversicherung der Pensionisten (Kalenderjahr 1994), version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000965&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2000-11-01 (BGBl. II Nr. 347/2000): [Aufteilungsschlüssel in der Krankenversicherung der Pensionisten (Kalenderjahr 1994) as it stood](https://raw.githubusercontent.com/internetztube/recht/856612827fef4208a3dcc866e74730a3b1a87dba/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

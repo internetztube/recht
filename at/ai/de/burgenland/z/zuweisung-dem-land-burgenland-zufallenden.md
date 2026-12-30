@@ -1,6 +1,6 @@
 # Zuweisung dem Land Burgenland zufallenden Gebietsteile an die Gemeinden Jennersdorf und Sankt Martin an der Raab (ZUWEISUNG-DEM-LAND-BURGENLAND-ZUFALLENDEN)
 
-State law, first published LGBl. Nr. 38/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000581) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zuweisung-dem-land-burgenland-zufallenden.md)
+State law, first published LGBl. Nr. 38/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000581) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zuweisung-dem-land-burgenland-zufallenden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zuweisung-dem-land-burgenland-zufallenden.md)
 
 ## § 1 ZUWEISUNG-DEM-LAND-BURGENLAND-ZUFALLENDEN
 **§ 1**

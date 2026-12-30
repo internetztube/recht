@@ -1,6 +1,6 @@
 # Pflegekinder- und Fürsorgeerziehungsheim, Richtlinien (PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI)
 
-State law, first published LGBl. Nr. 10/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000054) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/pflegekinder-und-fuersorgeerziehungsheim-richtli.md)
+State law, first published LGBl. Nr. 10/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000054) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/pflegekinder-und-fuersorgeerziehungsheim-richtli.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/pflegekinder-und-fuersorgeerziehungsheim-richtli.md)
 
 ## § 1 PFLEGEKINDER-UND-FUERSORGEERZIEHUNGSHEIM-RICHTLI
 **Abschnitt I**

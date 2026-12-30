@@ -1,6 +1,6 @@
 # Teilnaturschutzgebiet, Bereich des „Galgenberges“ in der KG. Rechnitz (TEILNATURSCHUTZGEBIET-BEREICH-DES-GALGENBERGES-I)
 
-State law, first published LGBl. Nr. 24/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000548) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/teilnaturschutzgebiet-bereich-des-galgenberges-i.md)
+State law, first published LGBl. Nr. 24/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000548) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/teilnaturschutzgebiet-bereich-des-galgenberges-i.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/teilnaturschutzgebiet-bereich-des-galgenberges-i.md)
 
 ## § 1 TEILNATURSCHUTZGEBIET-BEREICH-DES-GALGENBERGES-I
 **§ 1**

@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahlen 2022 (GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-2022-1419)
 
-State law, first published LGBl. Nr. 50/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001419) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-2022-1419.md)
+State law, first published LGBl. Nr. 50/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001419) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-2022-1419.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-2022-1419.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-2022-1419
 **§ 1**

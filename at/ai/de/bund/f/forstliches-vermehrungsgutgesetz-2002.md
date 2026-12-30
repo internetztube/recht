@@ -1,6 +1,6 @@
 # Forstliches Vermehrungsgutgesetz 2002
 
-Federal act, first published BGBl. I Nr. 110/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002089) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/forstliches-vermehrungsgutgesetz-2002.md)
+Federal act, first published BGBl. I Nr. 110/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002089) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/forstliches-vermehrungsgutgesetz-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/forstliches-vermehrungsgutgesetz-2002.md)
 
 Open the part you need:
 

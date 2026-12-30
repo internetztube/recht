@@ -1,6 +1,6 @@
 # Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen der Republik Frankreich
 
-Notice, first published BGBl. Nr. 58/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010354) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zugunsten-der-20010354.md)
+Notice, first published BGBl. Nr. 58/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010354) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zugunsten-der-20010354.md)
 
 ## § 0 Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen der Republik Frankreich
 *No text in this corpus, open it in RIS.*

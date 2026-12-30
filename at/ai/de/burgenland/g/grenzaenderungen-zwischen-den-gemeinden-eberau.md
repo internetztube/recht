@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Eberau und Kulm im Burgenland (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-EBERAU)
 
-State law, first published LGBl. Nr. 35/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000471) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-eberau.md)
+State law, first published LGBl. Nr. 35/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000471) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-eberau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-eberau.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-EBERAU
 **§ 1**

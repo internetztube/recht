@@ -1,6 +1,6 @@
 # Bundes-Jugendförderungsgesetz (B-JFG)
 
-Federal act, first published BGBl. I Nr. 126/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001058) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-jfg.md)
+Federal act, first published BGBl. I Nr. 126/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001058) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-jfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-jfg.md)
 
 ## § 1 B-JFG
 **1. Abschnitt**
@@ -108,7 +108,7 @@ gewährt werden.
 (8) Ein Anspruch auf Gewährung einer Förderung wird durch dieses Bundesgesetz nicht begründet.
 Version since 2024-01-01 (BGBl. I Nr. 152/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40257257)
 Decisions (1 of 1):
-- [OGH 12Os146/25z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/02/JJT_20260218_OGH0002_0120OS00146_25Z0000_000.md) 2026-02-18: Die Mängelrüge (Z 5) wendet sich gegen die Feststellung, dass der Angeklagte wusste, (vereinfacht) unter welchen Voraussetzungen eine (natürliche) Person als Mitglied iSd § 7 Abs 3 B-JFG und § 13 Abs 2 Z 1 und 2 der Förderrichtlinien (US 17; zum Feststellungserfordernis in Ansehung letzterer vgl Ratz, WK-StPO § 281 Rz 343) gilt (US 10). Weiters bekämpft sie die Sachverhaltsannahme, wonach er es ernstlich für möglich hielt und sich damit abfan …
+- [OGH 12Os146/25z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/02/JJT_20260218_OGH0002_0120OS00146_25Z0000_000.md) 2026-02-18: Die Mängelrüge (Z 5) wendet sich gegen die Feststellung, dass der Angeklagte wusste, (vereinfacht) unter welchen Voraussetzungen eine (natürliche) Person als Mitglied iSd § 7 Abs 3 B-JFG und § 13 Abs 2 Z 1 und 2 der Förderrichtlinien (US …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=B-JFG%20%C2%A77)
 
 ## § 8 B-JFG

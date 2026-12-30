@@ -1,6 +1,6 @@
 # Mobile Anlagen zur Behandlung von Abfällen
 
-Ordinance, first published BGBl. II Nr. 472/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mobile-anlagen-zur-behandlung-von-abfaellen.md)
+Ordinance, first published BGBl. II Nr. 472/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002362) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mobile-anlagen-zur-behandlung-von-abfaellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mobile-anlagen-zur-behandlung-von-abfaellen.md)
 
 ## § 1 Mobile Anlagen zur Behandlung von Abfällen
 **Genehmigungspflichtige mobile Behandlungsanlagen**

@@ -1,6 +1,6 @@
 # Statistische Erhebungen über Exporte und Importe von Dienstleistungen (LSEZE 2015)
 
-Ordinance, first published BGBl. II Nr. 9/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009445) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lseze-2015.md)
+Ordinance, first published BGBl. II Nr. 9/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009445) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lseze-2015.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lseze-2015.md)
 
 ## § 1 LSEZE 2015
 **Erhebungsgegenstand**

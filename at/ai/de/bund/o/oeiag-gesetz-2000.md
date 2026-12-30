@@ -1,6 +1,6 @@
 # ÖIAG-Gesetz 2000
 
-Federal act, first published BGBl. I Nr. 24/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000660) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oeiag-gesetz-2000.md)
+Federal act, first published BGBl. I Nr. 24/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000660) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeiag-gesetz-2000.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oeiag-gesetz-2000.md)
 
 Open the part you need:
 

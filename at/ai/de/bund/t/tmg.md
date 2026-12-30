@@ -1,6 +1,6 @@
 # Tiermaterialiengesetz (TMG)
 
-Federal act, first published BGBl. I Nr. 141/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tmg.md)
+Federal act, first published BGBl. I Nr. 141/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003102) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tmg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tmg.md)
 
 Open the part you need:
 

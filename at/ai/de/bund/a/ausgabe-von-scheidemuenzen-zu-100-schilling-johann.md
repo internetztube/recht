@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling Johann Strauß-Jahr 1975
 
-Federal act, first published BGBl. Nr. 158/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-johann.md)
+Federal act, first published BGBl. Nr. 158/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004213) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-johann.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-johann.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling Johann Strauß-Jahr 1975
 § 1. Anläßlich des Johann Strauß-Jahres werden ab dem 7. April 1975 Scheidemünzen zu 100 Schilling ausgegeben.

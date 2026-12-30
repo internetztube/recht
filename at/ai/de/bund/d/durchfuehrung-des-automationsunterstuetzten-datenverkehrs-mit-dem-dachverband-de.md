@@ -1,6 +1,6 @@
 # Durchführung des automationsunterstützten Datenverkehrs mit dem Dachverband der Sozialversicherungsträger
 
-Ordinance, first published BGBl. Nr. 124/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008955) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-automationsunterstuetzten-datenverkehrs-mit-dem-dachverband-de.md)
+Ordinance, first published BGBl. Nr. 124/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008955) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-automationsunterstuetzten-datenverkehrs-mit-dem-dachverband-de.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-automationsunterstuetzten-datenverkehrs-mit-dem-dachverband-de.md)
 
 ## § 1 Durchführung des automationsunterstützten Datenverkehrs mit dem Dachverband der Sozialversicherungsträger
 § 1. Anfragen zur Überprüfung von Versicherungsnummern gemäß § 46a Abs. 2 Z 1 lit. a des Familienlastenausgleichsgesetzes 1967 sind vom Finanzamt Österreich mittels Datenleitung direkt beim Dachverband der Sozialversicherungsträger durchzuführen. Darüber hinaus ist eine zusätzliche periodische Überprüfung von Versicherungsnummern im Rahmen des Datenaustausches gemäß § 2 vorzunehmen.

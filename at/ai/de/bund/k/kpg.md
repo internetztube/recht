@@ -1,6 +1,6 @@
 # KWK-Punkte-Gesetz (KPG)
 
-Federal act, first published BGBl. I Nr. 72/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008915) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kpg.md)
+Federal act, first published BGBl. I Nr. 72/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008915) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kpg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kpg.md)
 
 **Enacted changes:** § 20 (new from open)
 

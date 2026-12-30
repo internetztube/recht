@@ -1,6 +1,6 @@
 # Emissionserklärungsverordnung (EEV)
 
-Federal act, first published BGBl. II Nr. 292/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005507) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eev.md)
+Federal act, first published BGBl. II Nr. 292/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005507) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eev.md)
 
 ## § 1 EEV
 **1. Teil**

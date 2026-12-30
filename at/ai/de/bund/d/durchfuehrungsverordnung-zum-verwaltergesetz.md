@@ -1,6 +1,6 @@
 # Durchführungsverordnung zum Verwaltergesetz
 
-Ordinance, first published BGBl. Nr. 7/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrungsverordnung-zum-verwaltergesetz.md)
+Ordinance, first published BGBl. Nr. 7/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrungsverordnung-zum-verwaltergesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrungsverordnung-zum-verwaltergesetz.md)
 
 ## § 1 Durchführungsverordnung zum Verwaltergesetz
 § 1. [Zu § 6, Abs. (3), des Gesetzes.] Verfügungen, die über den Rahmen des gewöhnlichen Geschäftsbetriebes hinausgehen, sind:

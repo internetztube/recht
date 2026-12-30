@@ -1,0 +1,10 @@
+# Erhöhung des Grundkapitals der VERBUND AG: earlier versions
+
+[Erhöhung des Grundkapitals der VERBUND AG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhoehung-des-grundkapitals-der-verbund-ag.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006966&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2010-11-04 (BGBl. I Nr. 86/2010): [Erhöhung des Grundkapitals der VERBUND AG as it stood](https://raw.githubusercontent.com/internetztube/recht/1c046940f2f7870baac31821f9b3d88e2601da70/at/law/de/bund/e/erhoehung-des-grundkapitals-der-verbund-ag.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

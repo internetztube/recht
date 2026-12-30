@@ -1,6 +1,6 @@
 # Organmandatverordnung – Schiffahrt
 
-Ordinance, first published BGBl. II Nr. 238/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012884) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/organmandatverordnung-schiffahrt.md)
+Ordinance, first published BGBl. II Nr. 238/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012884) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/organmandatverordnung-schiffahrt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/organmandatverordnung-schiffahrt.md)
 
 ## § 1 Organmandatverordnung – Schiffahrt
 § 1. Für die nachstehenden Verwaltungsübertretungen sind folgende Strafbeträge durch Organstrafverfügung einzuheben:

@@ -1,6 +1,6 @@
 # Abstandnahme von der Verpflichtung zur Abgabe von Voranmeldungen
 
-Ordinance, first published BGBl. II Nr. 206/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005119) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abstandnahme-von-der-verpflichtung-zur-abgabe-von.md)
+Ordinance, first published BGBl. II Nr. 206/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005119) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abstandnahme-von-der-verpflichtung-zur-abgabe-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abstandnahme-von-der-verpflichtung-zur-abgabe-von.md)
 
 ## § 1 Abstandnahme von der Verpflichtung zur Abgabe von Voranmeldungen
 § 1. Wird die nach Maßgabe der gesetzlichen Bestimmungen (§ 21 Abs. 1 UStG 1994) errechnete Vorauszahlung zur Gänze spätestens am Fälligkeitstag entrichtet oder ergibt sich für einen Voranmeldungszeitraum keine Vorauszahlung, so entfällt für Unternehmer, deren Umsätze gemäß § 1 Abs. 1 Z 1 und 2 UStG 1994 im vorangegangenen Kalenderjahr 55 000 Euro nicht überstiegen haben, die Verpflichtung zur Einreichung der Voranmeldung. Bei dieser Umsatzgrenze bleiben Umsätze, die nach § 6 Abs. 1 Z 7 bis 28 UStG 1994 steuerfrei sind, außer Ansatz.

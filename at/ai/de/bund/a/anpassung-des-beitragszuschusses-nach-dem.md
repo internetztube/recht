@@ -1,6 +1,6 @@
 # Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsfondsgesetz
 
-Ordinance, first published BGBl. II Nr. 446/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008136) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anpassung-des-beitragszuschusses-nach-dem.md)
+Ordinance, first published BGBl. II Nr. 446/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008136) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anpassung-des-beitragszuschusses-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anpassung-des-beitragszuschusses-nach-dem.md)
 
 ## § 1 Anpassung des Beitragszuschusses nach dem Künstler-Sozialversicherungsfondsgesetz
 § 1. Der Beitragszuschuss gemäß § 18 Abs. 1 Künstler-Sozialversicherungsfondsgesetz beträgt € 1.896,-- jährlich.

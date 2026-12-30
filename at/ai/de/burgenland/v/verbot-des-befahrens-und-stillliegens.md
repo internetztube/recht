@@ -1,6 +1,6 @@
 # Verbot des Befahrens und Stillliegens mit Fahrzeugen aller Art auf einem Teil des Neusiedlersees (VERBOT-DES-BEFAHRENS-UND-STILLLIEGENS)
 
-State law, first published LGBl. Nr. 33/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verbot-des-befahrens-und-stillliegens.md)
+State law, first published LGBl. Nr. 33/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000129) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verbot-des-befahrens-und-stillliegens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verbot-des-befahrens-und-stillliegens.md)
 
 ## § 1 VERBOT-DES-BEFAHRENS-UND-STILLLIEGENS
 **§ 1**

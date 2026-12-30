@@ -1,6 +1,6 @@
 # Neue Grenzwerte für Fleisch, Frischkäse und Honig (NEUE-GRENZWERTE-FUER-FLEISCH-FRISCHKAESE)
 
-State law, first published LGBl. Nr. 47/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000183) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/neue-grenzwerte-fuer-fleisch-frischkaese.md)
+State law, first published LGBl. Nr. 47/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000183) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/neue-grenzwerte-fuer-fleisch-frischkaese.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/neue-grenzwerte-fuer-fleisch-frischkaese.md)
 
 ## § 1 NEUE-GRENZWERTE-FUER-FLEISCH-FRISCHKAESE
 **§ 1**

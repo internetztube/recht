@@ -1,6 +1,6 @@
 # Umwandlungsgesetz (UmwG)
 
-Federal act, first published BGBl. Nr. 304/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003417) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umwg.md)
+Federal act, first published BGBl. Nr. 304/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003417) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umwg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umwg.md)
 
 Open the part you need:
 

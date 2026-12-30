@@ -1,6 +1,6 @@
 # Festlegung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 
-Ordinance, first published BGBl. II Nr. 284/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002097) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-von-verguetungen-gemaess-par-61b-abs-3.md)
+Ordinance, first published BGBl. II Nr. 284/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002097) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-von-verguetungen-gemaess-par-61b-abs-3.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-von-verguetungen-gemaess-par-61b-abs-3.md)
 
 ## § 1 Festlegung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 1. Für die nachstehenden Nebenleistungen an der Agrarpädagogischen Akademie gebührt eine monatliche Vergütung gemäß § 61b Abs. 1 Z 1 Gehaltsgesetz 1956, BGBl. Nr. 54/1956, in der jeweils geltenden Fassung für:

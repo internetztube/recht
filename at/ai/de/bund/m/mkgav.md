@@ -1,6 +1,6 @@
 # Modulare Kanzlei- und Gerichtsvollzieher/innen-Grundausbildungsverordnung (MKGAV)
 
-Ordinance, first published BGBl. II Nr. 276/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010369) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mkgav.md)
+Ordinance, first published BGBl. II Nr. 276/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010369) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mkgav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mkgav.md)
 
 Open the part you need:
 

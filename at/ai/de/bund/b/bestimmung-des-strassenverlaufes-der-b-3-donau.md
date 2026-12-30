@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 3 Donau Straße und der B 227 Donaukanal Straße im Bereich der Stadt Wien
 
-Ordinance, first published BGBl. II Nr. 66/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-3-donau.md)
+Ordinance, first published BGBl. II Nr. 66/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001163) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-3-donau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-3-donau.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 3 Donau Straße und der B 227 Donaukanal Straße im Bereich der Stadt Wien
 - 1. Der Straßenverlauf eines Abschnittes der B 3 Donau Straße wird im Bereich der Stadt Wien wie folgt bestimmt:

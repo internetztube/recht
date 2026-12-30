@@ -1,6 +1,6 @@
 # Trennung der Marktgemeinde Leithaprodersdorf (TRENNUNG-DER-MARKTGEMEINDE-LEITHAPRODERSDORF)
 
-State law, first published LGBl. Nr. 53/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000289) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-marktgemeinde-leithaprodersdorf.md)
+State law, first published LGBl. Nr. 53/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000289) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-marktgemeinde-leithaprodersdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-marktgemeinde-leithaprodersdorf.md)
 
 ## § 1 TRENNUNG-DER-MARKTGEMEINDE-LEITHAPRODERSDORF
 **§ 1**

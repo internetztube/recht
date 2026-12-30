@@ -1,6 +1,6 @@
 # Erneuerbare-Wärme-Gesetz (EWG)
 
-Federal act, first published BGBl. I Nr. 8/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012541) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ewg.md)
+Federal act, first published BGBl. I Nr. 8/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012541) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ewg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ewg.md)
 
 ## § 1 EWG
 **Kompetenzgrundlage**
@@ -35,7 +35,7 @@ und die auf der jeweiligen Liegenschaft befindlichen Gebäude technisch möglich
 (2) Verweist dieses Bundesgesetz auf andere Bundesgesetze, so sind diese – soweit nicht ausdrücklich anderes angeordnet wird – in ihrer jeweils geltenden Fassung anzuwenden.
 Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260598)
 Decisions (1 of 1):
-- [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: … chwerdeführerin vor, daß ihr die im dritten Abschnitt des Energieförderungsgesetzes 1979 für Gasversorgungsunternehmen vorgesehenen Steuerbegünstigungen zustünden, weil sie ein Energieversorgungsunternehmen im Sinne des § 2 Abs. 2 EWG 1935 sei.
+- [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: … chwerdeführerin vor, daß ihr die im dritten Abschnitt des Energieförderungsgesetzes 1979 für Gasversorgungsunternehmen vorgesehenen Steuerbegünstigungen zustünden, weil sie ein Energieversorgungsunternehmen im Sinne des § 2 Abs. 2 EWG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EWG%20%C2%A72)
 
 ## § 3 EWG
@@ -57,7 +57,7 @@ Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 5. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: xxx).
 Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260601)
 Decisions (1 of 1):
-- [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: Dem steht jedoch die Bestimmung des § 5 Abs. 1 EWG 1935 entgegen, wonach Unternehmen, die NICHT Energieversorgungsunternehmen sind, aber dennoch die Versorgung anderer mit Energie aufnehmen, hiezu der Genehmigung des Bundesministers für Handel, Gewerbe und Industrie bedürfen.
+- [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: Dem steht jedoch die Bestimmung des § 5 Abs. 1 EWG 1935 entgegen, wonach Unternehmen, die NICHT Energieversorgungsunternehmen sind, aber dennoch die Versorgung anderer mit Energie aufnehmen, hiezu der Genehmigung des Bundesministers für …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EWG%20%C2%A75)
 
 ## § 6 EWG
@@ -66,7 +66,7 @@ Decisions (1 of 1):
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit dem der Kundmachung folgenden Tag in Kraft.
 Version since 2024-02-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40260602)
 Decisions (1 of 1):
-- [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: … Begünstigungen sei das Bestehen der allgemeinen Anschluß- und Versorgungspflicht für ein bestimmtes Gebiet und die öffentliche Bekanntgabe der allgemeinen Bedingungen für Gaslieferungen und der allgemeinen Tarifpreise (§ 6 Abs. 1 EWG 1935). Beide Voraussetzungen seien nicht erfüllt.
+- [VwGH 87/14/0166](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1992/08/JWT_1987140166_19920807X00.md) 1992-08-07 [before current version]: … Begünstigungen sei das Bestehen der allgemeinen Anschluß- und Versorgungspflicht für ein bestimmtes Gebiet und die öffentliche Bekanntgabe der allgemeinen Bedingungen für Gaslieferungen und der allgemeinen Tarifpreise (§ 6 Abs. 1 EWG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EWG%20%C2%A76)
 
 ---

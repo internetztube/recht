@@ -1,6 +1,6 @@
 # Europaschutzgebiet Siegendorfer Pußta und Heide (EUROPASCHUTZGEBIET-SIEGENDORFER-PUSSTA-UND-HEIDE)
 
-State law, first published LGBl. Nr. 55/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000677) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-siegendorfer-pussta-und-heide.md)
+State law, first published LGBl. Nr. 55/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000677) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-siegendorfer-pussta-und-heide.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-siegendorfer-pussta-und-heide.md)
 
 ## § 1 EUROPASCHUTZGEBIET-SIEGENDORFER-PUSSTA-UND-HEIDE
 **§ 1**

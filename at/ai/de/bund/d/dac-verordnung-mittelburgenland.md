@@ -1,6 +1,6 @@
 # DAC-Verordnung „Mittelburgenland“
 
-Ordinance, first published BGBl. II Nr. 56/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006694) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-mittelburgenland.md)
+Ordinance, first published BGBl. II Nr. 56/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006694) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-mittelburgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-mittelburgenland.md)
 
 ## § 1 DAC-Verordnung „Mittelburgenland“
 § 1. Wein kann unter der Bezeichung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Mittelburgenland in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein bestimmter Anbaugebiete sowie folgenden Anforderungen entspricht:

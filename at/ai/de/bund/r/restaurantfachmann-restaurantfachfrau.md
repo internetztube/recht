@@ -1,6 +1,6 @@
 # Restaurantfachmann/Restaurantfachfrau-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 139/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010658) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/restaurantfachmann-restaurantfachfrau.md)
+Ordinance, first published BGBl. II Nr. 139/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010658) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/restaurantfachmann-restaurantfachfrau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/restaurantfachmann-restaurantfachfrau.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlussstelle Kottingbrunn im Bereich der Marktgemeinde Kottingbrunn
 
-Ordinance, first published BGBl. II Nr. 226/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003385) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-kottingbr.md)
+Ordinance, first published BGBl. II Nr. 226/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003385) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-kottingbr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-kottingbr.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlussstelle Kottingbrunn im Bereich der Marktgemeinde Kottingbrunn
 Die Anschlussstelle Kottingbrunn der A 2 Süd Autobahn wird im Bereich der Marktgemeinde Kottingbrunn wie folgt bestimmt:

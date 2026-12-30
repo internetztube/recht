@@ -1,6 +1,6 @@
 # Kite-Surfens auf Teilen des Neusiedlersees, Einschränkung (KITE-SURFENS-AUF-TEILEN-DES-NEUSIEDLERSEES)
 
-State law, first published LGBl. Nr. 54/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000738) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kite-surfens-auf-teilen-des-neusiedlersees.md)
+State law, first published LGBl. Nr. 54/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000738) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kite-surfens-auf-teilen-des-neusiedlersees.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kite-surfens-auf-teilen-des-neusiedlersees.md)
 
 ## § 1 KITE-SURFENS-AUF-TEILEN-DES-NEUSIEDLERSEES
 **§ 1**

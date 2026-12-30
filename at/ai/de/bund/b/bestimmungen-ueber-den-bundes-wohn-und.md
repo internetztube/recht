@@ -1,6 +1,6 @@
 # Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds
 
-Federal act, first published BGBl. Nr. 373/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011747) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmungen-ueber-den-bundes-wohn-und.md)
+Federal act, first published BGBl. Nr. 373/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011747) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmungen-ueber-den-bundes-wohn-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmungen-ueber-den-bundes-wohn-und.md)
 
 ## § 5 Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds
 **II. Abschnitt**

@@ -1,6 +1,6 @@
 # Drittschuldneranfrage-Verordnung
 
-Ordinance, first published BGBl. Nr. 452/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002743) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/drittschuldneranfrage-verordnung.md)
+Ordinance, first published BGBl. Nr. 452/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002743) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drittschuldneranfrage-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/drittschuldneranfrage-verordnung.md)
 
 ## § 1 Drittschuldneranfrage-Verordnung
 **I. Durchführung der Drittschuldneranfrage**

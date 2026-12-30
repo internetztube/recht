@@ -1,6 +1,6 @@
 # Unternehmensreorganisationsgesetz (URG)
 
-Federal act, first published BGBl. I Nr. 114/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003479) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/urg.md)
+Federal act, first published BGBl. I Nr. 114/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003479) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/urg.md)
 
 **Enacted changes:** § 2 (new from 2028-01-01)
 

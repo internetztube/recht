@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 7 Mühlkreis Autobahn – Umlegung im Bereich Bindermichl (einschließlich Anschlussstelle Muldenstraße und Knoten Hummelhof) im Bereich der Stadtgemeinde Linz
 
-Ordinance, first published BGBl. II Nr. 322/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002184) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-7-muehlkreis-autobahn-umlegung-im-bereich.md)
+Ordinance, first published BGBl. II Nr. 322/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002184) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-7-muehlkreis-autobahn-umlegung-im-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-7-muehlkreis-autobahn-umlegung-im-bereich.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 7 Mühlkreis Autobahn – Umlegung im Bereich Bindermichl (einschließlich Anschlussstelle Muldenstraße und Knoten Hummelhof) im Bereich der Stadtgemeinde Linz
 Der Straßenverlauf der A 7 Mühlkreis Autobahn einschließlich der Anschlussstelle Muldenstraße und der zusätzlichen Direktrampe im Knoten Hummelhof wird im Bereich der Stadtgemeinde Linz wie folgt bestimmt:

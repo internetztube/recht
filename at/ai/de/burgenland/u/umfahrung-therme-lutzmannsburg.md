@@ -1,6 +1,6 @@
 # Umfahrung Therme Lutzmannsburg (UMFAHRUNG-THERME-LUTZMANNSBURG)
 
-State law, first published LGBl. Nr. 52/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001138) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/umfahrung-therme-lutzmannsburg.md)
+State law, first published LGBl. Nr. 52/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001138) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/umfahrung-therme-lutzmannsburg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/umfahrung-therme-lutzmannsburg.md)
 
 ## § 1 UMFAHRUNG-THERME-LUTZMANNSBURG
 **§ 1**

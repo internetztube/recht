@@ -1,6 +1,6 @@
 # KDV 1967, Art. 3 to Anl. 1e
 
-[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [previous: § 70 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/p070_art002.md) · [next: Anl. 1f (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl001fx001.md)
+[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [earlier versions (164)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.versions.md) · [previous: § 70 to Art. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/p070_art002.md) · [next: Anl. 1f (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl001fx001.md)
 
 ## Art. 3 KDV 1967
 **Artikel III**

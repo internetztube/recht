@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Namensänderungen
 
-Notice, first published BGBl. II Nr. 106/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007760) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20007760.md)
+Notice, first published BGBl. II Nr. 106/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007760) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20007760.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20007760.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Namensänderungen
 - 1. Der Name der Evangelischen Pfarrgemeinde A.B. Gaishorn wurde mit Wirkung vom 21. Juni 2011 geändert in: Evangelische Pfarrgemeinde A.B. Gaishorn/Trieben.

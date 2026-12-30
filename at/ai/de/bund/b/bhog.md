@@ -1,6 +1,6 @@
 # Bundeshaftungsobergrenzengesetz (BHOG)
 
-Federal act, first published BGBl. I Nr. 149/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007619) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bhog.md)
+Federal act, first published BGBl. I Nr. 149/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007619) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bhog.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bhog.md)
 
 ## § 1 BHOG
 **Haftungsobergrenzen**

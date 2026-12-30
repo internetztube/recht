@@ -1,6 +1,6 @@
 # Beginn und Durchführung der automatisierten Datenübermittlung mit den Lehrlingsstellen der Wirtschaftskammerorganisation gemäß § 19 des Berufsausbildungsgesetzes
 
-Ordinance, first published BGBl. II Nr. 13/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beginn-und-durchfuehrung-der-automatisierten-datenuebermittlung-mit-den-lehrling.md)
+Ordinance, first published BGBl. II Nr. 13/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012157) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beginn-und-durchfuehrung-der-automatisierten-datenuebermittlung-mit-den-lehrling.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beginn-und-durchfuehrung-der-automatisierten-datenuebermittlung-mit-den-lehrling.md)
 
 ## § 1 Beginn und Durchführung der automatisierten Datenübermittlung mit den Lehrlingsstellen der Wirtschaftskammerorganisation gemäß § 19 des Berufsausbildungsgesetzes
 **Regelungsgegenstand**

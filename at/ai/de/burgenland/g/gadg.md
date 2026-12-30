@@ -1,6 +1,6 @@
 # Burgenländisches Gleichbehandlungs- und Antidiskriminierungsgesetz (Bgld. GADG)
 
-State law, first published LGBl. Nr. 68/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001598) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gadg.md)
+State law, first published LGBl. Nr. 68/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001598) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gadg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gadg.md)
 
 Open the part you need:
 

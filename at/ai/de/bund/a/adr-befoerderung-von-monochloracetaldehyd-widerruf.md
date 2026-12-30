@@ -1,6 +1,6 @@
 # ADR - Beförderung von Monochloracetaldehyd - Widerruf
 
-Notice, first published BGBl. Nr. 693/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012003) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-monochloracetaldehyd-widerruf.md)
+Notice, first published BGBl. Nr. 693/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012003) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-monochloracetaldehyd-widerruf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-befoerderung-von-monochloracetaldehyd-widerruf.md)
 
 ## Art. 1 ADR - Beförderung von Monochloracetaldehyd - Widerruf
 Die Vereinbarung zwischen dem Bundesminister für Verkehr der Bundesrepublik Deutschland und dem Bundesminister für Verkehr der Republik Österreich nach Rn. 2010 des ADR über die Beförderung von Monochloracetaldehyd, 45% in wäßriger Lösung, in freitragenden Kunststoffgefäßen *1) wurde mit Schreiben des Bundesministers für Verkehr vom 20. August 1990, Zl. A 13/ 27.20.71(299)/202 Va 90, seitens der Bundesrepublik Deutschland widerrufen.

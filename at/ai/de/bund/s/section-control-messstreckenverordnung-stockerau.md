@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung Stockerau
 
-Ordinance, first published BGBl. II Nr. 173/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012624) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-stockerau.md)
+Ordinance, first published BGBl. II Nr. 173/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012624) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-stockerau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-stockerau.md)
 
 ## § 1 Section Control-Messstreckenverordnung Stockerau
 § 1. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecken), werden folgende Abschnitte der A 22 Donauufer Autobahn bzw. der S 3 Weinviertler Schnellstraße festgelegt:

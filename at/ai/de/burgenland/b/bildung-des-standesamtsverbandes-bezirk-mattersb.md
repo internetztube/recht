@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Bezirk Mattersburg und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-MATTERSB)
 
-State law, first published LGBl. Nr. 72/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001054) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-mattersb.md)
+State law, first published LGBl. Nr. 72/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001054) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-mattersb.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-mattersb.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-MATTERSB
 **§ 1**

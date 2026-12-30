@@ -1,6 +1,6 @@
 # Gesundheits- und Krankenpflege-Weiterbildungsverordnung (GuK-WV)
 
-Ordinance, first published BGBl. II Nr. 453/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005140) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/guk-wv.md)
+Ordinance, first published BGBl. II Nr. 453/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005140) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-wv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/guk-wv.md)
 
 ## § 1 GuK-WV
 **Allgemeines**

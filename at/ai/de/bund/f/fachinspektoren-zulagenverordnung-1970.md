@@ -1,12 +1,12 @@
 # Fachinspektoren-Zulagenverordnung 1970
 
-Ordinance, first published BGBl. Nr. 267/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fachinspektoren-zulagenverordnung-1970.md)
+Ordinance, first published BGBl. Nr. 267/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008241) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fachinspektoren-zulagenverordnung-1970.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fachinspektoren-zulagenverordnung-1970.md)
 
 ## § 1 Fachinspektoren-Zulagenverordnung 1970
 § 1. Diese Verordnung gilt für Lehrer, die mit der Fachinspektion für einzelne Unterrichtsgegenstände an den der Aufsicht des Bundesministeriums für Unterricht und Kunst unterstehenden Schulen betraut werden, sofern diese Lehrer der Diensthoheit des Bundesministers für Unterricht und Kunst unterstehen oder ihr Dienstverhältnis durch das Landeslehrer-Dienstgesetz, BGBl. Nr. 245/1962, in der Fassung der Bundesgesetze BGBl. Nr. 245/1965, BGBl. Nr. 340/1965, BGBl. Nr. 171/1966, BGBl. Nr. 298/1968 und BGBl. Nr. 247/1970, geregelt wird.
 Version since 1970-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12096057)
 Decisions (1 of 1):
-- [VwGH 2001/12/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2004/05/JWT_2001120005_20040514X00.md) 2004-05-14: Die maßgebenden Bestimmungen der §§ 1 bis 3 der Fachinspektoren-Zulagenverordnung 1970, BGBl. Nr. 267 in der Stammfassung, lauteten: Die maßgebenden Bestimmungen der Paragraphen eins, bis 3 der Fachinspektoren-Zulagenverordnung 1970, Bundesgesetzblatt , Nr. 267 in der Stammfassung, lauteten: "§ 1. Diese Verordnung gilt für Lehrer, die mit d …
+- [VwGH 2001/12/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2004/05/JWT_2001120005_20040514X00.md) 2004-05-14: Die maßgebenden Bestimmungen der §§ 1 bis 3 der Fachinspektoren-Zulagenverordnung 1970, BGBl. Nr. 267 in der Stammfassung, lauteten: Die maßgebenden Bestimmungen der Paragraphen eins, bis 3 der Fachinspektoren-Zulagenverordnung 1970, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fachinspektoren-Zulagenverordnung%201970%20%C2%A71)
 
 ## § 2 Fachinspektoren-Zulagenverordnung 1970

@@ -1,0 +1,10 @@
+# Frauenförderungsplan BMEIA: earlier versions
+
+[Frauenförderungsplan BMEIA, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmeia.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010293&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2018-09-01 (BGBl. II Nr. 217/2018): [Frauenförderungsplan BMEIA as it stood](https://raw.githubusercontent.com/internetztube/recht/64127dd8d1b3f13221bb9d1975619222b1cd4acc/at/law/de/bund/f/frauenfoerderungsplan-bmeia.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

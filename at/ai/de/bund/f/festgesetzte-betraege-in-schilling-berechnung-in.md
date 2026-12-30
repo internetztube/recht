@@ -1,6 +1,6 @@
 # Festgesetzte Beträge in Schilling-Berechnung in Euro
 
-Ordinance, first published BGBl. II Nr. 279/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000871) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festgesetzte-betraege-in-schilling-berechnung-in.md)
+Ordinance, first published BGBl. II Nr. 279/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000871) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festgesetzte-betraege-in-schilling-berechnung-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festgesetzte-betraege-in-schilling-berechnung-in.md)
 
 ## § 1 Festgesetzte Beträge in Schilling-Berechnung in Euro
 § 1. Im Falle einer Selbstberechnung von bundesrechtlich geregelten öffentlichen Abgaben in Euro ist – ausgenommen in den in § 2 angeführten Fällen – der jeweils angeführte Schillingbetrag in Euro umzurechnen und auf den nächstliegenden Cent auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.

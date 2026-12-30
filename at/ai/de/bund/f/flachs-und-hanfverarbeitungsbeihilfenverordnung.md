@@ -1,6 +1,6 @@
 # Flachs- und Hanfverarbeitungsbeihilfenverordnung 2008
 
-Ordinance, first published BGBl. II Nr. 24/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005639) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/flachs-und-hanfverarbeitungsbeihilfenverordnung.md)
+Ordinance, first published BGBl. II Nr. 24/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005639) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flachs-und-hanfverarbeitungsbeihilfenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/flachs-und-hanfverarbeitungsbeihilfenverordnung.md)
 
 ## § 1 Flachs- und Hanfverarbeitungsbeihilfenverordnung 2008
 **Anwendungsbereich**

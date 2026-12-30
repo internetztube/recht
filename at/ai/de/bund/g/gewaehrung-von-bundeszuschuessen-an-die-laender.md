@@ -1,6 +1,6 @@
 # Gewährung von Bundeszuschüssen an die Länder Burgenland, Niederösterreich und Wien aus Anlass des 100-jährigen Bestehens als eigenständige Länder
 
-Federal act, first published BGBl. I Nr. 202/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011751) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-von-bundeszuschuessen-an-die-laender.md)
+Federal act, first published BGBl. I Nr. 202/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011751) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-von-bundeszuschuessen-an-die-laender.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-von-bundeszuschuessen-an-die-laender.md)
 
 ## § 1 Gewährung von Bundeszuschüssen an die Länder Burgenland, Niederösterreich und Wien aus Anlass des 100-jährigen Bestehens als eigenständige Länder
 § 1. (1) Dem Land Burgenland wird aus Anlass der 100-jährigen Zugehörigkeit zur Republik Österreich im Jahr 2021 aus Bundesmitteln ein einmaliger Zweckzuschuss von vier Millionen Euro gewährt, der wie folgt zu verwenden ist:

@@ -1,6 +1,6 @@
 # Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 
-Federal act, first published BGBl. I Nr. 36/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010647) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-von-verpflichtungen-aus-dem.md)
+Federal act, first published BGBl. I Nr. 36/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010647) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-von-verpflichtungen-aus-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-von-verpflichtungen-aus-dem.md)
 
 ## § 1 Durchführung von Verpflichtungen aus dem Protokoll von Nagoya sowie der Verordnung (EU) Nr. 511/2014
 **Gegenstand**

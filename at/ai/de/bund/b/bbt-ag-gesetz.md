@@ -1,6 +1,6 @@
 # Brenner Basistunnel Aktiengesellschaft (BBT AG – Gesetz)
 
-Federal act, first published BGBl. I Nr. 87/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003482) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bbt-ag-gesetz.md)
+Federal act, first published BGBl. I Nr. 87/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003482) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bbt-ag-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bbt-ag-gesetz.md)
 
 ## § 1 BBT AG – Gesetz
 **Gründung und Errichtung**

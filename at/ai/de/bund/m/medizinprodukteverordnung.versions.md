@@ -1,0 +1,11 @@
+# Medizinprodukteverordnung: earlier versions
+
+[Medizinprodukteverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinprodukteverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002557&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2008-11-22 (BGBl. II Nr. 399/2008): [Medizinprodukteverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/d5cea00d737f4db8d709fa8992bc7ddac48f32cb/at/law/de/bund/m/medizinprodukteverordnung.md)
+- from 2003-02-12 (BGBl. II Nr. 129/2003): [Medizinprodukteverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/af2bcabf979c2a86fd8c16f4bca9f7248f19b54b/at/law/de/bund/m/medizinprodukteverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

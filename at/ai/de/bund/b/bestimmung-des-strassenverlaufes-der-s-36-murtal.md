@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 36 Murtal Schnellstraße, Abschnitt St. Georgen ob Judenburg bis Scheiflinger Ofen im Bereich der Gemeinden St. Georgen ob Judenburg, Unzmarkt-Frauenburg und Scheifling
 
-Ordinance, first published BGBl. II Nr. 235/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006402) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-36-murtal.md)
+Ordinance, first published BGBl. II Nr. 235/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006402) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-36-murtal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-36-murtal.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 36 Murtal Schnellstraße, Abschnitt St. Georgen ob Judenburg bis Scheiflinger Ofen im Bereich der Gemeinden St. Georgen ob Judenburg, Unzmarkt-Frauenburg und Scheifling
 Der Abschnitt St. Georgen ob Judenburg bis Scheiflinger Ofen der S 36 Murtal Schnellstraße im Bereich der Gemeinden St. Georgen ob Judenburg, Unzmarkt-Frauenburg und Scheifling wird wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Internationale Finanzinstitutionen – Kooperationsvereinbarungen
 
-Federal act, first published BGBl. I Nr. 91/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001452) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationale-finanzinstitutionen.md)
+Federal act, first published BGBl. I Nr. 91/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001452) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationale-finanzinstitutionen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationale-finanzinstitutionen.md)
 
 ## § 1 Internationale Finanzinstitutionen – Kooperationsvereinbarungen
 § 1. Der Bund wird ermächtigt, mit internationalen Finanzinstitutionen, bei denen die Republik Österreich Mitglied ist, nach Maßgabe der im jährlichen Bundesfinanzgesetz hiefür vorgesehenen finanziellen Mittel Kooperationsvereinbarungen für die im § 2 angeführten Zwecke abzuschließen:

@@ -1,6 +1,6 @@
 # Gasförmige Füllstoffe für Spielzeugluftballons
 
-Ordinance, first published BGBl. Nr. 22/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010394) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gasfoermige-fuellstoffe-fuer-spielzeugluftballons.md)
+Ordinance, first published BGBl. Nr. 22/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010394) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gasfoermige-fuellstoffe-fuer-spielzeugluftballons.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gasfoermige-fuellstoffe-fuer-spielzeugluftballons.md)
 
 ## § 1 Gasförmige Füllstoffe für Spielzeugluftballons
 § 1. Zur Füllung von Spielzeugluftballons dürfen ausschließlich nachstehend bezeichnete gasförmige Stoffe verwendet werden:

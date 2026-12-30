@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Piringsdorf-Unterrabnitz (TRENNUNG-DER-GEMEINDE-PIRINGSDORF-UNTERRABNITZ)
 
-State law, first published LGBl. Nr. 83/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000296) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-piringsdorf-unterrabnitz.md)
+State law, first published LGBl. Nr. 83/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000296) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-piringsdorf-unterrabnitz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-piringsdorf-unterrabnitz.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-PIRINGSDORF-UNTERRABNITZ
 **§ 1**

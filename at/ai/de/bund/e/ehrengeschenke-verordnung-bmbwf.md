@@ -1,6 +1,6 @@
 # Ehrengeschenke-Verordnung BMBWF
 
-Ordinance, first published BGBl. II Nr. 350/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010516) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ehrengeschenke-verordnung-bmbwf.md)
+Ordinance, first published BGBl. II Nr. 350/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010516) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ehrengeschenke-verordnung-bmbwf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ehrengeschenke-verordnung-bmbwf.md)
 
 ## § 1 Ehrengeschenke-Verordnung BMBWF
 § 1. Die Meldung der Entgegennahme von Ehrengeschenken hat umgehend schriftlich an die Dienstbehörde zu erfolgen, die unverzüglich die weitere Veranlassung gemäß § 2 zu treffen hat.

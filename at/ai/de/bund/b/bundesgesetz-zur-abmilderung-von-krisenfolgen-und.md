@@ -1,6 +1,6 @@
 # Bundesgesetz zur Abmilderung von Krisenfolgen und zur Verbesserung der Marktbedingungen im Falle von marktbeherrschenden Energieversorgern
 
-Federal act, first published BGBl. I Nr. 73/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012638) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesgesetz-zur-abmilderung-von-krisenfolgen-und.md)
+Federal act, first published BGBl. I Nr. 73/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012638) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesgesetz-zur-abmilderung-von-krisenfolgen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesgesetz-zur-abmilderung-von-krisenfolgen-und.md)
 
 **Enacted changes:** § 1 (until 2031-12-30), § 2 (until 2031-12-30)
 

@@ -1,6 +1,6 @@
 # Gesetze betreffend den Europäischen Wirtschaftsraum, Inkrafttreten (GESETZE-BETREFFEND-DEN-EUROPAEISCHEN-WIRTSCHAFTS)
 
-State law, first published LGBl. Nr. 9/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000367) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gesetze-betreffend-den-europaeischen-wirtschafts.md)
+State law, first published LGBl. Nr. 9/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000367) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetze-betreffend-den-europaeischen-wirtschafts.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gesetze-betreffend-den-europaeischen-wirtschafts.md)
 
 ## § 1 GESETZE-BETREFFEND-DEN-EUROPAEISCHEN-WIRTSCHAFTS
 Mit dem Inkrafttreten des “Abkommens über den Europäischen Wirtschaftsraum”, BGBl. Nr. 909/1993, mit 1. Jänner 1994 treten gleichzeitig nachstehende Rechtsvorschriften in Kraft:

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre Einigungsparteitag in Hainfeld“
 
-Federal act, first published BGBl. Nr. 545/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004577) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-einigungsparteitag-in-hain.md)
+Federal act, first published BGBl. Nr. 545/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004577) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-einigungsparteitag-in-hain.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-einigungsparteitag-in-hain.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre Einigungsparteitag in Hainfeld“
 § 1. Aus Anlaß 100 Jahre Einigungsparteitag in Hainfeld werden ab 8. November 1988 Scheidemünzen zu 500 Schilling ausgegeben.

@@ -1,6 +1,6 @@
 # Aufhebung der Visumpflicht - "Regiao Administrativa Especial de Macau"
 
-Notice, first published BGBl. III Nr. 80/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001325) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-der-visumpflicht-regiao-administrativa.md)
+Notice, first published BGBl. III Nr. 80/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001325) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-der-visumpflicht-regiao-administrativa.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-der-visumpflicht-regiao-administrativa.md)
 
 ## Art. 1 Aufhebung der Visumpflicht - "Regiao Administrativa Especial de Macau"
 **AUSTRIAN CONSULATE GENERAL**

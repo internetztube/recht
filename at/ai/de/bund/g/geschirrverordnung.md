@@ -1,6 +1,6 @@
 # Geschirrverordnung
 
-Federal act, first published BGBl. Nr. 258/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010300) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschirrverordnung.md)
+Federal act, first published BGBl. Nr. 258/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010300) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschirrverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschirrverordnung.md)
 
 ## § 1 Geschirrverordnung
 § 1. Den in dieser Verordnung enthaltenen Verboten und Beschränkungen unterliegen

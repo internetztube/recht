@@ -1,6 +1,6 @@
 # Prüfung von Sachverständigen, Dolmetscherinnen und Dolmetschern - Vergütungen und Gebühren
 
-Ordinance, first published BGBl. II Nr. 397/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005615) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefung-von-sachverstaendigen-dolmetscherinnen.md)
+Ordinance, first published BGBl. II Nr. 397/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005615) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefung-von-sachverstaendigen-dolmetscherinnen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefung-von-sachverstaendigen-dolmetscherinnen.md)
 
 ## § 1 Prüfung von Sachverständigen, Dolmetscherinnen und Dolmetschern - Vergütungen und Gebühren
 § 1. (1) Die Mitglieder der Prüfungskommission für die Sachverständigen- und Dolmetscherprüfung nach § 4a SDG erhalten für ihre Tätigkeit bei den Prüfungen je Bewerber oder Bewerberin (Verlängerungswerber/in) jeweils eine Vergütung von 100 Euro, im Fall des § 2 Abs. 2 jedoch jeweils ein Viertel der entrichteten Prüfungsgebühr.

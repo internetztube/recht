@@ -1,0 +1,10 @@
+# VfGH-Aufhebung von Bestimmungen in Verordnungen und von Erlässen: earlier versions
+
+[VfGH-Aufhebung von Bestimmungen in Verordnungen und von Erlässen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-bestimmungen-in-verordnungen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007629&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2011-12-31 (BGBl. II Nr. 469/2011): [VfGH-Aufhebung von Bestimmungen in Verordnungen und von Erlässen as it stood](https://raw.githubusercontent.com/internetztube/recht/f5efb89d5256c971cdba6cb5494af3e8659c1aa1/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-in-verordnungen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

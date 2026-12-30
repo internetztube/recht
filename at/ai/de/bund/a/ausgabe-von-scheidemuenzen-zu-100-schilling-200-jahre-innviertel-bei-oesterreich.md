@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „200 Jahre Innviertel bei Österreich“
 
-Federal act, first published BGBl. Nr. 184/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004300) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-200-jahre-innviertel-bei-oesterreich.md)
+Federal act, first published BGBl. Nr. 184/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004300) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-200-jahre-innviertel-bei-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-200-jahre-innviertel-bei-oesterreich.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „200 Jahre Innviertel bei Österreich“
 § 1. Anläßlich der 200jährigen Zugehörigkeit des Innviertels zu Österreich werden ab dem 29. Mai 1979 Scheidemünzen zu 100 Schilling ausgegeben.

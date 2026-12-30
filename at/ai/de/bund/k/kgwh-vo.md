@@ -1,6 +1,6 @@
 # Kombinierte gesundheitsbezogene Warnhinweise-Verordnung (KGWH-VO)
 
-Ordinance, first published BGBl. II Nr. 186/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009594) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kgwh-vo.md)
+Ordinance, first published BGBl. II Nr. 186/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009594) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kgwh-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kgwh-vo.md)
 
 ## § 1 KGWH-VO
 **Geltungsbereich**

@@ -1,6 +1,6 @@
 # Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - August 2007
 
-Ordinance, first published BGBl. II Nr. 208/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005431) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20005431.md)
+Ordinance, first published BGBl. II Nr. 208/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005431) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20005431.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-20005431.md)
 
 ## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von Kaufkraftausgleichszulagen - August 2007
 Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftzulagen nach § 21b Abs. 1 GehG für den Monat August 2007 jeweils wie folgt festgesetzt:

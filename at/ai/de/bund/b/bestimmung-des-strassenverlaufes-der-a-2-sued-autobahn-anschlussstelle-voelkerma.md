@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstelle Völkermarkt/Ost und der B 70 Packer Straße im Bereich der Gemeinden Griffen und Völkermarkt
 
-Ordinance, first published BGBl. Nr. 51/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011784) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-voelkerma.md)
+Ordinance, first published BGBl. Nr. 51/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011784) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-voelkerma.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-voelkerma.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstelle Völkermarkt/Ost und der B 70 Packer Straße im Bereich der Gemeinden Griffen und Völkermarkt
 - 1. Die Anschlußstelle Völkermarkt/Ost der A 2 Süd Autobahn wird im Bereich der Gemeinden Griffen und Völkermarkt wie folgt bestimmt:

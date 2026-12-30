@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Gattendorf-Neudorf (TRENNUNG-DER-GEMEINDE-GATTENDORF-NEUDORF)
 
-State law, first published LGBl. Nr. 54/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-gattendorf-neudorf.md)
+State law, first published LGBl. Nr. 54/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000288) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-gattendorf-neudorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-gattendorf-neudorf.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-GATTENDORF-NEUDORF
 **§ 1**

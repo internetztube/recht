@@ -1,6 +1,6 @@
 # Frauenförderungsplan BMGF
 
-Ordinance, first published BGBl. II Nr. 314/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010039) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/frauenfoerderungsplan-bmgf.md)
+Ordinance, first published BGBl. II Nr. 314/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010039) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-bmgf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/frauenfoerderungsplan-bmgf.md)
 
 Open the part you need:
 

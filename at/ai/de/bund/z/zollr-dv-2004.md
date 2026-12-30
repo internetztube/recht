@@ -1,6 +1,6 @@
 # Durchführung des Zollrechts (ZollR-DV 2004)
 
-Ordinance, first published BGBl. II Nr. 184/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003315) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zollr-dv-2004.md)
+Ordinance, first published BGBl. II Nr. 184/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003315) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zollr-dv-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zollr-dv-2004.md)
 
 ## § 1 ZollR-DV 2004
 **Abschnitt A**

@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Umrechnungskurs des ECU im gemeinsamen Versandverfahren](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umrechnungskurs-des-ecu-im-gemeinsamen-10007137.md) (1 provisions), [Umrechnungskurs des ECU im gemeinsamen Versandverfahren](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umrechnungskurs-des-ecu-im-gemeinsamen.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 697/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007264) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umrechnungskurs-des-ecu-im-gemeinsamen-10007264.md)
+Notice, first published BGBl. Nr. 697/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007264) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umrechnungskurs-des-ecu-im-gemeinsamen-10007264.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umrechnungskurs-des-ecu-im-gemeinsamen-10007264.md)
 
 ## Art. 1 Umrechnungskurs des ECU im gemeinsamen Versandverfahren
 Der Gegenwert des ECU im Sinne des Artikels 10 Abs. 3 des Übereinkommens über ein gemeinsames Versandverfahren, BGBl. Nr. 632/1987, beträgt für das Kalenderjahr 1993 13,8444 S.

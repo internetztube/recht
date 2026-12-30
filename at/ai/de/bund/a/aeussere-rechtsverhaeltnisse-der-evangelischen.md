@@ -1,6 +1,6 @@
 # Äußere Rechtsverhältnisse der Evangelischen Kirche
 
-Federal act, first published BGBl. Nr. 182/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009255) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aeussere-rechtsverhaeltnisse-der-evangelischen.md)
+Federal act, first published BGBl. Nr. 182/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009255) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aeussere-rechtsverhaeltnisse-der-evangelischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aeussere-rechtsverhaeltnisse-der-evangelischen.md)
 
 ## § 1 Äußere Rechtsverhältnisse der Evangelischen Kirche
 **§ 1.**

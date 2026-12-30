@@ -1,6 +1,6 @@
 # EU – Polizeikooperationsgesetz (EU-PolKG)
 
-Federal act, first published BGBl. I Nr. 132/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006630) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eu-polkg.md)
+Federal act, first published BGBl. I Nr. 132/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006630) · [earlier versions (22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eu-polkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eu-polkg.md)
 
 **Enacted changes:** § 1 (new from open), § 3 (new from open)
 

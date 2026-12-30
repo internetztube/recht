@@ -1,6 +1,6 @@
 # VfGH-Aufhebung Wiener Fiaker-, Taxi- und Mietwagen-Betriebsordnung
 
-Notice, first published BGBl. Nr. 166/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001021) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-wiener-fiaker-taxi-und-mietwagen.md)
+Notice, first published BGBl. Nr. 166/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001021) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-wiener-fiaker-taxi-und-mietwagen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-wiener-fiaker-taxi-und-mietwagen.md)
 
 ## Art. 1 VfGH-Aufhebung Wiener Fiaker-, Taxi- und Mietwagen-Betriebsordnung
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 1. März 1989, Zl. V 174/176/88-8,

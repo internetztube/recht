@@ -1,6 +1,6 @@
 # Emissionskatasterverordnung
 
-Ordinance, first published BGBl. II Nr. 214/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001998) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/emissionskatasterverordnung.md)
+Ordinance, first published BGBl. II Nr. 214/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001998) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/emissionskatasterverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/emissionskatasterverordnung.md)
 
 Open the part you need:
 

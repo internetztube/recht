@@ -1,6 +1,6 @@
 # Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 
-Ordinance, first published BGBl. II Nr. 375/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wahl-der-mitglieder-und-ersatzmitglieder-zum.md)
+Ordinance, first published BGBl. II Nr. 375/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002231) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wahl-der-mitglieder-und-ersatzmitglieder-zum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wahl-der-mitglieder-und-ersatzmitglieder-zum.md)
 
 ## § 1 Wahl der Mitglieder und Ersatzmitglieder zum Gründungskonvent
 **Geltungsbereich**

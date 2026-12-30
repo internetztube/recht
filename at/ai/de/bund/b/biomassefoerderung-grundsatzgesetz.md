@@ -1,6 +1,6 @@
 # Biomasseförderung-Grundsatzgesetz
 
-Federal act, first published BGBl. I Nr. 43/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010653) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/biomassefoerderung-grundsatzgesetz.md)
+Federal act, first published BGBl. I Nr. 43/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010653) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/biomassefoerderung-grundsatzgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/biomassefoerderung-grundsatzgesetz.md)
 
 ## § 1 Biomasseförderung-Grundsatzgesetz
 **Zweck**

@@ -1,6 +1,6 @@
 # Verwendung von flüssigen Biobrennstoffen zur Minderung der Treibhausgasemissionen
 
-Ordinance, first published BGBl. II Nr. 15/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009081) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwendung-von-fluessigen-biobrennstoffen-zur.md)
+Ordinance, first published BGBl. II Nr. 15/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009081) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwendung-von-fluessigen-biobrennstoffen-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verwendung-von-fluessigen-biobrennstoffen-zur.md)
 
 ## § 1 Verwendung von flüssigen Biobrennstoffen zur Minderung der Treibhausgasemissionen
 § 1. Im Sinne des § 20 Abs. 4 des Ökostromgesetzes 2012 gelten für Anlagen auf Basis flüssiger Biomasse gemäß § 12 iVm § 5 Abs. 1 Z 7 Ökostromgesetz 2012 und § 9 ÖSET-VO 2012 die Bestimmungen des § 12 und § 19 der Kraftstoffverordnung 2012 sinngemäß.

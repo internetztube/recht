@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called TÄG. That is [Theaterarbeitsgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tag.md) (46 provisions); this file has 45.
 
-Federal act, first published BGBl. I Nr. 171/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011642) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/taeg.md)
+Federal act, first published BGBl. I Nr. 171/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011642) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/taeg.md)
 
 Open the part you need:
 

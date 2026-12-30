@@ -1,6 +1,6 @@
 # Archiv-Verordnung
 
-Ordinance, first published BGBl. II Nr. 164/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001913) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/archiv-verordnung.md)
+Ordinance, first published BGBl. II Nr. 164/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001913) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/archiv-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/archiv-verordnung.md)
 
 ## Art. 1 § 1 Archiv-Verordnung
 **Artikel I**

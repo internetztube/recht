@@ -1,6 +1,6 @@
 # Vereinbarung über den Kostenersatz in den Angelegenheiten der Sozialhilfe, Kündigung (VEREINBARUNG-UEBER-DEN-KOSTENERSATZ-IN)
 
-State law, first published LGBl. Nr. 48/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001135) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vereinbarung-ueber-den-kostenersatz-in.md)
+State law, first published LGBl. Nr. 48/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001135) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vereinbarung-ueber-den-kostenersatz-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vereinbarung-ueber-den-kostenersatz-in.md)
 
 ## Art. 1 VEREINBARUNG-UEBER-DEN-KOSTENERSATZ-IN
 **Kündigung**

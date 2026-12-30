@@ -1,0 +1,10 @@
+# Zahlenmäßige Beschränkung für Frequenzzuteilungen durch die Regulierungsbehörde: earlier versions
+
+[ZaBe-V 2023, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zabe-v-2023.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012254&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-04-29 (BGBl. II Nr. 138/2023): [ZaBe-V 2023 as it stood](https://raw.githubusercontent.com/internetztube/recht/460dfd46e471e0fe6c30882da7b29b178ce66caf/at/law/de/bund/z/zabe-v-2023.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

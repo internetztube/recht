@@ -1,6 +1,6 @@
 # Temperaturkontrollverordnung
 
-Ordinance, first published BGBl. Nr. 581/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010999) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/temperaturkontrollverordnung.md)
+Ordinance, first published BGBl. Nr. 581/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010999) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/temperaturkontrollverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/temperaturkontrollverordnung.md)
 
 ## § 1 Temperaturkontrollverordnung
 § 1. (1) Amtliche Kontrollen der Temperatur von tiefgefrorenen Lebensmitteln sind in Bezug auf

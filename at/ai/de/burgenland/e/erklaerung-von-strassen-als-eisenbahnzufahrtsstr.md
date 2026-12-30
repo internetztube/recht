@@ -1,6 +1,6 @@
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen (ERKLAERUNG-VON-STRASSEN-ALS-EISENBAHNZUFAHRTSSTR)
 
-State law, first published LGBl. Nr. 3/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr.md)
+State law, first published LGBl. Nr. 3/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000013) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr.md)
 
 ## § 1 ERKLAERUNG-VON-STRASSEN-ALS-EISENBAHNZUFAHRTSSTR
 **A. Im Bezirk Neusiedl am See**

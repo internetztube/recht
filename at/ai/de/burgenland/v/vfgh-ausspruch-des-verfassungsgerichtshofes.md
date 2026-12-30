@@ -1,6 +1,6 @@
 # VfGH - Ausspruch des Verfassungsgerichtshofes über die Gesetzwidrigkeit (VFGH-AUSSPRUCH-DES-VERFASSUNGSGERICHTSHOFES)
 
-State law, first published LGBl. Nr. 48/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000137) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vfgh-ausspruch-des-verfassungsgerichtshofes.md)
+State law, first published LGBl. Nr. 48/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000137) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vfgh-ausspruch-des-verfassungsgerichtshofes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vfgh-ausspruch-des-verfassungsgerichtshofes.md)
 
 ## Art. 1 VFGH-AUSSPRUCH-DES-VERFASSUNGSGERICHTSHOFES
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. Juni 1979, V 25, 26, 27/78-17, V 28/78-17, V 35/78-13, V 1/79-13, V 6/79-12 und V 14/79-11, zu Recht erkannt:

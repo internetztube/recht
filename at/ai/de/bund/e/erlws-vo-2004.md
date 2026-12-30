@@ -1,6 +1,6 @@
 # Verbindliche Festsetzung von Erlebenswahrscheinlichkeiten zum Zwecke der Bewertung von Renten und dauernden Lasten (ErlWS-VO 2004)
 
-Ordinance, first published BGBl. II Nr. 627/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003115) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlws-vo-2004.md)
+Ordinance, first published BGBl. II Nr. 627/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003115) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlws-vo-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlws-vo-2004.md)
 
 ## § 1 ErlWS-VO 2004
 § 1. Soweit die jeweiligen Abgabenvorschriften keine abweichenden Regelungen treffen, ist bei allen bundesrechtlich geregelten Abgaben für Zwecke der Bewertung von Renten und dauernden Lasten von einer Erlebenswahrscheinlichkeit auszugehen, die sich aus den in der Anlage ausgewiesenen Sterbewahrscheinlichkeiten ergibt.

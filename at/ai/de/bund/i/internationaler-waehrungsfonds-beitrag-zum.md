@@ -1,6 +1,6 @@
 # Internationaler Währungsfonds - Beitrag zum Zinsensubventionskonto
 
-Federal act, first published BGBl. Nr. 160/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationaler-waehrungsfonds-beitrag-zum.md)
+Federal act, first published BGBl. Nr. 160/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004249) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationaler-waehrungsfonds-beitrag-zum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationaler-waehrungsfonds-beitrag-zum.md)
 
 ## § 1 Internationaler Währungsfonds - Beitrag zum Zinsensubventionskonto
 § 1. (1) Der Bundesminister für Finanzen wird ermächtigt, am 29. April 1977 einen Beitrag in Schilling im Gegenwert von 2 300 000 Sonderziehungsrechten an das Zinsensubventionskonto des Internationalen Währungsfonds zu leisten.

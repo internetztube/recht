@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre Parlamentsgebäude“
 
-Federal act, first published BGBl. Nr. 526/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004400) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-parlamentsgebaeude.md)
+Federal act, first published BGBl. Nr. 526/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004400) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-parlamentsgebaeude.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-jahre-parlamentsgebaeude.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „100 Jahre Parlamentsgebäude“
 § 1. Anläßlich des 100 Jahr-Jubiläums des Parlamentsgebäudes werden ab dem 29. November 1983 Scheidemünzen zu 500 Schilling ausgegeben.

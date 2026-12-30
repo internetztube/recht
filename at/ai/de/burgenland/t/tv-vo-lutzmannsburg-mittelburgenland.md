@@ -1,6 +1,6 @@
 # TV-VO Lutzmannsburg Mittelburgenland (TV-VO-LUTZMANNSBURG-MITTELBURGENLAND)
 
-State law, first published LGBl. Nr. 92/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001094) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/tv-vo-lutzmannsburg-mittelburgenland.md)
+State law, first published LGBl. Nr. 92/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001094) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/tv-vo-lutzmannsburg-mittelburgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/tv-vo-lutzmannsburg-mittelburgenland.md)
 
 ## § 1 TV-VO-LUTZMANNSBURG-MITTELBURGENLAND
 **§ 1**

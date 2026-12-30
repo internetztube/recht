@@ -1,6 +1,6 @@
 # Kardiotechnikergesetz (KTG)
 
-Federal act, first published BGBl. I Nr. 96/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/ktg.md)
+Federal act, first published BGBl. I Nr. 96/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011129) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/ktg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/ktg.md)
 
 Open the part you need:
 

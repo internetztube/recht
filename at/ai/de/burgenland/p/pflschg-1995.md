@@ -1,6 +1,6 @@
 # Burgenländisches Pflichtschulgesetz 1995 (Bgld. PflSchG 1995)
 
-State law, first published LGBl. Nr. 36/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000390) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/pflschg-1995.md)
+State law, first published LGBl. Nr. 36/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000390) · [earlier versions (46)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/pflschg-1995.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/pflschg-1995.md)
 
 Open the part you need:
 

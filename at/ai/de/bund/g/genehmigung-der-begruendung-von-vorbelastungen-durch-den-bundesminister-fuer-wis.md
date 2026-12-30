@@ -1,6 +1,6 @@
 # Genehmigung der Begründung von Vorbelastungen durch den Bundesminister für Wissenschaft, Forschung und Wirtschaft
 
-Federal act, first published BGBl. I Nr. 83/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009922) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-durch-den-bundesminister-fuer-wis.md)
+Federal act, first published BGBl. I Nr. 83/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009922) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-durch-den-bundesminister-fuer-wis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-durch-den-bundesminister-fuer-wis.md)
 
 ## § 1 Genehmigung der Begründung von Vorbelastungen durch den Bundesminister für Wissenschaft, Forschung und Wirtschaft
 § 1. Der Bundesminister für Wissenschaft, Forschung und Wirtschaft wird im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, beim Detailbudget 40.02.01 (Wirtschaftsförderung) der Untergliederung 40 Vorbelastungen hinsichtlich der Finanzjahre 2018 bis 2023 in der Höhe von bis zu 2,234 Milliarden Euro zu begründen.

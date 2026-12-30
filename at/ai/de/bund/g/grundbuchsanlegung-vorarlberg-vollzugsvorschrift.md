@@ -1,6 +1,6 @@
 # Grundbuchsanlegung - Vorarlberg - Vollzugsvorschrift
 
-Ordinance, first published GVBlTirVbg.Nr. 15/1901. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001712) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundbuchsanlegung-vorarlberg-vollzugsvorschrift.md)
+Ordinance, first published GVBlTirVbg.Nr. 15/1901. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001712) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundbuchsanlegung-vorarlberg-vollzugsvorschrift.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundbuchsanlegung-vorarlberg-vollzugsvorschrift.md)
 
 ## § 1 Grundbuchsanlegung - Vorarlberg - Vollzugsvorschrift
 **I. Allgemeine Bestimmungen (§§ 1 bis 5).**

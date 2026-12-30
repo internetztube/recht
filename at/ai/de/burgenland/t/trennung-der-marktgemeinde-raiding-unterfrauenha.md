@@ -1,6 +1,6 @@
 # Trennung der Marktgemeinde Raiding-Unterfrauenhaid (TRENNUNG-DER-MARKTGEMEINDE-RAIDING-UNTERFRAUENHA)
 
-State law, first published LGBl. Nr. 50/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000291) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-marktgemeinde-raiding-unterfrauenha.md)
+State law, first published LGBl. Nr. 50/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000291) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-marktgemeinde-raiding-unterfrauenha.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-marktgemeinde-raiding-unterfrauenha.md)
 
 ## § 1 TRENNUNG-DER-MARKTGEMEINDE-RAIDING-UNTERFRAUENHA
 **§ 1**

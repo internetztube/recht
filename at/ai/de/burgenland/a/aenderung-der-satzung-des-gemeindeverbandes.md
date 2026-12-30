@@ -1,6 +1,6 @@
 # Änderung der Satzung des Gemeindeverbandes Lutzmannsburg - Frankenau - Unterpullendorf (AENDERUNG-DER-SATZUNG-DES-GEMEINDEVERBANDES)
 
-State law, first published LGBl. Nr. 103/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000491) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-satzung-des-gemeindeverbandes.md)
+State law, first published LGBl. Nr. 103/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000491) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-satzung-des-gemeindeverbandes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-satzung-des-gemeindeverbandes.md)
 
 ## Art. 1 AENDERUNG-DER-SATZUNG-DES-GEMEINDEVERBANDES
 Die von der Verbandsversammlung des Gemeindeverbandes Lutzmannsburg – Frankenau – Unterpullendorf am 4. November 1993 beschlossene Änderung der §§ 10 Abs. 2 und 11 Abs. 2 der Satzung wird aufsichtsbehördlich genehmigt.

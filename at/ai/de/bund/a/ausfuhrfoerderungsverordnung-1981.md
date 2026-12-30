@@ -1,6 +1,6 @@
 # Ausfuhrförderungsverordnung 1981
 
-Ordinance, first published BGBl. Nr. 257/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006678) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausfuhrfoerderungsverordnung-1981.md)
+Ordinance, first published BGBl. Nr. 257/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006678) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausfuhrfoerderungsverordnung-1981.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausfuhrfoerderungsverordnung-1981.md)
 
 Open the part you need:
 

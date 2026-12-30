@@ -1,6 +1,6 @@
 # Schülerheimbeiträge an höheren land- und forstwirtschaftlichen Lehranstalten
 
-Ordinance, first published BGBl. Nr. 393/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009679) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schuelerheimbeitraege-an-hoeheren-land-und.md)
+Ordinance, first published BGBl. Nr. 393/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009679) · [earlier versions (37)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schuelerheimbeitraege-an-hoeheren-land-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schuelerheimbeitraege-an-hoeheren-land-und.md)
 
 ## § 1 Schülerheimbeiträge an höheren land- und forstwirtschaftlichen Lehranstalten
 **Geltungsbereich**

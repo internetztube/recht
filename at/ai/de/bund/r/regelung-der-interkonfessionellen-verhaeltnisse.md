@@ -1,6 +1,6 @@
 # Regelung der interkonfessionellen Verhältnisse der Staatsbürger
 
-Federal act, first published RGBl. Nr. 49/1868. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009169) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regelung-der-interkonfessionellen-verhaeltnisse.md)
+Federal act, first published RGBl. Nr. 49/1868. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009169) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regelung-der-interkonfessionellen-verhaeltnisse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regelung-der-interkonfessionellen-verhaeltnisse.md)
 
 ## § 3 Regelung der interkonfessionellen Verhältnisse der Staatsbürger
 **§ 3**

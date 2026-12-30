@@ -1,6 +1,6 @@
 # Werkstofftechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 64/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005695) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/werkstofftechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 64/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005695) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/werkstofftechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/werkstofftechnik-ausbildungsordnung.md)
 
 Open the part you need:
 

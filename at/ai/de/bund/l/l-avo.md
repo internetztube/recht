@@ -1,6 +1,6 @@
 # Lenker/innen-Ausnahmeverordnung (L-AVO)
 
-Ordinance, first published BGBl. II Nr. 10/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006649) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/l-avo.md)
+Ordinance, first published BGBl. II Nr. 10/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006649) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/l-avo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/l-avo.md)
 
 ## § 1 L-AVO
 **ABSCHNITT 1**
@@ -32,7 +32,7 @@ Version since 2023-08-31 (BGBl. II Nr. 254/2023), [source](https://www.ris.bka.g
 § 3. Von der Anwendung der Verordnung (EU) Nr. 165/2014 gemäß Artikel 3 Abs. 2 sowie von der Anwendung der Verordnung (EG) Nr. 561/2006 gemäß Artikel 13 Abs. 1 zur Gänze freigestellt werden die Lenkerinnen und Lenker von Fahrzeugen, die in Verbindung mit Kanalisation, Hochwasserschutz, Wasser-, Gas- und Elektrizitätsversorgung, den Telegramm- und Telefonanbietern, Radio- und Fernsehsendern sowie zur Erfassung von Radio- bzw. Fernsehsendern oder -geräten eingesetzt werden, wenn das Lenken des Fahrzeuges für die Lenkerin oder den Lenker nicht die Haupttätigkeit darstellt.
 Version since 2016-06-15 (BGBl. II Nr. 140/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40181775)
 Decisions (1 of 1):
-- [VwGH Ro 2016/02/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2017/04/JWT_2016020007_20170427J00.md) 2017-04-27: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Auslegung des Mitgliedstaatenrechtes EURallg2 Gemeinschaftsrecht Verordnung Strafverfahren EURallg5/2 Auslegung unbestimmter Begriffe VwRallg3/4 | cites: Dennoch komme die eingeschränkte Freistellung nach § 3 L-AVO, in der tatzeitlich anzuwendenden Fassung, nicht zur Anwendung, weil der Revisionswerber die konkret transportierte Ware nicht zur Ausübung seines Berufes des Güterbeförderungsunternehmens benötige.
+- [VwGH Ro 2016/02/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2017/04/JWT_2016020007_20170427J00.md) 2017-04-27: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Auslegung des Mitgliedstaatenrechtes EURallg2 Gemeinschaftsrecht Verordnung Strafverfahren EURallg5/2 … | cites: Dennoch komme die eingeschränkte Freistellung nach § 3 L-AVO, in der tatzeitlich anzuwendenden Fassung, nicht zur Anwendung, weil der Revisionswerber die konkret transportierte Ware nicht zur Ausübung seines Berufes des …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=L-AVO%20%C2%A73)
 
 ## § 4 L-AVO

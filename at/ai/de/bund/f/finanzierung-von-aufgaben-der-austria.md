@@ -1,6 +1,6 @@
 # Finanzierung von Aufgaben der Austria Wirtschaftsservice GesmbH
 
-Federal act, first published BGBl. I Nr. 137/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006070) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/finanzierung-von-aufgaben-der-austria.md)
+Federal act, first published BGBl. I Nr. 137/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006070) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/finanzierung-von-aufgaben-der-austria.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/finanzierung-von-aufgaben-der-austria.md)
 
 ## § 1 Finanzierung von Aufgaben der Austria Wirtschaftsservice GesmbH
 § 1. Der Bundesminister für Wirtschaft und Arbeit ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, nach Maßgabe des jeweiligen Bundesfinanzgesetzes der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung für ihre Aufgabe gemäß § 2 Abs. 2 lit. h Austria Wirtschaftsservice-Gesetz, BGBl. I Nr. 130/2002 in der jeweils geltenden Fassung Mittel zuzuführen, welche in eine zweckgebundene Rücklage einzustellen sind.

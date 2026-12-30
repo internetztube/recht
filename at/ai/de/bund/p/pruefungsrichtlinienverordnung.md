@@ -1,6 +1,6 @@
 # Prüfungsrichtlinienverordnung
 
-Ordinance, first published BGBl. Nr. 521/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011510) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefungsrichtlinienverordnung.md)
+Ordinance, first published BGBl. Nr. 521/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011510) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungsrichtlinienverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefungsrichtlinienverordnung.md)
 
 Open the part you need:
 

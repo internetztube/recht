@@ -1,6 +1,6 @@
 # Freisetzungsverordnung 2005
 
-Ordinance, first published BGBl. II Nr. 260/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004253) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freisetzungsverordnung-2005.md)
+Ordinance, first published BGBl. II Nr. 260/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004253) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freisetzungsverordnung-2005.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freisetzungsverordnung-2005.md)
 
 Open the part you need:
 

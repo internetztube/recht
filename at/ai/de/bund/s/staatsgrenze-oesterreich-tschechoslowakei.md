@@ -1,6 +1,6 @@
 # Staatsgrenze Österreich – Tschechoslowakei
 
-Federal act, first published BGBl. Nr. 345/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000570) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatsgrenze-oesterreich-tschechoslowakei.md)
+Federal act, first published BGBl. Nr. 345/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000570) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatsgrenze-oesterreich-tschechoslowakei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatsgrenze-oesterreich-tschechoslowakei.md)
 
 ## § 1 Staatsgrenze Österreich – Tschechoslowakei
 **Begriffsbestimmungen**

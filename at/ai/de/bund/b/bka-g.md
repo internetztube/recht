@@ -1,6 +1,6 @@
 # Bundeskriminalamt-Gesetz (BKA-G)
 
-Federal act, first published BGBl. I Nr. 22/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001745) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bka-g.md)
+Federal act, first published BGBl. I Nr. 22/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001745) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bka-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bka-g.md)
 
 ## § 1 BKA-G
 **Einrichtung des Bundeskriminalamtes**
@@ -37,7 +37,7 @@ Version since 2002-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Sofern sich der Bundesminister für Inneres Angelegenheiten der Sicherheits- oder Kriminalpolizei vorbehält, obliegt deren Besorgung dem Bundeskriminalamt, es sei denn, der Bundesminister für Inneres betraut in der Geschäftseinteilung des Bundesministeriums für Inneres eine andere Organisationseinheit mit deren Wahrnehmung.
 Version since 2021-08-01 (BGBl. I Nr. 123/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40235245)
 Decisions (1 of 1):
-- [VwGH Ro 2016/01/0013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/04/JWT_2016010013_20180430J00.md) 2018-04-30 [before current version]: … zlich die Möglichkeit, dass das Bundeskriminalamt für den Innenminister auch Aufgaben der Sicherheitspolizei - und sohin der Sicherheitsverwaltung - wahrnimmt (vgl. auch die Gesetzesmaterialien, RV 806 BlgNR, 21. GP, zu § 4 BKA-G, wonach „Abs. 2 ... für bestimmte kriminal- und sicherheitspolizeiliche Tätigkeiten im nationalen Bereich vor[sieht], dass diese kraft Gesetzes vom Bundeskriminalamt wahrzunehmen sind“). Im vorliegenden Fall ist aber weder dem Vorbringen in der Verhaltensbesc …
+- [VwGH Ro 2016/01/0013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/04/JWT_2016010013_20180430J00.md) 2018-04-30 [before current version]: … zlich die Möglichkeit, dass das Bundeskriminalamt für den Innenminister auch Aufgaben der Sicherheitspolizei - und sohin der Sicherheitsverwaltung - wahrnimmt (vgl. auch die Gesetzesmaterialien, RV 806 BlgNR, 21. GP, zu § 4 BKA-G, wonach …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BKA-G%20%C2%A74)
 
 ## § 5 BKA-G

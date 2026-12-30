@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Arts“, Universitätslehrgang „Musikmanagement (MA)“ der Donau-Universität Krems
 
-Ordinance, first published BGBl. II Nr. 145/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004112) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-arts-universitaetslehrgang-musikmanagement-ma-der-do.md)
+Ordinance, first published BGBl. II Nr. 145/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004112) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-arts-universitaetslehrgang-musikmanagement-ma-der-do.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-arts-universitaetslehrgang-musikmanagement-ma-der-do.md)
 
 ## § 1 Akademischer Grad „Master of Arts“, Universitätslehrgang „Musikmanagement (MA)“ der Donau-Universität Krems
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat den Absolventinnen und Absolventen des Universitätslehrganges „Musikmanagement (MA)“ der Donau-Universität Krems den akademischen Grad „Master of Arts“, abgekürzt „MA“, zu verleihen.

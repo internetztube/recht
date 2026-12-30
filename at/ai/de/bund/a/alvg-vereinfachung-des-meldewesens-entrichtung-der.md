@@ -1,6 +1,6 @@
 # AlVG – Vereinfachung des Meldewesens, Entrichtung der Beiträge
 
-Ordinance, first published BGBl. Nr. 382/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008650) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/alvg-vereinfachung-des-meldewesens-entrichtung-der.md)
+Ordinance, first published BGBl. Nr. 382/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008650) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/alvg-vereinfachung-des-meldewesens-entrichtung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/alvg-vereinfachung-des-meldewesens-entrichtung-der.md)
 
 ## § 1 AlVG – Vereinfachung des Meldewesens, Entrichtung der Beiträge
 § 1. Für die nach § 40a des Arbeitslosenversicherungsgesetzes 1977 in der Unfallversicherung Teilversicherten hat das Arbeitsmarktservice im Sinne dieser Gesetzesstelle die Beitragsgrundlagen auf Grundlage der Monatserfolgsnachweise des Bundes zusammengefaßt der Allgemeinen Unfallversicherungsanstalt zu übermitteln. Die Bekanntgabe der Ermittlungsergebnisse hat bis zum Ende des Ermittlungsmonates zu erfolgen.

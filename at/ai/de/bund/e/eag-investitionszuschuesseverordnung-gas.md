@@ -1,6 +1,6 @@
 # EAG-Investitionszuschüsseverordnung-Gas
 
-Ordinance, first published BGBl. II Nr. 158/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012612) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eag-investitionszuschuesseverordnung-gas.md)
+Ordinance, first published BGBl. II Nr. 158/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012612) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eag-investitionszuschuesseverordnung-gas.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eag-investitionszuschuesseverordnung-gas.md)
 
 Open the part you need:
 

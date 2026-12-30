@@ -1,6 +1,6 @@
 # Wärme-, Kälte-, Schall- und Branddämmer-Verordnung
 
-Ordinance, first published BGBl. II Nr. 99/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002521) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/waerme-kaelte-schall-und-branddaemmer-verordnung.md)
+Ordinance, first published BGBl. II Nr. 99/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002521) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waerme-kaelte-schall-und-branddaemmer-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/waerme-kaelte-schall-und-branddaemmer-verordnung.md)
 
 ## § 1 Wärme-, Kälte-, Schall- und Branddämmer-Verordnung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Wärme-, Kälte-, Schall- und Branddämmer (§ 94 Z 79 GewO 1994) als erfüllt anzusehen:

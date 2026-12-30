@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foerderung-der-erwachsenenbildung-und-des-volksbuechereiwesens-aus-bundesmitteln.md) (1 provisions)
 
-Federal act, first published BGBl. Nr. 171/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/foerderung-der-erwachsenenbildung-und-des.md)
+Federal act, first published BGBl. Nr. 171/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009356) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foerderung-der-erwachsenenbildung-und-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/foerderung-der-erwachsenenbildung-und-des.md)
 
 ## § 1 Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln
 **ABSCHNITT I**

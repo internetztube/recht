@@ -1,6 +1,6 @@
 # Einstellung von Strafverfahren und die Nachsicht von Strafen für Kämpfer gegen Nationalsozialismus und Faschismus
 
-Federal act, first published BGBl. Nr. 14/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010365) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einstellung-von-strafverfahren-und-die-nachsicht.md)
+Federal act, first published BGBl. Nr. 14/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010365) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einstellung-von-strafverfahren-und-die-nachsicht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einstellung-von-strafverfahren-und-die-nachsicht.md)
 
 ## § 1 Einstellung von Strafverfahren und die Nachsicht von Strafen für Kämpfer gegen Nationalsozialismus und Faschismus
 § 1. Gegen Personen; die

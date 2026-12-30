@@ -1,6 +1,6 @@
 # Einfuhrverbot von Fellen bestimmter Jungrobben und Waren daraus
 
-Federal act, first published BGBl. Nr. 248/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010982) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einfuhrverbot-von-fellen-bestimmter-jungrobben-und.md)
+Federal act, first published BGBl. Nr. 248/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010982) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuhrverbot-von-fellen-bestimmter-jungrobben-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einfuhrverbot-von-fellen-bestimmter-jungrobben-und.md)
 
 ## § 1 Einfuhrverbot von Fellen bestimmter Jungrobben und Waren daraus
 § 1. Die gewerbliche Einfuhr der in der Anlage genannten Waren in das Gebiet der Republik Österreich ist verboten.

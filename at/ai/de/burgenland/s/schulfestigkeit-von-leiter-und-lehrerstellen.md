@@ -1,6 +1,6 @@
 # Schulfestigkeit von Leiter- und Lehrerstellen an Berufsschulen (SCHULFESTIGKEIT-VON-LEITER-UND-LEHRERSTELLEN)
 
-State law, first published LGBl. Nr. 32/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000108) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schulfestigkeit-von-leiter-und-lehrerstellen.md)
+State law, first published LGBl. Nr. 32/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000108) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schulfestigkeit-von-leiter-und-lehrerstellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schulfestigkeit-von-leiter-und-lehrerstellen.md)
 
 ## § 1 SCHULFESTIGKEIT-VON-LEITER-UND-LEHRERSTELLEN
 Nachstehende Leiter- und Lehrerstellen an Berufsschulen werden als schulfest erklärt:

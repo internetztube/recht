@@ -1,6 +1,6 @@
 # Bundes-Sonderwohnbaugesetz 1982
 
-Federal act, first published BGBl. Nr. 165/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011540) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-sonderwohnbaugesetz-1982.md)
+Federal act, first published BGBl. Nr. 165/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011540) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-sonderwohnbaugesetz-1982.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-sonderwohnbaugesetz-1982.md)
 
 ## § 1 Bundes-Sonderwohnbaugesetz 1982
 **Gegenstand der Förderung**

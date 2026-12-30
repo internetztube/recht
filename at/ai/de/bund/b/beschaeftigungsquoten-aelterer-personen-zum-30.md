@@ -1,6 +1,6 @@
 # Beschäftigungsquoten älterer Personen zum 30. Juni 2017
 
-Notice, first published BGBl. II Nr. 278/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010016) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschaeftigungsquoten-aelterer-personen-zum-30.md)
+Notice, first published BGBl. II Nr. 278/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010016) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschaeftigungsquoten-aelterer-personen-zum-30.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschaeftigungsquoten-aelterer-personen-zum-30.md)
 
 ## Art. 1 Beschäftigungsquoten älterer Personen zum 30. Juni 2017
 Die Beschäftigungsquote älterer Personen gemäß § 1a Abs. 1 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, zuletzt geändert durch das Bundesgesetzblatt BGBl. I Nr. 75/2017, beträgt zum 30. Juni 2017:

@@ -1,6 +1,6 @@
 # Tageskostgeld
 
-Ordinance, first published BGBl. II Nr. 70/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012544) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tageskostgeld.md)
+Ordinance, first published BGBl. II Nr. 70/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012544) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tageskostgeld.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tageskostgeld.md)
 
 ## § 1 Tageskostgeld
 § 1. Das Tageskostgeld beträgt 6,50 €.

@@ -1,6 +1,6 @@
 # Standesamtsverband Sigleß, Bildung (STANDESAMTSVERBAND-SIGLESS-BILDUNG)
 
-State law, first published LGBl. Nr. 46/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000473) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-sigless-bildung.md)
+State law, first published LGBl. Nr. 46/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000473) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-sigless-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-sigless-bildung.md)
 
 ## § 1 STANDESAMTSVERBAND-SIGLESS-BILDUNG
 **§ 1**

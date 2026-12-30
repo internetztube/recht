@@ -1,6 +1,6 @@
 # Beschluss des Verfassungsgerichtshofes in der Zahl E 4624/2024-11 gemäß § 86a Abs. 2 VfGG
 
-Notice, first published BGBl. II Nr. 49/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012858) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-des-verfassungsgerichtshofes-in-der-zahl.md)
+Notice, first published BGBl. II Nr. 49/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012858) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-verfassungsgerichtshofes-in-der-zahl.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschluss-des-verfassungsgerichtshofes-in-der-zahl.md)
 
 ## Art. 1 Beschluss des Verfassungsgerichtshofes in der Zahl E 4624/2024-11 gemäß § 86a Abs. 2 VfGG
 Der Verfassungsgerichtshof hat mit Beschluss vom 11. März 2025, E 4624/2024-11, dem Bundeskanzler zugestellt am 13. März 2025, beschlossen:

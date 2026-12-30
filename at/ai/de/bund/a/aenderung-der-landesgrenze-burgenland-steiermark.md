@@ -1,6 +1,6 @@
 # Änderung der Landesgrenze Burgenland - Steiermark
 
-Federal act, first published BGBl. Nr. 176/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000542) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-landesgrenze-burgenland-steiermark.md)
+Federal act, first published BGBl. Nr. 176/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000542) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-landesgrenze-burgenland-steiermark.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-landesgrenze-burgenland-steiermark.md)
 
 ## § 1 Änderung der Landesgrenze Burgenland - Steiermark
 § 1. (1) Die Landesgrenze zwischen dem Land Burgenland und dem Land Steiermark verläuft im Bereich des Rittscheinbaches (burgenländische Gemeinde Jennersdorf, politischer Bezirk Jennersdorf steiermärkische Gemeinde Loipersdorf bei Fürstenfeld, politischer Bezirk Fürstenfeld) vom Grenzpunkt Nr. 5735 am rechten Bachufer geradlinig zum Grenzpunkt Nr. 12381, von dort in der Mitte des Rittscheinbaches geradlinig von einem Grenzpunkt zum nächsten bis zum Grenzpunkt Nr. 12426 und sodann von diesem geradlinig zum Grenzpunkt Nr. 31871 am linken Bachufer.

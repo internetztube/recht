@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet der Lafnitz-Stögerbach-Auen in der KG Wolfau (VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER)
 
-State law, first published LGBl. Nr. 49/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000247) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-lafnitz-stoeger.md)
+State law, first published LGBl. Nr. 49/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000247) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-lafnitz-stoeger.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-lafnitz-stoeger.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-LAFNITZ-STOEGER
 **§ 1**

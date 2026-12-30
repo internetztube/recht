@@ -1,6 +1,6 @@
 # Alkomatverordnung
 
-Ordinance, first published BGBl. Nr. 789/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012340) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/alkomatverordnung.md)
+Ordinance, first published BGBl. Nr. 789/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012340) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/alkomatverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/alkomatverordnung.md)
 
 ## § 1 Alkomatverordnung
 **Geräte**

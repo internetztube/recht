@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [ADR - Widerruf von vier Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-vier-vereinbarungen.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 789/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012297) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-vier-vereinbarungen-10012297.md)
+Notice, first published BGBl. Nr. 789/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012297) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-vier-vereinbarungen-10012297.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-vier-vereinbarungen-10012297.md)
 
 ## Art. 1 ADR - Widerruf von vier Vereinbarungen
 Die Vereinbarungen zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und dem Minister für Verkehr der Republik Italien

@@ -1,6 +1,6 @@
 # Bekämpfung des Feuerbrandes (BEKAEMPFUNG-DES-FEUERBRANDES)
 
-State law, first published LGBl. Nr. 19/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000202) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-des-feuerbrandes.md)
+State law, first published LGBl. Nr. 19/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000202) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-des-feuerbrandes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-des-feuerbrandes.md)
 
 ## § 1 BEKAEMPFUNG-DES-FEUERBRANDES
 **§ 1**

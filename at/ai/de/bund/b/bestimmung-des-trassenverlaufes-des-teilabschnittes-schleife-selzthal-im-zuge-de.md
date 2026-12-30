@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufes des Teilabschnittes Schleife Selzthal im Zuge der Hochleistungsstrecke Bischofshofen – Selzthal
 
-Ordinance, first published BGBl. II Nr. 368/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004996) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-des-teilabschnittes-schleife-selzthal-im-zuge-de.md)
+Ordinance, first published BGBl. II Nr. 368/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004996) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufes-des-teilabschnittes-schleife-selzthal-im-zuge-de.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-des-teilabschnittes-schleife-selzthal-im-zuge-de.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufes des Teilabschnittes Schleife Selzthal im Zuge der Hochleistungsstrecke Bischofshofen – Selzthal
 - 1. Der Trassenverlauf des Abschnittes Schleife Selzthal im Zuge der Hochleistungsstrecke Bischofshofen – Selzthal im Bereich der Gemeinden Selzthal und Liezen wird wie folgt bestimmt:

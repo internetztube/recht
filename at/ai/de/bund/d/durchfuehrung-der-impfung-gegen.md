@@ -1,6 +1,6 @@
 # Durchführung der Impfung gegen Frühsommermeningoencephalitis
 
-Ordinance, first published BGBl. Nr. 217/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008526) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-der-impfung-gegen.md)
+Ordinance, first published BGBl. Nr. 217/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008526) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-der-impfung-gegen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-der-impfung-gegen.md)
 
 ## § 1 Durchführung der Impfung gegen Frühsommermeningoencephalitis
 § 1. Die Durchführung der Impfung (aktive Immunisierung) gegen Frühsommermeningoencephalitis wird, soweit diese Leistung nicht im Rahmen der Verhütung von Arbeitsunfällen (Dienstunfällen) und Berufskrankheiten (Unfallverhütung) oder für bestimmte Personen auf Grund landesgesetzlicher Bestimmungen oder sonstiger Maßnahmen der Länder in Form von Förderungsbeträgen erbracht wird, bei Versicherten und den in den §§ 123 ASVG, 56 B-KUVG, 10 bzw. 83 GSVG und 78 BSVG bezeichneten Angehörigen den zuständigen Krankenversicherungsträgern zur Mitwirkung durch Leistung eines Kostenzuschusses übertragen.

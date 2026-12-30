@@ -1,6 +1,6 @@
 # Hörgeräteakustiker-Ausbildungsverordnung
 
-Ordinance, first published BGBl. Nr. 609/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007647) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoergeraeteakustiker-ausbildungsverordnung.md)
+Ordinance, first published BGBl. Nr. 609/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007647) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoergeraeteakustiker-ausbildungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoergeraeteakustiker-ausbildungsverordnung.md)
 
 ## § 1 Hörgeräteakustiker-Ausbildungsverordnung
 Einrichtung des Lehrberufes Hörgeräteakustiker

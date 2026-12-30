@@ -1,6 +1,6 @@
 # Bestimmung der Zollämter, bei denen Exemplare, Teile oder Erzeugnisse gefährdeter Arten freilebender Tiere und Pflanzen aus- und eingeführt werden dürfen
 
-Federal act, first published BGBl. Nr. 196/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010429) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-der-zollaemter-bei-denen-exemplare.md)
+Federal act, first published BGBl. Nr. 196/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010429) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-der-zollaemter-bei-denen-exemplare.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-der-zollaemter-bei-denen-exemplare.md)
 
 ## Art. 1 Bestimmung der Zollämter, bei denen Exemplare, Teile oder Erzeugnisse gefährdeter Arten freilebender Tiere und Pflanzen aus- und eingeführt werden dürfen
 Die zollamtliche Ausgangsabfertigung im Sinne der §§ 3 Abs. 1 und 4 Abs. 1 und die zollamtliche Eingangsabfertigung im Sinne des § 5 Abs. 1 des Bundesgesetzes BGBl. Nr. 189/1982 zur Durchführung des Übereinkommens vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten freilebender Tiere und Pflanzen ist bei den folgenden Zollämtern durchzuführen:

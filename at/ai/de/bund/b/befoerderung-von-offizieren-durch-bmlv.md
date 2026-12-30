@@ -1,6 +1,6 @@
 # Beförderung von Offizieren durch BMLV
 
-Other, first published BGBl. II Nr. 352/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001599) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befoerderung-von-offizieren-durch-bmlv.md)
+Other, first published BGBl. II Nr. 352/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001599) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befoerderung-von-offizieren-durch-bmlv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befoerderung-von-offizieren-durch-bmlv.md)
 
 ## Art. 1 Beförderung von Offizieren durch BMLV
 **Artikel I**

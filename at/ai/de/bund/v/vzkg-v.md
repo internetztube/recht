@@ -1,6 +1,6 @@
 # Festlegung von Gruppen sozial oder wirtschaftlich besonders schutzbedürftiger Verbraucher (VZKG-V)
 
-Ordinance, first published BGBl. II Nr. 255/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009635) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vzkg-v.md)
+Ordinance, first published BGBl. II Nr. 255/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009635) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vzkg-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vzkg-v.md)
 
 ## § 1 VZKG-V
 § 1. Folgende Verbraucher sind sozial oder wirtschaftlich besonders bedürftig im Sinne des § 26 Abs. 2 VZKG:

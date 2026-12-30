@@ -1,6 +1,6 @@
 # Kostenersatz für den Dachverband der Sozialversicherungsträger als Verbindungsstelle und Zugangsstelle
 
-Ordinance, first published BGBl. II Nr. 326/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012002) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kostenersatz-fuer-den-dachverband-der.md)
+Ordinance, first published BGBl. II Nr. 326/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012002) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kostenersatz-fuer-den-dachverband-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kostenersatz-fuer-den-dachverband-der.md)
 
 ## § 1 Kostenersatz für den Dachverband der Sozialversicherungsträger als Verbindungsstelle und Zugangsstelle
 **Gegenstand**

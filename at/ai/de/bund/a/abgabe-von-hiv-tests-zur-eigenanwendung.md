@@ -1,6 +1,6 @@
 # Abgabe von HIV-Tests zur Eigenanwendung
 
-Ordinance, first published BGBl. II Nr. 113/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010208) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abgabe-von-hiv-tests-zur-eigenanwendung.md)
+Ordinance, first published BGBl. II Nr. 113/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010208) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgabe-von-hiv-tests-zur-eigenanwendung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abgabe-von-hiv-tests-zur-eigenanwendung.md)
 
 ## § 1 Abgabe von HIV-Tests zur Eigenanwendung
 § 1. „HIV-Tests zur Eigenanwendung“ sind In-vitro-Diagnostika zur Feststellung des HIV-Status, die nach der vom Hersteller festgelegten Zweckbestimmung von Laien in der häuslichen Umgebung angewendet werden können.

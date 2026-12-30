@@ -1,0 +1,10 @@
+# Bau-Übertragungs-Verordnung Tadten: earlier versions
+
+[BAU-UEBERTRAGUNGS-VERORDNUNG-TADTEN, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bau-uebertragungs-verordnung-tadten.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001411&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-04-12 (LGBl. Nr. 33/2023): [BAU-UEBERTRAGUNGS-VERORDNUNG-TADTEN as it stood](https://raw.githubusercontent.com/internetztube/recht/4b8cd3f076cb7ae500713b24ae263ede37b33768/at/law/de/burgenland/b/bau-uebertragungs-verordnung-tadten.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

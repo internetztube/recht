@@ -1,6 +1,6 @@
 # ADR - Beförderung von Difluormethan - Widerruf
 
-Notice, first published BGBl. III Nr. 65/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012761) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-difluormethan-widerruf.md)
+Notice, first published BGBl. III Nr. 65/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012761) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-difluormethan-widerruf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-befoerderung-von-difluormethan-widerruf.md)
 
 ## Art. 1 ADR - Beförderung von Difluormethan - Widerruf
 Die Vereinbarung zwischen der zuständigen Behörde für das ADR des Vereinigten Königreichs, der Schweiz, Polens, Schwedens, Norwegens, Portugals sowie Luxemburgs und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich gemäß Rn. 2010 und 10 602 ADR betreffend Beförderung von Difluormethan (BGBl. Nr. 242/1992) ist auf Grund der mit 1. Jänner 1997 in Kraft getretenen Änderungen der Anlage A und B zum Europäischen Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR) *1) obsolet und nach Herstellung des beiderseitigen Einvernehmens mit diesem Tag widerrufen worden.

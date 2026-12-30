@@ -1,6 +1,6 @@
 # Bezirksgerichte in der Stadt Wien und in einzelnen Gebieten des Bundeslandes Niederösterreich
 
-Federal act, first published BGBl. Nr. 200/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000263) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bezirksgerichte-in-der-stadt-wien-und-in-einzelnen.md)
+Federal act, first published BGBl. Nr. 200/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000263) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bezirksgerichte-in-der-stadt-wien-und-in-einzelnen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bezirksgerichte-in-der-stadt-wien-und-in-einzelnen.md)
 
 ## § 1 Bezirksgerichte in der Stadt Wien und in einzelnen Gebieten des Bundeslandes Niederösterreich
 § 1. a) (Anm.: materiell derogiert durch § 1 V BGBl. Nr. 77/1956)

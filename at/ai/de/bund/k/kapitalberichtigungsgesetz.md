@@ -1,6 +1,6 @@
 # Kapitalberichtigungsgesetz
 
-Federal act, first published BGBl. I Nr. 53/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002092) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kapitalberichtigungsgesetz.md)
+Federal act, first published BGBl. I Nr. 53/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002092) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kapitalberichtigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kapitalberichtigungsgesetz.md)
 
 ## § 1 Kapitalberichtigungsgesetz
 § 1. Bei Erhöhung des Grundkapitals von Aktiengesellschaften oder des Stammkapitals von Gesellschaften mit beschränkter Haftung aus Gesellschaftsmitteln sind die Vorschriften des Aktiengesetzes 1965, BGBl. Nr. 98, und des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung nach der Maßgabe der folgenden Bestimmungen anzuwenden.

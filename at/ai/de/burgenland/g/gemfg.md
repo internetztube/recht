@@ -1,6 +1,6 @@
 # Burgenländisches Gemeindefondsgesetz (Bgld. GemfG)
 
-State law, first published LGBl. Nr. 101/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001497) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemfg.md)
+State law, first published LGBl. Nr. 101/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001497) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemfg.md)
 
 ## § 1 Bgld. GemfG
 **§ 1**

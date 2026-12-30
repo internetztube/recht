@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Kukmirn und Rohr im Burgenland (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KUKMIRN-0804)
 
-State law, first published LGBl. Nr. 59/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000804) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kukmirn-0804.md)
+State law, first published LGBl. Nr. 59/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000804) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kukmirn-0804.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kukmirn-0804.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KUKMIRN-0804
 **§1**

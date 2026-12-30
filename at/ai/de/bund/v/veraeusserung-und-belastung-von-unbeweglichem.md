@@ -1,6 +1,6 @@
 # Veräußerung und Belastung von unbeweglichem Bundesvermögen
 
-Federal act, first published BGBl. Nr. 44/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010333) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-und-belastung-von-unbeweglichem.md)
+Federal act, first published BGBl. Nr. 44/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010333) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-und-belastung-von-unbeweglichem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veraeusserung-und-belastung-von-unbeweglichem.md)
 
 ## § 1 Veräußerung und Belastung von unbeweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über unbewegliches Bundesvermögen zu folgenden Schätzwerten ermächtigt:

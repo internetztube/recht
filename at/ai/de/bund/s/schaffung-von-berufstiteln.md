@@ -1,6 +1,6 @@
 # Schaffung von Berufstiteln
 
-Other, first published BGBl. II Nr. 261/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002074) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaffung-von-berufstiteln.md)
+Other, first published BGBl. II Nr. 261/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002074) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaffung-von-berufstiteln.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaffung-von-berufstiteln.md)
 
 ## Art. 1 Schaffung von Berufstiteln
 **Artikel I**

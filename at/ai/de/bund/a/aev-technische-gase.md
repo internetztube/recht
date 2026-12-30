@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von technischen Gasen (AEV technische Gase)
 
-Ordinance, first published BGBl. Nr. 670/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011007) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-technische-gase.md)
+Ordinance, first published BGBl. Nr. 670/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011007) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-technische-gase.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-technische-gase.md)
 
 ## § 1 AEV technische Gase
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.

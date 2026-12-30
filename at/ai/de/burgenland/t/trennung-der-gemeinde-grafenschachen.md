@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Grafenschachen (TRENNUNG-DER-GEMEINDE-GRAFENSCHACHEN)
 
-State law, first published LGBl. Nr. 51/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000290) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-grafenschachen.md)
+State law, first published LGBl. Nr. 51/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000290) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-grafenschachen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-grafenschachen.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-GRAFENSCHACHEN
 **§ 1**

@@ -1,6 +1,6 @@
 # Arzneispezialitäten mit Stoffen oder Materialien tierischen Ursprungs
 
-Ordinance, first published BGBl. II Nr. 45/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000383) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arzneispezialitaeten-mit-stoffen-oder-materialien.md)
+Ordinance, first published BGBl. II Nr. 45/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000383) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arzneispezialitaeten-mit-stoffen-oder-materialien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arzneispezialitaeten-mit-stoffen-oder-materialien.md)
 
 ## § 1 Arzneispezialitäten mit Stoffen oder Materialien tierischen Ursprungs
 § 1. Für die Anwendung am Menschen bestimmte Arzneispezialitäten mit Stoffen oder Materialien tierischen Ursprungs, die den Vorgaben der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28.11.2001 S. 67, nicht entsprechen, dürfen nicht in Verkehr gebracht werden.

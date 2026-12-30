@@ -1,6 +1,6 @@
 # Amnestie 1995
 
-Federal act, first published BGBl. Nr. 350/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003333) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amnestie-1995.md)
+Federal act, first published BGBl. Nr. 350/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003333) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amnestie-1995.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amnestie-1995.md)
 
 ## § 1 Amnestie 1995
 **Einstellung von Strafverfahren**

@@ -1,6 +1,6 @@
 # Fossile Energieträger-Anlagen-VO
 
-Ordinance, first published BGBl. II Nr. 156/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012270) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fossile-energietraeger-anlagen-vo.md)
+Ordinance, first published BGBl. II Nr. 156/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012270) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fossile-energietraeger-anlagen-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fossile-energietraeger-anlagen-vo.md)
 
 ## § 1 Fossile Energieträger-Anlagen-VO
 § 1. (1) Für die Anschaffung oder Herstellung von Anlagen gemäß § 11 Abs. 3 Z 6 EStG 1988 kann ein Investitionsfreibetrag nicht geltend gemacht werden. Anlagen gemäß § 11 Abs. 3 Z 6 EStG 1988 sind Anlagen, die der Förderung, dem Transport oder der Speicherung fossiler Energieträger dienen sowie Anlagen, die fossile Energieträger direkt nutzen. Eine direkte Nutzung liegt vor, wenn eine technisch-funktionale Verbindung mit der Anlage besteht.

@@ -1,6 +1,6 @@
 # Änderung der Sprengel von Bezirksgerichten in der Stadt Wien
 
-Federal act, first published BGBl. Nr. 77/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000284) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-sprengel-von-bezirksgerichten-in-der.md)
+Federal act, first published BGBl. Nr. 77/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000284) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-sprengel-von-bezirksgerichten-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-sprengel-von-bezirksgerichten-in-der.md)
 
 ## § 1 Änderung der Sprengel von Bezirksgerichten in der Stadt Wien
 § 1. Die Katastralgemeinde Albern wird aus dem Sprengel des Bezirksgerichtes Innere Stadt Wien ausgeschieden und dem Sprengel des Bezirksgerichtes Favoriten zugewiesen.

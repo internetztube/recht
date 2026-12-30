@@ -1,6 +1,6 @@
 # Stmk. Landwirtschaftliche Gleichbehandlungskommissions-Geschäftsordnung
 
-Ordinance, first published LGBlStmk. Nr. 119/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010998) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stmk-landwirtschaftliche.md)
+Ordinance, first published LGBlStmk. Nr. 119/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010998) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stmk-landwirtschaftliche.md)
 
 ## § 0 Stmk. Landwirtschaftliche Gleichbehandlungskommissions-Geschäftsordnung
 *No text in this corpus, open it in RIS.*

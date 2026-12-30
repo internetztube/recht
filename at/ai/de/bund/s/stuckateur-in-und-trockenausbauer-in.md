@@ -1,6 +1,6 @@
 # Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 127/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009171) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stuckateur-in-und-trockenausbauer-in.md)
+Ordinance, first published BGBl. II Nr. 127/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009171) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stuckateur-in-und-trockenausbauer-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stuckateur-in-und-trockenausbauer-in.md)
 
 ## § 1 Stuckateur/in und Trockenausbauer/in-Ausbildungsordnung
 **Lehrberuf Stuckateur/in und Trockenausbauer/in**

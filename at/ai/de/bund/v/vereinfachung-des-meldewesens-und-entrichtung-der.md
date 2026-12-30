@@ -1,6 +1,6 @@
 # Vereinfachung des Meldewesens und Entrichtung der Beiträge zur Krankenversicherung der Leistungsbezieher nach dem AlVG 1977
 
-Ordinance, first published BGBl. Nr. 44/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008663) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vereinfachung-des-meldewesens-und-entrichtung-der.md)
+Ordinance, first published BGBl. Nr. 44/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008663) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vereinfachung-des-meldewesens-und-entrichtung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vereinfachung-des-meldewesens-und-entrichtung-der.md)
 
 ## § 1 Vereinfachung des Meldewesens und Entrichtung der Beiträge zur Krankenversicherung der Leistungsbezieher nach dem AlVG 1977
 § 1. Für die nach § 40 des Arbeitslosenversicherungsgesetzes 1977 der Krankenversicherungspflicht unterliegenden Leistungsbezieher hat die An- und Abmeldung an den zuständigen Träger der Krankenversicherung mindestens einmal wöchentlich vom Bundesrechenamt im Wege des automationsunterstützten Datenaustausches zu erfolgen. Hiebei sind dem zuständigen Träger jene Daten zu übermitteln, die eine wesentliche Voraussetzung zur Durchführung der Aufgaben der Krankenversicherung bilden.

@@ -1,6 +1,6 @@
 # Liquidierung der Kommission für Verkehrsanlagen in Wien
 
-Federal act, first published BGBl. II Nr. 95/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003786) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/liquidierung-der-kommission-fuer-verkehrsanlagen.md)
+Federal act, first published BGBl. II Nr. 95/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003786) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/liquidierung-der-kommission-fuer-verkehrsanlagen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/liquidierung-der-kommission-fuer-verkehrsanlagen.md)
 
 Open the part you need:
 

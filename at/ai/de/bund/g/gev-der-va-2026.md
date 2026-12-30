@@ -1,6 +1,6 @@
 # Geschäftsverteilung der Volksanwaltschaft, ihrer Kommissionen und des Menschenrechtsbeirates (GeV der VA 2026)
 
-Other, first published BGBl. II Nr. 185/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013226) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gev-der-va-2026.md)
+Other, first published BGBl. II Nr. 185/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013226) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gev-der-va-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gev-der-va-2026.md)
 
 ## § 1 GeV der VA 2026
 **I. Abschnitt**

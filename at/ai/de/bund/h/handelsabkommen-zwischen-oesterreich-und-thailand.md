@@ -1,6 +1,6 @@
 # Handelsabkommen zwischen Österreich und Thailand - Kündigung
 
-Notice, first published BGBl. Nr. 311/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007814) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/handelsabkommen-zwischen-oesterreich-und-thailand.md)
+Notice, first published BGBl. Nr. 311/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007814) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handelsabkommen-zwischen-oesterreich-und-thailand.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/handelsabkommen-zwischen-oesterreich-und-thailand.md)
 
 ## Art. 1 Handelsabkommen zwischen Österreich und Thailand - Kündigung
 Das am 30. September 1964 unterzeichnete Handelsabkommen zwischen der Bundesregierung der Republik Österreich und der Regierung des Königreiches Thailand wurde gemäß der vereinbarten Regelung durch Österreich mit Schreiben vom 5. Juni 1996 mit Wirkung zum 30. September 1996 gekündigt.

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „Festspiel- und Kongreßhaus Bregenz“
 
-Federal act, first published BGBl. Nr. 406/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004302) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-festspiel-und-kongresshaus-bregenz.md)
+Federal act, first published BGBl. Nr. 406/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004302) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-festspiel-und-kongresshaus-bregenz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-festspiel-und-kongresshaus-bregenz.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „Festspiel- und Kongreßhaus Bregenz“
 § 1. Anläßlich der Inbetriebnahme des Festspiel- und Kongreßhauses Bregenz werden ab dem 23. Oktober 1979 Scheidemünzen zu 100 Schilling ausgegeben.

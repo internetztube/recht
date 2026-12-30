@@ -1,6 +1,6 @@
 # Vermutungsfristen bei Tiermängeln
 
-Ordinance, first published BGBl. Nr. 472/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermutungsfristen-bei-tiermaengeln.md)
+Ordinance, first published BGBl. Nr. 472/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002220) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermutungsfristen-bei-tiermaengeln.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermutungsfristen-bei-tiermaengeln.md)
 
 ## § 1 Vermutungsfristen bei Tiermängeln
 § 1. Die Vermutung, daß ein Tier schon vor der Übergabe krank gewesen ist, tritt bei den in der Anlage angeführten Tierarten ein, wenn die dort angeführten Krankheiten und Mängel innerhalb der bei der betreffenden Krankheit oder dem betreffenden Mangel angeführten Frist hervorkommen.

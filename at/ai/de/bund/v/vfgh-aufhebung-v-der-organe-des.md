@@ -1,6 +1,6 @@
 # VfGH-Aufhebung V der Organe des Milchwirtschaftsfonds
 
-Notice, first published BGBl. Nr. 203/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001108) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-der-organe-des.md)
+Notice, first published BGBl. Nr. 203/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001108) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-der-organe-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-v-der-organe-des.md)
 
 ## Art. 1 VfGH-Aufhebung V der Organe des Milchwirtschaftsfonds
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 8. März 1991,

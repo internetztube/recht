@@ -1,6 +1,6 @@
 # Landtagswahl 2025 (LANDTAGSWAHL-2025)
 
-State law, first published LGBl. Nr. 75/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001484) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landtagswahl-2025.md)
+State law, first published LGBl. Nr. 75/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001484) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landtagswahl-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landtagswahl-2025.md)
 
 ## § 1 LANDTAGSWAHL-2025
 **§ 1**

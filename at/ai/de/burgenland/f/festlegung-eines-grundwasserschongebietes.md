@@ -1,6 +1,6 @@
 # Festlegung eines Grundwasserschongebietes (FESTLEGUNG-EINES-GRUNDWASSERSCHONGEBIETES)
 
-State law, first published LGBl. Nr. 18/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000069) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festlegung-eines-grundwasserschongebietes.md)
+State law, first published LGBl. Nr. 18/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000069) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festlegung-eines-grundwasserschongebietes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festlegung-eines-grundwasserschongebietes.md)
 
 ## § 1 FESTLEGUNG-EINES-GRUNDWASSERSCHONGEBIETES
 **§ 1**

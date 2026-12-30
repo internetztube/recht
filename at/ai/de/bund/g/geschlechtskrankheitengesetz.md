@@ -1,6 +1,6 @@
 # Geschlechtskrankheitengesetz
 
-Federal act, first published StGBl. Nr. 152/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschlechtskrankheitengesetz.md)
+Federal act, first published StGBl. Nr. 152/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010244) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschlechtskrankheitengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschlechtskrankheitengesetz.md)
 
 ## § 1 Geschlechtskrankheitengesetz
 **Umfang des Gesetzes.**

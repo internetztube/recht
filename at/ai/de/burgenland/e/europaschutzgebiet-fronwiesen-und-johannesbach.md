@@ -1,6 +1,6 @@
 # Europaschutzgebiet Fronwiesen und Johannesbach (EUROPASCHUTZGEBIET-FRONWIESEN-UND-JOHANNESBACH)
 
-State law, first published LGBl. Nr. 64/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000959) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-fronwiesen-und-johannesbach.md)
+State law, first published LGBl. Nr. 64/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000959) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-fronwiesen-und-johannesbach.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-fronwiesen-und-johannesbach.md)
 
 ## § 1 EUROPASCHUTZGEBIET-FRONWIESEN-UND-JOHANNESBACH
 **§ 1**

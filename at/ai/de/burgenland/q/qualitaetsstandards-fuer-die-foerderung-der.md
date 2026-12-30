@@ -1,6 +1,6 @@
 # Qualitätsstandards für die Förderung der Errichtung und Sanierung von Wohngebäuden zum Zweck der Reduktion des Ausstoßes an Treibhausgasen (QUALITAETSSTANDARDS-FUER-DIE-FOERDERUNG-DER)
 
-State law, first published LGBl. Nr. 6/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000378) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/q/qualitaetsstandards-fuer-die-foerderung-der.md)
+State law, first published LGBl. Nr. 6/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000378) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/q/qualitaetsstandards-fuer-die-foerderung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/q/qualitaetsstandards-fuer-die-foerderung-der.md)
 
 ## Art. 1 QUALITAETSSTANDARDS-FUER-DIE-FOERDERUNG-DER
 **Artikel 1**

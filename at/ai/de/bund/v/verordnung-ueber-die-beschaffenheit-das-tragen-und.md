@@ -1,6 +1,6 @@
 # Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter
 
-Ordinance, first published BGBl. Nr. 133/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008192) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-beschaffenheit-das-tragen-und.md)
+Ordinance, first published BGBl. Nr. 133/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008192) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-beschaffenheit-das-tragen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-beschaffenheit-das-tragen-und.md)
 
 ## § 1 Verordnung über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Richter
 **Beschaffenheit des Amtskleides.**

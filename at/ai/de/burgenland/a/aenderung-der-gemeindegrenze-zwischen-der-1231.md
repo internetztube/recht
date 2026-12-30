@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen der Marktgemeinde Rotenturm an der Pinka und der Stadtgemeinde Stadtschlaining (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1231)
 
-State law, first published LGBl. Nr. 63/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1231.md)
+State law, first published LGBl. Nr. 63/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001231) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1231.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1231.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1231
 **§ 1**

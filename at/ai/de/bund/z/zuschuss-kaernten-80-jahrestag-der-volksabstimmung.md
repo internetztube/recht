@@ -1,6 +1,6 @@
 # Zuschuss - Kärnten - 80. Jahrestag der Volksabstimmung
 
-Federal act, first published BGBl. I Nr. 119/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000988) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zuschuss-kaernten-80-jahrestag-der-volksabstimmung.md)
+Federal act, first published BGBl. I Nr. 119/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000988) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zuschuss-kaernten-80-jahrestag-der-volksabstimmung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zuschuss-kaernten-80-jahrestag-der-volksabstimmung.md)
 
 ## § 1 Zuschuss - Kärnten - 80. Jahrestag der Volksabstimmung
 § 1. Dem Land Kärnten wird aus Anlass der 80. Wiederkehr des Jahrestages der Volksabstimmung, wonach sich die im Abstimmungsgebiet ansässige Wohnbevölkerung für die Zugehörigkeit zur Republik Österreich entschieden hat, im Jahr 2000 aus Bundesmitteln ein einmaliger Zweckzuschuss von 55 Millionen Schilling gewährt, der wie folgt zu verwenden ist:

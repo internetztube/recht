@@ -1,6 +1,6 @@
 # Aktionsplan zum Immissionsschutzgesetz – Luft
 
-Ordinance, first published BGBl. II Nr. 207/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001978) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aktionsplan-zum-immissionsschutzgesetz-luft.md)
+Ordinance, first published BGBl. II Nr. 207/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001978) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aktionsplan-zum-immissionsschutzgesetz-luft.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aktionsplan-zum-immissionsschutzgesetz-luft.md)
 
 ## § 1 Aktionsplan zum Immissionsschutzgesetz – Luft
 § 1. (1) Der Landeshauptmann kann zur Erfüllung des § 26b IG-L insbesondere nachstehende Maßnahmen durch Verordnung oder durch Bescheid in Kraft setzen:

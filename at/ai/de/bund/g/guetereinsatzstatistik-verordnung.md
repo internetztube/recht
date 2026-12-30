@@ -1,6 +1,6 @@
 # Gütereinsatzstatistik – Verordnung
 
-Ordinance, first published BGBl. II Nr. 349/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002841) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/guetereinsatzstatistik-verordnung.md)
+Ordinance, first published BGBl. II Nr. 349/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002841) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guetereinsatzstatistik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/guetereinsatzstatistik-verordnung.md)
 
 ## § 1 Gütereinsatzstatistik – Verordnung
 **Anordnung zur Erstellung der Statistik**

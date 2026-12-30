@@ -1,6 +1,6 @@
 # Durchführung der Übermittlung von Aufzeichnungen gemäß § 18 Abs. 11 und 12 UStG 1994 an die Abgabenbehörden der Länder und Gemeinden
 
-Ordinance, first published BGBl. II Nr. 490/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011335) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-der-uebermittlung-von-aufzeichnungen.md)
+Ordinance, first published BGBl. II Nr. 490/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011335) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-der-uebermittlung-von-aufzeichnungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-der-uebermittlung-von-aufzeichnungen.md)
 
 ## § 1 Durchführung der Übermittlung von Aufzeichnungen gemäß § 18 Abs. 11 und 12 UStG 1994 an die Abgabenbehörden der Länder und Gemeinden
 § 1. (1) Den Abgabenbehörden eines Landes oder einer Gemeinde sind nach erfolgter Teilnehmeridentifikation auf Anfrage jene Daten gemäß § 18 Abs. 11 und 12 Umsatzsteuergesetz 1994 – UStG 1994 zu übermitteln, die für die Erhebung und Vollziehung von Abgaben auf die Nächtigung und sonstige (vorübergehende) Aufenthalte erforderlich sind.

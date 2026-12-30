@@ -1,6 +1,6 @@
 # EAG-Befreiungsverordnung
 
-Ordinance, first published BGBl. II Nr. 61/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011825) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eag-befreiungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 61/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011825) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eag-befreiungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eag-befreiungsverordnung.md)
 
 ## § 1 EAG-Befreiungsverordnung
 **Regelungsgegenstand**
@@ -35,7 +35,7 @@ Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.g
 - 4. Verletzung der Auskunfts-, Vorlage- bzw. Meldepflichten gemäß § 72 Abs. 2 EAG in Verbindung mit § 51 Abs. 3 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, in der jeweils geltenden Fassung.
 Version since 2024-07-11 (BGBl. II Nr. 197/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263389)
 Decisions (1 of 1):
-- [VfGH V25/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/06/JFT_20250606_24V00025_00.md) 2025-06-06: Zurückweisung eines Gerichtsantrags auf Aufhebung einer Wortund Zeichenfolge der Erneuerbaren-Ausbau-G-BefreiungsV mangels (aktueller) Präjudizialität | cites: Zudem verweist sie auf die Erläuterungen zu §2 der EAG-Befreiungsverordnung. 7. Die verordnungserlassende Behörde hat die Akten betreffend das Zustandekommen der EAG-Befreiungsverordnung vorgelegt und eine Äußerung erstattet, in der sie den Bedenken des Bundesverwaltungsgerichtes im Wesentlichen wie folgt entgegentritt: Aus einer Ges …
+- [VfGH V25/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/06/JFT_20250606_24V00025_00.md) 2025-06-06: Zurückweisung eines Gerichtsantrags auf Aufhebung einer Wortund Zeichenfolge der Erneuerbaren-Ausbau-G-BefreiungsV mangels (aktueller) Präjudizialität | cites: Zudem verweist sie auf die Erläuterungen zu §2 der EAG-Befreiungsverordnung. 7. Die verordnungserlassende Behörde hat die Akten betreffend das Zustandekommen der EAG-Befreiungsverordnung vorgelegt und eine Äußerung erstattet, in der sie …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EAG-Befreiungsverordnung%20%C2%A72)
 
 ## § 3 EAG-Befreiungsverordnung

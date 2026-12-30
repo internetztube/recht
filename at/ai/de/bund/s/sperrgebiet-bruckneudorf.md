@@ -1,6 +1,6 @@
 # Sperrgebiet Bruckneudorf
 
-Ordinance, first published BGBl. II Nr. 165/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009908) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-bruckneudorf.md)
+Ordinance, first published BGBl. II Nr. 165/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009908) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-bruckneudorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-bruckneudorf.md)
 
 ## § 1 Sperrgebiet Bruckneudorf
 § 1. (1) Der im Bereich der Gemeinden Winden am See, Parndorf, Jois und Bruckneudorf im Burgenland sowie Sommerein und Bruck an der Leitha in Niederösterreich gelegene Truppenübungsplatz Bruckneudorf wird, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.

@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Bezirk Jennersdorf und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-JENNERSD)
 
-State law, first published LGBl. Nr. 98/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-jennersd.md)
+State law, first published LGBl. Nr. 98/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001249) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-jennersd.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-jennersd.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-JENNERSD
 **§ 1**

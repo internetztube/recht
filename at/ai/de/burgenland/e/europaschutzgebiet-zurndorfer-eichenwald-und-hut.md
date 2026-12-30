@@ -1,6 +1,6 @@
 # Europaschutzgebiet Zurndorfer Eichenwald und Hutweide (EUROPASCHUTZGEBIET-ZURNDORFER-EICHENWALD-UND-HUT)
 
-State law, first published LGBl. Nr. 58/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000680) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-zurndorfer-eichenwald-und-hut.md)
+State law, first published LGBl. Nr. 58/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000680) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-zurndorfer-eichenwald-und-hut.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-zurndorfer-eichenwald-und-hut.md)
 
 ## § 1 EUROPASCHUTZGEBIET-ZURNDORFER-EICHENWALD-UND-HUT
 **§ 1**

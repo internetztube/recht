@@ -1,6 +1,6 @@
 # Burgenländisches Gemeindebezügegesetz (Bgld. GBG)
 
-State law, first published LGBl. Nr. 14/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000510) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gbg.md)
+State law, first published LGBl. Nr. 14/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000510) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gbg.md)
 
 Open the part you need:
 

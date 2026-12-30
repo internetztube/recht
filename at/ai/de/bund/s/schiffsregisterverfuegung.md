@@ -1,6 +1,6 @@
 # Schiffsregisterverfügung
 
-Ordinance, first published DJ S 42/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011245) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schiffsregisterverfuegung.md)
+Ordinance, first published DJ S 42/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011245) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schiffsregisterverfuegung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schiffsregisterverfuegung.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Erhebungsbogen des Bezirksweinbaukatasters (ERHEBUNGSBOGEN-DES-BEZIRKSWEINBAUKATASTERS)
 
-State law, first published LGBl. Nr. 7/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000152) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erhebungsbogen-des-bezirksweinbaukatasters.md)
+State law, first published LGBl. Nr. 7/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000152) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erhebungsbogen-des-bezirksweinbaukatasters.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erhebungsbogen-des-bezirksweinbaukatasters.md)
 
 ## § 1 ERHEBUNGSBOGEN-DES-BEZIRKSWEINBAUKATASTERS
 Die Weinbautreibenden haben die zur Anlegung des Bezirksweinbaukatasters erforderlichen Angaben unter Verwendung eines Erhebungsbogens nach dem in der ./. Anlage enthaltenen Muster zu machen.

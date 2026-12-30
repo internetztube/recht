@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Seifen, Wasch-, Putz- und Pflegemitteln (AEV Wasch- und Reinigungsmittel)
 
-Ordinance, first published BGBl. II Nr. 214/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000781) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-wasch-und-reinigungsmittel.md)
+Ordinance, first published BGBl. II Nr. 214/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000781) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-wasch-und-reinigungsmittel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-wasch-und-reinigungsmittel.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Verfassungsmäßige Kundmachung von Gesetzesbeschlüssen der Landtage
 
-Federal constitutional act, first published BGBl. Nr. 274/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000389) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verfassungsmaessige-kundmachung-von-gesetzesbeschl.md)
+Federal constitutional act, first published BGBl. Nr. 274/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000389) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verfassungsmaessige-kundmachung-von-gesetzesbeschl.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verfassungsmaessige-kundmachung-von-gesetzesbeschl.md)
 
 ## Art. 1 Verfassungsmäßige Kundmachung von Gesetzesbeschlüssen der Landtage
 **Artikel I.**

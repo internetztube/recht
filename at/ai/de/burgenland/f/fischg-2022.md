@@ -1,6 +1,6 @@
 # Burgenländisches Fischereigesetz 2022 (Bgld. FischG 2022)
 
-State law, first published LGBl. Nr. 1/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001350) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/fischg-2022.md)
+State law, first published LGBl. Nr. 1/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001350) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischg-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/fischg-2022.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Binnenschifffahrts-Statistikverordnung 2005
 
-Ordinance, first published BGBl. II Nr. 129/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004080) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/binnenschifffahrts-statistikverordnung-2005.md)
+Ordinance, first published BGBl. II Nr. 129/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004080) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/binnenschifffahrts-statistikverordnung-2005.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/binnenschifffahrts-statistikverordnung-2005.md)
 
 ## § 1 Binnenschifffahrts-Statistikverordnung 2005
 **Aufgabenbereich**

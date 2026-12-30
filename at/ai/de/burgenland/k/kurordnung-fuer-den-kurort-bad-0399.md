@@ -1,6 +1,6 @@
 # Kurordnung für den Kurort Bad Tatzmannsdorf (KURORDNUNG-FUER-DEN-KURORT-BAD-0399)
 
-State law, first published LGBl. Nr. 71/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000399) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kurordnung-fuer-den-kurort-bad-0399.md)
+State law, first published LGBl. Nr. 71/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000399) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kurordnung-fuer-den-kurort-bad-0399.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kurordnung-fuer-den-kurort-bad-0399.md)
 
 ## § 1 KURORDNUNG-FUER-DEN-KURORT-BAD-0399
 **1. Abschnitt**

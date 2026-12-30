@@ -1,6 +1,6 @@
 # Verteilernetzentwicklungsplanverordnung (VNEP-V)
 
-Ordinance, first published BGBl. II Nr. 156/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013205) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vnep-v.md)
+Ordinance, first published BGBl. II Nr. 156/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013205) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vnep-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vnep-v.md)
 
 **Enacted changes:** § 8 (new from 2027-01-01), § 9 (new from 2027-01-01), § 20 (new from 2027-01-01), § 23 (new from 2027-01-01)
 

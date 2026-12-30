@@ -1,0 +1,10 @@
+# Hörgeräteakustik-Verordnung: earlier versions
+
+[Hörgeräteakustik-Verordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoergeraeteakustik-verordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002460&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2003-01-29 (BGBl. II Nr. 57/2003): [Hörgeräteakustik-Verordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/b6bc44f76bf0d1bd16cc49c2a9a24a6d56ab1759/at/law/de/bund/h/hoergeraeteakustik-verordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

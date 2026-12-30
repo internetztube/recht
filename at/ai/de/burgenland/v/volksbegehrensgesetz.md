@@ -1,6 +1,6 @@
 # Burgenländisches Volksbegehrensgesetz (VOLKSBEGEHRENSGESETZ)
 
-State law, first published LGBl. Nr. 43/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000147) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/volksbegehrensgesetz.md)
+State law, first published LGBl. Nr. 43/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000147) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbegehrensgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/volksbegehrensgesetz.md)
 
 ## § 1 VOLKSBEGEHRENSGESETZ
 **I. Allgemeine Bestimmungen**

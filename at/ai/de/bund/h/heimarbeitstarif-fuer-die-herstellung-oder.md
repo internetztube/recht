@@ -1,6 +1,6 @@
 # Heimarbeitstarif für die Herstellung oder Bearbeitung von Bürsten und Pinseln aller Art (Gewerbe und Industrie) durch Heimarbeiterinnen und Heimarbeiter
 
-Ordinance, first published BGBl. II Nr. 249/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013279) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heimarbeitstarif-fuer-die-herstellung-oder.md)
+Ordinance, first published BGBl. II Nr. 249/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013279) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heimarbeitstarif-fuer-die-herstellung-oder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heimarbeitstarif-fuer-die-herstellung-oder.md)
 
 ## § 1 Heimarbeitstarif für die Herstellung oder Bearbeitung von Bürsten und Pinseln aller Art (Gewerbe und Industrie) durch Heimarbeiterinnen und Heimarbeiter
 **Heimarbeitstarif**

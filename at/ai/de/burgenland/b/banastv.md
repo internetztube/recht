@@ -1,6 +1,6 @@
 # Burgenländische Biologische Arbeitsstoffe- und Nadelstich-Verordnung (Bgld. BANastV)
 
-State law, first published LGBl. Nr. 3/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000975) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/banastv.md)
+State law, first published LGBl. Nr. 3/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000975) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/banastv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/banastv.md)
 
 ## § 1 Bgld. BANastV
 **§ 1**

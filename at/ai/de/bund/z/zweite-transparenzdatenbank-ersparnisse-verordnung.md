@@ -1,6 +1,6 @@
 # Zweite Transparenzdatenbank-Ersparnisse-Verordnung 2020
 
-Ordinance, first published BGBl. II Nr. 135/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011508) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweite-transparenzdatenbank-ersparnisse-verordnung.md)
+Ordinance, first published BGBl. II Nr. 135/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011508) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweite-transparenzdatenbank-ersparnisse-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweite-transparenzdatenbank-ersparnisse-verordnung.md)
 
 ## § 1 Zweite Transparenzdatenbank-Ersparnisse-Verordnung 2020
 § 1. Die ertragsteuerlichen Ersparnisse sind:

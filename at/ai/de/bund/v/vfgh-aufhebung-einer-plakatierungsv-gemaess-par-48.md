@@ -1,6 +1,6 @@
 # VfGH-Aufhebung einer PlakatierungsV gemäß § 48 MedienG
 
-Notice, first published BGBl. Nr. 603/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001209) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-einer-plakatierungsv-gemaess-par-48.md)
+Notice, first published BGBl. Nr. 603/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001209) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-einer-plakatierungsv-gemaess-par-48.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-einer-plakatierungsv-gemaess-par-48.md)
 
 ## Art. 1 VfGH-Aufhebung einer PlakatierungsV gemäß § 48 MedienG
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 24. Juni 1992, V 304/91, als gesetzwidrig aufgehoben:

@@ -1,6 +1,6 @@
 # Mitwirkungs-V Stadtgemeinden Bludenz, Dornbirn, Feldkirch, Marktgemeinden Lustenau, Rankweil und Gemeinde Zwischenwasser
 
-Ordinance, first published BGBl. II Nr. 248/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005473) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mitwirkungs-v-stadtgemeinden-bludenz-dornbirn.md)
+Ordinance, first published BGBl. II Nr. 248/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005473) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mitwirkungs-v-stadtgemeinden-bludenz-dornbirn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mitwirkungs-v-stadtgemeinden-bludenz-dornbirn.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31)
 

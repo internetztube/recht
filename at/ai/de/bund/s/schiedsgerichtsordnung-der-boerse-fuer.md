@@ -1,6 +1,6 @@
 # Schiedsgerichtsordnung der Börse für landwirtschaftliche Produkte in Wien
 
-Ordinance, first published BGBl. II Nr. 347/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schiedsgerichtsordnung-der-boerse-fuer.md)
+Ordinance, first published BGBl. II Nr. 347/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006503) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schiedsgerichtsordnung-der-boerse-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schiedsgerichtsordnung-der-boerse-fuer.md)
 
 Open the part you need:
 

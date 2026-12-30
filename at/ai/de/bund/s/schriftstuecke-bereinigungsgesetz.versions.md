@@ -1,0 +1,10 @@
+# Schriftstücke-Bereinigungsgesetz: earlier versions
+
+[Schriftstücke-Bereinigungsgesetz, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schriftstuecke-bereinigungsgesetz.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005213&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1946-01-11 (BGBl. Nr. 3/1946): [Schriftstücke-Bereinigungsgesetz as it stood](https://raw.githubusercontent.com/internetztube/recht/0edbf40e93bcc4f544124eab1c785ad146f3d210/at/law/de/bund/s/schriftstuecke-bereinigungsgesetz.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

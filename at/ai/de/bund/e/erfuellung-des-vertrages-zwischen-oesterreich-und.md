@@ -1,6 +1,6 @@
 # Erfüllung des Vertrages zwischen Österreich und Niederlande über den Binnenschiffsverkehr
 
-Federal act, first published BGBl. Nr. 900/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012233) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erfuellung-des-vertrages-zwischen-oesterreich-und.md)
+Federal act, first published BGBl. Nr. 900/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012233) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erfuellung-des-vertrages-zwischen-oesterreich-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erfuellung-des-vertrages-zwischen-oesterreich-und.md)
 
 ## § 1 Erfüllung des Vertrages zwischen Österreich und Niederlande über den Binnenschiffsverkehr
 **Genehmigung der Kabotage**

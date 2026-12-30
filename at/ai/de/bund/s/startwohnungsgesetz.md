@@ -1,6 +1,6 @@
 # Startwohnungsgesetz
 
-Federal act, first published BGBl. Nr. 264/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011541) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/startwohnungsgesetz.md)
+Federal act, first published BGBl. Nr. 264/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011541) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/startwohnungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/startwohnungsgesetz.md)
 
 ## § 1 Startwohnungsgesetz
 **I. ABSCHNITT**

@@ -1,6 +1,6 @@
 # Verordnung zur Durchführung des Feuerschutzsteuergesetzes
 
-Ordinance, first published BGBl. Nr. 78/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003811) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-zur-durchfuehrung-des.md)
+Ordinance, first published BGBl. Nr. 78/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003811) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-zur-durchfuehrung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-zur-durchfuehrung-des.md)
 
 ## § 1 Verordnung zur Durchführung des Feuerschutzsteuergesetzes
 **§ 1. Zuständigkeit**

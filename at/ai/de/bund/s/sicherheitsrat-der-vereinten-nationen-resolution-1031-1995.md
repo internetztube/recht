@@ -1,6 +1,6 @@
 # Sicherheitsrat der Vereinten Nationen - Resolution 1031 (1995)
 
-Notice, first published BGBl. Nr. 77/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001433) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-1031-1995.md)
+Notice, first published BGBl. Nr. 77/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001433) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-1031-1995.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-1031-1995.md)
 
 ## Art. 1 Sicherheitsrat der Vereinten Nationen - Resolution 1031 (1995)
 | (Übersetzung) |

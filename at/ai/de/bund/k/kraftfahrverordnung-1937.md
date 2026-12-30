@@ -1,6 +1,6 @@
 # Kraftfahrverordnung 1937
 
-Ordinance, first published BGBl. Nr. 106/1937. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005066) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kraftfahrverordnung-1937.md)
+Ordinance, first published BGBl. Nr. 106/1937. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005066) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrverordnung-1937.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kraftfahrverordnung-1937.md)
 
 ## Anl. 18 Kraftfahrverordnung 1937
 **Anlage 18.**

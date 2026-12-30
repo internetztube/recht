@@ -1,6 +1,6 @@
 # Betriebliche Vorsorgekassen-Formblätterverordnung (BVK-FBlV)
 
-Ordinance, first published BGBl. II Nr. 353/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008649) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bvk-fblv.md)
+Ordinance, first published BGBl. II Nr. 353/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008649) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bvk-fblv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bvk-fblv.md)
 
 ## § 1 BVK-FBlV
 § 1. Die Bilanz sowie die Gewinn- und Verlustrechnung der Betriebliche Vorsorgekasse (BV-Kasse) sind entsprechend der Gliederung in der Anlage 1 zu erstellen.

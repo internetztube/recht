@@ -1,6 +1,6 @@
 # Teilnaturschutzgebiet, „Haidel“ in der KG. Nickelsdorf (TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG)
 
-State law, first published LGBl. Nr. 29/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000563) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/teilnaturschutzgebiet-haidel-in-der-kg.md)
+State law, first published LGBl. Nr. 29/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000563) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/teilnaturschutzgebiet-haidel-in-der-kg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/teilnaturschutzgebiet-haidel-in-der-kg.md)
 
 ## § 1 TEILNATURSCHUTZGEBIET-HAIDEL-IN-DER-KG
 **§ 1**

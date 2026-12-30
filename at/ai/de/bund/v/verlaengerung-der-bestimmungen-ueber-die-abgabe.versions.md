@@ -1,0 +1,10 @@
+# Verlängerung der Bestimmungen über die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung durch öffentliche Apotheken: earlier versions
+
+[Verlängerung der Bestimmungen über die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung durch öffentliche Apotheken, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-bestimmungen-ueber-die-abgabe.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011639&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2021-09-01 (BGBl. II Nr. 370/2021): [Verlängerung der Bestimmungen über die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung durch öffentliche Apotheken as it stood](https://raw.githubusercontent.com/internetztube/recht/e46fd14a14a0efa441a3a92f1616de4680f7f965/at/law/de/bund/v/verlaengerung-der-bestimmungen-ueber-die-abgabe.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

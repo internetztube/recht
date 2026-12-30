@@ -1,6 +1,6 @@
 # Ausfuhrfinanzierungsförderungsgesetz (AFFG)
 
-Federal act, first published BGBl. Nr. 196/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006271) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/affg.md)
+Federal act, first published BGBl. Nr. 196/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006271) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/affg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/affg.md)
 
 ## § 1 AFFG
 § 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2028 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
@@ -50,7 +50,7 @@ Version since 2003-08-21 (BGBl. I Nr. 71/2003), [source](https://www.ris.bka.gv.
 (5) Im Falle einer Inanspruchnahme des Bundes aus einer Haftungsübernahme gemäß § 1 Abs. 2 lit. a steht dem Bund gegenüber dem Bevollmächtigten neben dem Recht auf Ersatz der bezahlten Schuld (§ 1358 ABGB) auch das Recht zu, den Ersatz aller im Zusammenhang mit der Einlösung der übernommenen Haftung entstandenen Kosten zu verlangen.
 Version since 2015-01-01 (BGBl. I Nr. 40/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40162425)
 Decisions (1 of 1):
-- [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe ausschließlich durch bestimmte Beträge im rechtspolitischen  … | cites: 5. Verbindlichkeiten, für die der Bund Haftungen nach dem Ausfuhrfinanzierungsförderungsgesetz 1981, (AFFG), BGBl Nr 216/1981, übernommen hat sowie Verbindlichkeiten aus Guthaben des Bundes auf den gemäß §5 AFFG und §7 des Ausfuhrförderungsgesetzes, (AusfFG), BGBl Nr 215/1981, eingerichteten Konten; …
+- [VfGH G64/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/12/JFT_20251205_25G00064_00.md) 2025-12-05: Kein Verstoß gegen den Gleichheitsgrundsatz durch eine Bestimmung des StabilitätsabgabeG betreffend die Bemessungsgrundlage der Abgabe für Kreditinstitute; Verminderung der Abgabe … | cites: 5. Verbindlichkeiten, für die der Bund Haftungen nach dem Ausfuhrfinanzierungsförderungsgesetz 1981, (AFFG), BGBl Nr 216/1981, übernommen hat sowie Verbindlichkeiten aus Guthaben des Bundes auf den gemäß §5 AFFG und §7 des …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AFFG%20%C2%A75)
 
 ## § 6 AFFG

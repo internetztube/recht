@@ -1,6 +1,6 @@
 # Maßnahmen gemäß § 38 Abs. 1 Strahlenschutzgesetz (MASSNAHMEN-GEMAESS-PAR-38-ABS)
 
-State law, first published LGBl. Nr. 33/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000184) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/massnahmen-gemaess-par-38-abs.md)
+State law, first published LGBl. Nr. 33/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000184) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/massnahmen-gemaess-par-38-abs.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/massnahmen-gemaess-par-38-abs.md)
 
 ## § 1 MASSNAHMEN-GEMAESS-PAR-38-ABS
 **§ 1**

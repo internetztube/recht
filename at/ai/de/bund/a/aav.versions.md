@@ -1,0 +1,45 @@
+# Allgemeine Arbeitnehmerschutzverordnung: earlier versions
+
+[AAV, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aav.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008540&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2025-12-31 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/82978d64ca4c23b495622d404096ddcf1cbaba91/at/law/de/bund/a/aav.md)
+- from 2024-12-03 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/06cb3f4c7388de4a3e4170bc526bd32d78d0277e/at/law/de/bund/a/aav.md)
+- from 2024-12-03 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/2fe39d9f81693ed3762254e9253f45d3102bd2a5/at/law/de/bund/a/aav.md)
+- from 2017-05-10 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/51d0b31c3f67c65a342a586d319762b945581427/at/law/de/bund/a/aav.md)
+- from 2017-05-10 (BGBl. II Nr. 120/2017): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/ce5a0308d8623e6f87028fe0d88d704d4909075a/at/law/de/bund/a/aav.md)
+- from 2016-04-27 (BGBl. II Nr. 94/2016): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/be2273bc2ee177ed60c0474a4c20b2b5b810a2c2/at/law/de/bund/a/aav.md)
+- from 2014-05-01 (BGBl. II Nr. 77/2014): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/a9360213b145b790fff5bd67725aebf1afe086ba/at/law/de/bund/a/aav.md)
+- from 2014-01-01 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/706f2017afe305e8f81032a0a15efbb64a381d4b/at/law/de/bund/a/aav.md)
+- from 2014-01-01 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/694900195d7ff15709a3d11a926bc3e345da960c/at/law/de/bund/a/aav.md)
+- from 2011-09-02 (BGBl. II Nr. 291/2011): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/1aa81ac2acb3f9c37a4bf177857324c0f94d7ce8/at/law/de/bund/a/aav.md)
+- from 2007-03-31 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/a5c0dc27556ac1fb7ea95e7d6f7120542ced98d5/at/law/de/bund/a/aav.md)
+- from 2007-03-31 (BGBl. II Nr. 77/2007): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/970674d0f6bdb08952200ff9008c6dc76aff37f3/at/law/de/bund/a/aav.md)
+- from 2006-03-01 (BGBl. II Nr. 90/2006): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/1395d11d8abf8a8a37f197e5731e56553627cee1/at/law/de/bund/a/aav.md)
+- from 2006-01-26 (BGBl. II Nr. 22/2006): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/5b1f39f90a3ea8a3caaaaf90b8af6285b96e72ff/at/law/de/bund/a/aav.md)
+- from 2005-07-01 (BGBl. II Nr. 156/2005): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/0961a552fdd85cc16fd46920bf2aa21fd6ffc31a/at/law/de/bund/a/aav.md)
+- from 2004-08-01 (BGBl. II Nr. 309/2004): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/60a7d6fc25c1ee4f800d9e0349823c2e45ceefd5/at/law/de/bund/a/aav.md)
+- from 2002-11-01 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/3a19a77ceb128fc2a21b11b68f070d6a75e55efd/at/law/de/bund/a/aav.md)
+- from 2002-11-01 (BGBl. II Nr. 393/2002): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/bcdf073bc45269a45e3ce6c36dab527702488a3c/at/law/de/bund/a/aav.md)
+- from 2002-11-01 (BGBl. II Nr. 392/2002): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/ce74401124ebe170e297521bc698179f50a45ed3/at/law/de/bund/a/aav.md)
+- from 2002-10-01 (BGBl. II Nr. 352/2002): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/495e5116b4422c9a6f8999d746dcec7564b0916c/at/law/de/bund/a/aav.md)
+- from 2000-07-01 (BGBl. II Nr. 164/2000): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/13098390d9a6ae73f01c3379bd321a584ef131c3/at/law/de/bund/a/aav.md)
+- from 2000-01-01 (BGBl. II Nr. 415/1999): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/73b5276ba26d9bdfe80f9b7466be40edfe39967c/at/law/de/bund/a/aav.md)
+- from 1999-01-01 (BGBl. II Nr. 368/1998): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/3639d279847577c72e5699d745d61febe0875c13/at/law/de/bund/a/aav.md)
+- from 1997-01-01 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/22e0bdc62ae166c58b5aaffd89d06fbeaec4072b/at/law/de/bund/a/aav.md)
+- from 1995-10-26 (BGBl. Nr. 706/1995): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/19ca2d974150740dfab7adbed9afa2b5a551e89c/at/law/de/bund/a/aav.md)
+- from 1995-01-01 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/2a3df421dfbd619ddcb0ce9b227b8f896aff9458/at/law/de/bund/a/aav.md)
+- from 1995-01-01 (BGBl. Nr. 450/1994): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/49e6b22e88ac4a3cfff8c29da57940c17cf9ec15/at/law/de/bund/a/aav.md)
+- from 1995-01-01 (BGBl. Nr. 341/1994): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/2317782fcb6f82b2515eaf6a49043e02bafc3b9d/at/law/de/bund/a/aav.md)
+- from 1994-05-18 (BGBl. Nr. 369/1994): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/094915b2c296e85c307caa25ea25960759444341/at/law/de/bund/a/aav.md)
+- from 1994-05-06 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/33cd80bddb63a9b685a7a1c96a19e5b9573edb6a/at/law/de/bund/a/aav.md)
+- from 1993-04-01 (BGBl. Nr. 220/1993): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/45b6a0b0b59d493cbac293efa79ec8d140efeefe/at/law/de/bund/a/aav.md)
+- from 1990-07-01 (BGBl. Nr. 218/1983): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/7ff0e0a50d78b6283f37bf2dbb22d44734bbcbb3/at/law/de/bund/a/aav.md)
+- from 1987-12-16 (BGBl. Nr. 593/1987): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/26937123ce1c7f35bbb187a6387e2597f386a432/at/law/de/bund/a/aav.md)
+- from 1984-01-01 (text as recorded by the source): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/8eec9b2ec56e52534244ed3b14983efd5c69e68f/at/law/de/bund/a/aav.md)
+- from 1984-01-01 (BGBl. Nr. 486/1983): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/b7f76b74a24d387e4b96df70f2a8b6956b0bfbe5/at/law/de/bund/a/aav.md)
+- from 1984-01-01 (BGBl. Nr. 218/1983): [AAV as it stood](https://raw.githubusercontent.com/internetztube/recht/990bc9705371128cc5b3233712521b4cdb20095f/at/law/de/bund/a/aav.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

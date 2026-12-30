@@ -1,6 +1,6 @@
 # Geschäfsordnung des Familienbeirates (GESCHAEFSORDNUNG-DES-FAMILIENBEIRATES)
 
-State law, first published LGBl. Nr. 23/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000299) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaefsordnung-des-familienbeirates.md)
+State law, first published LGBl. Nr. 23/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000299) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaefsordnung-des-familienbeirates.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaefsordnung-des-familienbeirates.md)
 
 ## § 1 GESCHAEFSORDNUNG-DES-FAMILIENBEIRATES
 **§ 1**

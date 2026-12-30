@@ -1,6 +1,6 @@
 # Erreichbarkeit von Studienorten nach dem Studienförderungsgesetz 1992
 
-Ordinance, first published BGBl. II Nr. 103/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009848) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erreichbarkeit-von-studienorten-nach-dem.md)
+Ordinance, first published BGBl. II Nr. 103/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009848) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erreichbarkeit-von-studienorten-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erreichbarkeit-von-studienorten-nach-dem.md)
 
 ## § 1 Erreichbarkeit von Studienorten nach dem Studienförderungsgesetz 1992
 **Zumutbarkeit der täglichen Fahrt zum Studienort**

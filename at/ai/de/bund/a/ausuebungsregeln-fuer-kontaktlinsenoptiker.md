@@ -1,6 +1,6 @@
 # Ausübungsregeln für Kontaktlinsenoptiker
 
-Ordinance, first published BGBl. Nr. 698/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006473) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausuebungsregeln-fuer-kontaktlinsenoptiker.md)
+Ordinance, first published BGBl. Nr. 698/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006473) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausuebungsregeln-fuer-kontaktlinsenoptiker.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausuebungsregeln-fuer-kontaktlinsenoptiker.md)
 
 ## § 1 Ausübungsregeln für Kontaktlinsenoptiker
 § 1. (1) Das Anpassen von Kontaktlinsen ist eine Dienstleistung, hinsichtlich der das Aufsuchen von Privatpersonen und die Entgegennahme von Bestellungen bei Privatpersonen außerhalb der Betriebsstätte oder der Wohnung des Gewerbetreibenden verboten ist.

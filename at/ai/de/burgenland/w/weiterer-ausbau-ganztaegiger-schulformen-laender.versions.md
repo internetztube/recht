@@ -1,0 +1,10 @@
+# Weiterer Ausbau ganztägiger Schulformen, Länder Kärnten und Wien: earlier versions
+
+[WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN-LAENDER, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weiterer-ausbau-ganztaegiger-schulformen-laender.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000977&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2014-03-14 (LGBl. Nr. 8/2014): [WEITERER-AUSBAU-GANZTAEGIGER-SCHULFORMEN-LAENDER as it stood](https://raw.githubusercontent.com/internetztube/recht/bb97a710e6f61c4a6a4ad612438a4b44efacabad/at/law/de/burgenland/w/weiterer-ausbau-ganztaegiger-schulformen-laender.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

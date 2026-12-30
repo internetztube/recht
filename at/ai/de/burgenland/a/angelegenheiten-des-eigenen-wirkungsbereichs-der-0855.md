@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereichs der Gemeinden Stoob und Neutal auf die Landesregierung (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHS-DER-0855)
 
-State law, first published LGBl. Nr. 57/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000855) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereichs-der-0855.md)
+State law, first published LGBl. Nr. 57/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000855) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereichs-der-0855.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereichs-der-0855.md)
 
 ## § 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHS-DER-0855
 **§ 1**

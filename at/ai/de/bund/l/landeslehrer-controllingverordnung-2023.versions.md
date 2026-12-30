@@ -1,0 +1,11 @@
+# Landeslehrer-Controllingverordnung 2023: earlier versions
+
+[Landeslehrer-Controllingverordnung 2023, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landeslehrer-controllingverordnung-2023.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012288&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-09-01 (text as recorded by the source): [Landeslehrer-Controllingverordnung 2023 as it stood](https://raw.githubusercontent.com/internetztube/recht/7aeae7b84af769649d504ce5b609a73b9d467a63/at/law/de/bund/l/landeslehrer-controllingverordnung-2023.md)
+- from 2023-06-17 (BGBl. II Nr. 185/2023): [Landeslehrer-Controllingverordnung 2023 as it stood](https://raw.githubusercontent.com/internetztube/recht/6fb5a7b415fc2dc458f49a52c2eba78977153e41/at/law/de/bund/l/landeslehrer-controllingverordnung-2023.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

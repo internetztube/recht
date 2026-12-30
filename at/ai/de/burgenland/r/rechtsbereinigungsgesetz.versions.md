@@ -1,0 +1,10 @@
+# Burgenländisches Rechtsbereinigungsgesetz: earlier versions
+
+[RECHTSBEREINIGUNGSGESETZ, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rechtsbereinigungsgesetz.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000436&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1996-06-21 (LGBl. Nr. 64/1996): [RECHTSBEREINIGUNGSGESETZ as it stood](https://raw.githubusercontent.com/internetztube/recht/e23b65a13c00ce4e720389d5da9536d20eb002c5/at/law/de/burgenland/r/rechtsbereinigungsgesetz.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

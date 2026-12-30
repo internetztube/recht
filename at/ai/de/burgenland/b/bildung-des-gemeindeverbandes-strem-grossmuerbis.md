@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes „Strem-Großmürbisch“ (BILDUNG-DES-GEMEINDEVERBANDES-STREM-GROSSMUERBIS)
 
-State law, first published LGBl. Nr. 32/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001410) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-strem-grossmuerbis.md)
+State law, first published LGBl. Nr. 32/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001410) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-strem-grossmuerbis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-strem-grossmuerbis.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-STREM-GROSSMUERBIS
 **§ 1**

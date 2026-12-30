@@ -1,6 +1,6 @@
 # Nikotin-, Nikotinersatzerzeugnis- und Tabakmeldeverordnung (NTMelV)
 
-Ordinance, first published BGBl. II Nr. 344/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013086) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/ntmelv.md)
+Ordinance, first published BGBl. II Nr. 344/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013086) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/ntmelv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/ntmelv.md)
 
 ## § 1 NTMelV
 **Geltungsbereich**

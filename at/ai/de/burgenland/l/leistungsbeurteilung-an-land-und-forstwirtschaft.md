@@ -1,6 +1,6 @@
 # Leistungsbeurteilung an land- und forstwirtschaftlichen Schulen (LEISTUNGSBEURTEILUNG-AN-LAND-UND-FORSTWIRTSCHAFT)
 
-State law, first published LGBl. Nr. 19/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000464) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/leistungsbeurteilung-an-land-und-forstwirtschaft.md)
+State law, first published LGBl. Nr. 19/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000464) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/leistungsbeurteilung-an-land-und-forstwirtschaft.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/leistungsbeurteilung-an-land-und-forstwirtschaft.md)
 
 Open the part you need:
 

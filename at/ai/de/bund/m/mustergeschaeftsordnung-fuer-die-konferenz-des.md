@@ -1,6 +1,6 @@
 # Mustergeschäftsordnung für die Konferenz des Dachverbandes der Sozialversicherungsträger
 
-Ordinance, first published BGBl. II Nr. 97/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010621) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mustergeschaeftsordnung-fuer-die-konferenz-des.md)
+Ordinance, first published BGBl. II Nr. 97/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010621) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mustergeschaeftsordnung-fuer-die-konferenz-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mustergeschaeftsordnung-fuer-die-konferenz-des.md)
 
 Open the part you need:
 

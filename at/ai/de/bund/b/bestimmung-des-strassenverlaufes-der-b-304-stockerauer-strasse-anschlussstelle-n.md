@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 304 Stockerauer Straße – Anschlussstelle „Neustift (Umbau)“ und Anschlussstelle „Kollersdorf (Umbau)“ im Bereich der Marktgemeinde Kirchberg am Wagram
 
-Ordinance, first published BGBl. II Nr. 19/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001759) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-304-stockerauer-strasse-anschlussstelle-n.md)
+Ordinance, first published BGBl. II Nr. 19/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001759) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-304-stockerauer-strasse-anschlussstelle-n.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-304-stockerauer-strasse-anschlussstelle-n.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 304 Stockerauer Straße – Anschlussstelle „Neustift (Umbau)“ und Anschlussstelle „Kollersdorf (Umbau)“ im Bereich der Marktgemeinde Kirchberg am Wagram
 - 1. Die Anschlussstelle “Neustift (Umbau)” der B 304 Stockerauer Straße wird im Bereich der Marktgemeinde Kirchberg am Wagram wie folgt bestimmt:

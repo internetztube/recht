@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen den Marktgemeinden Strem und Eberau (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN-1087)
 
-State law, first published LGBl. Nr. 76/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001087) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-den-1087.md)
+State law, first published LGBl. Nr. 76/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001087) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-den-1087.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-den-1087.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN-1087
 **§ 1**

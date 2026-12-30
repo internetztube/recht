@@ -1,6 +1,6 @@
 # Identitätsausweis-Verordnung (IdentAV)
 
-Ordinance, first published BGBl. II Nr. 379/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/identav.md)
+Ordinance, first published BGBl. II Nr. 379/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001013) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/identav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/identav.md)
 
 ## § 1 IdentAV
 § 1. Der Identitätsausweis ist als Karte auf Kunststoffbasis nach dem Muster der Anlage zu gestalten.

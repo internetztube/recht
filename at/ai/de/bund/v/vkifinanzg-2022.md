@@ -1,6 +1,6 @@
 # VKIFinanzierungsgesetz 2022 (VKIFinanzG 2022)
 
-Federal act, first published BGBl. I Nr. 202/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011750) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vkifinanzg-2022.md)
+Federal act, first published BGBl. I Nr. 202/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011750) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vkifinanzg-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vkifinanzg-2022.md)
 
 ## § 1 VKIFinanzG 2022
 § 1. (1) Der Bund hat dem Verein für Konsumenteninformation (VKI) für den laufenden Betrieb und für die Erfüllung des Vereinszwecks im Jahr 2022 maximal folgende Beträge zur Verfügung zu stellen:

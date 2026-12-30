@@ -1,6 +1,6 @@
 # Bewertungsänderungsgesetz 1987
 
-Federal act, first published BGBl. Nr. 649/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004519) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bewertungsaenderungsgesetz-1987.md)
+Federal act, first published BGBl. Nr. 649/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004519) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bewertungsaenderungsgesetz-1987.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bewertungsaenderungsgesetz-1987.md)
 
 ## Art. 1 Bewertungsänderungsgesetz 1987
 **ABSCHNITT I**

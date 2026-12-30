@@ -1,6 +1,6 @@
 # Gastgewerbepauschalierungsverordnung 2013
 
-Ordinance, first published BGBl. II Nr. 488/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008164) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gastgewerbepauschalierungsverordnung-2013.md)
+Ordinance, first published BGBl. II Nr. 488/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008164) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gastgewerbepauschalierungsverordnung-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gastgewerbepauschalierungsverordnung-2013.md)
 
 ## § 1 Gastgewerbepauschalierungsverordnung 2013
 § 1. (1) Bei der Ermittlung des Gewinnes bei Betrieben, für die eine Gewerbeberechtigung für das Gastgewerbe (§ 111 der Gewerbeordnung 1994 – GewO 1994, BGBl. I Nr. 194) erforderlich ist und während des gesamten Wirtschaftsjahres vorliegt, können nach Maßgabe der folgenden Bestimmungen Betriebsausgaben pauschal berücksichtigt werden.

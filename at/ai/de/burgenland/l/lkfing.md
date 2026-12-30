@@ -1,6 +1,6 @@
 # Burgenländisches Landtagsklubsfinanzierungsgesetz (Bgld. LKFinG)
 
-State law, first published LGBl. Nr. 79/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000915) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lkfing.md)
+State law, first published LGBl. Nr. 79/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000915) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lkfing.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lkfing.md)
 
 ## § 1 Bgld. LKFinG
 **§ 1**

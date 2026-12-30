@@ -1,6 +1,6 @@
 # Zeitpunkt der Anwendbarkeit von Paragrafen des Erdgasabgabegesetzes, des Energieabgabenvergütungsgesetzes sowie des Mineralölsteuergesetzes
 
-Notice, first published BGBl. II Nr. 440/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010892) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeitpunkt-der-anwendbarkeit-von-paragrafen-des.md)
+Notice, first published BGBl. II Nr. 440/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010892) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeitpunkt-der-anwendbarkeit-von-paragrafen-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeitpunkt-der-anwendbarkeit-von-paragrafen-des.md)
 
 ## § 1 Zeitpunkt der Anwendbarkeit von Paragrafen des Erdgasabgabegesetzes, des Energieabgabenvergütungsgesetzes sowie des Mineralölsteuergesetzes
 § 1. Der Zeitpunkt der Anwendung von § 2 Abs. 1 und § 3 Abs. 2 Z 3 des Erdgasabgabegesetzes in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, wird nach § 8 Abs. 5 Erdgasabgabegesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, bis zur Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen, verschoben.

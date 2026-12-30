@@ -1,6 +1,6 @@
 # Institute of Digital Sciences Austria (Interdisciplinary Transformation University)
 
-Federal act, first published BGBl. I Nr. 43/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012571) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/institute-of-digital-sciences-austria.md)
+Federal act, first published BGBl. I Nr. 43/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012571) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/institute-of-digital-sciences-austria.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/institute-of-digital-sciences-austria.md)
 
 Open the part you need:
 

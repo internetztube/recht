@@ -1,6 +1,6 @@
 # Formulare nach dem Studienförderungsgesetz 1992
 
-Ordinance, first published BGBl. II Nr. 318/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/formulare-nach-dem-studienfoerderungsgesetz-1992.md)
+Ordinance, first published BGBl. II Nr. 318/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002163) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/formulare-nach-dem-studienfoerderungsgesetz-1992.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/formulare-nach-dem-studienfoerderungsgesetz-1992.md)
 
 ## § 1 Formulare nach dem Studienförderungsgesetz 1992
 § 1. Für das Verfahren zur Zuerkennung von Studienbeihilfe liegen im Bundesministerium für Bildung, Wissenschaft und Kultur folgende Formulare auf:

@@ -1,6 +1,6 @@
 # LFBIS-ÖStZ-Verordnung
 
-Ordinance, first published BGBl. Nr. 644/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010440) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfbis-oestz-verordnung.md)
+Ordinance, first published BGBl. Nr. 644/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010440) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lfbis-oestz-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfbis-oestz-verordnung.md)
 
 ## § 1 LFBIS-ÖStZ-Verordnung
 § 1. Die Übermittlung von Daten über einzelne land- und forstwirtschaftliche Betriebe, die bei Erhebungen auf Grund des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, ab dem 29. Oktober 1980 ermittelt wurden und auf Grund einer Anordnung gemäß § 3 Abs. 1 des LFBIS-Gesetzes an den Bundesminister für Land- und Forstwirtschaft zu übermitteln sind, hat vom Österreichischen Statistischen Zentralamt auf Ersuchen des Bundesministers für Land- und Forstwirtschaft in magnetisch gespeicherter Form zu erfolgen.

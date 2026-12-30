@@ -1,6 +1,6 @@
 # Pensionskassen Informationspflichtenverordnung (PK-InfoV)
 
-Ordinance, first published BGBl. II Nr. 424/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008110) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pk-infov.md)
+Ordinance, first published BGBl. II Nr. 424/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008110) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pk-infov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pk-infov.md)
 
 Open the part you need:
 

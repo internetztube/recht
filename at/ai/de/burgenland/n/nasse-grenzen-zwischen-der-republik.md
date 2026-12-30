@@ -1,6 +1,6 @@
 # Nasse Grenzen zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien (NASSE-GRENZEN-ZWISCHEN-DER-REPUBLIK)
 
-State law, first published LGBl. Nr. 5/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000061) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/nasse-grenzen-zwischen-der-republik.md)
+State law, first published LGBl. Nr. 5/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000061) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/nasse-grenzen-zwischen-der-republik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/nasse-grenzen-zwischen-der-republik.md)
 
 ## § 1 NASSE-GRENZEN-ZWISCHEN-DER-REPUBLIK
 **§ 1**

@@ -1,6 +1,6 @@
 # Nebenleistungsverordnung
 
-Ordinance, first published BGBl. II Nr. 481/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003817) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nebenleistungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 481/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003817) · [earlier versions (22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nebenleistungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nebenleistungsverordnung.md)
 
 **Enacted changes:** § 1a (new from 2027-09-01)
 

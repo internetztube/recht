@@ -1,6 +1,6 @@
 # Vertrag mit BRD über den Binnenschiffsverkehr (Durchführung)
 
-Federal act, first published BGBl. Nr. 608/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011804) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vertrag-mit-brd-ueber-den-binnenschiffsverkehr.md)
+Federal act, first published BGBl. Nr. 608/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011804) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vertrag-mit-brd-ueber-den-binnenschiffsverkehr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vertrag-mit-brd-ueber-den-binnenschiffsverkehr.md)
 
 ## § 1 Vertrag mit BRD über den Binnenschiffsverkehr (Durchführung)
 **Genehmigung der Kabotage**

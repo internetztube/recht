@@ -1,6 +1,6 @@
 # Eich-Zulassungsverordnung
 
-Ordinance, first published BGBl. Nr. 785/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012180) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eich-zulassungsverordnung.md)
+Ordinance, first published BGBl. Nr. 785/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012180) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eich-zulassungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eich-zulassungsverordnung.md)
 
 Open the part you need:
 

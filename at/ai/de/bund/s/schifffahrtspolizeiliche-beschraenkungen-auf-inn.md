@@ -1,6 +1,6 @@
 # Schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach
 
-Ordinance, first published BGBl. II Nr. 267/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003447) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schifffahrtspolizeiliche-beschraenkungen-auf-inn.md)
+Ordinance, first published BGBl. II Nr. 267/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003447) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schifffahrtspolizeiliche-beschraenkungen-auf-inn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schifffahrtspolizeiliche-beschraenkungen-auf-inn.md)
 
 ## § 1 Schifffahrtspolizeiliche Beschränkungen auf Inn, Salzach und Saalach
 **Fahrverbote**

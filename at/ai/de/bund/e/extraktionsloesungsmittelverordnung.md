@@ -1,6 +1,6 @@
 # Extraktionslösungsmittelverordnung
 
-Ordinance, first published BGBl. Nr. 642/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010916) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/extraktionsloesungsmittelverordnung.md)
+Ordinance, first published BGBl. Nr. 642/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010916) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/extraktionsloesungsmittelverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/extraktionsloesungsmittelverordnung.md)
 
 ## § 1 Extraktionslösungsmittelverordnung
 § 1. Diese Verordnung gilt für Extraktionslösungsmittel, die bei der Herstellung von Lebensmitteln oder deren Zutaten verwendet werden; für Extraktionslösungsmittel zur Herstellung von Zusatzstoffen, Vitaminen oder sonstigen Nährzusatzstoffen jedoch nur dann, wenn diese ausdrücklich in den Anlagen angeführt sind.

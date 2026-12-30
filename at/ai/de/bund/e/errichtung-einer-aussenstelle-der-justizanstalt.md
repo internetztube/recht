@@ -1,6 +1,6 @@
 # Errichtung einer Außenstelle der Justizanstalt Eisenstadt
 
-Ordinance, first published BGBl. II Nr. 349/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009033) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-aussenstelle-der-justizanstalt.md)
+Ordinance, first published BGBl. II Nr. 349/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009033) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-aussenstelle-der-justizanstalt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-aussenstelle-der-justizanstalt.md)
 
 ## Art. 1 Errichtung einer Außenstelle der Justizanstalt Eisenstadt
 In der Justizanstalt Hirtenberg ist bis 31.03.2016 eine Außenstelle der Justizanstalt Eisenstadt eingerichtet.

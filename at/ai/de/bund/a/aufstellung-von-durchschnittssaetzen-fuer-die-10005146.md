@@ -1,6 +1,6 @@
 # Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes und der Vorsteuer bei nichtbuchführenden Lebensmitteleinzel- oder Gemischtwarenhändlern
 
-Ordinance, first published BGBl. II Nr. 228/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005146) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-10005146.md)
+Ordinance, first published BGBl. II Nr. 228/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005146) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-10005146.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-10005146.md)
 
 ## § 1 Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes und der Vorsteuer bei nichtbuchführenden Lebensmitteleinzel- oder Gemischtwarenhändlern
 § 1. Für die Ermittlung des Gewinnes und des Abzugs von Vorsteuern bei Betrieben von Lebensmitteleinzel- oder Gemischtwarenhändlern, deren Inhaber hinsichtlich dieser Betriebe weder zur Buchführung verpflichtet sind noch freiwillig Bücher führen, gelten die folgenden Bestimmungen.

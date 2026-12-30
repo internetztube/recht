@@ -1,6 +1,6 @@
 # Änderung der Landesgrenze zwischen Burgenland und Steiermark (AENDERUNG-DER-LANDESGRENZE-ZWISCHEN-BURGENLAND)
 
-State law, first published LGBl. Nr. 35/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000106) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-landesgrenze-zwischen-burgenland.md)
+State law, first published LGBl. Nr. 35/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000106) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-landesgrenze-zwischen-burgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-landesgrenze-zwischen-burgenland.md)
 
 ## Art. 1 § 1 AENDERUNG-DER-LANDESGRENZE-ZWISCHEN-BURGENLAND
 **Artikel I**

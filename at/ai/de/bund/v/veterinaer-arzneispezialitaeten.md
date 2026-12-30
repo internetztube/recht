@@ -1,6 +1,6 @@
 # Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 
-Ordinance, first published BGBl. II Nr. 259/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006877) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veterinaer-arzneispezialitaeten.md)
+Ordinance, first published BGBl. II Nr. 259/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006877) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veterinaer-arzneispezialitaeten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veterinaer-arzneispezialitaeten.md)
 
 ## § 1 Veterinär-Arzneispezialitäten-Anwendungsverordnung 2010
 **Grundsatz der Arzneimittelanwendung**

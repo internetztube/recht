@@ -1,6 +1,6 @@
 # SFT-Vollzugsgesetz
 
-Federal act, first published BGBl. I Nr. 73/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009607) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sft-vollzugsgesetz.md)
+Federal act, first published BGBl. I Nr. 73/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009607) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sft-vollzugsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sft-vollzugsgesetz.md)
 
 ## § 1 SFT-Vollzugsgesetz
 **Zweck dieses Gesetzes**
@@ -39,7 +39,7 @@ oder bis zum Dreifachen des aus dem Verstoß erzielten Vermögensvorteiles oder 
 (Anm.: Abs. 4 aufgehoben durch Art. 39 Z 1, BGBl. I Nr. 107/2017)
 Version since 2018-01-03 (BGBl. I Nr. 107/2017), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40195741)
 Decisions (1 of 1):
-- [VfGH G408/2016 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/12/JFT_20171213_16G00408_00.md) 2017-12-13 [before current version]: Abweisung von Anträgen des Bundesverwaltungsgerichtes auf Aufhebung der Bestimmungen über die in die Zuständigkeit der Finanzmarktaufsichtsbehörde fallende - Verhängung von Geldstrafen über juristische Personen wegen Übertretungen des Bankw … | cites: … ersicherungsanlageprodukte (PRIIP), ABl. Nr L 352 vom 09.12.2014, S. 1.] (z.B. §190a Investmentfondsgesetz 2011 – InvFG 2011, §153 Sanierungs- und Abwicklungsgesetz – BaSAG, §5 Zentralverwahrer-Vollzugsgesetz – ZvVG und §4 SFT-Vollzugsgesetz). In naher Zukunft werden auch die Strafbestimmungen von Art70 (Sanktionen bei Verstößen) der Richtlinie 2014/65/EU über Märkte für Finanzinstrumente ('MiFID II'), ABl. Nr L 173 vom 12.06.2014, S. 349, in innerstaatliches Recht umzusetzen sein.
+- [VfGH G408/2016 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/12/JFT_20171213_16G00408_00.md) 2017-12-13 [before current version]: Abweisung von Anträgen des Bundesverwaltungsgerichtes auf Aufhebung der Bestimmungen über die in die Zuständigkeit der Finanzmarktaufsichtsbehörde fallende - Verhängung von … | cites: … ersicherungsanlageprodukte (PRIIP), ABl. Nr L 352 vom 09.12.2014, S. 1.] (z.B. §190a Investmentfondsgesetz 2011 – InvFG 2011, §153 Sanierungs- und Abwicklungsgesetz – BaSAG, §5 Zentralverwahrer-Vollzugsgesetz – ZvVG und §4 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SFT-Vollzugsgesetz%20%C2%A74)
 
 ## § 5 SFT-Vollzugsgesetz

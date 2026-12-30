@@ -1,6 +1,6 @@
 # Grenzkontrollstellen, Grenzübergänge - Kennzeichnung
 
-Ordinance, first published BGBl. Nr. 105/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grenzkontrollstellen-grenzuebergaenge.md)
+Ordinance, first published BGBl. Nr. 105/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005356) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grenzkontrollstellen-grenzuebergaenge.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grenzkontrollstellen-grenzuebergaenge.md)
 
 ## § 1 Grenzkontrollstellen, Grenzübergänge - Kennzeichnung
 § 1. (1) Grenzübergänge, ausgenommen die im § 5 Abs. 3 des Grenzkontrollgesetzes 1969 genannten Grenzübergänge, sind in unmittelbarer Nähe der Bundesgrenze durch Hinweistafeln kenntlich zu machen, welche die Staatsfarben, das Staatswappen sowie die Aufschrift “Republik Österreich Grenzübergang” nach dem Muster der Anlage 1 aufzuweisen haben.

@@ -1,6 +1,6 @@
 # Parameterverordnung – Pensionsversicherung
 
-Ordinance, first published BGBl. II Nr. 326/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008006) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/parameterverordnung-pensionsversicherung.md)
+Ordinance, first published BGBl. II Nr. 326/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008006) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/parameterverordnung-pensionsversicherung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/parameterverordnung-pensionsversicherung.md)
 
 ## § 1 Parameterverordnung – Pensionsversicherung
 § 1. Für den variablen Bereich der gesetzlichen Pensionsversicherung (§ 1 Z 1 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) wird als Parameter der Saldo jener Erträge und Aufwendungen der gesetzlichen Pensionsversicherung festgelegt, die für die Ermittlung der Auszahlungen der Untergliederung 22 unter Anwendung der geltenden Rechtslage maßgeblich sind.

@@ -1,6 +1,6 @@
 # Bgld. Musikschulförderungsgesetz (MUSIKSCHULFOERDERUNGSGESETZ)
 
-State law, first published LGBl. Nr. 36/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000337) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/musikschulfoerderungsgesetz.md)
+State law, first published LGBl. Nr. 36/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000337) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/musikschulfoerderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/musikschulfoerderungsgesetz.md)
 
 ## § 1 MUSIKSCHULFOERDERUNGSGESETZ
 **§ 1**

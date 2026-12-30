@@ -1,6 +1,6 @@
 # BMWKMS-GAVO 2026
 
-Ordinance, first published BGBl. II Nr. 29/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013105) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bmwkms-gavo-2026.md)
+Ordinance, first published BGBl. II Nr. 29/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013105) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmwkms-gavo-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bmwkms-gavo-2026.md)
 
 ## § 1 BMWKMS-GAVO 2026
 **Anwendungsbereich**

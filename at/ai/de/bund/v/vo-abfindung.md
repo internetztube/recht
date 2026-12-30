@@ -1,6 +1,6 @@
 # Abfindungsmenge, Brenndauer und Brennfristen bei der Herstellung von Alkohol unter Abfindung (VO-Abfindung)
 
-Ordinance, first published BGBl. Nr. 39/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004941) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-abfindung.md)
+Ordinance, first published BGBl. Nr. 39/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004941) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-abfindung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-abfindung.md)
 
 ## § 1 VO-Abfindung
 **Abfindungsmenge**
@@ -31,7 +31,7 @@ l A
 Der Ausbeutesatz für zugekauftes Kernobst nach Z 18 findet bei jenen Abfindungsberechtigten Anwendung, die gemäß § 111 Abs. 1 und 2 Alkoholsteuergesetz zur Herstellung von 300 l A und zum Zukauf von alkoholbildenden Stoffen berechtigt sind.
 Version since 2006-08-25 (BGBl. II Nr. 319/2006), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40081597)
 Decisions (1 of 1):
-- [VwGH 2008/16/0168](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/12/JWT_2008160168_20111222X00.md) 2011-12-22: Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 | cites: Mit Bescheid vom 16. Jänner 2008 wies das beschwerdeführende Zollamt diesen Antrag u.a. mit der Begründung ab, in § 58 AlkStG iVm § 2 VO-Abfindung seien die selbstgewonnenen alkoholbildenden Stoffe, welche unter Abfindung zur Herstellung von Alkohol verwendet werden dürften, angeführt.
+- [VwGH 2008/16/0168](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/12/JWT_2008160168_20111222X00.md) 2011-12-22: Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 | cites: Mit Bescheid vom 16. Jänner 2008 wies das beschwerdeführende Zollamt diesen Antrag u.a. mit der Begründung ab, in § 58 AlkStG iVm § 2 VO-Abfindung seien die selbstgewonnenen alkoholbildenden Stoffe, welche unter Abfindung zur Herstellung …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VO-Abfindung%20%C2%A72)
 
 ## § 3 VO-Abfindung

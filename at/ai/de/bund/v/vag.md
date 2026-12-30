@@ -1,6 +1,6 @@
 # Volksanwaltschaftsgesetz 1982 (VAG)
 
-Federal act, first published BGBl. Nr. 433/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000732) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vag.md)
+Federal act, first published BGBl. Nr. 433/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000732) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vag.md)
 
 Open the part you need:
 

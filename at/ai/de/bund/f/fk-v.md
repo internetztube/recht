@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act goes by the name FK-V: [Fahrtkosten-Verordnung für Zivildienstleistende](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrtkosten-verordnung-fuer-zivildienstleistende.md) (4 provisions)
 
-Ordinance, first published BGBl. II Nr. 13/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005222) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fk-v.md)
+Ordinance, first published BGBl. II Nr. 13/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005222) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fk-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fk-v.md)
 
 Open the part you need:
 

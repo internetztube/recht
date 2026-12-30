@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Soda nach dem Ammoniak-Soda-Verfahren (AEV Soda)
 
-Ordinance, first published BGBl. Nr. 92/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010964) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-soda.md)
+Ordinance, first published BGBl. Nr. 92/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010964) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-soda.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-soda.md)
 
 ## § 1 AEV Soda
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 2 in ein Fließgewässer sind die in Anlage A festgelegten Emissionswerte vorzuschreiben. Abwasser aus Betrieben bzw. Anlagen gemäß Abs. 2 darf grundsätzlich nicht in eine öffentliche Kanalisation eingeleitet werden; bei unvermeidbarer Einleitung sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.

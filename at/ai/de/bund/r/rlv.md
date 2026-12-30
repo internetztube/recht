@@ -1,6 +1,6 @@
 # Richtlinien-Verordnung (RLV)
 
-Ordinance, first published BGBl. Nr. 266/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005857) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rlv.md)
+Ordinance, first published BGBl. Nr. 266/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005857) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rlv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rlv.md)
 
 ## § 1 RLV
 **Aufgabenerfüllung**

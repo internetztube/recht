@@ -1,6 +1,6 @@
 # Biogas-Nachfolgetarifverordnung 2017 (NFT-VO 2017)
 
-Ordinance, first published BGBl. II Nr. 201/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009946) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nft-vo-2017.md)
+Ordinance, first published BGBl. II Nr. 201/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009946) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nft-vo-2017.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nft-vo-2017.md)
 
 ## § 1 NFT-VO 2017
 **Anwendungsbereich**

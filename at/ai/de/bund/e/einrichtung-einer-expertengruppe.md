@@ -1,6 +1,6 @@
 # Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 
-Ordinance, first published BGBl. II Nr. 324/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003511) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-einer-expertengruppe.md)
+Ordinance, first published BGBl. II Nr. 324/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003511) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-einer-expertengruppe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-einer-expertengruppe.md)
 
 ## § 1 Einrichtung einer Expertengruppe Tierseuchenbekämpfung
 **Einrichtung einer Expertengruppe**

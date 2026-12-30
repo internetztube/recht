@@ -1,6 +1,6 @@
 # Primärversorgungsgesetz (PrimVG)
 
-Federal act, first published BGBl. I Nr. 131/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009948) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/primvg.md)
+Federal act, first published BGBl. I Nr. 131/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009948) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/primvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/primvg.md)
 
 Open the part you need:
 

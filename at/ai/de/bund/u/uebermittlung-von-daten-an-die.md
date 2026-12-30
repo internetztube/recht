@@ -1,6 +1,6 @@
 # Übermittlung von Daten an die Kinderbetreuungsgeld-Datenbank
 
-Ordinance, first published BGBl. II Nr. 54/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011468) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebermittlung-von-daten-an-die.md)
+Ordinance, first published BGBl. II Nr. 54/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011468) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebermittlung-von-daten-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebermittlung-von-daten-an-die.md)
 
 ## § 1 Übermittlung von Daten an die Kinderbetreuungsgeld-Datenbank
 **Anfrage und Übermittlung**

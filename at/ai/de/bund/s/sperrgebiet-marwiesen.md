@@ -1,6 +1,6 @@
 # Sperrgebiet Marwiesen
 
-Ordinance, first published BGBl. II Nr. 150/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002571) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-marwiesen.md)
+Ordinance, first published BGBl. II Nr. 150/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002571) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-marwiesen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-marwiesen.md)
 
 ## § 1 Sperrgebiet Marwiesen
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Marwiesen werden, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt. Diese Gebiete liegen in der Gemeinde Paternion.

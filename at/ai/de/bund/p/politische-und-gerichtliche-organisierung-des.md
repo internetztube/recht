@@ -1,6 +1,6 @@
 # Politische und gerichtliche Organisierung des Erzherzogtumes Österreich ob der Enns
 
-Federal act, first published RGBl. Nr. 250/1853. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000002) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/politische-und-gerichtliche-organisierung-des.md)
+Federal act, first published RGBl. Nr. 250/1853. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000002) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/politische-und-gerichtliche-organisierung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/politische-und-gerichtliche-organisierung-des.md)
 
 ## Art. 4 Politische und gerichtliche Organisierung des Erzherzogtumes Österreich ob der Enns
 **IV.**

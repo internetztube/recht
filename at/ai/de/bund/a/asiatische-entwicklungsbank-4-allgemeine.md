@@ -1,6 +1,6 @@
 # Asiatische Entwicklungsbank - 4. allgemeine Kapitalerhöhung
 
-Federal act, first published BGBl. Nr. 386/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004985) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/asiatische-entwicklungsbank-4-allgemeine.md)
+Federal act, first published BGBl. Nr. 386/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004985) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asiatische-entwicklungsbank-4-allgemeine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/asiatische-entwicklungsbank-4-allgemeine.md)
 
 ## § 1 Asiatische Entwicklungsbank - 4. allgemeine Kapitalerhöhung
 § 1. Der Bund übernimmt bei der Asiatischen Entwicklungsbank 6 020 zusätzliche Kapitalanteile in Höhe von je 10 000 US-Dollar mit dem Gewicht und Feingehalt vom 31. Jänner 1966.

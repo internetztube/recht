@@ -1,6 +1,6 @@
 # Festsetzung der Beträge und Aufteilungsschlüssel für die Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung
 
-Ordinance, first published BGBl. II Nr. 427/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010884) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-betraege-und-aufteilungsschluessel.md)
+Ordinance, first published BGBl. II Nr. 427/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010884) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-betraege-und-aufteilungsschluessel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-betraege-und-aufteilungsschluessel.md)
 
 ## § 1 Festsetzung der Beträge und Aufteilungsschlüssel für die Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung
 **Pauschalbeitrag**

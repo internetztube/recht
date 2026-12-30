@@ -1,6 +1,6 @@
 # Auflösung der Religionsfonds-Treuhandstelle
 
-Federal act, first published BGBl. Nr. 98/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000932) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufloesung-der-religionsfonds-treuhandstelle.md)
+Federal act, first published BGBl. Nr. 98/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000932) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufloesung-der-religionsfonds-treuhandstelle.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufloesung-der-religionsfonds-treuhandstelle.md)
 
 ## § 1 Auflösung der Religionsfonds-Treuhandstelle
 § 1. (1) Die durch das Bundesgesetz vom 20. Dezember 1955, womit Bestimmungen zur Durchführung des Artikels 26 des Staatsvertrages, BGBl. Nr. 152/1955, hinsichtlich kirchlicher Vermögensrechte getroffen werden, BGBl. Nr. 269, errichtete Religionsfonds-Treuhandstelle wird aufgelöst.

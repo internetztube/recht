@@ -1,6 +1,6 @@
 # Feststellung des in den einzelnen Gebieten Österreichs bestehenden anerbenrechtlichen Brauches
 
-Ordinance, first published BGBl. Nr. 200/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001980) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feststellung-des-in-den-einzelnen-gebieten.md)
+Ordinance, first published BGBl. Nr. 200/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001980) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feststellung-des-in-den-einzelnen-gebieten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feststellung-des-in-den-einzelnen-gebieten.md)
 
 ## Art. 1 Feststellung des in den einzelnen Gebieten Österreichs bestehenden anerbenrechtlichen Brauches
 **I. Oberlandesgerichtssprengel Wien.**

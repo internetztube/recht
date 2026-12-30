@@ -1,6 +1,6 @@
 # Bekämpfung von Nelkenwicklern (BEKAEMPFUNG-VON-NELKENWICKLERN)
 
-State law, first published LGBl. Nr. 27/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000467) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-von-nelkenwicklern.md)
+State law, first published LGBl. Nr. 27/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000467) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-von-nelkenwicklern.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-von-nelkenwicklern.md)
 
 ## § 1 BEKAEMPFUNG-VON-NELKENWICKLERN
 **§ 1**

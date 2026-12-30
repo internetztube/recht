@@ -1,6 +1,6 @@
 # Drogenausgangsstoffe
 
-Notice, first published BGBl. II Nr. 119/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006752) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/drogenausgangsstoffe.md)
+Notice, first published BGBl. II Nr. 119/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006752) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drogenausgangsstoffe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/drogenausgangsstoffe.md)
 
 ## Art. 1 Drogenausgangsstoffe
 **1. Sondererlaubnis für den Besitz und das Inverkehrbringen von Drogenausgangsstoffen der Kategorie 1 des Anhangs I der Verordnung (EG) Nr. 273/2004**

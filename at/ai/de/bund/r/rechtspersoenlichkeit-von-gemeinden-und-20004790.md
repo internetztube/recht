@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Umgliederung der in eine Superintendenz
 
-Notice, first published BGBl. II Nr. 220/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004790) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20004790.md)
+Notice, first published BGBl. II Nr. 220/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004790) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20004790.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20004790.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Umgliederung der in eine Superintendenz
 - 1. Der als Werk der Evangelischen Kirche A.B. errichtete Ungarische Seelsorgedienst A.B. wurde mit Wirkung vom 31. Dezember 2003 aufgelöst. Er hat damit die Stellung als Körperschaft des öffentlichen Rechts verloren.

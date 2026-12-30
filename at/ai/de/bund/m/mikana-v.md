@@ -1,6 +1,6 @@
 # Mitarbeiterkategorien- und Nachweis-Verordnung (MiKaNa-V)
 
-Ordinance, first published BGBl. II Nr. 151/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009560) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mikana-v.md)
+Ordinance, first published BGBl. II Nr. 151/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009560) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mikana-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mikana-v.md)
 
 ## § 1 MiKaNa-V
 **Differenzierung der Kategorien von Mitarbeitern hinsichtlich der Mindestanforderungen an Kenntnissen und Fähigkeiten gemäß § 33 Abs. 1 und § 33a Abs. 1 BWG**

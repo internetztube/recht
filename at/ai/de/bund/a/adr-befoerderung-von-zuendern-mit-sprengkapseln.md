@@ -1,6 +1,6 @@
 # ADR - Beförderung von Zündern mit Sprengkapseln für Munition - Widerr
 
-Notice, first published BGBl. Nr. 215/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012016) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-zuendern-mit-sprengkapseln.md)
+Notice, first published BGBl. Nr. 215/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012016) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-zuendern-mit-sprengkapseln.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-befoerderung-von-zuendern-mit-sprengkapseln.md)
 
 ## Art. 1 ADR - Beförderung von Zündern mit Sprengkapseln für Munition - Widerr
 Die Vereinbarung zwischen dem Industrieminister des Königreiches Schweden und dem Bundesminister für Verkehr der Republik Österreich gemäß Rn. 2010 des ADR betreffend die Beförderung von Zündern mit Sprengkapseln für Munition; Gegenstände der Klasse 1b, Rn. 2131 5e) (BGBl. Nr. 498/1978) wurde mit Schreiben des Bundesministeriums für öffentliche Wirtschaft und Verkehr vom 6. Februar 1991, Zl. 151.391/1-I/5/91, seitens der Republik Österreich widerrufen.

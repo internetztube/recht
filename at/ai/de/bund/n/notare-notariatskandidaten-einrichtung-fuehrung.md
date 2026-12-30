@@ -1,6 +1,6 @@
 # Notare, Notariatskandidaten - Einrichtung, Führung der Verzeichnisse
 
-Ordinance, first published BGBl. Nr. 47/1928. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001769) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/notare-notariatskandidaten-einrichtung-fuehrung.md)
+Ordinance, first published BGBl. Nr. 47/1928. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001769) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/notare-notariatskandidaten-einrichtung-fuehrung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/notare-notariatskandidaten-einrichtung-fuehrung.md)
 
 ## § 2 Notare, Notariatskandidaten - Einrichtung, Führung der Verzeichnisse
 § 2. (1) Das Verzeichnis der Notare hat zu enthalten:

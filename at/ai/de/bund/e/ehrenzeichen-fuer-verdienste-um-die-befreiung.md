@@ -1,6 +1,6 @@
 # Ehrenzeichen für Verdienste um die Befreiung Österreichs
 
-Ordinance, first published BGBl. Nr. 193/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005428) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ehrenzeichen-fuer-verdienste-um-die-befreiung.md)
+Ordinance, first published BGBl. Nr. 193/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005428) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ehrenzeichen-fuer-verdienste-um-die-befreiung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ehrenzeichen-fuer-verdienste-um-die-befreiung.md)
 
 ## § 1 Ehrenzeichen für Verdienste um die Befreiung Österreichs
 § 1. Das Ehrenzeichen ist nach der in der Anlage enthaltenen Beschreibung zu gestalten.

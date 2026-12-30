@@ -1,6 +1,6 @@
 # Pyrotechnikunternehmen-Verordnung
 
-Ordinance, first published BGBl. II Nr. 43/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002435) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pyrotechnikunternehmen-verordnung.md)
+Ordinance, first published BGBl. II Nr. 43/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002435) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pyrotechnikunternehmen-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pyrotechnikunternehmen-verordnung.md)
 
 ## § 1 Pyrotechnikunternehmen-Verordnung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation für das Gewerbe der Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen (Pyrotechnikunternehmen) (§ 94 Z 18 GewO 1994) als erfüllt anzusehen:

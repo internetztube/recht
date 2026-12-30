@@ -1,6 +1,6 @@
 # Bundesverwaltungsabgabenverordnung 1983 (BVwAbgV)
 
-Ordinance, first published BGBl. Nr. 24/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005545) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bvwabgv.md)
+Ordinance, first published BGBl. Nr. 24/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005545) · [earlier versions (21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bvwabgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bvwabgv.md)
 
 Open the part you need:
 

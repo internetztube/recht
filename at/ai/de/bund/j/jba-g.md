@@ -1,6 +1,6 @@
 # Justizbetreuungsagentur-Gesetz (JBA-G)
 
-Federal act, first published BGBl. I Nr. 101/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005874) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/jba-g.md)
+Federal act, first published BGBl. I Nr. 101/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005874) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jba-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/jba-g.md)
 
 Open the part you need:
 

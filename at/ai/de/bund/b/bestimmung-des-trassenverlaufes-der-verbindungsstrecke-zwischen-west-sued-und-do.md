@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufes der Verbindungsstrecke zwischen West-, Süd- und Donauländebahn („Lainzer Tunnel“) im Zuge der Hochleistungsstrecke Raum Wien–St. Pölten
 
-Ordinance, first published BGBl. Nr. 824/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der-verbindungsstrecke-zwischen-west-sued-und-do.md)
+Ordinance, first published BGBl. Nr. 824/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007458) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufes-der-verbindungsstrecke-zwischen-west-sued-und-do.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der-verbindungsstrecke-zwischen-west-sued-und-do.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufes der Verbindungsstrecke zwischen West-, Süd- und Donauländebahn („Lainzer Tunnel“) im Zuge der Hochleistungsstrecke Raum Wien–St. Pölten
 Der Trassenverlauf der Verbindungsstrecke zwischen West-, Süd- und Donauländebahn („Lainzer Tunnel“) im Bereich der Gemeinde Wien wird wie folgt bestimmt:

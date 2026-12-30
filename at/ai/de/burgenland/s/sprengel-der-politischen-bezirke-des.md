@@ -1,6 +1,6 @@
 # Sprengel der politischen Bezirke des Burgenlandes mit Ausnahme der Städte mit eigenem Statut, Neufestlegung (SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES)
 
-State law, first published LGBl. Nr. 27/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000617) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sprengel-der-politischen-bezirke-des.md)
+State law, first published LGBl. Nr. 27/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000617) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sprengel-der-politischen-bezirke-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sprengel-der-politischen-bezirke-des.md)
 
 ## § 1 SPRENGEL-DER-POLITISCHEN-BEZIRKE-DES
 **§ 1**

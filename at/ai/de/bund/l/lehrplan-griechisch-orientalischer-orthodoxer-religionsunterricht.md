@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht. That is [Lehrplan - griechisch-orientalischer (orthodoxer) Religionsunterricht](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer.md) (4 provisions); this file has 2.
 
-Notice, first published BGBl. II Nr. 243/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006870) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht.md)
+Notice, first published BGBl. II Nr. 243/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006870) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht.md)
 
 ## Art. 1 Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht
 Der in der Anlage wiedergegebene Lehrplan für den griechisch-orientalischen (orthodoxen) Religionsunterricht an den allgemein bildenden Pflichtschulen, den allgemein bildenden höheren Schulen (Sekundarstufe I) und der Polytechnischen Schule wurde von der griechisch-orientalischen Kirche in Österreich erlassen und wird mit Wirksamkeit vom 1. September 2010 gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.

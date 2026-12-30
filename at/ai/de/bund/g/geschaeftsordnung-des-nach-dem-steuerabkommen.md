@@ -1,6 +1,6 @@
 # Geschäftsordnung des nach dem Steuerabkommen Liechtenstein zu konstituierenden Prüfungsausschusses
 
-Ordinance, first published BGBl. II Nr. 199/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009225) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-des-nach-dem-steuerabkommen.md)
+Ordinance, first published BGBl. II Nr. 199/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009225) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-des-nach-dem-steuerabkommen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-des-nach-dem-steuerabkommen.md)
 
 ## § 1 Geschäftsordnung des nach dem Steuerabkommen Liechtenstein zu konstituierenden Prüfungsausschusses
 § 1. Gemäß Art. 44 des Abkommens zwischen der Republik Österreich und dem Fürstentum Liechtenstein über die Zusammenarbeit im Bereich der Steuern samt Schlussakte einschließlich der dieser beigefügten Erklärungen (im Folgenden: Steuerabkommen) wird ein unabhängiger Prüfungsausschuss zur Durchführung der Kontrolle gemäß Art. 43 des Steuerabkommens durch die zuständigen Behörden der Vertragsstaaten gebildet.

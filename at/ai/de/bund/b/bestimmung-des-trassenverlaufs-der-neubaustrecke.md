@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufs der Neubaustrecke Wien–St. Pölten im Zuge der Hochleistungsstrecke Wien–Salzburg
 
-Ordinance, first published BGBl. II Nr. 236/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008034) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufs-der-neubaustrecke.md)
+Ordinance, first published BGBl. II Nr. 236/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008034) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufs-der-neubaustrecke.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufs-der-neubaustrecke.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufs der Neubaustrecke Wien–St. Pölten im Zuge der Hochleistungsstrecke Wien–Salzburg
 1. Der Trassenverlauf der Neubaustrecke Wien–St. Pölten im Zuge der Hochleistungsstrecke Wien–Salzburg im Bereich der Gemeinden Purkersdorf, Gablitz, Mauerbach, Tulbing, Tulln, Judenau–Baumgarten, Langenrohr, Michelhausen, Würmla, Weißenkirchen an der Perschling, Kapelln, Böheimkirchen und St. Pölten wird wie folgt bestimmt:

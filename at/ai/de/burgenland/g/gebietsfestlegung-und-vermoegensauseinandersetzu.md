@@ -1,6 +1,6 @@
 # Gebietsfestlegung und Vermögensauseinandersetzung (GEBIETSFESTLEGUNG-UND-VERMOEGENSAUSEINANDERSETZU)
 
-State law, first published LGBl. Nr. 12/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000425) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gebietsfestlegung-und-vermoegensauseinandersetzu.md)
+State law, first published LGBl. Nr. 12/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000425) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gebietsfestlegung-und-vermoegensauseinandersetzu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gebietsfestlegung-und-vermoegensauseinandersetzu.md)
 
 ## § 1 GEBIETSFESTLEGUNG-UND-VERMOEGENSAUSEINANDERSETZU
 **§ 1**

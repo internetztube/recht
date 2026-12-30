@@ -1,6 +1,6 @@
 # Änderung des Finanzausgleichsgesetzes 1985
 
-Federal act, first published BGBl. Nr. 384/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004477) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-des-finanzausgleichsgesetzes-1985.md)
+Federal act, first published BGBl. Nr. 384/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004477) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-des-finanzausgleichsgesetzes-1985.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-des-finanzausgleichsgesetzes-1985.md)
 
 ## Art. 1 Änderung des Finanzausgleichsgesetzes 1985
 **Artikel I**

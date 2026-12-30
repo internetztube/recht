@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 2 Waldviertler Straße und der B 5 Waidhofener Straße im Bereich der Marktgemeinde Göpfritz an der Wild
 
-Ordinance, first published BGBl. II Nr. 398/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001637) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-2.md)
+Ordinance, first published BGBl. II Nr. 398/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001637) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-2.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-2.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 2 Waldviertler Straße und der B 5 Waidhofener Straße im Bereich der Marktgemeinde Göpfritz an der Wild
 - 1. Der Straßenverlauf der B 2 Waldviertler Straße wird im Bereich der Marktgemeinde Göpfritz an der Wild wie folgt bestimmt:

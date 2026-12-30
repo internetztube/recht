@@ -1,6 +1,6 @@
 # Fünftes Rückstellungsgesetz
 
-Federal act, first published BGBl. Nr. 164/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000700) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuenftes-rueckstellungsgesetz.md)
+Federal act, first published BGBl. Nr. 164/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000700) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuenftes-rueckstellungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuenftes-rueckstellungsgesetz.md)
 
 ## § 1 Fünftes Rückstellungsgesetz
 **Anwendungsbereich.**

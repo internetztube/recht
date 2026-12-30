@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Ollersdorf im Burgenland (TRENNUNG-DER-GEMEINDE-OLLERSDORF-IM)
 
-State law, first published LGBl. Nr. 75/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000297) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-ollersdorf-im.md)
+State law, first published LGBl. Nr. 75/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000297) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-ollersdorf-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-ollersdorf-im.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-OLLERSDORF-IM
 **§ 1**

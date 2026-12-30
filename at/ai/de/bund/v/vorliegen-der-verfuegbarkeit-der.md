@@ -1,6 +1,6 @@
 # Vorliegen der Verfügbarkeit der Informationsverpflichtungsdatenbank
 
-Notice, first published BGBl. II Nr. 120/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012242) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorliegen-der-verfuegbarkeit-der.md)
+Notice, first published BGBl. II Nr. 120/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012242) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorliegen-der-verfuegbarkeit-der.md)
 
 ## § 0 Vorliegen der Verfügbarkeit der Informationsverpflichtungsdatenbank
 *No text in this corpus, open it in RIS.*

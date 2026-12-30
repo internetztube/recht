@@ -1,6 +1,6 @@
 # Dienstrechtsverfahrens- und Personalstellenverordnung – BMWF 2007 (DVPV BMWF 2007)
 
-Ordinance, first published BGBl. II Nr. 375/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005598) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dvpv-bmwf-2007.md)
+Ordinance, first published BGBl. II Nr. 375/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005598) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dvpv-bmwf-2007.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dvpv-bmwf-2007.md)
 
 ## § 1 DVPV BMWF 2007
 § 1. Im Bereich des Bundesministeriums für Wissenschaft und Forschung sind

@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Eberau (TRENNUNG-DER-GEMEINDE-EBERAU)
 
-State law, first published LGBl. Nr. 59/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-eberau.md)
+State law, first published LGBl. Nr. 59/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000280) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-eberau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-eberau.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-EBERAU
 **§ 1**

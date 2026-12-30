@@ -1,6 +1,6 @@
 # Verbot des Verkaufes des Fleisches (VERBOT-DES-VERKAUFES-DES-FLEISCHES)
 
-State law, first published LGBl. Nr. 42/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verbot-des-verkaufes-des-fleisches.md)
+State law, first published LGBl. Nr. 42/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000186) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verbot-des-verkaufes-des-fleisches.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verbot-des-verkaufes-des-fleisches.md)
 
 ## § 1 VERBOT-DES-VERKAUFES-DES-FLEISCHES
 **§ 1**

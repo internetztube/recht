@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung II A 7 Knoten Linz – Franzosenhausweg 2026
 
-Ordinance, first published BGBl. II Nr. 278/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013299) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-ii-a-7.md)
+Ordinance, first published BGBl. II Nr. 278/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013299) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-ii-a-7.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-ii-a-7.md)
 
 ## § 1 Section Control-Messstreckenverordnung II A 7 Knoten Linz – Franzosenhausweg 2026
 § 1. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), werden folgende Abschnitte der A 7 Mühlkreis Autobahn festgelegt:

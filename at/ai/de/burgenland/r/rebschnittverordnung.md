@@ -1,6 +1,6 @@
 # Rebschnittverordnung (REBSCHNITTVERORDNUNG)
 
-State law, first published LGBl. Nr. 40/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000272) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/rebschnittverordnung.md)
+State law, first published LGBl. Nr. 40/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000272) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rebschnittverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/rebschnittverordnung.md)
 
 ## § 1 REBSCHNITTVERORDNUNG
 Reben nachstehend angeführter Rebsorten sind auf höchstens folgende Augenanzahl je m2 Standfläche des Rebstockes zu schneiden:

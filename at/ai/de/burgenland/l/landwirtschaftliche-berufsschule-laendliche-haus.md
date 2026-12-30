@@ -1,6 +1,6 @@
 # Landwirtschaftliche Berufsschule, "Ländliche Hauswirtschaft" (LANDWIRTSCHAFTLICHE-BERUFSSCHULE-LAENDLICHE-HAUS)
 
-State law, first published LGBl. Nr. 38/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000211) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landwirtschaftliche-berufsschule-laendliche-haus.md)
+State law, first published LGBl. Nr. 38/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000211) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landwirtschaftliche-berufsschule-laendliche-haus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landwirtschaftliche-berufsschule-laendliche-haus.md)
 
 ## § 1 LANDWIRTSCHAFTLICHE-BERUFSSCHULE-LAENDLICHE-HAUS
 **§ 1**

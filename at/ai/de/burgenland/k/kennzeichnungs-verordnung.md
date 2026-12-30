@@ -1,6 +1,6 @@
 # Kennzeichnungs-Verordnung (KENNZEICHNUNGS-VERORDNUNG)
 
-State law, first published LGBl. Nr. 65/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000307) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kennzeichnungs-verordnung.md)
+State law, first published LGBl. Nr. 65/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000307) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kennzeichnungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kennzeichnungs-verordnung.md)
 
 ## § 1 KENNZEICHNUNGS-VERORDNUNG
 **§ 1**

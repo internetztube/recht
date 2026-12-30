@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called GOG. That is [Geschäftsordnungsgesetz 1975](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gog-nr.md) (159 provisions); this file has 152.
 
-Federal act, first published RGBl. Nr. 217/1896. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000009) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gog.md)
+Federal act, first published RGBl. Nr. 217/1896. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000009) · [earlier versions (128)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gog.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gog.md)
 
 **Enacted changes:** § 26 (new from 2027-01-01), § 81 (new from 2027-01-01)
 

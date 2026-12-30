@@ -1,6 +1,6 @@
 # Bundes-Verfassungsgesetznovelle 1962
 
-Federal constitutional act, first published BGBl. Nr. 205/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000374) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-verfassungsgesetznovelle-1962.md)
+Federal constitutional act, first published BGBl. Nr. 205/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000374) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-verfassungsgesetznovelle-1962.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-verfassungsgesetznovelle-1962.md)
 
 ## § 1 Bundes-Verfassungsgesetznovelle 1962
 § 1. (Anm.: Änderung des B-VG, BGBl. Nr. 1/1930)

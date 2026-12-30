@@ -1,6 +1,6 @@
 # Arbeitsmarktsprengelverordnung (AMSprV)
 
-Ordinance, first published BGBl. Nr. 928/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008919) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amsprv.md)
+Ordinance, first published BGBl. Nr. 928/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008919) · [earlier versions (55)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amsprv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amsprv.md)
 
 ## § 1 AMSprV
 § 1. Der Zuständigkeitssprengel der für die Besorgung behördlicher Aufgaben zuständigen Organe des Arbeitsmarktservice (§ 24 Abs. 2 und 3 AMSG),

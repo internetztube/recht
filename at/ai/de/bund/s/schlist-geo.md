@@ -1,6 +1,6 @@
 # Schlichtungsstellen-Geschäftsordnung (SchliSt-Geo.)
 
-Ordinance, first published BGBl. Nr. 444/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008631) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schlist-geo.md)
+Ordinance, first published BGBl. Nr. 444/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008631) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schlist-geo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schlist-geo.md)
 
 ## § 1 SchliSt-Geo.
 **Errichtung**

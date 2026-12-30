@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Frankenau-Unterpullendorf und Lutzmannsburg (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-FRANKENAU)
 
-State law, first published LGBl. Nr. 91/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000431) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-frankenau.md)
+State law, first published LGBl. Nr. 91/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000431) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-frankenau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-frankenau.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-FRANKENAU
 **§ 1**

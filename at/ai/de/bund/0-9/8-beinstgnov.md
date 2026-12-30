@@ -1,6 +1,6 @@
 # 8. Behinderteneinstellungsgesetz-Novelle (8. BEinstGNov)
 
-Federal act, first published BGBl. Nr. 721/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/8-beinstgnov.md)
+Federal act, first published BGBl. Nr. 721/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009068) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/8-beinstgnov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/8-beinstgnov.md)
 
 ## Art. 1 8. BEinstGNov
 **Artikel I**

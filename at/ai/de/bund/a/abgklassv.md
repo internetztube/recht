@@ -1,6 +1,6 @@
 # IG-L – Abgasklassen-Kennzeichnungsverordnung (AbgKlassV)
 
-Ordinance, first published BGBl. II Nr. 120/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007781) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abgklassv.md)
+Ordinance, first published BGBl. II Nr. 120/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007781) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgklassv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abgklassv.md)
 
 ## § 1 AbgKlassV
 **Abgasklassen-Kennzeichnung**

@@ -1,6 +1,6 @@
 # Entschädigungsgesetz ČSSR
 
-Federal act, first published BGBl. Nr. 452/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000577) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entschaedigungsgesetz-ssr.md)
+Federal act, first published BGBl. Nr. 452/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000577) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entschaedigungsgesetz-ssr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entschaedigungsgesetz-ssr.md)
 
 Open the part you need:
 

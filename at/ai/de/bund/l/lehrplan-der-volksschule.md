@@ -1,6 +1,6 @@
 # Lehrplan der Volksschule
 
-Ordinance, first published BGBl. Nr. 134/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009275) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-der-volksschule.md)
+Ordinance, first published BGBl. Nr. 134/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009275) · [earlier versions (24)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-der-volksschule.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-der-volksschule.md)
 
 **Enacted changes:** Art. 1 § 3 (until 2029-08-31), Art. 1 § 4 (new from 2029-09-01), Anl. 3/1 (until 2029-08-31), Anl. 3/2 (until 2029-08-31), Anl. 3/3 (until 2029-08-31), Anl. 3/4 (until 2029-08-31), Anl. 3/5 (until 2029-08-31)
 

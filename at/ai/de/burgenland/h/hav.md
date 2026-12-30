@@ -1,6 +1,6 @@
 # Burgenländische Heimhilfeausbildungs-Verordnung (Bgld. HAV)
 
-State law, first published LGBl. Nr. 42/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000845) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/hav.md)
+State law, first published LGBl. Nr. 42/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000845) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/hav.md)
 
 ## § 1 Bgld. HAV
 **§ 1**

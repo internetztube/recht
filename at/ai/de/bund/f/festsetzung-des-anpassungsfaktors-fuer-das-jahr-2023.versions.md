@@ -1,0 +1,10 @@
+# Festsetzung des Anpassungsfaktors für das Jahr 2023: earlier versions
+
+[Festsetzung des Anpassungsfaktors für das Jahr 2023, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-anpassungsfaktors-fuer-das-jahr-2023.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012034&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2022-10-06 (BGBl. II Nr. 371/2022): [Festsetzung des Anpassungsfaktors für das Jahr 2023 as it stood](https://raw.githubusercontent.com/internetztube/recht/701add8880c3e0881d07ed29d6fc9d05cc859174/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-fuer-das-jahr-2023.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

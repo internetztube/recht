@@ -1,6 +1,6 @@
 # Änderung der Grenzen zwischen den Gemeinden Wörterberg und Stinatz (AENDERUNG-DER-GRENZEN-ZWISCHEN-DEN)
 
-State law, first published LGBl. Nr. 3/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000482) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-grenzen-zwischen-den.md)
+State law, first published LGBl. Nr. 3/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000482) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-grenzen-zwischen-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-grenzen-zwischen-den.md)
 
 ## Art. 1 AENDERUNG-DER-GRENZEN-ZWISCHEN-DEN
 Die Grenze zwischen den Gemeinden Wörterberg und Stinatz wird auf Grund des § 6, Abs. 2, der Gemeindeordnung für alle burgenländischen Gemeinden mit Ausnahme der Städte Eisenstadt und Rust (Verfassungsgesetz vom 29. April 1924, LGBl. Nr. 31) wie folgt geändert.

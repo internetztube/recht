@@ -1,6 +1,6 @@
 # Amtliche Punzierungs- und andere Prüfungs- und Gewährzeichen der ČSSR
 
-Notice, first published BGBl. Nr. 43/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002218) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtliche-punzierungs-und-andere-pruefungs-und.md)
+Notice, first published BGBl. Nr. 43/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002218) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtliche-punzierungs-und-andere-pruefungs-und.md)
 
 ## § 0 Amtliche Punzierungs- und andere Prüfungs- und Gewährzeichen der ČSSR
 *No text in this corpus, open it in RIS.*

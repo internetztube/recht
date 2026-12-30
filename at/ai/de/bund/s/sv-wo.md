@@ -1,6 +1,6 @@
 # Soldatenvertreter-Wahlordnung 2000 (SV-WO)
 
-Ordinance, first published BGBl. II Nr. 412/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001050) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sv-wo.md)
+Ordinance, first published BGBl. II Nr. 412/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001050) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sv-wo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sv-wo.md)
 
 ## § 1 SV-WO
 **Anwendungsbereich**

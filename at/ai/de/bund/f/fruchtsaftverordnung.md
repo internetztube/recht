@@ -1,6 +1,6 @@
 # Fruchtsaftverordnung
 
-Ordinance, first published BGBl. II Nr. 83/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003215) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fruchtsaftverordnung.md)
+Ordinance, first published BGBl. II Nr. 83/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003215) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fruchtsaftverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fruchtsaftverordnung.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „40 Jahre Frieden in Österreich“
 
-Federal act, first published BGBl. Nr. 157/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004437) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-40.md)
+Federal act, first published BGBl. Nr. 157/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004437) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-40.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-40.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „40 Jahre Frieden in Österreich“
 § 1. Ab 7. Mai 1985 werden Scheidemünzen zu 500 Schilling „40 Jahre Frieden in Österreich“ ausgegeben.

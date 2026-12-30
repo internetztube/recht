@@ -1,6 +1,6 @@
 # Einbehaltung von Kapitalertragsteuer und deren Erstattung bei Mutter- und Tochtergesellschaften im Sinne der Mutter-Tochter-Richtlinie
 
-Ordinance, first published BGBl. Nr. 56/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einbehaltung-von-kapitalertragsteuer-und-deren.md)
+Ordinance, first published BGBl. Nr. 56/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004944) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einbehaltung-von-kapitalertragsteuer-und-deren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einbehaltung-von-kapitalertragsteuer-und-deren.md)
 
 ## § 1 Einbehaltung von Kapitalertragsteuer und deren Erstattung bei Mutter- und Tochtergesellschaften im Sinne der Mutter-Tochter-Richtlinie
 § 1. Eine Unterlassung des Steuerabzugs im Sinne des § 94a Abs. 1 des Einkommensteuergesetzes 1988 ist unzulässig, wenn

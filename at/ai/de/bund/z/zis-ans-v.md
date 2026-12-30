@@ -1,6 +1,6 @@
 # Zollinformationssystem- und Aktennachweissystem-Verordnung (ZIS-ANS-V)
 
-Ordinance, first published BGBl. II Nr. 168/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009910) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zis-ans-v.md)
+Ordinance, first published BGBl. II Nr. 168/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009910) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zis-ans-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zis-ans-v.md)
 
 ## § 1 ZIS-ANS-V
 **Daten des Zollinformationssystems (§ 119c ZollR-DG)**

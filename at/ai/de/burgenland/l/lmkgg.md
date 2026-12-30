@@ -1,6 +1,6 @@
 # Burgenländisches Lebensmittelkontrollgebührengesetz (Bgld. LMKGG)
 
-State law, first published LGBl. Nr. 12/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000657) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lmkgg.md)
+State law, first published LGBl. Nr. 12/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000657) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lmkgg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lmkgg.md)
 
 ## § 1 Bgld. LMKGG
 **§ 1**

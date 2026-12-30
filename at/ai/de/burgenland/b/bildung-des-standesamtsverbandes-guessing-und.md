@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Güssing und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-GUESSING-UND)
 
-State law, first published LGBl. Nr. 71/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001053) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-guessing-und.md)
+State law, first published LGBl. Nr. 71/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001053) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-guessing-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-guessing-und.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-GUESSING-UND
 **§ 1**

@@ -1,6 +1,6 @@
 # Name, Abkürzung und Emblem des Europäischen Investitionsfonds
 
-Notice, first published BGBl. II Nr. 335/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004349) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-abkuerzung-und-emblem-des-europaeischen.md)
+Notice, first published BGBl. II Nr. 335/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004349) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/name-abkuerzung-und-emblem-des-europaeischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-abkuerzung-und-emblem-des-europaeischen.md)
 
 ## Art. 1 Name, Abkürzung und Emblem des Europäischen Investitionsfonds
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 149/2004, wird im Einvernehmen mit der Bundesministerin für auswärtige Angelegenheiten kundgemacht, dass der Name, die Abkürzung und das Emblem des Europäischen Investitionsfonds, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.

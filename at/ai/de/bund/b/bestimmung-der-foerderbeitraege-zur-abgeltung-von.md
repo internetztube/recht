@@ -1,6 +1,6 @@
 # Bestimmung der Förderbeiträge zur Abgeltung von Mehraufwendungen der Ökobilanzgruppenverantwortlichen
 
-Ordinance, first published BGBl. II Nr. 470/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004487) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-der-foerderbeitraege-zur-abgeltung-von.md)
+Ordinance, first published BGBl. II Nr. 470/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004487) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-der-foerderbeitraege-zur-abgeltung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-der-foerderbeitraege-zur-abgeltung-von.md)
 
 ## § 1 Bestimmung der Förderbeiträge zur Abgeltung von Mehraufwendungen der Ökobilanzgruppenverantwortlichen
 § 1. (1) Als Förderbeitrag zur Aufbringung von Mehraufwendungen der Ökobilanzgruppenverantwortlichen für Kleinwasserkraftanlagen wird für das Kalenderjahr 2006 ein Betrag von 0,000 Cent/kWh bestimmt.

@@ -1,6 +1,6 @@
 # Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr
 
-Ordinance, first published RVBl. S 2/1944. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008108) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrungsbestimmungen-zu-der-verordnung-ueber.md)
+Ordinance, first published RVBl. S 2/1944. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008108) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrungsbestimmungen-zu-der-verordnung-ueber.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrungsbestimmungen-zu-der-verordnung-ueber.md)
 
 ## Art. 1 Durchführungsbestimmungen zu der Verordnung über Vergünstigungen für Kriegsbeschädigte im öffentlichen Personenverkehr
 **I. Umfang der Vergünstigungen.**

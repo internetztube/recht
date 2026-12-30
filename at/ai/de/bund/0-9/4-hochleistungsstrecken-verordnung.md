@@ -1,6 +1,6 @@
 # 4. Hochleistungsstrecken-Verordnung
 
-Ordinance, first published BGBl. II Nr. 273/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007895) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/4-hochleistungsstrecken-verordnung.md)
+Ordinance, first published BGBl. II Nr. 273/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007895) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/4-hochleistungsstrecken-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/4-hochleistungsstrecken-verordnung.md)
 
 ## Art. 1 4. Hochleistungsstrecken-Verordnung
 Folgende Eisenbahnen (Strecken bzw. Streckenteile einschließlich der notwendigen Eisenbahnanlagen) werden zu Hochleistungsstrecken erklärt:

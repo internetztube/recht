@@ -1,6 +1,6 @@
 # Maskentragepflicht an stark frequentierten bestimmten Orten im Freien, COVID-19, Aufhebung (MASKENTRAGEPFLICHT-AN-STARK-FREQUENTIERTEN-BESTI)
 
-State law, first published LGBl. Nr. 32/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001318) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/maskentragepflicht-an-stark-frequentierten-besti.md)
+State law, first published LGBl. Nr. 32/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001318) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/maskentragepflicht-an-stark-frequentierten-besti.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/maskentragepflicht-an-stark-frequentierten-besti.md)
 
 ## § 1 MASKENTRAGEPFLICHT-AN-STARK-FREQUENTIERTEN-BESTI
 **§ 1**

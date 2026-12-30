@@ -1,6 +1,6 @@
 # Verordnung elektromagnetische Felder (VEMF)
 
-Ordinance, first published BGBl. II Nr. 179/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009590) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vemf.md)
+Ordinance, first published BGBl. II Nr. 179/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009590) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vemf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vemf.md)
 
 Open the part you need:
 

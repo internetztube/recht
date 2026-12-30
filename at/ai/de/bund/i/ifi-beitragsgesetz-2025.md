@@ -1,6 +1,6 @@
 # IFI-Beitragsgesetz 2025
 
-Federal act, first published BGBl. I Nr. 88/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013056) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ifi-beitragsgesetz-2025.md)
+Federal act, first published BGBl. I Nr. 88/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013056) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ifi-beitragsgesetz-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ifi-beitragsgesetz-2025.md)
 
 ## § 1 IFI-Beitragsgesetz 2025
 § 1. Der Bund übernimmt im Rahmen der generellen Rufkapitalerhöhung der Afrikanischen Entwicklungsbank (AfEB-GCCI) 37 739 zusätzliche Rufkapitalanteile in Höhe von je 10 000 SZR.

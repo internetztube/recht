@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliches Berufsausbildungsgesetz 2024 (LFBAG 2024)
 
-Federal act, first published BGBl. I Nr. 42/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012572) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfbag-2024.md)
+Federal act, first published BGBl. I Nr. 42/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012572) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lfbag-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfbag-2024.md)
 
 Open the part you need:
 

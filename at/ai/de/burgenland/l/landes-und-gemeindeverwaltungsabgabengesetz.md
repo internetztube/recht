@@ -1,6 +1,6 @@
 # Landes- und Gemeindeverwaltungsabgabengesetz (LANDES-UND-GEMEINDEVERWALTUNGSABGABENGESETZ)
 
-State law, first published LGBl. Nr. 20/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000075) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landes-und-gemeindeverwaltungsabgabengesetz.md)
+State law, first published LGBl. Nr. 20/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000075) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landes-und-gemeindeverwaltungsabgabengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landes-und-gemeindeverwaltungsabgabengesetz.md)
 
 ## § 1 LANDES-UND-GEMEINDEVERWALTUNGSABGABENGESETZ
 **§ 1**

@@ -1,6 +1,6 @@
 # Burgenländisches Lichtspielgesetz 1960, Aufhebung (LICHTSPIELGESETZ-1960-AUFHEBUNG)
 
-State law, first published LGBl. Nr. 87/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001240) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lichtspielgesetz-1960-aufhebung.md)
+State law, first published LGBl. Nr. 87/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001240) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lichtspielgesetz-1960-aufhebung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lichtspielgesetz-1960-aufhebung.md)
 
 ## § 1 LICHTSPIELGESETZ-1960-AUFHEBUNG
 **§ 1**

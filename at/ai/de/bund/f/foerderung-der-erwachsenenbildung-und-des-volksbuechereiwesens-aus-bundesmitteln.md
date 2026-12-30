@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foerderung-der-erwachsenenbildung-und-des.md) (14 provisions)
 
-Notice, first published BGBl. II Nr. 228/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001381) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/foerderung-der-erwachsenenbildung-und-des-volksbuechereiwesens-aus-bundesmitteln.md)
+Notice, first published BGBl. II Nr. 228/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001381) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foerderung-der-erwachsenenbildung-und-des-volksbuechereiwesens-aus-bundesmitteln.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/foerderung-der-erwachsenenbildung-und-des-volksbuechereiwesens-aus-bundesmitteln.md)
 
 ## Art. 1 Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln
 Gemäß § 7 Abs. 1 des Bundesgesetzes über die Förderung der Erwachsenenbildung und des Volksbüchereiwesens aus Bundesmitteln, BGBl. Nr. 171/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 286/1990 wird kundgemacht, dass folgende Einrichtungen gesamtösterreichische Einrichtungen im Sinne der genannten Bestimmung sind:

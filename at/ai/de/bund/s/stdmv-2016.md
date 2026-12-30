@@ -1,6 +1,6 @@
 # Stammdatenmeldungsverordnung 2016 (StDMV 2016)
 
-Ordinance, first published BGBl. II Nr. 371/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009722) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stdmv-2016.md)
+Ordinance, first published BGBl. II Nr. 371/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009722) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stdmv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stdmv-2016.md)
 
 **Enacted changes:** § 10a (new from 2027-03-31), Anl. 1 (new from 2027-03-31), Anl. 2 (new from 2027-03-31)
 

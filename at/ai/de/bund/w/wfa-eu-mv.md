@@ -1,6 +1,6 @@
 # WFA-EU-Mitbefassungs-Verordnung (WFA-EU-MV)
 
-Ordinance, first published BGBl. II Nr. 499/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008158) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wfa-eu-mv.md)
+Ordinance, first published BGBl. II Nr. 499/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008158) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wfa-eu-mv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wfa-eu-mv.md)
 
 ## § 1 WFA-EU-MV
 **1. Abschnitt**

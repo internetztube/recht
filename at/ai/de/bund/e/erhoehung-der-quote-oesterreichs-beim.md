@@ -1,6 +1,6 @@
 # Erhöhung der Quote Österreichs beim Internationalen Währungsfonds und Übernahme der gesamten Quote durch die Oesterreichische Nationalbank
 
-Federal act, first published BGBl. Nr. 309/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004087) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhoehung-der-quote-oesterreichs-beim.md)
+Federal act, first published BGBl. Nr. 309/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004087) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhoehung-der-quote-oesterreichs-beim.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erhoehung-der-quote-oesterreichs-beim.md)
 
 ## § 1 Erhöhung der Quote Österreichs beim Internationalen Währungsfonds und Übernahme der gesamten Quote durch die Oesterreichische Nationalbank
 § 1. (1) Die Quote der Republik Österreich beim Internationalen Währungsfonds wird um 60 Millionen Sonderziehungsrechte auf 330 Millionen Sonderziehungsrechte erhöht.

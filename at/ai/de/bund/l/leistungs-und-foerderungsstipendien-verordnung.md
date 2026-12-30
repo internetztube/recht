@@ -1,6 +1,6 @@
 # Leistungs- und Förderungsstipendien-Verordnung 2026
 
-Ordinance, first published BGBl. II Nr. 206/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013238) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistungs-und-foerderungsstipendien-verordnung.md)
+Ordinance, first published BGBl. II Nr. 206/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013238) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungs-und-foerderungsstipendien-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistungs-und-foerderungsstipendien-verordnung.md)
 
 ## § 1 Leistungs- und Förderungsstipendien-Verordnung 2026
 § 1. Für Leistungsstipendien und für Förderungsstipendien stehen im Kalenderjahr 2026 Budgetmittel im Gesamtbetrag von 15 763 482,02 Euro zur Verfügung. Diese werden nach der Zahl der im Studienjahr 2024/2025 erfolgten Studienabschlüsse ordentlicher Studierender wie folgt aufgeteilt:

@@ -1,6 +1,6 @@
 # Verleihung des Doktorates unter den Auspizien des Bundespräsidenten
 
-Federal act, first published BGBl. Nr. 58/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009224) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verleihung-des-doktorates-unter-den-auspizien-des.md)
+Federal act, first published BGBl. Nr. 58/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009224) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verleihung-des-doktorates-unter-den-auspizien-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verleihung-des-doktorates-unter-den-auspizien-des.md)
 
 ## § 1 Verleihung des Doktorates unter den Auspizien des Bundespräsidenten
 § 1. Der Bundespräsident kann die Verleihung des Doktorates an österreichischen Hochschulen unter seinen Auspizien („Promotio sub auspiciis Praesidentis rei publicae“) genehmigen, wenn der Kandidat die im § 2 angeführten Bedingungen erfüllt.

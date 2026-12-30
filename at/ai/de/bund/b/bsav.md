@@ -1,6 +1,6 @@
 # Sbg. Bildschirmarbeits-Verordnung (BSAV)
 
-Ordinance, first published LGBlSbg. Nr. 95/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bsav.md)
+Ordinance, first published LGBlSbg. Nr. 95/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010944) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bsav.md)
 
 ## § 0 BSAV
 *No text in this corpus, open it in RIS.*

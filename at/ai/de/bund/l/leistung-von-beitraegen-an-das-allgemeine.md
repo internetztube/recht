@@ -1,6 +1,6 @@
 # Leistung von Beiträgen an das allgemeine Subventionskonto des Treuhandfonds
 
-Federal act, first published BGBl. I Nr. 102/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008463) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistung-von-beitraegen-an-das-allgemeine.md)
+Federal act, first published BGBl. I Nr. 102/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008463) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistung-von-beitraegen-an-das-allgemeine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistung-von-beitraegen-an-das-allgemeine.md)
 
 ## § 1 Leistung von Beiträgen an das allgemeine Subventionskonto des Treuhandfonds
 § 1. (1) Die Oesterreichische Nationalbank wird ermächtigt, für die Republik Österreich einen Beitrag von 6,22 Millionen Sonderziehungsrechten an das allgemeine Subventionskonto des Treuhandfonds für Armutsbekämpfung und Wachstum (Poverty Reduction and Growth Trust (PRGT) General Subsidy Account) des Internationalen Währungsfonds (IWF), zu überweisen.

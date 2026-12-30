@@ -1,6 +1,6 @@
 # Chemische Laboratorien-Verordnung
 
-Ordinance, first published BGBl. II Nr. 36/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002428) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/chemische-laboratorien-verordnung.md)
+Ordinance, first published BGBl. II Nr. 36/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002428) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chemische-laboratorien-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/chemische-laboratorien-verordnung.md)
 
 ## Art. 1 Chemische Laboratorien-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes der chemischen Laboratorien (§ 94 Z 10 GewO 1994) als erfüllt anzusehen:

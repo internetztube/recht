@@ -1,6 +1,6 @@
 # Bildung einer Donauhochwasserschutz-Konkurrenz
 
-Federal act, first published BGBl. Nr. 372/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010201) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bildung-einer-donauhochwasserschutz-konkurrenz.md)
+Federal act, first published BGBl. Nr. 372/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010201) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildung-einer-donauhochwasserschutz-konkurrenz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bildung-einer-donauhochwasserschutz-konkurrenz.md)
 
 ## § 1 Bildung einer Donauhochwasserschutz-Konkurrenz
 § 1. (1) Zum Zwecke der Erhaltung der auf Grund der Donauregulierungsgesetze ausgeführten Schutz- und Dammbauten in der Strecke von der Einmündung der Isper in die Donau bis zur Landesgrenze bei Theben sowie zum Zwecke der Erhaltung des Betriebes und der Verwaltung der damit zusammenhängenden Anlagen und Grundflächen wird eine Konkurrenz (Donauhochwasserschutz-Konkurrenz) gebildet, an der sich der Bund, das Bundesland Niederösterreich und die Gemeinde Wien, letztere zugleich für das Bundesland Wien, beteiligen.

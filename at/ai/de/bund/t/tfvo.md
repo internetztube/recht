@@ -1,6 +1,6 @@
 # Triebfahrzeugführer-Verordnung (TFVO)
 
-Ordinance, first published BGBl. II Nr. 64/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012868) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tfvo.md)
+Ordinance, first published BGBl. II Nr. 64/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012868) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tfvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tfvo.md)
 
 ## § 1 TFVO
 **I. Allgemeines**
@@ -30,7 +30,7 @@ Version since 1999-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 5. die für die selbständige Führung und Bedienung von Triebfahrzeugen erforderlichen theoretischen und praktischen Kenntnisse und Fähigkeiten durch die erfolgreiche Ablegung einer Triebfahrzeugführerprüfung (Abschnitt III) nachgewiesen haben.
 Version since 1999-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12159220)
 Decisions (1 of 1):
-- [OGH 9ObA88/04p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/04/JJT_20050406_OGH0002_009OBA00088_04P0000_000.md) 2005-04-06: … ch den §§ 19, 21 Eisenbahngesetz 1957, BGBl 1957/60. Richtig ist auch, dass ein Eisenbahnunternehmen zur selbständigen Führung und Bedienung von Triebfahrzeugen nur Personen einsetzen darf, die ua vertrauenswürdig sind (§ 4 Z 3 TFVO). Auch der Hinweis auf die Betriebsvorschrift DV V3 ist beachtlich.
+- [OGH 9ObA88/04p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/04/JJT_20050406_OGH0002_009OBA00088_04P0000_000.md) 2005-04-06: … ch den §§ 19, 21 Eisenbahngesetz 1957, BGBl 1957/60. Richtig ist auch, dass ein Eisenbahnunternehmen zur selbständigen Führung und Bedienung von Triebfahrzeugen nur Personen einsetzen darf, die ua vertrauenswürdig sind (§ 4 Z 3 TFVO). …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=TFVO%20%C2%A74)
 
 ## § 5 TFVO

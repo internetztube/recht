@@ -1,6 +1,6 @@
 # Teilnaturschutzgebiet, Bereiche der Ried "Bubanj" in der KG. Hornstein (TEILNATURSCHUTZGEBIET-BEREICHE-DER-RIED-BUBANJ)
 
-State law, first published LGBl. Nr. 42/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000541) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/teilnaturschutzgebiet-bereiche-der-ried-bubanj.md)
+State law, first published LGBl. Nr. 42/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000541) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/teilnaturschutzgebiet-bereiche-der-ried-bubanj.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/teilnaturschutzgebiet-bereiche-der-ried-bubanj.md)
 
 ## § 1 TEILNATURSCHUTZGEBIET-BEREICHE-DER-RIED-BUBANJ
 **§ 1**

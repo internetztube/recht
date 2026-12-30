@@ -1,6 +1,6 @@
 # Entsendung von Arbeitnehmervertretern in den Aufsichtsrat
 
-Ordinance, first published BGBl. Nr. 343/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008331) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entsendung-von-arbeitnehmervertretern-in-den.md)
+Ordinance, first published BGBl. Nr. 343/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008331) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entsendung-von-arbeitnehmervertretern-in-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entsendung-von-arbeitnehmervertretern-in-den.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Wildbach- und Lawinenverbauung-Dienststellenverordnung (WLV-DienststellenV)
 
-Ordinance, first published BGBl. II Nr. 35/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008229) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wlv-dienststellenv.md)
+Ordinance, first published BGBl. II Nr. 35/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008229) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wlv-dienststellenv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wlv-dienststellenv.md)
 
 ## § 1 WLV-DienststellenV
 **Bezeichnung, Sitz und örtliche Zuständigkeit der Dienststellen des Forsttechnischen Dienstes für Wildbach- und Lawinenverbauung**

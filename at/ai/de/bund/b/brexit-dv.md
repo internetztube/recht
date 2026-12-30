@@ -1,6 +1,6 @@
 # Brexit-Durchführungsverordnung (Brexit-DV)
 
-Ordinance, first published BGBl. II Nr. 604/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011419) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/brexit-dv.md)
+Ordinance, first published BGBl. II Nr. 604/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011419) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brexit-dv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/brexit-dv.md)
 
 ## § 1 Brexit-DV
 **Geltungsbereich**
@@ -84,7 +84,7 @@ Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (4) Erwächst eine Aufenthaltsbeendigung in Rechtskraft, ist ein nach dieser Verordnung anhängiges Verfahren einzustellen. Das Verfahren ist im Fall der Aufhebung einer Aufenthaltsbeendigung fortzusetzen, wenn nicht neuerlich eine aufenthaltsbeendende Maßnahme gesetzt wird.
 Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229331)
 Decisions (1 of 1):
-- [VwGH Ra 2023/22/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023220124_20240419L00.md) 2024-04-19: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Gemeinschaftsrecht Verordnung EURallg5 Maßgebende Rechtslage maßgebender Sachverhalt | cites: § 10 iVm § 9 Abs. 2 Brexit-DV).Nichts Anderes kann im vorliegenden Fall für Fremde gelten, die im Sinn des Paragraph 10, der (auf Paragraph 57 a, NAG gestützten) Brexit-Durchführungsverordnung (Brexit-DV, Bundesgesetzblatt Teil 2, Nr. 604 aus 2020,) aus Teil Zwei Titel römisch eins und Ti …
+- [VwGH Ra 2023/22/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023220124_20240419L00.md) 2024-04-19: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Gemeinschaftsrecht Verordnung … | cites: § 10 iVm § 9 Abs. 2 Brexit-DV).Nichts Anderes kann im vorliegenden Fall für Fremde gelten, die im Sinn des Paragraph 10, der (auf Paragraph 57 a, NAG gestützten) Brexit-Durchführungsverordnung (Brexit-DV, Bundesgesetzblatt Teil 2, Nr. 604 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Brexit-DV%20%C2%A79)
 
 ## § 10 Brexit-DV
@@ -92,7 +92,7 @@ Decisions (1 of 1):
 § 10. Für Fremde, die aus Teil Zwei Titel I und Titel II Kapitel 1 des Austrittsabkommens Rechte ableiten können, gelten der 4. und der 5. Abschnitt des 8. Hauptstückes des FPG sowie § 18 Abs. 3 BFA-VG sinngemäß. Dabei ist § 66 Abs. 1 FPG mit der Maßgabe anzuwenden, dass die Ausweisung des Fremden zulässig ist, wenn die Voraussetzungen für das Aufenthaltsrecht nach Teil Zwei Titel I und Titel II Kapitel 1 des Austrittsabkommens nicht oder nicht mehr erfüllt sind (§ 9 Abs. 2), es sei denn, dass er bereits das Recht auf Daueraufenthalt (Art. 15 des Austrittsabkommens) erworben hat; im letzteren Fall ist seine Ausweisung nur zulässig, wenn sein Aufenthalt eine schwerwiegende Gefahr für die öffentliche Ordnung oder Sicherheit darstellt.
 Version since 2021-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40229332)
 Decisions (1 of 1):
-- [VwGH Ra 2023/22/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023220124_20240419L00.md) 2024-04-19: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Gemeinschaftsrecht Verordnung EURallg5 Maßgebende Rechtslage maßgebender Sachverhalt | cites: § 10 iVm § 9 Abs. 2 Brexit-DV).Nichts Anderes kann im vorliegenden Fall für Fremde gelten, die im Sinn des Paragraph 10, der (auf Paragraph 57 a, NAG gestützten) Brexit-Durchführungsverordnung (Brexit-DV, Bundesgesetzblatt Teil 2, Nr. 604 aus 2020,) aus Teil Zwei Titel römisch eins und Ti …
+- [VwGH Ra 2023/22/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/04/JWT_2023220124_20240419L00.md) 2024-04-19: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 Gemeinschaftsrecht Verordnung … | cites: § 10 iVm § 9 Abs. 2 Brexit-DV).Nichts Anderes kann im vorliegenden Fall für Fremde gelten, die im Sinn des Paragraph 10, der (auf Paragraph 57 a, NAG gestützten) Brexit-Durchführungsverordnung (Brexit-DV, Bundesgesetzblatt Teil 2, Nr. 604 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Brexit-DV%20%C2%A710)
 
 ## § 11 Brexit-DV

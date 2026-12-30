@@ -1,6 +1,6 @@
 # Anzeigepflicht bei Erkrankungen (ANZEIGEPFLICHT-BEI-ERKRANKUNGEN)
 
-State law, first published LGBl. Nr. 11/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000033) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anzeigepflicht-bei-erkrankungen.md)
+State law, first published LGBl. Nr. 11/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000033) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anzeigepflicht-bei-erkrankungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anzeigepflicht-bei-erkrankungen.md)
 
 ## § 1 ANZEIGEPFLICHT-BEI-ERKRANKUNGEN
 Im Verwaltungsbezirk Neusiedl am See:

@@ -1,6 +1,6 @@
 # BRIS-Umsetzungsverordnung (BRIS-UmsV)
 
-Ordinance, first published BGBl. II Nr. 138/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009876) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bris-umsv.md)
+Ordinance, first published BGBl. II Nr. 138/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009876) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bris-umsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bris-umsv.md)
 
 ## § 1 BRIS-UmsV
 § 1. Die Rechtsformen der inländischen Rechtsträger, über die Firmenbuchdaten gemäß § 37 Abs. 1 FBG zugänglich gemacht werden, sind:

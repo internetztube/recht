@@ -1,6 +1,6 @@
 # Medaille für Verdienste um die Vorbereitung und Durchführung der IX. Olympischen Winterspiele Innsbruck 1964
 
-Federal act, first published BGBl. Nr. 213/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009282) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/medaille-fuer-verdienste-um-die-vorbereitung-und.md)
+Federal act, first published BGBl. Nr. 213/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009282) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medaille-fuer-verdienste-um-die-vorbereitung-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/medaille-fuer-verdienste-um-die-vorbereitung-und.md)
 
 ## § 1 Medaille für Verdienste um die Vorbereitung und Durchführung der IX. Olympischen Winterspiele Innsbruck 1964
 § 1. Für den persönlichen und vorbildlichen Einsatz bei der Vorbereitung und Durchführung der IX. Olympischen Winterspiele Innsbruck 1964 wird die österreichische Olympia-Medaille – im folgenden kurz Medaille genannt – geschaffen.

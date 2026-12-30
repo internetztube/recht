@@ -1,6 +1,6 @@
 # Ausübungsvorschriften für Partnervermittler
 
-Ordinance, first published BGBl. Nr. 434/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006902) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausuebungsvorschriften-fuer-partnervermittler.md)
+Ordinance, first published BGBl. Nr. 434/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006902) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausuebungsvorschriften-fuer-partnervermittler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausuebungsvorschriften-fuer-partnervermittler.md)
 
 ## § 1 Ausübungsvorschriften für Partnervermittler
 § 1. (1) Diese Verordnung gilt für Gewerbetreibende, die die Tätigkeiten einer Partnervermittlung ausüben.

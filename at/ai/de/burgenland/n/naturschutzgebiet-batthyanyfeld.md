@@ -1,6 +1,6 @@
 # Naturschutzgebiet "Batthyanyfeld" (NATURSCHUTZGEBIET-BATTHYANYFELD)
 
-State law, first published LGBl. Nr. 50/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000493) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturschutzgebiet-batthyanyfeld.md)
+State law, first published LGBl. Nr. 50/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000493) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturschutzgebiet-batthyanyfeld.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturschutzgebiet-batthyanyfeld.md)
 
 ## § 1 NATURSCHUTZGEBIET-BATTHYANYFELD
 **§ 1**

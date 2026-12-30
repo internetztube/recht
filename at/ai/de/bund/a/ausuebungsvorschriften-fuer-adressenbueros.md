@@ -1,6 +1,6 @@
 # Ausübungsvorschriften für Adressenbüros
 
-Ordinance, first published BGBl. Nr. 157/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006631) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausuebungsvorschriften-fuer-adressenbueros.md)
+Ordinance, first published BGBl. Nr. 157/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006631) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausuebungsvorschriften-fuer-adressenbueros.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausuebungsvorschriften-fuer-adressenbueros.md)
 
 ## § 1 Ausübungsvorschriften für Adressenbüros
 § 1. Diese Verordnung gilt für Gewerbetreibende, die die Tätigkeiten eines Adressenbüros ausüben. Die Tätigkeiten eines Adressenbüros im Sinne dieser Verordnung sind das Sammeln und die Bekanntgabe von Adressen von bebauten und unbebauten Grundstücken, Wohnungen, Geschäftsräumen und Unternehmen, wobei die Bekanntgabe dieser Adressen den Hinweis einschließt, daß der über die an diesen Adressen befindlichen bebauten und unbebauten Grundstücke, Wohnungen, Geschäftsräume und Unternehmen Verfügungsberechtigte die Schließung eines Kauf-, Tausch-, Bestand- oder eines sonstigen den Gebrauch oder die Nutzung betreffenden Vertrages beabsichtigt.

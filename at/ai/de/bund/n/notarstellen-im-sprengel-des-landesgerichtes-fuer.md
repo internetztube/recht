@@ -1,6 +1,6 @@
 # Notarstellen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien
 
-Ordinance, first published BGBl. Nr. 81/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010384) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/notarstellen-im-sprengel-des-landesgerichtes-fuer.md)
+Ordinance, first published BGBl. Nr. 81/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010384) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/notarstellen-im-sprengel-des-landesgerichtes-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/notarstellen-im-sprengel-des-landesgerichtes-fuer.md)
 
 ## Art. 1 Notarstellen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Wien wird

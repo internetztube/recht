@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.u.H.B.
 
-Notice, first published BGBl. II Nr. 254/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009986) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20009986.md)
+Notice, first published BGBl. II Nr. 254/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009986) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20009986.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20009986.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.u.H.B.
 - 1. Mit Wirkung vom 21. Juni 2017 wurde der Evangelische Kirchenbeitragsverband Steiermark-Süd mit Sitz in 8010 Graz, Kaiser-Josef-Platz 8, als Einrichtung der Evangelischen Kirche A.u.H.B. errichtet. Gemäß § 4 Abs. 1 leg.cit. genießt er die Stellung einer Körperschaft des öffentlichen Rechts.

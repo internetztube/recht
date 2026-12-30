@@ -1,6 +1,6 @@
 # Europaschutzgebiet Mattersburger Hügelland (EUROPASCHUTZGEBIET-MATTERSBURGER-HUEGELLAND)
 
-State law, first published LGBl. Nr. 90/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-mattersburger-huegelland.md)
+State law, first published LGBl. Nr. 90/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000968) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-mattersburger-huegelland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-mattersburger-huegelland.md)
 
 ## § 1 EUROPASCHUTZGEBIET-MATTERSBURGER-HUEGELLAND
 **§ 1**

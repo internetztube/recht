@@ -1,6 +1,6 @@
 # Katastrophenhilfegesetz (KATASTROPHENHILFEGESETZ)
 
-State law, first published LGBl. Nr. 5/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000189) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/katastrophenhilfegesetz.md)
+State law, first published LGBl. Nr. 5/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000189) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/katastrophenhilfegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/katastrophenhilfegesetz.md)
 
 Open the part you need:
 

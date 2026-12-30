@@ -1,6 +1,6 @@
 # Schutz des Mondsees, Fuschlsees und Zellersees
 
-Ordinance, first published BGBl. Nr. 252/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010363) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-des-mondsees-fuschlsees-und-zellersees.md)
+Ordinance, first published BGBl. Nr. 252/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010363) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-des-mondsees-fuschlsees-und-zellersees.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-des-mondsees-fuschlsees-und-zellersees.md)
 
 ## § 1 Schutz des Mondsees, Fuschlsees und Zellersees
 § 1. Bei Erteilung von wasserrechtlichen Bewilligungen und auch schon bei Planungen und Maßnahmen der Wasserwirtschaft, der Raumordnung, der Besiedlung und Betriebsgründungen im Einzugsgebiet des Mondsees, des Fuschlsees und des Zellersee, ist darauf zu achten, daß jede Verunreinigung (§ 30 Abs. 2 WRG 1959) dieser Seen vermieden wird.

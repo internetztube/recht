@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „700. Jahrestag der Schlacht bei Dürnkrut und Jedenspeigen“
 
-Federal act, first published BGBl. Nr. 250/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004278) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700-jahrestag-der-schlacht-bei-duern.md)
+Federal act, first published BGBl. Nr. 250/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004278) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700-jahrestag-der-schlacht-bei-duern.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700-jahrestag-der-schlacht-bei-duern.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „700. Jahrestag der Schlacht bei Dürnkrut und Jedenspeigen“
 § 1. Anläßlich des 700. Jahrestages der Schlacht bei Dürnkrut und Jedenspeigen werden ab dem 20. Juni 1978 Scheidemünzen zu 100 Schilling ausgegeben.

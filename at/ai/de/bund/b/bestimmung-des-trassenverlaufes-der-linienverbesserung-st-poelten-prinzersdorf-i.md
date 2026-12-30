@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufes der Linienverbesserung St. Pölten–Prinzersdorf im Zuge der Hochleistungsstrecke St. Pölten–Attnang/Puchheim
 
-Ordinance, first published BGBl. Nr. 266/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007529) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der-linienverbesserung-st-poelten-prinzersdorf-i.md)
+Ordinance, first published BGBl. Nr. 266/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007529) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufes-der-linienverbesserung-st-poelten-prinzersdorf-i.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der-linienverbesserung-st-poelten-prinzersdorf-i.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufes der Linienverbesserung St. Pölten–Prinzersdorf im Zuge der Hochleistungsstrecke St. Pölten–Attnang/Puchheim
 Der Trassenverlauf der Linienverbesserung St. Pölten – Prinzersdorf im Zuge der Hochleistungsstrecke St. Pölten – Attnang/Puchheim im Bereich der Gemeinden St. Pölten, Gerersdorf und Prinzersdorf wird wie folgt bestimmt:

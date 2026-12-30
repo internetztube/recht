@@ -1,0 +1,10 @@
+# Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße, Anschlussstelle „Rothneusiedl“, im Bereich der Gemeinde Wien: earlier versions
+
+[Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße, Anschlussstelle „Rothneusiedl“, im Bereich der Gemeinde Wien, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-20004136.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004136&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2005-06-16 (BGBl. II Nr. 175/2005): [Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße, Anschlussstelle „Rothneusiedl“, im Bereich der Gemeinde Wien as it stood](https://raw.githubusercontent.com/internetztube/recht/42d1ac978c2649914982baf0963cdc2f6db48561/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-20004136.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

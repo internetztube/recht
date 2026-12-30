@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Daten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension
 
-Ordinance, first published BGBl. II Nr. 28/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006655) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von-daten-fuer-zwecke-der-ermittlung-der-hoehe-der-w.md)
+Ordinance, first published BGBl. II Nr. 28/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006655) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von-daten-fuer-zwecke-der-ermittlung-der-hoehe-der-w.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von-daten-fuer-zwecke-der-ermittlung-der-hoehe-der-w.md)
 
 ## § 1 Elektronische Übermittlung von Daten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension
 §1. (1) Die Anforderung und die Übermittlung der in den §§459c Abs.1 ASVG, 229d Abs.1 GSVG und 217b Abs.1 BSVG genannten Daten hat elektronisch im Wege des Hauptverbandes der österreichischen Sozialversicherungsträger zu erfolgen.

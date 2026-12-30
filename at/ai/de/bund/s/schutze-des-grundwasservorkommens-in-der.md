@@ -1,6 +1,6 @@
 # Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 
-Ordinance, first published BGBl. Nr. 126/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010328) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutze-des-grundwasservorkommens-in-der.md)
+Ordinance, first published BGBl. Nr. 126/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010328) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutze-des-grundwasservorkommens-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutze-des-grundwasservorkommens-in-der.md)
 
 ## § 1 Schutze des Grundwasservorkommens in der Mitterndorfer Senke
 § 1. Das Grundwasservorkommen des im § 6 umschriebenen Gebietes (Grundwasserschongebiet) wird – unbeschadet bestehender Rechte – vorzugsweise der Trinkwasserversorgung und der örtlichen Feldbewässerung, soweit diese nicht mit gleichem Aufwand aus einem Oberflächengewässer erfolgen kann, gewidmet.

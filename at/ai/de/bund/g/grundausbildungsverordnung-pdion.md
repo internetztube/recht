@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung-PDion
 
-Ordinance, first published BGBl. II Nr. 305/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011218) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildungsverordnung-pdion.md)
+Ordinance, first published BGBl. II Nr. 305/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011218) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildungsverordnung-pdion.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildungsverordnung-pdion.md)
 
 ## § 1 Grundausbildungsverordnung-PDion
 **Anwendungsbereich**

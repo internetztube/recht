@@ -1,6 +1,6 @@
 # Gemeinsame Vertretung der Rechte der Besitzer von auf Inhaber lautenden oder durch Indossament übertragbaren Teilschuldverschreibungen und bücherliche Behandlung der für solche Teilschuldverschreibungen eingeräumten Hypothekarrechte
 
-Federal act, first published RGBl. Nr. 49/1874. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001683) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gemeinsame-vertretung-der-rechte-der-besitzer-von.md)
+Federal act, first published RGBl. Nr. 49/1874. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001683) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gemeinsame-vertretung-der-rechte-der-besitzer-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gemeinsame-vertretung-der-rechte-der-besitzer-von.md)
 
 Open the part you need:
 

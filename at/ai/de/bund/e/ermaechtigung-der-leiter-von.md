@@ -1,6 +1,6 @@
 # Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben
 
-Ordinance, first published BGBl. II Nr. 2/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005208) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+Ordinance, first published BGBl. II Nr. 2/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005208) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-der-leiter-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
 
 ## § 1 Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben
 §1. Die Leiter der zur Anwendung der Flexibilisierungsklausel bestimmten Organisationseinheiten

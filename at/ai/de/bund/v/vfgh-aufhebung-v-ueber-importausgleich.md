@@ -1,6 +1,6 @@
 # VfGH-Aufhebung V über Importausgleich, Geflügelwirtschaft
 
-Notice, first published BGBl. Nr. 81/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001098) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-ueber-importausgleich.md)
+Notice, first published BGBl. Nr. 81/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001098) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-ueber-importausgleich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-v-ueber-importausgleich.md)
 
 ## Art. 1 VfGH-Aufhebung V über Importausgleich, Geflügelwirtschaft
 (1) Der Verfassungsgerichtshof hat mit Erkenntnissen vom 30. November 1990, V 78/90-15, und vom 7. Dezember 1990, V 76, 77/90- 7 und V 79-83/90-8 - dem Bundesminister für Land- und Forstwirtschaft jeweils zugestellt am 15. Jänner 1991 -

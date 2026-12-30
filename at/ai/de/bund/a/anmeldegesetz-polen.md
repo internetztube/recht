@@ -1,6 +1,6 @@
 # Anmeldegesetz Polen
 
-Federal act, first published BGBl. Nr. 235/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010357) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anmeldegesetz-polen.md)
+Federal act, first published BGBl. Nr. 235/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010357) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anmeldegesetz-polen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anmeldegesetz-polen.md)
 
 ## § 1 Anmeldegesetz Polen
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes regeln die Anmeldung von Vermögensverlusten in Polen.

@@ -1,6 +1,6 @@
 # Änderung von Standesamtsbezirken (AENDERUNG-VON-STANDESAMTSBEZIRKEN-0093)
 
-State law, first published LGBl. Nr. 49/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000093) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-von-standesamtsbezirken-0093.md)
+State law, first published LGBl. Nr. 49/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000093) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-von-standesamtsbezirken-0093.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-von-standesamtsbezirken-0093.md)
 
 ## § 1 AENDERUNG-VON-STANDESAMTSBEZIRKEN-0093
 Der Standesamtsbezirk Riedlingsdorf in Pinkafeld wird mit Wirkung vom 31.12.1971 aufgelöst.

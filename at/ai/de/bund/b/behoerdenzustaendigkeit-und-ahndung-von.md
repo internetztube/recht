@@ -1,6 +1,6 @@
 # Behördenzuständigkeit und Ahndung von Verwaltungsübertretungen in Angelegenheiten der Schiffahrt auf dem Bodensee
 
-Federal act, first published BGBl. Nr. 65/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011486) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/behoerdenzustaendigkeit-und-ahndung-von.md)
+Federal act, first published BGBl. Nr. 65/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011486) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/behoerdenzustaendigkeit-und-ahndung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/behoerdenzustaendigkeit-und-ahndung-von.md)
 
 ## Art. 1 Behördenzuständigkeit und Ahndung von Verwaltungsübertretungen in Angelegenheiten der Schiffahrt auf dem Bodensee
 **Artikel I**

@@ -1,6 +1,6 @@
 # Verbot von halogenierten Biphenylen, Terphenylen, Naphthalinen und Diphenylmethanen
 
-Ordinance, first published BGBl. Nr. 210/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010753) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-von-halogenierten-biphenylen-terphenylen.md)
+Ordinance, first published BGBl. Nr. 210/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010753) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-von-halogenierten-biphenylen-terphenylen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-von-halogenierten-biphenylen-terphenylen.md)
 
 ## § 1 Verbot von halogenierten Biphenylen, Terphenylen, Naphthalinen und Diphenylmethanen
 **Verbot des Herstellens, des Inverkehrsetzens und des Verwendens von Stoffen und Zubereitungen**

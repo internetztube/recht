@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Bocksdorf (AUFLOESUNG-DES-STANDESAMTSVERBANDES-BOCKSDORF)
 
-State law, first published LGBl. Nr. 94/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001096) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-bocksdorf.md)
+State law, first published LGBl. Nr. 94/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001096) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-bocksdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-bocksdorf.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-BOCKSDORF
 **§ 1**

@@ -1,6 +1,6 @@
 # Durchführung der Schiffsregisterverfügung
 
-Ordinance, first published DJ S 62/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010502) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-der-schiffsregisterverfuegung.md)
+Ordinance, first published DJ S 62/1941. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010502) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-der-schiffsregisterverfuegung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-der-schiffsregisterverfuegung.md)
 
 ## Art. 1 Durchführung der Schiffsregisterverfügung
 **I.**

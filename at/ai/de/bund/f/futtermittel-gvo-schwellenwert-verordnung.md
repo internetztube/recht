@@ -1,6 +1,6 @@
 # Futtermittel-GVO-Schwellenwert-Verordnung
 
-Ordinance, first published BGBl. II Nr. 394/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001633) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/futtermittel-gvo-schwellenwert-verordnung.md)
+Ordinance, first published BGBl. II Nr. 394/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001633) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/futtermittel-gvo-schwellenwert-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/futtermittel-gvo-schwellenwert-verordnung.md)
 
 ## § 1 Futtermittel-GVO-Schwellenwert-Verordnung
 **Begriffsbestimmungen**

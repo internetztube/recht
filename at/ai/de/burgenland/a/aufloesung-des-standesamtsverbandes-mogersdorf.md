@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Mogersdorf (AUFLOESUNG-DES-STANDESAMTSVERBANDES-MOGERSDORF)
 
-State law, first published LGBl. Nr. 59/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000494) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-mogersdorf.md)
+State law, first published LGBl. Nr. 59/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000494) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-mogersdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-mogersdorf.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-MOGERSDORF
 **§ 1**

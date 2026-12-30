@@ -1,6 +1,6 @@
 # Apostillegesetz (ApostG)
 
-Federal act, first published BGBl. Nr. 28/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002119) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apostg.md)
+Federal act, first published BGBl. Nr. 28/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002119) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apostg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/apostg.md)
 
 ## § 1 ApostG
 § 1. Dieses Bundesgesetz ist auf die in Artikel 1 des Übereinkommens zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung, BGBl. Nr. 27/1968, (im folgenden „Übereinkommen“ genannt) bezeichneten Urkunden anzuwenden.

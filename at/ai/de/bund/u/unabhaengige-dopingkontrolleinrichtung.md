@@ -1,6 +1,6 @@
 # Unabhängige Dopingkontrolleinrichtung
 
-Notice, first published BGBl. II Nr. 283/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005946) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unabhaengige-dopingkontrolleinrichtung.md)
+Notice, first published BGBl. II Nr. 283/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005946) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unabhaengige-dopingkontrolleinrichtung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unabhaengige-dopingkontrolleinrichtung.md)
 
 ## § 1 Unabhängige Dopingkontrolleinrichtung
 § 1. Unabhängige Dopingkontrolleinrichtung gemäß § 4 Anti-Doping-Bundesgesetz 2007 ist ab 1. August 2008 anstatt dem Österreichische Anti-Doping-Comitè (ÖADC) die Nationale Anti Doping Agentur Austria GmbH (NADA Austria) mit Sitz in Wien. Ab diesem Zeitpunkt führt die NADA Austria die bis zum Ablauf des 31. Juli 2008 vom ÖADC wahrgenommenen Aufgaben der Unabhängigen Dopingkontrolleinrichtung weiter.

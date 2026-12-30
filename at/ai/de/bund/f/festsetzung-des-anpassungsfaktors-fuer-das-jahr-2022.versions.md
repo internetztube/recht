@@ -1,0 +1,10 @@
+# Festsetzung des Anpassungsfaktors für das Jahr 2022: earlier versions
+
+[Festsetzung des Anpassungsfaktors für das Jahr 2022, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-anpassungsfaktors-fuer-das-jahr-2022.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011702&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2021-11-25 (BGBl. II Nr. 485/2021): [Festsetzung des Anpassungsfaktors für das Jahr 2022 as it stood](https://raw.githubusercontent.com/internetztube/recht/7562f2ed9954ad24705f95714014205aa03c7384/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-fuer-das-jahr-2022.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

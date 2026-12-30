@@ -1,6 +1,6 @@
 # Festlegung der innerstaatlichen Anforderungen der Verordnung (EU) 2016/1628 in Bezug auf die Emissionsgrenzwerte für gasförmige Schadstoffe und luftverunreinigende Partikel und die Typgenehmigung für Verbrennungsmotoren für nicht für den Straßenverkehr bestimmte mobile Maschinen und Geräte (Mot-G)
 
-Federal act, first published BGBl. I Nr. 140/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012690) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mot-g.md)
+Federal act, first published BGBl. I Nr. 140/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012690) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mot-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mot-g.md)
 
 Open the part you need:
 

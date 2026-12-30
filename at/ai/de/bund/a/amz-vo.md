@@ -1,6 +1,6 @@
 # Arbeitsmedizinische Zentren (AMZ-VO)
 
-Ordinance, first published BGBl. Nr. 441/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009020) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amz-vo.md)
+Ordinance, first published BGBl. Nr. 441/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009020) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amz-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amz-vo.md)
 
 ## § 1 AMZ-VO
 **Ärztliche Leitung und weitere Arbeitsmediziner/innen**

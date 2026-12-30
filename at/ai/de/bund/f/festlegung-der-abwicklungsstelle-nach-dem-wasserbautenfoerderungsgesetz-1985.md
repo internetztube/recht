@@ -1,6 +1,6 @@
 # Festlegung der Abwicklungsstelle nach dem Wasserbautenförderungsgesetz 1985
 
-Ordinance, first published BGBl. II Nr. 303/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008612) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-abwicklungsstelle-nach-dem-wasserbautenfoerderungsgesetz-1985.md)
+Ordinance, first published BGBl. II Nr. 303/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008612) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-abwicklungsstelle-nach-dem-wasserbautenfoerderungsgesetz-1985.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-der-abwicklungsstelle-nach-dem-wasserbautenfoerderungsgesetz-1985.md)
 
 ## § 1 Festlegung der Abwicklungsstelle nach dem Wasserbautenförderungsgesetz 1985
 **Betrauung einer Abwicklungsstelle**

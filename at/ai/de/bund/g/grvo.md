@@ -1,6 +1,6 @@
 # Gebarungsrichtlinienverordnung (GRVO)
 
-Ordinance, first published BGBl. Nr. 523/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011511) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grvo.md)
+Ordinance, first published BGBl. Nr. 523/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011511) · [earlier versions (22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grvo.md)
 
 ## § 1 GRVO
 **Geschäftsführung und Bezüge-Obergrenze**

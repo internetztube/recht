@@ -1,6 +1,6 @@
 # Festsetzung des Mindestlohntarifs für Helferinnen und Helfer (Assistentinnen und Assistenten) und Kinderbetreuerinnen und Kinderbetreuer in Privatkindergärten, -krippen und -horten (Privatkindertagesheimen)
 
-Ordinance, first published BGBl. II Nr. 312/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013062) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-helferinnen.md)
+Ordinance, first published BGBl. II Nr. 312/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013062) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-helferinnen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-helferinnen.md)
 
 ## § 1 Festsetzung des Mindestlohntarifs für Helferinnen und Helfer (Assistentinnen und Assistenten) und Kinderbetreuerinnen und Kinderbetreuer in Privatkindergärten, -krippen und -horten (Privatkindertagesheimen)
 **Mindestlohntarif**

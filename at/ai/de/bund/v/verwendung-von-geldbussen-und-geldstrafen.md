@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Verwendung von Geldbußen und Geldstrafen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwendung-von-geldbussen-und-geldstrafen-20007251.md) (2 provisions)
 
-Ordinance, first published BGBl. II Nr. 461/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012111) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwendung-von-geldbussen-und-geldstrafen.md)
+Ordinance, first published BGBl. II Nr. 461/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012111) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwendung-von-geldbussen-und-geldstrafen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verwendung-von-geldbussen-und-geldstrafen.md)
 
 ## § 1 Verwendung von Geldbußen und Geldstrafen
 § 1. Vom Anwendungsbereich dieser Verordnung erfasst sind ausschließlich Geldbußen und Geldstrafen, die gemäß § 92 Abs. 1 BDG 1979 über Beamtinnen und Beamte des Bundesministeriums für Kunst, Kultur, öffentlichen Dienst und Sport sowie der nachgeordneten Dienststellen dieses Bundesministeriums verhängt worden sind.

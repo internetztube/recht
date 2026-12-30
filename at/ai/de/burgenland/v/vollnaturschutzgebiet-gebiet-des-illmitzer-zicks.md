@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet des Illmitzer Zicksees in der Katastralgemeinde Illmitz (VOLLNATURSCHUTZGEBIET-GEBIET-DES-ILLMITZER-ZICKS)
 
-State law, first published LGBl. Nr. 9/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000558) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-illmitzer-zicks.md)
+State law, first published LGBl. Nr. 9/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000558) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-illmitzer-zicks.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-illmitzer-zicks.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DES-ILLMITZER-ZICKS
 **§ 1**

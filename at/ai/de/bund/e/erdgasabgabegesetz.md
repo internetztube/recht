@@ -1,6 +1,6 @@
 # Erdgasabgabegesetz
 
-Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005028) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erdgasabgabegesetz.md)
+Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005028) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erdgasabgabegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erdgasabgabegesetz.md)
 
 **Enacted changes:** § 2 (new from open), § 3 (new from open), § 6 (new from open)
 

@@ -1,6 +1,6 @@
 # Festsetzung des Anpassungsfaktors, der Anpassungsfaktormesszahl, der Anpassungsrichtwertmesszahl und der Pensionserhöhung für das Jahr 2004
 
-Ordinance, first published BGBl. II Nr. 598/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003103) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-der.md)
+Ordinance, first published BGBl. II Nr. 598/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003103) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-anpassungsfaktors-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-der.md)
 
 ## § 1 Festsetzung des Anpassungsfaktors, der Anpassungsfaktormesszahl, der Anpassungsrichtwertmesszahl und der Pensionserhöhung für das Jahr 2004
 § 1. Der Anpassungsfaktor für die Anpassung der in § 108g ASVG angeführten Renten wird für das Jahr 2004 mit 1,010, die Anpassungsfaktormesszahl wird für das Jahr 2004 mit 120,56, die Anpassungsrichtwertmesszahl wird für das Jahr 2004 mit 120,57 festgesetzt.

@@ -1,6 +1,6 @@
 # Errichtung einer dritten Notarstelle in Eisenstadt
 
-Ordinance, first published BGBl. II Nr. 268/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003673) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-eisenstadt.md)
+Ordinance, first published BGBl. II Nr. 268/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003673) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-dritten-notarstelle-in-eisenstadt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-eisenstadt.md)
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Eisenstadt
 Im Sprengel des Landesgerichtes Eisenstadt wird mit Wirksamkeit vom 1. Jänner 2000 eine weitere Notarstelle mit dem Amtssitz in Eisenstadt errichtet.

@@ -1,6 +1,6 @@
 # WFA-Kinder-und-Jugend-Verordnung (WFA-KJV)
 
-Ordinance, first published BGBl. II Nr. 495/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008154) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wfa-kjv.md)
+Ordinance, first published BGBl. II Nr. 495/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008154) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wfa-kjv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wfa-kjv.md)
 
 ## § 1 WFA-KJV
 **Gegenstand**

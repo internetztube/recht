@@ -1,0 +1,10 @@
+# Dienstgradeverordnung-BMJ: earlier versions
+
+[Dienstgradeverordnung-BMJ, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstgradeverordnung-bmj.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009804&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2017-01-31 (BGBl. II Nr. 38/2017): [Dienstgradeverordnung-BMJ as it stood](https://raw.githubusercontent.com/internetztube/recht/5175943a6cec5f61383f44d338d66fb7c5cce280/at/law/de/bund/d/dienstgradeverordnung-bmj.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

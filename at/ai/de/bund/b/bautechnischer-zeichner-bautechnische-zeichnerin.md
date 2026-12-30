@@ -1,6 +1,6 @@
 # Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 191/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005413) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bautechnischer-zeichner-bautechnische-zeichnerin.md)
+Ordinance, first published BGBl. II Nr. 191/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005413) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bautechnischer-zeichner-bautechnische-zeichnerin.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bautechnischer-zeichner-bautechnische-zeichnerin.md)
 
 ## § 1 Bautechnischer Zeichner/Bautechnische Zeichnerin-Ausbildungsordnung
 Lehrberuf Bautechnischer Zeichner/Bautechnische Zeichnerin

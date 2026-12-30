@@ -1,6 +1,6 @@
 # Umsatzsteuerbetrugsbekämpfungsverordnung (UStBBKV)
 
-Ordinance, first published BGBl. II Nr. 369/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008656) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/ustbbkv.md)
+Ordinance, first published BGBl. II Nr. 369/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008656) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ustbbkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/ustbbkv.md)
 
 ## § 1 UStBBKV
 § 1. Bei den in § 2 angeführten Umsätzen wird die Umsatzsteuer vom Leistungsempfänger geschuldet, wenn dieser Unternehmer ist. Der leistende Unternehmer haftet für diese Steuer.

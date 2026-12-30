@@ -1,6 +1,6 @@
 # Strategische Gasreserve-Verlängerungs-Verordnung (SGRVV)
 
-Ordinance, first published BGBl. II Nr. 172/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sgrvv.md)
+Ordinance, first published BGBl. II Nr. 172/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013217) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sgrvv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sgrvv.md)
 
 ## § 1 SGRVV
 **Verlängerung der strategischen Gasreserve**

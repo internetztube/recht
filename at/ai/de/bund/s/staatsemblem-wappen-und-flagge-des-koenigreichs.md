@@ -1,6 +1,6 @@
 # Staatsemblem, Wappen und Flagge des Königreichs Bhutan
 
-Ordinance, first published BGBl. II Nr. 2/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008203) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatsemblem-wappen-und-flagge-des-koenigreichs.md)
+Ordinance, first published BGBl. II Nr. 2/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008203) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatsemblem-wappen-und-flagge-des-koenigreichs.md)
 
 ## § 0 Staatsemblem, Wappen und Flagge des Königreichs Bhutan
 *No text in this corpus, open it in RIS.*

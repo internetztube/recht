@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Goldberg (Schützener Kogel) in der K.G. Schützen am Gebirge (VOLLNATURSCHUTZGEBIET-GOLDBERG-SCHUETZENER-KOGEL)
 
-State law, first published LGBl. Nr. 49/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000545) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-goldberg-schuetzener-kogel.md)
+State law, first published LGBl. Nr. 49/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000545) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-goldberg-schuetzener-kogel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-goldberg-schuetzener-kogel.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GOLDBERG-SCHUETZENER-KOGEL
 **§ 1**

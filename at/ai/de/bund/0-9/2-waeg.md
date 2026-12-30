@@ -1,6 +1,6 @@
 # 2. Wohnrechtsänderungsgesetz (2. WÄG)
 
-Federal act, first published BGBl. Nr. 68/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012053) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-waeg.md)
+Federal act, first published BGBl. Nr. 68/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012053) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-waeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-waeg.md)
 
 ## Art. 1 2. WÄG
 **Artikel I**

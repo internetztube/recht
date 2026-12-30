@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Anschlussstelle Puch/Urstein im Bereich der Gemeinde Puch bei Hallein
 
-Ordinance, first published BGBl. II Nr. 608/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003110) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-anschlussstelle-puch-u.md)
+Ordinance, first published BGBl. II Nr. 608/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003110) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-anschlussstelle-puch-u.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-anschlussstelle-puch-u.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Anschlussstelle Puch/Urstein im Bereich der Gemeinde Puch bei Hallein
 Die Anschlussstelle “Puch/Urstein” der A 10 Tauern Autobahn wird im Bereich der Gemeinde Puch bei Hallein wie folgt bestimmt:

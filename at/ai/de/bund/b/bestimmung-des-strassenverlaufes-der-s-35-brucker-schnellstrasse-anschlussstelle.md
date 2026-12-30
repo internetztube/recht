@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße – Anschlussstelle „Röthelstein“ im Bereich der Gemeinde Röthelstein
 
-Ordinance, first published BGBl. II Nr. 289/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001473) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker-schnellstrasse-anschlussstelle.md)
+Ordinance, first published BGBl. II Nr. 289/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001473) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker-schnellstrasse-anschlussstelle.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker-schnellstrasse-anschlussstelle.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße – Anschlussstelle „Röthelstein“ im Bereich der Gemeinde Röthelstein
 Die Anschlussstelle “Röthelstein” der S 35 Brucker Schnellstraße wird im Bereich der Gemeinde Röthelstein wie folgt bestimmt:

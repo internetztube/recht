@@ -1,6 +1,6 @@
 # Internationales Presseinstitut („International Press Institute“)
 
-Federal act, first published BGBl. Nr. 308/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004737) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationales-presseinstitut-international-press.md)
+Federal act, first published BGBl. Nr. 308/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004737) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationales-presseinstitut-international-press.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationales-presseinstitut-international-press.md)
 
 ## Art. 1 § 1 Internationales Presseinstitut („International Press Institute“)
 **Artikel I**

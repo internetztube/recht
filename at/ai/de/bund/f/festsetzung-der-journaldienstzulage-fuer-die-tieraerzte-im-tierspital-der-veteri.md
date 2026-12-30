@@ -1,6 +1,6 @@
 # Festsetzung der Journaldienstzulage für die Tierärzte im Tierspital der Veterinärmedizinischen Universität Wien
 
-Ordinance, first published BGBl. Nr. 188/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008348) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-journaldienstzulage-fuer-die-tieraerzte-im-tierspital-der-veteri.md)
+Ordinance, first published BGBl. Nr. 188/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008348) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-journaldienstzulage-fuer-die-tieraerzte-im-tierspital-der-veteri.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-journaldienstzulage-fuer-die-tieraerzte-im-tierspital-der-veteri.md)
 
 ## § 1 Festsetzung der Journaldienstzulage für die Tierärzte im Tierspital der Veterinärmedizinischen Universität Wien
 (1) (Anm.: richtig: § 1) Den Universitätsprofessoren, Vertragsprofessoren, Universitätsdozenten, Vertragsdozenten, Unversitätsassistenten und Vertragsassistenten, den Beamten der Verwendungsgruppen A und A1 sowie den Vertragsbediensteten der Entlohnungsgruppen I/a und v1, die im Tierspital der Veterinärmedizinischen Universität Wien als Tierärzte verwendet werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 und 3.

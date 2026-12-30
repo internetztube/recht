@@ -1,6 +1,6 @@
 # Höchstzulässiger Schwefelgehalt im Heizöl (HOECHSTZULAESSIGER-SCHWEFELGEHALT-IM-HEIZOEL)
 
-State law, first published LGBl. Nr. 14/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000164) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/hoechstzulaessiger-schwefelgehalt-im-heizoel.md)
+State law, first published LGBl. Nr. 14/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000164) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hoechstzulaessiger-schwefelgehalt-im-heizoel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/hoechstzulaessiger-schwefelgehalt-im-heizoel.md)
 
 ## Art. 1 HOECHSTZULAESSIGER-SCHWEFELGEHALT-IM-HEIZOEL
 **Artikel 1**

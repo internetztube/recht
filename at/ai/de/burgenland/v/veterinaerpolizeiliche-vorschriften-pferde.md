@@ -1,6 +1,6 @@
 # Veterinärpolizeiliche Vorschriften, Pferde (VETERINAERPOLIZEILICHE-VORSCHRIFTEN-PFERDE)
 
-State law, first published LGBl. Nr. 33/1936. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000015) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/veterinaerpolizeiliche-vorschriften-pferde.md)
+State law, first published LGBl. Nr. 33/1936. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000015) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/veterinaerpolizeiliche-vorschriften-pferde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/veterinaerpolizeiliche-vorschriften-pferde.md)
 
 ## § 1 VETERINAERPOLIZEILICHE-VORSCHRIFTEN-PFERDE
 I. Der gewerbsmäßige Handel mit Pferden darf unbeschadet der gewerblichen Vorschriften nur auf Märkten und in solchen Pferdehandelsstätten stattfinden, welche von der zuständigen Bezirksverwaltungsbehörde in veterinär- und sanitätspolizeilicher Hinsicht hiezu geeignet befunden wurden; es ist jedoch zulässig, daß aus den Pferdehandelsstätten und von Märkten Pferde seitens der Pferdehändler über Bestellung den Käufern zum Zwecke des Kaufes zugeführt werden.

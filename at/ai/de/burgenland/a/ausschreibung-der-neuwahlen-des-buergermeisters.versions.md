@@ -1,0 +1,10 @@
+# Ausschreibung der Neuwahlen des Bürgermeisters für die Marktgemeinde Großhöflein: earlier versions
+
+[AUSSCHREIBUNG-DER-NEUWAHLEN-DES-BUERGERMEISTERS, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-neuwahlen-des-buergermeisters.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001001&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2014-10-14 (LGBl. Nr. 40/2014): [AUSSCHREIBUNG-DER-NEUWAHLEN-DES-BUERGERMEISTERS as it stood](https://raw.githubusercontent.com/internetztube/recht/3d9f660bb1f387f4257445fd761d6694747b70d9/at/law/de/burgenland/a/ausschreibung-der-neuwahlen-des-buergermeisters.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

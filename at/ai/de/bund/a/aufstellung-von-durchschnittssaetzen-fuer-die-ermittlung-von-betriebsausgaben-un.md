@@ -1,6 +1,6 @@
 # Aufstellung von Durchschnittssätzen für die Ermittlung von Betriebsausgaben und Vorsteuerbeträgen bei Handelsvertretern
 
-Ordinance, first published BGBl. II Nr. 95/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000477) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-von-betriebsausgaben-un.md)
+Ordinance, first published BGBl. II Nr. 95/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000477) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-von-betriebsausgaben-un.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-von-betriebsausgaben-un.md)
 
 ## § 1 Aufstellung von Durchschnittssätzen für die Ermittlung von Betriebsausgaben und Vorsteuerbeträgen bei Handelsvertretern
 § 1. Bei einer Tätigkeit als Handelsvertreter im Sinne des Handelsvertretergesetzes 1993, BGBl. Nr. 88/1993, können im Rahmen

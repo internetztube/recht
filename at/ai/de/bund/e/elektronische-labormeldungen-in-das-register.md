@@ -1,6 +1,6 @@
 # Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 
-Ordinance, first published BGBl. II Nr. 184/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008483) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-labormeldungen-in-das-register.md)
+Ordinance, first published BGBl. II Nr. 184/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008483) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-labormeldungen-in-das-register.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-labormeldungen-in-das-register.md)
 
 ## § 1 Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 § 1. (1) Labors im Sinne dieser Verordnung sind Einrichtungen, die Erreger anzeigepflichtiger Krankheiten beim Menschen direkt oder indirekt diagnostizieren.

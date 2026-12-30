@@ -1,6 +1,6 @@
 # Leistungsstipendien an Pädagogischen Hochschulen für das Studienjahr 2025/2026
 
-Ordinance, first published BGBl. II Nr. 209/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistungsstipendien-an-paedagogischen-hochschulen.md)
+Ordinance, first published BGBl. II Nr. 209/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013241) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsstipendien-an-paedagogischen-hochschulen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistungsstipendien-an-paedagogischen-hochschulen.md)
 
 ## § 1 Leistungsstipendien an Pädagogischen Hochschulen für das Studienjahr 2025/2026
 § 1. Die für Leistungsstipendien an Pädagogischen Hochschulen für das Studienjahr 2025/2026 zur Verfügung stehenden Budgetmittel im Gesamtbetrag von 372 521,49 Euro werden auf die nachstehend angeführten Einrichtungen wie folgt aufgeteilt:

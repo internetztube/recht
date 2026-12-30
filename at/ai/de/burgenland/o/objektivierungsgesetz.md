@@ -1,6 +1,6 @@
 # Objektivierungsgesetz (OBJEKTIVIERUNGSGESETZ)
 
-State law, first published LGBl. Nr. 56/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000207) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/o/objektivierungsgesetz.md)
+State law, first published LGBl. Nr. 56/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000207) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/o/objektivierungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/o/objektivierungsgesetz.md)
 
 ## § 1 OBJEKTIVIERUNGSGESETZ
 **§ 1**

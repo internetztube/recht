@@ -1,6 +1,6 @@
 # KLRV Universitäten
 
-Ordinance, first published BGBl. II Nr. 69/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009831) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/klrv-universitaeten.md)
+Ordinance, first published BGBl. II Nr. 69/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009831) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klrv-universitaeten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/klrv-universitaeten.md)
 
 **Enacted changes:** § 2 (new from 2027-01-01), § 13 (new from 2027-01-01), § 17 (new from 2027-01-01), § 18 (new from 2027-01-01), § 19 (new from 2027-01-01), § 20 (new from 2027-01-01), § 22 (new from 2027-01-01), § 23 (new from 2027-01-01), Anl. 1 (new from 2027-01-01), Anl. 2 (new from 2027-01-01)
 

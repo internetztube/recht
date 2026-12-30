@@ -1,6 +1,6 @@
 # Orthopädische Versorgung in der Kriegsopferversorgung
 
-Ordinance, first published BGBl. Nr. 120/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008806) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/orthopaedische-versorgung-in-der.md)
+Ordinance, first published BGBl. Nr. 120/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008806) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/orthopaedische-versorgung-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/orthopaedische-versorgung-in-der.md)
 
 ## Art. 1 § 1 Orthopädische Versorgung in der Kriegsopferversorgung
 **ARTIKEL I**

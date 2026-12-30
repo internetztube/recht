@@ -1,6 +1,6 @@
 # Lehrplan für den katholischen Religionsunterricht an der Sonderschule für Kinder mit erhöhtem Förderbedarf
 
-Notice, first published BGBl. II Nr. 197/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009935) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-der-sonderschule-fuer-kind.md)
+Notice, first published BGBl. II Nr. 197/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009935) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-der-sonderschule-fuer-kind.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-der-sonderschule-fuer-kind.md)
 
 Open the part you need:
 

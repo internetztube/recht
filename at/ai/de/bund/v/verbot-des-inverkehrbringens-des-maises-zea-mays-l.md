@@ -1,6 +1,6 @@
 # Verbot des Inverkehrbringens des Maises Zea mays L., Linie T25 zum Zweck des Anbaus in Österreich
 
-Ordinance, first published BGBl. II Nr. 180/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005833) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-des-inverkehrbringens-des-maises-zea-mays-l.md)
+Ordinance, first published BGBl. II Nr. 180/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005833) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-des-inverkehrbringens-des-maises-zea-mays-l.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-des-inverkehrbringens-des-maises-zea-mays-l.md)
 
 ## § 1 Verbot des Inverkehrbringens des Maises Zea mays L., Linie T25 zum Zweck des Anbaus in Österreich
 § 1. (1) Das Inverkehrbringen der im Folgenden beschriebenen Erzeugnisse zum Zweck des Anbaus in Österreich ist verboten:

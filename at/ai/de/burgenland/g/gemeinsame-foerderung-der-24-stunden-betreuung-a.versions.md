@@ -1,0 +1,10 @@
+# Gemeinsame Förderung der 24-Stunden-Betreuung, Änderung: earlier versions
+
+[GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG-A, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung-a.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000747&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2009-09-09 (LGBl. Nr. 68/2009): [GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG-A as it stood](https://raw.githubusercontent.com/internetztube/recht/761d24c9a102fa85fffdcb878b8eb748ab36546d/at/law/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung-a.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

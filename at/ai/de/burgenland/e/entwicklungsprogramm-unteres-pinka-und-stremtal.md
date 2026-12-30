@@ -1,6 +1,6 @@
 # Entwicklungsprogramm "Unteres Pinka- und Stremtal" (ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL)
 
-State law, first published LGBl. Nr. 22/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000122) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/entwicklungsprogramm-unteres-pinka-und-stremtal.md)
+State law, first published LGBl. Nr. 22/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000122) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/entwicklungsprogramm-unteres-pinka-und-stremtal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/entwicklungsprogramm-unteres-pinka-und-stremtal.md)
 
 ## § 1 ENTWICKLUNGSPROGRAMM-UNTERES-PINKA-UND-STREMTAL
 **Abschnitt I**

@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Medizinische Physik)“
 
-Ordinance, first published BGBl. II Nr. 248/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001403) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-medizinische-physik.md)
+Ordinance, first published BGBl. II Nr. 248/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001403) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-medizinische-physik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-medizinische-physik.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Medizinische Physik)“
 § 1. Den Absolventinnen und Absolventen des Universitätslehrganges zur postgraduellen Fortbildung in Medizinischer Physik der Fakultät für Naturwissenschaften und Mathematik und der Medizinischen Fakultät der Universität Wien ist der akademische Grad „Master of Advanced Studies (Medizinische Physik)“, abgekürzt „MAS“, zu verleihen.

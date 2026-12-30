@@ -1,6 +1,6 @@
 # Burgenländisches Heilvorkommen- und Kurortegesetz 1963 (HEILVORKOMMEN-UND-KURORTEGESETZ-1963)
 
-State law, first published LGBl. Nr. 15/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000048) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/heilvorkommen-und-kurortegesetz-1963.md)
+State law, first published LGBl. Nr. 15/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000048) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/heilvorkommen-und-kurortegesetz-1963.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/heilvorkommen-und-kurortegesetz-1963.md)
 
 Open the part you need:
 

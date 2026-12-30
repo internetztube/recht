@@ -1,6 +1,6 @@
 # Hilfsfondsgesetz
 
-Federal act, first published BGBl. Nr. 25/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001710) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hilfsfondsgesetz.md)
+Federal act, first published BGBl. Nr. 25/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001710) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hilfsfondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hilfsfondsgesetz.md)
 
 ## § 1 Hilfsfondsgesetz
 § 1. (1) Das Bundesministerium für Finanzen wird ermächtigt, zur Hilfeleistung an politische Verfolgte einen Betrag von insgesamt 550 Millionen Schilling zu widmen; dieser Betrag ist in einen zu diesem Zweck zu errichtenden Fonds einzubringen, dessen Aufgabe es ist, nach Maßgabe seiner Statuten Personen, die in der Zeit zwischen dem 5. März 1933 und dem 8. Mai 1945 aus politischen Gründen – mit Ausnahme wegen nationalsozialistischer Betätigung – verfolgt worden sind, ihren Wohnsitz und ständigen Aufenthalt im Auslande haben und keine im Opferfürsorgegesetz vorgesehenen Leistungen – ausgenommen Haftentschädigung – erhalten haben, Hilfe zu leisten.

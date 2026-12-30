@@ -1,6 +1,6 @@
 # Feuerschutzsteuergesetz 1952
 
-Federal act, first published BGBl. Nr. 198/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003831) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feuerschutzsteuergesetz-1952.md)
+Federal act, first published BGBl. Nr. 198/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003831) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feuerschutzsteuergesetz-1952.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feuerschutzsteuergesetz-1952.md)
 
 **Enacted changes:** § 3 (new from 2027-01-01), § 5 (new from 2027-01-01), § 6 (new from 2027-01-01), § 7 (new from 2027-01-01), § 9 (new from 2027-01-01)
 

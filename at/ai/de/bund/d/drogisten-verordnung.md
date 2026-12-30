@@ -1,6 +1,6 @@
 # Drogisten-Verordnung
 
-Ordinance, first published BGBl. II Nr. 130/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002558) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/drogisten-verordnung.md)
+Ordinance, first published BGBl. II Nr. 130/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002558) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drogisten-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/drogisten-verordnung.md)
 
 ## § 1 Drogisten-Verordnung
 **Zugangsvoraussetzungen**
@@ -15,7 +15,7 @@ Drogist, Pharmazeutisch-kaufmännischer Assistent, Chemielaborant, Chemielaborte
   - b) den Beleg über eine mindestens einjährige Tätigkeit im Volldienst als vertretungsberechtigter Apotheker in einer öffentlichen Apotheke oder Anstaltsapotheke.
 Version since 2003-02-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40039414)
 Decisions (1 of 1):
-- [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; Beschränkung der Erwerbsausübungsfreiheit im öffentlichen Inter … | cites: Die diesbezüglichen Anforderungen sind jedoch sehr heterogen und eine Drogerie kann von allen Personen betrieben werden, die in §1 der Drogisten-Verordnung, BGBl II Nr 130/2003, genannt sind.
+- [VfGH V75/2019 ua, G207/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_19V00075_00.md) 2021-03-03: Kein Verstoß des Apothekenvorbehalts betreffend den Verkauf von nicht rezeptpflichtigen Arzneimitteln gegen den Gleichheitsgrundsatz und das Recht auf Erwerbsausübungsfreiheit; … | cites: Die diesbezüglichen Anforderungen sind jedoch sehr heterogen und eine Drogerie kann von allen Personen betrieben werden, die in §1 der Drogisten-Verordnung, BGBl II Nr 130/2003, genannt sind.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Drogisten-Verordnung%20%C2%A71)
 
 ## § 2 Drogisten-Verordnung

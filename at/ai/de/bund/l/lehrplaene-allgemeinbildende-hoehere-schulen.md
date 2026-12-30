@@ -1,6 +1,6 @@
 # Lehrpläne – allgemeinbildende höhere Schulen
 
-Ordinance, first published BGBl. Nr. 88/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen.md)
+Ordinance, first published BGBl. Nr. 88/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008568) · [earlier versions (60)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-allgemeinbildende-hoehere-schulen.md)
 
 **Enacted changes:** Art. 1 § 1 (new from 2027-09-01), Art. 1 § 2 (new from 2027-09-01), Art. 3 § 4 (until 2027-08-31), Anl. 1 (new from 2027-09-01), Anl. 1/ThNa (new from 2027-09-01), Anl. 1/e (new from 2027-09-01), Anl. 1/lF (new from 2027-09-01), Anl. 1/m1 (new from 2027-09-01), Anl. 1/m2 (new from 2027-09-01), Anl. 1/m3 (new from 2027-09-01), Anl. 1/sl (new from 2027-09-01), Anl. 1/sp (new from 2027-09-01), Anl. 1/w (new from 2027-09-01), Anl. 1/zbrgo (new from 2027-09-01), Anl. 2 (new from 2027-09-01), Anl. 2/m1 (new from 2027-09-01), Anl. 2/m2 (new from 2027-09-01), Anl. 2/sp (new from 2027-09-01), Anl. 3 (until 2027-08-31)
 

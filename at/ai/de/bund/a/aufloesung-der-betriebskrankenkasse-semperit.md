@@ -1,6 +1,6 @@
 # Auflösung der Betriebskrankenkasse Semperit
 
-Ordinance, first published BGBl. II Nr. 348/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004986) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufloesung-der-betriebskrankenkasse-semperit.md)
+Ordinance, first published BGBl. II Nr. 348/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004986) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufloesung-der-betriebskrankenkasse-semperit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufloesung-der-betriebskrankenkasse-semperit.md)
 
 ## § 1 Auflösung der Betriebskrankenkasse Semperit
 § 1. Die Betriebskrankenkasse Semperit gilt aufgrund des Eintritts wesentlicher Änderungen in der Versichertenstruktur mit Ablauf des 30. September 2006 als aufgelöst.

@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Dienstnehmerschutzverordnung (LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ)
 
-State law, first published LGBl. Nr. 33/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000097) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/land-und-forstwirtschaftliche-dienstnehmerschutz.md)
+State law, first published LGBl. Nr. 33/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000097) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/land-und-forstwirtschaftliche-dienstnehmerschutz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/land-und-forstwirtschaftliche-dienstnehmerschutz.md)
 
 ## § 1 LAND-UND-FORSTWIRTSCHAFTLICHE-DIENSTNEHMERSCHUTZ
 **Abschnitt 1**

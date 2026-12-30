@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet der Wörtenlacke in der Katastralgemeinde Apetlon (VOLLNATURSCHUTZGEBIET-GEBIET-DER-WOERTENLACKE-IN)
 
-State law, first published LGBl. Nr. 11/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000561) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-woertenlacke-in.md)
+State law, first published LGBl. Nr. 11/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000561) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-woertenlacke-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-woertenlacke-in.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-WOERTENLACKE-IN
 **§ 1**

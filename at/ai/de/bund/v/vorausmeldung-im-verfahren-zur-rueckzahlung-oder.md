@@ -1,6 +1,6 @@
 # Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 
-Ordinance, first published BGBl. II Nr. 22/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010560) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorausmeldung-im-verfahren-zur-rueckzahlung-oder.md)
+Ordinance, first published BGBl. II Nr. 22/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010560) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorausmeldung-im-verfahren-zur-rueckzahlung-oder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorausmeldung-im-verfahren-zur-rueckzahlung-oder.md)
 
 ## § 1 Vorausmeldung im Verfahren zur Rückzahlung oder Erstattung österreichischer Einkommen- oder Körperschaftsteuer
 **Anwendungsbereich**

@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Mittelburgenland / Oberpullendorf (BILDUNG-DES-STANDESAMTSVERBANDES-MITTELBURGENLAN)
 
-State law, first published LGBl. Nr. 86/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000972) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-mittelburgenlan.md)
+State law, first published LGBl. Nr. 86/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000972) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-mittelburgenlan.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-mittelburgenlan.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-MITTELBURGENLAN
 **§ 1**

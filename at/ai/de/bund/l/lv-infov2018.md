@@ -1,6 +1,6 @@
 # Lebensversicherung Informationspflichtenverordnung 2018 (LV-InfoV2018)
 
-Ordinance, first published BGBl. II Nr. 247/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010310) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lv-infov2018.md)
+Ordinance, first published BGBl. II Nr. 247/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010310) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lv-infov2018.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lv-infov2018.md)
 
 Open the part you need:
 

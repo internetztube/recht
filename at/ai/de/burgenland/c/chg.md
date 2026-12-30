@@ -1,6 +1,6 @@
 # Burgenländisches Chancengleichheitsgesetz (Bgld. ChG)
 
-State law, first published LGBl. Nr. 31/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001461) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/c/chg.md)
+State law, first published LGBl. Nr. 31/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001461) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/c/chg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/c/chg.md)
 
 Open the part you need:
 

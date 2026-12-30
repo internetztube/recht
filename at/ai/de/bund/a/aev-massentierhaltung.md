@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Massentierhaltung (AEV Massentierhaltung)
 
-Ordinance, first published BGBl. II Nr. 349/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011019) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-massentierhaltung.md)
+Ordinance, first published BGBl. II Nr. 349/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011019) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-massentierhaltung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-massentierhaltung.md)
 
 ## § 1 AEV Massentierhaltung
 § 1. (1) Im Sinne dieser Verordnung ist:

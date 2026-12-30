@@ -1,6 +1,6 @@
 # Eignungsprüfungsverordnung-Binnenschifffahrtsgewerbe (EPVO-BSG)
 
-Ordinance, first published BGBl. Nr. 481/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012469) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/epvo-bsg.md)
+Ordinance, first published BGBl. Nr. 481/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012469) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/epvo-bsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/epvo-bsg.md)
 
 ## § 1 EPVO-BSG
 **Geltungsbereich**

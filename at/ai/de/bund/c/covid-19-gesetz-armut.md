@@ -1,6 +1,6 @@
 # COVID 19-Gesetz-Armut
 
-Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011401) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/covid-19-gesetz-armut.md)
+Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011401) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/covid-19-gesetz-armut.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/covid-19-gesetz-armut.md)
 
 ## § 1 COVID 19-Gesetz-Armut
 **Zweck**

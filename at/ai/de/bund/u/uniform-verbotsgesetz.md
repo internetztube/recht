@@ -1,6 +1,6 @@
 # Uniform-Verbotsgesetz
 
-Federal act, first published BGBl. Nr. 15/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005212) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uniform-verbotsgesetz.md)
+Federal act, first published BGBl. Nr. 15/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005212) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uniform-verbotsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uniform-verbotsgesetz.md)
 
 ## § 1 Uniform-Verbotsgesetz
 § 1. Das Tragen von Uniformen der deutschen Wehrmacht ist verboten.

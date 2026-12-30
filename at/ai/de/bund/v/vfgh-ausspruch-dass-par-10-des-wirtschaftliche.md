@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 10 des Wirtschaftliche Eigentümer Registergesetzes verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 164/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012460) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-10-des-wirtschaftliche.md)
+Notice, first published BGBl. I Nr. 164/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012460) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-10-des-wirtschaftliche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-10-des-wirtschaftliche.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 10 des Wirtschaftliche Eigentümer Registergesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 5. Dezember 2023, G 265/2023-9, dem Bundeskanzler zugestellt am 15. Dezember 2023, zu Recht erkannt:

@@ -1,6 +1,6 @@
 # Austria Wirtschaftsservice-Gesetz (AWSG)
 
-Federal act, first published BGBl. I Nr. 130/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002153) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/awsg.md)
+Federal act, first published BGBl. I Nr. 130/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002153) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/awsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/awsg.md)
 
 Open the part you need:
 

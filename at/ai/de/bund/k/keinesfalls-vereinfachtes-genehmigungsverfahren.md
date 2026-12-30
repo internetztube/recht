@@ -1,6 +1,6 @@
 # Keinesfalls vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 
-Ordinance, first published BGBl. II Nr. 265/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007958) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/keinesfalls-vereinfachtes-genehmigungsverfahren.md)
+Ordinance, first published BGBl. II Nr. 265/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007958) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/keinesfalls-vereinfachtes-genehmigungsverfahren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/keinesfalls-vereinfachtes-genehmigungsverfahren.md)
 
 ## § 1 Keinesfalls vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 § 1. Die in der Anlage zu dieser Verordnung angeführten die Voraussetzungen des § 359b Abs. 4 GewO 1994 erfüllenden Arten von Betriebsanlagen sind keinesfalls dem vereinfachten Verfahren gemäß § 359b Abs. 1 GewO 1994 zu unterziehen.

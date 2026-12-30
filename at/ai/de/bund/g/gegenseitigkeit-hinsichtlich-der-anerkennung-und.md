@@ -1,6 +1,6 @@
 # Gegenseitigkeit hinsichtlich der Anerkennung und der Vollstreckung im Verhältnis zur kanadischen Provinz Britisch-Kolumbien
 
-Ordinance, first published BGBl. Nr. 314/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002178) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gegenseitigkeit-hinsichtlich-der-anerkennung-und.md)
+Ordinance, first published BGBl. Nr. 314/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002178) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gegenseitigkeit-hinsichtlich-der-anerkennung-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gegenseitigkeit-hinsichtlich-der-anerkennung-und.md)
 
 Open the part you need:
 

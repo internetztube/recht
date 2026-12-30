@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling „Georgenberger Handfeste“
 
-Federal act, first published BGBl. Nr. 140/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004471) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-georgenberger-handfeste.md)
+Federal act, first published BGBl. Nr. 140/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004471) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-georgenberger-handfeste.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-georgenberger-handfeste.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling „Georgenberger Handfeste“
 § 1. Ab dem 20. März 1986 werden Scheidemünzen zu 20 Schilling „Georgenberger Handfeste“ ausgegeben.

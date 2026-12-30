@@ -1,6 +1,6 @@
 # Eisenstädter Stadtrecht 2003 (EisStR 2003)
 
-State law, first published LGBl. Nr. 56/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000222) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisstr-2003.md)
+State law, first published LGBl. Nr. 56/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000222) · [earlier versions (20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisstr-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisstr-2003.md)
 
 **Enacted changes:** § 7a (new from 2027-07-01)
 

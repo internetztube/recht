@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [ADR - Widerruf von drei Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-drei-vereinbarungen.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 750/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-drei-vereinbarungen-10012288.md)
+Notice, first published BGBl. Nr. 750/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012288) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-drei-vereinbarungen-10012288.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-drei-vereinbarungen-10012288.md)
 
 ## Art. 1 ADR - Widerruf von drei Vereinbarungen
 Die Vereinbarungen zwischen dem Bundesminister für Verkehr der Bundesrepublik Deutschland und dem Bundesminister für Verkehr der Republik Österreich

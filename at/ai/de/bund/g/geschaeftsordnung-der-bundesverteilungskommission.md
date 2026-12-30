@@ -1,6 +1,6 @@
 # Geschäftsordnung der Bundesverteilungskommission
 
-Ordinance, first published BGBl. Nr. 233/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000392) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-der-bundesverteilungskommission.md)
+Ordinance, first published BGBl. Nr. 233/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000392) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der-bundesverteilungskommission.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-der-bundesverteilungskommission.md)
 
 ## § 1 Geschäftsordnung der Bundesverteilungskommission
 **Geschäftsordnung der Bundesverteilungskommission.**

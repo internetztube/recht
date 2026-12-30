@@ -1,6 +1,6 @@
 # Zeitzählungsgesetz
 
-Federal act, first published BGBl. Nr. 78/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011487) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeitzaehlungsgesetz.md)
+Federal act, first published BGBl. Nr. 78/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011487) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeitzaehlungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeitzaehlungsgesetz.md)
 
 ## § 1 Zeitzählungsgesetz
 § 1. (1) Als Normalzeit in der Republik Österreich gilt die Mitteleuropäische Zeit.

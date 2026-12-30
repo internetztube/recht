@@ -1,6 +1,6 @@
 # Dienstleistungsgebiete-Verordnung (DLG-V)
 
-Ordinance, first published BGBl. Nr. 717/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005827) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dlg-v.md)
+Ordinance, first published BGBl. Nr. 717/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005827) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dlg-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dlg-v.md)
 
 ## § 1 DLG-V
 § 1. Als weitere Dienstleistungsgebiete, die dem § 3 Abs. 1 ZDG entsprechen und in ihrer Bedeutung den im § 3 Abs. 2 ZDG genannten Leistungen für die Allgemeinheit gleichkommen, werden bestimmt:

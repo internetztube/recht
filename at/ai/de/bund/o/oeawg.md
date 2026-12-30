@@ -1,6 +1,6 @@
 # ÖAW-Gesetz (ÖAWG)
 
-Federal act, first published BGBl. Nr. 569/1921. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009182) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oeawg.md)
+Federal act, first published BGBl. Nr. 569/1921. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009182) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeawg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oeawg.md)
 
 ## § 1 ÖAWG
 **Errichtung und Gegenstand**

@@ -1,6 +1,6 @@
 # Einbeziehungsverordnung 1999
 
-Ordinance, first published BGBl. II Nr. 466/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000298) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einbeziehungsverordnung-1999.md)
+Ordinance, first published BGBl. II Nr. 466/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000298) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einbeziehungsverordnung-1999.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einbeziehungsverordnung-1999.md)
 
 ## § 1 Einbeziehungsverordnung 1999
 § 1. Nachstehende Personen zählen zum anspruchsberechtigten Personenkreis gemäß § 3 Abs. 1 des Bundespflegegeldgesetzes:

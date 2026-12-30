@@ -1,6 +1,6 @@
 # Firmenbuch-Rückerfassungs-Verordnung (FBR-V)
 
-Ordinance, first published BGBl. II Nr. 492/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005177) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fbr-v.md)
+Ordinance, first published BGBl. II Nr. 492/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005177) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fbr-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fbr-v.md)
 
 ## § 1 FBR-V
 **Verlangen auf Einsicht in elektronischer Form**

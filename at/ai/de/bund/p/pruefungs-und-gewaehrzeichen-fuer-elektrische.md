@@ -1,6 +1,6 @@
 # Prüfungs- und Gewährzeichen für elektrische Geräte der Republik Estland
 
-Notice, first published BGBl. Nr. 492/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003293) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefungs-und-gewaehrzeichen-fuer-elektrische.md)
+Notice, first published BGBl. Nr. 492/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003293) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefungs-und-gewaehrzeichen-fuer-elektrische.md)
 
 ## § 0 Prüfungs- und Gewährzeichen für elektrische Geräte der Republik Estland
 *No text in this corpus, open it in RIS.*

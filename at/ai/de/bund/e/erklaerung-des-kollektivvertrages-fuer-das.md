@@ -1,6 +1,6 @@
 # Erklärung des Kollektivvertrages für das grafische Gewerbe für Arbeiter/innen und für Angestellte zur Satzung
 
-Ordinance, first published BGBl. II Nr. 85/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009511) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erklaerung-des-kollektivvertrages-fuer-das.md)
+Ordinance, first published BGBl. II Nr. 85/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009511) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erklaerung-des-kollektivvertrages-fuer-das.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erklaerung-des-kollektivvertrages-fuer-das.md)
 
 ## § 1 Erklärung des Kollektivvertrages für das grafische Gewerbe für Arbeiter/innen und für Angestellte zur Satzung
 **Satzung eines Kollektivvertrages für das grafische Gewerbe Arbeiter/innen und Angestellte**

@@ -1,6 +1,6 @@
 # Namen, Abkürzungen, Embleme - Übersetzungszentrum für Einrichtungen der Europäischen Union (CdT) und des Gemeinschaftlichen Sortenamts
 
-Notice, first published BGBl. II Nr. 13/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005629) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/namen-abkuerzungen-embleme-uebersetzungszentrum.md)
+Notice, first published BGBl. II Nr. 13/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005629) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/namen-abkuerzungen-embleme-uebersetzungszentrum.md)
 
 ## § 0 Namen, Abkürzungen, Embleme - Übersetzungszentrum für Einrichtungen der Europäischen Union (CdT) und des Gemeinschaftlichen Sortenamts
 *No text in this corpus, open it in RIS.*

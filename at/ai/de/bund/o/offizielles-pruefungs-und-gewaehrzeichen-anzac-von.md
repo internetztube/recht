@@ -1,6 +1,6 @@
 # Offizielles Prüfungs- und Gewährzeichen "ANZAC" von Australien und Neuseeland
 
-Notice, first published BGBl. II Nr. 345/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004359) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/offizielles-pruefungs-und-gewaehrzeichen-anzac-von.md)
+Notice, first published BGBl. II Nr. 345/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004359) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/offizielles-pruefungs-und-gewaehrzeichen-anzac-von.md)
 
 ## § 0 Offizielles Prüfungs- und Gewährzeichen "ANZAC" von Australien und Neuseeland
 *No text in this corpus, open it in RIS.*

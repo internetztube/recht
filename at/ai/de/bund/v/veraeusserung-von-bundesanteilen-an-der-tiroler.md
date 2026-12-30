@@ -1,6 +1,6 @@
 # Veräußerung von Bundesanteilen an der Tiroler Flughafenbetriebsgesellschaft mbH und von unbeweglichem Bundesvermögen
 
-Federal act, first published BGBl. I Nr. 121/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003061) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-von-bundesanteilen-an-der-tiroler.md)
+Federal act, first published BGBl. I Nr. 121/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003061) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-von-bundesanteilen-an-der-tiroler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veraeusserung-von-bundesanteilen-an-der-tiroler.md)
 
 ## § 1 Veräußerung von Bundesanteilen an der Tiroler Flughafenbetriebsgesellschaft mbH und von unbeweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen wird ermächtigt, den Geschäftsanteil des Bundes an der Tiroler Flughafenbetriebsgesellschaft mbH im Nominale von 5 000 000 €

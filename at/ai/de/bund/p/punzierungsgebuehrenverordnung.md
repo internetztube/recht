@@ -1,6 +1,6 @@
 # Punzierungsgebührenverordnung
 
-Ordinance, first published BGBl. II Nr. 135/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/punzierungsgebuehrenverordnung.md)
+Ordinance, first published BGBl. II Nr. 135/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001244) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/punzierungsgebuehrenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/punzierungsgebuehrenverordnung.md)
 
 ## § 1 Punzierungsgebührenverordnung
 § 1. Die Gebühr für Feingehaltsüberprüfungen durch die Punzierungskontrollorgane und das Edelmetallkontrolllabor gemäß § 13 Abs. 1 und 3 Punzierungsgesetz beträgt:

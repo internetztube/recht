@@ -1,6 +1,6 @@
 # 4. Derivate-Risikoberechnungs- und Meldeverordnung (4. DeRiMV)
 
-Ordinance, first published BGBl. II Nr. 266/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007420) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/4-derimv.md)
+Ordinance, first published BGBl. II Nr. 266/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007420) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/4-derimv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/4-derimv.md)
 
 Open the part you need:
 

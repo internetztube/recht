@@ -1,6 +1,6 @@
 # Fuchs-Tollwutbekämpfungsverordnung 2010
 
-Ordinance, first published BGBl. II Nr. 329/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006962) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuchs-tollwutbekaempfungsverordnung-2010.md)
+Ordinance, first published BGBl. II Nr. 329/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006962) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuchs-tollwutbekaempfungsverordnung-2010.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuchs-tollwutbekaempfungsverordnung-2010.md)
 
 ## § 1 Fuchs-Tollwutbekämpfungsverordnung 2010
 **Anwendungsbereich**

@@ -1,6 +1,6 @@
 # Katastrophenfondsgesetz 1996 (KatFG 1996)
 
-Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005030) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/katfg-1996.md)
+Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005030) · [earlier versions (40)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/katfg-1996.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/katfg-1996.md)
 
 Open the part you need:
 

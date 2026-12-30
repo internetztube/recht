@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 50, Änderung des Straßenverlaufes der L 209 und Verlängerung der L 313 (BESTIMMUNG-DES-STRASSENVERLAUFES-DER-B)
 
-State law, first published LGBl. Nr. 25/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000834) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b.md)
+State law, first published LGBl. Nr. 25/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000834) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b.md)
 
 ## § 1 BESTIMMUNG-DES-STRASSENVERLAUFES-DER-B
 **§ 1**

@@ -1,6 +1,6 @@
 # Festlegung der Kennzeichnung von Grenzübergangsstellen
 
-Ordinance, first published BGBl. II Nr. 509/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008754) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-kennzeichnung-von.md)
+Ordinance, first published BGBl. II Nr. 509/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008754) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-kennzeichnung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-der-kennzeichnung-von.md)
 
 ## § 1 Festlegung der Kennzeichnung von Grenzübergangsstellen
 **Kennzeichnung von Grenzübergangsstellen an der Außengrenze**

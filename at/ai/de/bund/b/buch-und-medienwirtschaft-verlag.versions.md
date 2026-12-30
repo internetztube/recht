@@ -1,0 +1,10 @@
+# Buch- und Medienwirtschaft – Verlag-Ausbildungsordnung: earlier versions
+
+[Buch- und Medienwirtschaft – Verlag-Ausbildungsordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buch-und-medienwirtschaft-verlag.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011044&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2020-05-01 (BGBl. II Nr. 50/2020): [Buch- und Medienwirtschaft – Verlag-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/9d915b047183478e3beebd512f5bb487413f0baa/at/law/de/bund/b/buch-und-medienwirtschaft-verlag.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

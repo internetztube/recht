@@ -1,6 +1,6 @@
 # Bekämpfung der Tuberkulose der Rinder und Ziegen (BEKAEMPFUNG-DER-TUBERKULOSE-DER-RINDER)
 
-State law, first published LGBl. Nr. 9/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000059) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-der-tuberkulose-der-rinder.md)
+State law, first published LGBl. Nr. 9/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000059) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-der-tuberkulose-der-rinder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-der-tuberkulose-der-rinder.md)
 
 ## § 1 BEKAEMPFUNG-DER-TUBERKULOSE-DER-RINDER
 **§ 1**

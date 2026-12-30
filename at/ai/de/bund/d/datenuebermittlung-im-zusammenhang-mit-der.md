@@ -1,6 +1,6 @@
 # Datenübermittlung im Zusammenhang mit der gemeinsamen Prüfung lohnabhängiger Abgaben und Beiträge
 
-Ordinance, first published BGBl. II Nr. 453/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002336) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/datenuebermittlung-im-zusammenhang-mit-der.md)
+Ordinance, first published BGBl. II Nr. 453/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002336) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/datenuebermittlung-im-zusammenhang-mit-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/datenuebermittlung-im-zusammenhang-mit-der.md)
 
 ## § 1 Datenübermittlung im Zusammenhang mit der gemeinsamen Prüfung lohnabhängiger Abgaben und Beiträge
 § 1. (1) Die Übermittlung jener Daten, die eine wesentliche Voraussetzung zur Wahrnehmung der Aufgaben im Zusammenhang mit der Kommunalsteuerprüfung darstellen, erfolgt im Weg des Verfahrens FinanzOnline (FinanzOnline-Verordnung – FOnV 2006, BGBl. II Nr. 97/2006 in der geltenden Fassung).

@@ -1,6 +1,6 @@
 # Ro-Ro-Fahrgastschiffverordnung
 
-Ordinance, first published BGBl. II Nr. 251/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004235) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/ro-ro-fahrgastschiffverordnung.md)
+Ordinance, first published BGBl. II Nr. 251/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004235) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/ro-ro-fahrgastschiffverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/ro-ro-fahrgastschiffverordnung.md)
 
 ## § 1 Ro-Ro-Fahrgastschiffverordnung
 **Geltungsbereich**

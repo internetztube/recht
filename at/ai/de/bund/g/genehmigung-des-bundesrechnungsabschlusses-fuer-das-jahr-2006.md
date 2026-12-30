@@ -1,6 +1,6 @@
 # Genehmigung des Bundesrechnungsabschlusses für das Jahr 2006
 
-Federal act, first published BGBl. I Nr. 74/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005510) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2006.md)
+Federal act, first published BGBl. I Nr. 74/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005510) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2006.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2006.md)
 
 ## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 2006
 Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluss für das Jahr 2006 wird die Genehmigung erteilt.

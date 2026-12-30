@@ -1,6 +1,6 @@
 # KDV 1967, Anl. 1k to Anl. 3a
 
-[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [previous: Anl. 1f (piece 4) to Anl. 1j](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl001fx004_anl001j.md) · [next: Anl. 3e (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl003ex001.md)
+[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [earlier versions (164)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.versions.md) · [previous: Anl. 1f (piece 4) to Anl. 1j](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl001fx004_anl001j.md) · [next: Anl. 3e (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl003ex001.md)
 
 ## Anl. 1k KDV 1967
 **Anlage 1k**

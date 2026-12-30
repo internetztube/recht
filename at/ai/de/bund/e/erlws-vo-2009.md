@@ -1,6 +1,6 @@
 # Verbindliche Festsetzung von Erlebenswahrscheinlichkeiten zum Zwecke der Bewertung von Renten und dauernden Lasten (ErlWS-VO 2009)
 
-Ordinance, first published BGBl. II Nr. 20/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006179) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlws-vo-2009.md)
+Ordinance, first published BGBl. II Nr. 20/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006179) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlws-vo-2009.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlws-vo-2009.md)
 
 ## § 1 ErlWS-VO 2009
 § 1. Soweit die jeweiligen Abgabenvorschriften keine abweichenden Regelungen treffen, ist bei allen bundesrechtlich geregelten Abgaben für Zwecke der Bewertung von Renten und dauernden Lasten von einer Erlebenswahrscheinlichkeit auszugehen, die sich aus den in der Anlage ausgewiesenen Sterbewahrscheinlichkeiten ergibt.

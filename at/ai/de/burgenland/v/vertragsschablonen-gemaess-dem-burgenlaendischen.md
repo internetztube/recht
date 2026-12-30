@@ -1,6 +1,6 @@
 # Vertragsschablonen gemäß dem Burgenländischen Stellenbesetzungsgesetz (VERTRAGSSCHABLONEN-GEMAESS-DEM-BURGENLAENDISCHEN)
 
-State law, first published LGBl. Nr. 6/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001259) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vertragsschablonen-gemaess-dem-burgenlaendischen.md)
+State law, first published LGBl. Nr. 6/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001259) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vertragsschablonen-gemaess-dem-burgenlaendischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vertragsschablonen-gemaess-dem-burgenlaendischen.md)
 
 ## § 1 VERTRAGSSCHABLONEN-GEMAESS-DEM-BURGENLAENDISCHEN
 **§ 1**

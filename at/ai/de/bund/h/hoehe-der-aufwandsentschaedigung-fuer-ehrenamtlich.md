@@ -1,6 +1,6 @@
 # Höhe der Aufwandsentschädigung für ehrenamtlich tätige Bewährungshelfer
 
-Ordinance, first published BGBl. II Nr. 449/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007065) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoehe-der-aufwandsentschaedigung-fuer-ehrenamtlich.md)
+Ordinance, first published BGBl. II Nr. 449/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007065) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoehe-der-aufwandsentschaedigung-fuer-ehrenamtlich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoehe-der-aufwandsentschaedigung-fuer-ehrenamtlich.md)
 
 ## § 1 Höhe der Aufwandsentschädigung für ehrenamtlich tätige Bewährungshelfer
 § 1. Die Höhe der ehrenamtlich tätigen Bewährungshelfern ohne Nachweis der Barauslagen zu leistenden Entschädigung (§ 12 Abs. 4 zweiter Satz des Bewährungshilfegesetzes 1969, BGBl. Nr. 146, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/2010) beträgt je Schützling monatlich 64 Euro.

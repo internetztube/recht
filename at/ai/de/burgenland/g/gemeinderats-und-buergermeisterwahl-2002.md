@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahl 2002 (GEMEINDERATS-UND-BUERGERMEISTERWAHL-2002)
 
-State law, first published LGBl. Nr. 5/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000193) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahl-2002.md)
+State law, first published LGBl. Nr. 5/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000193) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahl-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahl-2002.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHL-2002
 § 1. Für die Stadtgemeinde Jennersdorf wird infolge teilweiser Aufhebung der am 6. Oktober 2002 stattgefundenen Wahl des Gemeinderates und des Bürgermeisters durch die Landeswahlbehörde die Wiederholung der Wahl des Gemeinderates und des Bürgermeisters der Stadtgemeinde Jennersdorf im Wahlsprengel IV Jennersdorf-Laritzgraben ab dem Beginn der Wahlhandlung ausgeschrieben.

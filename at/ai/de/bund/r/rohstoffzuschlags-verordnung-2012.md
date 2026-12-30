@@ -1,6 +1,6 @@
 # Rohstoffzuschlags-Verordnung 2012
 
-Ordinance, first published BGBl. II Nr. 227/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007898) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rohstoffzuschlags-verordnung-2012.md)
+Ordinance, first published BGBl. II Nr. 227/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007898) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rohstoffzuschlags-verordnung-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rohstoffzuschlags-verordnung-2012.md)
 
 ## § 1 Rohstoffzuschlags-Verordnung 2012
 § 1. (1) Für den Zeitraum von 1. Jänner bis 30. Juni 2012 wird, nach Maßgabe des § 11a Abs. 6 bis 9 ÖSG, für Anlagen, die auf Basis von Biogas aus nachwachsenden Rohstoffen elektrische Energie erzeugen und für die am 19. Oktober 2009 ein Vertrag über die Abnahme von Ökostrom durch die Ökostromabwicklungsstelle zu den Preisen, die durch Verordnung gemäß § 11 Abs. 1 bestimmt werden, bestanden hat, zusätzlich zu den durch Verordnung gemäß § 11 ÖSG bestimmten Preisen ein Rohstoffzuschlag von 3 Cent/kWh gewährt.

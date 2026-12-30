@@ -1,6 +1,6 @@
 # Post-Bezügeverordnung – GIS 2024
 
-Ordinance, first published BGBl. II Nr. 143/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012600) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/post-bezuegeverordnung-gis-2024.md)
+Ordinance, first published BGBl. II Nr. 143/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012600) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/post-bezuegeverordnung-gis-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/post-bezuegeverordnung-gis-2024.md)
 
 ## § 1 Post-Bezügeverordnung – GIS 2024
 § 1. Die in Geldbeträgen ausgedrückten Bezugs- und Zulagenansätze für die gemäß § 17 Abs. 1a PTSG der Gebühren Info Service GmbH dienstzugewiesenen Beamt*innen sowie für jene Beamt*innen, die ab 1. Jänner 2017 gemäß der Novellierung des § 17 Abs. 8 PTSG im Rahmen der Übertragung der Aufgabe der Pensionsverrechnung an das Pensionsservice der BVAEB übertragen wurden (BGBl I 147/2015) iVm § 103 Abs. 1 Gehaltsgesetz 1956 werden aufgrund der am 22. April 2024 getroffenen Vereinbarung am 1. Juli 2024 wie folgt erhöht:

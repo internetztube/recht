@@ -1,6 +1,6 @@
 # Polizeidiensthundeführer-Aufwandsentschädigungsverordnung
 
-Ordinance, first published BGBl. II Nr. 209/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012972) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/polizeidiensthundefuehrer.md)
+Ordinance, first published BGBl. II Nr. 209/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012972) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polizeidiensthundefuehrer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/polizeidiensthundefuehrer.md)
 
 ## § 1 Polizeidiensthundeführer-Aufwandsentschädigungsverordnung
 **Begriffsbestimmungen**

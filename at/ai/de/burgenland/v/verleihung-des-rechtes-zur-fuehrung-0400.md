@@ -1,6 +1,6 @@
 # Verleihung des Rechtes zur Führung der Bezeichnung "Marktgemeinde" an die Gemeinde Wolfau (VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0400)
 
-State law, first published LGBl. Nr. 75/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000400) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0400.md)
+State law, first published LGBl. Nr. 75/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000400) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0400.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0400.md)
 
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0400
 **§ 1**

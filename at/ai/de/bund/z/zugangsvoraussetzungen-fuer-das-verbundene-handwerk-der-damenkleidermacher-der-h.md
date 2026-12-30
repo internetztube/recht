@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundene Handwerk der Damenkleidermacher, der Herrenkleidermacher und der Wäschewarenerzeugung
 
-Ordinance, first published BGBl. II Nr. 38/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002430) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-damenkleidermacher-der-h.md)
+Ordinance, first published BGBl. II Nr. 38/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002430) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-damenkleidermacher-der-h.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-damenkleidermacher-der-h.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundene Handwerk der Damenkleidermacher, der Herrenkleidermacher und der Wäschewarenerzeugung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Damenkleidermacher (§ 94 Z 12 GewO 1994) als erfüllt anzusehen:

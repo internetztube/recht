@@ -1,6 +1,6 @@
 # Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 
-Ordinance, first published BGBl. II Nr. 331/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007487) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwendung-von-bleischrotmunition-bei-der-jagd-auf.md)
+Ordinance, first published BGBl. II Nr. 331/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007487) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwendung-von-bleischrotmunition-bei-der-jagd-auf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verwendung-von-bleischrotmunition-bei-der-jagd-auf.md)
 
 ## § 1 Verwendung von Bleischrotmunition bei der Jagd auf Wasservögel
 **Ziel**

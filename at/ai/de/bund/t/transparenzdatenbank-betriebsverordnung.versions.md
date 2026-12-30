@@ -1,0 +1,10 @@
+# Transparenzdatenbank-Betriebsverordnung: earlier versions
+
+[Transparenzdatenbank-Betriebsverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/transparenzdatenbank-betriebsverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008315&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2013-03-12 (BGBl. II Nr. 72/2013): [Transparenzdatenbank-Betriebsverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/3e160fdb0f9c722644838c7652844f73be7ed4d4/at/law/de/bund/t/transparenzdatenbank-betriebsverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

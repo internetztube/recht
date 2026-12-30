@@ -1,6 +1,6 @@
 # Meldungen von nationalen Referenzlabors betreffend Zoonosen
 
-Ordinance, first published BGBl. II Nr. 486/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008175) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldungen-von-nationalen-referenzlabors-betreffend.md)
+Ordinance, first published BGBl. II Nr. 486/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008175) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldungen-von-nationalen-referenzlabors-betreffend.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/meldungen-von-nationalen-referenzlabors-betreffend.md)
 
 ## § 1 Meldungen von nationalen Referenzlabors betreffend Zoonosen
 § 1. (1) Die Meldung über das zeitlich und örtlich gehäufte Auftreten von Zoonoseerregern gemäß § 26a Abs. 2 des Epidemiegesetzes 1950, BGBl. Nr. 186, in der jeweils geltenden Fassung, hat pro Isolat insbesondere nachstehende Informationen zu enthalten.

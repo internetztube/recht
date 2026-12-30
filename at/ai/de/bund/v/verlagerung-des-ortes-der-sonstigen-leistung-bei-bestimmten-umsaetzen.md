@@ -1,6 +1,6 @@
 # Verlagerung des Ortes der sonstigen Leistung bei bestimmten Umsätzen
 
-Ordinance, first published BGBl. II Nr. 173/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006803) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlagerung-des-ortes-der-sonstigen-leistung-bei-bestimmten-umsaetzen.md)
+Ordinance, first published BGBl. II Nr. 173/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006803) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlagerung-des-ortes-der-sonstigen-leistung-bei-bestimmten-umsaetzen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlagerung-des-ortes-der-sonstigen-leistung-bei-bestimmten-umsaetzen.md)
 
 ## § 1 Verlagerung des Ortes der sonstigen Leistung bei bestimmten Umsätzen
 §1. Bei der Vermietung von beweglichen körperlichen Gegenständen, ausgenommen Beförderungsmitteln, verlagert sich der Leistungsort vom Drittland ins Inland, wenn diese Gegenstände tatsächlich im Inland genutzt werden.

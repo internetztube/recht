@@ -1,6 +1,6 @@
 # Internationaler Fonds zur Räumung der Schifffahrtsrinne der Donau
 
-Federal act, first published BGBl. I Nr. 70/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000827) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationaler-fonds-zur-raeumung-der.md)
+Federal act, first published BGBl. I Nr. 70/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000827) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationaler-fonds-zur-raeumung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationaler-fonds-zur-raeumung-der.md)
 
 ## § 1 Internationaler Fonds zur Räumung der Schifffahrtsrinne der Donau
 § 1. (1) Zwecks Abwicklung des Projektes „Räumung der Schifffahrtsrinne der Donau“ der Donaukommission wird ein Fonds errichtet. Dieses Projekt besteht aus den folgenden Teilen:

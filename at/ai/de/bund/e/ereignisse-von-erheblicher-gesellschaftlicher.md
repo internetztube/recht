@@ -1,6 +1,6 @@
 # Ereignisse von erheblicher gesellschaftlicher Bedeutung
 
-Ordinance, first published BGBl. II Nr. 305/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001484) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ereignisse-von-erheblicher-gesellschaftlicher.md)
+Ordinance, first published BGBl. II Nr. 305/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001484) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ereignisse-von-erheblicher-gesellschaftlicher.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ereignisse-von-erheblicher-gesellschaftlicher.md)
 
 ## § 1 Ereignisse von erheblicher gesellschaftlicher Bedeutung
 § 1. Ereignisse von erheblicher gesellschaftlicher Bedeutung sind:

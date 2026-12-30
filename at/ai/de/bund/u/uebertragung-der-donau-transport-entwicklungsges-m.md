@@ -1,6 +1,6 @@
 # Übertragung der Donau Transport Entwicklungsges.m.b.H. an den Bund
 
-Federal act, first published BGBl. I Nr. 142/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001057) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-der-donau-transport-entwicklungsges-m.md)
+Federal act, first published BGBl. I Nr. 142/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001057) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-der-donau-transport-entwicklungsges-m.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-der-donau-transport-entwicklungsges-m.md)
 
 ## § 1 Übertragung der Donau Transport Entwicklungsges.m.b.H. an den Bund
 § 1. Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, die Anteilsrechte an der Donau Transport Entwicklungsgesellschaft m.b.H. für den Bund zum Preis von 380 864 Euro zu erwerben.

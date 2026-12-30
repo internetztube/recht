@@ -1,6 +1,6 @@
 # Erlassung eines Heimarbeitstarifs für Heimarbeiter/innen in der Kettenstichstickerei
 
-Ordinance, first published BGBl. II Nr. 377/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009727) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-eines-heimarbeitstarifs-fuer-heimarbeiter-innen-in-der-kettenstichstic.md)
+Ordinance, first published BGBl. II Nr. 377/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009727) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-eines-heimarbeitstarifs-fuer-heimarbeiter-innen-in-der-kettenstichstic.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-eines-heimarbeitstarifs-fuer-heimarbeiter-innen-in-der-kettenstichstic.md)
 
 ## § 1 Erlassung eines Heimarbeitstarifs für Heimarbeiter/innen in der Kettenstichstickerei
 **Heimarbeitstarif**

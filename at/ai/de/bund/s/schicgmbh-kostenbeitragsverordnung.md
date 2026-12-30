@@ -1,6 +1,6 @@
 # SchiCGmbH-Kostenbeitragsverordnung
 
-Ordinance, first published BGBl. II Nr. 442/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003782) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schicgmbh-kostenbeitragsverordnung.md)
+Ordinance, first published BGBl. II Nr. 442/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003782) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schicgmbh-kostenbeitragsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schicgmbh-kostenbeitragsverordnung.md)
 
 ## § 1 SchiCGmbH-Kostenbeitragsverordnung
 **Kostenbeitragspflicht**

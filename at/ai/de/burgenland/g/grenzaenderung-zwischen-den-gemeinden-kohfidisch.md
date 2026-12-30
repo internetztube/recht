@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Kohfidisch (KG Badersdorf) - Mischendorf (KG Kotezicken) (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KOHFIDISCH)
 
-State law, first published LGBl. Nr. 60/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000433) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kohfidisch.md)
+State law, first published LGBl. Nr. 60/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000433) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kohfidisch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kohfidisch.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KOHFIDISCH
 **§ 1**

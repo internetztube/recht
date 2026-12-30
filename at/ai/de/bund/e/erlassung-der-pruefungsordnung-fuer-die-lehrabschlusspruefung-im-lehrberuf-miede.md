@@ -1,6 +1,6 @@
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Miedererzeuger
 
-Ordinance, first published BGBl. Nr. 29/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006605) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-miede.md)
+Ordinance, first published BGBl. Nr. 29/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006605) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-miede.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-miede.md)
 
 ## § 1 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Miedererzeuger
 **Gliederung der Lehrabschlußprüfung**

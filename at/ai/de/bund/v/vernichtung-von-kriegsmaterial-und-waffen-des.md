@@ -1,6 +1,6 @@
 # Vernichtung von Kriegsmaterial und Waffen des Bundesheeres
 
-Ordinance, first published BGBl. II Nr. 14/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vernichtung-von-kriegsmaterial-und-waffen-des.md)
+Ordinance, first published BGBl. II Nr. 14/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004533) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vernichtung-von-kriegsmaterial-und-waffen-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vernichtung-von-kriegsmaterial-und-waffen-des.md)
 
 ## § 1 Vernichtung von Kriegsmaterial und Waffen des Bundesheeres
 § 1. Folgende, jeweils im Eigentum des Bundes stehende, Arten von Kriegsmaterial und sonstige Waffen des Bundesheeres, die von diesem nicht mehr benötigt werden, sind, sofern nicht § 2 anzuwenden ist, jedenfalls zu vernichten:

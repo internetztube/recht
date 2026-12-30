@@ -1,6 +1,6 @@
 # Bluetongue-Überwachungsverordnung (BTÜ-V)
 
-Ordinance, first published BGBl. II Nr. 158/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005376) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/btue-v.md)
+Ordinance, first published BGBl. II Nr. 158/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005376) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/btue-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/btue-v.md)
 
 ## § 1 BTÜ-V
 **1. Abschnitt**

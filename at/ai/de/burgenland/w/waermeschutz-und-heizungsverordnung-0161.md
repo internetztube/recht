@@ -1,6 +1,6 @@
 # Bgld. Wärmeschutz- und Heizungsverordnung (WAERMESCHUTZ-UND-HEIZUNGSVERORDNUNG-0161)
 
-State law, first published LGBl. Nr. 60/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000161) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/waermeschutz-und-heizungsverordnung-0161.md)
+State law, first published LGBl. Nr. 60/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000161) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/waermeschutz-und-heizungsverordnung-0161.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/waermeschutz-und-heizungsverordnung-0161.md)
 
 ## § 1 WAERMESCHUTZ-UND-HEIZUNGSVERORDNUNG-0161
 **I. Abschnitt**

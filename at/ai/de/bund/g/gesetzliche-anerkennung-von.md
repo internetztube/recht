@@ -1,6 +1,6 @@
 # Gesetzliche Anerkennung von Religionsgesellschaften
 
-Federal act, first published RGBl. Nr. 68/1874. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009173) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gesetzliche-anerkennung-von.md)
+Federal act, first published RGBl. Nr. 68/1874. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009173) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gesetzliche-anerkennung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gesetzliche-anerkennung-von.md)
 
 ## § 1 Gesetzliche Anerkennung von Religionsgesellschaften
 **§. 1.**

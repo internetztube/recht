@@ -1,6 +1,6 @@
 # Standesamtsverband Stinatz, Umbildung (STANDESAMTSVERBAND-STINATZ-UMBILDUNG)
 
-State law, first published LGBl. Nr. 12/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000277) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-stinatz-umbildung.md)
+State law, first published LGBl. Nr. 12/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000277) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-stinatz-umbildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-stinatz-umbildung.md)
 
 ## § 1 STANDESAMTSVERBAND-STINATZ-UMBILDUNG
 § 1. Den Standesamtsverband Stinatz bilden die Gemeinden Hackerberg, Ollersdorf im Burgenland, Stinatz und Wörterberg.

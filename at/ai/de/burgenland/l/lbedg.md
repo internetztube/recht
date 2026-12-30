@@ -1,6 +1,6 @@
 # Burgenländisches Landesbedienstetengesetz 2020 (Bgld. LBedG 2020)
 
-State law, first published LGBl. Nr. 95/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001247) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lbedg.md)
+State law, first published LGBl. Nr. 95/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001247) · [earlier versions (41)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lbedg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lbedg.md)
 
 Open the part you need:
 

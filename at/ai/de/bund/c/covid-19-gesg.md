@@ -1,6 +1,6 @@
 # Gesellschaftsrechtliches COVID-19-Gesetz (COVID-19-GesG)
 
-Federal act, first published BGBl. I Nr. 16/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011088) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/covid-19-gesg.md)
+Federal act, first published BGBl. I Nr. 16/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011088) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/covid-19-gesg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/covid-19-gesg.md)
 
 ## § 3 COVID-19-GesG
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Justiz betraut.

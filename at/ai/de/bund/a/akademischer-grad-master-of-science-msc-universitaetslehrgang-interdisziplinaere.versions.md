@@ -1,0 +1,10 @@
+# Akademischer Grad „Master of Science“ – „MSc“, Universitätslehrgang „Interdisziplinäre Zahnmedizin“: earlier versions
+
+[Akademischer Grad „Master of Science“ – „MSc“, Universitätslehrgang „Interdisziplinäre Zahnmedizin“, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-msc-universitaetslehrgang-interdisziplinaere.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003053&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2003-12-01 (BGBl. II Nr. 547/2003): [Akademischer Grad „Master of Science“ – „MSc“, Universitätslehrgang „Interdisziplinäre Zahnmedizin“ as it stood](https://raw.githubusercontent.com/internetztube/recht/8b1856884be07cb95a6d7847bf5823b64cf23a2a/at/law/de/bund/a/akademischer-grad-master-of-science-msc-universitaetslehrgang-interdisziplinaere.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

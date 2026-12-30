@@ -1,6 +1,6 @@
 # Anlagen zur Lagerung und Leitung wassergefährdender Stoffe
 
-Ordinance, first published BGBl. II Nr. 4/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011084) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anlagen-zur-lagerung-und-leitung.md)
+Ordinance, first published BGBl. II Nr. 4/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011084) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anlagen-zur-lagerung-und-leitung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anlagen-zur-lagerung-und-leitung.md)
 
 ## § 1 Anlagen zur Lagerung und Leitung wassergefährdender Stoffe
 § 1. (1) Kontrollbedürftig sind Anlagen zur Lagerung und Leitung von Brenn- und Kraftstoffen auf Mineralölbasis einschließlich von Rohölen mit einem Stockpunkt von plus 25 ºCelsius und darunter, wenn die in Betracht kommende Menge 1 000 l übersteigt.

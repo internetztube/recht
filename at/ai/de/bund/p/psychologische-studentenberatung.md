@@ -1,6 +1,6 @@
 # Psychologische Studentenberatung
 
-Ordinance, first published BGBl. II Nr. 384/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001030) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/psychologische-studentenberatung.md)
+Ordinance, first published BGBl. II Nr. 384/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001030) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psychologische-studentenberatung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/psychologische-studentenberatung.md)
 
 ## § 1 Psychologische Studentenberatung
 § 1. (1) Die gemäß § 96 Abs. 1 des Universitätsorganisationsgesetzes, BGBl. Nr. 258/1975, mit Verordnung des Bundesministers für Wissenschaft und Forschung BGBl. Nr. 536/1990 eingerichteten Psychologischen Beratungsstellen für Studierende in Wien, Graz, Innsbruck, Salzburg, Linz und Klagenfurt werden gemäß § 68a Abs. 1 StudFG weitergeführt.

@@ -1,6 +1,6 @@
 # Name, Emblem und Fahne - Pazifische Gemeinschaft
 
-Notice, first published BGBl. II Nr. 158/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001279) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-emblem-und-fahne-pazifische-gemeinschaft.md)
+Notice, first published BGBl. II Nr. 158/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001279) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/name-emblem-und-fahne-pazifische-gemeinschaft.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-emblem-und-fahne-pazifische-gemeinschaft.md)
 
 ## Art. 1 Name, Emblem und Fahne - Pazifische Gemeinschaft
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 111/1999 und BGBl. I Nr. 191/1999, wird im Einvernehmen mit der Bundesministerin für auswärtige Angelegenheiten kundgemacht, dass der Name, das Emblem und die Fahne der Pazifischen Gemeinschaft, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.

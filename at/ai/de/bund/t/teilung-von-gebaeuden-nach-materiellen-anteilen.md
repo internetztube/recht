@@ -1,6 +1,6 @@
 # Teilung von Gebäuden nach materiellen Anteilen
 
-Federal act, first published RGBl. Nr. 50/1879. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001686) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/teilung-von-gebaeuden-nach-materiellen-anteilen.md)
+Federal act, first published RGBl. Nr. 50/1879. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001686) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/teilung-von-gebaeuden-nach-materiellen-anteilen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/teilung-von-gebaeuden-nach-materiellen-anteilen.md)
 
 ## § 1 Teilung von Gebäuden nach materiellen Anteilen
 **§. 1.**

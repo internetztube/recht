@@ -1,6 +1,6 @@
 # Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 
-Ordinance, first published dRGBl. I S 147/1943. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011250) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuenfte-verordnung-zur-durchfuehrung-des-gesetzes.md)
+Ordinance, first published dRGBl. I S 147/1943. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011250) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuenfte-verordnung-zur-durchfuehrung-des-gesetzes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuenfte-verordnung-zur-durchfuehrung-des-gesetzes.md)
 
 ## Art. 1 Fünfte Verordnung zur Durchführung des Gesetzes über das Verfahren in Binnenschiffahrtssachen
 **Artikel 1**

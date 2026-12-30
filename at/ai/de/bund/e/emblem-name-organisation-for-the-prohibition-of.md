@@ -1,6 +1,6 @@
 # Emblem, Name – Organisation for the Prohibition of Chemical Weapons
 
-Notice, first published BGBl. II Nr. 195/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003566) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/emblem-name-organisation-for-the-prohibition-of.md)
+Notice, first published BGBl. II Nr. 195/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003566) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/emblem-name-organisation-for-the-prohibition-of.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/emblem-name-organisation-for-the-prohibition-of.md)
 
 ## Art. 1 Emblem, Name – Organisation for the Prohibition of Chemical Weapons
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, daß das Emblem und der Name (in Arabisch, Chinesisch, Englisch, Französisch, Russisch und Spanisch) der Organisation for the Prohibition of Chemical Weapons, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Regierung nach dem Markenschutzgesetz ausgeschlossen sind.

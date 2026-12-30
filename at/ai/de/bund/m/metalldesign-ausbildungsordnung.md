@@ -1,6 +1,6 @@
 # Metalldesign-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 186/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012629) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/metalldesign-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 186/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012629) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/metalldesign-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/metalldesign-ausbildungsordnung.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # 2. LFBIS-ÖStZ-Verordnung
 
-Ordinance, first published BGBl. Nr. 412/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-lfbis-oestz-verordnung.md)
+Ordinance, first published BGBl. Nr. 412/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010458) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-lfbis-oestz-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-lfbis-oestz-verordnung.md)
 
 ## § 1 2. LFBIS-ÖStZ-Verordnung
 § 1. (1) Der Bundesminister für Land- und Forstwirtschaft überträgt dem Österreichischen Statistischen Zentralamt (ÖStZ) die Verarbeitung und Übermittlung der Stammdatei des LFBIS gemäß § 1 Abs. 3 des LFBIS-Gesetzes.

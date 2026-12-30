@@ -1,6 +1,6 @@
 # 40. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 437/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007599) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/40-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 437/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007599) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/40-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/40-nachtrag-zum-arzneibuch.md)
 
 ## § 1 40. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des Europäischen Arzneibuchs, siebente Ausgabe Grundwerk 2011, Amtliche Österreichische Ausgabe, wird - mit Ausnahme des Kapitels 5.2.8 „Minimierung des Risikos der Übertragung der spongiformen Enzephalopathie tierischen Ursprungs durch Human- und Tierarzneimittel“ - in Kraft gesetzt.

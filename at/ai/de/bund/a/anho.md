@@ -1,13 +1,12 @@
 # Anhalteordnung (AnhO)
 
-Ordinance, first published BGBl. II Nr. 128/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anho.md)
+Ordinance, first published BGBl. II Nr. 128/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006102) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anho.md)
 
 Open the part you need:
 
-- [§ 1 to § 5b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p001_p005b.md): Allgemeiner Teil · Anwendungsbereich · Begriffsbestimmungen · Pflichten der Häftlinge · Aufsichtsorgane · Vollzug der Haft · Anhaltung · Einzelhaft · Vollzug in offenen Stationen · Besondere Sicherheitsmaßnahmen
-- [§ 6 to § 15](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p006_p015.md): Aufnahme · Haftfähigkeit · Nachtruhe · Verfügung über Kleidungsstücke und sonstige Effekten · Ärztliche Betreuung der Häftlinge · Seelsorge · Hygiene · Verpflegung · Rauchen · Beschäftigung
-- [§ 16 to § 29](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p016_p029.md): Hausarbeit · Bewegung im Freien · Einkauf · Telefongespräche · Briefverkehr · Besuche · Auskünfte · Beschwerden, Wünsche und Ansuchen · Ordnungswidrigkeiten · Entlassung · Sonstige Bestimmungen · Ausübung unmittelbarer Zwangsgewalt · Kurzfristige Anhaltungen · Dokumentation · Schlussbestimmungen · Sprachliche Gleichbehandlung
-- [§ 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p030.md): Inkrafttreten
+- [§ 1 to § 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p001_p006.md): Allgemeiner Teil · Anwendungsbereich · Begriffsbestimmungen · Pflichten der Häftlinge · Aufsichtsorgane · Vollzug der Haft · Anhaltung · Einzelhaft · Vollzug in offenen Stationen · Besondere Sicherheitsmaßnahmen · Aufnahme
+- [§ 7 to § 19](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p007_p019.md): Haftfähigkeit · Nachtruhe · Verfügung über Kleidungsstücke und sonstige Effekten · Ärztliche Betreuung der Häftlinge · Seelsorge · Hygiene · Verpflegung · Rauchen · Beschäftigung · Hausarbeit · Bewegung im Freien · Einkauf · Telefongespräche
+- [§ 20 to § 30](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anho/p020_p030.md): Briefverkehr · Besuche · Auskünfte · Beschwerden, Wünsche und Ansuchen · Ordnungswidrigkeiten · Entlassung · Sonstige Bestimmungen · Ausübung unmittelbarer Zwangsgewalt · Kurzfristige Anhaltungen · Dokumentation · Schlussbestimmungen · Sprachliche Gleichbehandlung · Inkrafttreten
 
 ---
 [Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

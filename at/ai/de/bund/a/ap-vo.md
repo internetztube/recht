@@ -1,6 +1,6 @@
 # Anlage zum Prüfungsbericht (AP-VO)
 
-Ordinance, first published BGBl. II Nr. 305/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004316) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ap-vo.md)
+Ordinance, first published BGBl. II Nr. 305/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004316) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ap-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ap-vo.md)
 
 ## § 1 AP-VO
 § 1. Das Ergebnis der Prüfung gemäß § 63 Abs. 4, 4a und 6 BWG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss beziehungsweise in einer Anlage zum Prüfungsbericht gemäß § 63 Abs. 7 BWG nach Maßgabe der Anlage zu dieser Verordnung darzustellen und die Richtigkeit mittels Unterschrift des Prüfers zu bestätigen. Die Übermittlung ist unbeschadet der Vorlagepflicht an die FMA gemäß § 44 Abs. 1 BWG in standardisierter Form im Wege einer elektronischen Datenübertragung an die Oesterreichische Nationalbank durchzuführen. Die Vorlage an die FMA hat unter Zugrundelegung der FMA-Incoming-Plattformverordnung – FMA-IPV zu erfolgen.

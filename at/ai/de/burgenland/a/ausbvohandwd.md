@@ -1,6 +1,6 @@
 # Ausbildungsverordnung Handwerklicher Dienst (AusbVOHandwD)
 
-State law, first published LGBl. Nr. 29/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001031) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausbvohandwd.md)
+State law, first published LGBl. Nr. 29/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001031) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausbvohandwd.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausbvohandwd.md)
 
 ## § 1 AusbVOHandwD
 **1. Abschnitt**

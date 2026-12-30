@@ -1,6 +1,6 @@
 # Schutz der Wasservorkommen im Hochschwabgebiet
 
-Ordinance, first published BGBl. Nr. 345/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010354) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-der-wasservorkommen-im-hochschwabgebiet.md)
+Ordinance, first published BGBl. Nr. 345/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010354) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-der-wasservorkommen-im-hochschwabgebiet.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-der-wasservorkommen-im-hochschwabgebiet.md)
 
 ## § 1 Schutz der Wasservorkommen im Hochschwabgebiet
 § 1. Das Quell- und Grundwasservorkommen des im § 2 umschriebenen Gebietes wird – unbeschadet bestehender Rechte – vorzugsweise der Trinkwasserversorgung gewidmet und gleichzeitig als Schongebiet bestimmt.

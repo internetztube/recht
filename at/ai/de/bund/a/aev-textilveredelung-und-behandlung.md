@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Textilveredelung und Behandlung (AEV Textilveredelung und -behandlung)
 
-Ordinance, first published BGBl. II Nr. 269/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002744) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-textilveredelung-und-behandlung.md)
+Ordinance, first published BGBl. II Nr. 269/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002744) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-textilveredelung-und-behandlung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-textilveredelung-und-behandlung.md)
 
 ## § 1 AEV Textilveredelung und -behandlung
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Das Abwasser darf nachstehend genannte Stoffe aus dem Einsatz in Tätigkeiten des Abs. 2 nicht enthalten:

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Halbanschlußstelle ÖBB-Terminal St. Michael im Bereich der Gemeinde Traboch
 
-Ordinance, first published BGBl. Nr. 595/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012218) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-halbanschlussstelle-oebb.md)
+Ordinance, first published BGBl. Nr. 595/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012218) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-halbanschlussstelle-oebb.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-halbanschlussstelle-oebb.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Halbanschlußstelle ÖBB-Terminal St. Michael im Bereich der Gemeinde Traboch
 Die Halbanschlußstelle ÖBB-Terminal St. Michael der A 9 Pyhrn Autobahn wird im Bereich der Gemeinde Traboch wie folgt bestimmt:

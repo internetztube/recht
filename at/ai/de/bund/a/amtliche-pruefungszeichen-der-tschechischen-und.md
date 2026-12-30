@@ -1,6 +1,6 @@
 # Amtliche Prüfungszeichen der Tschechischen und Slowakischen Föderativen Republik
 
-Notice, first published BGBl. Nr. 428/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003054) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtliche-pruefungszeichen-der-tschechischen-und.md)
+Notice, first published BGBl. Nr. 428/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003054) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtliche-pruefungszeichen-der-tschechischen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtliche-pruefungszeichen-der-tschechischen-und.md)
 
 ## Art. 1 Amtliche Prüfungszeichen der Tschechischen und Slowakischen Föderativen Republik
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 350/1977, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf die amtlichen Prüfungszeichen der Tschechischen und Slowakischen Föderativen Republik, die im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, Anwendung findet und zwar auf

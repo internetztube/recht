@@ -1,6 +1,6 @@
 # GefahrenabwehrVO-Seeschiff (NAPS)
 
-Ordinance, first published BGBl. II Nr. 230/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004794) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/naps.md)
+Ordinance, first published BGBl. II Nr. 230/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004794) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/naps.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/naps.md)
 
 ## § 1 NAPS
 **1. Teil**

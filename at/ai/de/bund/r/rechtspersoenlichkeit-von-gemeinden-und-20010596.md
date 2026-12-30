@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.B., H.B. und A. und H.B.
 
-Notice, first published BGBl. II Nr. 65/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010596) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20010596.md)
+Notice, first published BGBl. II Nr. 65/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010596) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20010596.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20010596.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche A.B., H.B. und A. und H.B.
 - 1. Die „Gemeinschaft Evangelischer Kirchen in Europa (GEKE) – Leuenberger Kirchengemeinschaft“ mit Sitz in Wien wurde mit Wirkung vom 31. Dezember 2018 als eine Einrichtung der Evangelischen Kirche A. und H.B. errichtet. Gemäß § 4 Abs. 1 leg.cit. genießt sie die Stellung einer Körperschaft des öffentlichen Rechts.

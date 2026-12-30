@@ -1,6 +1,6 @@
 # Ehrengeschenkeverordnung
 
-Ordinance, first published BGBl. II Nr. 312/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007995) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ehrengeschenkeverordnung.md)
+Ordinance, first published BGBl. II Nr. 312/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007995) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ehrengeschenkeverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ehrengeschenkeverordnung.md)
 
 ## § 1 Ehrengeschenkeverordnung
 § 1. Vereinnahmte Erlöse aus Veräußerungen von Ehrengeschenken, die Bediensteten im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie übergeben wurden, sind nach Anhörung des jeweils zuständigen Personalvertretungsorganes zur Linderung von Notlagen zu verwenden, in die Bedienstete aus dem Bereich der jeweils vereinnahmenden Dienstbehörde unverschuldet geraten sind.

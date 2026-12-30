@@ -1,6 +1,6 @@
 # Straßenverlauf der A 1 West Autobahn – Anschlußstelle Amstetten/Ost
 
-Ordinance, first published BGBl. Nr. 580/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011727) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassenverlauf-der-a-1-west-autobahn-anschlussstelle-amstetten-ost.md)
+Ordinance, first published BGBl. Nr. 580/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011727) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassenverlauf-der-a-1-west-autobahn-anschlussstelle-amstetten-ost.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassenverlauf-der-a-1-west-autobahn-anschlussstelle-amstetten-ost.md)
 
 ## Art. 1 Straßenverlauf der A 1 West Autobahn – Anschlußstelle Amstetten/Ost
 Die Anschlußstelle Amstetten/Ost der A 1 West Autobahn wird im Bereich der Marktgemeinde Blindenmarkt wie folgt bestimmt:

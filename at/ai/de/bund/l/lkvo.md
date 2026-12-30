@@ -1,6 +1,6 @@
 # Legitimationskartenverordnung (LKVO)
 
-Ordinance, first published BGBl. II Nr. 208/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011539) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lkvo.md)
+Ordinance, first published BGBl. II Nr. 208/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011539) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lkvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lkvo.md)
 
 ## § 1 LKVO
 § 1. (1) Der Bundesminister für europäische und internationale Angelegenheiten hat auf Antrag jenen Personen, die in Österreich aufgrund eines völkerrechtlichen Vertrages Vorrechte und Befreiungen genießen oder unter die Regelungen des ASG, fallen, zum Zwecke der Legitimation einen Lichtbildausweis (Legitimationskarte) auszustellen, aus dem die Identität, die Staatsangehörigkeit, die Funktion und der Umfang allfälliger Vorrechte und Befreiungen zu ersehen sind.
@@ -40,7 +40,7 @@ Version since 2021-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (4) Personenbezogene Daten, die im Rahmen der Diplomatenverwaltung verarbeitet werden, sind, wenn sie für die Erfüllung der in Abs. 1 genannten Zwecke nicht mehr benötigt werden, spätestens jedoch nach Ablauf von 70 Jahren, zu löschen. Die Bestimmungen des Bundesarchivgesetzes, BGBl. I Nr. 162/1999, bleiben unberührt.
 Version since 2021-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40233470)
 Decisions (1 of 1):
-- [VwGH 95/10/0144](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1996/06/JWT_1995100144_19960624X00.md) 1996-06-24 [before current version]: Spruch Begründung (siehe auch AVG §58 Abs2 und §59 Abs1 Spruch und Begründung) Tatvorwurf Beschreibung des in der Begründung | cites: 2. das verpackte Lebensmittel "Schinkenwürfel", das im Warenkatalog unter § 4 Abs. 1 Z. 1 lit. c LKVO 1973 einzuordnen sei, in Verkehr gebracht worden sei, obwohl die Kennzeichnungselemente des § 3 Z. 5, 8, 18 und 19 LKVO 1973 gefehlt hätten, …
+- [VwGH 95/10/0144](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1996/06/JWT_1995100144_19960624X00.md) 1996-06-24 [before current version]: Spruch Begründung (siehe auch AVG §58 Abs2 und §59 Abs1 Spruch und Begründung) Tatvorwurf Beschreibung des in der Begründung | cites: 2. das verpackte Lebensmittel "Schinkenwürfel", das im Warenkatalog unter § 4 Abs. 1 Z. 1 lit. c LKVO 1973 einzuordnen sei, in Verkehr gebracht worden sei, obwohl die Kennzeichnungselemente des § 3 Z. 5, 8, 18 und 19 LKVO 1973 gefehlt …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LKVO%20%C2%A74)
 
 ## § 5 LKVO

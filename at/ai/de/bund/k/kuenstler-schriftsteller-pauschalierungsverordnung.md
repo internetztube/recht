@@ -1,6 +1,6 @@
 # Künstler/Schriftsteller-Pauschalierungsverordnung
 
-Ordinance, first published BGBl. II Nr. 417/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001055) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kuenstler-schriftsteller-pauschalierungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 417/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001055) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kuenstler-schriftsteller-pauschalierungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kuenstler-schriftsteller-pauschalierungsverordnung.md)
 
 ## § 1 Künstler/Schriftsteller-Pauschalierungsverordnung
 § 1. Bei einer selbständigen künstlerischen Tätigkeit im Sinne des § 10 Abs. 3 Z 4 des Umsatzsteuergesetzes 1994 oder einer schriftstellerischen Tätigkeit können im Rahmen

@@ -1,6 +1,6 @@
 # Zuordnung von Dienststellen und Dienststellenteilen des Landes zu Gefahrenkategorien 2017 (GefKat-V 2017)
 
-State law, first published LGBl. Nr. 66/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001149) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gefkat-v-2017.md)
+State law, first published LGBl. Nr. 66/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001149) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gefkat-v-2017.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gefkat-v-2017.md)
 
 ## § 1 GefKat-V 2017
 **§ 1**

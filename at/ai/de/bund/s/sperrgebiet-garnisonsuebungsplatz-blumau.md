@@ -1,6 +1,6 @@
 # Sperrgebiet Garnisonsübungsplatz Blumau
 
-Ordinance, first published BGBl. II Nr. 57/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006011) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-garnisonsuebungsplatz-blumau.md)
+Ordinance, first published BGBl. II Nr. 57/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006011) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-garnisonsuebungsplatz-blumau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-garnisonsuebungsplatz-blumau.md)
 
 ## § 1 Sperrgebiet Garnisonsübungsplatz Blumau
 § 1. (1) Der im Bereich der Gemeinden Blumau-Neurißhof und Günselsdorf gelegene Garnisonsübungsplatz Blumau wird, soweit im folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.

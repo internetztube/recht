@@ -1,6 +1,6 @@
 # Arlberg Schnellstraße Finanzierungsgesetz
 
-Federal act, first published BGBl. Nr. 113/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011452) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arlberg-schnellstrasse-finanzierungsgesetz.md)
+Federal act, first published BGBl. Nr. 113/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011452) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arlberg-schnellstrasse-finanzierungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arlberg-schnellstrasse-finanzierungsgesetz.md)
 
 ## § 1 Arlberg Schnellstraße Finanzierungsgesetz
 § 1. (1) Der Bund hat bei der im Bundesstraßengesetz 1971, BGBl. Nr. 286, angeführten Arlberg Schnellstraße (S 16) die Herstellung, Erhaltung und Finanzierung

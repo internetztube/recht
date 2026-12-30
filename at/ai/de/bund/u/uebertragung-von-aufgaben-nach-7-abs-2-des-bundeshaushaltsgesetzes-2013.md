@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Übertragung von Aufgaben nach § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-nach-par-7-abs-2-des.md) (3 provisions)
 
-Ordinance, first published BGBl. II Nr. 66/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007731) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-aufgaben-nach-7-abs-2-des-bundeshaushaltsgesetzes-2013.md)
+Ordinance, first published BGBl. II Nr. 66/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007731) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-nach-7-abs-2-des-bundeshaushaltsgesetzes-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-von-aufgaben-nach-7-abs-2-des-bundeshaushaltsgesetzes-2013.md)
 
 ## § 1 Übertragung von Aufgaben nach § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 § 1. Die in § 7 Abs. 2 des BHG 2013 genannten Aufgaben werden der Leiterin oder dem Leiter des Österreichischen Patentamtes übertragen und dieses zur haushaltsführenden Stelle im Sinne des § 7 Abs. 1 Z 2 BHG 2013 bestimmt.

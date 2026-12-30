@@ -1,6 +1,6 @@
 # Gehaltskassengesetz 2002
 
-Federal act, first published BGBl. I Nr. 135/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001704) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gehaltskassengesetz-2002.md)
+Federal act, first published BGBl. I Nr. 135/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001704) · [earlier versions (25)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gehaltskassengesetz-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gehaltskassengesetz-2002.md)
 
 Open the part you need:
 

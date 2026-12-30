@@ -1,6 +1,6 @@
 # Regionalprogramm zur Sicherung der Qualität und Quantität der südburgenländischen Tiefengrundwässer (REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET)
 
-State law, first published LGBl. Nr. 33/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001037) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/regionalprogramm-zur-sicherung-der-qualitaet.md)
+State law, first published LGBl. Nr. 33/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001037) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/regionalprogramm-zur-sicherung-der-qualitaet.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/regionalprogramm-zur-sicherung-der-qualitaet.md)
 
 ## § 1 REGIONALPROGRAMM-ZUR-SICHERUNG-DER-QUALITAET
 **§ 1**

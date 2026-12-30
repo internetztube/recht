@@ -1,6 +1,6 @@
 # Name und Abkürzung der Eurasischen Wirtschaftsgemeinschaft
 
-Notice, first published BGBl. II Nr. 52/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007168) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-und-abkuerzung-der-eurasischen.md)
+Notice, first published BGBl. II Nr. 52/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007168) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-und-abkuerzung-der-eurasischen.md)
 
 ## § 0 Name und Abkürzung der Eurasischen Wirtschaftsgemeinschaft
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Elementarpädagogik für die Kindergartenjahre 2022/23 bis 2026/27 (ELEMENTARPAEDAGOGIK-FUER-DIE-KINDERGARTENJAHRE-2-1382)
 
-State law, first published LGBl. Nr. 74/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001382) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/elementarpaedagogik-fuer-die-kindergartenjahre-2-1382.md)
+State law, first published LGBl. Nr. 74/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001382) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/elementarpaedagogik-fuer-die-kindergartenjahre-2-1382.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/elementarpaedagogik-fuer-die-kindergartenjahre-2-1382.md)
 
 Open the part you need:
 

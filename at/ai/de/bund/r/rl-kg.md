@@ -1,6 +1,6 @@
 # Rechnungslegungs-Kontrollgesetz (RL-KG)
 
-Federal act, first published BGBl. I Nr. 21/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008219) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rl-kg.md)
+Federal act, first published BGBl. I Nr. 21/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008219) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rl-kg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rl-kg.md)
 
 Open the part you need:
 

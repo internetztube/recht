@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „50 Jahre Schilling“
 
-Federal act, first published BGBl. Nr. 357/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004215) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-50.md)
+Federal act, first published BGBl. Nr. 357/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004215) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-50.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-50.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „50 Jahre Schilling“
 § 1. Anläßlich der 50. Wiederkehr des Tages der Umstellung des Rechnungswesens des Bundes auf Schillingwährung werden ab dem 8. Juli 1975 Scheidemünzen zu 100 Schilling ausgegeben.

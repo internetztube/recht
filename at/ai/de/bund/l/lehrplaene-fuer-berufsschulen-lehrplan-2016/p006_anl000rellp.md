@@ -1,6 +1,6 @@
 # Lehrpläne für Berufsschulen (Lehrplan 2016), § 6 to Anl. 0/Rel-LP
 
-[Lehrpläne für Berufsschulen (Lehrplan 2016) overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009625) · [previous: § 1 to § 5a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/p001_p005a.md) · [next: Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/anl001x001.md)
+[Lehrpläne für Berufsschulen (Lehrplan 2016) overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009625) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016.versions.md) · [previous: § 1 to § 5a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/p001_p005a.md) · [next: Anl. 1 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-berufsschulen-lehrplan-2016/anl001x001.md)
 
 ## § 6 Lehrpläne für Berufsschulen (Lehrplan 2016)
 **Inkrafttreten; Außerkraftreten**

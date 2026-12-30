@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahlen 2002 (GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-2002)
 
-State law, first published LGBl. Nr. 81/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-2002.md)
+State law, first published LGBl. Nr. 81/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000167) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-2002.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-2002
 § 1. Im Burgenland werden die allgemeinen Wahlen des Gemeinderates und des Bürgermeisters ausgeschrieben.

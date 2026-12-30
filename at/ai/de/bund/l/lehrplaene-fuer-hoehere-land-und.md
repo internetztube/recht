@@ -1,6 +1,6 @@
 # Lehrpläne für Höhere land- und forstwirtschaftliche Lehranstalten
 
-Ordinance, first published BGBl. II Nr. 201/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009603) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-hoehere-land-und.md)
+Ordinance, first published BGBl. II Nr. 201/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009603) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-hoehere-land-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-fuer-hoehere-land-und.md)
 
 Open the part you need:
 

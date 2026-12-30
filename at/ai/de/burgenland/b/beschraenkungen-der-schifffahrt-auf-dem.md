@@ -1,6 +1,6 @@
 # Beschränkungen der Schifffahrt auf dem Neusiedlersee im Bereich des Seebades Podersdorf am See (BESCHRAENKUNGEN-DER-SCHIFFFAHRT-AUF-DEM)
 
-State law, first published LGBl. Nr. 34/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/beschraenkungen-der-schifffahrt-auf-dem.md)
+State law, first published LGBl. Nr. 34/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001319) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/beschraenkungen-der-schifffahrt-auf-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/beschraenkungen-der-schifffahrt-auf-dem.md)
 
 ## § 1 BESCHRAENKUNGEN-DER-SCHIFFFAHRT-AUF-DEM
 **§ 1**

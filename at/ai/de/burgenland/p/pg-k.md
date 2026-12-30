@@ -1,6 +1,6 @@
 # Burgenländisches Personalzuweisungsgesetz-Krankenanstalten (Bgld. PG-K)
 
-State law, first published LGBl. Nr. 1/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000335) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/pg-k.md)
+State law, first published LGBl. Nr. 1/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000335) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/pg-k.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/pg-k.md)
 
 ## § 1 Bgld. PG-K
 **§ 1**

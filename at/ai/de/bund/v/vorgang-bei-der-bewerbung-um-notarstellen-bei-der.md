@@ -1,6 +1,6 @@
 # Vorgang bei der Bewerbung um Notarstellen, bei der Qualifizierung der Bewerber und Erstattung der Besetzungsvorschläge für Notarstellen
 
-Ordinance, first published JMVBl. Nr. 36/1887. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001691) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorgang-bei-der-bewerbung-um-notarstellen-bei-der.md)
+Ordinance, first published JMVBl. Nr. 36/1887. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001691) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorgang-bei-der-bewerbung-um-notarstellen-bei-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorgang-bei-der-bewerbung-um-notarstellen-bei-der.md)
 
 ## Art. 1 Vorgang bei der Bewerbung um Notarstellen, bei der Qualifizierung der Bewerber und Erstattung der Besetzungsvorschläge für Notarstellen
 **An alle Gerichte.**

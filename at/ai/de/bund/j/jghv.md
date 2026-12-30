@@ -1,6 +1,6 @@
 # Jugendgerichtshilfe-Verordnung (JGHV)
 
-Ordinance, first published BGBl. II Nr. 136/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011869) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/jghv.md)
+Ordinance, first published BGBl. II Nr. 136/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011869) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jghv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/jghv.md)
 
 ## § 1 JGHV
 **Aufgaben**

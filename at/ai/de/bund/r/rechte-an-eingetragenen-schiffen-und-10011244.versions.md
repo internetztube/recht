@@ -1,0 +1,10 @@
+# Rechte an eingetragenen Schiffen und Schiffsbauwerken: earlier versions
+
+[Rechte an eingetragenen Schiffen und Schiffsbauwerken, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechte-an-eingetragenen-schiffen-und-10011244.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011244&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1941-06-01 (dRGBl. I S 283/1941): [Rechte an eingetragenen Schiffen und Schiffsbauwerken as it stood](https://raw.githubusercontent.com/internetztube/recht/f654e4fc74d5d99d4982aa6372f71a27fff9013e/at/law/de/bund/r/rechte-an-eingetragenen-schiffen-und-10011244.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # DLT-Verordnung-Vollzugsgesetz (DLT-VVG)
 
-Federal act, first published BGBl. I Nr. 63/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012290) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dlt-vvg.md)
+Federal act, first published BGBl. I Nr. 63/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012290) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dlt-vvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dlt-vvg.md)
 
 ## § 1 DLT-VVG
 **Zuständige Behörde**

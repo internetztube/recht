@@ -1,6 +1,6 @@
 # Sozialhilfe-Statistikgesetz
 
-Federal act, first published BGBl. I Nr. 41/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010650) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sozialhilfe-statistikgesetz.md)
+Federal act, first published BGBl. I Nr. 41/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010650) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sozialhilfe-statistikgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sozialhilfe-statistikgesetz.md)
 
 ## § 1 Sozialhilfe-Statistikgesetz
 § 1. (Anm.: Abs. 1 aufgehoben durch VfGH, BGBl. I Nr. 108/2019)

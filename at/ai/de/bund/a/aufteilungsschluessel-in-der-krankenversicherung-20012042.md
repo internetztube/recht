@@ -1,6 +1,6 @@
 # Aufteilungsschlüssel in der Krankenversicherung der Pensionistinnen und Pensionisten (Kalenderjahr 2021)
 
-Ordinance, first published BGBl. II Nr. 390/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012042) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20012042.md)
+Ordinance, first published BGBl. II Nr. 390/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012042) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20012042.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20012042.md)
 
 ## Art. 1 Aufteilungsschlüssel in der Krankenversicherung der Pensionistinnen und Pensionisten (Kalenderjahr 2021)
 Für das Kalenderjahr 2021 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionistinnen und Pensionisten (Rentnerinnen und Rentner) auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:

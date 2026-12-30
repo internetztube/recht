@@ -1,6 +1,6 @@
 # Akkreditierungsversicherungsverordnung (AkkVV)
 
-Ordinance, first published BGBl. II Nr. 13/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007884) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akkvv.md)
+Ordinance, first published BGBl. II Nr. 13/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007884) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akkvv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akkvv.md)
 
 ## § 1 AkkVV
 § 1. Der Versicherungsnehmer hat seine vorgesehenen Tätigkeiten hinsichtlich der nach vernünftigem Ermessen anzunehmenden Schadensverpflichtungen zu bewerten und dementsprechende Pauschaldeckungssummen unter Berücksichtigung der Mindestsumme gemäß § 2 zu wählen.

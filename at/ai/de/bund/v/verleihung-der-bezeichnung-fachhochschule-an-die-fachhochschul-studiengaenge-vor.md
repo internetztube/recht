@@ -1,6 +1,6 @@
 # Verleihung der Bezeichnung „Fachhochschule“ an die „Fachhochschul-Studiengänge Vorarlberg-Gesellschaft m. b. H.“
 
-Ordinance, first published BGBl. II Nr. 360/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000122) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-fachhochschul-studiengaenge-vor.md)
+Ordinance, first published BGBl. II Nr. 360/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000122) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-fachhochschul-studiengaenge-vor.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-fachhochschul-studiengaenge-vor.md)
 
 ## § 1 Verleihung der Bezeichnung „Fachhochschule“ an die „Fachhochschul-Studiengänge Vorarlberg-Gesellschaft m. b. H.“
 § 1. Der „Fachhochschul-Studiengänge Vorarlberg-Gesellschaft m. b. H.“ wird in ihrer Eigenschaft als Einrichtung zur Durchführung von Fachhochschul-Studiengängen die Berechtigung verliehen, die Bezeichnung „Fachhochschule“ (abgekürzt „FHS“) zu führen.

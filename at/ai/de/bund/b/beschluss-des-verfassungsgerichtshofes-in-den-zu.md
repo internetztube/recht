@@ -1,6 +1,6 @@
 # Beschluss des Verfassungsgerichtshofes in den zu den Zahlen E 945/2016, E 947/2016 und E 1054/2016 anhängigen Verfahren gemäß § 86a VfGG
 
-Notice, first published BGBl. I Nr. 57/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009589) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-des-verfassungsgerichtshofes-in-den-zu.md)
+Notice, first published BGBl. I Nr. 57/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009589) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-verfassungsgerichtshofes-in-den-zu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschluss-des-verfassungsgerichtshofes-in-den-zu.md)
 
 ## Art. 1 Beschluss des Verfassungsgerichtshofes in den zu den Zahlen E 945/2016, E 947/2016 und E 1054/2016 anhängigen Verfahren gemäß § 86a VfGG
 Der Verfassungsgerichtshof hat mit Beschluss vom 2. Juli 2016, dem Bundeskanzler zugestellt am 6. Juli 2016, in den zu den Zahlen E 945/2016, E 947/2016 und E 1054/2016 anhängigen Verfahren beschlossen:

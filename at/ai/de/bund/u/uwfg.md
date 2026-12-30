@@ -1,6 +1,6 @@
 # Umwelt- und Wasserwirtschaftsfondsgesetz (UWFG)
 
-Federal act, first published BGBl. Nr. 79/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010505) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uwfg.md)
+Federal act, first published BGBl. Nr. 79/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010505) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uwfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uwfg.md)
 
 ## Art. 1 § 1 UWFG
 **Artikel I**

@@ -1,6 +1,6 @@
 # Anwendung von Kontroll- und Beförderungsbestimmungen auf Additive
 
-Ordinance, first published BGBl. II Nr. 487/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008148) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anwendung-von-kontroll-und.md)
+Ordinance, first published BGBl. II Nr. 487/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008148) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anwendung-von-kontroll-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anwendung-von-kontroll-und.md)
 
 ## § 1 Anwendung von Kontroll- und Beförderungsbestimmungen auf Additive
 § 1. (1) Gemäß § 2 Abs. 9 des Mineralölsteuergesetzes 1995 werden folgende Mineralöle den im § 2 Abs. 8 des Mineralölsteuergesetzes 1995 angeführten Mineralölen gleichgestellt und sind die Bestimmungen des Mineralölsteuergesetzes 1995 für Mineralöl auf diese anzuwenden:

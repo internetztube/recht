@@ -1,6 +1,6 @@
 # Festsetzung eines Zuschlags zu den im Gebührenanspruchsgesetz angeführten festen Beträgen
 
-Ordinance, first published BGBl. II Nr. 430/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012489) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im.md)
+Ordinance, first published BGBl. II Nr. 430/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012489) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im.md)
 
 ## § 1 Festsetzung eines Zuschlags zu den im Gebührenanspruchsgesetz angeführten festen Beträgen
 § 1. (1) Zu den im GebAG angeführten festen Beträgen einschließlich der zuletzt mit Verordnung der Bundesministerin für Justiz zu BGBl. II Nr. 134/2007 festgesetzten Zuschläge wird – soweit in Abs. 2 nichts anderes bestimmt wird – ein Zuschlag von 45 vH festgesetzt.

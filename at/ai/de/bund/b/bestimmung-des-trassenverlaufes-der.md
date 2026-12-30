@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufes der Hochleistungsstrecke Gloggnitz–Mürzzuschlag (Semmeringbasistunnel)
 
-Ordinance, first published BGBl. Nr. 472/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007171) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der.md)
+Ordinance, first published BGBl. Nr. 472/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007171) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufes-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufes der Hochleistungsstrecke Gloggnitz–Mürzzuschlag (Semmeringbasistunnel)
 Der Trassenverlauf der Hochleistungsstrecke Gloggnitz-Mürzzuschlag wird im Bereich der Gemeinden Gloggnitz, Payerbach, Reichenau, Breitenstein, Spital am Semmering und Mürzzuschlag wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Schutzmaßnahmen betreffend Kleinfeuerungen (SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN)
 
-State law, first published LGBl. Nr. 56/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000411) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schutzmassnahmen-betreffend-kleinfeuerungen.md)
+State law, first published LGBl. Nr. 56/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000411) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzmassnahmen-betreffend-kleinfeuerungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schutzmassnahmen-betreffend-kleinfeuerungen.md)
 
 ## Art. 1 SCHUTZMASSNAHMEN-BETREFFEND-KLEINFEUERUNGEN
 **1. Abschnitt**

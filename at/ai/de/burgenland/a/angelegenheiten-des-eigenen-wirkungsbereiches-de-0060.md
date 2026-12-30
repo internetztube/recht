@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches der Stadtgemeinde Jennersdorf und Sanitätskreises Minihof-Liebau auf die Landesregierung (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-0060)
 
-State law, first published LGBl. Nr. 55/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000060) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-0060.md)
+State law, first published LGBl. Nr. 55/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000060) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-0060.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-0060.md)
 
 ## § 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-0060
 **§ 1**

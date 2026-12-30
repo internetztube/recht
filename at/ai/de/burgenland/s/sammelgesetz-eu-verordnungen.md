@@ -1,6 +1,6 @@
 # Sammelgesetz EU-Verordnungen (SAMMELGESETZ-EU-VERORDNUNGEN)
 
-State law, first published LGBl. Nr. 74/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001238) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sammelgesetz-eu-verordnungen.md)
+State law, first published LGBl. Nr. 74/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001238) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sammelgesetz-eu-verordnungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sammelgesetz-eu-verordnungen.md)
 
 ## Art. 1 § 1 SAMMELGESETZ-EU-VERORDNUNGEN
 **Artikel 1**

@@ -1,6 +1,6 @@
 # Straßenverlauf der Bundesstraßen in Graz
 
-Ordinance, first published BGBl. Nr. 689/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassenverlauf-der-bundesstrassen-in-graz.md)
+Ordinance, first published BGBl. Nr. 689/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012280) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassenverlauf-der-bundesstrassen-in-graz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassenverlauf-der-bundesstrassen-in-graz.md)
 
 ## Art. 1 Straßenverlauf der Bundesstraßen in Graz
 Die nähere Beschreibung der in den Verzeichnissen zum Bundesstraßengesetz 1971 enthaltenen Straßenzüge in Graz - soweit sie bereits unter Verkehr stehen - wird wie folgt festgelegt:

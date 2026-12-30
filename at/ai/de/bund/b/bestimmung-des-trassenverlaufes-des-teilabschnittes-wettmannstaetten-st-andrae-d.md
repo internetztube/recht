@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufes des Teilabschnittes Wettmannstätten – St. Andrä der Koralmbahn Graz-Klagenfurt
 
-Ordinance, first published BGBl. II Nr. 47/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003935) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-des-teilabschnittes-wettmannstaetten-st-andrae-d.md)
+Ordinance, first published BGBl. II Nr. 47/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003935) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufes-des-teilabschnittes-wettmannstaetten-st-andrae-d.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-des-teilabschnittes-wettmannstaetten-st-andrae-d.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufes des Teilabschnittes Wettmannstätten – St. Andrä der Koralmbahn Graz-Klagenfurt
 - 1. Der Trassenverlauf des Abschnittes Wettmannstätten – St. Andrä im Zuge der Koralmbahn Graz – Klagenfurt im Bereich der Gemeinden Wettmannstätten, Groß St. Florian, Unterbergla, Frauental an der Laßnitz, Hollenegg, Deutschlandsberg, Schwanberg, Gressenberg, Garanas, Wielfresen, St. Georgen im Lavanttal, St. Andrä und St. Paul im Lavanttal wird wie folgt bestimmt:

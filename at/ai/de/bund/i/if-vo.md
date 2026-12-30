@@ -1,6 +1,6 @@
 # Innenfinanzierungsverordnung (IF-VO)
 
-Ordinance, first published BGBl. II Nr. 90/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009515) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/if-vo.md)
+Ordinance, first published BGBl. II Nr. 90/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009515) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/if-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/if-vo.md)
 
 ## § 1 IF-VO
 § 1. (1) Für die Auswirkungen von Umgründungen nach dem Umgründungssteuergesetz – UmgrStG, BGBl. Nr. 699/1991, auf die Innenfinanzierung gemäß § 4 Abs. 12 Z 4 EStG 1988 gilt bei Buchwertfortführung Folgendes:

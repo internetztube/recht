@@ -1,6 +1,6 @@
 # Verordnung mit der die Dienstzeit bestimmter Bedienstetengruppen im Bereich des Bundesministeriums für Landesverteidigung verlängert wird
 
-Ordinance, first published BGBl. Nr. 584/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008970) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-mit-der-die-dienstzeit-bestimmter.md)
+Ordinance, first published BGBl. Nr. 584/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008970) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-mit-der-die-dienstzeit-bestimmter.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-mit-der-die-dienstzeit-bestimmter.md)
 
 ## § 1 Verordnung mit der die Dienstzeit bestimmter Bedienstetengruppen im Bereich des Bundesministeriums für Landesverteidigung verlängert wird
 § 1. Die Wochendienstzeit der Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, beträgt 41 Stunden.

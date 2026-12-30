@@ -1,6 +1,6 @@
 # Tierärzteliste und -ausweisV
 
-Ordinance, first published BGBl. II Nr. 37/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012845) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tieraerzteliste-und-ausweisv.md)
+Ordinance, first published BGBl. II Nr. 37/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012845) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tieraerzteliste-und-ausweisv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tieraerzteliste-und-ausweisv.md)
 
 ## § 1 Tierärzteliste und -ausweisV
 **Tierärzteliste**

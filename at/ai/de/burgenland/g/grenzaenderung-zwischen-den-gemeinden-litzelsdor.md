@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Litzelsdorf und Ollersdorf im Burgenland (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-LITZELSDOR)
 
-State law, first published LGBl. Nr. 92/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000702) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-litzelsdor.md)
+State law, first published LGBl. Nr. 92/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000702) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-litzelsdor.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-litzelsdor.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-LITZELSDOR
 **§ 1**

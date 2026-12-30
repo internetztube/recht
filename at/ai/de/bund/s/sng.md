@@ -1,6 +1,6 @@
 # Staatsschutz- und Nachrichtendienst-Gesetz (SNG)
 
-Federal act, first published BGBl. I Nr. 5/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009486) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sng.md)
+Federal act, first published BGBl. I Nr. 5/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009486) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sng.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sng.md)
 
 **Enacted changes:** § 6 (new from 2030-01-01)
 

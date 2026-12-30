@@ -1,6 +1,6 @@
 # Bundesstatistikgesetz 2000
 
-Federal act, first published BGBl. I Nr. 163/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006095) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesstatistikgesetz-2000.md)
+Federal act, first published BGBl. I Nr. 163/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006095) · [earlier versions (27)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstatistikgesetz-2000.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesstatistikgesetz-2000.md)
 
 Open the part you need:
 

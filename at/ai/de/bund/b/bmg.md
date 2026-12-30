@@ -1,6 +1,6 @@
 # Bundesministeriengesetz 1986 (BMG)
 
-Federal act, first published BGBl. Nr. 76/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000873) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bmg.md)
+Federal act, first published BGBl. Nr. 76/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000873) · [earlier versions (75)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bmg.md)
 
 Open the part you need:
 

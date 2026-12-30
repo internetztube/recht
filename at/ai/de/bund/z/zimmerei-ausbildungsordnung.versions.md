@@ -1,0 +1,10 @@
+# Zimmerei-Ausbildungsordnung: earlier versions
+
+[Zimmerei-Ausbildungsordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zimmerei-ausbildungsordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009172&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2015-06-01 (BGBl. II Nr. 129/2015): [Zimmerei-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/650851e0e458cac7a9830e93015aaead93124af8/at/law/de/bund/z/zimmerei-ausbildungsordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

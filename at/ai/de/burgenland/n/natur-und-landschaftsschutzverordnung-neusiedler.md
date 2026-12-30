@@ -1,6 +1,6 @@
 # Natur- und Landschaftsschutzverordnung Neusiedlersee (NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER)
 
-State law, first published LGBl. Nr. 22/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000374) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/natur-und-landschaftsschutzverordnung-neusiedler.md)
+State law, first published LGBl. Nr. 22/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000374) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/natur-und-landschaftsschutzverordnung-neusiedler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/natur-und-landschaftsschutzverordnung-neusiedler.md)
 
 ## § 1 NATUR-UND-LANDSCHAFTSSCHUTZVERORDNUNG-NEUSIEDLER
 **§ 1**

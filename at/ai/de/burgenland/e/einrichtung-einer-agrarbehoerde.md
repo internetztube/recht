@@ -1,6 +1,6 @@
 # Einrichtung einer Agrarbehörde (EINRICHTUNG-EINER-AGRARBEHOERDE)
 
-State law, first published LGBl. Nr. 10/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000016) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einrichtung-einer-agrarbehoerde.md)
+State law, first published LGBl. Nr. 10/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000016) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einrichtung-einer-agrarbehoerde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einrichtung-einer-agrarbehoerde.md)
 
 ## § 1 EINRICHTUNG-EINER-AGRARBEHOERDE
 **§ 1**

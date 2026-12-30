@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „700 Jahre Wiener Neustädter Dom“
 
-Federal act, first published BGBl. Nr. 113/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004299) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700-jahre-wiener-neustaedter-dom.md)
+Federal act, first published BGBl. Nr. 113/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004299) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700-jahre-wiener-neustaedter-dom.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700-jahre-wiener-neustaedter-dom.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „700 Jahre Wiener Neustädter Dom“
 § 1. Anläßlich der 700-Jahr-Feier des Domes zu Wiener Neustadt werden ab dem 27. März 1979 Scheidemünzen zu 100 Schilling ausgegeben.

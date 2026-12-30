@@ -1,6 +1,6 @@
 # Weinverordnung
 
-Federal act, first published BGBl. Nr. 630/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010710) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/weinverordnung.md)
+Federal act, first published BGBl. Nr. 630/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010710) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weinverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/weinverordnung.md)
 
 Open the part you need:
 

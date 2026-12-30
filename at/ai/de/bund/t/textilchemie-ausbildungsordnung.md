@@ -1,6 +1,6 @@
 # Textilchemie-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 142/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008420) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/textilchemie-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 142/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008420) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/textilchemie-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/textilchemie-ausbildungsordnung.md)
 
 ## § 1 Textilchemie-Ausbildungsordnung
 **Lehrberuf Textilchemie**

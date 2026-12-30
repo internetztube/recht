@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Berufsschulen
 
-Federal act, first published BGBl. Nr. 319/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009405) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/land-und-forstwirtschaftliche-berufsschulen.md)
+Federal act, first published BGBl. Nr. 319/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009405) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/land-und-forstwirtschaftliche-berufsschulen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/land-und-forstwirtschaftliche-berufsschulen.md)
 
 ## Art. 1 Land- und forstwirtschaftliche Berufsschulen
 **Artikel I**

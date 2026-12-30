@@ -1,6 +1,6 @@
 # Auflösung des Gemeindeverbandes Pöttelsdorf-Zemendorf-Stöttera (AUFLOESUNG-DES-GEMEINDEVERBANDES-POETTELSDORF-ZE)
 
-State law, first published LGBl. Nr. 8/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000118) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-poettelsdorf-ze.md)
+State law, first published LGBl. Nr. 8/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000118) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-gemeindeverbandes-poettelsdorf-ze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-gemeindeverbandes-poettelsdorf-ze.md)
 
 ## § 1 AUFLOESUNG-DES-GEMEINDEVERBANDES-POETTELSDORF-ZE
 **§ 1**

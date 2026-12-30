@@ -1,6 +1,6 @@
 # Verbot von blindmachenden Laserwaffen
 
-Federal act, first published BGBl. I Nr. 4/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006054) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-von-blindmachenden-laserwaffen.md)
+Federal act, first published BGBl. I Nr. 4/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006054) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-von-blindmachenden-laserwaffen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-von-blindmachenden-laserwaffen.md)
 
 ## § 1 Verbot von blindmachenden Laserwaffen
 **Begriffsbestimmungen**

@@ -1,6 +1,6 @@
 # Agrarkontrollgesetz
 
-Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007060) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/agrarkontrollgesetz.md)
+Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007060) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agrarkontrollgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/agrarkontrollgesetz.md)
 
 ## § 1 Agrarkontrollgesetz
 **Ziel des Gesetzes und Aufgabenwahrnehmung**

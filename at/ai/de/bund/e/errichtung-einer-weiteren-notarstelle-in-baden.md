@@ -1,6 +1,6 @@
 # Errichtung einer weiteren Notarstelle in Baden
 
-Ordinance, first published BGBl. II Nr. 250/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010747) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-baden.md)
+Ordinance, first published BGBl. II Nr. 250/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010747) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-weiteren-notarstelle-in-baden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-baden.md)
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Baden
 Im Sprengel des Landesgerichtes Wiener Neustadt wird mit Wirksamkeit vom 1. Februar 2022 eine weitere Notarstelle mit dem Amtssitz in Baden errichtet.

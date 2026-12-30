@@ -1,6 +1,6 @@
 # Meldeverordnung ZABIL 1/2022 der Oesterreichischen Nationalbank betreffend die statistische Erfassung des grenzüberschreitenden Kapitalverkehrs
 
-Ordinance, first published BGBl. II Nr. 573/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011407) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldeverordnung-zabil-1-2022-der-oesterreichischen.md)
+Ordinance, first published BGBl. II Nr. 573/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011407) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldeverordnung-zabil-1-2022-der-oesterreichischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/meldeverordnung-zabil-1-2022-der-oesterreichischen.md)
 
 Open the part you need:
 

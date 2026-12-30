@@ -1,6 +1,6 @@
 # Umweltgutachter-Zulassungsgebührenverordnung (UGZGebV)
 
-Federal act, first published BGBl. Nr. 191/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010978) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/ugzgebv.md)
+Federal act, first published BGBl. Nr. 191/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010978) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ugzgebv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/ugzgebv.md)
 
 ## § 1 UGZGebV
 § 1. (1) Für die Zulassung als Umweltgutachterorganisation (§ 2 Abs. 1 Z 1 in Verbindung mit § 9 UGStVG) sind an Verwaltungsabgaben zu entrichten:

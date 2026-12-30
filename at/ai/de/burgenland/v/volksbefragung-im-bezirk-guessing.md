@@ -1,6 +1,6 @@
 # Volksbefragung im Bezirk Güssing (VOLKSBEFRAGUNG-IM-BEZIRK-GUESSING)
 
-State law, first published LGBl. Nr. 20/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001313) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/volksbefragung-im-bezirk-guessing.md)
+State law, first published LGBl. Nr. 20/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001313) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbefragung-im-bezirk-guessing.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/volksbefragung-im-bezirk-guessing.md)
 
 ## § 1 VOLKSBEFRAGUNG-IM-BEZIRK-GUESSING
 **§ 1**

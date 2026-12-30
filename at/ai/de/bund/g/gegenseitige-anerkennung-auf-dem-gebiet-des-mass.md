@@ -1,6 +1,6 @@
 # Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 
-Ordinance, first published BGBl. Nr. 858/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012301) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gegenseitige-anerkennung-auf-dem-gebiet-des-mass.md)
+Ordinance, first published BGBl. Nr. 858/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012301) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gegenseitige-anerkennung-auf-dem-gebiet-des-mass.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gegenseitige-anerkennung-auf-dem-gebiet-des-mass.md)
 
 ## § 1 Gegenseitige Anerkennung auf dem Gebiet des Maß- und Eichwesens
 § 1. Die Gegenseitigkeit und Gleichwertigkeit betreffend Bestimmungen über Flaschen als Maßbehältnisse wird, sofern sie auf der Richtlinie 75/107/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Flaschen als Maßbehältnisse, ABl. Nr. L 42 vom 15.2.1975 S. 14, beruhen, für die in der Anlage angegebenen Staaten festgestellt.

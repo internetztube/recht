@@ -1,6 +1,6 @@
 # Errichtung einer Erstaufnahmestelle für Asylwerberinnen und Asylwerber im südlichen Burgenland, Volksbefragung (ERRICHTUNG-EINER-ERSTAUFNAHMESTELLE-FUER-ASYLWER)
 
-State law, first published LGBl. Nr. 8/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000760) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-einer-erstaufnahmestelle-fuer-asylwer.md)
+State law, first published LGBl. Nr. 8/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000760) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-einer-erstaufnahmestelle-fuer-asylwer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-einer-erstaufnahmestelle-fuer-asylwer.md)
 
 ## § 1 ERRICHTUNG-EINER-ERSTAUFNAHMESTELLE-FUER-ASYLWER
 **§ 1**

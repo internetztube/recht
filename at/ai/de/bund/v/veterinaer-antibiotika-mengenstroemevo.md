@@ -1,6 +1,6 @@
 # Veterinär-Antibiotika-MengenströmeVO
 
-Ordinance, first published BGBl. II Nr. 83/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008823) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veterinaer-antibiotika-mengenstroemevo.md)
+Ordinance, first published BGBl. II Nr. 83/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008823) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veterinaer-antibiotika-mengenstroemevo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veterinaer-antibiotika-mengenstroemevo.md)
 
 ## § 1 Veterinär-Antibiotika-MengenströmeVO
 **1. Abschnitt**

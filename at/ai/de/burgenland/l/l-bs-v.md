@@ -1,6 +1,6 @@
 # Verordnung über den Schutz der Bediensteten bei der Bildschirmarbeit (L-BS-V)
 
-State law, first published LGBl. Nr. 57/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000489) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/l-bs-v.md)
+State law, first published LGBl. Nr. 57/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000489) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-bs-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/l-bs-v.md)
 
 ## § 1 L-BS-V
 **1. Abschnitt**

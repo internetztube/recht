@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Rechtspersönlichkeit von Gemeinden der Evangelischen Kirche](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-der.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 356/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009301) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-der-evangelischen-kirche.md)
+Notice, first published BGBl. Nr. 356/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009301) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-der-evangelischen-kirche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-der-evangelischen-kirche.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden der Evangelischen Kirche
 Der

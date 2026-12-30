@@ -1,6 +1,6 @@
 # Fertigungsmesstechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 277/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011203) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fertigungsmesstechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 277/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011203) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fertigungsmesstechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fertigungsmesstechnik-ausbildungsordnung.md)
 
 Open the part you need:
 

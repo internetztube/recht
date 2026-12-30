@@ -1,6 +1,6 @@
 # APAB-Inspektionsfinanzierungsverordnung (APAB-IFV)
 
-Ordinance, first published BGBl. II Nr. 244/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013275) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apab-ifv.md)
+Ordinance, first published BGBl. II Nr. 244/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013275) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apab-ifv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/apab-ifv.md)
 
 ## § 1 APAB-IFV
 § 1. Die Gesamthöhe des jährlich einzuhebenden Finanzierungbeitrages bemisst sich nach den im folgenden Geschäftsjahr zu erwartenden und im Budget gemäß § 18 APAG darzustellenden Aufwendungen im Zusammenhang mit Inspektionen. Dieser Finanzierungsbeitrag darf 2 vH der gemäß § 59 Z 3 APAG im laufenden Kalenderjahr gemeldeten gesamten Honorarsumme für die im vergangenen Kalenderjahr abgerechneten Abschlussprüfungsaufträge bei Unternehmen von öffentlichem Interesse nicht übersteigen.

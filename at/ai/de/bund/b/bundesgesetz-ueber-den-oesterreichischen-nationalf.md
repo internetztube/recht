@@ -1,6 +1,6 @@
 # Bundesgesetz über den österreichischen Nationalfeiertag
 
-Federal act, first published BGBl. Nr. 263/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesgesetz-ueber-den-oesterreichischen-nationalf.md)
+Federal act, first published BGBl. Nr. 263/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000426) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesgesetz-ueber-den-oesterreichischen-nationalf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesgesetz-ueber-den-oesterreichischen-nationalf.md)
 
 ## Art. 1 Bundesgesetz über den österreichischen Nationalfeiertag
 **Artikel I**

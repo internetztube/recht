@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Haller Taler“
 
-Federal act, first published BGBl. Nr. 256/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004473) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500-jahre-haller-taler.md)
+Federal act, first published BGBl. Nr. 256/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004473) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500-jahre-haller-taler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500-jahre-haller-taler.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahre Haller Taler“
 § 1. Ab 13. Juni 1986 werden Scheidemünzen zu 500 Schilling „500 Jahre Haller Taler“ ausgegeben.

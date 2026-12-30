@@ -1,6 +1,6 @@
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
-Notice, first published BGBl. II Nr. 132/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005787) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/betreuungsangebot-fuer-personen-im-hinblick-auf.md)
+Notice, first published BGBl. II Nr. 132/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005787) · [earlier versions (23)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betreuungsangebot-fuer-personen-im-hinblick-auf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/betreuungsangebot-fuer-personen-im-hinblick-auf.md)
 
 ## Art. 1 Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 - 1. im Burgenland:

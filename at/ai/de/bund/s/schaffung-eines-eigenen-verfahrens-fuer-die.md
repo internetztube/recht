@@ -1,6 +1,6 @@
 # Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 
-Ordinance, first published BGBl. Nr. 279/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004977) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaffung-eines-eigenen-verfahrens-fuer-die.md)
+Ordinance, first published BGBl. Nr. 279/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004977) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaffung-eines-eigenen-verfahrens-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaffung-eines-eigenen-verfahrens-fuer-die.md)
 
 ## Art. 1 § 1 Schaffung eines eigenen Verfahrens für die Erstattung der abziehbaren Vorsteuern an ausländische Unternehmer
 **Artikel I**

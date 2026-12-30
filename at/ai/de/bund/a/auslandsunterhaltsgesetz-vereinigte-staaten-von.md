@@ -1,6 +1,6 @@
 # Auslandsunterhaltsgesetz - Vereinigte Staaten von Amerika
 
-Ordinance, first published BGBl. Nr. 479/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002939) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auslandsunterhaltsgesetz-vereinigte-staaten-von.md)
+Ordinance, first published BGBl. Nr. 479/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002939) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auslandsunterhaltsgesetz-vereinigte-staaten-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auslandsunterhaltsgesetz-vereinigte-staaten-von.md)
 
 ## Art. 1 Auslandsunterhaltsgesetz - Vereinigte Staaten von Amerika
 Die Gegenseitigkeit ist in vollem Umfang (auch hinsichtlich der Vollstreckung vollstreckbarer gerichtlicher Entscheidungen oder sonstiger vollstreckbarer Schuldtitel) mit folgenden Staaten und Gebieten der Vereinigten Staaten von Amerika verbürgt:

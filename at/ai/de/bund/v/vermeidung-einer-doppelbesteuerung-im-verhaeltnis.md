@@ -1,6 +1,6 @@
 # Vermeidung einer Doppelbesteuerung im Verhältnis zum Gebiet, das dem vom Finanzministerium, Taipeh, angewendeten Steuerrecht unterliegt
 
-Ordinance, first published BGBl. II Nr. 385/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009067) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis.md)
+Ordinance, first published BGBl. II Nr. 385/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009067) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermeidung-einer-doppelbesteuerung-im-verhaeltnis.md)
 
 Open the part you need:
 

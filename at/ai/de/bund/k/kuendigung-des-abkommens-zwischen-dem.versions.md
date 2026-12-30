@@ -1,0 +1,10 @@
+# Kündigung des Abkommens zwischen dem Bundesminister für Handel, Gewerbe und Industrie und dem Bundesminister für Finanzen der Republik Österreich und der Republik Ruanda über die Anerkennung von Zeugnissen über den Ursprung und die handwerkliche Herstellung von Waren zum Zwecke der zollfreien oder zollermäßigten Einfuhr nach Österreich: earlier versions
+
+[Kündigung des Abkommens zwischen dem Bundesminister für Handel, Gewerbe und Industrie und dem Bundesminister für Finanzen der Republik Österreich und der Republik Ruanda über die Anerkennung von Zeugnissen über den Ursprung und die handwerkliche Herstellung von Waren zum Zwecke der zollfreien oder zollermäßigten Einfuhr nach Österreich, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kuendigung-des-abkommens-zwischen-dem.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004924&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1994-12-17 (BGBl. Nr. 988/1994): [Kündigung des Abkommens zwischen dem Bundesminister für Handel, Gewerbe und Industrie und dem Bundesminister für Finanzen der Republik Österreich und der Republik Ruanda über die Anerkennung von Zeugnissen über den Ursprung und die handwerkliche Herstellung von Waren zum Zwecke der zollfreien oder zollermäßigten Einfuhr nach Österreich as it stood](https://raw.githubusercontent.com/internetztube/recht/c842b2825025eb427c345c9c435c04ae8f321888/at/law/de/bund/k/kuendigung-des-abkommens-zwischen-dem.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

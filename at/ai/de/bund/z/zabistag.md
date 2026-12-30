@@ -1,6 +1,6 @@
 # Zahlungsbilanzstabilisierungsgesetz (ZaBiStaG)
 
-Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006311) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zabistag.md)
+Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006311) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zabistag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zabistag.md)
 
 ## § 1 ZaBiStaG
 § 1. Zur Abwehr oder Sanierung von Zahlungsbilanzungleichgewichten in Ländern mit denen Österreich wirtschaftlich eng verbundenen ist, das sind insbesondere

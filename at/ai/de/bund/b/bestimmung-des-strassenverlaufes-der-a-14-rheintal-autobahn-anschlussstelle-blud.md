@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 14 Rheintal Autobahn – Anschlußstelle „Bludenz – Montafon, Spur 100“ im Bereich der Gemeinde Bürs
 
-Ordinance, first published BGBl. Nr. 616/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-14-rheintal-autobahn-anschlussstelle-blud.md)
+Ordinance, first published BGBl. Nr. 616/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012583) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-14-rheintal-autobahn-anschlussstelle-blud.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-14-rheintal-autobahn-anschlussstelle-blud.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 14 Rheintal Autobahn – Anschlußstelle „Bludenz – Montafon, Spur 100“ im Bereich der Gemeinde Bürs
 Die Spur 100 der Anschlußstelle „Bludenz - Montafon“ im Zuge der A 14 Rheintal Autobahn wird im Bereich der Gemeinde Bürs wie folgt bestimmt:

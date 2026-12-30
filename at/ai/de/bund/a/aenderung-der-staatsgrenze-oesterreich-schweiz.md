@@ -1,6 +1,6 @@
 # Änderung der Staatsgrenze Österreich – Schweiz
 
-Federal act, first published BGBl. Nr. 332/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000506) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-staatsgrenze-oesterreich-schweiz.md)
+Federal act, first published BGBl. Nr. 332/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000506) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-staatsgrenze-oesterreich-schweiz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-staatsgrenze-oesterreich-schweiz.md)
 
 ## § 1 Änderung der Staatsgrenze Österreich – Schweiz
 **Begriffsbestimmungen**

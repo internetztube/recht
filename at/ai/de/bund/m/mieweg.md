@@ -1,6 +1,6 @@
 # Mieten-Wertsicherungsgesetz (MieWeG)
 
-Federal act, first published BGBl. I Nr. 114/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mieweg.md)
+Federal act, first published BGBl. I Nr. 114/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013068) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mieweg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mieweg.md)
 
 ## § 1 MieWeG
 **Begrenzung der Wertsicherung bei Wohnungsmietverträgen**
@@ -35,7 +35,7 @@ Decisions (5 of 5):
 - [OGH 9Ob123/25s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/04/JJT_20260423_OGH0002_0090OB00123_25S0000_000.md) 2026-04-23: Die Anwendbarkeit in bereits vor dem 1. Jänner 2026 eingeleiteten Gerichtsverfahren wurde – anders als etwa in § 4 Abs 3 MieWeG – nicht ausgeschlossen.
 - [OGH 10Ob17/26m](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/04/JJT_20260421_OGH0002_0100OB00017_26M0000_000.md) 2026-04-21: Die Anwendbarkeit in bereits vor dem 1. 1. 2026 eingeleiteten Gerichtsverfahren wurde – anders als etwa in § 4 Abs 3 MieWeG – nicht ausgeschlossen.
 - [OGH 1Ob37/26m](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/04/JJT_20260408_OGH0002_0010OB00037_26M0000_000.md) 2026-04-08: Die Anwendbarkeit in bereits vor dem 1. 1. 2026 eingeleiteten Gerichtsverfahren wurde – anders als etwa in § 4 Abs 3 MieWeG – nicht ausgeschlossen.
-- [OGH 3Ob20/26a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/03/JJT_20260325_OGH0002_0030OB00020_26A0000_000.md) 2026-03-25: Die Anwendbarkeit in bereits vor dem 1. Jänner 2026 eingeleiteten Gerichtsverfahren wurde – anders als etwa in § 4 Abs 3 MieWeG – nicht ausgeschlossen.2.6.2. Nach der Rechtsprechung ist eine Änderung der materiellen Rechtslage nach Schluss der Verhandlung erster Instanz im Rechtsmittelverfahren (nur) dann zu beachten, wenn die neuen Bestimmungen nach dem bedeutsamen Übergangsrecht sc …
+- [OGH 3Ob20/26a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/03/JJT_20260325_OGH0002_0030OB00020_26A0000_000.md) 2026-03-25: Die Anwendbarkeit in bereits vor dem 1. Jänner 2026 eingeleiteten Gerichtsverfahren wurde – anders als etwa in § 4 Abs 3 MieWeG – nicht ausgeschlossen.2.6.2. Nach der Rechtsprechung ist eine Änderung der materiellen Rechtslage nach Schluss …
 - [OGH 10Ob14/26w](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2026/03/JJT_20260324_OGH0002_0100OB00014_26W0000_000.md) 2026-03-24: Die Anwendbarkeit in bereits vor dem 1. 1. 2026 eingeleiteten Gerichtsverfahren wurde – anders als etwa in § 4 Abs 3 MieWeG – nicht ausgeschlossen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MieWeG%20%C2%A74)
 

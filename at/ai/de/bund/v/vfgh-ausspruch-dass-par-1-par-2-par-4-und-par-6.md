@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 1, § 2, § 4 und § 6 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
 
-Notice, first published BGBl. II Nr. 351/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011254) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-1-par-2-par-4-und-par-6.md)
+Notice, first published BGBl. II Nr. 351/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011254) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-1-par-2-par-4-und-par-6.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-1-par-2-par-4-und-par-6.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 1, § 2, § 4 und § 6 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 14. Juli 2020, V 363/2020-25, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 22. Juli 2020, Recht erkannt:

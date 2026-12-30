@@ -1,6 +1,6 @@
 # DAC-Verordnung „Thermenregion“
 
-Ordinance, first published BGBl. II Nr. 191/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012293) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-thermenregion.md)
+Ordinance, first published BGBl. II Nr. 191/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012293) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-thermenregion.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-thermenregion.md)
 
 ## § 1 DAC-Verordnung „Thermenregion“
 § 1. Im Sinne dieser Verordnung bezeichnet der Begriff

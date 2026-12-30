@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Steinberg-Dörfl und Oberloisdorf (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-STEINBERG-0442)
 
-State law, first published LGBl. Nr. 6/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000442) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-steinberg-0442.md)
+State law, first published LGBl. Nr. 6/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000442) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-steinberg-0442.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-steinberg-0442.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-STEINBERG-0442
 **§ 1**

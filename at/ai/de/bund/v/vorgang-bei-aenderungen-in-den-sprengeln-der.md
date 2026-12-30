@@ -1,6 +1,6 @@
 # Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz
 
-Federal act, first published RGBl. Nr. 62/1873. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000007) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorgang-bei-aenderungen-in-den-sprengeln-der.md)
+Federal act, first published RGBl. Nr. 62/1873. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000007) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorgang-bei-aenderungen-in-den-sprengeln-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorgang-bei-aenderungen-in-den-sprengeln-der.md)
 
 ## § 1 Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz
 **§ 1.**

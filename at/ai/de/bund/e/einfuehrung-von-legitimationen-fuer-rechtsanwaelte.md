@@ -1,6 +1,6 @@
 # Einführung von Legitimationen für Rechtsanwälte
 
-Ordinance, first published StGBl. Nr. 208/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001741) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einfuehrung-von-legitimationen-fuer-rechtsanwaelte.md)
+Ordinance, first published StGBl. Nr. 208/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001741) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-von-legitimationen-fuer-rechtsanwaelte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einfuehrung-von-legitimationen-fuer-rechtsanwaelte.md)
 
 ## § 1 Einführung von Legitimationen für Rechtsanwälte
 **§ 1.**

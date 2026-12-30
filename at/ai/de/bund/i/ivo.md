@@ -1,6 +1,6 @@
 # Identifikationsverordnung (IVO)
 
-Ordinance, first published BGBl. II Nr. 7/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010545) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ivo.md)
+Ordinance, first published BGBl. II Nr. 7/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010545) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ivo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ivo.md)
 
 ## § 1 IVO
 **Geltungs- und Anwendungsbereich**
@@ -12,7 +12,7 @@ Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 2. Zur Erhebung der Identität des Teilnehmers gemäß § 97 Abs. 1a TKG 2003 geeignet und ausreichend ist die Anwendung eines der in §§ 3 bis 5 genannten Verfahren. Andere Verfahren können angewendet werden, soferne sie im Hinblick auf die Erfassungsgenauigkeit den in §§ 3 bis 5 genannten Verfahren zumindest gleichwertig sind. Für diese anderen Verfahren gebührt kein Kostenersatz.
 Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211369)
 Decisions (1 of 1):
-- [OGH 6Ob142/09i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/09/JJT_20090918_OGH0002_0060OB00142_09I0000_000.md) 2009-09-18 [before current version]: Durch die Informationspflicht nach §§ 2, 3 IVO sollen dem Kunden derartige eigenständige weitere Erkundungen ja gerade erspart werden.4.2. Das Berufungsgericht hat zutreffend erkannt, dass das als Reisevermittler auftretende Reisebüro die ihm obliegenden Informationspflichten nicht erfüllt hat.
+- [OGH 6Ob142/09i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/09/JJT_20090918_OGH0002_0060OB00142_09I0000_000.md) 2009-09-18 [before current version]: Durch die Informationspflicht nach §§ 2, 3 IVO sollen dem Kunden derartige eigenständige weitere Erkundungen ja gerade erspart werden.4.2. Das Berufungsgericht hat zutreffend erkannt, dass das als Reisevermittler auftretende Reisebüro die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IVO%20%C2%A72)
 
 ## § 3 IVO
@@ -20,7 +20,7 @@ Decisions (1 of 1):
 § 3. Ist der Teilnehmer eine natürliche Person hat die Erhebung der Identität durch die persönliche Vorlage eines amtlichen Lichtbildausweises, der den in § 6 Abs. 2 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016 in der Fassung BGBl. I Nr. 37/2018, niedergelegten Kriterien entspricht, zu erfolgen.
 Version since 2019-01-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211370)
 Decisions (1 of 1):
-- [OGH 6Ob142/09i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/09/JJT_20090918_OGH0002_0060OB00142_09I0000_000.md) 2009-09-18 [before current version]: 3.2. Nach § 3 IVO sind Gewerbetreibende, die Buchungen entgegennehmen, verpflichtet, den Reisenden, bevor dieser seine auf den Vertragsabschluss gerichtete Willenserklärung (Buchung) abgibt, schriftlich oder in einer anderen geeigneten Form ua über 1. Pass- und Visumerforderni …
+- [OGH 6Ob142/09i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/09/JJT_20090918_OGH0002_0060OB00142_09I0000_000.md) 2009-09-18 [before current version]: 3.2. Nach § 3 IVO sind Gewerbetreibende, die Buchungen entgegennehmen, verpflichtet, den Reisenden, bevor dieser seine auf den Vertragsabschluss gerichtete Willenserklärung (Buchung) abgibt, schriftlich oder in einer anderen geeigneten …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IVO%20%C2%A73)
 
 ## § 4 IVO

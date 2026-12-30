@@ -1,6 +1,6 @@
 # Begleitende Maßnahmen zur Verordnung (EU) Nr. 722/2012 (MPTG-VO)
 
-Ordinance, first published BGBl. II Nr. 268/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008573) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/begleitende-massnahmen-zur-verordnung-eu-nr-722.md)
+Ordinance, first published BGBl. II Nr. 268/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008573) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begleitende-massnahmen-zur-verordnung-eu-nr-722.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/begleitende-massnahmen-zur-verordnung-eu-nr-722.md)
 
 ## § 1 Begleitende Maßnahmen zur Verordnung (EU) Nr. 722/2012 (MPTG-VO)
 § 1. (1) Die Vollziehung der Verordnung (EU) Nr. 722/2012 über besondere Anforderungen betreffend die in der Richtlinie 90/385/EWG bzw. 93/42/EWG des Rates festgelegten Anforderungen an unter Verwendung von Gewebe tierischen Ursprungs hergestellte aktive implantierbare medizinische Geräte und Medizinprodukte, ABl. Nr. L 212 vom 9.8.2012, S. 3, obliegt nach Maßgabe des Abs. 2 dem Bundesamt für Sicherheit im Gesundheitswesen.

@@ -1,6 +1,6 @@
 # ADR - Beförderung von 1,1,1,2-Tetrafluoräthan bzw. Benzolperoxid - W.
 
-Notice, first published BGBl. Nr. 433/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012271) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-1-1-1-2-tetrafluoraethan-bzw.md)
+Notice, first published BGBl. Nr. 433/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012271) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-1-1-1-2-tetrafluoraethan-bzw.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-befoerderung-von-1-1-1-2-tetrafluoraethan-bzw.md)
 
 ## Art. 1 ADR - Beförderung von 1,1,1,2-Tetrafluoräthan bzw. Benzolperoxid - W.
 Die Vereinbarungen zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und der für das ADR zuständigen Behörde Frankreichs

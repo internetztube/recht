@@ -1,6 +1,6 @@
 # Stärkekartoffelbeihilfe- und Kartoffelstärkeprämien-Verordnung 2008
 
-Ordinance, first published BGBl. II Nr. 230/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005878) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staerkekartoffelbeihilfe-und.md)
+Ordinance, first published BGBl. II Nr. 230/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005878) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staerkekartoffelbeihilfe-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staerkekartoffelbeihilfe-und.md)
 
 ## § 1 Stärkekartoffelbeihilfe- und Kartoffelstärkeprämien-Verordnung 2008
 **1. Abschnitt**

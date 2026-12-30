@@ -1,6 +1,6 @@
 # Änderung zwischen dem Land Burgenland und dem Land Steiermark (AENDERUNG-ZWISCHEN-DEM-LAND-BURGENLAND)
 
-State law, first published LGBl. Nr. 37/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000197) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-zwischen-dem-land-burgenland.md)
+State law, first published LGBl. Nr. 37/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000197) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-zwischen-dem-land-burgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-zwischen-dem-land-burgenland.md)
 
 ## Art. 1 § 1 AENDERUNG-ZWISCHEN-DEM-LAND-BURGENLAND
 **Artikel I**

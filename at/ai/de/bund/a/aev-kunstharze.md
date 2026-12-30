@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Kunstharzen (AEV Kunstharze)
 
-Ordinance, first published BGBl. Nr. 667/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011004) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-kunstharze.md)
+Ordinance, first published BGBl. Nr. 667/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011004) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-kunstharze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-kunstharze.md)
 
 Open the part you need:
 

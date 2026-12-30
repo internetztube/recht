@@ -1,6 +1,6 @@
 # Chip-Gesetz-Begleitmaßnahmengesetz
 
-Federal act, first published BGBl. I Nr. 154/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012455) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/chip-gesetz-begleitmassnahmengesetz.md)
+Federal act, first published BGBl. I Nr. 154/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012455) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chip-gesetz-begleitmassnahmengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/chip-gesetz-begleitmassnahmengesetz.md)
 
 **Enacted changes:** § 1 (until 2036-12-30), § 2 (until 2036-12-30), § 3 (until 2036-12-30), § 4 (until 2036-12-30), § 5 (until 2036-12-30), § 6 (until 2036-12-30), § 7 (until 2036-12-30)
 

@@ -1,6 +1,6 @@
 # Dienstrechtsverfahrens- und Personalstellenverordnung – BMF 2020 (DVPV-BMF 2020)
 
-Ordinance, first published BGBl. II Nr. 34/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010983) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dvpv-bmf-2020.md)
+Ordinance, first published BGBl. II Nr. 34/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010983) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dvpv-bmf-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dvpv-bmf-2020.md)
 
 ## § 1 DVPV-BMF 2020
 § 1. Nachgeordnete Dienststellen gemäß § 2 Abs. 3 des Dienstrechtsverfahrensgesetzes 1984 (nachgeordnete Dienstbehörden) und gemäß § 2e Abs. 1a des Vertragsbedienstetengesetzes 1948 (nachgeordnete Personalstellen) sind:

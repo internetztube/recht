@@ -1,6 +1,6 @@
 # Verwahrungs- und Einziehungsgesetz (VerwEinzG)
 
-Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007056) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verweinzg.md)
+Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007056) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verweinzg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verweinzg.md)
 
 Open the part you need:
 

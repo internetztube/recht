@@ -1,6 +1,6 @@
 # Ergebnis der Volksabstimmung vom 5. 11. 1978
 
-Notice, first published BGBl. Nr. 628/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000635) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ergebnis-der-volksabstimmung-vom-5-11-1978.md)
+Notice, first published BGBl. Nr. 628/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000635) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ergebnis-der-volksabstimmung-vom-5-11-1978.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ergebnis-der-volksabstimmung-vom-5-11-1978.md)
 
 ## Art. 1 Ergebnis der Volksabstimmung vom 5. 11. 1978
 Bei der Volksabstimmung vom 5. November 1978 über den Gesetzesbeschluß des Nationalrates vom 7. Juli 1975 betreffend das „Bundesgesetz vom 7. Juli 1978 über die friedliche Nutzung der Kernenergie in Österreich (Inbetriebnahme des Kernkraftwerkes Zwentendorf)“ wurden 3 183 486 Stimmen gültig abgegeben.

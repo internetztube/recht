@@ -1,6 +1,6 @@
 # WFA-Soziales-Verordnung (WFA-SV)
 
-Ordinance, first published BGBl. II Nr. 496/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008155) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wfa-sv.md)
+Ordinance, first published BGBl. II Nr. 496/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008155) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wfa-sv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wfa-sv.md)
 
 ## § 1 WFA-SV
 **Gegenstand**

@@ -1,6 +1,6 @@
 # Geldstrafen- und Geldbußenverordnung des BMJ
 
-Ordinance, first published BGBl. Nr. 219/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008469) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geldstrafen-und-geldbussenverordnung-des-bmj.md)
+Ordinance, first published BGBl. Nr. 219/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008469) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geldstrafen-und-geldbussenverordnung-des-bmj.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geldstrafen-und-geldbussenverordnung-des-bmj.md)
 
 ## § 1 Geldstrafen- und Geldbußenverordnung des BMJ
 § 1. Die von Beamtinnen und Beamten aus den Planstellenbereichen Justizanstalten und Bewährungshilfe eingegangenen Geldstrafen und Geldbußen nach § 92 Abs. 1 BDG 1979, BGBl. Nr. 333 zuletzt geändert durch BGBl. I Nr. 140/2011, sind jeweils für den Zeitraum 1. Dezember bis 30. November zu vereinnahmen und dem Verein „Allgemeiner Unterstützungsverein der Bediensteten der Justizwache, der Bewährungshilfe und der sonstigen Bediensteten an Justizanstalten“ jährlich zu überweisen. Sie sind für Wohlfahrtszwecke zugunsten der Beamtinnen und Beamten aus diesen Planstellenbereichen zu verwenden.

@@ -1,6 +1,6 @@
 # Dienstgradeverordnung-BMJ
 
-Ordinance, first published BGBl. II Nr. 38/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009804) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstgradeverordnung-bmj.md)
+Ordinance, first published BGBl. II Nr. 38/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009804) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstgradeverordnung-bmj.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstgradeverordnung-bmj.md)
 
 ## § 1 Dienstgradeverordnung-BMJ
 **Dienstgrade in der Verwendungsgruppe E 1**

@@ -1,6 +1,6 @@
 # Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2005)
 
-Ordinance, first published BGBl. II Nr. 427/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005097) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20005097.md)
+Ordinance, first published BGBl. II Nr. 427/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005097) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20005097.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20005097.md)
 
 ## Art. 1 Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2005)
 Für das Kalenderjahr 2005 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionist/inn/en (Rentner/innen) auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:

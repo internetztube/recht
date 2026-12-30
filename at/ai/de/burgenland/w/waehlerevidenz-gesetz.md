@@ -1,6 +1,6 @@
 # Burgenländisches Wählerevidenz-Gesetz (WAEHLEREVIDENZ-GESETZ)
 
-State law, first published LGBl. Nr. 5/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/waehlerevidenz-gesetz.md)
+State law, first published LGBl. Nr. 5/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000426) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/waehlerevidenz-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/waehlerevidenz-gesetz.md)
 
 Open the part you need:
 

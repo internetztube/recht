@@ -1,6 +1,6 @@
 # Bekämpfungsmaßnahmen gegen Stare (BEKAEMPFUNGSMASSNAHMEN-GEGEN-STARE)
 
-State law, first published LGBl. Nr. 48/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfungsmassnahmen-gegen-stare.md)
+State law, first published LGBl. Nr. 48/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000217) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfungsmassnahmen-gegen-stare.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfungsmassnahmen-gegen-stare.md)
 
 ## § 1 BEKAEMPFUNGSMASSNAHMEN-GEGEN-STARE
 § 1. (1) Zur Bekämpfung der Stare werden im Jahre 2003 folgende gemeinsame Bekämpfungsmaßnahmen angeordnet:

@@ -1,6 +1,6 @@
 # Zulassung von Telekopierern zur Einreichung von Anbringen
 
-Ordinance, first published BGBl. Nr. 494/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004690) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zulassung-von-telekopierern-zur-einreichung-von.md)
+Ordinance, first published BGBl. Nr. 494/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004690) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zulassung-von-telekopierern-zur-einreichung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zulassung-von-telekopierern-zur-einreichung-von.md)
 
 ## § 1 Zulassung von Telekopierern zur Einreichung von Anbringen
 § 1. Für Anbringen im Sinn des § 86a Abs. 1 erster Satz BAO, die in Abgaben-, Monopol- oder Finanzstrafangelegenheiten an das Bundesministerium für Finanzen, an die Verwaltungsgerichte, an ein Finanzamt, an das Zollamt Österreich oder an das Amt für Betrugsbekämpfung gerichtet werden, wird die Einreichung unter Verwendung eines Telekopierers (Telefaxgerätes) zugelassen.

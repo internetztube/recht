@@ -1,6 +1,6 @@
 # Heranziehung von Asylwerbern und bestimmten sonstigen Fremden für gemeinnützige Hilfstätigkeiten
 
-Ordinance, first published BGBl. II Nr. 201/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012645) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heranziehung-von-asylwerbern-und-bestimmten.md)
+Ordinance, first published BGBl. II Nr. 201/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012645) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heranziehung-von-asylwerbern-und-bestimmten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heranziehung-von-asylwerbern-und-bestimmten.md)
 
 ## § 1 Heranziehung von Asylwerbern und bestimmten sonstigen Fremden für gemeinnützige Hilfstätigkeiten
 § 1. (1) Eine Organisation (juristische Person oder rechtsfähige Personengesellschaft) steht im Sinne des § 7 Abs. 3a Z 1 GVGB 2005 unter dem bestimmenden Einfluss einer Gebietskörperschaft oder eines Gemeindeverbandes, wenn sie gemäß Art. 126b, 127 oder 127a B-VG der Kontrolle durch den Rechnungshof unterliegt oder im Bereich der Gemeinde nur deshalb nicht unterliegt, weil die Gemeinde weniger als 10 000 Einwohner hat.

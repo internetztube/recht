@@ -1,6 +1,6 @@
 # Vermeidung von Doppelbesteuerungen
 
-Ordinance, first published BGBl. II Nr. 474/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002363) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermeidung-von-doppelbesteuerungen.md)
+Ordinance, first published BGBl. II Nr. 474/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002363) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermeidung-von-doppelbesteuerungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermeidung-von-doppelbesteuerungen.md)
 
 ## § 1 Vermeidung von Doppelbesteuerungen
 § 1. (1) Bei Ermittlung des Einkommens im Sinne von § 2 des Einkommensteuergesetzes 1988 sowie § 7 Abs. 2 und 3 des Körperschaftsteuergesetzes 1988 sind bei unbeschränkt Steuerpflichtigen zur Vermeidung einer internationalen Doppelbesteuerung folgende positive ausländische Einkünfte von der Besteuerung auszunehmen, wenn sie aus Staaten stammen, mit denen Österreich kein darauf anwendbares Doppelbesteuerungsabkommen abgeschlossen hat und wenn sie im ausländischen Staat einer der österreichischen Einkommensteuer oder Körperschaftsteuer vergleichbaren Besteuerung unterliegen, deren Durchschnittsteuerbelastung mehr als 15% beträgt:

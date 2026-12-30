@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass die Wortfolge „von 1 000 Euro“ in § 121 Abs. 2 Fremdenpolizeigesetz 2005 verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 92/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007491) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-wortfolge-von-1-000-euro.md)
+Notice, first published BGBl. I Nr. 92/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007491) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-die-wortfolge-von-1-000-euro.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-wortfolge-von-1-000-euro.md)
 
 ## Art. 1 VfGH-Ausspruch, dass die Wortfolge „von 1 000 Euro“ in § 121 Abs. 2 Fremdenpolizeigesetz 2005 verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 21. September 2011, G 42/11-8, dem Bundeskanzler zugestellt am 11. Oktober 2011, zu Recht erkannt:

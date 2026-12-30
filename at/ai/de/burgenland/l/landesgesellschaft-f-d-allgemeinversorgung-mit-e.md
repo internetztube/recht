@@ -1,6 +1,6 @@
 # Landesgesellschaft f.d. Allgemeinversorgung mit elektrischer Energie (LANDESGESELLSCHAFT-F-D-ALLGEMEINVERSORGUNG-MIT-E)
 
-State law, first published LGBl. Nr. 20/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000037) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landesgesellschaft-f-d-allgemeinversorgung-mit-e.md)
+State law, first published LGBl. Nr. 20/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000037) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landesgesellschaft-f-d-allgemeinversorgung-mit-e.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landesgesellschaft-f-d-allgemeinversorgung-mit-e.md)
 
 ## § 1 LANDESGESELLSCHAFT-F-D-ALLGEMEINVERSORGUNG-MIT-E
 **§ 1**

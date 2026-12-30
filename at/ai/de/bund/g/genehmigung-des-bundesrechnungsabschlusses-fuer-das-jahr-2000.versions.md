@@ -1,0 +1,10 @@
+# Genehmigung des Bundesrechnungsabschlusses für das Jahr 2000: earlier versions
+
+[Genehmigung des Bundesrechnungsabschlusses für das Jahr 2000, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2000.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001700&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2001-12-12 (BGBl. I Nr. 141/2001): [Genehmigung des Bundesrechnungsabschlusses für das Jahr 2000 as it stood](https://raw.githubusercontent.com/internetztube/recht/4869ccee978f63408f6098e55a93694b5003834a/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2000.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

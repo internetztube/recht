@@ -1,6 +1,6 @@
 # EU-Informationsgesetz (EU-InfoG)
 
-Federal act, first published BGBl. I Nr. 113/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007573) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eu-infog.md)
+Federal act, first published BGBl. I Nr. 113/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007573) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eu-infog.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eu-infog.md)
 
 ## § 1 EU-InfoG
 § 1. (1) Um den Informationsfluss zwischen den jeweils zuständigen Bundesminister/innen und dem Nationalrat und dem Bundesrat zu optimieren, regelt dieses Bundesgesetz in Ausführung des Art. 23f Abs. 3 B-VG weitere Unterrichtungsverpflichtungen.

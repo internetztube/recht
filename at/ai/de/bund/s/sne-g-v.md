@@ -1,6 +1,6 @@
 # Systemnutzungsentgelte-Grundsatzverordnung (SNE-G-V)
 
-Ordinance, first published BGBl. II Nr. 299/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013314) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sne-g-v.md)
+Ordinance, first published BGBl. II Nr. 299/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013314) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sne-g-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sne-g-v.md)
 
 **Enacted changes:** § 6 (new from 2027-01-01), § 7 (new from 2027-01-01)
 

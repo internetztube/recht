@@ -1,6 +1,6 @@
 # Geschäftsordnung des Abfallwirtschaftsbeirates (GESCHAEFTSORDNUNG-DES-ABFALLWIRTSCHAFTSBEIRATES)
 
-State law, first published LGBl. Nr. 4/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000407) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftsordnung-des-abfallwirtschaftsbeirates.md)
+State law, first published LGBl. Nr. 4/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000407) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftsordnung-des-abfallwirtschaftsbeirates.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftsordnung-des-abfallwirtschaftsbeirates.md)
 
 ## § 1 GESCHAEFTSORDNUNG-DES-ABFALLWIRTSCHAFTSBEIRATES
 **§ 1**

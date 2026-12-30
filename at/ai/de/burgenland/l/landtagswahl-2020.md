@@ -1,6 +1,6 @@
 # Landtagswahl 2020 (LANDTAGSWAHL-2020)
 
-State law, first published LGBl. Nr. 78/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001236) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landtagswahl-2020.md)
+State law, first published LGBl. Nr. 78/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001236) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landtagswahl-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landtagswahl-2020.md)
 
 ## § 1 LANDTAGSWAHL-2020
 **§ 1**

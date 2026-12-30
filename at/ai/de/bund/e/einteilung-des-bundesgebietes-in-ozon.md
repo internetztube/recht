@@ -1,6 +1,6 @@
 # Einteilung des Bundesgebietes in Ozon-Überwachungsgebiete
 
-Ordinance, first published BGBl. Nr. 513/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010703) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einteilung-des-bundesgebietes-in-ozon.md)
+Ordinance, first published BGBl. Nr. 513/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010703) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einteilung-des-bundesgebietes-in-ozon.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einteilung-des-bundesgebietes-in-ozon.md)
 
 ## § 1 Einteilung des Bundesgebietes in Ozon-Überwachungsgebiete
 **Einteilung in Ozon-Überwachungsgebiete**

@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit. That is [VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft.md) (1 provisions); this file has 1.
 
-Notice, first published BGBl. II Nr. 304/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005961) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft-20005961.md)
+Notice, first published BGBl. II Nr. 304/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005961) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft-20005961.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft-20005961.md)
 
 ## Art. 1 VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 12. Juni 2008, G 11/08-13, V 301/08-13 und V 86-88/07-7, dem Bundesminister für Wirtschaft und Arbeit zugestellt am 10. Juli 2008, zu Recht erkannt:

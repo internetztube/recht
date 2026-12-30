@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass Bestimmungen der „Werbeverbotsrichtlinien'' gesetzwidrig waren und Bestimmungen der „Wettbewerbsrichtlinien“ aufgehoben werden
 
-Notice, first published BGBl. Nr. 623/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001211) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-bestimmungen-der.md)
+Notice, first published BGBl. Nr. 623/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001211) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-bestimmungen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-bestimmungen-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass Bestimmungen der „Werbeverbotsrichtlinien'' gesetzwidrig waren und Bestimmungen der „Wettbewerbsrichtlinien“ aufgehoben werden
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 24. Juni 1992, V 313/91-6, V 18/92-9, dem Bundesminister für wirtschaftliche Angelegenheiten zugestellt am 31. August 1992,

@@ -1,6 +1,6 @@
 # Rechtsstellung des Sekretariats des Wassenaar Arrangements in Österreich
 
-Federal act, first published BGBl. I Nr. 89/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001478) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtsstellung-des-sekretariats-des-wassenaar.md)
+Federal act, first published BGBl. I Nr. 89/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001478) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtsstellung-des-sekretariats-des-wassenaar.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtsstellung-des-sekretariats-des-wassenaar.md)
 
 ## § 1 Rechtsstellung des Sekretariats des Wassenaar Arrangements in Österreich
 § 1. Das Sekretariat des Informationsaustauschs über den Export von konventionellen Waffen und doppelverwendungsfähigen Gütern und Technologien (Wassenaar Arrangement) mit Sitz in Österreich hat in Österreich Rechtspersönlichkeit.

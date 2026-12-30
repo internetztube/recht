@@ -1,0 +1,10 @@
+# Grundwasser im Raume von Friesach: earlier versions
+
+[Grundwasser im Raume von Friesach, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundwasser-im-raume-von-friesach.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010309&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1963-03-22 (BGBl. Nr. 58/1963): [Grundwasser im Raume von Friesach as it stood](https://raw.githubusercontent.com/internetztube/recht/258cb9a54a008a850852e5acab2cc646ad88cd5a/at/law/de/bund/g/grundwasser-im-raume-von-friesach.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

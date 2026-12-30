@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Mörbisch am See aus dem Bereich der örtlichen Baupolizei (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1099)
 
-State law, first published LGBl. Nr. 20/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001099) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1099.md)
+State law, first published LGBl. Nr. 20/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001099) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1099.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1099.md)
 
 ## Art. 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1099
 - 1. Die Erteilung von Baubewilligungen und Benützungsbewilligungen in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist, die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

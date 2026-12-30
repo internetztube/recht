@@ -1,6 +1,6 @@
 # Ehrengeschenke-Verordnung BMKÖS
 
-Ordinance, first published BGBl. II Nr. 331/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011612) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ehrengeschenke-verordnung-bmkoes.md)
+Ordinance, first published BGBl. II Nr. 331/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011612) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ehrengeschenke-verordnung-bmkoes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ehrengeschenke-verordnung-bmkoes.md)
 
 ## § 1 Ehrengeschenke-Verordnung BMKÖS
 § 1. Vor Veräußerung bzw. Verwertung von Ehrengeschenken, die Bediensteten des Bundesministeriums für Kunst, Kultur, öffentlichen Dienst und Sport übergeben wurden, ist die Interne Revision zur Ermittlung des Verkehrswertes anzuhören. Eine Veräußerung der Ehrengeschenke ist zu veranlassen, sofern der Verkehrswert die zu erwartenden administrativen Kosten der Veräußerung übersteigt. Für Ehrengeschenke mit geringfügigem oder lediglich symbolischem Wert sind Verfügungen im Einzelfall zu treffen.

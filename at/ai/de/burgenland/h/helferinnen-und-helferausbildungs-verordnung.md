@@ -1,6 +1,6 @@
 # Burgenländische Helferinnen- und Helferausbildungs-Verordnung (HELFERINNEN-UND-HELFERAUSBILDUNGS-VERORDNUNG)
 
-State law, first published LGBl. Nr. 20/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001172) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/helferinnen-und-helferausbildungs-verordnung.md)
+State law, first published LGBl. Nr. 20/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001172) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/helferinnen-und-helferausbildungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/helferinnen-und-helferausbildungs-verordnung.md)
 
 ## § 1 HELFERINNEN-UND-HELFERAUSBILDUNGS-VERORDNUNG
 **§ 1**

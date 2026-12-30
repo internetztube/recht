@@ -1,6 +1,6 @@
 # Beantwortung der im BGBl. II Nr. 15/2003 kundgemachten Rechtsfrage gemäß § 26a VwGG
 
-Notice, first published BGBl. II Nr. 103/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003233) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beantwortung-der-im-bgbl-ii-nr-15-2003.md)
+Notice, first published BGBl. II Nr. 103/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003233) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beantwortung-der-im-bgbl-ii-nr-15-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beantwortung-der-im-bgbl-ii-nr-15-2003.md)
 
 ## Art. 1 Beantwortung der im BGBl. II Nr. 15/2003 kundgemachten Rechtsfrage gemäß § 26a VwGG
 Der Verwaltungsgerichtshof hat mit Erkenntnis vom 14. Jänner 2004, Zl. 2002/08/0202-18, gemäß § 26a des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2002, zu Recht erkannt:

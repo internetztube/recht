@@ -1,6 +1,6 @@
 # Gebarungsstatistik-VO 2014
 
-Ordinance, first published BGBl. II Nr. 345/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008640) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebarungsstatistik-vo-2014.md)
+Ordinance, first published BGBl. II Nr. 345/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008640) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebarungsstatistik-vo-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gebarungsstatistik-vo-2014.md)
 
 ## § 1 Gebarungsstatistik-VO 2014
 **Anordnung zur Erstellung der Statistik**

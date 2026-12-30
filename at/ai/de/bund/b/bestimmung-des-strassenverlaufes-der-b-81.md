@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 81 Bleiburger Straße im Bereich der Gemeinden Eberndorf und Globasnitz
 
-Ordinance, first published BGBl. Nr. 168/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011651) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-81.md)
+Ordinance, first published BGBl. Nr. 168/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011651) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-81.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-81.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 81 Bleiburger Straße im Bereich der Gemeinden Eberndorf und Globasnitz
 Der Straßenverlauf eines Abschnittes der B 81 Bleiburger Straße wird im Bereich der Gemeinden Eberndorf und Globasnitz wie folgt bestimmt:

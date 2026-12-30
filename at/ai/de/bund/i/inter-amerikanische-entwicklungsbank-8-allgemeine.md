@@ -1,6 +1,6 @@
 # Inter-Amerikanische Entwicklungsbank - 8. allgemeine Mittelerhöhung
 
-Federal act, first published BGBl. Nr. 384/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004983) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inter-amerikanische-entwicklungsbank-8-allgemeine.md)
+Federal act, first published BGBl. Nr. 384/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004983) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inter-amerikanische-entwicklungsbank-8-allgemeine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inter-amerikanische-entwicklungsbank-8-allgemeine.md)
 
 ## § 1 Inter-Amerikanische Entwicklungsbank - 8. allgemeine Mittelerhöhung
 § 1. Der Bund übernimmt im Rahmen der 8. allgemeinen Mittelerhöhung der Inter-Amerikanischen Entwicklungsbank einen Höchstbetrag von 9 313 zusätzlichen Kapitalanteilen der Inter-Amerikanischen Entwicklungsbank in Höhe von je 10 000 US-Dollar mit dem Gewicht und Feingehalt vom 1. Jänner 1959 und erhöht seinen Beitrag zum Fonds für Sondergeschäfte um einen Höchstbetrag von 56 596 883,64 Schilling.

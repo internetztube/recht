@@ -1,6 +1,6 @@
 # Burgenländisches Landwirtschaftliches Schulgesetz (LANDWIRTSCHAFTLICHES-SCHULGESETZ)
 
-State law, first published LGBl. Nr. 30/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000175) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landwirtschaftliches-schulgesetz.md)
+State law, first published LGBl. Nr. 30/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000175) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landwirtschaftliches-schulgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landwirtschaftliches-schulgesetz.md)
 
 Open the part you need:
 

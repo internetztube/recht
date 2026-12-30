@@ -1,6 +1,6 @@
 # Dienstabzeichen und Dienstausweis, Bgld. Kurzparkzonengebührengesetz (DIENSTABZEICHEN-UND-DIENSTAUSWEIS-BGLD-KURZPARKZ)
 
-State law, first published LGBl. Nr. 40/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000336) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/d/dienstabzeichen-und-dienstausweis-bgld-kurzparkz.md)
+State law, first published LGBl. Nr. 40/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000336) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/d/dienstabzeichen-und-dienstausweis-bgld-kurzparkz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/d/dienstabzeichen-und-dienstausweis-bgld-kurzparkz.md)
 
 ## § 1 DIENSTABZEICHEN-UND-DIENSTAUSWEIS-BGLD-KURZPARKZ
 **§ 1**

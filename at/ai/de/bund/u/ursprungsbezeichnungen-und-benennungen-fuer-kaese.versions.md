@@ -1,0 +1,10 @@
+# Ursprungsbezeichnungen und Benennungen für Käse - Kündigung: earlier versions
+
+[Ursprungsbezeichnungen und Benennungen für Käse - Kündigung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ursprungsbezeichnungen-und-benennungen-fuer-kaese.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003328&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1995-04-20 (BGBl. Nr. 269/1995): [Ursprungsbezeichnungen und Benennungen für Käse - Kündigung as it stood](https://raw.githubusercontent.com/internetztube/recht/4fc81666d5bfbb9dd4fe930a770a52e8e036e652/at/law/de/bund/u/ursprungsbezeichnungen-und-benennungen-fuer-kaese.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Standesregeln für Tankstellenbetreiber über den Zeitpunkt der Preisauszeichnung für Treibstoffe bei Tankstellen
 
-Ordinance, first published BGBl. II Nr. 484/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007082) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/standesregeln-fuer-tankstellenbetreiber-ueber-den.md)
+Ordinance, first published BGBl. II Nr. 484/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007082) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standesregeln-fuer-tankstellenbetreiber-ueber-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/standesregeln-fuer-tankstellenbetreiber-ueber-den.md)
 
 **Enacted changes:** § 1 (until 2028-12-31), § 2 (until 2028-12-31)
 

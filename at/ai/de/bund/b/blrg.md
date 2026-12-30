@@ -1,6 +1,6 @@
 # Bundesluftreinhaltegesetz (BLRG)
 
-Federal act, first published BGBl. I Nr. 137/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002155) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/blrg.md)
+Federal act, first published BGBl. I Nr. 137/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002155) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/blrg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/blrg.md)
 
 ## § 1 BLRG
 **Ziel des Gesetzes**

@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Piringsdorf und Steinberg a. d. Rabnitz (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-PIRINGSD)
 
-State law, first published LGBl. Nr. 22/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000474) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-piringsd.md)
+State law, first published LGBl. Nr. 22/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000474) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-piringsd.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-piringsd.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-PIRINGSD
 **§ 1**

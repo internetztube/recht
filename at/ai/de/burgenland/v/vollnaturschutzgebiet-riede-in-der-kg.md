@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Riede in der KG. Hagensdorf und Ried „Auwald“ (teilweise) in der KG. Luising (VOLLNATURSCHUTZGEBIET-RIEDE-IN-DER-KG)
 
-State law, first published LGBl. Nr. 21/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000553) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-riede-in-der-kg.md)
+State law, first published LGBl. Nr. 21/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000553) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-riede-in-der-kg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-riede-in-der-kg.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-RIEDE-IN-DER-KG
 **§ 1**

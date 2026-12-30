@@ -1,6 +1,6 @@
 # ADR - Widerruf von 3 Vereinbarungen zwischen Belgien und Österreich
 
-Notice, first published BGBl. III Nr. 62/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012758) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-3-vereinbarungen-zwischen-belgien.md)
+Notice, first published BGBl. III Nr. 62/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012758) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-3-vereinbarungen-zwischen-belgien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-3-vereinbarungen-zwischen-belgien.md)
 
 ## Art. 1 ADR - Widerruf von 3 Vereinbarungen zwischen Belgien und Österreich
 Die Vereinbarungen zwischen dem Verkehrsminister bzw. der für das ADR zuständigen Behörde des Königreiches Belgien und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich

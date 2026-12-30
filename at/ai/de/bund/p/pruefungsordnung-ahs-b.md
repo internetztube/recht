@@ -1,6 +1,6 @@
 # Prüfungsordnung AHS-B
 
-Ordinance, first published BGBl. II Nr. 54/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009819) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefungsordnung-ahs-b.md)
+Ordinance, first published BGBl. II Nr. 54/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009819) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungsordnung-ahs-b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefungsordnung-ahs-b.md)
 
 **Enacted changes:** § 2 (new from 2029-09-01), § 19 (new from 2029-09-01)
 

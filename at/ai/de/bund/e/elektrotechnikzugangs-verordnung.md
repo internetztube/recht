@@ -1,6 +1,6 @@
 # Elektrotechnikzugangs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 41/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002433) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektrotechnikzugangs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 41/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002433) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektrotechnikzugangs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektrotechnikzugangs-verordnung.md)
 
 ## § 1 Elektrotechnikzugangs-Verordnung
 **Zugangsvoraussetzungen**
@@ -34,7 +34,7 @@ Ordinance, first published BGBl. II Nr. 41/2003. [in force today (official)](htt
 - 4. der erfolgreiche Besuch einer nicht in Z 2 angeführten Schule, deren schwerpunktmäßige Ausbildung im Bereich der elektrischen Energietechnik liegt.
 Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102599)
 Decisions (1 of 1):
-- [VwGH 2010/04/0114](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/09/JWT_2010040114_20120925X00.md) 2012-09-25: Begründung Mit dem angefochtenen Bescheid wurde im Instanzenzug gemäß § 66 Abs. 4 AVG und den §§ 18, 19 GewO 1994 sowie § 1 Elektrotechnikzugangs-Verordnung festgestellt, dass die individuelle Befähigung des Beschwerdeführers für das Gewerbe "Elektrotechnik" nicht vorliege.
+- [VwGH 2010/04/0114](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/09/JWT_2010040114_20120925X00.md) 2012-09-25: Begründung Mit dem angefochtenen Bescheid wurde im Instanzenzug gemäß § 66 Abs. 4 AVG und den §§ 18, 19 GewO 1994 sowie § 1 Elektrotechnikzugangs-Verordnung festgestellt, dass die individuelle Befähigung des Beschwerdeführers für das …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Elektrotechnikzugangs-Verordnung%20%C2%A71)
 
 ## § 2 Elektrotechnikzugangs-Verordnung

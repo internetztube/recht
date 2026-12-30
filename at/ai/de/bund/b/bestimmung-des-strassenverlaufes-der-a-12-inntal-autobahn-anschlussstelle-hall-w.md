@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlußstelle Hall/West im Bereich der Gemeinden Ampass und Hall in Tirol
 
-Ordinance, first published BGBl. Nr. 853/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012230) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-hall-w.md)
+Ordinance, first published BGBl. Nr. 853/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012230) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-hall-w.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-hall-w.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlußstelle Hall/West im Bereich der Gemeinden Ampass und Hall in Tirol
 Die Anschlußstelle Hall/West der A 12 Inntal Autobahn wird im Bereich der Gemeinden Ampass und Hall in Tirol wie folgt bestimmt:

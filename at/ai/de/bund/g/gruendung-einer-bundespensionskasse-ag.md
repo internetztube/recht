@@ -1,6 +1,6 @@
 # Gründung einer Bundespensionskasse AG
 
-Federal act, first published BGBl. I Nr. 127/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008057) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gruendung-einer-bundespensionskasse-ag.md)
+Federal act, first published BGBl. I Nr. 127/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008057) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gruendung-einer-bundespensionskasse-ag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gruendung-einer-bundespensionskasse-ag.md)
 
 ## § 1 Gründung einer Bundespensionskasse AG
 **Organisation und Aufgaben der Bundespensionskasse AG**

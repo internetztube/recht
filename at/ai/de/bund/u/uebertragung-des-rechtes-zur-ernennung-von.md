@@ -1,6 +1,6 @@
 # Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz
 
-Ordinance, first published BGBl. II Nr. 202/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004153) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von.md)
+Ordinance, first published BGBl. II Nr. 202/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004153) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von.md)
 
 ## § 2 Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von Dienstbehörden erster Instanz
 § 2. (1) Den Landespolizeidirektoren wird das Recht zur Ernennung von Bundesbeamten auf die in Abs. 2 genannten Planstellen übertragen.

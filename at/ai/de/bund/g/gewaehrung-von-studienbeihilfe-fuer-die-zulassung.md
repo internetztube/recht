@@ -1,6 +1,6 @@
 # Gewährung von Studienbeihilfe für die Zulassung zu einem Fachhochschul-Bachelorstudiengang
 
-Ordinance, first published BGBl. II Nr. 247/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008945) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-von-studienbeihilfe-fuer-die-zulassung.md)
+Ordinance, first published BGBl. II Nr. 247/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008945) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-von-studienbeihilfe-fuer-die-zulassung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-von-studienbeihilfe-fuer-die-zulassung.md)
 
 ## § 1 Gewährung von Studienbeihilfe für die Zulassung zu einem Fachhochschul-Bachelorstudiengang
 **Gleichstellung**

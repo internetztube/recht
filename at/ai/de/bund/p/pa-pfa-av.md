@@ -1,6 +1,6 @@
 # Pflegeassistenzberufe-Ausbildungsverordnung (PA-PFA-AV)
 
-Ordinance, first published BGBl. II Nr. 301/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009672) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pa-pfa-av.md)
+Ordinance, first published BGBl. II Nr. 301/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009672) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pa-pfa-av.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pa-pfa-av.md)
 
 Open the part you need:
 

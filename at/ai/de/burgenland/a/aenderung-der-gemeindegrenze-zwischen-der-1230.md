@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen der Gemeinde Weiden bei Rechnitz und der Stadtgemeinde Stadtschlaining (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1230)
 
-State law, first published LGBl. Nr. 62/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001230) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1230.md)
+State law, first published LGBl. Nr. 62/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001230) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1230.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1230.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1230
 **§ 1**

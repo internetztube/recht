@@ -1,6 +1,6 @@
 # Steiermärkische Gemeindevermittlungsämter
 
-Federal act, first published LGuVBlStmk. Nr. 23/1915. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010864) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steiermaerkische-gemeindevermittlungsaemter.md)
+Federal act, first published LGuVBlStmk. Nr. 23/1915. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010864) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steiermaerkische-gemeindevermittlungsaemter.md)
 
 ## § 0 Steiermärkische Gemeindevermittlungsämter
 *No text in this corpus, open it in RIS.*

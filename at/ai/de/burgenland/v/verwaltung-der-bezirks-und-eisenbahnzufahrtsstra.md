@@ -1,6 +1,6 @@
 # Verwaltung der Bezirks- und Eisenbahnzufahrtsstraßen (VERWALTUNG-DER-BEZIRKS-UND-EISENBAHNZUFAHRTSSTRA)
 
-State law, first published LGBl. Nr. 43/1928. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000010) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verwaltung-der-bezirks-und-eisenbahnzufahrtsstra.md)
+State law, first published LGBl. Nr. 43/1928. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000010) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltung-der-bezirks-und-eisenbahnzufahrtsstra.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verwaltung-der-bezirks-und-eisenbahnzufahrtsstra.md)
 
 ## § 1 VERWALTUNG-DER-BEZIRKS-UND-EISENBAHNZUFAHRTSSTRA
 **§ 1**

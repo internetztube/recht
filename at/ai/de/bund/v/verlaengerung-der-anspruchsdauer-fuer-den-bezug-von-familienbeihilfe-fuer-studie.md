@@ -1,6 +1,6 @@
 # Verlängerung der Anspruchsdauer für den Bezug von Familienbeihilfe für Studierendenvertreterinnen und Studierendenvertreter
 
-Ordinance, first published BGBl. II Nr. 263/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009279) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-anspruchsdauer-fuer-den-bezug-von-familienbeihilfe-fuer-studie.md)
+Ordinance, first published BGBl. II Nr. 263/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009279) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-anspruchsdauer-fuer-den-bezug-von-familienbeihilfe-fuer-studie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-der-anspruchsdauer-fuer-den-bezug-von-familienbeihilfe-fuer-studie.md)
 
 ## § 1 Verlängerung der Anspruchsdauer für den Bezug von Familienbeihilfe für Studierendenvertreterinnen und Studierendenvertreter
 **Verlängerung der höchstzulässigen Studienzeit**

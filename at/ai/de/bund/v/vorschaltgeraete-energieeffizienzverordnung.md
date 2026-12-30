@@ -1,6 +1,6 @@
 # Vorschaltgeräte-Energieeffizienzverordnung
 
-Ordinance, first published BGBl. II Nr. 210/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001354) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorschaltgeraete-energieeffizienzverordnung.md)
+Ordinance, first published BGBl. II Nr. 210/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001354) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorschaltgeraete-energieeffizienzverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorschaltgeraete-energieeffizienzverordnung.md)
 
 ## § 1 Vorschaltgeräte-Energieeffizienzverordnung
 **Zweck**

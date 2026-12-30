@@ -1,6 +1,6 @@
 # Tabak zum Erhitzen – Beförderungsverordnung 2019
 
-Ordinance, first published BGBl. II Nr. 206/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010716) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tabak-zum-erhitzen-befoerderungsverordnung-2019.md)
+Ordinance, first published BGBl. II Nr. 206/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010716) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tabak-zum-erhitzen-befoerderungsverordnung-2019.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tabak-zum-erhitzen-befoerderungsverordnung-2019.md)
 
 ## § 1 Tabak zum Erhitzen – Beförderungsverordnung 2019
 § 1. In der Anzeige gemäß § 27 Abs. 3 Tabaksteuergesetz 1995 sind ergänzend zu § 27 Abs. 4 Tabaksteuergesetz 1995 für Tabak zum Erhitzen gemäß § 2 Z 4 Tabaksteuergesetz 1995 die Produktbezeichnung und die enthaltenen Tabakmengen in Kilogramm je Sendung und Gramm je Verpackungseinheit anzugeben.

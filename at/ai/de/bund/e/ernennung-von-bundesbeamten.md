@@ -1,6 +1,6 @@
 # Ernennung von Bundesbeamten
 
-Other, first published BGBl. Nr. 54/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001378) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ernennung-von-bundesbeamten.md)
+Other, first published BGBl. Nr. 54/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001378) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ernennung-von-bundesbeamten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ernennung-von-bundesbeamten.md)
 
 ## Art. 1 Ernennung von Bundesbeamten
 **Artikel I**

@@ -1,6 +1,6 @@
 # Apothekerkammergesetz 2001
 
-Federal act, first published BGBl. I Nr. 111/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apothekerkammergesetz-2001.md)
+Federal act, first published BGBl. I Nr. 111/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001533) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apothekerkammergesetz-2001.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/apothekerkammergesetz-2001.md)
 
 Open the part you need:
 

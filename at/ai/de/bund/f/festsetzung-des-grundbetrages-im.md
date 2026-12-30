@@ -1,6 +1,6 @@
 # Festsetzung des Grundbetrages im Auslandseinsatzpräsenzdienst
 
-Ordinance, first published BGBl. II Nr. 366/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012780) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-grundbetrages-im.md)
+Ordinance, first published BGBl. II Nr. 366/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012780) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-grundbetrages-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-grundbetrages-im.md)
 
 ## § 1 Festsetzung des Grundbetrages im Auslandseinsatzpräsenzdienst
 § 1. (1) Die Höhe des für einen Kalendermonat gebührenden Grundbetrages wird durch einen Hundertsatz des Referenzbetrages nach § 3 Abs. 4 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 143/2024, wie folgt festgesetzt:

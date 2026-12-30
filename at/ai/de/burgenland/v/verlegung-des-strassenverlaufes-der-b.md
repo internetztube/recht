@@ -1,6 +1,6 @@
 # Verlegung des Straßenverlaufes der B 57 Güssinger Straße (VERLEGUNG-DES-STRASSENVERLAUFES-DER-B)
 
-State law, first published LGBl. Nr. 23/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlegung-des-strassenverlaufes-der-b.md)
+State law, first published LGBl. Nr. 23/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001213) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlegung-des-strassenverlaufes-der-b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlegung-des-strassenverlaufes-der-b.md)
 
 ## § 1 VERLEGUNG-DES-STRASSENVERLAUFES-DER-B
 **§ 1**

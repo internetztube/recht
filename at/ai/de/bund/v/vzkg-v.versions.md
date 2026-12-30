@@ -1,0 +1,10 @@
+# Festlegung von Gruppen sozial oder wirtschaftlich besonders schutzbedürftiger Verbraucher: earlier versions
+
+[VZKG-V, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vzkg-v.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009635&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2016-09-18 (BGBl. II Nr. 255/2016): [VZKG-V as it stood](https://raw.githubusercontent.com/internetztube/recht/5bb0515ebfd63a0ef3107ae63892c5e25b849924/at/law/de/bund/v/vzkg-v.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

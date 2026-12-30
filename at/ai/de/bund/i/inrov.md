@@ -1,6 +1,6 @@
 # Zuerkennung der Rechtsstellung einer Internationalen Nichtregierungsorganisation oder einer Quasi-Internationalen Organisation an Nichtregierungsorganisationen (INROV)
 
-Ordinance, first published BGBl. II Nr. 593/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011772) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inrov.md)
+Ordinance, first published BGBl. II Nr. 593/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011772) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inrov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inrov.md)
 
 ## § 1 INROV
 **Internationale Nichtregierungsorganisationen**

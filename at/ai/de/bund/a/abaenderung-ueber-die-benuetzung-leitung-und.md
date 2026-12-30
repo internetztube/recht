@@ -1,6 +1,6 @@
 # Abänderung über die Benützung, Leitung und Abwehr der Gewässer (Wasserrechtsgesetz)
 
-Federal act, first published LGVBlSbg. Nr. 28/1920. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010182) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abaenderung-ueber-die-benuetzung-leitung-und.md)
+Federal act, first published LGVBlSbg. Nr. 28/1920. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010182) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abaenderung-ueber-die-benuetzung-leitung-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abaenderung-ueber-die-benuetzung-leitung-und.md)
 
 ## § 1 Abänderung über die Benützung, Leitung und Abwehr der Gewässer (Wasserrechtsgesetz)
 **§ 1.**

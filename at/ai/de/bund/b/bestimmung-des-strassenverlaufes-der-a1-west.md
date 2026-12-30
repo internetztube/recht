@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A1 West Autobahn – Anschlußstelle Salzburg/Mitte (Umbau) und der B 155 Münchener Straße im Bereich der Stadt Salzburg
 
-Ordinance, first published BGBl. II Nr. 106/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012873) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a1-west.md)
+Ordinance, first published BGBl. II Nr. 106/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012873) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a1-west.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a1-west.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A1 West Autobahn – Anschlußstelle Salzburg/Mitte (Umbau) und der B 155 Münchener Straße im Bereich der Stadt Salzburg
 - 1. Die Anschlußstelle Salzburg/Mitte der A 1 West Autobahn wird im Bereich der Stadt Salzburg wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 5 Abs. 5 des Kinderbetreuungsgeldgesetzes verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 21/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005322) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-5-abs-5-des.md)
+Notice, first published BGBl. I Nr. 21/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005322) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-5-abs-5-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-5-abs-5-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 5 Abs. 5 des Kinderbetreuungsgeldgesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 15. März 2007, G 81/06-9, G 85/06-9, dem Bundeskanzler zugestellt am 19. April 2007, zu Recht erkannt:

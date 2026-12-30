@@ -1,6 +1,6 @@
 # Mineralwasser- und Quellwasserverordnung
 
-Ordinance, first published BGBl. II Nr. 309/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000003) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mineralwasser-und-quellwasserverordnung.md)
+Ordinance, first published BGBl. II Nr. 309/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000003) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mineralwasser-und-quellwasserverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mineralwasser-und-quellwasserverordnung.md)
 
 Open the part you need:
 

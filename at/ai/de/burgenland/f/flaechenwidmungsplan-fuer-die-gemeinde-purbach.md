@@ -1,6 +1,6 @@
 # Flächenwidmungsplan für die Gemeinde Purbach, Ersatzvornahme (FLAECHENWIDMUNGSPLAN-FUER-DIE-GEMEINDE-PURBACH)
 
-State law, first published LGBl. Nr. 15/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000155) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/flaechenwidmungsplan-fuer-die-gemeinde-purbach.md)
+State law, first published LGBl. Nr. 15/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000155) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flaechenwidmungsplan-fuer-die-gemeinde-purbach.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/flaechenwidmungsplan-fuer-die-gemeinde-purbach.md)
 
 ## § 1 FLAECHENWIDMUNGSPLAN-FUER-DIE-GEMEINDE-PURBACH
 **§ 1**

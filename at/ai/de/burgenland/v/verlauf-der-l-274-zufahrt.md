@@ -1,6 +1,6 @@
 # Verlauf der L 274 Zufahrt Krankenhaus Oberwart (VERLAUF-DER-L-274-ZUFAHRT)
 
-State law, first published LGBl. Nr. 37/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001364) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlauf-der-l-274-zufahrt.md)
+State law, first published LGBl. Nr. 37/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001364) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlauf-der-l-274-zufahrt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlauf-der-l-274-zufahrt.md)
 
 ## § 1 VERLAUF-DER-L-274-ZUFAHRT
 **§ 1**

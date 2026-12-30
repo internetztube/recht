@@ -1,6 +1,6 @@
 # Beschaffungscontrolling-Verordnung
 
-Ordinance, first published BGBl. II Nr. 398/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002901) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschaffungscontrolling-verordnung.md)
+Ordinance, first published BGBl. II Nr. 398/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002901) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschaffungscontrolling-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschaffungscontrolling-verordnung.md)
 
 ## § 1 Beschaffungscontrolling-Verordnung
 **Ziele und Aufgaben**

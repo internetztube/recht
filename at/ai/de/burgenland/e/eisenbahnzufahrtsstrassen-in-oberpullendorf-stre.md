@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraßen in Oberpullendorf, Strem, Urbersdorf und Rattersdorf-Liebing, Auflassung (EISENBAHNZUFAHRTSSTRASSEN-IN-OBERPULLENDORF-STRE)
 
-State law, first published LGBl. Nr. 63/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000901) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrassen-in-oberpullendorf-stre.md)
+State law, first published LGBl. Nr. 63/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000901) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrassen-in-oberpullendorf-stre.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrassen-in-oberpullendorf-stre.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSEN-IN-OBERPULLENDORF-STRE
 **§ 1**

@@ -1,6 +1,6 @@
 # Durchführung von befristeten Sondermaßnahmen zur Stützung des Sektors Obst und Gemüse
 
-Ordinance, first published BGBl. II Nr. 210/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007343) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-von-befristeten-sondermassnahmen-zur.md)
+Ordinance, first published BGBl. II Nr. 210/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007343) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-von-befristeten-sondermassnahmen-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-von-befristeten-sondermassnahmen-zur.md)
 
 ## § 1 Durchführung von befristeten Sondermaßnahmen zur Stützung des Sektors Obst und Gemüse
 **Anwendungsbereich**

@@ -1,6 +1,6 @@
 # Untersagung der Benützung von Privatschlachtstätten (UNTERSAGUNG-DER-BENUETZUNG-VON-PRIVATSCHLACHTSTA)
 
-State law, first published LGBl. Nr. 1/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000050) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/untersagung-der-benuetzung-von-privatschlachtsta.md)
+State law, first published LGBl. Nr. 1/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000050) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/untersagung-der-benuetzung-von-privatschlachtsta.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/untersagung-der-benuetzung-von-privatschlachtsta.md)
 
 ## § 1 UNTERSAGUNG-DER-BENUETZUNG-VON-PRIVATSCHLACHTSTA
 **§ 1**

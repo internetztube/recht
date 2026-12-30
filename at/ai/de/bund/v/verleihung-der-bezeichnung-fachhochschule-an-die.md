@@ -1,6 +1,6 @@
 # Verleihung der Bezeichnung „Fachhochschule“ an die „Wiener Neustädter Bildungs- und Forschungs-Gesellschaft m. b. H.“
 
-Ordinance, first published BGBl. II Nr. 302/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010141) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die.md)
+Ordinance, first published BGBl. II Nr. 302/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010141) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die.md)
 
 ## § 1 Verleihung der Bezeichnung „Fachhochschule“ an die „Wiener Neustädter Bildungs- und Forschungs-Gesellschaft m. b. H.“
 § 1. Der „Wiener Neustädter Bildungs- und Forschungs-Gesellschaft m. b. H.“ wird in ihrer Eigenschaft als Einrichtung zur Durchführung von Fachhochschul-Studiengängen die Berechtigung verliehen, die Bezeichnung „Fachhochschule“ (abgekürzt „FHS“) zu führen.

@@ -1,6 +1,6 @@
 # Schutz der Bediensteten vor der Gefährdung durch Lärm und Vibrationen ((L-VOLV 2010))
 
-State law, first published LGBl. Nr. 57/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000806) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/l-volv-2010.md)
+State law, first published LGBl. Nr. 57/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000806) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-volv-2010.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/l-volv-2010.md)
 
 ## § 1 (L-VOLV 2010)
 **§1**

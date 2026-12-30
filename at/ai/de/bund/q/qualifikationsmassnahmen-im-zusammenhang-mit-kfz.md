@@ -1,6 +1,6 @@
 # Qualifikationsmaßnahmen im Zusammenhang mit KFZ-Klimaanlagen
 
-Ordinance, first published BGBl. II Nr. 234/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006847) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/q/qualifikationsmassnahmen-im-zusammenhang-mit-kfz.md)
+Ordinance, first published BGBl. II Nr. 234/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006847) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/q/qualifikationsmassnahmen-im-zusammenhang-mit-kfz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/q/qualifikationsmassnahmen-im-zusammenhang-mit-kfz.md)
 
 ## § 1 Qualifikationsmaßnahmen im Zusammenhang mit KFZ-Klimaanlagen
 **Regelungsbereich**

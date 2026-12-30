@@ -1,6 +1,6 @@
 # Verteilungsgesetz Bulgarien
 
-Federal act, first published BGBl. Nr. 129/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000390) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verteilungsgesetz-bulgarien.md)
+Federal act, first published BGBl. Nr. 129/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000390) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-bulgarien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verteilungsgesetz-bulgarien.md)
 
 Open the part you need:
 

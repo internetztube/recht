@@ -1,6 +1,6 @@
 # Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen des Vereinigten Königreiches von Großbritannien und Nordirland
 
-Notice, first published BGBl. Nr. 23/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010344) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zugunsten-der.md)
+Notice, first published BGBl. Nr. 23/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010344) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zugunsten-der.md)
 
 ## § 0 Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen des Vereinigten Königreiches von Großbritannien und Nordirland
 *No text in this corpus, open it in RIS.*

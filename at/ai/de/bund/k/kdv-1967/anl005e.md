@@ -1,6 +1,6 @@
 # KDV 1967, Anl. 5e
 
-[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [previous: Anl. 4c to Anl. 5d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl004c_anl005d.md) · [next: Anl. 7 to Anl. 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl007_anl010.md)
+[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [earlier versions (164)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.versions.md) · [previous: Anl. 4c to Anl. 5d](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl004c_anl005d.md) · [next: Anl. 7 to Anl. 10](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl007_anl010.md)
 
 ## Anl. 5e KDV 1967
 **Anlage 5e (zu § 25d)**

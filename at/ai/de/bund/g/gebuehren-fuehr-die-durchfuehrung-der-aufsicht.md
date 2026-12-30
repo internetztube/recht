@@ -1,6 +1,6 @@
 # Gebühren führ die Durchführung der Aufsicht über unabhängige Prüfeinrichtungen und EinzelprüferInnen
 
-Ordinance, first published BGBl. II Nr. 83/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005717) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebuehren-fuehr-die-durchfuehrung-der-aufsicht.md)
+Ordinance, first published BGBl. II Nr. 83/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005717) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehren-fuehr-die-durchfuehrung-der-aufsicht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gebuehren-fuehr-die-durchfuehrung-der-aufsicht.md)
 
 ## § 1 Gebühren führ die Durchführung der Aufsicht über unabhängige Prüfeinrichtungen und EinzelprüferInnen
 § 1. Für jede Überprüfung gemäß § 10b des Emissionszertifikategesetzes (EZG), BGBl. I Nr. 46/2004 idgF, im Zusammenhang mit der Aufsicht über unabhängige Prüfeinrichtungen gemäß § 10 EZG sind, wenn sie nicht die Entziehung der Zulassung nach sich zieht, zu entrichten:

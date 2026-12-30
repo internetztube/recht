@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass die Verordnung der Bezirkshauptmannschaft Bruck an der Leitha vom 2. Dezember 2019 gesetzwidrig aufgehoben wird
 
-Notice, first published BGBl. II Nr. 352/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011255) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-verordnung-der-bezirkshauptmannschaft-bruck-an-der-leith.md)
+Notice, first published BGBl. II Nr. 352/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011255) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-die-verordnung-der-bezirkshauptmannschaft-bruck-an-der-leith.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-verordnung-der-bezirkshauptmannschaft-bruck-an-der-leith.md)
 
 ## Art. 1 VfGH-Ausspruch, dass die Verordnung der Bezirkshauptmannschaft Bruck an der Leitha vom 2. Dezember 2019 gesetzwidrig aufgehoben wird
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 23. Juni 2020, G 130/2020-14, V 327/2020-14, zu Recht erkannt:

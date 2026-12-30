@@ -1,6 +1,6 @@
 # Privatschulgesetz
 
-Federal act, first published BGBl. Nr. 244/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009266) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/privatschulgesetz.md)
+Federal act, first published BGBl. Nr. 244/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009266) · [earlier versions (30)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privatschulgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/privatschulgesetz.md)
 
 **Enacted changes:** § 1 (new from 2027-01-01), § 2 (new from 2027-01-01), § 3 (new from 2027-01-01), § 4 (new from 2027-01-01), § 5 (new from 2027-01-01), § 7 (new from 2027-01-01), § 8 (new from 2027-01-01), § 10 (new from 2027-01-01), § 11 (new from 2027-01-01), § 12 (new from 2027-01-01), § 15 (new from 2027-01-01), § 16 (new from 2027-01-01), § 23 (new from 2027-01-01), § 24 (new from 2027-01-01), § 27 (new from 2027-01-01), § 27b (new from 2027-01-01), § 30 (new from 2027-01-01)
 

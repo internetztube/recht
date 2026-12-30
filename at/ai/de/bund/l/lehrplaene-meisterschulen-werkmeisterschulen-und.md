@@ -1,6 +1,6 @@
 # Lehrpläne – Meisterschulen, Werkmeisterschulen und Bauhandwerkerschulen
 
-Ordinance, first published BGBl. II Nr. 256/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005911) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-meisterschulen-werkmeisterschulen-und.md)
+Ordinance, first published BGBl. II Nr. 256/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005911) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-meisterschulen-werkmeisterschulen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-meisterschulen-werkmeisterschulen-und.md)
 
 Open the part you need:
 

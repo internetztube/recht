@@ -1,6 +1,6 @@
 # Gewebevigilanzverordnung (GVVO)
 
-Ordinance, first published BGBl. II Nr. 190/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005844) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gvvo.md)
+Ordinance, first published BGBl. II Nr. 190/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005844) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gvvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gvvo.md)
 
 ## § 1 GVVO
 **Geltungsbereich**

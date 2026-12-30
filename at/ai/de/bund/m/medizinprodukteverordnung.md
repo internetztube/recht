@@ -1,6 +1,6 @@
 # Medizinprodukteverordnung
 
-Ordinance, first published BGBl. II Nr. 129/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002557) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/medizinprodukteverordnung.md)
+Ordinance, first published BGBl. II Nr. 129/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002557) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medizinprodukteverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/medizinprodukteverordnung.md)
 
 ## § 1 Medizinprodukteverordnung
 § 1. (1) Die fachliche Qualifikation zum Gewerbe der Herstellung und Aufbereitung sowie Vermietung von Medizinprodukten, soweit diese Tätigkeiten nicht unter ein anderes reglementiertes Gewerbe fallen, und Handel mit sowie Vermietung von Medizinprodukten (§ 94 Z 33 GewO 1994) wird durch die erfolgreich abgelegte Befähigungsprüfung erfüllt.

@@ -1,6 +1,6 @@
 # Finanzstrafzusammenarbeitsgesetz (FinStrZG)
 
-Federal act, first published BGBl. I Nr. 105/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009041) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/finstrzg.md)
+Federal act, first published BGBl. I Nr. 105/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009041) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/finstrzg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/finstrzg.md)
 
 Open the part you need:
 

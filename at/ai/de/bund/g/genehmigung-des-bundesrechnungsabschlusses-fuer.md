@@ -1,6 +1,6 @@
 # Genehmigung des Bundesrechnungsabschlusses für das Jahr 1993
 
-Federal act, first published BGBl. Nr. 211/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004959) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer.md)
+Federal act, first published BGBl. Nr. 211/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004959) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer.md)
 
 ## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 1993
 Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluß für das Jahr 1993 wird die Genehmigung erteilt.

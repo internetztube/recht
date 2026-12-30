@@ -1,6 +1,6 @@
 # Wertpapierfirmen-Stammdatenmeldeverordnung (WPF-StDMV)
 
-Ordinance, first published BGBl. II Nr. 17/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012160) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wpf-stdmv.md)
+Ordinance, first published BGBl. II Nr. 17/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012160) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wpf-stdmv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wpf-stdmv.md)
 
 ## § 1 WPF-StDMV
 **1. Abschnitt**

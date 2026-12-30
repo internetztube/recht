@@ -1,0 +1,10 @@
+# Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut: earlier versions
+
+[Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begrenzung-von-emissionen-aus-aufbereitungsanlagen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007315&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1993-08-01 (BGBl. Nr. 489/1993): [Begrenzung von Emissionen aus Aufbereitungsanlagen für bituminöses Mischgut as it stood](https://raw.githubusercontent.com/internetztube/recht/e7edd22598093358d18b4a8ea5a3daf9d144e2a6/at/law/de/bund/b/begrenzung-von-emissionen-aus-aufbereitungsanlagen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

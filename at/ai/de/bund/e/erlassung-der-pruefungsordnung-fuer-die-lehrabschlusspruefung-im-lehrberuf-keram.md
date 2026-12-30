@@ -1,6 +1,6 @@
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 
-Ordinance, first published BGBl. Nr. 662/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006385) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-keram.md)
+Ordinance, first published BGBl. Nr. 662/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006385) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-keram.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-keram.md)
 
 ## § 1 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Kerammaler
 **Gliederung der Lehrabschlußprüfung**

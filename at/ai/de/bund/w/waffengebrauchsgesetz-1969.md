@@ -1,6 +1,6 @@
 # Waffengebrauchsgesetz 1969
 
-Federal act, first published BGBl. Nr. 149/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005345) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/waffengebrauchsgesetz-1969.md)
+Federal act, first published BGBl. Nr. 149/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005345) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffengebrauchsgesetz-1969.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/waffengebrauchsgesetz-1969.md)
 
 ## § 1 Waffengebrauchsgesetz 1969
 **ABSCHNITT I**
@@ -17,7 +17,7 @@ Version since 1969-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 5. zur Abwehr einer von einer Sache drohenden Gefahr.
 Version since 2016-08-01 (BGBl. I Nr. 61/2016), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40185317)
 Decisions (1 of 1):
-- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06 [before current version]: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und Zwangsgewalt belangte Behörde Menschenrechtskonvention Art. 3
+- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06 [before current version]: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Waffengebrauchsgesetz%201969%20%C2%A72)
 
 ## § 3 Waffengebrauchsgesetz 1969
@@ -33,14 +33,14 @@ Version since 2006-07-25 (BGBl. I Nr. 113/2006), [source](https://www.ris.bka.gv
 § 4. Der Waffengebrauch ist nur zulässig, wenn ungefährliche oder weniger gefährliche Maßnahmen, wie insbesondere die Aufforderung zur Herstellung des gesetzmäßigen Zustandes, die Androhung des Waffengebrauches, die Verfolgung eines Flüchtenden, die Anwendung von Körperkraft oder verfügbare gelindere Mittel, wie insbesondere Handfesseln oder technische Sperren, ungeeignet scheinen oder sich als wirkungslos erwiesen haben.
 Version since 1969-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059392)
 Decisions (1 of 1):
-- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und Zwangsgewalt belangte Behörde Menschenrechtskonvention Art. 3
+- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Waffengebrauchsgesetz%201969%20%C2%A74)
 
 ## § 5 Waffengebrauchsgesetz 1969
 § 5. Stehen verschiedene Waffen zur Verfügung, darf nur von der am wenigsten gefährlichen, nach der jeweiligen Lage noch geeignet scheinenden Waffe Gebrauch gemacht werden.
 Version since 1969-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059393)
 Decisions (1 of 1):
-- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und Zwangsgewalt belangte Behörde Menschenrechtskonvention Art. 3
+- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Waffengebrauchsgesetz%201969%20%C2%A75)
 
 ## § 6 Waffengebrauchsgesetz 1969
@@ -48,7 +48,7 @@ Decisions (1 of 1):
 (2) Jede Waffe ist mit möglichster Schonung von Menschen und Sachen zu gebrauchen. Gegen Menschen dürfen Waffen nur angewendet werden, wenn der Zweck ihrer Anwendung nicht durch Waffenwirkung gegen Sachen erreicht werden kann.
 Version since 1969-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12059394)
 Decisions (1 of 1):
-- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und Zwangsgewalt belangte Behörde Menschenrechtskonvention Art. 3
+- [VfGH B350/76](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1977/10/JFT_19771006_76B00350_00.md) 1977-10-06: Persönliche Freiheit Verhaftung rechtswidrig Minderheiten Staatsvertrag von St. Germain Verfassungsgerichtshof Art. 144 Abs. 1 B-VG Ausübung unmittelbarer Befehlsgewalt und …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Waffengebrauchsgesetz%201969%20%C2%A76)
 
 ## § 7 Waffengebrauchsgesetz 1969

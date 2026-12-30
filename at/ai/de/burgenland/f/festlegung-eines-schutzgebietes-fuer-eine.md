@@ -1,6 +1,6 @@
 # Festlegung eines Schutzgebietes für eine anerkannte Belegstelle der Burgenländischen Bienenzuchtvereine (FESTLEGUNG-EINES-SCHUTZGEBIETES-FUER-EINE)
 
-State law, first published LGBl. Nr. 72/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festlegung-eines-schutzgebietes-fuer-eine.md)
+State law, first published LGBl. Nr. 72/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000068) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festlegung-eines-schutzgebietes-fuer-eine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festlegung-eines-schutzgebietes-fuer-eine.md)
 
 ## § 1 FESTLEGUNG-EINES-SCHUTZGEBIETES-FUER-EINE
 **§ 1**

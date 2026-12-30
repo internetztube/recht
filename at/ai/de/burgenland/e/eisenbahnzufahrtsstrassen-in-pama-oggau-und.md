@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraßen in Pama, Oggau und in Donnerskirchen, Auflassung (EISENBAHNZUFAHRTSSTRASSEN-IN-PAMA-OGGAU-UND)
 
-State law, first published LGBl. Nr. 94/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000366) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrassen-in-pama-oggau-und.md)
+State law, first published LGBl. Nr. 94/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000366) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrassen-in-pama-oggau-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrassen-in-pama-oggau-und.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSEN-IN-PAMA-OGGAU-UND
 **§ 1**

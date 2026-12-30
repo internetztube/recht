@@ -1,6 +1,6 @@
 # Schutzgebiet für die Heilquellen von Bad Hall
 
-Federal act, first published BGBl. Nr. 624/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006885) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutzgebiet-fuer-die-heilquellen-von-bad-hall.md)
+Federal act, first published BGBl. Nr. 624/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006885) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutzgebiet-fuer-die-heilquellen-von-bad-hall.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutzgebiet-fuer-die-heilquellen-von-bad-hall.md)
 
 ## § 1 Schutzgebiet für die Heilquellen von Bad Hall
 § 1. (1) Das mit Erkenntnis der k. k. Berghauptmannschaft in Wien vom 27. Dezember 1874, Zl. 1890, kundgemacht im Amtsblatt zur Linzer Zeitung vom 8. April 1875, für die Heilquellen von Bad Hall im Einverständnis mit den k. k. Bezirkshauptmannschaften Steyr und Kirchdorf bestimmte Schutzgebiet wird neu festgesetzt.

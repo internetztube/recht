@@ -1,6 +1,6 @@
 # Leistungsbeurteilungsverordnung für abschließende Prüfungen (LBVO-abschlPrüf)
 
-Ordinance, first published BGBl. II Nr. 215/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011544) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lbvo-abschlpruef.md)
+Ordinance, first published BGBl. II Nr. 215/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011544) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lbvo-abschlpruef.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lbvo-abschlpruef.md)
 
 ## § 1 LBVO-abschlPrüf
 **Geltungsbereich, Regelungsgegenstand**

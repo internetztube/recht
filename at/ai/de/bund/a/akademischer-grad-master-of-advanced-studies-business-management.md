@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Business Management)“
 
-Ordinance, first published BGBl. II Nr. 175/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000734) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-business-management.md)
+Ordinance, first published BGBl. II Nr. 175/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000734) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-business-management.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-business-management.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Business Management)“
 § 1. An Absolventinnen und Absolventen des Universitätslehrganges „Business Management“ der Sozial- und Wirtschaftswissenschaftlichen Fakultät der Universität Innsbruck ist der akademische Grad „Master of Advanced Studies (Business Management)“, abgekürzt „MAS“, zu verleihen.

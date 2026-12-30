@@ -1,6 +1,6 @@
 # Pflanzgutgesetz 1997
 
-Federal act, first published BGBl. I Nr. 73/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011021) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pflanzgutgesetz-1997.md)
+Federal act, first published BGBl. I Nr. 73/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011021) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflanzgutgesetz-1997.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pflanzgutgesetz-1997.md)
 
 Open the part you need:
 

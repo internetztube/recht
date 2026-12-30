@@ -1,6 +1,6 @@
 # Verschlusssachenverordnung
 
-Ordinance, first published BGBl. II Nr. 3/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009071) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verschlusssachenverordnung.md)
+Ordinance, first published BGBl. II Nr. 3/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009071) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verschlusssachenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verschlusssachenverordnung.md)
 
 ## § 1 Verschlusssachenverordnung
 **Gegenstand und Geltungsbereich**

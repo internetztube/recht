@@ -1,6 +1,6 @@
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 
-Ordinance, first published BGBl. Nr. 173/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006423) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-wagne.md)
+Ordinance, first published BGBl. Nr. 173/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006423) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-wagne.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-der-pruefungsordnung-fuer-die-lehrabschlusspruefung-im-lehrberuf-wagne.md)
 
 ## § 1 Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Wagner
 **Gliederung der Lehrabschlußprüfung**

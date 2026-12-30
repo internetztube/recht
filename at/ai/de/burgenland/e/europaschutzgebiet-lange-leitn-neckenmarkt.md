@@ -1,6 +1,6 @@
 # Europaschutzgebiet Lange Leitn Neckenmarkt (EUROPASCHUTZGEBIET-LANGE-LEITN-NECKENMARKT)
 
-State law, first published LGBl. Nr. 41/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000667) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-lange-leitn-neckenmarkt.md)
+State law, first published LGBl. Nr. 41/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000667) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-lange-leitn-neckenmarkt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-lange-leitn-neckenmarkt.md)
 
 ## § 1 EUROPASCHUTZGEBIET-LANGE-LEITN-NECKENMARKT
 **§ 1**

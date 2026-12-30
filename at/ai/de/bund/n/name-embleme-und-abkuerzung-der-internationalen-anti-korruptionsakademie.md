@@ -1,6 +1,6 @@
 # Name, Embleme und Abkürzung der Internationalen Anti - Korruptionsakademie
 
-Ordinance, first published BGBl. II Nr. 9/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008190) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-embleme-und-abkuerzung-der-internationalen-anti-korruptionsakademie.md)
+Ordinance, first published BGBl. II Nr. 9/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008190) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-embleme-und-abkuerzung-der-internationalen-anti-korruptionsakademie.md)
 
 ## § 0 Name, Embleme und Abkürzung der Internationalen Anti - Korruptionsakademie
 *No text in this corpus, open it in RIS.*

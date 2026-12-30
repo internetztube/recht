@@ -1,6 +1,6 @@
 # Verleihung der Bezeichnung „Fachhochschule“ an die „International Management Center Krems-Gesellschaft m.b.H.“
 
-Ordinance, first published BGBl. II Nr. 132/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001875) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-international-management-center.md)
+Ordinance, first published BGBl. II Nr. 132/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001875) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-international-management-center.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-international-management-center.md)
 
 ## § 1 Verleihung der Bezeichnung „Fachhochschule“ an die „International Management Center Krems-Gesellschaft m.b.H.“
 § 1. Der „International Management Center Krems-Gesellschaft m. b.H.“ wird in ihrer Eigenschaft als Einrichtung zur Durchführung von Fachhochschul-Studiengängen die Berechtigung verliehen, die Bezeichnung „Fachhochschule“ (abgekürzt „FHS“) zu führen.

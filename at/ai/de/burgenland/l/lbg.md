@@ -1,6 +1,6 @@
 # Burgenländisches Landesbezügegesetz (Bgld. LBG)
 
-State law, first published LGBl. Nr. 12/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000515) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lbg.md)
+State law, first published LGBl. Nr. 12/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000515) · [earlier versions (22)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lbg.md)
 
 ## § 1 Bgld. LBG
 **1. Abschnitt**

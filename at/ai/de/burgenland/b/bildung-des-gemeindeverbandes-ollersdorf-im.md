@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes Ollersdorf im Burgenland-Wörterberg- Hackerberg (BILDUNG-DES-GEMEINDEVERBANDES-OLLERSDORF-IM)
 
-State law, first published LGBl. Nr. 7/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000282) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-ollersdorf-im.md)
+State law, first published LGBl. Nr. 7/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000282) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-ollersdorf-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-ollersdorf-im.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-OLLERSDORF-IM
 **§ 1**

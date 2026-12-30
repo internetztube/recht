@@ -1,6 +1,6 @@
 # Entschädigung von Vermögensverlusten in Jugoslawien
 
-Federal act, first published BGBl. Nr. 500/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000674) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entschaedigung-von-vermoegensverlusten-in.md)
+Federal act, first published BGBl. Nr. 500/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000674) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entschaedigung-von-vermoegensverlusten-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entschaedigung-von-vermoegensverlusten-in.md)
 
 ## § 1 Entschädigung von Vermögensverlusten in Jugoslawien
 **I. Allgemeine Bestimmungen**

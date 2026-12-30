@@ -1,6 +1,6 @@
 # Straßenverlauf der A 1 West Autobahn – Anschlußstelle Altlengbach
 
-Ordinance, first published BGBl. Nr. 579/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011721) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassenverlauf-der-a-1-west-autobahn.md)
+Ordinance, first published BGBl. Nr. 579/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011721) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassenverlauf-der-a-1-west-autobahn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassenverlauf-der-a-1-west-autobahn.md)
 
 ## Art. 1 Straßenverlauf der A 1 West Autobahn – Anschlußstelle Altlengbach
 Die Anschlußstelle Altlengbach der A 1 West Autobahn wird im Bereich der Gemeinde Neustift-Innermanzing wie folgt bestimmt:

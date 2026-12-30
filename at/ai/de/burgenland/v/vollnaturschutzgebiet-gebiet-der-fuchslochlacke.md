@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet der Fuchslochlacke in der Katastralgemeinde Apetlon (VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE)
 
-State law, first published LGBl. Nr. 12/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000555) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-fuchslochlacke.md)
+State law, first published LGBl. Nr. 12/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000555) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-fuchslochlacke.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-fuchslochlacke.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-FUCHSLOCHLACKE
 **§ 1**

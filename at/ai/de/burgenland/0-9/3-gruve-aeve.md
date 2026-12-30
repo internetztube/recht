@@ -1,6 +1,6 @@
 # 3. Grundstücksverkehr-Änderungsvereinbarung (3. GruVe-ÄVE)
 
-State law, first published LGBl. Nr. 16/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001120) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/0-9/3-gruve-aeve.md)
+State law, first published LGBl. Nr. 16/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001120) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/0-9/3-gruve-aeve.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/0-9/3-gruve-aeve.md)
 
 ## Art. 1 3. GruVe-ÄVE
 **VEREINBARUNG**

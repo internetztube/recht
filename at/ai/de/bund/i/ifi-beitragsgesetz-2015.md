@@ -1,6 +1,6 @@
 # IFI-Beitragsgesetz 2015
 
-Federal act, first published BGBl. I Nr. 145/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009407) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ifi-beitragsgesetz-2015.md)
+Federal act, first published BGBl. I Nr. 145/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009407) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ifi-beitragsgesetz-2015.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ifi-beitragsgesetz-2015.md)
 
 ## § 1 IFI-Beitragsgesetz 2015
 § 1. Der Bund beteiligt sich an der zehnten Wiederauffüllung der Mittel des Internationalen Fonds für landwirtschaftliche Entwicklung mit 16 Millionen EUR (IFAD10).

@@ -1,6 +1,6 @@
 # Flächenwidmungsplan für die Gemeinde Müllendorf (FLAECHENWIDMUNGSPLAN-FUER-DIE-GEMEINDE-MUELLENDO)
 
-State law, first published LGBl. Nr. 23/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000121) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/flaechenwidmungsplan-fuer-die-gemeinde-muellendo.md)
+State law, first published LGBl. Nr. 23/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000121) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flaechenwidmungsplan-fuer-die-gemeinde-muellendo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/flaechenwidmungsplan-fuer-die-gemeinde-muellendo.md)
 
 ## § 1 FLAECHENWIDMUNGSPLAN-FUER-DIE-GEMEINDE-MUELLENDO
 **§ 1**

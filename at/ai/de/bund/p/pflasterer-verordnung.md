@@ -1,6 +1,6 @@
 # Pflasterer-Verordnung
 
-Ordinance, first published BGBl. II Nr. 74/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002478) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pflasterer-verordnung.md)
+Ordinance, first published BGBl. II Nr. 74/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002478) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflasterer-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pflasterer-verordnung.md)
 
 ## Art. 1 Pflasterer-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Pflasterer (§ 94 Z 54 GewO 1994) als erfüllt anzusehen:

@@ -1,6 +1,6 @@
 # Verordnung zum Schutze der Wasservorkommen im Toten Gebirge
 
-Ordinance, first published BGBl. Nr. 79/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010449) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-zum-schutze-der-wasservorkommen-im.md)
+Ordinance, first published BGBl. Nr. 79/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010449) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-zum-schutze-der-wasservorkommen-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-zum-schutze-der-wasservorkommen-im.md)
 
 ## § 1 Verordnung zum Schutze der Wasservorkommen im Toten Gebirge
 § 1. Die Quell- und Grundwasservorkommen des in § 2 umschriebenen Gebietes werden – unbeschadet bestehender Rechte – vorzugsweise der Trinkwasserversorgung gewidmet und gleichzeitig ein Schongebiet bestimmt.

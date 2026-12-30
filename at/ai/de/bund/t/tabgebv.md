@@ -1,6 +1,6 @@
 # Festlegung einer kostendeckenden Jahresgebühr für die Überwachung von Tabakerzeugnissen für die Zulassung neuartiger Tabakerzeugnisse (TabGebV)
 
-Ordinance, first published BGBl. II Nr. 43/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009809) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tabgebv.md)
+Ordinance, first published BGBl. II Nr. 43/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009809) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tabgebv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tabgebv.md)
 
 ## § 1 TabGebV
 **Geltungsbereich**
@@ -24,7 +24,7 @@ Version since 2017-02-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 2. zusätzliche amtliche Kontrollen und Untersuchungen, die aufgrund von Verstößen gegen Bestimmungen des TNRSG notwendig werden. Diese sind nach tatsächlichem Aufwand zu verrechnen.
 Version since 2022-10-21 (BGBl. II Nr. 388/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40247667)
 Decisions (1 of 1):
-- [VfGH E248/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2020/06/JFT_20200626_19E00248_00.md) 2020-06-26 [before current version]: Keine Verletzung in verfassungsgesetzlich gewährleisteten Rechten durch die Vorschreibung einer pauschalierten Jahresgebühr für die Überwachung von Tabakund verwandten Erzeugnissen; keine unsachliche Aufteilung der individuellen Kosten durc … | cites: 2.6. Verfassungsrechtliche Bedenken in Bezug auf die Anwendung des §9 Abs9 TNRSG bzw des §2 TabGebV und hinsichtlich des Grades der Bestimmtheit der angewendeten Bestimmungen könnten insgesamt nicht erkannt werden.
+- [VfGH E248/2019 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2020/06/JFT_20200626_19E00248_00.md) 2020-06-26 [before current version]: Keine Verletzung in verfassungsgesetzlich gewährleisteten Rechten durch die Vorschreibung einer pauschalierten Jahresgebühr für die Überwachung von Tabakund verwandten … | cites: 2.6. Verfassungsrechtliche Bedenken in Bezug auf die Anwendung des §9 Abs9 TNRSG bzw des §2 TabGebV und hinsichtlich des Grades der Bestimmtheit der angewendeten Bestimmungen könnten insgesamt nicht erkannt werden.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=TabGebV%20%C2%A72)
 
 ## § 3 TabGebV

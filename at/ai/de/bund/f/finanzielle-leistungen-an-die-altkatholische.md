@@ -1,6 +1,6 @@
 # Finanzielle Leistungen an die altkatholische Kirche
 
-Federal act, first published BGBl. Nr. 221/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009250) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/finanzielle-leistungen-an-die-altkatholische.md)
+Federal act, first published BGBl. Nr. 221/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009250) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/finanzielle-leistungen-an-die-altkatholische.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/finanzielle-leistungen-an-die-altkatholische.md)
 
 ## § 1 Finanzielle Leistungen an die altkatholische Kirche
 § 1. (1) Die Republik Österreich erbringt der altkatholischen Kirche beginnend mit dem Jahr 2018 alljährlich folgende Leistungen:

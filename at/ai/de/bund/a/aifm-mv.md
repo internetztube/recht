@@ -1,6 +1,6 @@
 # Alternative Investmentfonds Manager-Meldeverordnung (AIFM-MV)
 
-Ordinance, first published BGBl. II Nr. 266/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aifm-mv.md)
+Ordinance, first published BGBl. II Nr. 266/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009280) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aifm-mv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aifm-mv.md)
 
 ## § 1 AIFM-MV
 **Gegenstand**

@@ -1,6 +1,6 @@
 # Militärische Hoheitszeichen
 
-Ordinance, first published BGBl. II Nr. 308/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/militaerische-hoheitszeichen.md)
+Ordinance, first published BGBl. II Nr. 308/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004319) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/militaerische-hoheitszeichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/militaerische-hoheitszeichen.md)
 
 ## § 1 Militärische Hoheitszeichen
 § 1. (1) Das militärische Hoheitszeichen besteht aus einem weiß ausgefüllten, gleichseitigen auf der Spitze stehenden Dreieck, das in einem rot ausgefüllten Kreis eingeschrieben ist (Anlage 1).

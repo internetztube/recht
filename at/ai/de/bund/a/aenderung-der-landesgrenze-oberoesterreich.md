@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act goes by the name Änderung der Landesgrenze Oberösterreich - Salzburg: [Änderung der Landesgrenze Oberösterreich – Salzburg](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-landesgrenze-oberoesterreich-salzburg.md) (3 provisions)
 
-Federal act, first published BGBl. Nr. 193/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000716) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-landesgrenze-oberoesterreich.md)
+Federal act, first published BGBl. Nr. 193/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000716) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-landesgrenze-oberoesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-landesgrenze-oberoesterreich.md)
 
 ## § 1 Änderung der Landesgrenze Oberösterreich - Salzburg
 § 1. (1) Der Verlauf der Landesgrenze zwischen dem Land Oberösterreich und dem Land Salzburg ist im Bereich der oberösterreichischen Gemeinde St. Pantaleon (Katastralgemeinde Steinwag) und der salzburgischen Gemeinde St. Georgen bei Salzburg (Katastralgemeinde Holzhausen) zwischen den Grenzpunkten G 13 und G 39 durch die Beschreibung (Anlage 1) bestimmt. Die Grenzpunkte G 13 bis G 38 liegen in der Mitte der Moosache; der Grenzpunkt G 39 liegt in der Mitte des Franzenskanals nahe der Einmündung dieses Kanals in die Moosache.

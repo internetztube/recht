@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Sigleß (TRENNUNG-DER-GEMEINDE-SIGLESS)
 
-State law, first published LGBl. Nr. 30/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000294) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-sigless.md)
+State law, first published LGBl. Nr. 30/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000294) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-sigless.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-sigless.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-SIGLESS
 **§ 1**

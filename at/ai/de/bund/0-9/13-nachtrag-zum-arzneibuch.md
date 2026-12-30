@@ -1,6 +1,6 @@
 # 13. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 416/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003755) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/13-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 416/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003755) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/13-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/13-nachtrag-zum-arzneibuch.md)
 
 ## § 1 13. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des sechsten Nachtrages zum Europäischen Arzneibuch, vierte Ausgabe 2002, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

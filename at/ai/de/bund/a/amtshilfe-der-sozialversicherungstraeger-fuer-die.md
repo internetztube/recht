@@ -1,6 +1,6 @@
 # Amtshilfe der Sozialversicherungsträger für die Sicherheitsbehörden
 
-Federal act, first published BGBl. Nr. 762/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003447) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtshilfe-der-sozialversicherungstraeger-fuer-die.md)
+Federal act, first published BGBl. Nr. 762/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003447) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtshilfe-der-sozialversicherungstraeger-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtshilfe-der-sozialversicherungstraeger-fuer-die.md)
 
 ## § 1 Amtshilfe der Sozialversicherungsträger für die Sicherheitsbehörden
 **Amtshilfe der Sozialversicherungsträger für die Sicherheitsbehörden im Dienste der Strafrechtspflege**

@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Sankt Michael im Burgenland und Tobaj (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-SANKT)
 
-State law, first published LGBl. Nr. 42/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000454) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-sankt.md)
+State law, first published LGBl. Nr. 42/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000454) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-sankt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-sankt.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-SANKT
 **§ 1**

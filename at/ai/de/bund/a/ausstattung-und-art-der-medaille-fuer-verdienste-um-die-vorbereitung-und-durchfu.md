@@ -1,6 +1,6 @@
 # Ausstattung und Art der Medaille für Verdienste um die Vorbereitung und Durchführung der XII. Olympischen Winterspiele Innsbruck 1976
 
-Ordinance, first published BGBl. Nr. 382/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009425) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausstattung-und-art-der-medaille-fuer-verdienste-um-die-vorbereitung-und-durchfu.md)
+Ordinance, first published BGBl. Nr. 382/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009425) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausstattung-und-art-der-medaille-fuer-verdienste-um-die-vorbereitung-und-durchfu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausstattung-und-art-der-medaille-fuer-verdienste-um-die-vorbereitung-und-durchfu.md)
 
 ## § 1 Ausstattung und Art der Medaille für Verdienste um die Vorbereitung und Durchführung der XII. Olympischen Winterspiele Innsbruck 1976
 § 1. Die Medaille ist nach der in der Anlage enthaltenen Beschreibung zu gestalten.

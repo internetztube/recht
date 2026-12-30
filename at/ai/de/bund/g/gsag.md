@@ -1,6 +1,6 @@
 # GeoSphere Austria-Gesetz (GSAG)
 
-Federal act, first published BGBl. I Nr. 60/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011885) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gsag.md)
+Federal act, first published BGBl. I Nr. 60/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011885) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gsag.md)
 
 **Enacted changes:** § 13 (new from 2027-10-01), § 15 (new from 2027-10-01)
 

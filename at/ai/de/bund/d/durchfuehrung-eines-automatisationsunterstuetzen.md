@@ -1,6 +1,6 @@
 # Durchführung eines automatisationsunterstützen Datenverkehrs mit den öffentlichen Universitäten über deren Datenverbund
 
-Ordinance, first published BGBl. II Nr. 98/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007770) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-eines-automatisationsunterstuetzen.md)
+Ordinance, first published BGBl. II Nr. 98/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007770) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-eines-automatisationsunterstuetzen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-eines-automatisationsunterstuetzen.md)
 
 ## § 1 Durchführung eines automatisationsunterstützen Datenverkehrs mit den öffentlichen Universitäten über deren Datenverbund
 § 1. Anfragen gemäß § 46a Abs. 2 Z 4 des Familienlastenausgleichsgesetzes 1967 zur Überprüfung der Anspruchsvoraussetzungen anlässlich der Gewährung von Beihilfen nach dem Familienlastenausgleichsgesetz 1967 sind von den Abgabenbehörden mittels Datenleitung direkt beim Datenverbund der öffentlichen Universitäten durchzuführen.

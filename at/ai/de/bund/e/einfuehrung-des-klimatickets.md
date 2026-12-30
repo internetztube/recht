@@ -1,6 +1,6 @@
 # Einführung des Klimatickets
 
-Ordinance, first published BGBl. II Nr. 363/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011636) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einfuehrung-des-klimatickets.md)
+Ordinance, first published BGBl. II Nr. 363/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011636) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einfuehrung-des-klimatickets.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einfuehrung-des-klimatickets.md)
 
 Open the part you need:
 

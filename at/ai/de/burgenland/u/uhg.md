@@ -1,6 +1,6 @@
 # Burgenländisches Umwelthaftungsgesetz (Bgld. UHG)
 
-State law, first published LGBl. Nr. 5/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000761) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uhg.md)
+State law, first published LGBl. Nr. 5/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000761) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uhg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uhg.md)
 
 Open the part you need:
 

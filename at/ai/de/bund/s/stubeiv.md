@@ -1,6 +1,6 @@
 # Studienbeitragsverordnung (StubeiV)
 
-Ordinance, first published BGBl. II Nr. 218/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010724) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stubeiv.md)
+Ordinance, first published BGBl. II Nr. 218/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010724) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stubeiv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stubeiv.md)
 
 ## § 1 StubeiV
 **Geltungsbereich**
@@ -38,7 +38,7 @@ Version since 2022-10-01 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.g
 (4) Die Zahl der bisher zurückgelegten Semester eines Studiums ist bei einem Wechsel der zulassenden Universität oder Pädagogischen Hochschule nicht zu berücksichtigen. Dies gilt nicht für einen Wechsel der zulassenden Bildungseinrichtung bei einem gemeinsam eingerichteten Studium.
 Version since 2022-10-01 (BGBl. II Nr. 301/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246754)
 Decisions (1 of 1):
-- [VwGH 2013/10/0252](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/10/JWT_2013100252_20141008X00.md) 2014-10-08 [before current version]: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: Abzüglich des der Beschwerdeführerin nach § 3 StubeiV rückerstatteten Betrages bestehe daher (für das Sommersemester 2013) eine Studienbeitragspflicht in der Höhe von EUR 363,36. 2. Dem angefochtenen Bescheid liegt die Auffassung zu Grunde, die Beschwerdeführerin falle - mangels Mittelpunktes ihrer Lebensint …
+- [VwGH 2013/10/0252](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/10/JWT_2013100252_20141008X00.md) 2014-10-08 [before current version]: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur … | cites: Abzüglich des der Beschwerdeführerin nach § 3 StubeiV rückerstatteten Betrages bestehe daher (für das Sommersemester 2013) eine Studienbeitragspflicht in der Höhe von EUR 363,36. 2. Dem angefochtenen Bescheid liegt die Auffassung zu …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=StubeiV%20%C2%A73)
 
 ## § 4 StubeiV

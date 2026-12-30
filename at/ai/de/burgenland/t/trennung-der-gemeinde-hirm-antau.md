@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Hirm-Antau (TRENNUNG-DER-GEMEINDE-HIRM-ANTAU)
 
-State law, first published LGBl. Nr. 73/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000298) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-hirm-antau.md)
+State law, first published LGBl. Nr. 73/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000298) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-hirm-antau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-hirm-antau.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-HIRM-ANTAU
 **§ 1**

@@ -1,6 +1,6 @@
 # Forsttechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 124/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009541) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/forsttechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 124/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009541) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/forsttechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/forsttechnik-ausbildungsordnung.md)
 
 ## § 1 Forsttechnik-Ausbildungsordnung
 **Lehrberuf Forsttechnik**

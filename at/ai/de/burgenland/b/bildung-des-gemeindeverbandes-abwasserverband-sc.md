@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes "Abwasserverband Schachendorf - Schandorf" (BILDUNG-DES-GEMEINDEVERBANDES-ABWASSERVERBAND-SC)
 
-State law, first published LGBl. Nr. 82/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-abwasserverband-sc.md)
+State law, first published LGBl. Nr. 82/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000416) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-abwasserverband-sc.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-abwasserverband-sc.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-ABWASSERVERBAND-SC
 **§ 1**

@@ -1,6 +1,6 @@
 # Entgelt für die Elektrizitäts-Control GmbH
 
-Federal act, first published BGBl. II Nr. 453/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entgelt-fuer-die-elektrizitaets-control-gmbh.md)
+Federal act, first published BGBl. II Nr. 453/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001684) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entgelt-fuer-die-elektrizitaets-control-gmbh.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entgelt-fuer-die-elektrizitaets-control-gmbh.md)
 
 ## § 1 Entgelt für die Elektrizitäts-Control GmbH
 § 1. Die Elektrizitäts-Control GmbH ist berechtigt, beginnend mit 1. Oktober 2001, zur Finanzierung ihrer Aufgaben von den Übertragungsnetzbetreibern, die auch Regelzonenführer sind,

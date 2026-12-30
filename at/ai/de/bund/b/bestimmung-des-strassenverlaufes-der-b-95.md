@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 95 Turracher Straße im Bereich der Gemeinden Klagenfurt und Moosburg
 
-Ordinance, first published BGBl. II Nr. 40/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001115) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-95.md)
+Ordinance, first published BGBl. II Nr. 40/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001115) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-95.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-95.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 95 Turracher Straße im Bereich der Gemeinden Klagenfurt und Moosburg
 Der Straßenverlauf eines Abschnittes der B 95 Turracher Straße wird im Bereich der Gemeinden Klagenfurt und Moosburg wie folgt bestimmt:

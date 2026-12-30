@@ -1,6 +1,6 @@
 # Studienförderung für Studierende an in Südtirol gelegenen Universitäten
 
-Ordinance, first published BGBl. II Nr. 393/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001632) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienfoerderung-fuer-studierende-an-in-suedtirol.md)
+Ordinance, first published BGBl. II Nr. 393/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001632) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienfoerderung-fuer-studierende-an-in-suedtirol.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienfoerderung-fuer-studierende-an-in-suedtirol.md)
 
 ## § 1 Studienförderung für Studierende an in Südtirol gelegenen Universitäten
 § 1. (1) An Personen gemäß § 2 StudFG, die zu einem Studiengang an in Südtirol gelegenen in § 2 genannten öffentlichen Universitäten und Fachhochschulen zugelassen sind, können gemäß § 68 Abs. 1 StudFG Studienunterstützungen gewährt werden.

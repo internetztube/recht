@@ -1,6 +1,6 @@
 # FMV 2015, Anl. 3 to Anl. 3b
 
-[FMV 2015 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmv-2015.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009222) · [previous: § 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmv-2015/p001_anl002.md)
+[FMV 2015 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmv-2015.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009222) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmv-2015.versions.md) · [previous: § 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fmv-2015/p001_anl002.md)
 
 ## Anl. 3 FMV 2015
 **Anlage 3**

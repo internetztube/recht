@@ -1,6 +1,6 @@
 # Tierärztekammergesetz (TÄKamG)
 
-Federal act, first published BGBl. I Nr. 86/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007942) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/taekamg.md)
+Federal act, first published BGBl. I Nr. 86/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007942) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/taekamg.md)
 
 Open the part you need:
 

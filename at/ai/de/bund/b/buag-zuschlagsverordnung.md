@@ -1,6 +1,6 @@
 # BUAG-Zuschlagsverordnung
 
-Ordinance, first published BGBl. II Nr. 419/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007039) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/buag-zuschlagsverordnung.md)
+Ordinance, first published BGBl. II Nr. 419/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007039) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buag-zuschlagsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/buag-zuschlagsverordnung.md)
 
 ## § 1 BUAG-Zuschlagsverordnung
 **Zuschlag – Urlaub**

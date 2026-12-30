@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 4 Abs. 7 des Ausländerbeschäftigungsgesetzes verfassungswidrig war
 
-Notice, first published BGBl. Nr. 374/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001452) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-4-abs-7-des.md)
+Notice, first published BGBl. Nr. 374/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001452) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-4-abs-7-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-4-abs-7-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 4 Abs. 7 des Ausländerbeschäftigungsgesetzes verfassungswidrig war
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Juni 1996, G 1395/95-6, G 24/96-6, G 27/96-9, G 28/96-10,

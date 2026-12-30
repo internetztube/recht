@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass die Verordnung mit der die Systemnutzungstarife bestimmt werden und die Verordnung mit der die Tarife für das Netzbereitstellungsentgelt bestimmt werden gesetzwidrig waren
 
-Notice, first published BGBl. II Nr. 63/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001160) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-verordnung-mit-der-die.md)
+Notice, first published BGBl. II Nr. 63/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001160) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-die-verordnung-mit-der-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-verordnung-mit-der-die.md)
 
 ## Art. 1 VfGH-Ausspruch, dass die Verordnung mit der die Systemnutzungstarife bestimmt werden und die Verordnung mit der die Tarife für das Netzbereitstellungsentgelt bestimmt werden gesetzwidrig waren
 - 1. Der Verfassungsgerichtshof hat mit Erkenntnis vom 10. Oktober 2000, V 45, 46/99-19, dem Bundesminister für Wirtschaft und Arbeit zugestellt am 14. November 2000, ausgesprochen, dass

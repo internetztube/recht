@@ -1,6 +1,6 @@
 # Psychotropen-Grenzmengenverordnung (PGV)
 
-Ordinance, first published BGBl. II Nr. 378/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011024) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pgv.md)
+Ordinance, first published BGBl. II Nr. 378/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011024) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pgv.md)
 
 ## § 1 PGV
 § 1. Als Untergrenze jener Menge, die, bezogen auf die Reinsubstanz des Wirkstoffes geeignet ist, in großem Ausmaß eine Gefahr für das Leben oder die Gesundheit von Menschen herbeizuführen (Grenzmenge), wird für die einzelnen psychotropen Stoffe, unter Bedachtnahme auch auf deren Eignung, Gewöhnung hervorzurufen, sowie auf das Gewöhnungsverhalten von Suchtkranken, die im Anhang dieser Verordnung jeweils angeführte Menge festgesetzt.

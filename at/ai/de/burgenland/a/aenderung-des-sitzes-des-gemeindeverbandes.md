@@ -1,6 +1,6 @@
 # Änderung des Sitzes des Gemeindeverbandes Neustift bei Güssing (AENDERUNG-DES-SITZES-DES-GEMEINDEVERBANDES)
 
-State law, first published LGBl. Nr. 83/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000449) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-des-sitzes-des-gemeindeverbandes.md)
+State law, first published LGBl. Nr. 83/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000449) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-des-sitzes-des-gemeindeverbandes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-des-sitzes-des-gemeindeverbandes.md)
 
 ## § 1 AENDERUNG-DES-SITZES-DES-GEMEINDEVERBANDES
 **§ 1**

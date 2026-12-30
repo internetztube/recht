@@ -1,6 +1,6 @@
 # Tierarzneimittelgesetz (TAMG)
 
-Federal act, first published BGBl. I Nr. 186/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012477) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tamg.md)
+Federal act, first published BGBl. I Nr. 186/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012477) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tamg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tamg.md)
 
 Open the part you need:
 

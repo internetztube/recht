@@ -1,6 +1,6 @@
 # Uhrmacher-Verordnung
 
-Ordinance, first published BGBl. II Nr. 93/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002508) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uhrmacher-verordnung.md)
+Ordinance, first published BGBl. II Nr. 93/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002508) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhrmacher-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uhrmacher-verordnung.md)
 
 ## Art. 1 Uhrmacher-Verordnung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Uhrmacher (§ 94 Z 73 GewO 1994) als erfüllt anzusehen:

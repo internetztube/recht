@@ -1,6 +1,6 @@
 # Aquakultur-Seuchenverordnung
 
-Ordinance, first published BGBl. II Nr. 315/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006482) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aquakultur-seuchenverordnung.md)
+Ordinance, first published BGBl. II Nr. 315/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006482) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aquakultur-seuchenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aquakultur-seuchenverordnung.md)
 
 Open the part you need:
 

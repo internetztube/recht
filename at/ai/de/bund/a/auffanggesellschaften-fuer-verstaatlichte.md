@@ -1,6 +1,6 @@
 # Auffanggesellschaften für verstaatlichte Unternehmungen und Betriebe
 
-Ordinance, first published BGBl. Nr. 199/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006201) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auffanggesellschaften-fuer-verstaatlichte.md)
+Ordinance, first published BGBl. Nr. 199/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006201) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auffanggesellschaften-fuer-verstaatlichte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auffanggesellschaften-fuer-verstaatlichte.md)
 
 ## Art. 1 Auffanggesellschaften für verstaatlichte Unternehmungen und Betriebe
 Die in der Anlage des Verstaatlichungsgesetzes vom 26. Juli 1946, B. G. Bl. Nr. 168, unter II. und III. angeführten Unternehmungen und Betriebe gehen gemäß § 1, Abs. (3), dieses Bundesgesetzes mit dessen Inkrafttreten statt auf die Republik Österreich in das Eigentum der nachstehenden Gesellschaften über:

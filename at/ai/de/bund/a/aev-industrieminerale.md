@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Aufbereitung, Veredelung und Weiterverarbeitung von Industriemineralen einschließlich der Herstellung von Fertigprodukten (AEV Industrieminerale)
 
-Ordinance, first published BGBl. II Nr. 347/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011023) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-industrieminerale.md)
+Ordinance, first published BGBl. II Nr. 347/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011023) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-industrieminerale.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-industrieminerale.md)
 
 ## § 1 AEV Industrieminerale
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben. Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 Z 5 oder 8 darf nicht eingeleitet werden.

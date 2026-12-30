@@ -1,6 +1,6 @@
 # Kennzeichnung von Lederbekleidung
 
-Ordinance, first published BGBl. Nr. 407/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002746) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kennzeichnung-von-lederbekleidung.md)
+Ordinance, first published BGBl. Nr. 407/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002746) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnung-von-lederbekleidung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kennzeichnung-von-lederbekleidung.md)
 
 ## § 1 Kennzeichnung von Lederbekleidung
 § 1. (1) Lederbekleidung im Sinne dieser Verordnung ist Bekleidung mit einem über den Umfang eines einfachen Besatzes hinausgehenden Anteil an Leder, das in verschiedenen Gerbarten und Zurichtungsverfahren aus solchen Häuten oder Fellen hergestellt wurde, deren ursprüngliche Faserstruktur im wesentlichen erhalten ist.

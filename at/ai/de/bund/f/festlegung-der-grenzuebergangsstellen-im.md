@@ -1,6 +1,6 @@
 # Festlegung der Grenzübergangsstellen im Luftverkehr an der Außengrenze
 
-Ordinance, first published BGBl. II Nr. 499/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008725) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-grenzuebergangsstellen-im.md)
+Ordinance, first published BGBl. II Nr. 499/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008725) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-grenzuebergangsstellen-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-der-grenzuebergangsstellen-im.md)
 
 ## § 1 Festlegung der Grenzübergangsstellen im Luftverkehr an der Außengrenze
 **Grenzübergangsstellen im Luftverkehr an der Außengrenze**

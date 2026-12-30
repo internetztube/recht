@@ -1,6 +1,6 @@
 # Finanzielle und administrative Unterstützung des Österreich-Konvents
 
-Federal act, first published BGBl. I Nr. 39/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002799) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/finanzielle-und-administrative-unterstuetzung-des.md)
+Federal act, first published BGBl. I Nr. 39/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002799) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/finanzielle-und-administrative-unterstuetzung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/finanzielle-und-administrative-unterstuetzung-des.md)
 
 ## § 1 Finanzielle und administrative Unterstützung des Österreich-Konvents
 § 1. (1) Zur Unterstützung der Arbeiten des Österreich-Konvents wird bei der Parlamentsdirektion ein Büro eingerichtet, das unter der Leitung des Präsidenten des Konvents steht.

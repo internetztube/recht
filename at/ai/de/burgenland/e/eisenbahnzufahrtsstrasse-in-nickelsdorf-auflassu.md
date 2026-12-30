@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraße in Nickelsdorf, Auflassung (EISENBAHNZUFAHRTSSTRASSE-IN-NICKELSDORF-AUFLASSU)
 
-State law, first published LGBl. Nr. 3/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000577) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-nickelsdorf-auflassu.md)
+State law, first published LGBl. Nr. 3/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000577) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrasse-in-nickelsdorf-auflassu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-nickelsdorf-auflassu.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSE-IN-NICKELSDORF-AUFLASSU
 **§ 1**

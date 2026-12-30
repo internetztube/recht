@@ -1,6 +1,6 @@
 # Auflassung von Eisenbahnzufahrtsstraßen (AUFLASSUNG-VON-EISENBAHNZUFAHRTSSTRASSEN)
 
-State law, first published LGBl. Nr. 12/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000531) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/auflassung-von-eisenbahnzufahrtsstrassen.md)
+State law, first published LGBl. Nr. 12/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000531) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/auflassung-von-eisenbahnzufahrtsstrassen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/auflassung-von-eisenbahnzufahrtsstrassen.md)
 
 ## Art. 1 AUFLASSUNG-VON-EISENBAHNZUFAHRTSSTRASSEN
 „B. Im Bezirk Eisenstadt.

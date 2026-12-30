@@ -1,6 +1,6 @@
 # Klubfinanzierungsgesetz 1985 (KlubFG)
 
-Federal act, first published BGBl. Nr. 156/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000815) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/klubfg.md)
+Federal act, first published BGBl. Nr. 156/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000815) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klubfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/klubfg.md)
 
 ## § 1 KlubFG
 § 1. (1) Zur Erfüllung ihrer parlamentarischen Aufgaben haben die parlamentarischen Klubs der Abgeordneten zum Nationalrat und Mitglieder des Bundesrates sowie des Europäischen Parlaments Anspruch auf einen Beitrag zur Deckung der ihnen daraus erwachsenden Kosten.

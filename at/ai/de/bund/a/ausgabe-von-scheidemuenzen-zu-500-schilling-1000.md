@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „1000 Jahre Steyr“
 
-Federal act, first published BGBl. Nr. 136/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004320) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-1000.md)
+Federal act, first published BGBl. Nr. 136/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004320) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-1000.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-1000.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „1000 Jahre Steyr“
 § 1. Anläßlich des 1000 Jahr-Jubiläums von Steyr werden ab dem 10. April 1980 Scheidemünzen zu 500 Schilling ausgegeben.

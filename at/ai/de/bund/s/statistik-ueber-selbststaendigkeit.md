@@ -1,6 +1,6 @@
 # Statistik über Selbstständigkeit
 
-Ordinance, first published BGBl. II Nr. 326/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009686) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statistik-ueber-selbststaendigkeit.md)
+Ordinance, first published BGBl. II Nr. 326/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009686) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statistik-ueber-selbststaendigkeit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statistik-ueber-selbststaendigkeit.md)
 
 ## § 1 Statistik über Selbstständigkeit
 **Erstellung der Statistik über Selbstständigkeit**

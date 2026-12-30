@@ -1,6 +1,6 @@
 # Medizinische Assistenzberufe-Gesetz (MABG)
 
-Federal act, first published BGBl. I Nr. 89/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007997) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mabg.md)
+Federal act, first published BGBl. I Nr. 89/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007997) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mabg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mabg.md)
 
 Open the part you need:
 

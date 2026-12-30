@@ -1,6 +1,6 @@
 # Zugangskontrollgesetz (ZuKG)
 
-Federal act, first published BGBl. I Nr. 60/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000792) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zukg.md)
+Federal act, first published BGBl. I Nr. 60/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000792) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zukg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zukg.md)
 
 ## § 1 ZuKG
 **1. Abschnitt**
@@ -25,7 +25,7 @@ Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 8. Umgehungsvorrichtung: ein Gerät oder Computerprogramm, das dazu bestimmt oder angepasst ist, den Zugang zu einem geschützten Dienst in verständlicher Form ohne Erlaubnis des Diensteanbieters zu ermöglichen.
 Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009630)
 Decisions (1 of 1):
-- [OGH 12Os153/14p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/04/JJT_20150409_OGH0002_0120OS00153_14P0000_000.md) 2015-04-09: Strafrecht | cites: … ndlungen dient (Reindl-Krauskopf in WK² Paragraph 126 c, Rz 20). Ob dieser Sachverhalt im Hinblick auf den Umstand, dass das Fälschen der dort genannten Smart-Karten das Herstellen einer Umgehungsvorrichtung im Sinn des § 2 Z 8 ZuKG darstellt, stattdessen geeignet wäre, den - allerdings gewerbsmäßiges Handeln voraussetzenden - Tatbestand des Vergehens des Eingriffs in das Recht auf Zugangskontrolle nach § 10 ZuKG zu verwirklichen (vgl Reindl, E-Commerce und Strafrecht, 175 f; Engin-Deniz …
+- [OGH 12Os153/14p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/04/JJT_20150409_OGH0002_0120OS00153_14P0000_000.md) 2015-04-09: Strafrecht | cites: … ndlungen dient (Reindl-Krauskopf in WK² Paragraph 126 c, Rz 20). Ob dieser Sachverhalt im Hinblick auf den Umstand, dass das Fälschen der dort genannten Smart-Karten das Herstellen einer Umgehungsvorrichtung im Sinn des § 2 Z 8 ZuKG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A72)
 
 ## § 3 ZuKG
@@ -42,7 +42,7 @@ Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Die Verbote nach den Abs. 1 und 2 erfassen alle im Inland begangenen oder verwirklichten Handlungen unabhängig davon, wo sich der den Verboten zuwider Handelnde niedergelassen hat.
 Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009632)
 Decisions (1 of 1):
-- [OGH 4Ob30/02v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/05/JJT_20020528_OGH0002_0040OB00030_02V0000_000.md) 2002-05-28: Inwieweit das Vorgehen der Beklagten bei der Beschaffung der Aktualisierungsdaten aus dem Firmenbuch der NI eine unerlaubte Handlung iS des § 4 ZuKG (Herstellung, Vertrieb, Installierung, Innehabung usw von Umgehungsvorrichtungen [iS des § 2 Z 8]) sein sollte, woraus dann erst die zivilrechtlichen Ansprüche nach dem dritten Abschnitt des ZuKG ableitbar sein könnten, wurde von den Klägerinnen im erstinstan …
+- [OGH 4Ob30/02v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2002/05/JJT_20020528_OGH0002_0040OB00030_02V0000_000.md) 2002-05-28: Inwieweit das Vorgehen der Beklagten bei der Beschaffung der Aktualisierungsdaten aus dem Firmenbuch der NI eine unerlaubte Handlung iS des § 4 ZuKG (Herstellung, Vertrieb, Installierung, Innehabung usw von Umgehungsvorrichtungen [iS des § …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A74)
 
 ## § 5 ZuKG
@@ -80,8 +80,8 @@ Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 9. Zur Sicherung der Ansprüche auf Unterlassung und Beseitigung können einstweilige Verfügungen auch ohne Vorliegen der Voraussetzungen des § 381 EO erlassen werden.
 Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009637)
 Decisions (2 of 2):
-- [VfGH G55/2017](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/06/JFT_20170630_17G00055_00.md) 2017-06-30: Aufhebung der rückwirkenden Anordnung des Inkrafttretens der Neuregelung über die Pauschalgebühr für den Rekurs gegen einstweilige Verfügungen wegen Verstoßes gegen den aus dem Gleichheitssatz abzuleitenden Vertrauensschutz | cites: Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§24 UWG, §56 Abs3 Markenschutzgesetz, §87c Urheberrechtsgesetz, §151b Patentgesetz, §41 GMG, §34 Musterschutzgesetz, §9 ZuKG), auf die sich das Verfahren über die einstweilige Verfügung bezieht, zu einem Berufungsverfahren, so ist die vom Rechtsmittelwerber entrichtete Gebühr für das Verfahren zweiter Instanz über die Erlassung der einstweiligen Verfügung auf sein Verlangen zur Häl …
-- [VfGH G14/12 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2012/06/JFT_09879370_12G00014_00.md) 2012-06-30: Aufhebung von Bestimmungen des Gerichtsgebührengesetzes betreffend die Verpflichtung zur Entrichtung der vollen Pauschalgebühr im Rechtsmittelverfahren über die Erlassung einstweiliger Verfügungen; gleichheitswidrige Ausgestaltung des Syste … | cites: Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§24 UWG, §56 Abs3 Markenschutzgesetz, §87c Urheberrechtsgesetz, §151b Patentgesetz, §41 GMG, §34 Musterschutzgesetz, §9 ZuKG), auf die sich das Verfahren über die einstweilige Verfügung bezieht, zu einem Berufungsverfahren, so ist die vom Rechtsmittelwerber entrichtete Gebühr für das Verfahren zweiter Instanz über die Erlassung der einstweiligen Verfügung auf sein Verlangen zur Häl …
+- [VfGH G55/2017](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/06/JFT_20170630_17G00055_00.md) 2017-06-30: Aufhebung der rückwirkenden Anordnung des Inkrafttretens der Neuregelung über die Pauschalgebühr für den Rekurs gegen einstweilige Verfügungen wegen Verstoßes gegen den aus dem … | cites: Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§24 UWG, §56 Abs3 Markenschutzgesetz, §87c Urheberrechtsgesetz, §151b Patentgesetz, §41 GMG, §34 Musterschutzgesetz, §9 ZuKG), auf die sich das Verfahren über die einstweilige …
+- [VfGH G14/12 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2012/06/JFT_09879370_12G00014_00.md) 2012-06-30: Aufhebung von Bestimmungen des Gerichtsgebührengesetzes betreffend die Verpflichtung zur Entrichtung der vollen Pauschalgebühr im Rechtsmittelverfahren über die Erlassung … | cites: Kommt es in Wettbewerbs- und Immaterialgüterrechtssachen (§24 UWG, §56 Abs3 Markenschutzgesetz, §87c Urheberrechtsgesetz, §151b Patentgesetz, §41 GMG, §34 Musterschutzgesetz, §9 ZuKG), auf die sich das Verfahren über die einstweilige …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A79)
 
 ## § 10 ZuKG
@@ -95,7 +95,7 @@ Decisions (2 of 2):
 (5) Der Täter ist nur auf Verlangen des in seinen Rechten verletzten Diensteanbieters zu verfolgen.
 Version since 2000-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40009638)
 Decisions (1 of 1):
-- [OGH 12Os153/14p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/04/JJT_20150409_OGH0002_0120OS00153_14P0000_000.md) 2015-04-09: Strafrecht | cites: … ay-TV Piraten-SmartCard - strafrechtliche Würdigung, CR 2002, 152). Diese Frage kann jedoch letztlich dahingestellt bleiben, weil - so man die Tatbestandsmäßigkeit nach § 148a StGB bejaht - die genannte Bestimmung durch § 10 ZuKG verdrängt wird (Scheinkonkurrenz).
+- [OGH 12Os153/14p](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/04/JJT_20150409_OGH0002_0120OS00153_14P0000_000.md) 2015-04-09: Strafrecht | cites: … ay-TV Piraten-SmartCard - strafrechtliche Würdigung, CR 2002, 152). Diese Frage kann jedoch letztlich dahingestellt bleiben, weil - so man die Tatbestandsmäßigkeit nach § 148a StGB bejaht - die genannte Bestimmung durch § 10 ZuKG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZuKG%20%C2%A710)
 
 ## § 11 ZuKG

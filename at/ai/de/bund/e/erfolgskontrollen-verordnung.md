@@ -1,6 +1,6 @@
 # Erfolgskontrollen-Verordnung
 
-Ordinance, first published BGBl. II Nr. 28/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001117) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erfolgskontrollen-verordnung.md)
+Ordinance, first published BGBl. II Nr. 28/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001117) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erfolgskontrollen-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erfolgskontrollen-verordnung.md)
 
 ## § 1 Erfolgskontrollen-Verordnung
 **Durchführung der Erfolgskontrolle**

@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Communicative Theology)“
 
-Ordinance, first published BGBl. II Nr. 377/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001010) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-communicative-theology.md)
+Ordinance, first published BGBl. II Nr. 377/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001010) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-communicative-theology.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-communicative-theology.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Communicative Theology)“
 § 1. Die Studiendekanin oder der Studiendekan der Katholisch-Theologischen Fakultät der Universität Innsbruck hat an Absolventinnen und Absolventen des Universitätslehrganges „Kommunikative Theologie“ der Katholisch-Theologischen Fakultät der Universität Innsbruck den akademischen Grad „Master of Advanced Studies (Communicative Theology)“, abgekürzt „MAS“, zu verleihen.

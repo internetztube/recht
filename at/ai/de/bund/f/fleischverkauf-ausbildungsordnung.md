@@ -1,6 +1,6 @@
 # Fleischverkauf-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 189/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000757) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fleischverkauf-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 189/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000757) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fleischverkauf-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fleischverkauf-ausbildungsordnung.md)
 
 ## § 1 Fleischverkauf-Ausbildungsordnung
 Lehrberuf Fleischverkauf
@@ -223,7 +223,7 @@ Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 12. Die Lehrzeiten, die in einem Fleischerbetrieb im Lehrberuf Einzelhandelskaufmann oder im Lehrberuf Fleischer gemäß den Ausbildungsvorschriften für den Lehrberuf Fleischer, BGBl. Nr. 431/1972, in der Fassung der Verordnung BGBl. Nr. 15/1980 zurückgelegt wurden, sind auf die Lehrzeit im Lehrberuf Fleischverkauf im vollen Ausmaß anzurechnen.
 Version since 2000-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008470)
 Decisions (1 of 1):
-- [OGH 10ObS402/02v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2003/01/JJT_20030114_OGH0002_010OBS00402_02V0000_000.md) 2003-01-14: Schließlich bestimme § 12 der Fleischverkauf-Ausbildungsordnung, dass Lehrzeiten, die (ua) in einem Fleischerbetrieb im Lehrberuf Einzelhandelskaufmann zurückgelegt worden seien, auf die Lehrzeit im Lehrberuf Fleischverkauf im vollen Ausmaß anzurechnen seien.
+- [OGH 10ObS402/02v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2003/01/JJT_20030114_OGH0002_010OBS00402_02V0000_000.md) 2003-01-14: Schließlich bestimme § 12 der Fleischverkauf-Ausbildungsordnung, dass Lehrzeiten, die (ua) in einem Fleischerbetrieb im Lehrberuf Einzelhandelskaufmann zurückgelegt worden seien, auf die Lehrzeit im Lehrberuf Fleischverkauf im vollen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fleischverkauf-Ausbildungsordnung%20%C2%A712)
 
 ---

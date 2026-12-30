@@ -1,0 +1,45 @@
+# Zahnärztegesetz: earlier versions
+
+[ZÄG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zaeg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004372&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-07-30 (BGBl. I Nr. 64/2026): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/cce2daf865705369dc0eda1015fddc35c4a148ab/at/law/de/bund/z/zaeg.md)
+- from 2026-07-01 (BGBl. I Nr. 64/2026): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/b436da39b9924252037594d4fe19107d4685948e/at/law/de/bund/z/zaeg.md)
+- from 2024-01-01 (BGBl. I Nr. 191/2023): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/7405c363141a3d5990e5ebd1bf2d8bc335f3af88/at/law/de/bund/z/zaeg.md)
+- from 2023-09-01 (text as recorded by the source): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/6ad8ce256674efe05a394d8af77b6e646c8810c8/at/law/de/bund/z/zaeg.md)
+- from 2023-09-01 (BGBl. I Nr. 18/2023): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/ac16dfb10f42a70de4269fe63ae9695a3de9083d/at/law/de/bund/z/zaeg.md)
+- from 2023-02-28 (BGBl. I Nr. 18/2023): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/3fc888f46db8761f0f274461b15b5ffd033dc727/at/law/de/bund/z/zaeg.md)
+- from 2022-12-22 (BGBl. I Nr. 201/2022): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/a55249c3baf5e80c91a00348f0c9567db1c13713/at/law/de/bund/z/zaeg.md)
+- from 2022-12-01 (BGBl. I Nr. 201/2022): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/9851c1750b87796fc45f9482ad3093a4120829a0/at/law/de/bund/z/zaeg.md)
+- from 2022-05-25 (BGBl. I Nr. 65/2022): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/9fb3e7429e262800ccca04b534fead331940136b/at/law/de/bund/z/zaeg.md)
+- from 2020-01-01 (BGBl. I Nr. 100/2018): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/a703ebbb86b7b0834cb6397ba076e2129303c5ed/at/law/de/bund/z/zaeg.md)
+- from 2019-10-30 (BGBl. I Nr. 105/2019): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/0b891dd4b058dc830486f882fd76247482732f83/at/law/de/bund/z/zaeg.md)
+- from 2018-08-15 (BGBl. I Nr. 59/2018): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/3f674d9b28a3d50feb1de12a6c9ef2c78a4e46b4/at/law/de/bund/z/zaeg.md)
+- from 2018-07-01 (BGBl. I Nr. 59/2018): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/b9ff8cacfd1a151f3d987c07c1ef5553a604ef32/at/law/de/bund/z/zaeg.md)
+- from 2018-06-15 (text as recorded by the source): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/a58b4e58c11d0ea54d76a8b0bbfddace284ac979/at/law/de/bund/z/zaeg.md)
+- from 2018-06-15 (BGBl. I Nr. 37/2018): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/d65f9b28f1ab68ec21783d6438583a6ea18d02bc/at/law/de/bund/z/zaeg.md)
+- from 2018-05-25 (BGBl. I Nr. 37/2018): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/25e6780524e0128b4418842ec46376f2bd9e5fb9/at/law/de/bund/z/zaeg.md)
+- from 2016-02-27 (BGBl. I Nr. 8/2016): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/d499adead0b0d70df691a4b80380b56d49e38321/at/law/de/bund/z/zaeg.md)
+- from 2016-01-18 (BGBl. I Nr. 8/2016): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/266e0069684da2241a0df49392adfa1f05cd10b8/at/law/de/bund/z/zaeg.md)
+- from 2014-04-25 (BGBl. I Nr. 32/2014): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/d714467ffc1707596b8596d83e43b761afb7d683/at/law/de/bund/z/zaeg.md)
+- from 2014-01-01 (text as recorded by the source): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/2ae6a9383249794b656a3fae45731b2f0253a009/at/law/de/bund/z/zaeg.md)
+- from 2014-01-01 (BGBl. I Nr. 80/2013): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/3a06abd148d88edf9f531464e657d79d387580a0/at/law/de/bund/z/zaeg.md)
+- from 2013-05-24 (BGBl. I Nr. 80/2013): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/61cca0315deda5d2f1a3835799d4825c2bc6c428/at/law/de/bund/z/zaeg.md)
+- from 2013-01-01 (text as recorded by the source): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/29f7a196804ed48872e1f468a305ce357649273e/at/law/de/bund/z/zaeg.md)
+- from 2013-01-01 (text as recorded by the source): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/3fd9c5f3d07030b28334b9c6e3d00fdded54b289/at/law/de/bund/z/zaeg.md)
+- from 2013-01-01 (BGBl. I Nr. 38/2012): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/57503e28b1fe934793fe60e22c3958ab4c913e87/at/law/de/bund/z/zaeg.md)
+- from 2012-05-01 (BGBl. I Nr. 38/2012): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/e9bce1fd2ff506a0efd7387389d07f09a87d316a/at/law/de/bund/z/zaeg.md)
+- from 2010-08-19 (BGBl. I Nr. 61/2010): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/4a2e889f47c0cfa7c8ba9bccece590e8402653bf/at/law/de/bund/z/zaeg.md)
+- from 2008-07-04 (BGBl. I Nr. 102/2008): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/05dbc6ed20531129d03a04fb6996fcae8124d119/at/law/de/bund/z/zaeg.md)
+- from 2008-04-10 (BGBl. I Nr. 57/2008): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/f18edbd50d3018ff5407aac88a87d606abd086f7/at/law/de/bund/z/zaeg.md)
+- from 2008-01-01 (BGBl. I Nr. 112/2007): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/1329501a6b09e4b6db7176ac06f296beb6e62d7b/at/law/de/bund/z/zaeg.md)
+- from 2007-12-29 (BGBl. I Nr. 112/2007): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/a13bdd205176dc4af78dcac767296e3da6ea473b/at/law/de/bund/z/zaeg.md)
+- from 2007-10-20 (BGBl. I Nr. 57/2008): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/ad92577fc40f4f1a4c1643950f330643e62cf76a/at/law/de/bund/z/zaeg.md)
+- from 2007-01-01 (BGBl. I Nr. 57/2008): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/bb519edccdd8f975cf1d57f2c91c363856f6f460/at/law/de/bund/z/zaeg.md)
+- from 2006-06-22 (BGBl. I Nr. 80/2006): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/c4c5935d108590ace5f2738419414cfbabdfa974/at/law/de/bund/z/zaeg.md)
+- from 2006-03-29 (BGBl. I Nr. 39/2006): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/0cd9906a6f0d81d42c5dd18fb4172af342529ac5/at/law/de/bund/z/zaeg.md)
+- from 2006-01-01 (BGBl. I Nr. 126/2005): [ZÄG as it stood](https://raw.githubusercontent.com/internetztube/recht/342f202596b5be05cc70b45e0b57cb9e4a2625da/at/law/de/bund/z/zaeg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

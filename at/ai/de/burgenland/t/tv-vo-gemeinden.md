@@ -1,6 +1,6 @@
 # TV-VO Gemeinden (TV-VO-GEMEINDEN)
 
-State law, first published LGBl. Nr. 68/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001050) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/tv-vo-gemeinden.md)
+State law, first published LGBl. Nr. 68/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001050) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/tv-vo-gemeinden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/tv-vo-gemeinden.md)
 
 ## § 1 TV-VO-GEMEINDEN
 **§ 1**

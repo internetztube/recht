@@ -1,6 +1,6 @@
 # COVID-19-Förderungsprüfungsgesetz (CFPG)
 
-Federal act, first published BGBl. I Nr. 44/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011174) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/cfpg.md)
+Federal act, first published BGBl. I Nr. 44/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011174) · [earlier versions (18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/cfpg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/cfpg.md)
 
 **Enacted changes:** § 1 (until 2029-12-31), § 2 (until 2029-12-31), § 3 (until 2029-12-31), § 4 (until 2029-12-31), § 5 (until 2029-12-31), § 14g (until 2029-12-31), § 14h (until 2029-12-31), § 14i (until 2029-12-31), § 15 (until 2029-12-31), § 16 (until 2029-12-31), § 17 (until 2029-12-31), § 18 (until 2029-12-31), § 19 (until 2029-12-31), § 20 (until 2029-12-31), § 21 (until 2029-12-31)
 
@@ -19,7 +19,7 @@ Federal act, first published BGBl. I Nr. 44/2020. [in force today (official)](ht
 Version since 2026-01-01 (BGBl. I Nr. 97/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40273626)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15 [before current version]: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG 2021, BilanzbuchhalterG und WirtschaftstreuhandberufsG betreffend … | cites: Wird die Prüfung von finanziellen Leistungen gemäß §2 Abs2 Z7 ABBAG-Gesetz nach dem 2. Abschnitt aufgehoben, bleibt kein Anwendungsbereich für die Z1 des §1 CFPG, wonach das CFPG eben gerade auf diese Prüfungen anzuwenden ist.
+- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15 [before current version]: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG … | cites: Wird die Prüfung von finanziellen Leistungen gemäß §2 Abs2 Z7 ABBAG-Gesetz nach dem 2. Abschnitt aufgehoben, bleibt kein Anwendungsbereich für die Z1 des §1 CFPG, wonach das CFPG eben gerade auf diese Prüfungen anzuwenden ist.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CFPG%20%C2%A71)
 
 ## § 2 CFPG
@@ -30,7 +30,7 @@ Decisions (1 of 1):
 Version since 2024-08-01 (BGBl. I Nr. 86/2024), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40263767)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15 [before current version]: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG 2021, BilanzbuchhalterG und WirtschaftstreuhandberufsG betreffend … | cites: […] Im vorliegenden Fall steht die Tätigkeit der Finanzämter als Gutachter iSd §2 CFPG im Vordergrund und nicht ihre Rolle als Abgabenbehörden (die BAO stützt sich kompetenzrechtlich auf §7 Abs6 F-VG […]).
+- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15 [before current version]: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG … | cites: […] Im vorliegenden Fall steht die Tätigkeit der Finanzämter als Gutachter iSd §2 CFPG im Vordergrund und nicht ihre Rolle als Abgabenbehörden (die BAO stützt sich kompetenzrechtlich auf §7 Abs6 F-VG […]).
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CFPG%20%C2%A72)
 
 ## § 3 CFPG
@@ -45,7 +45,7 @@ NOTE: in force only until 2029-12-31
 Version since 2020-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223304)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [OGH 1Ob91/25a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/09/JJT_20250909_OGH0002_0010OB00091_25A0000_000.md) 2025-09-09: 3.3. Die Beklagte hält dem nur entgegen, nach § 4 CFPG iVm § 48a BAO sei eine Weitergabe von Unterlagen durch die Finanzverwaltung an die COFAG unzulässig gewesen, sodass eine allfällige Kenntnis des Prüfers der Abgabenbehörde bei Erstellung des Gutachtens nach dem CFPG aus rechtlichen Gründen nicht der COFAG zug …
+- [OGH 1Ob91/25a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/09/JJT_20250909_OGH0002_0010OB00091_25A0000_000.md) 2025-09-09: 3.3. Die Beklagte hält dem nur entgegen, nach § 4 CFPG iVm § 48a BAO sei eine Weitergabe von Unterlagen durch die Finanzverwaltung an die COFAG unzulässig gewesen, sodass eine allfällige Kenntnis des Prüfers der Abgabenbehörde bei …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CFPG%20%C2%A74)
 
 ## § 5 CFPG
@@ -87,7 +87,7 @@ NOTE: in force only until 2029-12-31
 Version since 2020-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223315)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG 2021, BilanzbuchhalterG und WirtschaftstreuhandberufsG betreffend … | cites: Beispielsweise ist dieser Mangel im Hinblick auf §15 CFPG offenkundig.
+- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG … | cites: Beispielsweise ist dieser Mangel im Hinblick auf §15 CFPG offenkundig.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CFPG%20%C2%A715)
 
 ## § 16 CFPG
@@ -96,7 +96,7 @@ Decisions (1 of 1):
 Version since 2020-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223316)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG 2021, BilanzbuchhalterG und WirtschaftstreuhandberufsG betreffend … | cites: … immungen insbesondere in Zusammenschau mit §2 Abs1 und Abs2 CFPG, wo die gutachterliche Tätigkeit, aber auch die Anwendbarkeit der typisch hoheitlichen Mittel der BAO geregelt sind, ebenso wie mit der Anzeigepflicht des §16 CFPG. Die hier dargelegten verfassungsrechtlichen Bedenken bestehen in erster Linie aufgrund der Verquickung dieses hoheitlichen Handelns mit der privatwirtschaftlichen Tätigkeit der COFAG nach dem ABBAG-Gesetz, die dazu führt, dass gegen die Schlussfolgerungen un …
+- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG … | cites: … immungen insbesondere in Zusammenschau mit §2 Abs1 und Abs2 CFPG, wo die gutachterliche Tätigkeit, aber auch die Anwendbarkeit der typisch hoheitlichen Mittel der BAO geregelt sind, ebenso wie mit der Anzeigepflicht des §16 CFPG. Die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CFPG%20%C2%A716)
 
 ## § 17 CFPG
@@ -107,7 +107,7 @@ Decisions (1 of 1):
 Version since 2020-05-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223317)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG 2021, BilanzbuchhalterG und WirtschaftstreuhandberufsG betreffend … | cites: Den auf Basis des §8a Abs3 CFPG bzw des §17 CFPG erlassenen Verordnungen fehlte es bei Aufhebung der bekämpften Verordnungsermächtigungen an der gesetzlichen Grundlage.
+- [VfGH G233/2021 ua, V191/2021 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/12/JFT_20211215_21G00233_00.md) 2021-12-15: Abweisung eines Drittelantrags von Abgeordneten des Nationalrats auf Aufhebung von Bestimmungen des COVID-19-FörderungsprüfungsG, ABBAG-Gesetz, COVID-19-WohlverhaltungsG, BGG … | cites: Den auf Basis des §8a Abs3 CFPG bzw des §17 CFPG erlassenen Verordnungen fehlte es bei Aufhebung der bekämpften Verordnungsermächtigungen an der gesetzlichen Grundlage.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=CFPG%20%C2%A717)
 
 ## § 18 CFPG

@@ -1,6 +1,6 @@
 # Unternehmensberatungs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 94/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002509) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unternehmensberatungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 94/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002509) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unternehmensberatungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unternehmensberatungs-verordnung.md)
 
 ## § 1 Unternehmensberatungs-Verordnung
 **Zugangsvoraussetzungen**
@@ -24,7 +24,7 @@ Ordinance, first published BGBl. II Nr. 94/2003. [in force today (official)](htt
 Version since 2010-09-14 (BGBl. II Nr. 294/2010), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121640)
 Decisions (4 of 4):
 - [VwGH Ra 2026/04/0005](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/08/JWT_2026040005_20260817L00.md) 2026-08-17: Maßgeblich sei § 1 Abs. 1 Z 3 Unternehmensberatungs-Verordnung, da der Abschluss des rechtswissenschaftlichen Studiums als Abschluss einer fachlich einschlägigen Studienrichtung angesehen werden könne.
-- [VwGH Ra 2026/04/0077](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/06/JWT_2026040077_20260612L00.md) 2026-06-12: Damit liege aber kein Studium im Sinn des § 1 Abs. 1 Z 3 lit. a der Unternehmensberatungs-Verordnung (Studienrichtung, die betriebswirtschaftliche und/oder wirtschaftsrechtliche Kenntnisse vermittelt) bzw. im Fall der individuellen Befähigung nach § 19 GewO 1994 kein Ergebnisäquivalent vor.
+- [VwGH Ra 2026/04/0077](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/06/JWT_2026040077_20260612L00.md) 2026-06-12: Damit liege aber kein Studium im Sinn des § 1 Abs. 1 Z 3 lit. a der Unternehmensberatungs-Verordnung (Studienrichtung, die betriebswirtschaftliche und/oder wirtschaftsrechtliche Kenntnisse vermittelt) bzw. im Fall der individuellen …
 - [VwGH Ra 2024/04/0393](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/09/JWT_2024040393_20240903L00.md) 2024-09-03: Als Vergleichsmaßstab bei der Prüfung der Äquivalenz seiner individuellen Befähigung seien die Qualifikationserfordernisse gemäß § 1 Abs. 1 Z 4 der Unternehmensberatungs-Verordnung heranzuziehen.
 - [VwGH Ra 2020/04/0182](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2023/06/JWT_2020040182_20230627L00.md) 2023-06-27: Sachverhalt Sachverhaltsfeststellung | cites: Keine ihrer Aktivitäten seien geeignet, eine fachlich einschlägige Tätigkeit iSd § 1 Abs. 2 der Unternehmensberatungs-Verordnung im geforderten Ausmaß zu belegen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Unternehmensberatungs-Verordnung%20%C2%A71)

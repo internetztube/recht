@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „500 Jahre Münzstätte Hall“
 
-Federal act, first published BGBl. Nr. 431/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004261) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-500.md)
+Federal act, first published BGBl. Nr. 431/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004261) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-500.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-500.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „500 Jahre Münzstätte Hall“
 § 1. Anläßlich des 500jährigen Bestehens der Münzstätte Hall werden ab dem 16. September 1977 Scheidemünzen zu 100 Schilling ausgegeben.

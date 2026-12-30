@@ -1,6 +1,6 @@
 # Psychotherapiegesetz
 
-Federal act, first published BGBl. Nr. 361/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010620) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/psychotherapiegesetz.md)
+Federal act, first published BGBl. Nr. 361/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010620) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psychotherapiegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/psychotherapiegesetz.md)
 
 ## § 3 Psychotherapiegesetz
 **Psychotherapeutisches Propädeutikum**

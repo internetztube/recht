@@ -1,6 +1,6 @@
 # Internationales Schiffsvermessungs-Übereinkommen (Durchführung)
 
-Federal act, first published BGBl. Nr. 274/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011553) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationales-schiffsvermessungs-uebereinkommen.md)
+Federal act, first published BGBl. Nr. 274/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011553) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationales-schiffsvermessungs-uebereinkommen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationales-schiffsvermessungs-uebereinkommen.md)
 
 ## § 1 Internationales Schiffsvermessungs-Übereinkommen (Durchführung)
 **Geltungsbereich**

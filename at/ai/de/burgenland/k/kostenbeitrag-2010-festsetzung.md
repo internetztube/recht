@@ -1,6 +1,6 @@
 # Kostenbeitrag 2010, Festsetzung (KOSTENBEITRAG-2010-FESTSETZUNG)
 
-State law, first published LGBl. Nr. 82/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000756) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kostenbeitrag-2010-festsetzung.md)
+State law, first published LGBl. Nr. 82/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000756) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kostenbeitrag-2010-festsetzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kostenbeitrag-2010-festsetzung.md)
 
 ## Art. 1 KOSTENBEITRAG-2010-FESTSETZUNG
 Der Kostenbeitrag in der allgemeinen Gebührenklasse gemäß § 57 Bgld. KAG 2000 beträgt für das Kalenderjahr 2010 6,50 Euro pro Verpflegstag.

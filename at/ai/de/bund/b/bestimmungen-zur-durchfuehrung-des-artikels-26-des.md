@@ -1,6 +1,6 @@
 # Bestimmungen zur Durchführung des Artikels 26 des Staatsvertrages, BGBl. Nr. 152/1955, hinsichtlich kirchlicher Vermögensrechte
 
-Federal act, first published BGBl. Nr. 269/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000268) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmungen-zur-durchfuehrung-des-artikels-26-des.md)
+Federal act, first published BGBl. Nr. 269/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000268) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmungen-zur-durchfuehrung-des-artikels-26-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmungen-zur-durchfuehrung-des-artikels-26-des.md)
 
 ## § 1 Bestimmungen zur Durchführung des Artikels 26 des Staatsvertrages, BGBl. Nr. 152/1955, hinsichtlich kirchlicher Vermögensrechte
 **Abschnitt I.**

@@ -1,6 +1,6 @@
 # BSchEG-Einhebungsverordnung
 
-Ordinance, first published BGBl. II Nr. 264/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009092) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bscheg-einhebungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 264/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009092) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bscheg-einhebungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bscheg-einhebungsverordnung.md)
 
 ## § 1 BSchEG-Einhebungsverordnung
 § 1. Die von den Trägern der gesetzlichen Krankenversicherung im Kalendermonat eingehobenen Schlechtwetterentschädigungsbeiträge sind an die Bauarbeiter-Urlaubs- und Abfertigungskasse (BUAK) bis zum 20. des Folgemonats durch Überweisung auf das Postscheckkonto Nr. 90.010.842, „Bauarbeiter-Urlaubs- und Abfertigungskasse, Wien“ abzuführen.

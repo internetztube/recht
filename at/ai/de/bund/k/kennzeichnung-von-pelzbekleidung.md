@@ -1,6 +1,6 @@
 # Kennzeichnung von Pelzbekleidung
 
-Ordinance, first published BGBl. Nr. 274/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002747) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kennzeichnung-von-pelzbekleidung.md)
+Ordinance, first published BGBl. Nr. 274/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002747) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennzeichnung-von-pelzbekleidung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kennzeichnung-von-pelzbekleidung.md)
 
 ## § 1 Kennzeichnung von Pelzbekleidung
 § 1. Pelzbekleidung im Sinne dieser Verordnung ist Bekleidung, die unter Verwendung von Pelzfellen hergestellt wurde, deren Anteil über den Umfang eines einfachen Besatzes hinausgeht.

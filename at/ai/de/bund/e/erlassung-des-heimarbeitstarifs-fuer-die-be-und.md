@@ -1,6 +1,6 @@
 # Erlassung des Heimarbeitstarifs für die Be- und Verarbeitung sowie Verpackung chemischer Erzeugnisse durch Heimarbeiterinnen und Heimarbeiter
 
-Ordinance, first published BGBl. II Nr. 8/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013089) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-des-heimarbeitstarifs-fuer-die-be-und.md)
+Ordinance, first published BGBl. II Nr. 8/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013089) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-des-heimarbeitstarifs-fuer-die-be-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-des-heimarbeitstarifs-fuer-die-be-und.md)
 
 ## § 1 Erlassung des Heimarbeitstarifs für die Be- und Verarbeitung sowie Verpackung chemischer Erzeugnisse durch Heimarbeiterinnen und Heimarbeiter
 **Heimarbeitstarif**

@@ -1,6 +1,6 @@
 # Landschaftsschutzgebiet Landseer Berge und Naturpark Landseer Berge (LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR)
 
-State law, first published LGBl. Nr. 73/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000069) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzgebiet-landseer-berge-und-natur.md)
+State law, first published LGBl. Nr. 73/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000069) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzgebiet-landseer-berge-und-natur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzgebiet-landseer-berge-und-natur.md)
 
 ## § 1 LANDSCHAFTSSCHUTZGEBIET-LANDSEER-BERGE-UND-NATUR
 **§ 1**

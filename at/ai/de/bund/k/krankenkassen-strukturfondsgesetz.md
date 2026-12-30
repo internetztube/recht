@@ -1,6 +1,6 @@
 # Krankenkassen-Strukturfondsgesetz
 
-Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006313) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krankenkassen-strukturfondsgesetz.md)
+Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006313) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krankenkassen-strukturfondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krankenkassen-strukturfondsgesetz.md)
 
 ## § 1 Krankenkassen-Strukturfondsgesetz
 **Errichtung des Kassenstrukturfonds für die Gebietskrankenkassen (Anm. 1)**

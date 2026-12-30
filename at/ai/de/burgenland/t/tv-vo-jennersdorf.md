@@ -1,6 +1,6 @@
 # TV-VO Jennersdorf (TV-VO-JENNERSDORF)
 
-State law, first published LGBl. Nr. 66/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001048) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/tv-vo-jennersdorf.md)
+State law, first published LGBl. Nr. 66/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001048) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/tv-vo-jennersdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/tv-vo-jennersdorf.md)
 
 ## § 1 TV-VO-JENNERSDORF
 **§ 1**

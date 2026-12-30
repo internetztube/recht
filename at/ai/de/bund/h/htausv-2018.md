@@ -1,6 +1,6 @@
 # Handelstransparenzausnahmen-Verordnung 2018 (HTAusV 2018)
 
-Ordinance, first published BGBl. II Nr. 387/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010096) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/htausv-2018.md)
+Ordinance, first published BGBl. II Nr. 387/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010096) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/htausv-2018.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/htausv-2018.md)
 
 ## § 1 HTAusV 2018
 **1. Abschnitt**

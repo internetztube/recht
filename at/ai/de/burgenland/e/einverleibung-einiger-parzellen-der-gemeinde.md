@@ -1,6 +1,6 @@
 # Einverleibung einiger Parzellen der Gemeinde Gols in das Gemeindegebiet von Podersdorf (EINVERLEIBUNG-EINIGER-PARZELLEN-DER-GEMEINDE)
 
-State law, first published LGBl. Nr. 13/1935. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000481) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einverleibung-einiger-parzellen-der-gemeinde.md)
+State law, first published LGBl. Nr. 13/1935. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000481) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einverleibung-einiger-parzellen-der-gemeinde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einverleibung-einiger-parzellen-der-gemeinde.md)
 
 ## Art. 1 EINVERLEIBUNG-EINIGER-PARZELLEN-DER-GEMEINDE
 Die derzeit zum Gebiete der Gemeinde Gols gehörigen, im bücherlichen Eigentum des Heiligenkreuzer Zisterzienser Ordens-Stiftes stehenden Parzellen

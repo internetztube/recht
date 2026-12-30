@@ -1,6 +1,6 @@
 # Übertragung von behördlichen Zuständigkeiten der Burgenländischen Gemeindeordnung 2003 (UEBERTRAGUNG-VON-BEHOERDLICHEN-ZUSTAENDIGKEITEN)
 
-State law, first published LGBl. Nr. 34/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001574) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-von-behoerdlichen-zustaendigkeiten.md)
+State law, first published LGBl. Nr. 34/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001574) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-von-behoerdlichen-zustaendigkeiten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-von-behoerdlichen-zustaendigkeiten.md)
 
 ## § 1 UEBERTRAGUNG-VON-BEHOERDLICHEN-ZUSTAENDIGKEITEN
 **§ 1**

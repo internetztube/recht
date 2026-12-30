@@ -1,6 +1,6 @@
 # 2. Kunst- und Kulturgutbereinigungsgesetz
 
-Federal act, first published BGBl. Nr. 2/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009607) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-kunst-und-kulturgutbereinigungsgesetz.md)
+Federal act, first published BGBl. Nr. 2/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009607) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-kunst-und-kulturgutbereinigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-kunst-und-kulturgutbereinigungsgesetz.md)
 
 ## § 1 2. Kunst- und Kulturgutbereinigungsgesetz
 § 1. (1) Kunst- und Kulturgut, das gemäß § 7 des Bundesgesetzes BGBl. Nr. 294/1969 über die Bereinigung der Eigentumsverhältnisse des im Gewahrsam des Bundesdenkmalamtes befindlichen Kunst- und Kulturgutes im Eigentum des Bundes steht, wird an Personen, die zu Recht behaupten, vor dem Bund Eigentümer des jeweiligen Gutes gewesen zu sein, oder deren Rechtsnachfolger von Todes wegen, nach Maßgabe der folgenden Bestimmungen herausgegeben.

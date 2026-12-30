@@ -1,6 +1,6 @@
 # 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 
-Ordinance, first published BGBl. Nr. 115/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006227) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-durchfuehrungsverordnung-zum-ersten.md)
+Ordinance, first published BGBl. Nr. 115/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006227) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-durchfuehrungsverordnung-zum-ersten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-durchfuehrungsverordnung-zum-ersten.md)
 
 ## § 1 1. Durchführungsverordnung zum Ersten Verstaatlichungs-Entschädigungsgesetz
 **I. Ausgabe und Ausstattung.**

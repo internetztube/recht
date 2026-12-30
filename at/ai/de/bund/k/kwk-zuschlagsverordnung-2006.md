@@ -1,6 +1,6 @@
 # KWK-Zuschlagsverordnung 2006
 
-Ordinance, first published BGBl. II Nr. 463/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004482) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kwk-zuschlagsverordnung-2006.md)
+Ordinance, first published BGBl. II Nr. 463/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004482) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kwk-zuschlagsverordnung-2006.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kwk-zuschlagsverordnung-2006.md)
 
 ## § 1 KWK-Zuschlagsverordnung 2006
 § 1. Die Höhe des KWK-Zuschlags für das Kalenderjahr 2006 wird mit 0,07 Cent/kWh bestimmt.

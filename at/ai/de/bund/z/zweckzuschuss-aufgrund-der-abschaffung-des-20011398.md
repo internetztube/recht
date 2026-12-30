@@ -1,6 +1,6 @@
 # Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2021 bis 2024
 
-Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011398) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweckzuschuss-aufgrund-der-abschaffung-des-20011398.md)
+Federal act, first published BGBl. I Nr. 135/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011398) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweckzuschuss-aufgrund-der-abschaffung-des-20011398.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweckzuschuss-aufgrund-der-abschaffung-des-20011398.md)
 
 ## § 1 Zweckzuschuss aufgrund der Abschaffung des Zugriffs auf Vermögen bei Unterbringung von Personen in stationären Pflegeeinrichtungen für die Jahre 2021 bis 2024
 **Mittelbereitstellung aufgrund des Verbots des Pflegeregresses**

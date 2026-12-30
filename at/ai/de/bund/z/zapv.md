@@ -1,6 +1,6 @@
 # Anlage zum Prüfungsbericht für Zahlungsinstitute (ZAPV)
 
-Ordinance, first published BGBl. II Nr. 494/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006633) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zapv.md)
+Ordinance, first published BGBl. II Nr. 494/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006633) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zapv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zapv.md)
 
 ## § 1 ZAPV
 § 1. (1) Das Ergebnis der Prüfung gemäß § 25 Abs. 3 ZaDiG ist in einer Anlage zum Prüfungsbericht über den Jahresabschluss entsprechend der in der Anlage vorgesehenen Gliederung darzustellen und die Richtigkeit mittels Unterschrift des Prüfers zu bestätigen.

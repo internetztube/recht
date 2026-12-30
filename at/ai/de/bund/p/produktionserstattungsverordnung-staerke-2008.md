@@ -1,6 +1,6 @@
 # Produktionserstattungsverordnung Stärke 2008
 
-Ordinance, first published BGBl. II Nr. 231/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005879) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/produktionserstattungsverordnung-staerke-2008.md)
+Ordinance, first published BGBl. II Nr. 231/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005879) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/produktionserstattungsverordnung-staerke-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/produktionserstattungsverordnung-staerke-2008.md)
 
 ## § 1 Produktionserstattungsverordnung Stärke 2008
 **1. Abschnitt**

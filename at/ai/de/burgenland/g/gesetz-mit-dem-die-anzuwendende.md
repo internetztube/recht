@@ -1,6 +1,6 @@
 # Gesetz, mit dem die anzuwendende Volkszahl festgelegt wird (GESETZ-MIT-DEM-DIE-ANZUWENDENDE)
 
-State law, first published LGBl. Nr. 76/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000764) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gesetz-mit-dem-die-anzuwendende.md)
+State law, first published LGBl. Nr. 76/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000764) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-mit-dem-die-anzuwendende.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gesetz-mit-dem-die-anzuwendende.md)
 
 ## Art. 1 GESETZ-MIT-DEM-DIE-ANZUWENDENDE
 **Artikel 1**

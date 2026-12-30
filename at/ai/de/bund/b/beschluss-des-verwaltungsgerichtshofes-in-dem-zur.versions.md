@@ -1,0 +1,10 @@
+# Beschluss des Verwaltungsgerichtshofes in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a VwGG: earlier versions
+
+[Beschluss des Verwaltungsgerichtshofes in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a VwGG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-verwaltungsgerichtshofes-in-dem-zur.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011206&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2020-07-01 (BGBl. I Nr. 55/2020): [Beschluss des Verwaltungsgerichtshofes in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a VwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/969ef547a1cbdcb2ce62406e2f09ec8a3d1680c9/at/law/de/bund/b/beschluss-des-verwaltungsgerichtshofes-in-dem-zur.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

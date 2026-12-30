@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Bauvorhaben „Vollausbau (2. Röhre) Roppener Tunnel“ im Bereich der Gemeinden Roppen, Karrösten, Karres und Imst
 
-Ordinance, first published BGBl. II Nr. 6/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003893) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-bauvorhaben-vollausbau.md)
+Ordinance, first published BGBl. II Nr. 6/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003893) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-bauvorhaben-vollausbau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-bauvorhaben-vollausbau.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Bauvorhaben „Vollausbau (2. Röhre) Roppener Tunnel“ im Bereich der Gemeinden Roppen, Karrösten, Karres und Imst
 Der Straßenverlauf der A 12 Inntal Autobahn wird im Bereich der Gemeinden Roppen, Karrösten, Karres und Imst wie folgt bestimmt:

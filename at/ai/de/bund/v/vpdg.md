@@ -1,6 +1,6 @@
 # Verrechnungspreisdokumentationsgesetz (VPDG)
 
-Federal act, first published BGBl. I Nr. 77/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009608) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vpdg.md)
+Federal act, first published BGBl. I Nr. 77/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009608) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vpdg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vpdg.md)
 
 ## § 1 VPDG
 **Umsetzung von Unionsrecht und einer qualifizierten Vereinbarung**
@@ -28,7 +28,7 @@ Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 11. „Vertretende Muttergesellschaft“ eine Geschäftseinheit einer multinationalen Unternehmensgruppe, die von dieser als alleinige Vertreterin der obersten Muttergesellschaft benannt wurde, um den länderbezogenen Bericht im Ansässigkeitsstaat dieser Geschäftseinheit im Namen der multinationalen Unternehmensgruppe vorzulegen, sofern zumindest eine der in § 5 Abs. 1 genannten Voraussetzungen erfüllt ist und diese Geschäftseinheit alle Informationen erhalten oder einholen kann, die für die Vorlage des länderbezogenen Berichts im Sinne des § 4 erforderlich sind.
 Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40218010)
 Decisions (1 of 1):
-- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: Gemäß § 61 Abs. 1 Z 3 BAO in der Ende 2022 gültigen Fassung sei das FAG auch für „Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, BGBl. I Nr. 77/2016, angeführt wurden, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG)“ zuständig gewesen.
+- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: Gemäß § 61 Abs. 1 Z 3 BAO in der Ende 2022 gültigen Fassung sei das FAG auch für „Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, BGBl. I Nr. 77/2016, angeführt wurden, der für das zweitvorangegangene …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A72)
 
 ## § 3 VPDG
@@ -47,7 +47,7 @@ Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 Jede in Österreich ansässige Geschäftseinheit einer multinationalen Unternehmensgruppe im Sinne des § 3 Abs. 1 hat dem zuständigen Finanzamt spätestens bis zum letzten Tag des berichtspflichtigen Wirtschaftsjahres mitzuteilen, ob sie oberste Muttergesellschaft oder vertretende Muttergesellschaft ist. Eine in Österreich ansässige Geschäftseinheit einer multinationalen Unternehmensgruppe im Sinne des § 3 Abs. 1, die weder oberste Muttergesellschaft noch vertretende Muttergesellschaft oder eine aufgrund von § 5 Abs. 2 eingetretene Geschäftseinheit ist, hat dem zuständigen Finanzamt spätestens bis zum letzten Tag des Wirtschaftsjahres, für das berichtet werden soll, die Identität und die Ansässigkeit der berichtenden Geschäftseinheit mitzuteilen.
 Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186005)
 Decisions (1 of 1):
-- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: Dies gelte umso mehr, wenn das FAG schon zuvor über die Meldung iSd § 4 VPDG auf diese Tatsache aufmerksam gemacht worden und es ihm damit grundsätzlich bekannt sei, dass eine bestimmte Gesellschaft Geschäftseinheit einer multinationalen Unternehmensgruppe sei.
+- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: Dies gelte umso mehr, wenn das FAG schon zuvor über die Meldung iSd § 4 VPDG auf diese Tatsache aufmerksam gemacht worden und es ihm damit grundsätzlich bekannt sei, dass eine bestimmte Gesellschaft Geschäftseinheit einer multinationalen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A74)
 
 ## § 5 VPDG
@@ -92,7 +92,7 @@ Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Das Master- und das Local File sind ab dem Zeitpunkt der Abgabe der Erklärung zur Körperschaftsteuer bzw. der Steuererklärung bei Feststellung von Einkünften dem zuständigen Finanzamt auf dessen Ersuchen innerhalb von 30 Tagen zu übermitteln.
 Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186009)
 Decisions (1 of 1):
-- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: … ültigen Fassung sei das FAG auch für „Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, BGBl. I Nr. 77/2016, angeführt wurden, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG)“ zuständig gewesen.
+- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: … ültigen Fassung sei das FAG auch für „Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, BGBl. I Nr. 77/2016, angeführt wurden, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A78)
 
 ## § 9 VPDG
@@ -117,7 +117,7 @@ Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 12. Von ausländischen Behörden eingehende länderbezogene Berichte werden vom Bundesminister für Finanzen an die zuständigen Abgabenbehörden weiter geleitet.
 Version since 2016-08-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40186013)
 Decisions (1 of 1):
-- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: … m, dass die oberste Muttergesellschaft diese elektronisch bei der Finanzverwaltung ihres Ansässigkeitsstaats einreicht, die sie elektronisch an den österreichischen Bundesminister für Finanzen übermittelt, der sie gemäß § 12 VPDG seinerseits an die zuständigen Abgabenbehörden weiterleitet.
+- [VwGH Ro 2026/15/0015](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/05/JWT_2026150015_20260528J00.md) 2026-05-28: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Ermessen VwRallg8 | cites: … m, dass die oberste Muttergesellschaft diese elektronisch bei der Finanzverwaltung ihres Ansässigkeitsstaats einreicht, die sie elektronisch an den österreichischen Bundesminister für Finanzen übermittelt, der sie gemäß § 12 VPDG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VPDG%20%C2%A712)
 
 ## § 13 VPDG

@@ -1,6 +1,6 @@
 # Europaschutzgebiet Parndorfer Platte - Heideboden (EUROPASCHUTZGEBIET-PARNDORFER-PLATTE-HEIDEBODEN)
 
-State law, first published LGBl. Nr. 46/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001281) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-parndorfer-platte-heideboden.md)
+State law, first published LGBl. Nr. 46/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001281) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-parndorfer-platte-heideboden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-parndorfer-platte-heideboden.md)
 
 ## § 1 EUROPASCHUTZGEBIET-PARNDORFER-PLATTE-HEIDEBODEN
 **§ 1**

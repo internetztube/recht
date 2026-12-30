@@ -1,6 +1,6 @@
 # Bemessung der Pauschalgebühr für Veranstaltungen – Wachkörper Bundespolizei
 
-Ordinance, first published BGBl. II Nr. 316/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004322) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bemessung-der-pauschalgebuehr-fuer-veranstaltungen.md)
+Ordinance, first published BGBl. II Nr. 316/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004322) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bemessung-der-pauschalgebuehr-fuer-veranstaltungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bemessung-der-pauschalgebuehr-fuer-veranstaltungen.md)
 
 ## § 1 Bemessung der Pauschalgebühr für Veranstaltungen – Wachkörper Bundespolizei
 § 1. Für die Beamten der Bezirkspolizeikommanden sowie für Beamte in Polizeiinspektionen von Stadtpolizeikommanden, deren örtlicher Wirkungsbereich sich auf angrenzende politische Bezirke erstreckt und die in diesen Bezirken gelegen sind, weiters der den Bezirkspolizeikommanden nachgeordneten Polizeiinspektionen und deren Außenstellen, der Fachinspektionen und Außenstellen der Verkehrsabteilungen wird die Pauschalgebühr wie folgt festgesetzt:

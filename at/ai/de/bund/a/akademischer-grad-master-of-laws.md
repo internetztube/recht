@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Laws“, Universitätslehrgang „Internationales Steuerrecht“ der Wirtschaftsuniversität Wien
 
-Ordinance, first published BGBl. II Nr. 63/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001803) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-laws.md)
+Ordinance, first published BGBl. II Nr. 63/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001803) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-laws.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-laws.md)
 
 ## § 1 Akademischer Grad „Master of Laws“, Universitätslehrgang „Internationales Steuerrecht“ der Wirtschaftsuniversität Wien
 § 1. An Absolventinnen und Absolventen des Universitätslehrganges „Internationales Steuerrecht“ der Wirtschaftsuniversität Wien ist der akademische Grad „Master of Laws“, abgekürzt „LL.M.“, zu verleihen.

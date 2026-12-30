@@ -1,6 +1,6 @@
 # Gliederung der Uni Wien, Uni Innsbruck, TU Wien und TU Graz in Fakultäten
 
-Ordinance, first published BGBl. II Nr. 373/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001005) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gliederung-der-uni-wien-uni-innsbruck-tu-wien-und.md)
+Ordinance, first published BGBl. II Nr. 373/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001005) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gliederung-der-uni-wien-uni-innsbruck-tu-wien-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gliederung-der-uni-wien-uni-innsbruck-tu-wien-und.md)
 
 ## § 1 Gliederung der Uni Wien, Uni Innsbruck, TU Wien und TU Graz in Fakultäten
 § 1. (1) Die Universität Wien gliedert sich in folgende Fakultäten:

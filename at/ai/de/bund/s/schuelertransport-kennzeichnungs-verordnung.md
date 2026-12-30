@@ -1,6 +1,6 @@
 # Schülertransport-Kennzeichnungs-Verordnung
 
-Ordinance, first published BGBl. Nr. 792/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012436) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schuelertransport-kennzeichnungs-verordnung.md)
+Ordinance, first published BGBl. Nr. 792/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012436) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schuelertransport-kennzeichnungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schuelertransport-kennzeichnungs-verordnung.md)
 
 ## Art. 1 Schülertransport-Kennzeichnungs-Verordnung
 Die quadratische Tafel zur Kennzeichnung von Schülertransporten ist entsprechend nachfolgendem Muster auszuführen und muß folgende Merkmale aufweisen:

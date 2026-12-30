@@ -1,6 +1,6 @@
 # Naturschutzgebiet Auwiesen - Zickenbachtal (NATURSCHUTZGEBIET-AUWIESEN-ZICKENBACHTAL)
 
-State law, first published LGBl. Nr. 45/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000490) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturschutzgebiet-auwiesen-zickenbachtal.md)
+State law, first published LGBl. Nr. 45/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000490) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturschutzgebiet-auwiesen-zickenbachtal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturschutzgebiet-auwiesen-zickenbachtal.md)
 
 ## § 1 NATURSCHUTZGEBIET-AUWIESEN-ZICKENBACHTAL
 **§ 1**

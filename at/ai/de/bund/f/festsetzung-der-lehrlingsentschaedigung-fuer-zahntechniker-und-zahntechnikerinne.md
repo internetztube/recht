@@ -1,6 +1,6 @@
 # Festsetzung der Lehrlingsentschädigung für Zahntechniker und Zahntechnikerinnen
 
-Ordinance, first published BGBl. II Nr. 62/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010593) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-lehrlingsentschaedigung-fuer-zahntechniker-und-zahntechnikerinne.md)
+Ordinance, first published BGBl. II Nr. 62/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010593) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-lehrlingsentschaedigung-fuer-zahntechniker-und-zahntechnikerinne.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-lehrlingsentschaedigung-fuer-zahntechniker-und-zahntechnikerinne.md)
 
 ## § 1 Festsetzung der Lehrlingsentschädigung für Zahntechniker und Zahntechnikerinnen
 **Lehrlingsentschädigung für Zahntechniker und Zahntechnikerinnen**

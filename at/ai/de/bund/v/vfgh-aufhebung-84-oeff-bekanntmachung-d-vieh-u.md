@@ -1,6 +1,6 @@
 # VfGH-Aufhebung 84. Öff. Bekanntmachung d. Vieh- u. Fleischkommission
 
-Notice, first published BGBl. Nr. 228/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001031) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-84-oeff-bekanntmachung-d-vieh-u.md)
+Notice, first published BGBl. Nr. 228/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001031) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-84-oeff-bekanntmachung-d-vieh-u.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-84-oeff-bekanntmachung-d-vieh-u.md)
 
 ## Art. 1 VfGH-Aufhebung 84. Öff. Bekanntmachung d. Vieh- u. Fleischkommission
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 9. März 1989, Zl. V 191, 193, 194/88-7, den zweiten Absatz des Pkt. 3 der

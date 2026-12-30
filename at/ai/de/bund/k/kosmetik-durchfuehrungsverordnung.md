@@ -1,6 +1,6 @@
 # Kosmetik-Durchführungsverordnung
 
-Ordinance, first published BGBl. II Nr. 330/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008629) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kosmetik-durchfuehrungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 330/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008629) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosmetik-durchfuehrungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kosmetik-durchfuehrungsverordnung.md)
 
 ## § 1 Kosmetik-Durchführungsverordnung
 **Geltungsbereich**
@@ -12,7 +12,7 @@ Version since 2013-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 2. Die in Art. 19 Abs. 1 lit. b, c, d und f der Verordnung (EG) Nr. 1223/2009 genannten Angaben sind in deutscher Sprache anzuführen.
 Version since 2013-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40157757)
 Decisions (1 of 1):
-- [OGH 4Ob178/19h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/02/JJT_20200221_OGH0002_0040OB00178_19H0000_000.md) 2020-02-21: … rdnung und der österreichischen Kosmetik-Durchführungsverordnung entsprechen, insbesondere weil sie die Vorsichtsmaßnahmen für den Gebrauch gemäß Art 19 Abs 1 lit d nicht anführen oder diese gemäß Art 19 Abs 1 lit d iVm § 2 Kosmetik-Durchführungsverordnung nicht in deutscher Sprache angegeben sind, den Verwendungszweck gemäß Art 19 Abs 1 lit f iVm § 2 Kosmetik-Durchführungsverordnung nicht in deutscher Sprache anführen, die Chargennummer gemäß Art 19 Abs 1 lit e nicht in unverwischbarer Weise angegeben ist oder …
+- [OGH 4Ob178/19h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/02/JJT_20200221_OGH0002_0040OB00178_19H0000_000.md) 2020-02-21: … rdnung und der österreichischen Kosmetik-Durchführungsverordnung entsprechen, insbesondere weil sie die Vorsichtsmaßnahmen für den Gebrauch gemäß Art 19 Abs 1 lit d nicht anführen oder diese gemäß Art 19 Abs 1 lit d iVm § 2 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kosmetik-Durchf%C3%BChrungsverordnung%20%C2%A72)
 
 ## § 3 Kosmetik-Durchführungsverordnung

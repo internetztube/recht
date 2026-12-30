@@ -1,6 +1,6 @@
 # Speichelvortestgeräteverordnung 2017
 
-Ordinance, first published BGBl. II Nr. 61/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009823) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/speichelvortestgeraeteverordnung-2017.md)
+Ordinance, first published BGBl. II Nr. 61/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009823) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/speichelvortestgeraeteverordnung-2017.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/speichelvortestgeraeteverordnung-2017.md)
 
 ## § 1 Speichelvortestgeräteverordnung 2017
 **Gerät**

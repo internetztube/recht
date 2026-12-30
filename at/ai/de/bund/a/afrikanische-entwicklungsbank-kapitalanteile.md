@@ -1,6 +1,6 @@
 # Afrikanische Entwicklungsbank - Kapitalanteile
 
-Federal act, first published BGBl. Nr. 416/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/afrikanische-entwicklungsbank-kapitalanteile.md)
+Federal act, first published BGBl. Nr. 416/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004583) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/afrikanische-entwicklungsbank-kapitalanteile.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/afrikanische-entwicklungsbank-kapitalanteile.md)
 
 ## § 1 Afrikanische Entwicklungsbank - Kapitalanteile
 § 1. (1) Die Republik Österreich übernimmt bei der Afrikanischen Entwicklungsbank 4 000 zusätzliche Kapitalanteile in Höhe von je 10 000 Bankrechnungseinheiten im Gegenwert von US-Dollar 48 254 000.

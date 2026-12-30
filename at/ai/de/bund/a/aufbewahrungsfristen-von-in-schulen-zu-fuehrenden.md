@@ -1,6 +1,6 @@
 # Aufbewahrungsfristen von in Schulen zu führenden Aufzeichnungen
 
-Ordinance, first published BGBl. Nr. 449/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009460) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufbewahrungsfristen-von-in-schulen-zu-fuehrenden.md)
+Ordinance, first published BGBl. Nr. 449/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009460) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufbewahrungsfristen-von-in-schulen-zu-fuehrenden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufbewahrungsfristen-von-in-schulen-zu-fuehrenden.md)
 
 **Enacted changes:** § 1 (until 2076-08-31), § 2 (until 2076-08-31), § 3 (until 2076-08-31), § 4 (until 2076-08-31), § 5 (until 2076-08-31)
 

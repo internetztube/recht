@@ -1,6 +1,6 @@
 # Scheidemünzen zu 25 Schilling „Ferdinand Raimund“
 
-Federal act, first published BGBl. Nr. 57/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004002) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/scheidemuenzen-zu-25-schilling-ferdinand-raimund.md)
+Federal act, first published BGBl. Nr. 57/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004002) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/scheidemuenzen-zu-25-schilling-ferdinand-raimund.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/scheidemuenzen-zu-25-schilling-ferdinand-raimund.md)
 
 ## § 1 Scheidemünzen zu 25 Schilling „Ferdinand Raimund“
 § 1. Die Münzen sind aus einer Legierung von 800 Tausendteilen Silber und 200 Tausendteilen Kupfer herzustellen. Ihr Durchmesser hat 30 mm, ihr Rauhgewicht 13 g, ihr Feingehalt 10'4 g Feinsilber zu betragen. Abweichungen dürfen im Feingehalt 5/1000 und im Rauhgewicht 10/1000 nicht übersteigen.

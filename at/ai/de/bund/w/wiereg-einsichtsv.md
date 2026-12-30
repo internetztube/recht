@@ -1,6 +1,6 @@
 # Zusätzliche technische Möglichkeiten für die Einsicht in das Register (WiEReG-EinsichtsV)
 
-Ordinance, first published BGBl. II Nr. 390/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010842) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wiereg-einsichtsv.md)
+Ordinance, first published BGBl. II Nr. 390/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010842) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg-einsichtsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wiereg-einsichtsv.md)
 
 ## § 1 WiEReG-EinsichtsV
 **Inhalt von XML-Dateien**

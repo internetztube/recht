@@ -1,6 +1,6 @@
 # Zentralverwahrer-Sanierungs-, Abwicklungs- und Notfallsanierungsplanverordnung (ZvSAN-V)
 
-Ordinance, first published BGBl. II Nr. 153/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009559) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zvsan-v.md)
+Ordinance, first published BGBl. II Nr. 153/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009559) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zvsan-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zvsan-v.md)
 
 ## § 1 ZvSAN-V
 **1. Abschnitt**

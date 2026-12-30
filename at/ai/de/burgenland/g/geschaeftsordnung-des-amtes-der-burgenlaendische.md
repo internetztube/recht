@@ -1,6 +1,6 @@
 # Geschäftsordnung des Amtes der Burgenländischen Landesregierung (GeOA) (GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE)
 
-State law, first published LGBl. Nr. 59/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001427) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftsordnung-des-amtes-der-burgenlaendische.md)
+State law, first published LGBl. Nr. 59/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001427) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftsordnung-des-amtes-der-burgenlaendische.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftsordnung-des-amtes-der-burgenlaendische.md)
 
 ## § 1 GESCHAEFTSORDNUNG-DES-AMTES-DER-BURGENLAENDISCHE
 **§ 1**

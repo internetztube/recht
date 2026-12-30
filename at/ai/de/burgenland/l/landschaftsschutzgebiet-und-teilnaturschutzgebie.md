@@ -1,6 +1,6 @@
 # Landschaftsschutzgebiet und Teilnaturschutzgebiet, Teile der KG. Loipersbach, Rohrbach und Schattendorf (LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE)
 
-State law, first published LGBl. Nr. 58/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000562) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzgebiet-und-teilnaturschutzgebie.md)
+State law, first published LGBl. Nr. 58/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000562) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzgebiet-und-teilnaturschutzgebie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzgebiet-und-teilnaturschutzgebie.md)
 
 ## § 1 LANDSCHAFTSSCHUTZGEBIET-UND-TEILNATURSCHUTZGEBIE
 **§ 1**

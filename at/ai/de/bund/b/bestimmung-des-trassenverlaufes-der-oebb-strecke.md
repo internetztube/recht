@@ -1,6 +1,6 @@
 # Bestimmung des Trassenverlaufes der ÖBB-Strecke Innsbruck–Bludenz, Abschnitt Bludenz–Braz
 
-Ordinance, first published BGBl. II Nr. 122/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000569) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der-oebb-strecke.md)
+Ordinance, first published BGBl. II Nr. 122/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000569) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-trassenverlaufes-der-oebb-strecke.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-trassenverlaufes-der-oebb-strecke.md)
 
 ## Art. 1 Bestimmung des Trassenverlaufes der ÖBB-Strecke Innsbruck–Bludenz, Abschnitt Bludenz–Braz
 - 1. Der Trassenverlauf des Abschnittes Bludenz-Braz der ÖBB-Strecke Innsbruck-Bludenz wird im Bereich der Stadtgemeinde Bludenz wie folgt bestimmt:

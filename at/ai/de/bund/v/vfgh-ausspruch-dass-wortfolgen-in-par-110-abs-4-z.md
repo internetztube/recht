@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass Wortfolgen in § 110 Abs. 4 Z 1 des Marktordnungsgesetzes 1985 verfassungswidrig waren
 
-Notice, first published BGBl. I Nr. 38/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005668) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-110-abs-4-z.md)
+Notice, first published BGBl. I Nr. 38/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005668) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-110-abs-4-z.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-110-abs-4-z.md)
 
 ## Art. 1 VfGH-Ausspruch, dass Wortfolgen in § 110 Abs. 4 Z 1 des Marktordnungsgesetzes 1985 verfassungswidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 12. Dezember 2007, G 196/07 6, V 79/07 6, dem Bundeskanzler zugestellt am 14. Jänner 2008, zu Recht erkannt:

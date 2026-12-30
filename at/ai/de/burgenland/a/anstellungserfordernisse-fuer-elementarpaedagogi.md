@@ -1,6 +1,6 @@
 # Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher (ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI)
 
-State law, first published LGBl. Nr. 1/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000506) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+State law, first published LGBl. Nr. 1/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000506) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
 
 ## § 1 ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI
 **§ 1**

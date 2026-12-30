@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Großwarasdorf und Nikitsch (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-GROSSWARAS)
 
-State law, first published LGBl. Nr. 39/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000109) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-grosswaras.md)
+State law, first published LGBl. Nr. 39/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000109) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-grosswaras.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-grosswaras.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-GROSSWARAS
 **§ 1**

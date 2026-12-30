@@ -1,6 +1,6 @@
 # Europaschutzgebiet Burgenländische Leithaauen (EUROPASCHUTZGEBIET-BURGENLAENDISCHE-LEITHAAUEN)
 
-State law, first published LGBl. Nr. 25/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001510) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-burgenlaendische-leithaauen.md)
+State law, first published LGBl. Nr. 25/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001510) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-burgenlaendische-leithaauen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-burgenlaendische-leithaauen.md)
 
 ## § 1 EUROPASCHUTZGEBIET-BURGENLAENDISCHE-LEITHAAUEN
 **§ 1**

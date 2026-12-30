@@ -1,6 +1,6 @@
 # Klimabonusgesetz (KliBG)
 
-Federal act, first published BGBl. I Nr. 11/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011819) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/klibg.md)
+Federal act, first published BGBl. I Nr. 11/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011819) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klibg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/klibg.md)
 
 ## § 1 KliBG
 **Gegenstand**
@@ -65,7 +65,7 @@ Version since 2024-06-06 (BGBl. I Nr. 58/2024), [source](https://www.ris.bka.gv.
 § 7. (Grundsatzbestimmung) Der regionale Klimabonus dient der Deckung eines Sonderbedarfs, der sich aus der Bepreisung von Treibhausgasemissionen gemäß NEHG 2022 ergibt und gilt als nicht anrechenbare Leistung gemäß § 7 Abs. 5 und 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
 Version since 2023-07-01 (BGBl. I Nr. 71/2023), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253483)
 Decisions (1 of 1):
-- [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte Anpassung des Tir MindestsicherungsG an die bundesgesetzlichen … | cites: … Nr 11 aus 2022, in der Fassung Bundesgesetzblatt Teil eins, Nr 71 aus 2023, Das Landesverwaltungsgericht Tirol hält die Regelung des §15 Abs1 iVm Abs2 TMSG für bedenklich, weil sie zum einen der Grundsatzbestimmung des §7 KliBG und zum anderen §7 Abs1 iVm Abs5 und 5a des Sozialhilfe-Grundsatzgesetzes (SH-GG), BGBl I Nr 41/2019 idF BGBl I Nr 20/2024, alleine und iVm §4 Abs1 LWA-G sowie iVm §1 Abs3 litb und §4 Abs4 des Wohn- und Heizkostenzuschussgesetzes widerspricht, da die genannte …
+- [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte … | cites: … Nr 11 aus 2022, in der Fassung Bundesgesetzblatt Teil eins, Nr 71 aus 2023, Das Landesverwaltungsgericht Tirol hält die Regelung des §15 Abs1 iVm Abs2 TMSG für bedenklich, weil sie zum einen der Grundsatzbestimmung des §7 KliBG und zum …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KliBG%20%C2%A77)
 
 ## § 8 KliBG

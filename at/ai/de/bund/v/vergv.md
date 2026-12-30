@@ -1,6 +1,6 @@
 # Vereinsgesetz-Durchführungsverordnung (VerGV)
 
-Ordinance, first published BGBl. II Nr. 60/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003945) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vergv.md)
+Ordinance, first published BGBl. II Nr. 60/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003945) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vergv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vergv.md)
 
 ## § 1 VerGV
 **Anwendungsbereich**

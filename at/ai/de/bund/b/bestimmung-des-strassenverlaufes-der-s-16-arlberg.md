@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße und der B 171 Tiroler Straße im Bereich der Gemeinde Pians
 
-Ordinance, first published BGBl. Nr. 12/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011919) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg.md)
+Ordinance, first published BGBl. Nr. 12/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011919) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße und der B 171 Tiroler Straße im Bereich der Gemeinde Pians
 - 1. Der Straßenverlauf eines Abschnittes der S 16 Arlberg Schnellstraße wird im Bereich der Gemeinde Pians wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung S33 Knoten St. Pölten – St. Pölten Nord
 
-Ordinance, first published BGBl. II Nr. 273/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011573) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-s33-knoten.md)
+Ordinance, first published BGBl. II Nr. 273/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011573) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-s33-knoten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-s33-knoten.md)
 
 ## § 1 Section Control-Messstreckenverordnung S33 Knoten St. Pölten – St. Pölten Nord
 § 1. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecken), werden – bei teilweiser Führung des Verkehrs im Gegenverkehr – folgende Abschnitte der S33 Kremser Schnellstraße festgelegt:

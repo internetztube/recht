@@ -1,6 +1,6 @@
 # Unentgeltliche Übereignung von beweglichem Bundesvermögen
 
-Federal act, first published BGBl. I Nr. 23/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004015) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unentgeltliche-uebereignung-von-beweglichem.md)
+Federal act, first published BGBl. I Nr. 23/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004015) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unentgeltliche-uebereignung-von-beweglichem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unentgeltliche-uebereignung-von-beweglichem.md)
 
 ## § 1 Unentgeltliche Übereignung von beweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über bewegliches Bundesvermögen ermächtigt:

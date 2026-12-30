@@ -1,6 +1,6 @@
 # Tierschutz-Kontrollverordnung (TSchKV)
 
-Ordinance, first published BGBl. II Nr. 492/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003824) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tschkv.md)
+Ordinance, first published BGBl. II Nr. 492/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003824) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tschkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tschkv.md)
 
 ## § 1 TSchKV
 **Geltungsbereich**
@@ -21,7 +21,7 @@ Version since 2020-10-08 (BGBl. II Nr. 430/2020), [source](https://www.ris.bka.g
 (4) Landwirtschaftliche Tierhaltungsbetriebe haben der Behörde auf Aufforderung zur Ermöglichung einer Risikoanalyse die gemäß § 3 Abs. 3 erforderlichen Informationen über den Haltungsbetrieb zu übermitteln, sofern diese nicht von anderen Einrichtungen zur Verfügung gestellt werden können.
 Version since 2020-10-08 (BGBl. II Nr. 430/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40226831)
 Decisions (1 of 1):
-- [OGH 17Os25/12y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2013/05/JJT_20130527_OGH0002_0170OS00025_12Y0000_000.md) 2013-05-27 [before current version]: Strafrecht | cites: … e von ihm gewählte Weise gar nicht möglich war (US 4). Damit betrifft die Frage, ob bei einer (hier vorliegenden) Kontrolle aufgrund eines konkreten Verdachts (vgl US 3 f) des Verstoßes gegen Tierschutzvorschriften (vgl § 3 Abs 2 TSchKV) - im Gegensatz zu stichprobenartigen Routinekontrollen (§ 3 Abs 1 TSchKV) - sämtliche der im Anhang 2 zur TSchKV angeführten Daten zu erheben sind, keine entscheidende Tatsache.
+- [OGH 17Os25/12y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2013/05/JJT_20130527_OGH0002_0170OS00025_12Y0000_000.md) 2013-05-27 [before current version]: Strafrecht | cites: … e von ihm gewählte Weise gar nicht möglich war (US 4). Damit betrifft die Frage, ob bei einer (hier vorliegenden) Kontrolle aufgrund eines konkreten Verdachts (vgl US 3 f) des Verstoßes gegen Tierschutzvorschriften (vgl § 3 Abs 2 TSchKV) …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=TSchKV%20%C2%A73)
 
 ## § 4 TSchKV

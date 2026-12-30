@@ -1,6 +1,6 @@
 # Schongebietsverordnung Neufeld an der Leitha 2011 (SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA)
 
-State law, first published LGBl. Nr. 4/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000867) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schongebietsverordnung-neufeld-an-der-leitha.md)
+State law, first published LGBl. Nr. 4/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000867) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebietsverordnung-neufeld-an-der-leitha.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schongebietsverordnung-neufeld-an-der-leitha.md)
 
 ## § 1 SCHONGEBIETSVERORDNUNG-NEUFELD-AN-DER-LEITHA
 **§ 1**

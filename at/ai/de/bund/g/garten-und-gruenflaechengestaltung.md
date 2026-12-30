@@ -1,6 +1,6 @@
 # Garten- und Grünflächengestaltung-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 152/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004698) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/garten-und-gruenflaechengestaltung.md)
+Ordinance, first published BGBl. II Nr. 152/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004698) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/garten-und-gruenflaechengestaltung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/garten-und-gruenflaechengestaltung.md)
 
 Open the part you need:
 

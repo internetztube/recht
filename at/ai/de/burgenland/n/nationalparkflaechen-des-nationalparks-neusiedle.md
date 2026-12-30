@@ -1,6 +1,6 @@
 # Nationalparkflächen des Nationalparks Neusiedler See - Seewinkel (NATIONALPARKFLAECHEN-DES-NATIONALPARKS-NEUSIEDLE)
 
-State law, first published LGBl. Nr. 22/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001564) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/nationalparkflaechen-des-nationalparks-neusiedle.md)
+State law, first published LGBl. Nr. 22/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001564) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/nationalparkflaechen-des-nationalparks-neusiedle.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/nationalparkflaechen-des-nationalparks-neusiedle.md)
 
 **Enacted changes:** § 4 (new from 2027-01-01), Anl. 1 (new from 2027-01-01), Anl. 2 (new from 2027-01-01), Anl. 3/2 (new from 2027-01-01), Anl. 3/5 (new from 2027-01-01)
 

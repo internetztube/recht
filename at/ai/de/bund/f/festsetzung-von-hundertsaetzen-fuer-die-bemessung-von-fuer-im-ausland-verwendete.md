@@ -1,6 +1,6 @@
 # Festsetzung von Hundertsätzen für die Bemessung von für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – September 2022
 
-Ordinance, first published BGBl. II Nr. 343/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012011) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-von-fuer-im-ausland-verwendete.md)
+Ordinance, first published BGBl. II Nr. 343/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012011) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-von-fuer-im-ausland-verwendete.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-hundertsaetzen-fuer-die-bemessung-von-fuer-im-ausland-verwendete.md)
 
 ## Art. 1 Festsetzung von Hundertsätzen für die Bemessung von für im Ausland verwendete Beamte und Vertragsbedienstete des Bundes – September 2022
 Für nachstehend angeführte Dienstorte im Ausland wird der Hundertsatz für die Bemessung von Kaufkraftausgleichszulagen nach § 21b Abs. 1 GehG für den Monat September 2022 wie folgt festgesetzt:

@@ -1,6 +1,6 @@
 # Burgenländisches Jagdgesetz 2017 (Bgld. JagdG 2017)
 
-State law, first published LGBl. Nr. 24/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001124) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/j/jagdg.md)
+State law, first published LGBl. Nr. 24/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001124) · [earlier versions (23)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/j/jagdg.md)
 
 Open the part you need:
 

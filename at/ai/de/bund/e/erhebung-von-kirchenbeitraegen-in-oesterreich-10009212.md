@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich.md) (7 provisions), [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009213.md) (6 provisions)
 
-Ordinance, first published GBlÖ. Nr. 718/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009212) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009212.md)
+Ordinance, first published GBlÖ. Nr. 718/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009212) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009212.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009212.md)
 
 ## § 1 Erhebung von Kirchenbeiträgen in Österreich
 § 1. Zum Erlasse einer Kirchenbeitragsordnung im Sinne des § 1 des Gesetzes sind für ihren Bereich befugt:

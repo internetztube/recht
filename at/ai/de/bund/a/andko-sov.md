@@ -1,6 +1,6 @@
 # Anderkonten-Sorgfaltspflichtenverordnung (AndKo-SoV)
 
-Ordinance, first published BGBl. II Nr. 7/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009775) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/andko-sov.md)
+Ordinance, first published BGBl. II Nr. 7/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009775) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/andko-sov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/andko-sov.md)
 
 ## § 1 AndKo-SoV
 **Festlegung eines geringen Risikos der Geldwäscherei und Terrorismusfinanzierung im Bereich der Anderkonten von Rechtsanwälten, Notaren oder Immobilienverwaltern**

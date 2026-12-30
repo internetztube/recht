@@ -1,6 +1,6 @@
 # 2. Genehmigungsfreistellungsverordnung
 
-Ordinance, first published BGBl. II Nr. 80/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009134) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-genehmigungsfreistellungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 80/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009134) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-genehmigungsfreistellungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-genehmigungsfreistellungsverordnung.md)
 
 ## § 1 2. Genehmigungsfreistellungsverordnung
 § 1. (1) Für folgende Arten von Betriebsanlagen ist jedenfalls keine Genehmigung erforderlich, sofern die in Abs. 2 bestimmten Betriebszeiten eingehalten werden und § 2 nicht anderes bestimmt:

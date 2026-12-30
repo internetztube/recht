@@ -1,6 +1,6 @@
 # Burgenländische GFD-Verordnung 2026 (GFD-VERORDNUNG-2026)
 
-State law, first published LGBl. Nr. 42/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001579) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gfd-verordnung-2026.md)
+State law, first published LGBl. Nr. 42/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001579) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfd-verordnung-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gfd-verordnung-2026.md)
 
 ## § 1 GFD-VERORDNUNG-2026
 **§ 1**

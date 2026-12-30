@@ -1,6 +1,6 @@
 # Sicherung der Unabhängigkeit des Rundfunks
 
-Federal constitutional act, first published BGBl. Nr. 396/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000555) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherung-der-unabhaengigkeit-des-rundfunks.md)
+Federal constitutional act, first published BGBl. Nr. 396/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000555) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherung-der-unabhaengigkeit-des-rundfunks.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherung-der-unabhaengigkeit-des-rundfunks.md)
 
 ## Art. 1 Sicherung der Unabhängigkeit des Rundfunks
 **Artikel I**

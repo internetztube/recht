@@ -1,6 +1,6 @@
 # Kapitalabfluss-Durchführungsverordnung (KapAbfl-DV)
 
-Ordinance, first published BGBl. II Nr. 91/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009516) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kapabfl-dv.md)
+Ordinance, first published BGBl. II Nr. 91/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009516) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kapabfl-dv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kapabfl-dv.md)
 
 ## § 1 KapAbfl-DV
 **Verfahren**

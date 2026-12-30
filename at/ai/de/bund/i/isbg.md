@@ -1,6 +1,6 @@
 # Innovationsstiftung-Bildung-Gesetz (ISBG)
 
-Federal act, first published BGBl. I Nr. 28/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009787) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/isbg.md)
+Federal act, first published BGBl. I Nr. 28/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009787) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/isbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/isbg.md)
 
 Open the part you need:
 

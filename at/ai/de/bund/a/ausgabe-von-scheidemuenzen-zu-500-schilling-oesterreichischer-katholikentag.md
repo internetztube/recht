@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „Österreichischer Katholikentag“
 
-Federal act, first published BGBl. Nr. 399/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004399) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-oesterreichischer-katholikentag.md)
+Federal act, first published BGBl. Nr. 399/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004399) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-oesterreichischer-katholikentag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-oesterreichischer-katholikentag.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „Österreichischer Katholikentag“
 § 1. Anläßlich des Österreichischen Katholikentages und des Besuches von Papst Johannes Paul II. werden ab dem 6. September 1983 Scheidemünzen zu 500 Schilling ausgegeben.

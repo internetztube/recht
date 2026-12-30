@@ -1,6 +1,6 @@
 # Niederlassungs- und Handelsübereinkommen
 
-Notice, first published BGBl. Nr. 134/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006143) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/niederlassungs-und-handelsuebereinkommen.md)
+Notice, first published BGBl. Nr. 134/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006143) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/niederlassungs-und-handelsuebereinkommen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/niederlassungs-und-handelsuebereinkommen.md)
 
 ## Art. 1 Niederlassungs- und Handelsübereinkommen
 Zwischen der Republik Österreich und dem kaiserreiche Äthiopien wurde ein Niederlassungs- und Handelsabkommen abgeschlossen, das folgende wesentliche Bestimmungen enthält:

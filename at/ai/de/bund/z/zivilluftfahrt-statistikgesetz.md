@@ -1,6 +1,6 @@
 # Zivilluftfahrt-Statistikgesetz
 
-Federal act, first published BGBl. Nr. 61/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011442) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zivilluftfahrt-statistikgesetz.md)
+Federal act, first published BGBl. Nr. 61/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011442) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zivilluftfahrt-statistikgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zivilluftfahrt-statistikgesetz.md)
 
 ## § 1 Zivilluftfahrt-Statistikgesetz
 § 1. Das Österreichische Statistische Zentralamt hat statistische Erhebungen über den Stand, die Entwicklung und die Leistungen der Zivilluftfahrt nach Maßgabe dieses Bundesgesetzes in Verbindung mit dem Bundesstatistikgesetz 1965, BGBl. Nr. 91, durchzuführen.

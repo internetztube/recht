@@ -1,0 +1,46 @@
+# Bundesmuseen-Gesetz 2002: earlier versions
+
+[Bundesmuseen-Gesetz 2002, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesmuseen-gesetz-2002.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001728&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-01-01 (BGBl. I Nr. 152/2023): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/64cd9b44937ba0178f740036aa64bcb41f0a18e5/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2023-12-23 (BGBl. I Nr. 152/2023): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/216b8b3adb37293043bf035cad2916169cb5cbdc/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2023-01-01 (BGBl. I Nr. 185/2022): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/e3a1f0f69280934b1d3810d9753261491671a3da/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2022-12-07 (BGBl. I Nr. 185/2022): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/9edbf62f2a575a70f0d777a85b91821493ccc343/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2022-01-01 (BGBl. I Nr. 202/2021): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/bdd9c859e4b064e86b7f8eb951285973f3c854da/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2021-12-14 (BGBl. I Nr. 202/2021): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/3fe6bfc9151b147d76f9cc20c825b5b5423fca07/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2021-01-01 (BGBl. I Nr. 135/2020): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/a88cf00d9db841cc9c1aba80ef0243fdfc67a785/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2020-12-16 (BGBl. I Nr. 135/2020): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/4f3ff9497bc1f08acd2e7cf18762176f33e1acea/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2018-05-17 (BGBl. I Nr. 30/2018): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/428146daf1276c26b12c1decbf80db93af10eed8/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2018-01-01 (BGBl. I Nr. 30/2018): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/3686b5ccb677ef06d632142e1e625ddd6a320381/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2017-01-01 (BGBl. I Nr. 109/2016): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/fb9fc81f0ab6c69774f21e798feb2d6cf07f8b17/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2016-12-21 (BGBl. I Nr. 109/2016): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/5d2b2ba4ec6b16a12254a811a7170a3455f02553/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2016-04-14 (BGBl. I Nr. 20/2016): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/cbd38f46a7fcbc76e3912b78d69da817fd92d9e8/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2015-12-15 (BGBl. I Nr. 144/2015): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/c9546fa78b8b385424250bdcc82d63e0414f875b/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2015-07-01 (BGBl. I Nr. 66/2015): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/bcba495f8de1031a05543e2abd99cd1fe420009d/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2015-06-19 (BGBl. I Nr. 66/2015): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/ede01be8017e08a043cb9d66c3badb85122fe8a0/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2015-01-01 (BGBl. I Nr. 144/2015): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/2adfcf7b4aed6ec036e0c385c12e8166aafaa99c/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2015-01-01 (BGBl. I Nr. 46/2014): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/a1b46398645a928c83a128317d19f22f27b53946/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2014-07-10 (BGBl. I Nr. 46/2014): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/791fa7dcacf17945e84f4d50b973941e0c5e164b/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2014-06-13 (BGBl. I Nr. 40/2014): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/7884f09cd45a72e63b4db1a3dd59c1e84d31f916/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2013-06-18 (BGBl. I Nr. 93/2013): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/53f7065bacfd3b0c73c76d9435c73dc9dadf312d/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2013-02-26 (BGBl. I Nr. 35/2013): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/537b5ac434b73632f44312cc31ac8756e85c16ea/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2012-01-01 (BGBl. I Nr. 112/2011): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/746b6060e70cd4b7d4d6ee60e747ac355b658b11/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2011-12-08 (BGBl. I Nr. 112/2011): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/780472ee25b69dcfa88adf6fcfa300effff6d7d2/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2011-01-01 (BGBl. I Nr. 111/2010): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/2976f7724446b229a0802af6ef79f3d3891f060b/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2010-12-31 (BGBl. I Nr. 111/2010): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/42683eca5eb5d031adac1ee7575d6d63949145a3/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2009-06-18 (BGBl. I Nr. 52/2009): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/d9006931fd3f63e095f9ced9e10d59b2f6ac1399/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2009-02-01 (text as recorded by the source): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/ecbd68d8f3794b1a1c0809ab94bbb95029fa6062/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2009-02-01 (BGBl. I Nr. 52/2009): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/78fe95801685fc3b251449af6ac20683f03f0347/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2009-01-01 (BGBl. I Nr. 52/2009): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/4758803afdd4fba233caab1fed669c52f98fa3ff/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2007-05-24 (BGBl. I Nr. 24/2007): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/4aa1931b0379dd6f93dd83b11d608c01d1d98f4a/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2007-03-01 (text as recorded by the source): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/c12585191431390a912f211616c19de6acc3bd87/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2007-03-01 (BGBl. I Nr. 24/2007): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/b2f23dedecd3ce5a883ab11a3c426c980e5b815d/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2007-01-01 (BGBl. I Nr. 24/2007): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/9eee79b28e4a88d1fb4f3d0ce3098f8986b67287/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2005-01-01 (BGBl. I Nr. 136/2004): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/6cb8cca276fdca3dd4a63bbcacf1a795482b6687/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2004-12-11 (BGBl. I Nr. 136/2004): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/f67473ab4b9bc5c21cb8565a2d2b6f2116075124/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+- from 2002-01-01 (BGBl. I Nr. 14/2002): [Bundesmuseen-Gesetz 2002 as it stood](https://raw.githubusercontent.com/internetztube/recht/8321bd66ac611a0aabc4c9355a282574463cadc6/at/law/de/bund/b/bundesmuseen-gesetz-2002.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Außergewöhnliche Belastungen
 
-Ordinance, first published BGBl. Nr. 303/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005011) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aussergewoehnliche-belastungen.md)
+Ordinance, first published BGBl. Nr. 303/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005011) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aussergewoehnliche-belastungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aussergewoehnliche-belastungen.md)
 
 ## § 1 Außergewöhnliche Belastungen
 § 1. (1) Hat der Steuerpflichtige Aufwendungen

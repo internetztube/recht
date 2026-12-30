@@ -1,6 +1,6 @@
 # Globale Umweltfazilität (Weltbank) - Beitrag
 
-Federal act, first published BGBl. Nr. 417/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004706) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/globale-umweltfazilitaet-weltbank-beitrag.md)
+Federal act, first published BGBl. Nr. 417/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004706) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/globale-umweltfazilitaet-weltbank-beitrag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/globale-umweltfazilitaet-weltbank-beitrag.md)
 
 ## § 1 Globale Umweltfazilität (Weltbank) - Beitrag
 § 1. Die Republik Österreich leistet zur von der Weltbank verwalteten Globalen Umweltfazilität einen Beitrag in Höhe von 400 Millionen Schilling.

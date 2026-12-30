@@ -1,6 +1,6 @@
 # Absonderung Kranker, Krankheitsverdächtiger und Ansteckungsverdächtiger und Bezeichnung von Häusern und Wohnungen
 
-Ordinance, first published RGBl. Nr. 39/1915. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010177) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/absonderung-kranker-krankheitsverdaechtiger-und.md)
+Ordinance, first published RGBl. Nr. 39/1915. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010177) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/absonderung-kranker-krankheitsverdaechtiger-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/absonderung-kranker-krankheitsverdaechtiger-und.md)
 
 **Enacted changes:** § 4 (new from 2027-01-01)
 

@@ -1,6 +1,6 @@
 # Vermarktung von Obst und Gemüse
 
-Ordinance, first published BGBl. II Nr. 5/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010888) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermarktung-von-obst-und-gemuese.md)
+Ordinance, first published BGBl. II Nr. 5/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010888) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermarktung-von-obst-und-gemuese.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermarktung-von-obst-und-gemuese.md)
 
 ## § 1 Vermarktung von Obst und Gemüse
 **Geltungsbereich**

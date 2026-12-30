@@ -1,6 +1,6 @@
 # Landesgrenze Oberösterreich - Steiermark - Bereich Laussabach
 
-Federal act, first published BGBl. Nr. 62/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000529) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/landesgrenze-oberoesterreich-steiermark-bereich.md)
+Federal act, first published BGBl. Nr. 62/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000529) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/landesgrenze-oberoesterreich-steiermark-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/landesgrenze-oberoesterreich-steiermark-bereich.md)
 
 ## § 1 Landesgrenze Oberösterreich - Steiermark - Bereich Laussabach
 § 1. (1) Die Landesgrenze zwischen dem Land Oberösterreich und dem Land Steiermark ist im Bereich der oberösterreichischen Gemeinde Weyer-Land (politischer Bezirk Steyr-Land) und der steiermärkischen Gemeinde Weißenbach an der Enns (politischer Bezirk Liezen) zwischen den Abgrenzungslinien Nr. 1 und Nr. 2, Nr. 3 und Nr. 4 sowie Nr. 5 und Nr. 6 durch die Mittellinie des Laussabaches bestimmt. Die Abgrenzungslinien sind Gerade, die durch je zwei mit gleichen Ziffern bezeichnete, koordinatenmäßig ausgewiesene Festpunkte festgelegt sind; ihre Lage ist im beiliegenden Plan im Maßstab 1 : 5760 dargestellt.

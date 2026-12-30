@@ -1,6 +1,6 @@
 # Befreiungs-Erinnerungszuwendung
 
-Federal act, first published BGBl. I Nr. 86/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befreiungs-erinnerungszuwendung.md)
+Federal act, first published BGBl. I Nr. 86/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004231) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befreiungs-erinnerungszuwendung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befreiungs-erinnerungszuwendung.md)
 
 ## § 1 Befreiungs-Erinnerungszuwendung
 § 1. (1) Aus Anlass des 60. Jahrestages der Befreiung Österreichs von der nationalsozialistischen Gewaltherrschaft erhalten nach Maßgabe der folgenden Bestimmungen einmalige Zuwendungen:

@@ -1,6 +1,6 @@
 # Burgenländisches Fördergesetz (Bgld. FöG)
 
-State law, first published LGBl. Nr. 9/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001446) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/foeg.md)
+State law, first published LGBl. Nr. 9/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001446) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/foeg.md)
 
 ## § 1 Bgld. FöG
 **§ 1**

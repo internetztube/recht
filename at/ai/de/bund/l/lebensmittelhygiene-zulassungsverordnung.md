@@ -1,6 +1,6 @@
 # Lebensmittelhygiene-Zulassungsverordnung
 
-Ordinance, first published BGBl. II Nr. 231/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006400) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lebensmittelhygiene-zulassungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 231/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006400) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lebensmittelhygiene-zulassungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lebensmittelhygiene-zulassungsverordnung.md)
 
 ## § 1 Lebensmittelhygiene-Zulassungsverordnung
 **Geltungsbereich**
@@ -32,7 +32,7 @@ Angaben zu der Person oder den Personen, die für Produktion, Be-, Verarbeitung 
 (4) Lebensmittelunternehmer, deren Betrieben vor dem 1. Jänner 2006 eine Zulassung gemäß den in § 10 Abs. 2 LMSVG genannten Rechtsvorschriften erteilt wurde und die nach den ab 1. Jänner 2006 geltenden Rechtsvorschriften weiterhin zulassungspflichtig sind, haben unbeschadet des § 10 Abs. 2 LMSVG die §§ 4 und 6 einzuhalten.
 Version since 2009-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40108647)
 Decisions (1 of 1):
-- [VwGH 2013/10/0175](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/11/JWT_2013100175_20131120X00.md) 2013-11-20: Gemeinschaftsrecht Verordnung EURallg5 | cites: … Regelungsgehalt zu Grunde, wonach Tiere, deren Fleisch für den menschlichen Verzehr verwendet werden soll, grundsätzlich (dh. von näher genannten Ausnahmen abgesehen) nur von Lebensmittelunternehmern in hiefür nach den §§ 2 und 3 Lebensmittelhygiene-Zulassungsverordnung zugelassenen Betrieben (Schlachthöfen) geschlachtet werden dürfen.abgesehen) nur von Lebensmittelunternehmern in hiefür nach den Paragraphen 2, und 3 Lebensmittelhygiene-Zulassungsverordnung zugelassenen Betrieben (Schlachthöfen) geschlachtet werden dürfen.
+- [VwGH 2013/10/0175](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/11/JWT_2013100175_20131120X00.md) 2013-11-20: Gemeinschaftsrecht Verordnung EURallg5 | cites: … Regelungsgehalt zu Grunde, wonach Tiere, deren Fleisch für den menschlichen Verzehr verwendet werden soll, grundsätzlich (dh. von näher genannten Ausnahmen abgesehen) nur von Lebensmittelunternehmern in hiefür nach den §§ 2 und 3 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Lebensmittelhygiene-Zulassungsverordnung%20%C2%A72)
 
 ## § 3 Lebensmittelhygiene-Zulassungsverordnung
@@ -42,8 +42,8 @@ Decisions (1 of 1):
 (3) Die Zulassung ist insbesondere zu befristen, wenn der Lebensmittelunternehmer produktionsbedingt bei Antragsstellung nicht alle Unterlagen gemäß § 2 Abs. 2 vorlegen kann.
 Version since 2019-12-14 (BGBl. II Nr. 386/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40219595)
 Decisions (2 of 2):
-- [VwGH Ro 2017/10/0031](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/07/JWT_2017100031_20180704J00.md) 2018-07-04 [before current version]: … ündung 1 Mit Bescheid der belangten Behörde vom 11. Oktober 2016 wurde der Antrag der Revisionswerberin auf Bewilligung einer mobilen Betäubungs- und Entblutungsanlage in Verbindung mit einer festen Schlachtanlage gemäß § 3 Abs. 1 Lebensmittelhygiene-Zulassungsverordnung iVm Art. 3 Abs. 1 der Verordnung (EG) Nr. 854/2004 und Anhang III der Verordnung (EG) Nr. 853/2004 abgewiesen. 1 Mit Bescheid der belangten Behörde vom 11. Oktober 2016 wurde der Antrag der Revisionswerberin auf Bewilligung einer mobilen Betäubungs- und E …
-- [VwGH 2013/10/0175](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/11/JWT_2013100175_20131120X00.md) 2013-11-20 [before current version]: Gemeinschaftsrecht Verordnung EURallg5 | cites: Mit dem im Instanzenzug ergangenen angefochtenen Bescheid wurde dem Antrag "gemäß Anhang III, Abschnitt I, Kapitel IV, Z. 2 lit. b der Verordnung (EG) Nr. 853/2004, in Verbindung mit § 3 der Lebensmittelhygiene-Zulassungsverordnung, BGBl. II Nr. 231/2009" nicht stattgegeben.
+- [VwGH Ro 2017/10/0031](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/07/JWT_2017100031_20180704J00.md) 2018-07-04 [before current version]: … ündung 1 Mit Bescheid der belangten Behörde vom 11. Oktober 2016 wurde der Antrag der Revisionswerberin auf Bewilligung einer mobilen Betäubungs- und Entblutungsanlage in Verbindung mit einer festen Schlachtanlage gemäß § 3 Abs. 1 …
+- [VwGH 2013/10/0175](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/11/JWT_2013100175_20131120X00.md) 2013-11-20 [before current version]: Gemeinschaftsrecht Verordnung EURallg5 | cites: Mit dem im Instanzenzug ergangenen angefochtenen Bescheid wurde dem Antrag "gemäß Anhang III, Abschnitt I, Kapitel IV, Z. 2 lit. b der Verordnung (EG) Nr. 853/2004, in Verbindung mit § 3 der Lebensmittelhygiene-Zulassungsverordnung, BGBl. …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Lebensmittelhygiene-Zulassungsverordnung%20%C2%A73)
 
 ## § 4 Lebensmittelhygiene-Zulassungsverordnung

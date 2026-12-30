@@ -1,6 +1,6 @@
 # Bundesbahn-Ruhegenußvordienstzeitenkundmachung 1956
 
-Notice, first published BGBl. Nr. 212/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesbahn-ruhegenussvordienstzeitenkundmachung.md)
+Notice, first published BGBl. Nr. 212/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006220) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesbahn-ruhegenussvordienstzeitenkundmachung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesbahn-ruhegenussvordienstzeitenkundmachung.md)
 
 ## § 2a Bundesbahn-Ruhegenußvordienstzeitenkundmachung 1956
 **Weitere anrechenbare Ruhegenußvordienstzeiten.**

@@ -1,6 +1,6 @@
 # Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen; Bekanntmachung der Lehrpläne für den Religionsunterricht
 
-Ordinance, first published BGBl. Nr. 592/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008594) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und-kunstgewerbliche-fachschulen-bekanntm.md)
+Ordinance, first published BGBl. Nr. 592/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008594) · [earlier versions (36)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und-kunstgewerbliche-fachschulen-bekanntm.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und-kunstgewerbliche-fachschulen-bekanntm.md)
 
 Open the part you need:
 

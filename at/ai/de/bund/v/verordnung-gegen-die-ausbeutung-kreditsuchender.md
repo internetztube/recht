@@ -1,6 +1,6 @@
 # Verordnung gegen die Ausbeutung Kreditsuchender
 
-Federal act, first published BGBl. I Nr. 98/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003775) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-gegen-die-ausbeutung-kreditsuchender.md)
+Federal act, first published BGBl. I Nr. 98/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003775) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-gegen-die-ausbeutung-kreditsuchender.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-gegen-die-ausbeutung-kreditsuchender.md)
 
 ## § 1 Verordnung gegen die Ausbeutung Kreditsuchender
 § 1. (1) a) Wer vorsätzlich für eine Leistung, die der Befriedigung eines Geldbedürfnisses eines andern dienen soll, insbesondere für die Gewährung oder Vermittlung eines Darlehens, für die Stundung einer Geldforderung oder die Vermittlung einer solchen Stundung unter was immer für einem Titel eine übermäßige Gegenleistung fordert oder sich oder einem Dritten gewähren oder versprechen läßt,

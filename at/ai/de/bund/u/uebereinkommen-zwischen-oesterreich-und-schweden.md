@@ -1,6 +1,6 @@
 # Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 
-Notice, first published BGBl. Nr. 385/1923. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010190) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebereinkommen-zwischen-oesterreich-und-schweden.md)
+Notice, first published BGBl. Nr. 385/1923. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010190) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebereinkommen-zwischen-oesterreich-und-schweden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebereinkommen-zwischen-oesterreich-und-schweden.md)
 
 ## Art. 1 Übereinkommen zwischen Österreich und Schweden über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 **Artikel 1.**

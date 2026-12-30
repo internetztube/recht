@@ -1,6 +1,6 @@
 # Arzneimittel aus menschlichem Blut
 
-Ordinance, first published BGBl. II Nr. 187/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004143) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arzneimittel-aus-menschlichem-blut.md)
+Ordinance, first published BGBl. II Nr. 187/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004143) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arzneimittel-aus-menschlichem-blut.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arzneimittel-aus-menschlichem-blut.md)
 
 ## § 1 Arzneimittel aus menschlichem Blut
 § 1. Arzneispezialitäten, die menschliches Blut enthalten oder aus menschlichem Blut hergestellt werden, dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler nur in Verkehr gebracht werden, wenn für das verwendete Plasma ein Plasma-Master-File (PMF) vorliegt, das von der Bundesministerin für Gesundheit und Frauen, der Europäischen Arzneimittel-Agentur oder der zuständigen Behörde einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zertifiziert wurde. Dieses Zertifikat ist dem Bundesministerium für Gesundheit und Frauen vorzulegen.

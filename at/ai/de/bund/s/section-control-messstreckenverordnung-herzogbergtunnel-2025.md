@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung Herzogbergtunnel 2025
 
-Ordinance, first published BGBl. II Nr. 197/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012961) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-herzogbergtunnel-2025.md)
+Ordinance, first published BGBl. II Nr. 197/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012961) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-herzogbergtunnel-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-herzogbergtunnel-2025.md)
 
 ## § 1 Section Control-Messstreckenverordnung Herzogbergtunnel 2025
 § 1. Als Wegstrecken, auf denen die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecken), werden folgende Abschnitte der im Gegenverkehr zu befahrenden Richtungsfahrbahn Wien der A 2 Süd Autobahn festgelegt:

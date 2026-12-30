@@ -1,6 +1,6 @@
 # Teilnaturschutzgebiet, Ried "Fronwiesen" und Teile der Ried "Kuhlacke" in der KG. St. Georgen (TEILNATURSCHUTZGEBIET-RIED-FRONWIESEN-UND-TEILE)
 
-State law, first published LGBl. Nr. 40/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000542) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/teilnaturschutzgebiet-ried-fronwiesen-und-teile.md)
+State law, first published LGBl. Nr. 40/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000542) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/teilnaturschutzgebiet-ried-fronwiesen-und-teile.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/teilnaturschutzgebiet-ried-fronwiesen-und-teile.md)
 
 ## § 1 TEILNATURSCHUTZGEBIET-RIED-FRONWIESEN-UND-TEILE
 **§ 1**

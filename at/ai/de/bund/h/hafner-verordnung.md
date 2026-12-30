@@ -1,6 +1,6 @@
 # Hafner-Verordnung
 
-Ordinance, first published BGBl. II Nr. 55/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002447) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hafner-verordnung.md)
+Ordinance, first published BGBl. II Nr. 55/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002447) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hafner-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hafner-verordnung.md)
 
 ## Art. 1 Hafner-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Hafner (§ 94 Z 30 GewO 1994) als erfüllt anzusehen:

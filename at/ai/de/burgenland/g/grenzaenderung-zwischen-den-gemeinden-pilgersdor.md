@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Pilgersdorf-Bernstein (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-PILGERSDOR)
 
-State law, first published LGBl. Nr. 27/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000438) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-pilgersdor.md)
+State law, first published LGBl. Nr. 27/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000438) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-pilgersdor.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-pilgersdor.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-PILGERSDOR
 **§ 1**

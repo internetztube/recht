@@ -1,6 +1,6 @@
 # VfGH-Aufhebung einer Wortfolge im ersten und zweiten Satz des § 148i Abs. 1 des BSVG sowie VfGH-Ausspruch, dass der erste Satz des § 148j Abs. 2 des BSVG verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 111/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004837) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-einer-wortfolge-im-ersten-und.md)
+Notice, first published BGBl. I Nr. 111/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004837) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-einer-wortfolge-im-ersten-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-einer-wortfolge-im-ersten-und.md)
 
 ## Art. 1 VfGH-Aufhebung einer Wortfolge im ersten und zweiten Satz des § 148i Abs. 1 des BSVG sowie VfGH-Ausspruch, dass der erste Satz des § 148j Abs. 2 des BSVG verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 19. Juni 2006,

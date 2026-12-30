@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundene Handwerk der Glaser, Glasbeleger und Flachglasschleifer, der Hohlglasschleifer und Hohlglasveredler und der Glasbläser und Glasinstrumentenerzeugung
 
-Ordinance, first published BGBl. II Nr. 53/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002445) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-glaser-glasbeleger-und-f.md)
+Ordinance, first published BGBl. II Nr. 53/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002445) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-glaser-glasbeleger-und-f.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-glaser-glasbeleger-und-f.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundene Handwerk der Glaser, Glasbeleger und Flachglasschleifer, der Hohlglasschleifer und Hohlglasveredler und der Glasbläser und Glasinstrumentenerzeugung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Glaser-, Glasbeleger und Flachglasschleifer (§ 94 Z 28 GewO 1994) als erfüllt anzusehen:

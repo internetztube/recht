@@ -1,6 +1,6 @@
 # Sperrgebietsgesetz 2002 (SperrGG 2002)
 
-Federal act, first published BGBl. I Nr. 38/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001749) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgg-2002.md)
+Federal act, first published BGBl. I Nr. 38/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001749) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgg-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgg-2002.md)
 
 ## § 1 SperrGG 2002
 § 1. (1) Ein Gebiet, das dem Bundesheer zur Verfügung steht,
@@ -43,7 +43,7 @@ Version since 2019-12-01 (BGBl. I Nr. 102/2019), [source](https://www.ris.bka.gv
 - 4. für ein Gebiet nach § 1 Abs. 1 Z 2 das Kommando der übenden Truppe.
 Version since 2014-01-01 (BGBl. I Nr. 181/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40155553)
 Decisions (1 of 1):
-- [VwGH 98/11/0271](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1999/03/JWT_1998110271_19990324X00.md) 1999-03-24 [before current version]: Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4 | cites: … nteressen, nämlich der Bekämpfung von Bränden, wie sie bei Schießübungen entstehen können, kann die in Aussicht genommene Verwendung des Teiches zur Fischzucht nicht als rücksichtswürdiger "wichtiger Grund" im Sinne des § 3 Abs. 4 SperrGG angesehen werden, stünde doch die vom Beschwerdeführer in Aussicht genommene Verwendung des Teiches offensichtlich mit dessen Zweckwidmung als Löschteich, die gegebenenfalls auch die sofortige und gänzliche Leerung erfordert, im Widerspruch.
+- [VwGH 98/11/0271](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1999/03/JWT_1998110271_19990324X00.md) 1999-03-24 [before current version]: Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4 | cites: … nteressen, nämlich der Bekämpfung von Bränden, wie sie bei Schießübungen entstehen können, kann die in Aussicht genommene Verwendung des Teiches zur Fischzucht nicht als rücksichtswürdiger "wichtiger Grund" im Sinne des § 3 Abs. 4 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SperrGG%202002%20%C2%A73)
 
 ## § 4 SperrGG 2002

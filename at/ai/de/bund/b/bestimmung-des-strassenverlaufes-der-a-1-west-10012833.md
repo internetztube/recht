@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Bestimmung des Straßenverlaufes der A 1 West Autobahn – Anschlußstelle „Loosdorf“ im Bereich der Gemeinden Loosdorf und Hürm](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-10012414.md) (1 provisions)
 
-Ordinance, first published BGBl. II Nr. 391/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012833) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-10012833.md)
+Ordinance, first published BGBl. II Nr. 391/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012833) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-10012833.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-10012833.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 1 West Autobahn – Anschlußstelle „Loosdorf“ im Bereich der Gemeinden Loosdorf und Hürm
 Die Anschlußstelle „Loosdorf“ der A 1 West Autobahn wird im Bereich der Gemeinden Loosdorf und Hürm wie folgt bestimmt:

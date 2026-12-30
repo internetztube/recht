@@ -1,6 +1,6 @@
 # Uniformschutzverordnung (USV)
 
-Ordinance, first published BGBl. II Nr. 205/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009609) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/usv.md)
+Ordinance, first published BGBl. II Nr. 205/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009609) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/usv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/usv.md)
 
 ## § 1 USV
 § 1. Diese Verordnung bezeichnet die in den Anlagen dargestellten Uniformen und Uniformteile der Organe des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres und der Landespolizeidirektionen, deren unbefugtes Tragen an einem öffentlichen Ort verboten ist.

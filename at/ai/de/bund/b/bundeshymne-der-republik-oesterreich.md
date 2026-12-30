@@ -1,6 +1,6 @@
 # Bundeshymne der Republik Österreich
 
-Federal act, first published BGBl. I Nr. 127/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007593) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundeshymne-der-republik-oesterreich.md)
+Federal act, first published BGBl. I Nr. 127/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007593) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundeshymne-der-republik-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundeshymne-der-republik-oesterreich.md)
 
 ## § 1 Bundeshymne der Republik Österreich
 § 1. Die Bundeshymne der Republik Österreich besteht aus drei Strophen des Gedichts „Land der Berge“ und der Melodie des sogenannten Bundesliedes, beides in der Form der einen Bestandteil dieses Gesetzes bildenden Anlage.

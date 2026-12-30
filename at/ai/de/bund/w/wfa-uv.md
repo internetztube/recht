@@ -1,6 +1,6 @@
 # WFA-Umwelt-Verordnung (WFA-UV)
 
-Ordinance, first published BGBl. II Nr. 493/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008181) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wfa-uv.md)
+Ordinance, first published BGBl. II Nr. 493/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008181) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wfa-uv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wfa-uv.md)
 
 ## § 1 WFA-UV
 **Gegenstand**

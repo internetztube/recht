@@ -1,6 +1,6 @@
 # Geschäftseinteilung des Amtes der Burgenländischen Landesregierung (GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS)
 
-State law, first published LGBl. Nr. 35/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001070) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftseinteilung-des-amtes-der-burgenlaendis.md)
+State law, first published LGBl. Nr. 35/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001070) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftseinteilung-des-amtes-der-burgenlaendis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftseinteilung-des-amtes-der-burgenlaendis.md)
 
 ## § 1 GESCHAEFTSEINTEILUNG-DES-AMTES-DER-BURGENLAENDIS
 **§ 1**

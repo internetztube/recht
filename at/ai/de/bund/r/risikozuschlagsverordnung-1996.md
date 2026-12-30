@@ -1,6 +1,6 @@
 # Risikozuschlagsverordnung 1996
 
-Ordinance, first published BGBl. Nr. 369/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009016) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/risikozuschlagsverordnung-1996.md)
+Ordinance, first published BGBl. Nr. 369/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009016) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/risikozuschlagsverordnung-1996.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/risikozuschlagsverordnung-1996.md)
 
 ## § 1 Risikozuschlagsverordnung 1996
 § 1. Der Faktor, mit dem die Beitragsgrundlagen im Falle der Entrichtung des Beitrages nach Vollendung des 40. Lebensjahres des (der) Versicherten zu vervielfachen sind, wird mit 1,12 festgesetzt. An die Stelle dieses Betrages tritt

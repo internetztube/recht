@@ -1,6 +1,6 @@
 # Waldentwicklungsplan
 
-Ordinance, first published BGBl. Nr. 582/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010384) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/waldentwicklungsplan.md)
+Ordinance, first published BGBl. Nr. 582/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010384) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waldentwicklungsplan.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/waldentwicklungsplan.md)
 
 ## § 1 Waldentwicklungsplan
 § 1. (1) Der Waldentwicklungsplan (§ 9 des Forstgesetzes 1975) hat die Darstellung und vorausschauende Planung der Waldverhältnisse zu enthalten und ist unter Bedachtnahme auf alle für die forstliche Raumplanung bedeutsamen öffentlichen Interessen zu erstellen.

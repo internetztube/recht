@@ -1,6 +1,6 @@
 # Gewährung eines Zuschusses an das Land Steiermark zur Sanierung der Grazer Burg
 
-Federal act, first published BGBl. I Nr. 185/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012095) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-eines-zuschusses-an-das-land-steiermark.md)
+Federal act, first published BGBl. I Nr. 185/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012095) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-eines-zuschusses-an-das-land-steiermark.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-eines-zuschusses-an-das-land-steiermark.md)
 
 ## § 1 Gewährung eines Zuschusses an das Land Steiermark zur Sanierung der Grazer Burg
 § 1. Der Bund gewährt dem Land Steiermark einen Zweckzuschuss in Höhe von fünfzehn Millionen Euro zur teilweisen Finanzierung der Sanierung und Revitalisierung der Grazer Burg. Der Bund überweist den Zweckzuschuss je zu einem Drittel in den Jahren 2024, 2025 und 2026.

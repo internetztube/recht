@@ -1,6 +1,6 @@
 # Feststellung des Bestandes der Islamischen Alevitischen Glaubensgemeinschaft als Religionsgesellschaft
 
-Ordinance, first published BGBl. II Nr. 75/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009130) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feststellung-des-bestandes-der-islamischen.md)
+Ordinance, first published BGBl. II Nr. 75/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009130) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feststellung-des-bestandes-der-islamischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feststellung-des-bestandes-der-islamischen.md)
 
 ## Art. 1 Feststellung des Bestandes der Islamischen Alevitischen Glaubensgemeinschaft als Religionsgesellschaft
 Der Bestand der Rechtspersönlichkeit der „Islamischen Alevitischen Glaubensgemeinschaft in Österreich“ als Religionsgesellschaft gemäß § 3 Abs. 1 IslamG 2015 wird festgestellt. Auf sie findet der 4. Abschnitt des Bundesgesetzes über die äußeren Rechtsverhältnisse islamischer Religionsgesellschaften in Österreich, Islamgesetz 2015, BGBl. I Nr. 39/2015, Anwendung.

@@ -1,6 +1,6 @@
 # Ausübung der Funktion der Präsidentin/des Präsidenten der Bildungsdirektion (AUSUEBUNG-DER-FUNKTION-DER-PRAESIDENTIN-DES)
 
-State law, first published LGBl. Nr. 11/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001197) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausuebung-der-funktion-der-praesidentin-des.md)
+State law, first published LGBl. Nr. 11/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001197) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausuebung-der-funktion-der-praesidentin-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausuebung-der-funktion-der-praesidentin-des.md)
 
 ## § 1 AUSUEBUNG-DER-FUNKTION-DER-PRAESIDENTIN-DES
 **§ 1**

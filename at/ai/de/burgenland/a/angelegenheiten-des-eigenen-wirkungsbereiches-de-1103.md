@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Strem aus dem Bereich der örtlichen Baupolizei (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1103)
 
-State law, first published LGBl. Nr. 28/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001103) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1103.md)
+State law, first published LGBl. Nr. 28/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001103) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1103.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1103.md)
 
 ## Art. 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1103
 - 1. Erteilung von Baubewilligungen und Benützungsbewilligungen in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

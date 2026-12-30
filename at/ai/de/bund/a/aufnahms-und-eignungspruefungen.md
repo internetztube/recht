@@ -1,6 +1,6 @@
 # Aufnahms- und Eignungsprüfungen
 
-Ordinance, first published BGBl. Nr. 291/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009399) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufnahms-und-eignungspruefungen.md)
+Ordinance, first published BGBl. Nr. 291/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009399) · [earlier versions (20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufnahms-und-eignungspruefungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufnahms-und-eignungspruefungen.md)
 
 **Enacted changes:** § 30 (new from 2027-09-01)
 

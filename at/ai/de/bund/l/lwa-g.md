@@ -1,6 +1,6 @@
 # Lebenshaltungs- und Wohnkosten-Ausgleichs-Gesetz (LWA-G)
 
-Federal act, first published BGBl. I Nr. 93/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011950) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lwa-g.md)
+Federal act, first published BGBl. I Nr. 93/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011950) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lwa-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lwa-g.md)
 
 **Enacted changes:** § 1 (new from 2029-12-31), § 2 (until 2029-12-30), § 3b (until 2029-12-30)
 
@@ -35,7 +35,7 @@ geleistet werden.
 Version since 2023-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40253497)
 NOTE: in force only until 2029-12-30
 Decisions (1 of 1):
-- [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte Anpassung des Tir MindestsicherungsG an die bundesgesetzlichen … | cites: … t dem Bundesminister für Finanzen erlassen hat und darin die näheren Voraussetzungen für die Verwendung der Mittel für Unterstützungsleistungen gemäß §1 Abs1 Z1 LWA-G (dh Unterstützungsleistungen im Bereich Wohnen gemäß §2 LWA-G) festlegte. §4 LWA-G bestimmt, dass Zuwendungen nach diesem Bundesgesetz als Leistungen nach §7 Abs5a SH-GG, BGBl I Nr 41/2019 zuletzt geändert durch BGBl I Nr 45/2023, gelten und bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regel …
+- [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte … | cites: … t dem Bundesminister für Finanzen erlassen hat und darin die näheren Voraussetzungen für die Verwendung der Mittel für Unterstützungsleistungen gemäß §1 Abs1 Z1 LWA-G (dh Unterstützungsleistungen im Bereich Wohnen gemäß §2 LWA-G) …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LWA-G%20%C2%A72)
 
 ## § 3b LWA-G
@@ -54,7 +54,7 @@ NOTE: in force only until 2029-12-30
 (2) Zuwendungen nach diesem Abschnitt dürfen weder gepfändet noch verpfändet werden.
 Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269828)
 Decisions (1 of 1):
-- [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25 [before current version]: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte Anpassung des Tir MindestsicherungsG an die bundesgesetzlichen … | cites: §4 LWA-G bestimmt, dass Zuwendungen nach diesem Bundesgesetz als Leistungen nach §7 Abs5a SH-GG, BGBl I Nr 41/2019 zuletzt geändert durch BGBl I Nr 45/2023, gelten und bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regelungen nicht als Einko …
+- [VfGH G55/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240625_24G00055_00.md) 2024-06-25 [before current version]: Verstoß näher bezeichneter Bestimmungen des Tir MindestsicherungsG gegen die grundsatzgesetzlichen Vorgaben des Sozialhilfe-GrundsatzG sowie des KlimabonusG; keine fristgerechte … | cites: §4 LWA-G bestimmt, dass Zuwendungen nach diesem Bundesgesetz als Leistungen nach §7 Abs5a SH-GG, BGBl I Nr 41/2019 zuletzt geändert durch BGBl I Nr 45/2023, gelten und bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LWA-G%20%C2%A74)
 
 ## § 5 LWA-G

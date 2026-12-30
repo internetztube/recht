@@ -1,6 +1,6 @@
 # Erlassung von Ausbildungsvorschriften für den Lehrberuf Waffen- und Munitionshändler
 
-Ordinance, first published BGBl. Nr. 383/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007086) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-von-ausbildungsvorschriften-fuer-den.md)
+Ordinance, first published BGBl. Nr. 383/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007086) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-von-ausbildungsvorschriften-fuer-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-von-ausbildungsvorschriften-fuer-den.md)
 
 ## § 1 Erlassung von Ausbildungsvorschriften für den Lehrberuf Waffen- und Munitionshändler
 **Berufsbild**

@@ -1,6 +1,6 @@
 # Geschützter Lebensraum Weißes Kreuz (GESCHUETZTER-LEBENSRAUM-WEISSES-KREUZ)
 
-State law, first published LGBl. Nr. 72/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000815) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschuetzter-lebensraum-weisses-kreuz.md)
+State law, first published LGBl. Nr. 72/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000815) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschuetzter-lebensraum-weisses-kreuz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschuetzter-lebensraum-weisses-kreuz.md)
 
 ## § 1 GESCHUETZTER-LEBENSRAUM-WEISSES-KREUZ
 **§1**

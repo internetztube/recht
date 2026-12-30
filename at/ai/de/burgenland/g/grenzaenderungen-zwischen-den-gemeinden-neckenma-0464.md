@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Neckenmarkt und Lackendorf (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-NECKENMA-0464)
 
-State law, first published LGBl. Nr. 51/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000464) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-neckenma-0464.md)
+State law, first published LGBl. Nr. 51/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000464) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-neckenma-0464.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-neckenma-0464.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-NECKENMA-0464
 **§ 1**

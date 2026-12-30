@@ -1,6 +1,6 @@
 # Ruster Stadtrecht 2003 (Ruster StR 2003)
 
-State law, first published LGBl. Nr. 57/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000224) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/ruster-str-2003.md)
+State law, first published LGBl. Nr. 57/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000224) · [earlier versions (18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/ruster-str-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/ruster-str-2003.md)
 
 **Enacted changes:** § 7a (new from 2027-07-01)
 

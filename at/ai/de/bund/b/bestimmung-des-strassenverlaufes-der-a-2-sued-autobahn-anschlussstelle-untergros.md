@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes, der A 2 Süd Autobahn — Anschlußstelle Untergroßau (Vollausbau) im Bereich der Gemeinde Sinabelkirchen
 
-Ordinance, first published BGBl. Nr. 108/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011923) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-untergros.md)
+Ordinance, first published BGBl. Nr. 108/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011923) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-untergros.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-untergros.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes, der A 2 Süd Autobahn — Anschlußstelle Untergroßau (Vollausbau) im Bereich der Gemeinde Sinabelkirchen
 Die Anschlußstelle Untergroßau der A 2 Süd Autobahn wird im Bereich der Gemeinde Sinabelkirchen wie folgt bestimmt:

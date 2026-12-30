@@ -1,6 +1,6 @@
 # Errichtung des COVID-19-Krisenbewältigungsfonds (COVID-19-FondsG)
 
-Federal act, first published BGBl. I Nr. 12/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011074) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/covid-19-fondsg.md)
+Federal act, first published BGBl. I Nr. 12/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011074) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/covid-19-fondsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/covid-19-fondsg.md)
 
 **Enacted changes:** § 1 (until 2028-12-31), § 2 (until 2028-12-31), § 3 (new from 2027-01-01), § 4 (until 2028-12-31), § 5 (until 2028-12-31)
 

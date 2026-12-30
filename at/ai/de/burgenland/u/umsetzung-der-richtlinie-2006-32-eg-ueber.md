@@ -1,6 +1,6 @@
 # Umsetzung der Richtlinie 2006/32/EG über Endenergieeffizienz (UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER)
 
-State law, first published LGBl. Nr. 11/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000826) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/umsetzung-der-richtlinie-2006-32-eg-ueber.md)
+State law, first published LGBl. Nr. 11/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000826) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/umsetzung-der-richtlinie-2006-32-eg-ueber.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/umsetzung-der-richtlinie-2006-32-eg-ueber.md)
 
 ## Art. 1 UMSETZUNG-DER-RICHTLINIE-2006-32-EG-UEBER
 **Abschnitt I**

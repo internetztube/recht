@@ -1,6 +1,6 @@
 # Amtshilfe-Durchführungsgesetz (ADG)
 
-Federal act, first published BGBl. I Nr. 102/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006450) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adg.md)
+Federal act, first published BGBl. I Nr. 102/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006450) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adg.md)
 
 ## § 1 ADG
 **Anwendungsbereich des Gesetzes**
@@ -41,7 +41,7 @@ Version since 2009-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 6. Sofern in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, sofern nichts Anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
 Version since 2009-09-09, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40110218)
 Decisions (1 of 1):
-- [VfGH V42/82](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1983/11/JFT_10168872_82V00042_00.md) 1983-11-28 [before current version]: AntidumpingG 1971; Feststellung der Gesetzwidrigkeit der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 12. Dezember 1978 über die Erhebung eines Antidumpingzolles für die Einfuhr von Baustahlgittern mit Ursprung in It … | cites: 4.3.1. Nach §6 ADG ist eine Ware Gegenstand eines Dumpings, wenn ihr Ausfuhrpreis niedriger ist als ihr nomaler Wert.
+- [VfGH V42/82](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/1983/11/JFT_10168872_82V00042_00.md) 1983-11-28 [before current version]: AntidumpingG 1971; Feststellung der Gesetzwidrigkeit der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 12. Dezember 1978 über die Erhebung eines … | cites: 4.3.1. Nach §6 ADG ist eine Ware Gegenstand eines Dumpings, wenn ihr Ausfuhrpreis niedriger ist als ihr nomaler Wert.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ADG%20%C2%A76)
 
 ## § 7 ADG

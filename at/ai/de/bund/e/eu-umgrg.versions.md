@@ -1,0 +1,10 @@
+# EU-Umgründungsgesetz: earlier versions
+
+[EU-UmgrG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eu-umgrg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012317&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-08-01 (BGBl. I Nr. 78/2023): [EU-UmgrG as it stood](https://raw.githubusercontent.com/internetztube/recht/d17a3d63ef823e110a5c1ccd301f6e9241f923e8/at/law/de/bund/e/eu-umgrg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

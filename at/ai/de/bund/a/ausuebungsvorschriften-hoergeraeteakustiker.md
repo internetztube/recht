@@ -1,6 +1,6 @@
 # Ausübungsvorschriften Hörgeräteakustiker
 
-Ordinance, first published BGBl. Nr. 72/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006491) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausuebungsvorschriften-hoergeraeteakustiker.md)
+Ordinance, first published BGBl. Nr. 72/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006491) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausuebungsvorschriften-hoergeraeteakustiker.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausuebungsvorschriften-hoergeraeteakustiker.md)
 
 ## § 1 Ausübungsvorschriften Hörgeräteakustiker
 § 1. Betriebsstätten, die der Ausübung des gebundenen Gewerbes der Hörgeräteakustiker (§ 103 Abs. 1 lit. b Z 28 GewO 1973) dienen, müssen einen Anpaßraum aufweisen.

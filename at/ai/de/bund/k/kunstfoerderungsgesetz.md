@@ -1,6 +1,6 @@
 # Kunstförderungsgesetz
 
-Federal act, first published BGBl. Nr. 146/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009667) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kunstfoerderungsgesetz.md)
+Federal act, first published BGBl. Nr. 146/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009667) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kunstfoerderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kunstfoerderungsgesetz.md)
 
 ## § 1 Kunstförderungsgesetz
 **Aufgaben der Förderung**

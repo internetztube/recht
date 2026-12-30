@@ -1,6 +1,6 @@
 # Temporäre Agrardieselvergütungsverordnung 2024
 
-Ordinance, first published BGBl. II Nr. 378/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012787) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/temporaere-agrardieselverguetungsverordnung-2024.md)
+Ordinance, first published BGBl. II Nr. 378/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012787) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/temporaere-agrardieselverguetungsverordnung-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/temporaere-agrardieselverguetungsverordnung-2024.md)
 
 ## § 1 Temporäre Agrardieselvergütungsverordnung 2024
 **Allgemeines und Begriffsbestimmungen**

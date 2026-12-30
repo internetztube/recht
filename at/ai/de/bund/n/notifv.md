@@ -1,6 +1,6 @@
 # Notifikationsverordnung (NotifV)
 
-Ordinance, first published BGBl. II Nr. 450/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000239) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/notifv.md)
+Ordinance, first published BGBl. II Nr. 450/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000239) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/notifv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/notifv.md)
 
 ## § 1 NotifV
 § 1. Für die Übermittlung und Notifikation eines Entwurfes einer technischen Vorschrift gemäß § 2 Abs. 1 bis 3 des NotifG 1999 ist das Formblatt gemäß Anhang 1 zu verwenden. Dieses ist gemäß den beigelegten Erläuterungen in den einzelnen Punkten auszufüllen.

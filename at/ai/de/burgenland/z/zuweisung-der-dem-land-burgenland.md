@@ -1,6 +1,6 @@
 # Zuweisung der dem Land Burgenland zufallenden Gebietsteile an die Gemeinde Deutsch Kaltenbrunn (ZUWEISUNG-DER-DEM-LAND-BURGENLAND)
 
-State law, first published LGBl. Nr. 28/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zuweisung-der-dem-land-burgenland.md)
+State law, first published LGBl. Nr. 28/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000503) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zuweisung-der-dem-land-burgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zuweisung-der-dem-land-burgenland.md)
 
 ## § 1 ZUWEISUNG-DER-DEM-LAND-BURGENLAND
 **§ 1**

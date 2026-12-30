@@ -1,6 +1,6 @@
 # Kabotagekontrollverordnung (KKV)
 
-Ordinance, first published BGBl. II Nr. 132/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005350) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kkv.md)
+Ordinance, first published BGBl. II Nr. 132/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005350) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kkv.md)
 
 ## § 1 KKV
 **Geltungsbereich**
@@ -31,7 +31,7 @@ Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Die Kontrollblätter sind nur gültig in Verbindung mit einer Gemeinschaftslizenz gemäß der Verordnung (EWG) Nr. 881/92 des Rates vom 26. März 1992 über den Zugang zum Güterkraftverkehrsmarkt in der Gemeinschaft für Beförderungen aus oder nach einem Mitgliedstaat oder durch einen oder mehrere Mitgliedstaaten, ABl. L 95 vom 09.04.1992, S. 1, geändert durch die Verordnung (EG) Nr. 484/2002 des Europäischen Parlaments und des Rates vom 01.03.2002, ABl. L 76 vom 19.3.2002, S. 1, die Beitrittsakte Österreichs, Finnlands und Schwedens, angepasst durch den Beschluss 95/1/EG, Euratom, EGKS des Rates, ABl. L 1 vom 01.01.1995, S.1, ABl. C 241 vom 29.8.1994, S.21, und die Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, ABl. L 236 vom 23.09.2003, S. 33.
 Version since 2007-07-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40087865)
 Decisions (1 of 1):
-- [OGH 4Ob139/04a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/07/JJT_20040706_OGH0002_0040OB00139_04A0000_000.md) 2004-07-06 [before current version]: … hrer Verpackung nur dann zulässig ist, wenn die Angaben gemäß § 4 Abs 1 Z 9 KKV aus Gründen des Umfangs oder der Form weder auf der Ware noch auf ihr beigefügten Packungsbeilagen, Aufkleber etc angebracht werden können (§ 3 Abs 5 KKV). Im Einklang damit wird der Beklagten verboten, Kosmetikprodukte feilzuhalten und in Verkehr zu setzen, die nicht entsprechend der Kosmetikkennzeichnungsverordnung gekennzeichnet sind, indem die Angabe der Bestandteile und/oder die deutschsprachige Angabe de …
+- [OGH 4Ob139/04a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/07/JJT_20040706_OGH0002_0040OB00139_04A0000_000.md) 2004-07-06 [before current version]: … hrer Verpackung nur dann zulässig ist, wenn die Angaben gemäß § 4 Abs 1 Z 9 KKV aus Gründen des Umfangs oder der Form weder auf der Ware noch auf ihr beigefügten Packungsbeilagen, Aufkleber etc angebracht werden können (§ 3 Abs 5 KKV). …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KKV%20%C2%A73)
 
 ## § 4 KKV

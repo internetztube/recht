@@ -1,6 +1,6 @@
 # Schutz der Bediensteten vor Gefährdungen durch explosionsfähige Atmosphären (L-VEXAT)
 
-State law, first published LGBl. Nr. 53/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000345) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/l-vexat.md)
+State law, first published LGBl. Nr. 53/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000345) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vexat.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/l-vexat.md)
 
 ## § 1 L-VEXAT
 **§ 1**

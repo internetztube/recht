@@ -1,6 +1,6 @@
 # Haftung der Gastwirte und anderer Unternehmer
 
-Federal act, first published BGBl. I Nr. 98/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001753) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/haftung-der-gastwirte-und-anderer-unternehmer.md)
+Federal act, first published BGBl. I Nr. 98/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001753) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/haftung-der-gastwirte-und-anderer-unternehmer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/haftung-der-gastwirte-und-anderer-unternehmer.md)
 
 ## § 1 Haftung der Gastwirte und anderer Unternehmer
 **§ 1.**

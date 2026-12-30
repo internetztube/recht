@@ -1,6 +1,6 @@
 # Schutz der Bediensteten vor der Einwirkung durch optische Strahlung (L-VOPST)
 
-State law, first published LGBl. Nr. 54/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000854) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/l-vopst.md)
+State law, first published LGBl. Nr. 54/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000854) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vopst.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/l-vopst.md)
 
 ## § 1 L-VOPST
 **§ 1**

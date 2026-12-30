@@ -1,6 +1,6 @@
 # VersSt-Informationspflichtenverordnung 2023 (VersSt-IPV 2023)
 
-Ordinance, first published BGBl. II Nr. 424/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012470) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/versst-ipv-2023.md)
+Ordinance, first published BGBl. II Nr. 424/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012470) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/versst-ipv-2023.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/versst-ipv-2023.md)
 
 ## § 1 VersSt-IPV 2023
 § 1. Diese Verordnung regelt die Informationspflichten von Versicherern gemäß § 7 Abs. 3 Versicherungssteuergesetz 1953, BGBl. Nr. 133/1953 in der Fassung BGBl. I Nr. 110/2023, sofern Versicherungssteuerpflicht im Inland besteht und der Versicherer von seiner Befugnis zur Selbstberechnung der Versicherungssteuer keinen Gebrauch macht.

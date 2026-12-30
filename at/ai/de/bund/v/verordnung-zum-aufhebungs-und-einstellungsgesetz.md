@@ -1,6 +1,6 @@
 # Verordnung zum Aufhebungs- und Einstellungsgesetz
 
-Ordinance, first published StGBl. Nr. 155/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000027) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-zum-aufhebungs-und-einstellungsgesetz.md)
+Ordinance, first published StGBl. Nr. 155/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000027) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-zum-aufhebungs-und-einstellungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-zum-aufhebungs-und-einstellungsgesetz.md)
 
 ## Art. 1 Verordnung zum Aufhebungs- und Einstellungsgesetz
 Die Bestimmungen der §§ 1 und 2 des Aufhebungs- und Einstellungsgesetzes haben auch für Verurteilungen und Strafverfahren zu gelten, die wegen Zuwiderhandlungen gegen folgende Rechtsvorschriften erfolgt oder eingeleitet worden sind:

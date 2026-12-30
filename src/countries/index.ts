@@ -54,6 +54,8 @@ export interface Country {
   euCitations(text: string): Set<string>;
   /** The act as in force today, from the official source. */
   actUrl(level: string, sourceId: string): string;
+  /** The act as it stood on a day at the official source; the day is written as YYYY-MM-DD in the address. */
+  actUrlOn(level: string, sourceId: string, day: string): string;
   documentUrl(level: string, id: string): string;
   levelUrl(level: string): string;
   /** Live search for decisions on a provision. */

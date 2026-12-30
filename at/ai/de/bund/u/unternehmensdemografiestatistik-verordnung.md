@@ -1,6 +1,6 @@
 # Unternehmensdemografiestatistik-Verordnung
 
-Ordinance, first published BGBl. II Nr. 270/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006423) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unternehmensdemografiestatistik-verordnung.md)
+Ordinance, first published BGBl. II Nr. 270/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006423) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unternehmensdemografiestatistik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unternehmensdemografiestatistik-verordnung.md)
 
 ## § 1 Unternehmensdemografiestatistik-Verordnung
 **Anordnung zur Erstellung der Statistik**

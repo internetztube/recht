@@ -1,6 +1,6 @@
 # Versicherungssteuergesetz 1953 (VersStG 1953)
 
-Federal act, first published BGBl. Nr. 133/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003834) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/versstg-1953.md)
+Federal act, first published BGBl. Nr. 133/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003834) · [earlier versions (60)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/versstg-1953.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/versstg-1953.md)
 
 **Enacted changes:** § 4 (new from 2028-01-01), § 5 (new from 2028-01-01), § 6 (new from 2027-01-01), § 7 (new from 2027-01-01), § 8 (new from 2027-01-01), § 9 (new from 2027-01-01)
 

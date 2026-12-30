@@ -1,6 +1,6 @@
 # Europaschutzgebiet Südburgenländisches Hügel- und Terrassenland (EUROPASCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUEGEL)
 
-State law, first published LGBl. Nr. 63/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000960) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-suedburgenlaendisches-huegel.md)
+State law, first published LGBl. Nr. 63/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000960) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-suedburgenlaendisches-huegel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-suedburgenlaendisches-huegel.md)
 
 ## § 1 EUROPASCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUEGEL
 **§ 1**

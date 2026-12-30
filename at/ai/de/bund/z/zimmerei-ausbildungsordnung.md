@@ -1,6 +1,6 @@
 # Zimmerei-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 129/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009172) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zimmerei-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 129/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009172) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zimmerei-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zimmerei-ausbildungsordnung.md)
 
 ## § 1 Zimmerei-Ausbildungsordnung
 **Lehrberuf Zimmerei**

@@ -1,6 +1,6 @@
 # Entrichtung von Abgaben im Wege des SEPA-Lastschriftverfahrens
 
-Ordinance, first published BGBl. II Nr. 179/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010693) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entrichtung-von-abgaben-im-wege-des-sepa.md)
+Ordinance, first published BGBl. II Nr. 179/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010693) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entrichtung-von-abgaben-im-wege-des-sepa.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entrichtung-von-abgaben-im-wege-des-sepa.md)
 
 ## § 1 Entrichtung von Abgaben im Wege des SEPA-Lastschriftverfahrens
 **Anwendungsbereich**

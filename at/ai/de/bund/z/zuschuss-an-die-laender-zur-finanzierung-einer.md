@@ -1,6 +1,6 @@
 # Zuschuss an die Länder zur Finanzierung einer Gebührenbremse
 
-Federal act, first published BGBl. I Nr. 122/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012378) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zuschuss-an-die-laender-zur-finanzierung-einer.md)
+Federal act, first published BGBl. I Nr. 122/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012378) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zuschuss-an-die-laender-zur-finanzierung-einer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zuschuss-an-die-laender-zur-finanzierung-einer.md)
 
 ## § 1 Zuschuss an die Länder zur Finanzierung einer Gebührenbremse
 **Zweckzuschuss**

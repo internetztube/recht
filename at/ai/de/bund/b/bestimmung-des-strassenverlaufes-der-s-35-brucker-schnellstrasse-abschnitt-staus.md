@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße, Abschnitt Stausee Zlatten – Mautstatt, im Bereich der Gemeinde Pernegg an der Mur
 
-Ordinance, first published BGBl. II Nr. 85/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003979) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker-schnellstrasse-abschnitt-staus.md)
+Ordinance, first published BGBl. II Nr. 85/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003979) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker-schnellstrasse-abschnitt-staus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-35-brucker-schnellstrasse-abschnitt-staus.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 35 Brucker Schnellstraße, Abschnitt Stausee Zlatten – Mautstatt, im Bereich der Gemeinde Pernegg an der Mur
 Der Abschnitt Stausee Zlatten – Mautstatt der S 35 Brucker Schnellstraße im Bereich der Gemeinde Pernegg an der Mur wird wie folgt bestimmt:

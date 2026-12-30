@@ -1,6 +1,6 @@
 # Hochschülerinnen- und Hochschülerschaftswirtschaftsverordnung (HS-WV)
 
-Ordinance, first published BGBl. II Nr. 189/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009925) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hs-wv.md)
+Ordinance, first published BGBl. II Nr. 189/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009925) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hs-wv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hs-wv.md)
 
 Open the part you need:
 

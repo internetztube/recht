@@ -1,6 +1,6 @@
 # Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie zum Nachholen des Pflichtschulabschlusses für die Jahre ab 2018 (FOERDERUNG-VON-BILDUNGSMASSNAHMEN-IM-BEREICH-1152)
 
-State law, first published LGBl. Nr. 69/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001152) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich-1152.md)
+State law, first published LGBl. Nr. 69/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001152) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich-1152.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich-1152.md)
 
 Open the part you need:
 

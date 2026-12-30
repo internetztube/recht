@@ -1,0 +1,10 @@
+# Rechte von Kindern: earlier versions
+
+[Rechte von Kindern, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechte-von-kindern.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007136&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2011-02-16 (BGBl. I Nr. 4/2011): [Rechte von Kindern as it stood](https://raw.githubusercontent.com/internetztube/recht/4d8c5c146c516889a10676f70bfa75437e7c5d8b/at/law/de/bund/r/rechte-von-kindern.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

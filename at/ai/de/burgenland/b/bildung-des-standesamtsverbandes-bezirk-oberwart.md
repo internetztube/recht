@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Bezirk Oberwart und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-OBERWART)
 
-State law, first published LGBl. Nr. 79/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001090) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-oberwart.md)
+State law, first published LGBl. Nr. 79/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001090) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-oberwart.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-oberwart.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-OBERWART
 **§ 1**

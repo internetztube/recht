@@ -1,6 +1,6 @@
 # NÖ Einigungskommission, Obereinigungskommission und land- und forstwirtschaftliche Schlichtungsstelle
 
-Ordinance, first published LGBlNÖ. Nr. 9020/4-2. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010960) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/noe-einigungskommission-obereinigungskommission.md)
+Ordinance, first published LGBlNÖ. Nr. 9020/4-2. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010960) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/noe-einigungskommission-obereinigungskommission.md)
 
 ## § 0 NÖ Einigungskommission, Obereinigungskommission und land- und forstwirtschaftliche Schlichtungsstelle
 *No text in this corpus, open it in RIS.*

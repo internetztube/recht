@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act goes by the name Lehrplan - griechisch-orientalischer (orthodoxer) Religionsunterricht: [Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht.md) (2 provisions)
 
-Ordinance, first published BGBl. II Nr. 114/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer.md)
+Ordinance, first published BGBl. II Nr. 114/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009533) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer.md)
 
 Open the part you need:
 

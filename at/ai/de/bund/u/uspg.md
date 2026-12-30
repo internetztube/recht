@@ -1,6 +1,6 @@
 # Unternehmensserviceportalgesetz (USPG)
 
-Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006310) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uspg.md)
+Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006310) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uspg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uspg.md)
 
 ## § 1 USPG
 **Regelungsgegenstand**
@@ -13,7 +13,7 @@ Federal act, first published BGBl. I Nr. 52/2009. [in force today (official)](ht
 - 2. Register- und Systemverbund.
 Version since 2021-07-27 (BGBl. I Nr. 142/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40236228)
 Decisions (2 of 2):
-- [VfGH G265/2023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2023/12/JFT_20231205_23G00265_00.md) 2023-12-05: Verstoß des – mit der vom EuGH für ungültig erklärten Bestimmung der Geldwäsche-RL übereinstimmenden – §10 Wirtschaftliche Eigentümer RegisterG betreffend den Zugang der Öffentlichkeit zu Daten aus dem Register gegen §1 DSG iVm Art8 EMRKVer … | cites: (2) Die Meldung der in Abs1 genannten Daten hat von den Rechtsträgern im elektronischen Wege über das Unternehmensserviceportal (§1 USPG) an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu erfolgen.
+- [VfGH G265/2023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2023/12/JFT_20231205_23G00265_00.md) 2023-12-05: Verstoß des – mit der vom EuGH für ungültig erklärten Bestimmung der Geldwäsche-RL übereinstimmenden – §10 Wirtschaftliche Eigentümer RegisterG betreffend den Zugang der … | cites: (2) Die Meldung der in Abs1 genannten Daten hat von den Rechtsträgern im elektronischen Wege über das Unternehmensserviceportal (§1 USPG) an die Bundesanstalt Statistik Österreich als Auftragsverarbeiterin der Registerbehörde zu erfolgen.
 - [VwGH Ro 2023/13/0011](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2023/06/JWT_2023130011_20230628J00.md) 2023-06-28: 20 Nach § 5 Abs. 2 WiEReG hat die Meldung der Daten von den Rechtsträgern im elektronischen Wege über das Unternehmensserviceportal (§ 1 USPG) zu erfolgen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=USPG%20%C2%A71)
 

@@ -1,6 +1,6 @@
 # KDV 1967, Anl. 4c to Anl. 5d
 
-[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [previous: Anl. 4 (piece 4) to Anl. 4b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl004x004_anl004b.md) · [next: Anl. 5e](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl005e.md)
+[KDV 1967 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011385) · [earlier versions (164)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967.versions.md) · [previous: Anl. 4 (piece 4) to Anl. 4b](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl004x004_anl004b.md) · [next: Anl. 5e](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kdv-1967/anl005e.md)
 
 ## Anl. 4c KDV 1967
 **Anlage 4c**

@@ -1,6 +1,6 @@
 # Zusätzliche Ausnahmen von der Pflicht zur Entrichtung der zeitabhängigen Maut
 
-Ordinance, first published BGBl. II Nr. 578/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003088) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zusaetzliche-ausnahmen-von-der-pflicht-zur.md)
+Ordinance, first published BGBl. II Nr. 578/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003088) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusaetzliche-ausnahmen-von-der-pflicht-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zusaetzliche-ausnahmen-von-der-pflicht-zur.md)
 
 ## § 1 Zusätzliche Ausnahmen von der Pflicht zur Entrichtung der zeitabhängigen Maut
 § 1. Vor der Benützung von Autobahnen- und Schnellstraßen müssen an Fahrzeugen des öffentlichen Sicherheitsdienstes, der Zollwache, der Zollverwaltung, der Justizwache, ausländischer Sicherheitsbehörden gemäß § 2 Abs. 3 des Polizeikooperationsgesetzes, BGBl. I Nr. 104/1997 in der Fassung BGBl. I Nr. 146/1999, sowie ausländischer Zoll- und Justizbehörden keine Vignetten angebracht werden.

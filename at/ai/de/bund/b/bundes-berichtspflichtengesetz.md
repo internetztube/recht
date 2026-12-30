@@ -1,6 +1,6 @@
 # Bundes-Berichtspflichtengesetz
 
-Federal act, first published BGBl. I Nr. 65/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001897) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-berichtspflichtengesetz.md)
+Federal act, first published BGBl. I Nr. 65/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001897) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-berichtspflichtengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-berichtspflichtengesetz.md)
 
 ## § 1 Bundes-Berichtspflichtengesetz
 **Übermittlungspflicht von Aufzeichnungspflichtigen**

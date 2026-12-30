@@ -1,6 +1,6 @@
 # Lehrplan für den katholischen Religionsunterricht an allgemein bildenden höheren Schulen
 
-Notice, first published BGBl. II Nr. 75/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht.md)
+Notice, first published BGBl. II Nr. 75/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009503) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht.md)
 
 Open the part you need:
 

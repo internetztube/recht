@@ -1,6 +1,6 @@
 # Gleichhaltung von Prüfungen mit der Ausbilderprüfung
 
-Ordinance, first published BGBl. II Nr. 262/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007998) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichhaltung-von-pruefungen-mit-der.md)
+Ordinance, first published BGBl. II Nr. 262/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007998) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichhaltung-von-pruefungen-mit-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichhaltung-von-pruefungen-mit-der.md)
 
 ## § 1 Gleichhaltung von Prüfungen mit der Ausbilderprüfung
 § 1. Die nachstehend angeführten erfolgreich abgelegten Prüfungen sind der Ausbilderprüfung gemäß § 29a des Berufsausbildungsgesetzes gleichgehalten:

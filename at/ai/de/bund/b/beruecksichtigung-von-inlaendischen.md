@@ -1,6 +1,6 @@
 # Berücksichtigung von inländischen Betriebsstättenverlusten deutscher Unternehmen
 
-Ordinance, first published BGBl. II Nr. 97/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001201) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beruecksichtigung-von-inlaendischen.md)
+Ordinance, first published BGBl. II Nr. 97/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001201) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beruecksichtigung-von-inlaendischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beruecksichtigung-von-inlaendischen.md)
 
 ## § 1 Berücksichtigung von inländischen Betriebsstättenverlusten deutscher Unternehmen
 § 1. Erleiden in der Bundesrepublik Deutschland ansässige Personen ab einem im Jahr 1998 endenden Wirtschaftsjahr Verluste in österreichischen Betriebsstätten, die der Erzielung von Einkünften aus Gewerbebetrieb dienen, so sind Einkünfte aus der österreichischen Abgabepflicht dadurch auszuscheiden, dass diese Verluste ungeachtet der einschränkenden Bestimmungen des § 102 Abs. 2 Z 2 letzter Satz EStG 1988 nach Maßgabe des inländischen Rechtes insoweit als Sonderausgabe abgezogen werden, wie dies zur Vermeidung einer Doppelbesteuerung erforderlich ist.

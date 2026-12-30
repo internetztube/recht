@@ -1,6 +1,6 @@
 # Kinderradfahrausweis-Verordnung
 
-Ordinance, first published BGBl. Nr. 947/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012452) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kinderradfahrausweis-verordnung.md)
+Ordinance, first published BGBl. Nr. 947/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012452) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kinderradfahrausweis-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kinderradfahrausweis-verordnung.md)
 
 ## § 1 Kinderradfahrausweis-Verordnung
 § 1. Der Radfahrausweis ist entsprechend der Anlage mit einer Länge von 85 mm und einer Breite von 55 mm auszuführen. An geeigneter Stelle kann das Zeichen einer gemeinnützigen Organisation, die die Herstellung des Ausweises finanziell unterstützt, aufscheinen.

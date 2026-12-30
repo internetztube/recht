@@ -1,6 +1,6 @@
 # Tauernautobahn-Finanzierungsgesetz
 
-Federal act, first published BGBl. Nr. 115/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011406) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tauernautobahn-finanzierungsgesetz.md)
+Federal act, first published BGBl. Nr. 115/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011406) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tauernautobahn-finanzierungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tauernautobahn-finanzierungsgesetz.md)
 
 ## § 1 Tauernautobahn-Finanzierungsgesetz
 § 1. (1) Der Bund hat die Herstellung, Erhaltung und Finanzierung der mit Bundesgesetz vom 7. März 1968, BGBl. Nr. 113, als Bundesstraße (Autobahn) erklärten Tauernautobahn in der Strecke vom Talübergang Larzenbach bis Gmünd (Tauernautobahn-Scheitelstrecke) einschließlich der in ihrem Zuge befindlichen Tunnel, Brücken und sonstigen zur Autobahn gehörenden Anlagen einer Aktiengesellschaft zu übertragen.
@@ -9,7 +9,7 @@ Federal act, first published BGBl. Nr. 115/1969. [in force today (official)](htt
 (4) Die Aktiengesellschaft darf Nebenbetriebe (Tankstellen, Rasthäuser, Werkstätten und ähnliches) weder errichten, noch selbst oder für Dritte betreiben. Der Abschluß von Verträgen über Nebenbetriebe ist dem Bund vorbehalten.
 Version since 1975-12-31 (BGBl. Nr. 639/1975), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12147607)
 Decisions (1 of 1):
-- [OGH 8Ob251/74](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1975/01/JJT_19750121_OGH0002_0080OB00251_7400000_000.md) 1975-01-21 [before current version]: Enteigner, Anspruch auf Einweisung in den Besitz der enteigneten, Liegenschaft, Enteignungsbescheid, Zwangsweiser Vollzug des obliegt, Verwaltungsbescheid, Räumungsklage, Unzulässigkeit des Rechtsweges für des Enteigners gegen, den enteigne … | cites: Nach § 1 Abs. 2 Tauernautobahn-Finanzierungsgesetz vom 6. März 1969, BGBl. 115/69, gelten für die Enteignung der zur Herstellung der Tauernautobahn- Scheitelstrecke notwendigen Grundstücke die Bestimmungen der §§ 12 bis 15 des BStG 1948 (nunmehr §§ 17 bis 20 BStG 1971). Da das Bundesstraßengesetz keine Bestim …
+- [OGH 8Ob251/74](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1975/01/JJT_19750121_OGH0002_0080OB00251_7400000_000.md) 1975-01-21 [before current version]: Enteigner, Anspruch auf Einweisung in den Besitz der enteigneten, Liegenschaft, Enteignungsbescheid, Zwangsweiser Vollzug des obliegt, Verwaltungsbescheid, Räumungsklage, … | cites: Nach § 1 Abs. 2 Tauernautobahn-Finanzierungsgesetz vom 6. März 1969, BGBl. 115/69, gelten für die Enteignung der zur Herstellung der Tauernautobahn- Scheitelstrecke notwendigen Grundstücke die Bestimmungen der §§ 12 bis 15 des BStG 1948 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Tauernautobahn-Finanzierungsgesetz%20%C2%A71)
 
 ## § 2 Tauernautobahn-Finanzierungsgesetz

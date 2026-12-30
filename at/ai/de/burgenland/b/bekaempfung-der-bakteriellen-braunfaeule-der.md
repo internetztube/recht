@@ -1,6 +1,6 @@
 # Bekämpfung der bakteriellen Braunfäule der Kartoffel sowie der bakteriellen Welke der Kartoffel und Tomate (BEKAEMPFUNG-DER-BAKTERIELLEN-BRAUNFAEULE-DER)
 
-State law, first published LGBl. Nr. 57/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000007) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-der-bakteriellen-braunfaeule-der.md)
+State law, first published LGBl. Nr. 57/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000007) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-der-bakteriellen-braunfaeule-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-der-bakteriellen-braunfaeule-der.md)
 
 ## § 1 BEKAEMPFUNG-DER-BAKTERIELLEN-BRAUNFAEULE-DER
 **§ 1**

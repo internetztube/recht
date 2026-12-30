@@ -1,6 +1,6 @@
 # Gemeinde-Verwaltungsabgabenverordnung 2014 (GEMEINDE-VERWALTUNGSABGABENVERORDNUNG-2014)
 
-State law, first published LGBl. Nr. 81/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000965) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinde-verwaltungsabgabenverordnung-2014.md)
+State law, first published LGBl. Nr. 81/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000965) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinde-verwaltungsabgabenverordnung-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinde-verwaltungsabgabenverordnung-2014.md)
 
 ## § 1 GEMEINDE-VERWALTUNGSABGABENVERORDNUNG-2014
 **§ 1**

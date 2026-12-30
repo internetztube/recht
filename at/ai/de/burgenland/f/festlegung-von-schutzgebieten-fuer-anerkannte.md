@@ -1,6 +1,6 @@
 # Festlegung von Schutzgebieten für anerkannte Belegstellen des Landesverbandes der Bgld. Bienenzuchtvereine (FESTLEGUNG-VON-SCHUTZGEBIETEN-FUER-ANERKANNTE)
 
-State law, first published LGBl. Nr. 43/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000048) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festlegung-von-schutzgebieten-fuer-anerkannte.md)
+State law, first published LGBl. Nr. 43/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000048) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festlegung-von-schutzgebieten-fuer-anerkannte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festlegung-von-schutzgebieten-fuer-anerkannte.md)
 
 ## § 1 FESTLEGUNG-VON-SCHUTZGEBIETEN-FUER-ANERKANNTE
 **§ 1**

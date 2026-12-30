@@ -1,6 +1,6 @@
 # Internetgestütztes Behördenkooperationssystem IMI (IMI-Gesetz)
 
-Federal act, first published BGBl. I Nr. 100/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007540) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/imi-gesetz.md)
+Federal act, first published BGBl. I Nr. 100/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007540) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/imi-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/imi-gesetz.md)
 
 ## § 1 IMI-Gesetz
 **Anwendungsbereich**

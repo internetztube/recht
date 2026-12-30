@@ -1,6 +1,6 @@
 # Schutz der olympischen Embleme und Bezeichnungen
 
-Federal act, first published BGBl. Nr. 15/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009805) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-der-olympischen-embleme-und-bezeichnungen.md)
+Federal act, first published BGBl. Nr. 15/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009805) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-der-olympischen-embleme-und-bezeichnungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-der-olympischen-embleme-und-bezeichnungen.md)
 
 ## § 1 Schutz der olympischen Embleme und Bezeichnungen
 **Olympische Embleme und Bezeichnungen**

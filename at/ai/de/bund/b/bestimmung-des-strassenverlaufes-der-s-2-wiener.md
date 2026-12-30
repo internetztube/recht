@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 2 Wiener Nordrand Schnellstraße, Abschnitt Umfahrung Süßenbrunn, im Bereich der Gemeinden Wien und Aderklaa
 
-Ordinance, first published BGBl. II Nr. 370/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-2-wiener.md)
+Ordinance, first published BGBl. II Nr. 370/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004418) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-2-wiener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-2-wiener.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 2 Wiener Nordrand Schnellstraße, Abschnitt Umfahrung Süßenbrunn, im Bereich der Gemeinden Wien und Aderklaa
 Der Abschnitt Umfahrung Süßenbrunn der S 2 Wiener Nordrand Schnellstraße im Bereich der Gemeinden Wien und Aderklaa wird wie folgt bestimmt:

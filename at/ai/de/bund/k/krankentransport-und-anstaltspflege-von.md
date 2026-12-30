@@ -1,6 +1,6 @@
 # Krankentransport und Anstaltspflege von Anspruchsberechtigten
 
-Ordinance, first published BGBl. II Nr. 306/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013318) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krankentransport-und-anstaltspflege-von.md)
+Ordinance, first published BGBl. II Nr. 306/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013318) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krankentransport-und-anstaltspflege-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krankentransport-und-anstaltspflege-von.md)
 
 ## § 1 Krankentransport und Anstaltspflege von Anspruchsberechtigten
 § 1. Die Durchschnittskosten für den Krankentransport der Anspruchsberechtigten betragen jeweils

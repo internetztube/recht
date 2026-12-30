@@ -1,6 +1,6 @@
 # Errichtung des Landesgerichtes Eisenstadt
 
-Federal act, first published BGBl. Nr. 269/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010178) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-des-landesgerichtes-eisenstadt.md)
+Federal act, first published BGBl. Nr. 269/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010178) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-des-landesgerichtes-eisenstadt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-des-landesgerichtes-eisenstadt.md)
 
 ## § 1 Errichtung des Landesgerichtes Eisenstadt
 § 1. Im Sprengel des Oberlandesgerichtes Wien wird das Landesgericht Eisenstadt mit dem Sitz in Eisenstadt errichtet.

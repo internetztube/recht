@@ -1,6 +1,6 @@
 # Forstschutzverordnung
 
-Ordinance, first published BGBl. II Nr. 19/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002457) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/forstschutzverordnung.md)
+Ordinance, first published BGBl. II Nr. 19/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002457) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/forstschutzverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/forstschutzverordnung.md)
 
 ## § 1 Forstschutzverordnung
 § 1. (1) Diese Verordnung findet Anwendung auf forstlichen Bewuchs im Sinne des § 1a Abs. 1 Forstgesetz 1975, Holz (Stock, Stamm, Ast, Zweig) und deren Erzeugnisse mit oder ohne Rinde (in der Folge Holzgewächse oder Holz genannt), welche mit zu einer gefahrdrohenden Vermehrung neigenden Forstschädlingen im Sinne des § 43 Abs. 2 Forstgesetz 1975 (in der Folge Forstschädlinge genannt) befallen sind oder als deren Vermehrungsstätten geeignet sind.

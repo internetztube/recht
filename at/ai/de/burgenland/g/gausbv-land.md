@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung Land (GAusbV-Land)
 
-State law, first published LGBl. Nr. 65/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001482) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gausbv-land.md)
+State law, first published LGBl. Nr. 65/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001482) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gausbv-land.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gausbv-land.md)
 
 ## § 1 GAusbV-Land
 **1. Abschnitt**

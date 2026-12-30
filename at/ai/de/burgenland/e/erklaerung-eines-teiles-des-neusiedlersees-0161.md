@@ -1,6 +1,6 @@
 # Erklärung eines Teiles des Neusiedlersees zur Schutzzone (ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES-0161)
 
-State law, first published LGBl. Nr. 73/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000161) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erklaerung-eines-teiles-des-neusiedlersees-0161.md)
+State law, first published LGBl. Nr. 73/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000161) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erklaerung-eines-teiles-des-neusiedlersees-0161.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erklaerung-eines-teiles-des-neusiedlersees-0161.md)
 
 ## § 1 ERKLAERUNG-EINES-TEILES-DES-NEUSIEDLERSEES-0161
 **§ 1**

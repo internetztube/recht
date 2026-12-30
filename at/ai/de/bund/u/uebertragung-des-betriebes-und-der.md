@@ -1,6 +1,6 @@
 # Übertragung des Betriebes und der Weiterentwicklung von IKT-Lösungen und IT-Verfahren in bestimmten Fällen an die Bundesrechenzentrum GmbH
 
-Ordinance, first published BGBl. II Nr. 296/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013052) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-des-betriebes-und-der.md)
+Ordinance, first published BGBl. II Nr. 296/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013052) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-des-betriebes-und-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-des-betriebes-und-der.md)
 
 ## § 1 Übertragung des Betriebes und der Weiterentwicklung von IKT-Lösungen und IT-Verfahren in bestimmten Fällen an die Bundesrechenzentrum GmbH
 § 1. Die Bundesrechenzentrum GmbH wird mit dem Betrieb, der Wartung und der Weiterentwicklung von IKT-Lösungen und IT-Verfahren einschließlich entsprechender Supportservices für das Bundesministerium für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz in folgenden Fällen jeweils inklusive der zugehörigen Komponenten betraut:

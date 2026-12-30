@@ -1,6 +1,6 @@
 # WZEVI-Gesetz
 
-Federal act, first published BGBl. I Nr. 46/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012264) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wzevi-gesetz.md)
+Federal act, first published BGBl. I Nr. 46/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012264) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wzevi-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wzevi-gesetz.md)
 
 ## § 1 WZEVI-Gesetz
 **Wiener Zeitung GmbH**

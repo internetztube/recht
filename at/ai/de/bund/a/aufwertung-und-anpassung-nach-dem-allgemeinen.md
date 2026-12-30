@@ -1,6 +1,6 @@
 # Aufwertung und Anpassung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Beamten-Kranken- und Unfallversicherungsgesetz für das Kalenderjahr 2006
 
-Ordinance, first published BGBl. II Nr. 446/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003779) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufwertung-und-anpassung-nach-dem-allgemeinen.md)
+Ordinance, first published BGBl. II Nr. 446/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003779) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufwertung-und-anpassung-nach-dem-allgemeinen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufwertung-und-anpassung-nach-dem-allgemeinen.md)
 
 ## Art. 1 Aufwertung und Anpassung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Beamten-Kranken- und Unfallversicherungsgesetz für das Kalenderjahr 2006
 Der Abschnitt Spange A4 - Kittsee der A 6 Nordost Autobahn wird wie folgt bestimmt:

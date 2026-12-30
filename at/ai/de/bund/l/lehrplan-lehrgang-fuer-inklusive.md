@@ -1,6 +1,6 @@
 # Lehrplan – Lehrgang für Inklusive Elementarpädagogik
 
-Ordinance, first published BGBl. II Nr. 354/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000090) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-lehrgang-fuer-inklusive.md)
+Ordinance, first published BGBl. II Nr. 354/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000090) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-lehrgang-fuer-inklusive.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-lehrgang-fuer-inklusive.md)
 
 Open the part you need:
 

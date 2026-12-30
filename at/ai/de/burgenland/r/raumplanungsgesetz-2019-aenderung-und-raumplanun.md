@@ -1,6 +1,6 @@
 # Raumplanungsgesetz 2019, Änderung und Raumplanungseinführungsgesetz, Aufhebung (RAUMPLANUNGSGESETZ-2019-AENDERUNG-UND-RAUMPLANUN)
 
-State law, first published LGBl. Nr. 108/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001498) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/raumplanungsgesetz-2019-aenderung-und-raumplanun.md)
+State law, first published LGBl. Nr. 108/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001498) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/raumplanungsgesetz-2019-aenderung-und-raumplanun.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/raumplanungsgesetz-2019-aenderung-und-raumplanun.md)
 
 ## Art. 1 RAUMPLANUNGSGESETZ-2019-AENDERUNG-UND-RAUMPLANUN
 **Artikel 1**

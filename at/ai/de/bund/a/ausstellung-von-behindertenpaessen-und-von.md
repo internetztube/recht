@@ -1,6 +1,6 @@
 # Ausstellung von Behindertenpässen und von Parkausweisen
 
-Ordinance, first published BGBl. II Nr. 495/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008748) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausstellung-von-behindertenpaessen-und-von.md)
+Ordinance, first published BGBl. II Nr. 495/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008748) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausstellung-von-behindertenpaessen-und-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausstellung-von-behindertenpaessen-und-von.md)
 
 ## § 1 Ausstellung von Behindertenpässen und von Parkausweisen
 § 1. (1) Der Behindertenpass wird als Karte aus Polyvinylchlorid hergestellt und hat nach Form und Inhalt dem Muster der Anlage A zu entsprechen. Seine Gesamtabmessungen haben 53,98 mm in der Höhe und 85,60 mm in der Breite zu betragen.

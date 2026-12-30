@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called FZV. That is [Funker-Zeugnisgesetzdurchführungsverordnung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fzv.md) (21 provisions); this file has 16.
 
-Ordinance, first published BGBl. II Nr. 315/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006947) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/flughafen-zertifizierungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 315/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006947) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flughafen-zertifizierungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/flughafen-zertifizierungsverordnung.md)
 
 ## § 1 FZV
 **1. Teil**

@@ -1,6 +1,6 @@
 # Postbus – Bezügeverordnung 2025
 
-Ordinance, first published BGBl. II Nr. 277/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013037) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/postbus-bezuegeverordnung-2025.md)
+Ordinance, first published BGBl. II Nr. 277/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013037) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/postbus-bezuegeverordnung-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/postbus-bezuegeverordnung-2025.md)
 
 ## § 1 Postbus – Bezügeverordnung 2025
 § 1. Die in Geldbeträgen ausgedrückten Bezugs- und Zulagenansätze der Beamten, die gemäß § 17 Abs. 1a PTSG der Österreichischen Postbus Aktiengesellschaft zur Dienstleistung zugewiesen sind, werden ab 01. Dezember 2025 wie folgt angepasst:

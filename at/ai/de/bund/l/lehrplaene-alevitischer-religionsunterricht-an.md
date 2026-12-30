@@ -1,6 +1,6 @@
 # Lehrpläne – Alevitischer Religionsunterricht an Volksschulen, Hauptschulen, NMS, AHS, BMS, BHS
 
-Ordinance, first published BGBl. II Nr. 14/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008767) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-alevitischer-religionsunterricht-an.md)
+Ordinance, first published BGBl. II Nr. 14/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008767) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-alevitischer-religionsunterricht-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-alevitischer-religionsunterricht-an.md)
 
 Open the part you need:
 

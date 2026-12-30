@@ -1,6 +1,6 @@
 # externe Qualitätssicherungsverordnung
 
-Ordinance, first published BGBl. II Nr. 44/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012176) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/externe-qualitaetssicherungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 44/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012176) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/externe-qualitaetssicherungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/externe-qualitaetssicherungsverordnung.md)
 
 ## § 1 externe Qualitätssicherungsverordnung
 **Einrichtung einer Geschäftsstelle zur Qualitätssicherung von schulexternen Angeboten zur Unterstützung des schulischen Unterrichts**

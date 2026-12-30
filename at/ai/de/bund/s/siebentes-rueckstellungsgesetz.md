@@ -1,6 +1,6 @@
 # Siebentes Rückstellungsgesetz
 
-Federal act, first published BGBl. Nr. 207/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000221) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/siebentes-rueckstellungsgesetz.md)
+Federal act, first published BGBl. Nr. 207/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000221) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/siebentes-rueckstellungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/siebentes-rueckstellungsgesetz.md)
 
 ## § 1 Siebentes Rückstellungsgesetz
 § 1. (1) Gegenstand dieses Bundesgesetzes sind Ansprüche aus Privatdienstverhältnissen, die während der deutschen Besetzung Österreichs im Zusammenhang mit der nationalsozialistischen Machtübernahme entweder dem Berechtigten auf Grund von Gesetzen oder anderen Anordnungen entzogen oder nicht erfüllt worden sind.
@@ -12,7 +12,7 @@ Federal act, first published BGBl. Nr. 207/1949. [in force today (official)](htt
 ganz oder teilweise entzogen oder nicht erfüllt worden sind.
 Version since 1949-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003750)
 Decisions (1 of 1):
-- [OGH 4Ob64/49](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1950/02/JJT_19500202_OGH0002_0040OB00064_4900000_000.md) 1950-02-02: Ausland, Entziehung im -, 7. RückstellungsG., Entziehung im Ausland, Anwendbarkeit des 7. RückstellungsG., Firma gleichlautende, mehrere Handelsgesellschaften, Haftung, Haftung mehrerer Handelsgesellschaften mit gleicher Firma, Haftung nach …
+- [OGH 4Ob64/49](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1950/02/JJT_19500202_OGH0002_0040OB00064_4900000_000.md) 1950-02-02: Ausland, Entziehung im -, 7. RückstellungsG., Entziehung im Ausland, Anwendbarkeit des 7. RückstellungsG., Firma gleichlautende, mehrere Handelsgesellschaften, Haftung, Haftung …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Siebentes%20R%C3%BCckstellungsgesetz%20%C2%A71)
 
 ## § 2 Siebentes Rückstellungsgesetz
@@ -51,7 +51,7 @@ Version since 1949-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (4) Abschlagzahlungen auf die gemäß Abs. (1) bis (3) zustehenden Ruhe(Versorgungs)genüsse oder Zahlungen, die dem Berechtigten an Stelle des Ruhe(Versorgungs)genusses nach dem Zeitpunkt geleistet wurden, von dem an der Anspruch nach Abs. (1), (2) oder (3) zusteht, sind auf den Anspruch nach Abs. (1) bis (3) anzurechnen.
 Version since 1949-09-27, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12003755)
 Decisions (1 of 1):
-- [OGH 4Ob130/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1952/01/JJT_19520108_OGH0002_0040OB00130_5100000_000.md) 1952-01-08: Anerkennung Gegensatz zum Rechtsgeständnis, Pensionsansprüche nach dem 7. Rückstellungsgesetz, Rechtsgeständnis, Gegensatz zur Anerkennung, Rückstellungsansprüche nach dem 7. Rückstellungsgesetz
+- [OGH 4Ob130/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1952/01/JJT_19520108_OGH0002_0040OB00130_5100000_000.md) 1952-01-08: Anerkennung Gegensatz zum Rechtsgeständnis, Pensionsansprüche nach dem 7. Rückstellungsgesetz, Rechtsgeständnis, Gegensatz zur Anerkennung, Rückstellungsansprüche nach dem 7. …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Siebentes%20R%C3%BCckstellungsgesetz%20%C2%A76)
 
 ## § 7 Siebentes Rückstellungsgesetz

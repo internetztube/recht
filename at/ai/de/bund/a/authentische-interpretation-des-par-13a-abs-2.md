@@ -1,6 +1,6 @@
 # Authentische Interpretation des § 13a Abs. 2 Tabakgesetz
 
-Federal act, first published BGBl. I Nr. 12/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008778) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/authentische-interpretation-des-par-13a-abs-2.md)
+Federal act, first published BGBl. I Nr. 12/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008778) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/authentische-interpretation-des-par-13a-abs-2.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/authentische-interpretation-des-par-13a-abs-2.md)
 
 ## Art. 1 Authentische Interpretation des § 13a Abs. 2 Tabakgesetz
 **Artikel I**

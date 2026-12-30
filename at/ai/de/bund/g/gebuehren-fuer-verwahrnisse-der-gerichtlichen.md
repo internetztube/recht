@@ -1,6 +1,6 @@
 # Gebühren für Verwahrnisse der gerichtlichen Verwahrungsabteilungen
 
-Federal act, first published BGBl. Nr. 182/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002030) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebuehren-fuer-verwahrnisse-der-gerichtlichen.md)
+Federal act, first published BGBl. Nr. 182/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002030) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehren-fuer-verwahrnisse-der-gerichtlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gebuehren-fuer-verwahrnisse-der-gerichtlichen.md)
 
 ## § 1 Gebühren für Verwahrnisse der gerichtlichen Verwahrungsabteilungen
 **Gegenstand, Gebührenbefreiung.**

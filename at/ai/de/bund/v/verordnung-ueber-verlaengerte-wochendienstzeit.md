@@ -1,6 +1,6 @@
 # Verordnung über verlängerte Wochendienstzeit
 
-Ordinance, first published BGBl. Nr. 799/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008322) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-verlaengerte-wochendienstzeit.md)
+Ordinance, first published BGBl. Nr. 799/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008322) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-verlaengerte-wochendienstzeit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-verlaengerte-wochendienstzeit.md)
 
 ## § 1 Verordnung über verlängerte Wochendienstzeit
 § 1. Die Wochendienstzeit der Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und des Dienstzweiges höherer Dienst in Justizanstalten und in der Bewährungshilfe, soweit sie in Justizanstalten im Vollzugsdienst stehen, beträgt 41 Stunden.

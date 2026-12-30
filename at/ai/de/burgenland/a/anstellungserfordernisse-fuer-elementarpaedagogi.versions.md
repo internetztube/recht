@@ -1,0 +1,21 @@
+# Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher: earlier versions
+
+[ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000506&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-07-02 (LGBl. Nr. 52/2026): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/11e712ebc90f0183aefbb65eec8e96f625c075a3/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2026-05-13 (LGBl. Nr. 40/2026): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/d6fc915861ad5cfa583b2d3a2ec8dc53e03e8f38/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2026-01-01 (LGBl. Nr. 99/2025): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/c3c8eec86432369d6a9307bd21f274f2ad8b7aa9/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2024-10-01 (LGBl. Nr. 60/2024): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/b4cfcbe35b64a25016e2a83649b8b8de0735a8fc/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2024-03-28 (LGBl. Nr. 16/2024): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/b8c08a1766c3891918fe62f82548156e27050a68/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2023-07-25 (LGBl. Nr. 55/2023): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/0fa922ff8a241703d8a7d77005aa17d19579ff6c/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2022-10-29 (LGBl. Nr. 85/2022): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/68d79d9d231e427a26427e03679cd1f066cfb1f8/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2021-05-15 (LGBl. Nr. 31/2021): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/6c53e15094e90c4042b1f07d9521881bd55d7ca8/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2016-07-22 (LGBl. Nr. 53/2016): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/b0311fc364d4a8259bac1ca805b16e5e36539573/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2007-09-01 (LGBl. Nr. 6/2008): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/26c65a1ae80aa8681b68bea2c9a7f96bfa5f1150/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 2005-03-01 (LGBl. Nr. 17/2005): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/4ceba5bc08e9ab363bb704d0972d1b769d1c3d87/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+- from 1998-01-16 (LGBl. Nr. 1/1998): [ANSTELLUNGSERFORDERNISSE-FUER-ELEMENTARPAEDAGOGI as it stood](https://raw.githubusercontent.com/internetztube/recht/335d3edf92eba290c13f384b90cd74e6a410b943/at/law/de/burgenland/a/anstellungserfordernisse-fuer-elementarpaedagogi.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

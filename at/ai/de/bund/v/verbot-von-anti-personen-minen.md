@@ -1,6 +1,6 @@
 # Verbot von Anti-Personen-Minen
 
-Federal act, first published BGBl. I Nr. 13/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005994) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-von-anti-personen-minen.md)
+Federal act, first published BGBl. I Nr. 13/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005994) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-von-anti-personen-minen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-von-anti-personen-minen.md)
 
 ## § 1 Verbot von Anti-Personen-Minen
 **Definitionen**

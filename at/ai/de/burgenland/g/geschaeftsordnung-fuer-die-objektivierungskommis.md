@@ -1,6 +1,6 @@
 # Geschäftsordnung für die Objektivierungskommission (GESCHAEFTSORDNUNG-FUER-DIE-OBJEKTIVIERUNGSKOMMIS)
 
-State law, first published LGBl. Nr. 30/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000224) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftsordnung-fuer-die-objektivierungskommis.md)
+State law, first published LGBl. Nr. 30/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000224) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftsordnung-fuer-die-objektivierungskommis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftsordnung-fuer-die-objektivierungskommis.md)
 
 ## § 1 GESCHAEFTSORDNUNG-FUER-DIE-OBJEKTIVIERUNGSKOMMIS
 **Einberufung der Sitzungen**

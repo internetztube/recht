@@ -1,6 +1,6 @@
 # Elektronischer Rechtsverkehr im Bereich der Strafrechtspflege (ERV Inneres)
 
-Ordinance, first published BGBl. II Nr. 63/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012874) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erv-inneres.md)
+Ordinance, first published BGBl. II Nr. 63/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012874) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erv-inneres.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erv-inneres.md)
 
 ## § 1 ERV Inneres
 **Elektronischer Rechtsverkehr mit Gerichten, Staatsanwaltschaften und Vollzugsbehörden**

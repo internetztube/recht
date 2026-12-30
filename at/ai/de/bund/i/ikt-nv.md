@@ -1,6 +1,6 @@
 # IKT-Nutzungsverordnung (IKT-NV)
 
-Ordinance, first published BGBl. II Nr. 281/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006428) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ikt-nv.md)
+Ordinance, first published BGBl. II Nr. 281/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006428) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ikt-nv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ikt-nv.md)
 
 ## § 1 IKT-NV
 **Begriffsbestimmungen**
@@ -50,7 +50,7 @@ Version since 2009-09-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Der Dienstgeber darf private E-Mails in einem für die Abwehr von Schäden an der IKT-Infrastruktur oder zur Gewährleistung ihrer korrekten Funktionsfähigkeit notwendigen Ausmaß auf Schadsoftware und Spam scannen. Als Schadsoftware oder Spam identifizierte E-Mails werden je nach ressortspezifischer Strategie behandelt (Quarantäne, Löschung, etc.), wobei der oder die Bedienstete von mit Schadsoftware identifizierten E-Mails, soweit technisch möglich, unverzüglich in geeigneter Weise in Kenntnis zu setzen ist. Dies gilt in gleichem Maß für ein- und ausgehende E-Mails.
 Version since 2009-09-02, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40109759)
 Decisions (1 of 1):
-- [VfGH UA1/2021-13](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_21UA00001_00.md) 2021-03-03: Verpflichtung des Bundesministers für Finanzen zur Vorlage von E-Mails sowie lokal oder serverseitig gespeicherten Dateien von Bediensteten des Finanzministeriums an den Untersuchungsausschuss des Nationalrates betreffend die mutmaßliche Kä … | cites: … tbetrieb zur Verfügung stehende IKT-Infrastruktur in einem gewissen, in besagter Verordnung näher determinierten Umfang auch für private Zwecke zu nutzen (vgl dazu auch VwGH 22.2.2018, Ra 2017/09/0049). Dies gelte gemäß §5 IKT-NV insbesondere auch für die vom Dienstgeber bereitgestellten E-Mail-Dienste.
+- [VfGH UA1/2021-13](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2021/03/JFT_20210303_21UA00001_00.md) 2021-03-03: Verpflichtung des Bundesministers für Finanzen zur Vorlage von E-Mails sowie lokal oder serverseitig gespeicherten Dateien von Bediensteten des Finanzministeriums an den … | cites: … tbetrieb zur Verfügung stehende IKT-Infrastruktur in einem gewissen, in besagter Verordnung näher determinierten Umfang auch für private Zwecke zu nutzen (vgl dazu auch VwGH 22.2.2018, Ra 2017/09/0049). Dies gelte gemäß §5 IKT-NV …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IKT-NV%20%C2%A75)
 
 ## § 5a IKT-NV

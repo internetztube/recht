@@ -1,6 +1,6 @@
 # Mit Lebensmittel verwechselbare Produkte (ImitatV)
 
-Ordinance, first published BGBl. II Nr. 365/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004988) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/imitatv.md)
+Ordinance, first published BGBl. II Nr. 365/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004988) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/imitatv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/imitatv.md)
 
 ## § 1 ImitatV
 § 1. (1) Produkte, die zwar keine Lebensmittel sind, bei denen jedoch aufgrund ihrer Form, ihres Geruchs, ihrer Farbe, ihres Aussehens, ihrer Aufmachung, ihrer Etikettierung, ihres Volumens oder ihrer Grösse vorhersehbar ist, daß sie von Verbrauchern/Verbraucherinnen, insbesondere von Kindern, mit Lebensmitteln verwechselt und deshalb zum Mund geführt, gelutscht oder geschluckt werden, sind – wenn dies mit Risiken wie der Gefahr des Erstickens, der Vergiftung oder der Schädigung des Verdauungstraktes verbunden ist – gefährliche Produkte gemäß § 4 Abs. 2 des Produktsicherheitsgesetzes 2004 und dürfen nicht in Verkehr gebracht werden.

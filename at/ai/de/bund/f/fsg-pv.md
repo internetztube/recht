@@ -1,6 +1,6 @@
 # Fahrprüfungsverordnung (FSG-PV)
 
-Ordinance, first published BGBl. II Nr. 321/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012725) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fsg-pv.md)
+Ordinance, first published BGBl. II Nr. 321/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012725) · [earlier versions (39)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg-pv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fsg-pv.md)
 
 Open the part you need:
 

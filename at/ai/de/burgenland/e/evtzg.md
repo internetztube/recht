@@ -1,6 +1,6 @@
 # Burgenländisches EVTZ-Gesetz (Bgld. EVTZG)
 
-State law, first published LGBl. Nr. 30/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000839) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/evtzg.md)
+State law, first published LGBl. Nr. 30/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000839) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/evtzg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/evtzg.md)
 
 ## § 1 Bgld. EVTZG
 **§ 1**

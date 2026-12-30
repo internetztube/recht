@@ -1,6 +1,6 @@
 # Erste Transparenzdatenbank-Übertragungsverordnung BMWF
 
-Ordinance, first published BGBl. II Nr. 167/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008445) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erste-transparenzdatenbank-uebertragungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 167/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008445) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erste-transparenzdatenbank-uebertragungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erste-transparenzdatenbank-uebertragungsverordnung.md)
 
 ## Art. 1 Erste Transparenzdatenbank-Übertragungsverordnung BMWF
 Folgende Einrichtungen, die im Wirkungsbereich der Bundesministerin oder des Bundesministers für Wissenschaft und Forschung liegen, werden als leistungsdefinierende Stellen im Sinn des § 15 TDBG 2012 für Leistungsangebote im Sinn des § 4 Abs. 1 Z 2 TDBG 2012 bestimmt:

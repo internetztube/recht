@@ -1,6 +1,6 @@
 # Pharmatechnologie-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 118/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pharmatechnologie-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 118/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012241) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pharmatechnologie-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pharmatechnologie-ausbildungsordnung.md)
 
 Open the part you need:
 

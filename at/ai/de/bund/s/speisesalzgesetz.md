@@ -1,6 +1,6 @@
 # Speisesalzgesetz
 
-Federal act, first published BGBl. Nr. 112/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010311) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/speisesalzgesetz.md)
+Federal act, first published BGBl. Nr. 112/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010311) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/speisesalzgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/speisesalzgesetz.md)
 
 ## § 1 Speisesalzgesetz
 § 1. (1) Speisesalz im Sinne dieses Bundesgesetzes ist das Natriumsalz der Chlorwasserstoffsäure, das für die menschliche Ernährung bestimmt ist.

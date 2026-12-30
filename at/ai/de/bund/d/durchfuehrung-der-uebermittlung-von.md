@@ -1,6 +1,6 @@
 # Durchführung der Übermittlung von Einkommensteuerdaten an die Sozialversicherungsanstalt der Selbständigen
 
-Ordinance, first published BGBl. II Nr. 107/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009107) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-der-uebermittlung-von.md)
+Ordinance, first published BGBl. II Nr. 107/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009107) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-der-uebermittlung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-der-uebermittlung-von.md)
 
 ## § 1 Durchführung der Übermittlung von Einkommensteuerdaten an die Sozialversicherungsanstalt der Selbständigen
 § 1. Die Übermittlung der im § 229a Abs. 1 bis 3 GSVG genannten Daten hat unbeschadet der Bestimmungen des § 5 in magnetisch gespeicherter Form zu erfolgen. Die Durchführung obliegt den Abgabenbehörden des Bundes. Diese haben sich der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung zu bedienen, die in Angelegenheiten des § 2 Abs. 3 Z 1 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, in ihrer Eigenschaft als Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung, ABl. Nr. L 119 vom 04.05.2016, S. 1, tätig ist.

@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung – Exekutivdienst BMI
 
-Ordinance, first published BGBl. II Nr. 153/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009893) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildungsverordnung-exekutivdienst-bmi.md)
+Ordinance, first published BGBl. II Nr. 153/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009893) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildungsverordnung-exekutivdienst-bmi.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildungsverordnung-exekutivdienst-bmi.md)
 
 ## § 1 Grundausbildungsverordnung – Exekutivdienst BMI
 **Anwendungsbereich**

@@ -1,6 +1,6 @@
 # Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden
 
-Ordinance, first published BGBl. Nr. 55/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004643) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
+Ordinance, first published BGBl. Nr. 55/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004643) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer-die-ermittlung-des-gewinnes-bei-nichtb.md)
 
 ## § 1 Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes bei nichtbuchführenden Gewerbetreibenden
 § 1. (1) Die folgenden Durchschnittssätze für die Ermittlung der nicht von § 2 umfassten Betriebsausgaben können bei Gewerbetreibenden der angeführten Gewerbezweige unter folgenden Voraussetzungen angewendet werden:

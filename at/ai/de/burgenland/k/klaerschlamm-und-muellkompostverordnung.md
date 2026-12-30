@@ -1,6 +1,6 @@
 # Bgld. Klärschlamm- und Müllkompostverordnung (KLAERSCHLAMM-UND-MUELLKOMPOSTVERORDNUNG)
 
-State law, first published LGBl. Nr. 82/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000264) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/klaerschlamm-und-muellkompostverordnung.md)
+State law, first published LGBl. Nr. 82/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000264) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/klaerschlamm-und-muellkompostverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/klaerschlamm-und-muellkompostverordnung.md)
 
 ## § 1 KLAERSCHLAMM-UND-MUELLKOMPOSTVERORDNUNG
 **§ 1**

@@ -1,6 +1,6 @@
 # Französisches amtliches Prüfungs- und Gewährzeichen
 
-Notice, first published BGBl. Nr. 108/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002127) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/franzoesisches-amtliches-pruefungs-und.md)
+Notice, first published BGBl. Nr. 108/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002127) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/franzoesisches-amtliches-pruefungs-und.md)
 
 ## § 0 Französisches amtliches Prüfungs- und Gewährzeichen
 *No text in this corpus, open it in RIS.*

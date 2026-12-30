@@ -1,6 +1,6 @@
 # Selbstberechnung der Bestandvertragsgebühr - Ausnahmen
 
-Ordinance, first published BGBl. II Nr. 241/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005153) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/selbstberechnung-der-bestandvertragsgebuehr.md)
+Ordinance, first published BGBl. II Nr. 241/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005153) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/selbstberechnung-der-bestandvertragsgebuehr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/selbstberechnung-der-bestandvertragsgebuehr.md)
 
 ## § 1 Selbstberechnung der Bestandvertragsgebühr - Ausnahmen
 § 1. Eine nach § 33 Tarifpost 5 Abs. 5 Z 1 GebG bestehende Verpflichtung des Bestandgebers zur Selbstberechnung der Gebühr entfällt für:

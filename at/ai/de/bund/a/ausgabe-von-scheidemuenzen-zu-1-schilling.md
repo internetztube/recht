@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 1 Schilling
 
-Federal act, first published BGBl. Nr. 149/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003910) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-1-schilling.md)
+Federal act, first published BGBl. Nr. 149/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003910) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-1-schilling.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-1-schilling.md)
 
 ## Art. 1 Ausgabe von Scheidemünzen zu 1 Schilling
 /Dokumente/Bundesnormen/NOR12043551/hauptdokument.img1is.png

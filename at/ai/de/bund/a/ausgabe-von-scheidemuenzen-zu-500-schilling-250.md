@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „250. Todestag des Prinzen Eugen von Savoyen“
 
-Federal act, first published BGBl. Nr. 153/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004472) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-250.md)
+Federal act, first published BGBl. Nr. 153/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004472) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-250.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-250.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „250. Todestag des Prinzen Eugen von Savoyen“
 § 1. Ab 22. April 1986 werden Scheidemünzen zu 500 Schilling „250. Todestag des Prinzen Eugen von Savoyen“ ausgegeben.

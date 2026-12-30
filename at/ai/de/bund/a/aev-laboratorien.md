@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus Laboratorien (AEV Laboratorien)
 
-Ordinance, first published BGBl. Nr. 887/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010937) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-laboratorien.md)
+Ordinance, first published BGBl. Nr. 887/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010937) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-laboratorien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-laboratorien.md)
 
 ## § 1 AEV Laboratorien
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Laboratorien gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A der AAEV sowie die in Anlage A dieser Verordnung festgelegten Emissionswerte vorzuschreiben. Die Wasserrechtsbehörde hat auf Grund der maßgeblichen Inhaltsstoffe und Eigenschaften des Abwassers jene Parameter festzulegen, welche zur Überwachung der Abwasserbeschaffenheit eingesetzt werden (§ 4 Abs. 1 erster Satz AAEV).

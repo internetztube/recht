@@ -1,6 +1,6 @@
 # Winkelschreibereiverordnung
 
-Federal act, first published BGBl. Nr. 343/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005178) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/winkelschreibereiverordnung.md)
+Federal act, first published BGBl. Nr. 343/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005178) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/winkelschreibereiverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/winkelschreibereiverordnung.md)
 
 ## § 1 Winkelschreibereiverordnung
 **§. 1.**

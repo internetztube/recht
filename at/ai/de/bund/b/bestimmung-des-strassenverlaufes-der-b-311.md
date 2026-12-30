@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 311 Pinzgauer Straße im Bereich der Gemeinde Maishofen
 
-Ordinance, first published BGBl. II Nr. 41/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001116) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-311.md)
+Ordinance, first published BGBl. II Nr. 41/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001116) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-311.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-311.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 311 Pinzgauer Straße im Bereich der Gemeinde Maishofen
 Der Straßenverlauf eines Abschnittes der B 311 Pinzgauer Straße wird im Bereich der Gemeinde Maishofen wie folgt bestimmt:

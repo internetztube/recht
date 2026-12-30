@@ -1,6 +1,6 @@
 # Naturschutzgebiet Thenau, Breitenbrunn (NATURSCHUTZGEBIET-THENAU-BREITENBRUNN)
 
-State law, first published LGBl. Nr. 4/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000710) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturschutzgebiet-thenau-breitenbrunn.md)
+State law, first published LGBl. Nr. 4/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000710) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturschutzgebiet-thenau-breitenbrunn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturschutzgebiet-thenau-breitenbrunn.md)
 
 ## § 1 NATURSCHUTZGEBIET-THENAU-BREITENBRUNN
 **§ 1**

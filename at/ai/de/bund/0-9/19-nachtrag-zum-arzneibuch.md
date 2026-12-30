@@ -1,6 +1,6 @@
 # 19. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 12/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005218) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/19-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 12/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005218) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/19-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/19-nachtrag-zum-arzneibuch.md)
 
 ## § 1 19. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des dritten Nachtrages zum Europäischen Arzneibuch, fünfte Ausgabe 2005, Nachtrag 5.03, Amtliche Österreichische Ausgabe, wird in Kraft gesetzt.

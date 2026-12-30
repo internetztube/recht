@@ -1,6 +1,6 @@
 # Standesamtsverband Strem, Bildung (STANDESAMTSVERBAND-STREM-BILDUNG)
 
-State law, first published LGBl. Nr. 62/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000381) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-strem-bildung.md)
+State law, first published LGBl. Nr. 62/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000381) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-strem-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-strem-bildung.md)
 
 ## § 1 STANDESAMTSVERBAND-STREM-BILDUNG
 **§ 1**

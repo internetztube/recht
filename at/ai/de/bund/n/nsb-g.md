@@ -1,6 +1,6 @@
 # Grenzüberschreitende Verschmelzung der Neusiedler Seebahn GmbH mit der NSB Bahn (NSB-G)
 
-Federal act, first published BGBl. I Nr. 88/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nsb-g.md)
+Federal act, first published BGBl. I Nr. 88/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006968) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nsb-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nsb-g.md)
 
 ## § 1 NSB-G
 § 1. Die Bundesministerin für Verkehr, Innovation und Technologie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen für den Bund als Gesellschafter der Neusiedler Seebahn GmbH und der NSB Bahn Fertövidéki Helyi Érdekü Vasút Korlátolt Felelösségü Társaság (NSB Bahn Neusiedler Seebahn Gesellschaft mit beschränkter Haftung) der grenzüberschreitenden Verschmelzung der Neusiedler Seebahn GmbH als übernehmende Gesellschaft mit der NSB Bahn Fertövidéki Helyi Érdekü Vasút Korlátolt Felelösségü Társaság (NSB Bahn Neusiedler Seebahn Gesellschaft mit beschränkter Haftung) als übertragende Gesellschaft im Wege der Gesamtrechtsfolge gemäß EU-Verschmelzungsgesetz, BGBl. I Nr. 72/2007, zuzustimmen.

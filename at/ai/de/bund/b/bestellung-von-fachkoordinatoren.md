@@ -1,6 +1,6 @@
 # Bestellung von Fachkoordinatoren
 
-Ordinance, first published BGBl. Nr. 135/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009580) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestellung-von-fachkoordinatoren.md)
+Ordinance, first published BGBl. Nr. 135/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009580) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestellung-von-fachkoordinatoren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestellung-von-fachkoordinatoren.md)
 
 ## § 1 Bestellung von Fachkoordinatoren
 § 1. (1) Als Fachkoordinatoren für leistungsdifferenzierte Pflichtgegenstände sind vom Schulleiter nach Maßgabe des Abs. 2 jeweils Lehrer, die in den betreffenden Pflichtgegenständen unterrichten, zu bestellen.

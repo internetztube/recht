@@ -1,0 +1,18 @@
+# Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben: earlier versions
+
+[Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-der-leiter-von.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005208&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2011-01-14 (text as recorded by the source): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/98a3f65d66e19c120fb5cd22f5f20071cb039f74/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2011-01-14 (BGBl. II Nr. 8/2011): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/f67320e3969730dc1769e9e5f336fd86805c4817/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2011-01-14 (BGBl. II Nr. 8/2001): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/742192c2181c795d163bcaf76a851bf304ea7941/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2010-02-25 (BGBl. II Nr. 8/2011): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/80fb377434808929414fdaa4c9f25ffb71b36d99/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2010-02-24 (BGBl. II Nr. 62/2010): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/597e8586caa16941a4c102fbef4f6d594c33d7f6/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2008-01-01 (BGBl. II Nr. 399/2007): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/57b97b0cf98e4fd79e6b506ddfc91e62fffef5be/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2007-12-29 (BGBl. II Nr. 399/2007): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/3556f3e3eb8bcf525dff631b0491c5269249016c/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2007-01-01 (BGBl. II Nr. 8/2011): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/744d132eb488676c6b433fc6b8312c2e5cbc12bc/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+- from 2007-01-01 (BGBl. II Nr. 2/2007): [Ermächtigung der Leiter von Organisationseinheiten gemäß § 17a BHG zu überplanmäßigen Ausgaben as it stood](https://raw.githubusercontent.com/internetztube/recht/8338ab58d5e50af0f96a54d676217f7a47c6fd52/at/law/de/bund/e/ermaechtigung-der-leiter-von.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

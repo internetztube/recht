@@ -1,6 +1,6 @@
 # Durchführung des Internationalen Übereinkommens über die Beseitigung aller Formen rassischer Diskriminierung
 
-Federal constitutional act, first published BGBl. Nr. 390/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-internationalen-uebereinkommens.md)
+Federal constitutional act, first published BGBl. Nr. 390/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000533) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-internationalen-uebereinkommens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-internationalen-uebereinkommens.md)
 
 ## Art. 1 Durchführung des Internationalen Übereinkommens über die Beseitigung aller Formen rassischer Diskriminierung
 **Artikel I**

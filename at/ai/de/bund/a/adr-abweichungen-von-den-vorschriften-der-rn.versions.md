@@ -1,0 +1,10 @@
+# ADR - Abweichungen von den Vorschriften der Rn. 210313f) 1 - Widerruf: earlier versions
+
+[ADR - Abweichungen von den Vorschriften der Rn. 210313f) 1 - Widerruf, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-abweichungen-von-den-vorschriften-der-rn.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012056&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1991-04-27 (BGBl. Nr. 216/1991): [ADR - Abweichungen von den Vorschriften der Rn. 210313f) 1 - Widerruf as it stood](https://raw.githubusercontent.com/internetztube/recht/f8bcf6619f565fdbb938e6a43ac341f655a92b7e/at/law/de/bund/a/adr-abweichungen-von-den-vorschriften-der-rn.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

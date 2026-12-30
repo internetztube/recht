@@ -1,6 +1,6 @@
 # Infektionsnachweis und Indikatorerkrankungen für AIDS
 
-Ordinance, first published BGBl. Nr. 35/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010788) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/infektionsnachweis-und-indikatorerkrankungen-fuer.md)
+Ordinance, first published BGBl. Nr. 35/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010788) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/infektionsnachweis-und-indikatorerkrankungen-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/infektionsnachweis-und-indikatorerkrankungen-fuer.md)
 
 ## § 1 Infektionsnachweis und Indikatorerkrankungen für AIDS
 § 1. AIDS liegt vor, wenn neben einem dem Stand der medizinischen Wissenschaft entsprechenden Labornachweis für das Vorliegen einer HIV-Infektion, bei Fehlen von anderen Ursachen für einen Immundefekt, eine der in § 2 angeführten Krankheiten mit der jeweils in Anlage A genannten Methode definitiv oder mit der jeweils in Anlage B genannten Methode verdachtsweise diagnostiziert wird.

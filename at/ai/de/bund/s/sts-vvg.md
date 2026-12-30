@@ -1,6 +1,6 @@
 # STS-Verbriefungsvollzugsgesetz (STS-VVG)
 
-Federal act, first published BGBl. I Nr. 76/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010427) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sts-vvg.md)
+Federal act, first published BGBl. I Nr. 76/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010427) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sts-vvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sts-vvg.md)
 
 Open the part you need:
 

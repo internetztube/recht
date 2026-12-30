@@ -1,6 +1,6 @@
 # Weinbaugesetz 2001 (WEINBAUGESETZ-2001)
 
-State law, first published LGBl. Nr. 61/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/weinbaugesetz-2001.md)
+State law, first published LGBl. Nr. 61/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000157) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weinbaugesetz-2001.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/weinbaugesetz-2001.md)
 
 ## § 11 WEINBAUGESETZ-2001
 **§ 11**

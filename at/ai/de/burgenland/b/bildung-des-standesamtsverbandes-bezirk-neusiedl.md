@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Bezirk Neusiedl am See und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-NEUSIEDL)
 
-State law, first published LGBl. Nr. 93/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001095) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-neusiedl.md)
+State law, first published LGBl. Nr. 93/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001095) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-neusiedl.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-bezirk-neusiedl.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-BEZIRK-NEUSIEDL
 **§ 1**

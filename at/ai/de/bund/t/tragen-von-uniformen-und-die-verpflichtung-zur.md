@@ -1,6 +1,6 @@
 # Tragen von Uniformen und die Verpflichtung zur Ausweisleistung
 
-Ordinance, first published BGBl. II Nr. 203/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004154) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tragen-von-uniformen-und-die-verpflichtung-zur.md)
+Ordinance, first published BGBl. II Nr. 203/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004154) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tragen-von-uniformen-und-die-verpflichtung-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tragen-von-uniformen-und-die-verpflichtung-zur.md)
 
 ## § 1 Tragen von Uniformen und die Verpflichtung zur Ausweisleistung
 § 1. Die Organe des öffentlichen Sicherheitsdienstes des Bundesministeriums für Inneres sind verpflichtet, im Dienst die amtlich zugewiesene oder mit Zustimmung des Bundesministeriums für Inneres beschaffte Dienstkleidung (Uniform) und die zur Verfügung gestellten Ausrüstungsgegenstände zu tragen.

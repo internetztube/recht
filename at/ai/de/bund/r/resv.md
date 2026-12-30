@@ -1,6 +1,6 @@
 # Reservenmeldungsverordnung (ResV)
 
-Ordinance, first published BGBl. Nr. 970/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004921) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/resv.md)
+Ordinance, first published BGBl. Nr. 970/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004921) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/resv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/resv.md)
 
 ## § 1 ResV
 § 1. (1) Diese Verordnung gilt für folgende Sonderkreditinstitute:

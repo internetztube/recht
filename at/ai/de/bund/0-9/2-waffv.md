@@ -1,6 +1,6 @@
 # 2. Waffengesetz-Durchführungsverordnung (2. WaffV)
 
-Ordinance, first published BGBl. II Nr. 313/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006074) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-waffv.md)
+Ordinance, first published BGBl. II Nr. 313/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006074) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-waffv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-waffv.md)
 
 ## § 1 2. WaffV
 **Informationsfluss**

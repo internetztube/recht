@@ -1,6 +1,6 @@
 # Beitritt der Republik Österreich zur „Technischen Einheit im Eisenbahnwesen, Fassung 1938“
 
-Notice, first published BGBl. Nr. 56/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011272) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beitritt-der-republik-oesterreich-zur-technischen.md)
+Notice, first published BGBl. Nr. 56/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011272) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beitritt-der-republik-oesterreich-zur-technischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beitritt-der-republik-oesterreich-zur-technischen.md)
 
 ## Art. 1 Beitritt der Republik Österreich zur „Technischen Einheit im Eisenbahnwesen, Fassung 1938“
 Die Republik Österreich ist der „Technischen Einheit im Eisenbahnwesen, Fassung 1938“ beigetreten.

@@ -1,6 +1,6 @@
 # Vergleichsweise Bereinigung des Vollzuges des Bundespflegegeldgesetzes für die Jahre 1993 bis 2009
 
-Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007049) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vergleichsweise-bereinigung-des-vollzuges-des.md)
+Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007049) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vergleichsweise-bereinigung-des-vollzuges-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vergleichsweise-bereinigung-des-vollzuges-des.md)
 
 ## § 1 Vergleichsweise Bereinigung des Vollzuges des Bundespflegegeldgesetzes für die Jahre 1993 bis 2009
 § 1. (1) Der Bundesminister für Finanzen wird nach Maßgabe der folgenden Bestimmungen ermächtigt, auf Forderungen des Bundes einschließlich allfälliger Nebenansprüche wie insbesondere Verzugszinsen gegenüber den nach den Bestimmungen des 2. und des 3. Teils des Bundesbahngesetzes, BGBl. Nr. 825/1992, errichteten Gesellschaften der Österreichischen Bundesbahnen (ÖBB) zu verzichten.

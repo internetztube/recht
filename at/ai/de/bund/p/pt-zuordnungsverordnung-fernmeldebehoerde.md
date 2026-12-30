@@ -1,6 +1,6 @@
 # PT-Zuordnungsverordnung/Fernmeldebehörde
 
-Ordinance, first published BGBl. II Nr. 159/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pt-zuordnungsverordnung-fernmeldebehoerde.md)
+Ordinance, first published BGBl. II Nr. 159/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011129) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pt-zuordnungsverordnung-fernmeldebehoerde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pt-zuordnungsverordnung-fernmeldebehoerde.md)
 
 ## § 1 PT-Zuordnungsverordnung/Fernmeldebehörde
 § 1. Die für Beamtinnen und Beamte der Fernmeldebehörde in Betracht kommenden Funktionen und Verwendungen werden folgenden Verwendungs- und Funktionsgruppen zugeordnet:

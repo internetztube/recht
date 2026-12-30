@@ -1,6 +1,6 @@
 # Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus
 
-Federal act, first published BGBl. I Nr. 182/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005126) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zuwendungen-an-den-internationalen-fonds-fuer.md)
+Federal act, first published BGBl. I Nr. 182/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005126) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zuwendungen-an-den-internationalen-fonds-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zuwendungen-an-den-internationalen-fonds-fuer.md)
 
 ## § 1 Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus
 § 1. (1) Die Oesterreichische Nationalbank wird ermächtigt, Zuwendungen an den Internationalen Fonds für Opfer des Nationalsozialismus bis zum Gegenwert des der Oesterreichischen Nationalbank von der Tripartiten Goldkommission anläßlich der Auflösung des Goldpools übermittelten Anteils von 102 108 516,42 Schilling zu leisten.

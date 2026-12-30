@@ -1,6 +1,6 @@
 # Depotgesetz
 
-Federal act, first published BGBl. Nr. 424/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002142) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/depotgesetz.md)
+Federal act, first published BGBl. Nr. 424/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002142) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/depotgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/depotgesetz.md)
 
 Open the part you need:
 

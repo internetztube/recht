@@ -1,6 +1,6 @@
 # Gebühren von Totalisateur- und Buchmacherwetten sowie Maßnahmen zur Unterdrückung des Winkelwettwesens (GEBUEHREN-VON-TOTALISATEUR-UND-BUCHMACHERWETTEN)
 
-State law, first published RGBl.Nr. 388/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000338) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gebuehren-von-totalisateur-und-buchmacherwetten.md)
+State law, first published RGBl.Nr. 388/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000338) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gebuehren-von-totalisateur-und-buchmacherwetten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gebuehren-von-totalisateur-und-buchmacherwetten.md)
 
 Open the part you need:
 

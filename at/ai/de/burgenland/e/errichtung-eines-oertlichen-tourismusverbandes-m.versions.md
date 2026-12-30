@@ -1,0 +1,10 @@
+# Errichtung eines örtlichen Tourismusverbandes, Minihof-Liebau: earlier versions
+
+[ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-M, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-m.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000463&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1997-05-27 (LGBl. Nr. 21/1997): [ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-M as it stood](https://raw.githubusercontent.com/internetztube/recht/a040deea9e5e6a5c1409ecdc9b5ab1a6123c1d4f/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-m.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

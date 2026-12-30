@@ -1,6 +1,6 @@
 # Geschäftsordnung des Verwaltungsgerichtshofes 2021
 
-Other, first published BGBl. II Nr. 254/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011563) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-des-verwaltungsgerichtshofes.md)
+Other, first published BGBl. II Nr. 254/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011563) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-des-verwaltungsgerichtshofes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-des-verwaltungsgerichtshofes.md)
 
 Open the part you need:
 

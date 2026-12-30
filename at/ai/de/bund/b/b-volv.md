@@ -1,6 +1,6 @@
 # Schutz der Bediensteten vor der Gefährdung durch Lärm und Vibrationen (B-VOLV)
 
-Ordinance, first published BGBl. II Nr. 90/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004610) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-volv.md)
+Ordinance, first published BGBl. II Nr. 90/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004610) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-volv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-volv.md)
 
 ## § 1 B-VOLV
 **Anwendungsbereich, Umsetzung von Rechtsakten der Europäischen Union**

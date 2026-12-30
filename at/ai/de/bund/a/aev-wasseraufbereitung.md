@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Wasseraufbereitung (AEV Wasseraufbereitung)
 
-Ordinance, first published BGBl. Nr. 892/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010942) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-wasseraufbereitung.md)
+Ordinance, first published BGBl. Nr. 892/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010942) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-wasseraufbereitung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-wasseraufbereitung.md)
 
 ## § 1 AEV Wasseraufbereitung
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.

@@ -1,6 +1,6 @@
 # Ausbildung in Lehrberufen in verkürzter Lehrzeit
 
-Ordinance, first published BGBl. II Nr. 201/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007881) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausbildung-in-lehrberufen-in-verkuerzter-lehrzeit.md)
+Ordinance, first published BGBl. II Nr. 201/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007881) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausbildung-in-lehrberufen-in-verkuerzter-lehrzeit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausbildung-in-lehrberufen-in-verkuerzter-lehrzeit.md)
 
 ## § 1 Ausbildung in Lehrberufen in verkürzter Lehrzeit
 § 1. Lehrberufe, für die in der Lehrberufsliste eine dreijährige, dreieinhalbjährige oder vierjährige Lehrzeit festgelegt wurde, können von Personen in einer um ein Jahr verkürzten Lehrzeit erlernt werden, die nachweisen,

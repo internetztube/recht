@@ -1,6 +1,6 @@
 # Durchführung des Adelsaufhebungsgesetzes
 
-Ordinance, first published StGBl. Nr. 237/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000035) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-adelsaufhebungsgesetzes.md)
+Ordinance, first published StGBl. Nr. 237/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000035) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-adelsaufhebungsgesetzes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-adelsaufhebungsgesetzes.md)
 
 ## § 1 Durchführung des Adelsaufhebungsgesetzes
 **§ 1.**

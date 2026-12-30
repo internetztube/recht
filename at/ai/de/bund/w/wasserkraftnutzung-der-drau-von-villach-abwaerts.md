@@ -1,6 +1,6 @@
 # Wasserkraftnutzung der Drau von Villach abwärts
 
-Ordinance, first published BGBl. Nr. 66/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010337) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wasserkraftnutzung-der-drau-von-villach-abwaerts.md)
+Ordinance, first published BGBl. Nr. 66/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010337) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wasserkraftnutzung-der-drau-von-villach-abwaerts.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wasserkraftnutzung-der-drau-von-villach-abwaerts.md)
 
 ## § 1 Wasserkraftnutzung der Drau von Villach abwärts
 § 1. Das Wasserdargebot der Drau von der Gailmündung bis zur Gurkmündung wird, unbeschadet bestehender Rechte und unter Berücksichtigung der wasserwirtschaftlichen Erfordernisse einer einwandfreien Abwasserbeseitigung, Hochwasser- und Feststoffabfuhr sowie der Erhaltung des Grundwasserhaushaltes, der Wasserkraftnutzung mit dem Ziel der Errichtung einer möglichst geschlossenen nach einem wasser- und energiewirtschaftlich einheitlichen Betriebsplan arbeitenden Kraftwerkskette gewidmet.

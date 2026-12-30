@@ -1,6 +1,6 @@
 # Verlautbarung von Verordnungen des die Wiener Börse leitenden und verwaltenden Börseunternehmens im Bundesgesetzblatt II
 
-Ordinance, first published BGBl. II Nr. 335/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004975) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlautbarung-von-verordnungen-des-die-wiener.md)
+Ordinance, first published BGBl. II Nr. 335/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004975) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlautbarung-von-verordnungen-des-die-wiener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlautbarung-von-verordnungen-des-die-wiener.md)
 
 ## § 1 Verlautbarung von Verordnungen des die Wiener Börse leitenden und verwaltenden Börseunternehmens im Bundesgesetzblatt II
 § 1. (1) Verordnungen des die Wiener Börse leitenden und verwaltenden Börseunternehmens sind im Bundesgesetzblatt II zu verlautbaren.

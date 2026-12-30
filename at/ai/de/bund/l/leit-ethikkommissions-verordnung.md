@@ -1,6 +1,6 @@
 # Leit-Ethikkommissions-Verordnung
 
-Ordinance, first published BGBl. II Nr. 214/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003352) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leit-ethikkommissions-verordnung.md)
+Ordinance, first published BGBl. II Nr. 214/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003352) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leit-ethikkommissions-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leit-ethikkommissions-verordnung.md)
 
 ## § 1 Leit-Ethikkommissions-Verordnung
 § 1. Eine Ethikkommission für die Beurteilung einer

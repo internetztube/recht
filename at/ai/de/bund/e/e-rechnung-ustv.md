@@ -1,6 +1,6 @@
 # E-Rechnung-UStV
 
-Ordinance, first published BGBl. II Nr. 583/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003090) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-rechnung-ustv.md)
+Ordinance, first published BGBl. II Nr. 583/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003090) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-rechnung-ustv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/e-rechnung-ustv.md)
 
 ## § 1 E-Rechnung-UStV
 § 1. Die Echtheit der Herkunft und die Unversehrtheit des Inhalts einer elektronischen Rechnung sind jedenfalls gewährleistet,

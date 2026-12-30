@@ -1,6 +1,6 @@
 # Ausschreibung der Neuwahl des Bürgermeisters für die Gemeinde Heugraben (AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1316)
 
-State law, first published LGBl. Nr. 28/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001316) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-1316.md)
+State law, first published LGBl. Nr. 28/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001316) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-1316.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-1316.md)
 
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-1316
 **§ 1**

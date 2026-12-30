@@ -1,6 +1,6 @@
 # Wahl der Vertreter der Lehrer in den Schulgemeinschaftsausschuß
 
-Ordinance, first published BGBl. Nr. 389/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009898) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wahl-der-vertreter-der-lehrer-in-den.md)
+Ordinance, first published BGBl. Nr. 389/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009898) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wahl-der-vertreter-der-lehrer-in-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wahl-der-vertreter-der-lehrer-in-den.md)
 
 ## § 1 Wahl der Vertreter der Lehrer in den Schulgemeinschaftsausschuß
 **1. Abschnitt**

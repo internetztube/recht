@@ -1,6 +1,6 @@
 # Tourismus-Nachfrage- und Akzeptanzstatistik Verordnung
 
-Ordinance, first published BGBl. II Nr. 301/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002770) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tourismus-nachfrage-und-akzeptanzstatistik.md)
+Ordinance, first published BGBl. II Nr. 301/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002770) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tourismus-nachfrage-und-akzeptanzstatistik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tourismus-nachfrage-und-akzeptanzstatistik.md)
 
 ## § 1 Tourismus-Nachfrage- und Akzeptanzstatistik Verordnung
 **Anordnung zur Erstellung der Tourismus-Nachfrage- und Akzeptanzstatistik**

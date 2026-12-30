@@ -1,6 +1,6 @@
 # Zwölfte Wiederauffüllung der Mittel der Internationalen Entwicklungsorganisation (IDA 12)
 
-Federal act, first published BGBl. I Nr. 152/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005176) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zwoelfte-wiederauffuellung-der-mittel-der.md)
+Federal act, first published BGBl. I Nr. 152/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005176) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zwoelfte-wiederauffuellung-der-mittel-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zwoelfte-wiederauffuellung-der-mittel-der.md)
 
 ## § 1 Zwölfte Wiederauffüllung der Mittel der Internationalen Entwicklungsorganisation (IDA 12)
 § 1. Der Bund leistet an die Internationale Entwicklungsorganisation zur 12. Wiederauffüllung ihrer Mittel einen Beitrag in Höhe von 1 145 430 000 Schilling.

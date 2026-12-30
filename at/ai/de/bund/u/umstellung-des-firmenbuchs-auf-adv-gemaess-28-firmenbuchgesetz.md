@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Umstellung des Firmenbuchs auf ADV gemäß § 28 Firmenbuchgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umstellung-des-firmenbuchs-auf-adv-gemaess-par-28.md) (2 provisions)
 
-Ordinance, first published BGBl. Nr. 236/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umstellung-des-firmenbuchs-auf-adv-gemaess-28-firmenbuchgesetz.md)
+Ordinance, first published BGBl. Nr. 236/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003091) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umstellung-des-firmenbuchs-auf-adv-gemaess-28-firmenbuchgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umstellung-des-firmenbuchs-auf-adv-gemaess-28-firmenbuchgesetz.md)
 
 ## § 1 Umstellung des Firmenbuchs auf ADV gemäß § 28 Firmenbuchgesetz
 § 1. Die Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung wird für die mit Handelssachen betrauten Gerichtshöfe erster Instanz hinsichtlich der im § 2 Z 6 bis 11 FBG genannten Rechtsträger angeordnet.

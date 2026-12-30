@@ -1,6 +1,6 @@
 # ADR - Ersatz der Absperrvorrichtung bei Tanks - Widerruf
 
-Notice, first published BGBl. Nr. 489/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012029) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-ersatz-der-absperrvorrichtung-bei-tanks.md)
+Notice, first published BGBl. Nr. 489/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012029) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-ersatz-der-absperrvorrichtung-bei-tanks.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-ersatz-der-absperrvorrichtung-bei-tanks.md)
 
 ## Art. 1 ADR - Ersatz der Absperrvorrichtung bei Tanks - Widerruf
 Die Vereinbarung zwischen dem Verkehrsminister des Königreiches Belgien und dem Bundesminister für Verkehr der Republik Österreich gemäß Randnummer 10 602 des ADR betreffend den Ersatz der inneren Absperrvorrichtung bei Tanks mit einer Innenauskleidung aus Ebonit oder thermoplastischem Harz durch eine äußere Absperrvorrichtung (BGBl Nr. 54/1980) wurde seitens der für das ADR zuständigen Behörde des Königreiches Belgien widerrufen.

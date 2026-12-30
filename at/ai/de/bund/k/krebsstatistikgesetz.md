@@ -1,6 +1,6 @@
 # Krebsstatistikgesetz
 
-Federal act, first published BGBl. Nr. 138/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010334) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krebsstatistikgesetz.md)
+Federal act, first published BGBl. Nr. 138/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010334) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krebsstatistikgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krebsstatistikgesetz.md)
 
 ## § 1 Krebsstatistikgesetz
 § 1. (1) Über Geschwulstkrankheiten sind fortlaufende statistische Erhebungen nach Maßgabe dieses Bundesgesetzes und des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, durchzuführen.

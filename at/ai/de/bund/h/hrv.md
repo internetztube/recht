@@ -1,6 +1,6 @@
 # Herzchirugie-Register-Verordnung (HRV)
 
-Ordinance, first published BGBl. II Nr. 433/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006101) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hrv.md)
+Ordinance, first published BGBl. II Nr. 433/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006101) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hrv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hrv.md)
 
 ## § 1 HRV
 § 1. (1) Durch diese Verordnung wird ein Register für die Sicherung der Ergebnisqualität in der Herzchirurgie eingerichtet.
@@ -23,7 +23,7 @@ Version since 2008-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 Version since 2008-12-03, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102832)
 Decisions (2 of 2):
 - [OGH 6Ob30/94](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1994/11/JJT_19941110_OGH0002_0060OB00030_9400000_000.md) 1994-11-10 [before current version]: Dazu gehörten die bisher in § 3 Abs 2 HRV aufgezählten und die in § 33 HGB näher bezeichneten juristischen Personen, die im Hinblick auf ihren Unternehmensgegenstand Vollkaufleute seien.
-- [OGH 6Ob3/93](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1993/04/JJT_19930415_OGH0002_0060OB00003_9300000_000.md) 1993-04-15 [before current version]: Zu diesen "sonstigen Rechtsträger" zählen einerseits die bisher in § 3 Abs 2 HRV aufgezählten und im § 33 HGB näher bezeichneten juristischen Personen, die im Hinblick auf ihren Unternehmensgegenstand Vollkaufleute sind - wie hier die Landes-Hypothekenbank Tirol - und andererseits die in einzelnen Sondergesetzen (RFG, StaatsdruckereiG ua) …
+- [OGH 6Ob3/93](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1993/04/JJT_19930415_OGH0002_0060OB00003_9300000_000.md) 1993-04-15 [before current version]: Zu diesen "sonstigen Rechtsträger" zählen einerseits die bisher in § 3 Abs 2 HRV aufgezählten und im § 33 HGB näher bezeichneten juristischen Personen, die im Hinblick auf ihren Unternehmensgegenstand Vollkaufleute sind - wie hier die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HRV%20%C2%A73)
 
 ## § 4 HRV

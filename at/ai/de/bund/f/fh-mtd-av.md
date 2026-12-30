@@ -1,6 +1,6 @@
 # FH-MTD-Ausbildungsverordnung (FH-MTD-AV)
 
-Ordinance, first published BGBl. II Nr. 2/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004516) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fh-mtd-av.md)
+Ordinance, first published BGBl. II Nr. 2/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004516) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fh-mtd-av.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fh-mtd-av.md)
 
 **Enacted changes:** § 1 (until 2027-08-31), § 2 (until 2027-08-31), § 3 (until 2027-08-31), § 4 (until 2027-08-31), § 5 (until 2027-08-31), § 6 (until 2027-08-31), Anl. 1 (until 2027-08-31), Anl. 2 (until 2027-08-31), Anl. 3 (until 2027-08-31), Anl. 4 (until 2027-08-31), Anl. 5 (until 2027-08-31), Anl. 6 (until 2027-08-31), Anl. 7 (until 2027-08-31), Anl. 8 (until 2027-08-31), Anl. 9 (until 2027-08-31), Anl. 10 (until 2027-08-31), Anl. 11 (until 2027-08-31), Anl. 12 (until 2027-08-31), Anl. 13 (until 2027-08-31), Anl. 14 (until 2027-08-31), Anl. 15 (until 2027-08-31), Anl. 16 (until 2027-08-31)
 

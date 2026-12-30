@@ -1,6 +1,6 @@
 # Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 
-Ordinance, first published BGBl. II Nr. 397/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/standes-und-ausuebungsregeln-fuer-die-organisation.md)
+Ordinance, first published BGBl. II Nr. 397/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009377) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standes-und-ausuebungsregeln-fuer-die-organisation.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/standes-und-ausuebungsregeln-fuer-die-organisation.md)
 
 ## § 1 Standes- und Ausübungsregeln für die Organisation von Personenbetreuung
 **1. Abschnitt**

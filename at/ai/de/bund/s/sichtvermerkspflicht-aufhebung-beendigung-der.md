@@ -1,6 +1,6 @@
 # Sichtvermerkspflicht - Aufhebung - Beendigung der Aussetzung (Tunesien)
 
-Notice, first published BGBl. Nr. 477/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005638) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sichtvermerkspflicht-aufhebung-beendigung-der.md)
+Notice, first published BGBl. Nr. 477/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005638) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sichtvermerkspflicht-aufhebung-beendigung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sichtvermerkspflicht-aufhebung-beendigung-der.md)
 
 ## Art. 1 Sichtvermerkspflicht - Aufhebung - Beendigung der Aussetzung (Tunesien)
 (Übersetzung)

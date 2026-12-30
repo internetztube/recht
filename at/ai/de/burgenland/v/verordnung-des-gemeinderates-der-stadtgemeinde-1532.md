@@ -1,6 +1,6 @@
 # Verordnung des Gemeinderates der Stadtgemeinde Oberwart, Aufhebung (VERORDNUNG-DES-GEMEINDERATES-DER-STADTGEMEINDE-1532)
 
-State law, first published LGBl. Nr. 63/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001532) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verordnung-des-gemeinderates-der-stadtgemeinde-1532.md)
+State law, first published LGBl. Nr. 63/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001532) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verordnung-des-gemeinderates-der-stadtgemeinde-1532.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verordnung-des-gemeinderates-der-stadtgemeinde-1532.md)
 
 ## Art. 1 VERORDNUNG-DES-GEMEINDERATES-DER-STADTGEMEINDE-1532
 Die Verordnung des Gemeinderates der Stadtgemeinde Oberwart vom 17.12.2024, Zahl: A-2024-1190-00318, mit der eine Friedhofsordnung für Oberwart und St. Martin verordnet wurde, wird als gesetzwidrig aufgehoben.

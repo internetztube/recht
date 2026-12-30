@@ -1,6 +1,6 @@
 # Aufhebung des Schlachthauszwanges (AUFHEBUNG-DES-SCHLACHTHAUSZWANGES)
 
-State law, first published LGBl. Nr. 6/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000096) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufhebung-des-schlachthauszwanges.md)
+State law, first published LGBl. Nr. 6/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000096) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufhebung-des-schlachthauszwanges.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufhebung-des-schlachthauszwanges.md)
 
 ## § 1 AUFHEBUNG-DES-SCHLACHTHAUSZWANGES
 **§ 1**

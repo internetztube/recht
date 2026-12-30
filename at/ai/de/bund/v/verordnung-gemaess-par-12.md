@@ -1,6 +1,6 @@
 # Verordnung gemäß § 12 Grundbuchsumstellungsgesetz
 
-Ordinance, first published BGBl. Nr. 82/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-gemaess-par-12.md)
+Ordinance, first published BGBl. Nr. 82/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002533) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-gemaess-par-12.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-gemaess-par-12.md)
 
 ## § 1 Verordnung gemäß § 12 Grundbuchsumstellungsgesetz
 § 1. Nach Maßgabe des § 12 Abs. 2 und 3 GUG sind die im folgenden aufgezählten Bezeichnungen von Urkunden zu verwenden:

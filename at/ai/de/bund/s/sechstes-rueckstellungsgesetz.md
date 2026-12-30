@@ -1,6 +1,6 @@
 # Sechstes Rückstellungsgesetz
 
-Federal act, first published BGBl. Nr. 199/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sechstes-rueckstellungsgesetz.md)
+Federal act, first published BGBl. Nr. 199/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000220) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sechstes-rueckstellungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sechstes-rueckstellungsgesetz.md)
 
 ## § 1 Sechstes Rückstellungsgesetz
 **I. Geltungsbereich des Gesetzes.**

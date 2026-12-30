@@ -1,6 +1,6 @@
 # Satzung des Kollektivvertrages für die Berufsvereinigung von Arbeitgebern für Gesundheits- und Sozialberufe (BAGS)
 
-Ordinance, first published BGBl. II Nr. 101/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007757) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/satzung-des-kollektivvertrages-fuer-die.md)
+Ordinance, first published BGBl. II Nr. 101/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007757) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/satzung-des-kollektivvertrages-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/satzung-des-kollektivvertrages-fuer-die.md)
 
 ## § 1 Satzung des Kollektivvertrages für die Berufsvereinigung von Arbeitgebern für Gesundheits- und Sozialberufe (BAGS)
 **Satzung des Kollektivvertrages für die Berufsvereinigung von Arbeitgebern für Gesundheits- und Sozialberufe (BAGS)**

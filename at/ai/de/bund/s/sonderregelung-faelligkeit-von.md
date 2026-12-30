@@ -1,6 +1,6 @@
 # Sonderregelung – Fälligkeit von Abgabenschuldigkeiten
 
-Federal act, first published BGBl. Nr. 818/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001282) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sonderregelung-faelligkeit-von.md)
+Federal act, first published BGBl. Nr. 818/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001282) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sonderregelung-faelligkeit-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sonderregelung-faelligkeit-von.md)
 
 ## Art. 28 Sonderregelung – Fälligkeit von Abgabenschuldigkeiten
 **Artikel XXVIII**

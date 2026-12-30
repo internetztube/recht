@@ -1,6 +1,6 @@
 # Einrichtung der Gerichtsbehörden
 
-Federal act, first published RGBl. Nr. 10/1853. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000001) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-der-gerichtsbehoerden.md)
+Federal act, first published RGBl. Nr. 10/1853. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000001) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-der-gerichtsbehoerden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-der-gerichtsbehoerden.md)
 
 ## § 1 Einrichtung der Gerichtsbehörden
 **D.**

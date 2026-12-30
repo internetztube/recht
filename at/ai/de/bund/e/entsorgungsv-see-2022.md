@@ -1,6 +1,6 @@
 # Entsorgungsverordnung-See 2022 (EntsorgungsV-See 2022)
 
-Ordinance, first published BGBl. II Nr. 203/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011911) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entsorgungsv-see-2022.md)
+Ordinance, first published BGBl. II Nr. 203/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011911) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entsorgungsv-see-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entsorgungsv-see-2022.md)
 
 ## § 1 EntsorgungsV-See 2022
 **Geltungsbereich**

@@ -1,6 +1,6 @@
 # Ladepunkte- und Tankstellen-Verordnung (LT-V)
 
-Ordinance, first published BGBl. II Nr. 280/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010764) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lt-v.md)
+Ordinance, first published BGBl. II Nr. 280/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010764) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lt-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lt-v.md)
 
 ## § 1 LT-V
 § 1. Diese Verordnung gilt für

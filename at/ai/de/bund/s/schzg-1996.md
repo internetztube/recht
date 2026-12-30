@@ -1,13 +1,13 @@
 # Schutzzertifikatsgesetz 1996 (SchZG 1996)
 
-Federal act, first published BGBl. I Nr. 11/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003470) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schzg-1996.md)
+Federal act, first published BGBl. I Nr. 11/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003470) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schzg-1996.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schzg-1996.md)
 
 ## § 1 SchZG 1996
 **Gegenstand**
 § 1. Schutzzertifikate, die in Österreich geltende Patente ergänzen, werden vom Österreichischen Patentamt nach Maßgabe von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate erteilt.
 Version since 1997-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039247)
 Decisions (1 of 1):
-- [VwGH 97/08/0648](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1998/06/JWT_1997080648_19980623X00.md) 1998-06-23: Für diese Schule gilt sowohl das Schulunterrichtsgesetz (§ 1 SchUG) als auch das Schulzeitgesetz (§ 1 SchZG). Das Schuljahr für diese Schule beginnt am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres (§ 2 Abs. 1 Schulzeitgesetz).
+- [VwGH 97/08/0648](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1998/06/JWT_1997080648_19980623X00.md) 1998-06-23: Für diese Schule gilt sowohl das Schulunterrichtsgesetz (§ 1 SchUG) als auch das Schulzeitgesetz (§ 1 SchZG). Das Schuljahr für diese Schule beginnt am zweiten Montag im September und dauert bis zum Beginn des nächsten Schuljahres (§ 2 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchZG%201996%20%C2%A71)
 
 ## § 2 SchZG 1996
@@ -16,8 +16,8 @@ Decisions (1 of 1):
 (2) Entspricht die Anmeldung oder der Antrag auf Verlängerung der Laufzeit eines ergänzenden Schutzzertifikats nicht den vorgeschriebenen Erfordernissen, so ist der Anmelder aufzufordern, die Mängel innerhalb einer angemessenen Frist zu beheben. Werden die Mängel nicht innerhalb der gesetzten Frist behoben, so ist die Anmeldung oder der Antrag auf Verlängerung zurückzuweisen.
 Version since 2007-11-14 (BGBl. I Nr. 81/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40092070)
 Decisions (2 of 2):
-- [VfGH V436/2020](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2020/12/JFT_20201210_20V00436_00.md) 2020-12-10: Gesetzwidrigkeit der Pflicht zum Tragen eines Mundund Nasenschutzes im Schulgebäude außerhalb der Unterrichtszeit sowie der Teilung der Schulklassen beim Präsenzunterricht mangels Nachvollziehbarkeit der Entscheidungsgrundlagen durch Nichtv … | cites: 63. Das Schuljahr ist zudem durch schulfreie Perioden (schulfreie Tage, Ferien) strukturiert (vgl §2 SchZG). Es gibt und gab in den vergangenen Jahren und Jahrzehnten keine Hinweise, dass temporäre Teilungen einer Schulklasse zu psychischen Beeinträchtigung der Schülerinnen und Schüler führen kann. …
-- [VwGH 99/12/0039](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2002/10/JWT_1999120039_20021023X00.md) 2002-10-23 [before current version]: Besondere Rechtsgebiete Dienstrecht Sachverhalt Sachverhaltsfeststellung Parteivorbringen Erforschung des Parteiwillens Individuelle Normen und Parteienrechte Auslegung von Bescheiden und von Parteierklärungen VwRallg9/1 | cites: Zu Spruchpunkt 2. führte die belangte Behörde aus, dass nach § 2 Abs. 4 Z. 1 SchZG an öffentlichen Schulen der Tag des jeweiligen Landespatrons (in Salzburg der 24. September) schulfrei sei.
+- [VfGH V436/2020](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2020/12/JFT_20201210_20V00436_00.md) 2020-12-10: Gesetzwidrigkeit der Pflicht zum Tragen eines Mundund Nasenschutzes im Schulgebäude außerhalb der Unterrichtszeit sowie der Teilung der Schulklassen beim Präsenzunterricht mangels … | cites: 63. Das Schuljahr ist zudem durch schulfreie Perioden (schulfreie Tage, Ferien) strukturiert (vgl §2 SchZG). Es gibt und gab in den vergangenen Jahren und Jahrzehnten keine Hinweise, dass temporäre Teilungen einer Schulklasse zu …
+- [VwGH 99/12/0039](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2002/10/JWT_1999120039_20021023X00.md) 2002-10-23 [before current version]: Besondere Rechtsgebiete Dienstrecht Sachverhalt Sachverhaltsfeststellung Parteivorbringen Erforschung des Parteiwillens Individuelle Normen und Parteienrechte Auslegung von … | cites: Zu Spruchpunkt 2. führte die belangte Behörde aus, dass nach § 2 Abs. 4 Z. 1 SchZG an öffentlichen Schulen der Tag des jeweiligen Landespatrons (in Salzburg der 24. September) schulfrei sei.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchZG%201996%20%C2%A72)
 
 ## § 3 SchZG 1996
@@ -32,8 +32,8 @@ Version since 1997-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Über die Nichtigerklärung eines Schutzzertifikats auf Grund des Erlöschens des Grundpatentes vor Ende der gesetzlichen Höchstdauer oder des vollständigen Widerrufs oder der vollständigen Nichtigerklärung des Grundpatentes entscheidet die Nichtigkeitsabteilung auf Antrag oder von Amts wegen durch ein rechtskundiges Mitglied ohne Durchführung einer mündlichen Verhandlung.
 Version since 2007-11-14 (BGBl. I Nr. 81/2007), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40092071)
 Decisions (2 of 2):
-- [OGH 17Ob6/10x](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2010/08/JJT_20100831_OGH0002_0170OB00006_10X0000_000.md) 2010-08-31: Nach § 5 Abs 1 SchZG 1996 (idF BGBl I 2007/81) ist zur Beschlussfassung und zu den sonstigen Erledigungen in Angelegenheiten von Schutzzertifikaten das Patentamt zuständig. § 5 Abs 2 SchZG 1996 sieht vor, dass über die Nichtigerklärung aus jenen Gründen, die auch in Art 15 Abs 1 SchZV …
-- [OGH 17Ob18/08h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2008/08/JJT_20080826_OGH0002_0170OB00018_08H0000_000.md) 2008-08-26: … lärung des Patents nach § 10 Abs 2 PatV-EG möglich gewesen wäre, sei das darauf gründende Schutzzertifikat der Erstklägerin nach Art 15 Abs 1 lit c Fall 3 der VO (EG) Nr 1768/92 nichtig und nach Art 15 Abs 2 leg cit iVm § 5 Abs 1 SchZG vom Österreichischen Patentamt auf Antrag für nichtig zu erklären.
+- [OGH 17Ob6/10x](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2010/08/JJT_20100831_OGH0002_0170OB00006_10X0000_000.md) 2010-08-31: Nach § 5 Abs 1 SchZG 1996 (idF BGBl I 2007/81) ist zur Beschlussfassung und zu den sonstigen Erledigungen in Angelegenheiten von Schutzzertifikaten das Patentamt zuständig. § 5 Abs 2 SchZG 1996 sieht vor, dass über die Nichtigerklärung aus …
+- [OGH 17Ob18/08h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2008/08/JJT_20080826_OGH0002_0170OB00018_08H0000_000.md) 2008-08-26: … lärung des Patents nach § 10 Abs 2 PatV-EG möglich gewesen wäre, sei das darauf gründende Schutzzertifikat der Erstklägerin nach Art 15 Abs 1 lit c Fall 3 der VO (EG) Nr 1768/92 nichtig und nach Art 15 Abs 2 leg cit iVm § 5 Abs 1 SchZG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchZG%201996%20%C2%A75)
 
 ## § 6 SchZG 1996
@@ -49,7 +49,7 @@ Version since 2005-07-01 (BGBl. I Nr. 149/2004), [source](https://www.ris.bka.gv
 Version since 2014-01-01 (BGBl. I Nr. 126/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40152691)
 Decisions (2 of 2):
 - [OGH 17Ob6/10x](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2010/08/JJT_20100831_OGH0002_0170OB00006_10X0000_000.md) 2010-08-31 [before current version]: Zwar erfasse § 156 PatG (iVm § 7 SchZG 1996) seinem Wortlaut nach nur Verletzungsverfahren, in denen Rechteinhaber als Kläger einschritten.
-- [OGH 17Ob26/08k](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2008/09/JJT_20080923_OGH0002_0170OB00026_08K0000_000.md) 2008-09-23 [before current version]: Pantoprazol, | cites: Mit einer als „Teilverzicht gemäß § 46 Abs 2 PatG in Verbindung mit § 7 SchZG" bezeichneten Eingabe vom 15. 9. 2006 formulierte die Erstklägerin das Schutzbegehren zu Anspruch 8 des Grundpatents E 45 737 und des Schutzzertifikats SZ 22/95 neu.
+- [OGH 17Ob26/08k](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2008/09/JJT_20080923_OGH0002_0170OB00026_08K0000_000.md) 2008-09-23 [before current version]: Pantoprazol, | cites: Mit einer als „Teilverzicht gemäß § 46 Abs 2 PatG in Verbindung mit § 7 SchZG" bezeichneten Eingabe vom 15. 9. 2006 formulierte die Erstklägerin das Schutzbegehren zu Anspruch 8 des Grundpatents E 45 737 und des Schutzzertifikats SZ 22/95 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchZG%201996%20%C2%A77)
 
 ## § 8 SchZG 1996
@@ -62,7 +62,7 @@ Version since 1997-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 9. Die in diesem Bundesgesetz genannten bundesgesetzlichen Bestimmungen sind in ihrer jeweils geltenden Fassung anzuwenden.
 Version since 1997-01-11, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039255)
 Decisions (1 of 1):
-- [VwGH 2012/12/0138](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/04/JWT_2012120138_20130417X00.md) 2013-04-17: Besondere Rechtsgebiete Dienstrecht | cites: Der in Ausführung des § 9 Abs. 1 SchZG ergangene § 4 Abs. 1 NÖ SchZG lautet:Der in Ausführung des Paragraph 9, Absatz eins, SchZG ergangene Paragraph 4, Absatz eins, NÖ SchZG lautet: "§ 4 Unterrichtsstunden und Pausen (1)Absatz eins,Eine Unterrichtsstunde hat 50 Minuten zu dauern.
+- [VwGH 2012/12/0138](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/04/JWT_2012120138_20130417X00.md) 2013-04-17: Besondere Rechtsgebiete Dienstrecht | cites: Der in Ausführung des § 9 Abs. 1 SchZG ergangene § 4 Abs. 1 NÖ SchZG lautet:Der in Ausführung des Paragraph 9, Absatz eins, SchZG ergangene Paragraph 4, Absatz eins, NÖ SchZG lautet: "§ 4 Unterrichtsstunden und Pausen (1)Absatz eins,Eine …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchZG%201996%20%C2%A79)
 
 ## § 10 SchZG 1996

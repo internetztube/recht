@@ -1,6 +1,6 @@
 # Richtlinien über die Ergreifung von finanziellen Maßnahmen zur Erhaltung der Zahlungsfähigkeit und zur Überbrückung von Liquiditätsschwierigkeiten von Unternehmen im Zusammenhang mit der Ausbreitung des Erregers SARS-CoV-2 und den dadurch verursachten wirtschaftlichen Auswirkungen
 
-Ordinance, first published BGBl. II Nr. 143/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011118) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen.md)
+Ordinance, first published BGBl. II Nr. 143/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011118) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/richtlinien-ueber-die-ergreifung-von-finanziellen.md)
 
 Open the part you need:
 

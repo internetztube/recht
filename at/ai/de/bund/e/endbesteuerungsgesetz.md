@@ -1,6 +1,6 @@
 # Endbesteuerungsgesetz
 
-Federal constitutional act, first published BGBl. Nr. 11/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004762) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/endbesteuerungsgesetz.md)
+Federal constitutional act, first published BGBl. Nr. 11/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004762) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/endbesteuerungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/endbesteuerungsgesetz.md)
 
 ## § 1 Endbesteuerungsgesetz
 **ABSCHNITT I**

@@ -110,6 +110,7 @@ export const at: Country = {
   },
 
   actUrl: (level, sourceId) => `${RIS}GeltendeFassung.wxe?Abfrage=${RIS_CODE[level]}&Gesetzesnummer=${sourceId}`,
+  actUrlOn: (level, sourceId, day) => `${RIS}GeltendeFassung.wxe?Abfrage=${RIS_CODE[level]}&Gesetzesnummer=${sourceId}&FassungVom=${day}`,
   documentUrl: (level, id) => `${RIS}Dokument.wxe?Abfrage=${level === "bund" ? "Bundesnormen" : "Landesnormen"}&Dokumentnummer=${id}`,
   levelUrl: (level) => `${RIS}${level === "bund" ? "Bundesrecht" : RIS_CODE[level]}/`,
   caselawUrl(short, label) {

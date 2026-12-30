@@ -1,6 +1,6 @@
 # Druckgerätegesetz (DRUCKGERAETEGESETZ)
 
-Federal act, first published BGBl. I Nr. 161/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/druckgeraetegesetz.md)
+Federal act, first published BGBl. I Nr. 161/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009418) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/druckgeraetegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/druckgeraetegesetz.md)
 
 Open the part you need:
 

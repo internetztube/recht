@@ -1,6 +1,6 @@
 # Sozialbetreuungsberufe (SOZIALBETREUUNGSBERUFE)
 
-State law, first published LGBl. Nr. 109/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000349) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sozialbetreuungsberufe.md)
+State law, first published LGBl. Nr. 109/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000349) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sozialbetreuungsberufe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sozialbetreuungsberufe.md)
 
 ## Art. 1 SOZIALBETREUUNGSBERUFE
 **Artikel I**

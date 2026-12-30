@@ -1,6 +1,6 @@
 # Grunderwerbsteuergesetz 1987 (GrEStG 1987)
 
-Federal act, first published BGBl. Nr. 309/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004531) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grestg-1987.md)
+Federal act, first published BGBl. Nr. 309/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004531) · [earlier versions (46)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grestg-1987.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grestg-1987.md)
 
 **Enacted changes:** § 10 (new from 2027-01-01), § 11 (new from 2027-01-01), § 12 (new from 2027-01-01), § 13 (new from 2027-01-01), § 15 (new from 2027-01-01), § 16 (new from 2027-01-01)
 

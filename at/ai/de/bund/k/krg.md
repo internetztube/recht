@@ -1,6 +1,6 @@
 # Kunstrückgabegesetz (KRG)
 
-Federal act, first published BGBl. I Nr. 181/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010094) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krg.md)
+Federal act, first published BGBl. I Nr. 181/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010094) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krg.md)
 
 ## § 1 KRG
 **Rückgabefähige Gegenstände**
@@ -51,7 +51,7 @@ Version since 2009-11-24 (BGBl. I Nr. 117/2009), [source](https://www.ris.bka.gv
 - 3. Die Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse dieser Forschungstätigkeit.
 Version since 2009-11-24 (BGBl. I Nr. 117/2009), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40111551)
 Decisions (1 of 1):
-- [VwGH Ra 2015/10/0044](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/05/JWT_2015100044_20150520L00.md) 2015-05-20: Verfahrensgrundsätze außerhalb des Anwendungsbereiches des AVG VwRallg10/2 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Individuelle Normen und Parteienrechte Rechtsanspruch Antragsrecht Anfec … | cites: Aus diesem Grund besteht auch kein Recht auf Einsicht in die Akten der gemäß § 4a KRG im Vorfeld einer allfälligen Empfehlung des gemäß § 3 leg. cit. zur Beratung des Ministers eingerichteten Beirats tätig werdenden Kommission für Provenienzforschung, auf die sich der vorliegende Antrag auf Akteneinsicht bezieht.
+- [VwGH Ra 2015/10/0044](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/05/JWT_2015100044_20150520L00.md) 2015-05-20: Verfahrensgrundsätze außerhalb des Anwendungsbereiches des AVG VwRallg10/2 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 … | cites: Aus diesem Grund besteht auch kein Recht auf Einsicht in die Akten der gemäß § 4a KRG im Vorfeld einer allfälligen Empfehlung des gemäß § 3 leg. cit. zur Beratung des Ministers eingerichteten Beirats tätig werdenden Kommission für …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KRG%20%C2%A74a)
 
 ## § 4b KRG

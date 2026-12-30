@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstudiengängen und Fachhochschul-Diplomstudiengängen zu Doktoratsstudien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zulassung-von-absolventinnen-und-absolventen-von.md) (22 provisions)
 
-Ordinance, first published BGBl. II Nr. 553/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011757) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zulassung-von-absolventinnen-und-absolventen-von-20011757.md)
+Ordinance, first published BGBl. II Nr. 553/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011757) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zulassung-von-absolventinnen-und-absolventen-von-20011757.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zulassung-von-absolventinnen-und-absolventen-von-20011757.md)
 
 ## § 1 Zulassung von Absolventinnen und Absolventen von Fachhochschul-Masterstudiengängen und Fachhochschul-Diplomstudiengängen zu Doktoratsstudien
 **Unmittelbare Zulassung zu den Doktoratsstudien der technischen Wissenschaften und der Sozial- und Wirtschaftswissenschaften**

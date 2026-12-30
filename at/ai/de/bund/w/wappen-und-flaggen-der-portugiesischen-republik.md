@@ -1,6 +1,6 @@
 # Wappen und Flaggen der Portugiesischen Republik
 
-Ordinance, first published BGBl. II Nr. 4/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008205) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wappen-und-flaggen-der-portugiesischen-republik.md)
+Ordinance, first published BGBl. II Nr. 4/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008205) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wappen-und-flaggen-der-portugiesischen-republik.md)
 
 ## § 0 Wappen und Flaggen der Portugiesischen Republik
 *No text in this corpus, open it in RIS.*

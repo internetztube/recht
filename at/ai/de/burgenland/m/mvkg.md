@@ -1,6 +1,6 @@
 # Burgenländisches Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG (Bgld. MVKG)
 
-State law, first published LGBl. Nr. 16/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000326) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/mvkg.md)
+State law, first published LGBl. Nr. 16/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000326) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/mvkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/mvkg.md)
 
 Open the part you need:
 

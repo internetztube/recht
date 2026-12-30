@@ -1,6 +1,6 @@
 # Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2010)
 
-Ordinance, first published BGBl. II Nr. 338/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007496) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20007496.md)
+Ordinance, first published BGBl. II Nr. 338/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007496) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20007496.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20007496.md)
 
 ## Art. 1 Aufteilungsschlüssel in der Krankenversicherung der Pensionist/inn/en (Kalenderjahr 2010)
 Für das Kalenderjahr 2010 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionist/inn/en (Rentner/innen) auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:

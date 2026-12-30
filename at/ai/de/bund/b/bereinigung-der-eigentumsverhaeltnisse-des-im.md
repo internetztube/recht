@@ -1,6 +1,6 @@
 # Bereinigung der Eigentumsverhältnisse des im Gewahrsam des Bundesdenkmalamtes befindlichen Kunst- und Kulturgutes
 
-Federal act, first published BGBl. Nr. 294/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009305) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bereinigung-der-eigentumsverhaeltnisse-des-im.md)
+Federal act, first published BGBl. Nr. 294/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009305) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bereinigung-der-eigentumsverhaeltnisse-des-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bereinigung-der-eigentumsverhaeltnisse-des-im.md)
 
 ## § 1 Bereinigung der Eigentumsverhältnisse des im Gewahrsam des Bundesdenkmalamtes befindlichen Kunst- und Kulturgutes
 § 1. (1) Gegenstand dieses Bundesgesetzes ist die Bereinigung der Eigentumsverhältnisse an dem im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes im Gewahrsam des Bundesdenkmalamtes befindlichen Kunst- und Kulturgut (laut Anlage), dessen Eigentümer bisher nicht festgestellt werden konnten.

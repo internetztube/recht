@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Kundmachung gemäß § 16 Abs. 4 des Mietrechtsgesetzes](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-16-abs-4-des-20010315.md) (1 provisions), [Kundmachung gemäß § 16 Abs. 4 des Mietrechtsgesetzes](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-16-abs-4-des-20010316.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 570/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003018) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kundmachung-gemaess-par-16-abs-4-des.md)
+Notice, first published BGBl. Nr. 570/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003018) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-16-abs-4-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kundmachung-gemaess-par-16-abs-4-des.md)
 
 ## Art. 1 Kundmachung gemäß § 16 Abs. 4 des Mietrechtsgesetzes
 Gemäß § 16 Abs. 4 des Bundesgesetzes vom 12. November 1981, BGBl. Nr. 520, über das Mietrecht (MRG), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 68/1991, wird auf Grund der Verlautbarung des Österreichischen Statistischen Zentralamtes vom 21. Oktober 1991 kundgemacht, daß sich die im § 16 Abs. 2 MRG genannten Beträge wie folgt erhöht haben:

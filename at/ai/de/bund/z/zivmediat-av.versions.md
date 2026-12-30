@@ -1,0 +1,10 @@
+# Zivilrechts-Mediations-Ausbildungsverordnung: earlier versions
+
+[ZivMediat-AV, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zivmediat-av.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003180&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2004-01-23 (BGBl. II Nr. 47/2004): [ZivMediat-AV as it stood](https://raw.githubusercontent.com/internetztube/recht/3d053a436ee7d0bb9ec528b648b325c76cabed5a/at/law/de/bund/z/zivmediat-av.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

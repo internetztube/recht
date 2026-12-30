@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called EisBG. That is [Eisenbahngesetz 1957](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbg.md) (388 provisions); this file has 56.
 
-Federal act, first published RGBl. Nr. 70/1874. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eisenbahnbuchgesetz.md)
+Federal act, first published RGBl. Nr. 70/1874. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011186) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisenbahnbuchgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eisenbahnbuchgesetz.md)
 
 Open the part you need:
 

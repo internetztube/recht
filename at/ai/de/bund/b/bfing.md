@@ -1,6 +1,6 @@
 # Bundesfinanzierungsgesetz (BFinG)
 
-Federal act, first published BGBl. Nr. 763/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004716) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bfing.md)
+Federal act, first published BGBl. Nr. 763/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004716) · [earlier versions (32)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bfing.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bfing.md)
 
 Open the part you need:
 

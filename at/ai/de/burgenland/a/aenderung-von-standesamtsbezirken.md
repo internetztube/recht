@@ -1,6 +1,6 @@
 # Änderung von Standesamtsbezirken (AENDERUNG-VON-STANDESAMTSBEZIRKEN)
 
-State law, first published LGBl. Nr. 49/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000089) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-von-standesamtsbezirken.md)
+State law, first published LGBl. Nr. 49/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000089) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-von-standesamtsbezirken.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-von-standesamtsbezirken.md)
 
 ## § 1 AENDERUNG-VON-STANDESAMTSBEZIRKEN
 **§ 1**

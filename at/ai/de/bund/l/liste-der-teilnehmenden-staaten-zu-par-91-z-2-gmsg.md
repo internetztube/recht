@@ -1,6 +1,6 @@
 # Liste der teilnehmenden Staaten zu § 91 Z 2 GMSG
 
-Ordinance, first published BGBl. II Nr. 64/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013126) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/liste-der-teilnehmenden-staaten-zu-par-91-z-2-gmsg.md)
+Ordinance, first published BGBl. II Nr. 64/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013126) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/liste-der-teilnehmenden-staaten-zu-par-91-z-2-gmsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/liste-der-teilnehmenden-staaten-zu-par-91-z-2-gmsg.md)
 
 ## § 1 Liste der teilnehmenden Staaten zu § 91 Z 2 GMSG
 § 1. Die folgenden Staaten sind zum Zeitpunkt 31. Jänner 2026 als teilnehmende Staaten im Sinne des § 91 Z 2 GMSG anzusehen:

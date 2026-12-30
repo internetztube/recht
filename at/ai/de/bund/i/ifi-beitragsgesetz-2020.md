@@ -1,6 +1,6 @@
 # IFI-Beitragsgesetz 2020
 
-Federal act, first published BGBl. I Nr. 121/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ifi-beitragsgesetz-2020.md)
+Federal act, first published BGBl. I Nr. 121/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011377) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ifi-beitragsgesetz-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ifi-beitragsgesetz-2020.md)
 
 ## § 1 IFI-Beitragsgesetz 2020
 § 1. Der Bund übernimmt im Rahmen der Kapitalerhöhung der siebenten allgemeinen Kapitalerhöhung der Afrikanischen Entwicklungsbank (AfEBGCI VII) 35 851 zusätzliche Kapitalanteile in Höhe von je 10 000 Rechnungseinheiten (RE = Sonderziehungsrechte, SZR)

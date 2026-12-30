@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliches Bundesschulgesetz
 
-Federal act, first published BGBl. Nr. 175/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009289) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/land-und-forstwirtschaftliches-bundesschulgesetz.md)
+Federal act, first published BGBl. Nr. 175/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009289) · [earlier versions (69)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/land-und-forstwirtschaftliches-bundesschulgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/land-und-forstwirtschaftliches-bundesschulgesetz.md)
 
 **Enacted changes:** § 5 (new from 2027-08-01)
 

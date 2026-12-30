@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called BSPV. That is [Bergbau-Sprengverordnung](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bspv.md) (16 provisions); this file has 10.
 
-Ordinance, first published BGBl. II Nr. 70/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mitwirkung-am-betrieb-des-buergerserviceportals.md)
+Ordinance, first published BGBl. II Nr. 70/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006684) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mitwirkung-am-betrieb-des-buergerserviceportals.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mitwirkung-am-betrieb-des-buergerserviceportals.md)
 
 ## § 1 BSPV
 **1. Abschnitt**

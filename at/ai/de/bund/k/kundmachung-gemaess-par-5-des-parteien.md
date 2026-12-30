@@ -1,6 +1,6 @@
 # Kundmachung gemäß § 5 des Parteien-Förderungsgesetzes 2012
 
-Notice, first published BGBl. II Nr. 54/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kundmachung-gemaess-par-5-des-parteien.md)
+Notice, first published BGBl. II Nr. 54/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010163) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-gemaess-par-5-des-parteien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kundmachung-gemaess-par-5-des-parteien.md)
 
 ## Art. 1 Kundmachung gemäß § 5 des Parteien-Förderungsgesetzes 2012
 Entsprechend der durch § 5 des Bundesgesetzes über Förderungen des Bundes für politische Parteien, BGBl. I Nr. 57/2012, nach derzeit geltender Rechtslage auferlegten Verpflichtung wird kundgemacht, dass sich die in § 1 Abs. 2 und 3 sowie § 2 Abs. 2 PartFörG genannten Beträge infolge der von der Bundesanstalt Statistik Österreich am 23. Februar 2018 verlautbarten Indexzahl kraft Gesetzes wie folgt erhöht haben:

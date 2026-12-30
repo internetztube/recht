@@ -1,6 +1,6 @@
 # Sammlungsgegenstände von überregionaler Bedeutung im Sinne des § 4a EStG 1988
 
-Ordinance, first published BGBl. II Nr. 34/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009798) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sammlungsgegenstaende-von-ueberregionaler.md)
+Ordinance, first published BGBl. II Nr. 34/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009798) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sammlungsgegenstaende-von-ueberregionaler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sammlungsgegenstaende-von-ueberregionaler.md)
 
 ## § 1 Sammlungsgegenstände von überregionaler Bedeutung im Sinne des § 4a EStG 1988
 § 1. Sammlungsgegenstände sind in geschichtlicher, künstlerischer oder sonstiger kultureller Hinsicht von überregionaler Bedeutung, wenn sie durch ihre Einzigartigkeit, Besonderheit oder Vielfalt der Sammlung einen besonderen Stellenwert verleihen oder als Grundlage eines spezifischen Alleinstellungsmerkmals fungieren. Ob dies zutrifft, ist insbesondere nach folgenden Kriterien zu beurteilen:

@@ -1,6 +1,6 @@
 # Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 
-Ordinance, first published LGVBlTir. Nr. 77/1922. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010188) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-das-statut-der-ziller.md)
+Ordinance, first published LGVBlTir. Nr. 77/1922. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010188) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-das-statut-der-ziller.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-das-statut-der-ziller.md)
 
 ## § 1 Verordnung über das Statut der Ziller-Regulierungs-Genossenschaft
 **Statut der Ziller-Regulierungs-Genossenschaft in Mayrhofen**

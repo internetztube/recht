@@ -1,6 +1,6 @@
 # Besondere Marktstützungsmaßnahme im Milchsektor
 
-Ordinance, first published BGBl. II Nr. 129/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006758) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/besondere-marktstuetzungsmassnahme-im-milchsektor.md)
+Ordinance, first published BGBl. II Nr. 129/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006758) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/besondere-marktstuetzungsmassnahme-im-milchsektor.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/besondere-marktstuetzungsmassnahme-im-milchsektor.md)
 
 ## § 1 Besondere Marktstützungsmaßnahme im Milchsektor
 **Allgemeine Vorschriften**

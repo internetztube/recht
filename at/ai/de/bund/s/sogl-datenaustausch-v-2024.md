@@ -1,6 +1,6 @@
 # SOGL Datenaustausch-V 2024
 
-Ordinance, first published BGBl. II Nr. 267/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012698) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sogl-datenaustausch-v-2024.md)
+Ordinance, first published BGBl. II Nr. 267/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012698) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sogl-datenaustausch-v-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sogl-datenaustausch-v-2024.md)
 
 **Enacted changes:** § 1 (until 2029-11-30), § 2 (until 2029-11-30), § 3 (until 2029-11-30), § 4 (until 2029-11-30), § 5 (until 2029-11-30), § 6 (until 2029-11-30), § 7 (until 2029-11-30), § 8 (until 2029-11-30), § 9 (until 2029-11-30), § 10 (until 2029-11-30), § 11 (until 2029-11-30), § 12 (until 2029-11-30), Anl. 1 (until 2029-11-30), Anl. 1a (until 2029-11-30)
 

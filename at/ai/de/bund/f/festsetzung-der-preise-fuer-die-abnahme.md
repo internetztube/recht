@@ -1,6 +1,6 @@
 # Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 
-Ordinance, first published BGBl. II Nr. 508/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002389) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-preise-fuer-die-abnahme.md)
+Ordinance, first published BGBl. II Nr. 508/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002389) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-preise-fuer-die-abnahme.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-preise-fuer-die-abnahme.md)
 
 ## § 1 Festsetzung der Preise für die Abnahme elektrischer Energie aus Ökostromanlagen
 **Allgemeine Bestimmungen**

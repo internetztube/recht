@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet der Neubruchlacke in der Katastralgemeinde Apelton (VOLLNATURSCHUTZGEBIET-GEBIET-DER-NEUBRUCHLACKE-I)
 
-State law, first published LGBl. Nr. 10/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000540) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-neubruchlacke-i.md)
+State law, first published LGBl. Nr. 10/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000540) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-neubruchlacke-i.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-neubruchlacke-i.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DER-NEUBRUCHLACKE-I
 **§ 1**

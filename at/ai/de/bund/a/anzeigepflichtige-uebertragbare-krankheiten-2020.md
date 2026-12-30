@@ -1,6 +1,6 @@
 # Anzeigepflichtige übertragbare Krankheiten 2020
 
-Ordinance, first published BGBl. II Nr. 15/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010897) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anzeigepflichtige-uebertragbare-krankheiten-2020.md)
+Ordinance, first published BGBl. II Nr. 15/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010897) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anzeigepflichtige-uebertragbare-krankheiten-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anzeigepflichtige-uebertragbare-krankheiten-2020.md)
 
 **Enacted changes:** § 1 (new from 2027-01-01)
 

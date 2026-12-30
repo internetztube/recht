@@ -1,6 +1,6 @@
 # VfGH - Gesetzwidrigkeit von Verordnungen des Gemeinderates der Marktgemeinde Unterfrauenhaid - Kanalbenützungsgebühr (VFGH-GESETZWIDRIGKEIT-VON-VERORDNUNGEN)
 
-State law, first published LGBl. Nr. 60/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vfgh-gesetzwidrigkeit-von-verordnungen.md)
+State law, first published LGBl. Nr. 60/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001377) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vfgh-gesetzwidrigkeit-von-verordnungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vfgh-gesetzwidrigkeit-von-verordnungen.md)
 
 ## Art. 1 VFGH-GESETZWIDRIGKEIT-VON-VERORDNUNGEN
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Juni 2022, V 124/2021-10, V 132/2021-9, ausgesprochen:

@@ -1,6 +1,6 @@
 # Aufhebung von Rechtsvorschriften der Österreichischen Notariatskammer und der Notariatskammer für Steiermark durch den Verfassungsgerichtshof
 
-Notice, first published BGBl. II Nr. 72/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005713) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-von-rechtsvorschriften-der.md)
+Notice, first published BGBl. II Nr. 72/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005713) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-von-rechtsvorschriften-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-von-rechtsvorschriften-der.md)
 
 ## Art. 1 Aufhebung von Rechtsvorschriften der Österreichischen Notariatskammer und der Notariatskammer für Steiermark durch den Verfassungsgerichtshof
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Dezember 2007, V 56 – 58, 61, 63 – 65/07-6, zugestellt der Bundesministerin für Justiz am 1. Februar 2008, ausgesprochen, dass als gesetzwidrig aufgehoben werden:

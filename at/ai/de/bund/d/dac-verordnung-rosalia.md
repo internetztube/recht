@@ -1,6 +1,6 @@
 # DAC-Verordnung „Rosalia“
 
-Ordinance, first published BGBl. II Nr. 59/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-rosalia.md)
+Ordinance, first published BGBl. II Nr. 59/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010167) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-rosalia.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-rosalia.md)
 
 ## § 1 DAC-Verordnung „Rosalia“
 § 1. Der politische Bezirk Mattersburg bildet das Weinbaugebiet Rosalia.

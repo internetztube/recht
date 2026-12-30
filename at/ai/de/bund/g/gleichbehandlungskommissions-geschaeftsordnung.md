@@ -1,6 +1,6 @@
 # Gleichbehandlungskommissions-Geschäftsordnung
 
-Ordinance, first published BGBl. II Nr. 396/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003659) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichbehandlungskommissions-geschaeftsordnung.md)
+Ordinance, first published BGBl. II Nr. 396/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003659) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichbehandlungskommissions-geschaeftsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichbehandlungskommissions-geschaeftsordnung.md)
 
 ## § 1 Gleichbehandlungskommissions-Geschäftsordnung
 **Vorsitz der Senate I – III**
@@ -40,7 +40,7 @@ Version since 2013-09-20 (BGBl. II Nr. 275/2013), [source](https://www.ris.bka.g
 § 5. Die Sitzungen des Senates sind nicht öffentlich.
 Version since 2011-03-29 (BGBl. II Nr. 102/2011), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40127772)
 Decisions (1 of 1):
-- [VwGH 2011/03/0063](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/03/JWT_2011030063_20110317X00.md) 2011-03-17 [before current version]: Einhaltung der Formvorschriften Offenbare Unzuständigkeit des VwGH Mangelnder Bescheidcharakter Bescheidbegriff Allgemein Bescheidcharakter Bescheidbegriff Individuelle Normen und Parteienrechte Rechtsanspruch Antragsrecht Anfechtungsrecht  … | cites: … i der Vernehmung aller Auskunftspersonen anwesend zu sein, kann auf Grund der Vertraulichkeit und Nichtöffentlichkeit der Senatssitzungen gemäß §14 Abs. 4 GBK/GAW-Gesetz (BGBl. I Nr. 66/2004 idF BGBl. I Nr. 98/2008) und § 5 der Gleichbehandlungskommissions-Geschäftsordnung (GBK-GO, BGBl. II Nr. 396/2004) nicht entsprochen werden.
+- [VwGH 2011/03/0063](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/03/JWT_2011030063_20110317X00.md) 2011-03-17 [before current version]: Einhaltung der Formvorschriften Offenbare Unzuständigkeit des VwGH Mangelnder Bescheidcharakter Bescheidbegriff Allgemein Bescheidcharakter Bescheidbegriff Individuelle Normen und … | cites: … i der Vernehmung aller Auskunftspersonen anwesend zu sein, kann auf Grund der Vertraulichkeit und Nichtöffentlichkeit der Senatssitzungen gemäß §14 Abs. 4 GBK/GAW-Gesetz (BGBl. I Nr. 66/2004 idF BGBl. I Nr. 98/2008) und § 5 der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Gleichbehandlungskommissions-Gesch%C3%A4ftsordnung%20%C2%A75)
 
 ## § 6 Gleichbehandlungskommissions-Geschäftsordnung

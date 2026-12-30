@@ -1,6 +1,6 @@
 # Freie Medizinprodukteverordnung
 
-Ordinance, first published BGBl. II Nr. 355/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003569) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freie-medizinprodukteverordnung.md)
+Ordinance, first published BGBl. II Nr. 355/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003569) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freie-medizinprodukteverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freie-medizinprodukteverordnung.md)
 
 ## § 1 Freie Medizinprodukteverordnung
 § 1. Der Handel mit den im Folgenden aufgezählten Medizinprodukten zur Eigenanwendung ist unbeschadet der Rechte sonstiger gesetzlich zum Verkauf von Medizinprodukten Berechtigter dem reglementierten Gewerbe des Handels mit Medizinprodukten (Teil des reglementierten Gewerbes gemäß § 94 Z 33 GewO 1994) nicht vorbehalten:

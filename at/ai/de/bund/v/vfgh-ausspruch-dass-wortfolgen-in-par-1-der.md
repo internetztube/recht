@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass Wortfolgen in § 1 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
 
-Notice, first published BGBl. II Nr. 184/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011528) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-1-der.md)
+Notice, first published BGBl. II Nr. 184/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011528) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-1-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-1-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass Wortfolgen in § 1 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 9. März 2021, V 530/2020-11, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 23. März 2021, zu Recht erkannt:

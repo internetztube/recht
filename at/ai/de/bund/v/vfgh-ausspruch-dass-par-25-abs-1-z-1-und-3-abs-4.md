@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 25 Abs. 1 Z 1 und 3, Abs. 4 und Abs. 12 des Elektrizitätswirtschafts- und -organisationsgesetzes – ElWOG verfassungswidrig waren
 
-Notice, first published BGBl. I Nr. 88/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007465) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-25-abs-1-z-1-und-3-abs-4.md)
+Notice, first published BGBl. I Nr. 88/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007465) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-25-abs-1-z-1-und-3-abs-4.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-25-abs-1-z-1-und-3-abs-4.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 25 Abs. 1 Z 1 und 3, Abs. 4 und Abs. 12 des Elektrizitätswirtschafts- und -organisationsgesetzes – ElWOG verfassungswidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 21. Juni 2011, G 35/1111, dem Bundeskanzler zugestellt am 7. September 2011, zu Recht erkannt:

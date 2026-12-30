@@ -1,6 +1,6 @@
 # Burgenländische Kartoffelzystennematodenverordnung (KARTOFFELZYSTENNEMATODENVERORDNUNG)
 
-State law, first published LGBl. Nr. 45/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000793) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kartoffelzystennematodenverordnung.md)
+State law, first published LGBl. Nr. 45/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000793) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kartoffelzystennematodenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kartoffelzystennematodenverordnung.md)
 
 ## § 1 KARTOFFELZYSTENNEMATODENVERORDNUNG
 **§ 1**

@@ -1,6 +1,6 @@
 # Zeichen, Registrierungsausschluß - WHO
 
-Ordinance, first published BGBl. Nr. 83/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001913) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-registrierungsausschluss-who.md)
+Ordinance, first published BGBl. Nr. 83/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001913) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-registrierungsausschluss-who.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-registrierungsausschluss-who.md)
 
 ## § 1 Zeichen, Registrierungsausschluß - WHO
 § 1. Auf Grund des § 3 Abs. 1 Z 1 lit. d des Markenschutzgesetzes 1953, BGBl. Nr. 38/1953, werden folgende Zeichen der Weltgesundheitsorganisation von der Registrierung nach dem Markenschutzgesetz ausgeschlossen:

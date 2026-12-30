@@ -1,6 +1,6 @@
 # Wiedererrichtung der Ortsgemeinde Kaisersteinbruch (WIEDERERRICHTUNG-DER-ORTSGEMEINDE-KAISERSTEINBRU)
 
-State law, first published LGBl. Nr. 1/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001026) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/wiedererrichtung-der-ortsgemeinde-kaisersteinbru.md)
+State law, first published LGBl. Nr. 1/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001026) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/wiedererrichtung-der-ortsgemeinde-kaisersteinbru.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/wiedererrichtung-der-ortsgemeinde-kaisersteinbru.md)
 
 ## § 1 WIEDERERRICHTUNG-DER-ORTSGEMEINDE-KAISERSTEINBRU
 **§ 1**

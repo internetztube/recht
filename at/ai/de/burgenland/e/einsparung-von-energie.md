@@ -1,6 +1,6 @@
 # Einsparung von Energie (EINSPARUNG-VON-ENERGIE)
 
-State law, first published LGBl. Nr. 55/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000412) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einsparung-von-energie.md)
+State law, first published LGBl. Nr. 55/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000412) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einsparung-von-energie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einsparung-von-energie.md)
 
 ## Art. 1 EINSPARUNG-VON-ENERGIE
 1. Abschnitt

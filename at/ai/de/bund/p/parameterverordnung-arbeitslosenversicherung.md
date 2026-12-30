@@ -1,6 +1,6 @@
 # Parameterverordnung – Arbeitslosenversicherung
 
-Ordinance, first published BGBl. II Nr. 327/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008005) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/parameterverordnung-arbeitslosenversicherung.md)
+Ordinance, first published BGBl. II Nr. 327/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008005) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/parameterverordnung-arbeitslosenversicherung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/parameterverordnung-arbeitslosenversicherung.md)
 
 ## § 1 Parameterverordnung – Arbeitslosenversicherung
 § 1. (1) Die Summe der Auszahlungen für Leistungen nach § 6 Abs. 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609/1977, und die Auszahlungen für Versicherungen, die Beziehern dieser Leistungen gewährt werden, werden als Parameter für den variablen Bereich der gesetzlichen Arbeitslosenversicherung (§ 1 Z 2 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) festgelegt.

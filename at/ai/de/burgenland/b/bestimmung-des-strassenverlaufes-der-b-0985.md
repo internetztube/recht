@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 61a Pullendorfer Straße (BESTIMMUNG-DES-STRASSENVERLAUFES-DER-B-0985)
 
-State law, first published LGBl. Nr. 16/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000985) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b-0985.md)
+State law, first published LGBl. Nr. 16/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000985) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b-0985.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b-0985.md)
 
 ## § 1 BESTIMMUNG-DES-STRASSENVERLAUFES-DER-B-0985
 **§ 1**

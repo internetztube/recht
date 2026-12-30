@@ -1,6 +1,6 @@
 # BMKÖS-Datenaufbewahrungsverordnung (BMKÖS-DAV)
 
-Ordinance, first published BGBl. II Nr. 388/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011653) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bmkoes-dav.md)
+Ordinance, first published BGBl. II Nr. 388/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011653) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmkoes-dav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bmkoes-dav.md)
 
 ## § 1 BMKÖS-DAV
 **Gegenstand**

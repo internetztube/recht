@@ -1,6 +1,6 @@
 # Zeichnung von zusätzlichen Kapitalanteilen bei der Asiatischen Entwicklungsbank
 
-Federal act, first published BGBl. Nr. 149/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004112) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichnung-von-zusaetzlichen-kapitalanteilen-bei.md)
+Federal act, first published BGBl. Nr. 149/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004112) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichnung-von-zusaetzlichen-kapitalanteilen-bei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichnung-von-zusaetzlichen-kapitalanteilen-bei.md)
 
 ## § 1 Zeichnung von zusätzlichen Kapitalanteilen bei der Asiatischen Entwicklungsbank
 § 1. Der Bundespräsident oder ein von ihm hiezu bevollmächtigter Vertreter wird ermächtigt, namens der Republik Österreich bei der Asiatischen Entwicklungsbank zusätzliche Kapitalanteile in Höhe von 7,500.000 US-Dollar mit dem Gewicht und Feingehalt vom 31. Jänner 1966 zu zeichnen.

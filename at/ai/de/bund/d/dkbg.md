@@ -1,6 +1,6 @@
 # Dampfkesselbetriebsgesetz (DKBG)
 
-Federal act, first published BGBl. Nr. 212/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012138) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dkbg.md)
+Federal act, first published BGBl. Nr. 212/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012138) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dkbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dkbg.md)
 
 ## § 1 DKBG
 **Geltungsbereich**

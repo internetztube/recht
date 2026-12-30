@@ -1,6 +1,6 @@
 # Maschinen – Inverkehrbringungs- und NotifizierungsG (MING)
 
-Federal act, first published BGBl. I Nr. 77/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009219) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/ming.md)
+Federal act, first published BGBl. I Nr. 77/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009219) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/ming.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/ming.md)
 
 ## § 1 MING
 **1. Allgemeine Bestimmungen**
@@ -74,7 +74,7 @@ Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv
 (13) Über die durchgeführten und geplanten Aktivitäten, insbesondere im Hinblick auf die Erfüllung ihrer Aufgaben nach diesem Paragrafen hat die Marktüberwachungsbehörde jährlich einen Tätigkeitsbericht an die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft zu übermitteln.
 Version since 2022-12-28 (BGBl. I Nr. 204/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40248257)
 Decisions (1 of 1):
-- [VwGH Ra 2025/04/0145](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/08/JWT_2025040145_20260818L00.md) 2026-08-18: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Individuelle Normen und Parteienrechte Auslegung von Bescheiden und von Parteierklärungen VwRall … | cites: Der Revisionswerber sei jedoch Marktüberwachungsbehörde und zur Erlassung von Maßnahmen gemäß § 338 Abs. 9 GewO 1994 in Verbindung mit § 7 Abs. 3 MING befugt.
+- [VwGH Ra 2025/04/0145](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/08/JWT_2025040145_20260818L00.md) 2026-08-18: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Individuelle Normen und … | cites: Der Revisionswerber sei jedoch Marktüberwachungsbehörde und zur Erlassung von Maßnahmen gemäß § 338 Abs. 9 GewO 1994 in Verbindung mit § 7 Abs. 3 MING befugt.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MING%20%C2%A77)
 
 ## § 10 MING

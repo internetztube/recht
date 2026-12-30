@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Umgliederung einer Kirchengemeinde in Superintendenz
 
-Notice, first published BGBl. II Nr. 296/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002767) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20002767.md)
+Notice, first published BGBl. II Nr. 296/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002767) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20002767.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20002767.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Umgliederung einer Kirchengemeinde in Superintendenz
 - 1. Die Evangelische Tochtergemeinde Gleisdorf, zugehörig zur Evangelischen Pfarrgemeinde A.u.H.B. Weiz, wurde mit Wirkung vom 13. Juni 2000 in die selbständige Evangelische Pfarrgemeinde A.u.H.B. Gleisdorf umgewandelt. Gemäß § 4 Abs. 1 des Bundesgesetzes vom 6. Juli 1961, BGBl. Nr. 182, über äußere Rechtsverhältnisse der Evangelischen Kirche genießt sie die Stellung einer Körperschaft des öffentlichen Rechts.

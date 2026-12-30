@@ -1,6 +1,6 @@
 # Aufstellung von Durchschnittssätzen für Werbungskosten
 
-Ordinance, first published BGBl. II Nr. 382/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001618) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer.md)
+Ordinance, first published BGBl. II Nr. 382/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001618) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufstellung-von-durchschnittssaetzen-fuer.md)
 
 ## § 1 Aufstellung von Durchschnittssätzen für Werbungskosten
 § 1. Für nachstehend genannte Gruppen von Steuerpflichtigen werden nach den jeweiligen Erfahrungen der Praxis anstelle des Werbungskostenpauschbetrages gemäß § 16 Abs. 3 EStG 1988 folgende Werbungskosten auf die Dauer des aufrechten Dienstverhältnisses festgelegt:

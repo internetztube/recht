@@ -1,6 +1,6 @@
 # Studienstandortverordnung Technische Universität Graz
 
-Ordinance, first published BGBl. II Nr. 181/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001313) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-technische-universitaet.md)
+Ordinance, first published BGBl. II Nr. 181/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001313) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-technische-universitaet.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-technische-universitaet.md)
 
 ## § 1 Studienstandortverordnung Technische Universität Graz
 § 1. An der Technischen Universität Graz werden eingerichtet:

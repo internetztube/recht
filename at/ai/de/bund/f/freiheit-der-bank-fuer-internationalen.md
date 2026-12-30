@@ -1,6 +1,6 @@
 # Freiheit der Bank für Internationalen Zahlungsausgleich in Basel von Zwangsmaßnahmen
 
-Federal act, first published BGBl. II Nr. 129/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000179) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freiheit-der-bank-fuer-internationalen.md)
+Federal act, first published BGBl. II Nr. 129/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000179) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freiheit-der-bank-fuer-internationalen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freiheit-der-bank-fuer-internationalen.md)
 
 ## § 1 Freiheit der Bank für Internationalen Zahlungsausgleich in Basel von Zwangsmaßnahmen
 § 1. Die Bank für Internationalen Zahlungsausgleich, ihr Eigentum, ihre Aktiven sowie alle Einlagen und anderen ihr anvertrauten Werte sind in Friedens- und Kriegszeiten von allen beschränkenden Maßnahmen, wie Enteignung, Requirierung, Beschlagnahme oder Einziehung, Repressalien, Verbot oder Beschränkung in der Gold- oder Devisenausfuhr und von allen anderen ähnlichen Eingriffen, ausgenommen.

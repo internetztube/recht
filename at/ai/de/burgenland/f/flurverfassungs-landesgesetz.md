@@ -1,6 +1,6 @@
 # Flurverfassungs-Landesgesetz (FLURVERFASSUNGS-LANDESGESETZ)
 
-State law, first published LGBl. Nr. 40/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000082) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/flurverfassungs-landesgesetz.md)
+State law, first published LGBl. Nr. 40/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000082) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flurverfassungs-landesgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/flurverfassungs-landesgesetz.md)
 
 Open the part you need:
 

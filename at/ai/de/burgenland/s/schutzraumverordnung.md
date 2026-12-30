@@ -1,6 +1,6 @@
 # Bgld. Schutzraumverordnung (SCHUTZRAUMVERORDNUNG)
 
-State law, first published LGBl. Nr. 27/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000177) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schutzraumverordnung.md)
+State law, first published LGBl. Nr. 27/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000177) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzraumverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schutzraumverordnung.md)
 
 Open the part you need:
 

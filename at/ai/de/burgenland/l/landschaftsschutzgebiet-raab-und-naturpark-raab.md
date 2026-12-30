@@ -1,6 +1,6 @@
 # Landschaftsschutzgebiet Raab und Naturpark Raab (LANDSCHAFTSSCHUTZGEBIET-RAAB-UND-NATURPARK-RAAB)
 
-State law, first published LGBl. Nr. 68/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000478) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzgebiet-raab-und-naturpark-raab.md)
+State law, first published LGBl. Nr. 68/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000478) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzgebiet-raab-und-naturpark-raab.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzgebiet-raab-und-naturpark-raab.md)
 
 ## § 1 LANDSCHAFTSSCHUTZGEBIET-RAAB-UND-NATURPARK-RAAB
 **§ 1**

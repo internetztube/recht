@@ -1,6 +1,6 @@
 # Einrichtung eines Registers zur Qualitätssicherung bei der Behandlung von primären malignen Lungen- und Pleuratumoren
 
-Ordinance, first published BGBl. II Nr. 436/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006104) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-eines-registers-zur-qualitaetssicherung-bei-der-behandlung-von-prima.md)
+Ordinance, first published BGBl. II Nr. 436/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006104) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-eines-registers-zur-qualitaetssicherung-bei-der-behandlung-von-prima.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-eines-registers-zur-qualitaetssicherung-bei-der-behandlung-von-prima.md)
 
 ## § 1 Einrichtung eines Registers zur Qualitätssicherung bei der Behandlung von primären malignen Lungen- und Pleuratumoren
 § 1. (1) Durch diese Verordnung wird ein Register für die Qualitätssicherung bei der Behandlung von primären malignen Lungen- und Pleuratumoren eingerichtet.

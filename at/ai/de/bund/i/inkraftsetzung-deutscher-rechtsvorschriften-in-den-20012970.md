@@ -2,7 +2,7 @@
 
 > NOTE: 3 other acts carry the same title; make sure this is the one you need: [Inkraftsetzung deutscher Rechtsvorschriften in den Gemeinden Mittelberg und Jungholz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inkraftsetzung-deutscher-rechtsvorschriften-in-den.md) (4 provisions), [Inkraftsetzung deutscher Rechtsvorschriften in den Gemeinden Mittelberg und Jungholz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inkraftsetzung-deutscher-rechtsvorschriften-in-den-20012521.md) (10 provisions), [Inkraftsetzung deutscher Rechtsvorschriften in den Gemeinden Mittelberg und Jungholz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inkraftsetzung-deutscher-rechtsvorschriften-in-den-20013092.md) (4 provisions)
 
-Notice, first published BGBl. III Nr. 147/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012970) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inkraftsetzung-deutscher-rechtsvorschriften-in-den-20012970.md)
+Notice, first published BGBl. III Nr. 147/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012970) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inkraftsetzung-deutscher-rechtsvorschriften-in-den-20012970.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inkraftsetzung-deutscher-rechtsvorschriften-in-den-20012970.md)
 
 ## Art. 1 Inkraftsetzung deutscher Rechtsvorschriften in den Gemeinden Mittelberg und Jungholz
 **Artikel 1**

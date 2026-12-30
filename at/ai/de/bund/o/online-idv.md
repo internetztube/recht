@@ -1,6 +1,6 @@
 # Online-Identifikationsverordnung (Online-IDV)
 
-Ordinance, first published BGBl. II Nr. 5/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009774) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/online-idv.md)
+Ordinance, first published BGBl. II Nr. 5/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009774) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/online-idv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/online-idv.md)
 
 ## § 1 Online-IDV
 **1. Teil**

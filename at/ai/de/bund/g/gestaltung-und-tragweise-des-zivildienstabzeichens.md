@@ -1,6 +1,6 @@
 # Gestaltung und Tragweise des Zivildienstabzeichens für Zivildienstleistende
 
-Ordinance, first published BGBl. II Nr. 340/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006972) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gestaltung-und-tragweise-des-zivildienstabzeichens.md)
+Ordinance, first published BGBl. II Nr. 340/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006972) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gestaltung-und-tragweise-des-zivildienstabzeichens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gestaltung-und-tragweise-des-zivildienstabzeichens.md)
 
 ## § 1 Gestaltung und Tragweise des Zivildienstabzeichens für Zivildienstleistende
 **Ausstellung und Ausfolgung**

@@ -1,6 +1,6 @@
 # Geltendmachung von Ersatzansprüchen gegen den Bund auf Grund des Amtshaftungsgesetzes
 
-Ordinance, first published BGBl. Nr. 45/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000226) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geltendmachung-von-ersatzanspruechen-gegen-den.md)
+Ordinance, first published BGBl. Nr. 45/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000226) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geltendmachung-von-ersatzanspruechen-gegen-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geltendmachung-von-ersatzanspruechen-gegen-den.md)
 
 ## § 1 Geltendmachung von Ersatzansprüchen gegen den Bund auf Grund des Amtshaftungsgesetzes
 § 1. (1) Beabsichtigt ein Geschädigter auf Grund des Bundesgesetzes vom 18. Dezember 1948, B. G. Bl. Nr. 20/1949, womit die Haftung des Bundes, der Länder, der Bezirke, der Gemeinden und der sonstigen Körperschaften und Anstalten des öffentlichen Rechts für den in Vollziehung der Gesetze zugefügten Schaden geregelt wird (Amtshaftungsgesetz), einen Ersatzanspruch gegen den Bund geltend zu machen, so hat er die im § 8 dieses Bundesgesetzes vorgesehene schriftliche Aufforderung zur Anerkennung des Ersatzanspruches an die Finanzprokuratur zu richten.

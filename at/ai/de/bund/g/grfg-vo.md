@@ -1,6 +1,6 @@
 # Verwendung der Mittel der Gesundheitsreformfonds (GRFG-VO)
 
-Ordinance, first published BGBl. II Nr. 69/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grfg-vo.md)
+Ordinance, first published BGBl. II Nr. 69/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013129) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grfg-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grfg-vo.md)
 
 ## § 1 GRFG-VO
 **Organisatorische Rahmenbedingungen**

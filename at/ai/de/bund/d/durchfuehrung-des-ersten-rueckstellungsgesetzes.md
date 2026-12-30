@@ -1,6 +1,6 @@
 # Durchführung des Ersten Rückstellungsgesetzes
 
-Ordinance, first published BGBl. Nr. 167/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000696) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-ersten-rueckstellungsgesetzes.md)
+Ordinance, first published BGBl. Nr. 167/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000696) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-ersten-rueckstellungsgesetzes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-ersten-rueckstellungsgesetzes.md)
 
 ## § 1 Durchführung des Ersten Rückstellungsgesetzes
 § 1. Anläßlich der Rückstellung sind nicht nur die nach dem 27. April 1945 aufgelaufenen, sondern auch die aus früherer Zeit herrührenden Erträgnisse (entstandenen Guthaben) auszufolgen, soweit sie noch im Inland vorhanden sind. Dies gilt auch für Beträge, die nach dem 27. April 1945 an eine öffentliche Kasse abgeführt wurden.

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „850 Jahre Benediktinerabtei St. Georgenberg-Fiecht“
 
-Federal act, first published BGBl. Nr. 172/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004587) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-850.md)
+Federal act, first published BGBl. Nr. 172/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004587) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-850.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-850.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „850 Jahre Benediktinerabtei St. Georgenberg-Fiecht“
 § 1. Aus Anlaß des 850-Jahr-Jubiläums der Benediktinerabtei St. Georgenberg-Fiecht werden ab 14. April 1988 Scheidemünzen zu 500 Schilling ausgegeben.

@@ -1,6 +1,6 @@
 # Sportstättenschutzgesetz
 
-Federal act, first published BGBl. I Nr. 113/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009738) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sportstaettenschutzgesetz.md)
+Federal act, first published BGBl. I Nr. 113/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009738) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sportstaettenschutzgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sportstaettenschutzgesetz.md)
 
 ## § 1 Sportstättenschutzgesetz
 § 1. (1) Dieses Bundesgesetz ist auf Grundflächen, die von Gebietskörperschaften zum Zweck einer im Interesse der Allgemeinheit liegenden Sportausübung an Personen im Rahmen ihrer gemeinnützigen Tätigkeit (§§ 35 und 36 BAO) am 31. Dezember 1988 drei Jahre oder länger vermietet waren, anzuwenden. In den Anwendungsbereich dieses Bundesgesetzes fallen nicht Mietgegenstände, die dem alpinen Schisport und dem Schilanglauf dienen, sowie Mietgegenstände, die den Kündigungsbeschränkungen des § 30 des Mietrechtsgesetzes, BGBl. Nr. 520/1981 in der jeweils geltenden Fassung unterliegen.

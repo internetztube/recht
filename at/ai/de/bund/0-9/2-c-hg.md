@@ -1,6 +1,6 @@
 # 2. COVID-19-Hochschulgesetz (2. C-HG)
 
-Federal act, first published BGBl. I Nr. 76/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011522) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-c-hg.md)
+Federal act, first published BGBl. I Nr. 76/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011522) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-c-hg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-c-hg.md)
 
 ## § 2 2. C-HG
 **Inkrafttreten**

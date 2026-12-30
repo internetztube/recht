@@ -1,6 +1,6 @@
 # Anzeiger aufgebotener Wertpapiere
 
-Ordinance, first published BGBl. Nr. 145/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anzeiger-aufgebotener-wertpapiere.md)
+Ordinance, first published BGBl. Nr. 145/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002237) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anzeiger-aufgebotener-wertpapiere.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anzeiger-aufgebotener-wertpapiere.md)
 
 ## § 1 Anzeiger aufgebotener Wertpapiere
 § 1. Der „Anzeiger aufgebotener Wertpapiere und ähnlicher Urkunden“ (§ 16a Abs. 1 des Kraftloserklärungsgesetzes 1951), im folgenden „Anzeiger“ genannt, dient den Kundmachungen und Bekanntmachungen, im folgenden „Einschaltungen“ genannt, im Sinn der §§ 6 Abs. 2 beziehungsweise 14 Abs. 1 des Kraftloserklärungsgesetzes 1951.

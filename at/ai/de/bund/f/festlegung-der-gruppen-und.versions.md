@@ -1,0 +1,10 @@
+# Festlegung der Gruppen- und Abteilungsleiterfunktionen: earlier versions
+
+[Festlegung der Gruppen- und Abteilungsleiterfunktionen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-gruppen-und.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001587&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1999-06-01 (BGBl. II Nr. 157/1999): [Festlegung der Gruppen- und Abteilungsleiterfunktionen as it stood](https://raw.githubusercontent.com/internetztube/recht/2ba6be230ad30e789e09565001092cf531516251/at/law/de/bund/f/festlegung-der-gruppen-und.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Dienstleistungsbetriebe-Verordnung (DLB-V)
 
-Ordinance, first published BGBl. II Nr. 615/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011428) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dlb-v.md)
+Ordinance, first published BGBl. II Nr. 615/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011428) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dlb-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dlb-v.md)
 
 ## § 1 DLB-V
 § 1. (1) Der für einen Dienstleistungsbetrieb vorgesehene Pauschalsatz von 20% ist anzuwenden, wenn der Betrieb einer der folgenden Branchen mit der jeweils zugehörigen Branchenkennzahl zuzuordnen ist:

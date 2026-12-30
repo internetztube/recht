@@ -1,6 +1,6 @@
 # Flagge und Staatsemblem der Demokratischen Volksrepublik Korea
 
-Notice, first published BGBl. II Nr. 18/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006648) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/flagge-und-staatsemblem-der-demokratischen.md)
+Notice, first published BGBl. II Nr. 18/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006648) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/flagge-und-staatsemblem-der-demokratischen.md)
 
 ## § 0 Flagge und Staatsemblem der Demokratischen Volksrepublik Korea
 *No text in this corpus, open it in RIS.*

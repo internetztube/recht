@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 1 West Autobahn, der A 8 Innkreis Autobahn und der A 9 Pyhrn Autobahn – Bauvorhaben „Knoten Voralpenkreuz (Umbau)“ im Bereich der Marktgemeinde Sattledt
 
-Ordinance, first published BGBl. II Nr. 11/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001753) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-autobahn-der-a-8-innkreis-autobahn.md)
+Ordinance, first published BGBl. II Nr. 11/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001753) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-autobahn-der-a-8-innkreis-autobahn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-autobahn-der-a-8-innkreis-autobahn.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 1 West Autobahn, der A 8 Innkreis Autobahn und der A 9 Pyhrn Autobahn – Bauvorhaben „Knoten Voralpenkreuz (Umbau)“ im Bereich der Marktgemeinde Sattledt
 Der Knoten “Voralpenkreuz” als Verbindung der A 1 West Autobahn, der A 8 Innkreis Autobahn und der A 9 Pyhrn Autobahn wird im Bereich der Marktgemeinde Sattledt wie folgt bestimmt:

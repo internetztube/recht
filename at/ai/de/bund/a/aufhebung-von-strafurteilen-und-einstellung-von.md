@@ -1,6 +1,6 @@
 # Aufhebung von Strafurteilen und Einstellung von Strafverfahren
 
-Federal act, first published StGBl. Nr. 48/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001885) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-von-strafurteilen-und-einstellung-von.md)
+Federal act, first published StGBl. Nr. 48/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001885) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-von-strafurteilen-und-einstellung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-von-strafurteilen-und-einstellung-von.md)
 
 ## § 1 Aufhebung von Strafurteilen und Einstellung von Strafverfahren
 § 1. Verurteilungen von österreichischen Staatsangehörigen, gleichgültig, ob innerhalb oder außerhalb des Staatsgebietes der Republik Österreich, gelten als nicht erfolgt,

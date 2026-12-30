@@ -1,6 +1,6 @@
 # Zollanmeldungs-Verordnung 2016 (ZollAnm-V 2016)
 
-Ordinance, first published BGBl. II Nr. 110/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009530) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zollanm-v-2016.md)
+Ordinance, first published BGBl. II Nr. 110/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009530) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zollanm-v-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zollanm-v-2016.md)
 
 ## § 1 ZollAnm-V 2016
 § 1. (1) Der Inhalt der mit Mitteln der Datenverarbeitung oder schriftlich abgegebenen Zollanmeldung sowohl für die Standardzollanmeldung gemäß Art. 162 Zollkodex der Union [Verordnung (EU) Nr. 952/2013 zur Festlegung des Zollkodex der Union, ABl. Nr. L 269 vom 10.10.2013 S. 1 (Zollkodex)] als auch für die vereinfachte Anmeldung gemäß Art. 166 Zollkodex ist im Anhang 1 zu dieser Verordnung festgelegt.

@@ -1,6 +1,6 @@
 # Eintreibung von Geldleistungen im Verwaltungsvollstreckungsverfahren
 
-Ordinance, first published BGBl. Nr. 159/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005219) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eintreibung-von-geldleistungen-im.md)
+Ordinance, first published BGBl. Nr. 159/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005219) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eintreibung-von-geldleistungen-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eintreibung-von-geldleistungen-im.md)
 
 ## § 1 Eintreibung von Geldleistungen im Verwaltungsvollstreckungsverfahren
 § 1. (1) Dem Ersuchen einer erkennenden oder verfügenden Stelle um Eintreibung einer Geldleistung durch die Verwaltungsvollstreckungsbehörde ist eine Ausfertigung des Exekutionstitels anzuschließen, die mit der Bestätigung versehen ist, daß der Exekutionstitel einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt (Vollstreckbarkeitsbestätigung). Die Vollstreckbarkeitsbestätigung kann auch in das Ersuchen aufgenommen werden.

@@ -1,6 +1,6 @@
 # Steiermärkische land- und forstwirtschaftliche Dienstnehmerschutzverordnung
 
-Ordinance, first published LGBlStmk. Nr. 60/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010975) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steiermaerkische-land-und-forstwirtschaftliche.md)
+Ordinance, first published LGBlStmk. Nr. 60/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010975) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steiermaerkische-land-und-forstwirtschaftliche.md)
 
 ## § 0 Steiermärkische land- und forstwirtschaftliche Dienstnehmerschutzverordnung
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Verleihung der Bezeichnung „Fachhochschule“ an die „Gesellschaft zur Durchführung von Fachhochschul-Studiengängen Sankt Pölten mbH.“
 
-Ordinance, first published BGBl. II Nr. 26/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003170) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-gesellschaft-zur-durchfuehrung.md)
+Ordinance, first published BGBl. II Nr. 26/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003170) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-gesellschaft-zur-durchfuehrung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verleihung-der-bezeichnung-fachhochschule-an-die-gesellschaft-zur-durchfuehrung.md)
 
 ## § 1 Verleihung der Bezeichnung „Fachhochschule“ an die „Gesellschaft zur Durchführung von Fachhochschul-Studiengängen Sankt Pölten mbH.“
 § 1. Der „Gesellschaft zur Durchführung von Fachhochschul-Studiengängen Sankt Pölten mbH.“ wird in ihrer Eigenschaft als Einrichtung zur Durchführung von Fachhochschul-Studiengängen die Bezeichnung „Fachhochschule“ verliehen.

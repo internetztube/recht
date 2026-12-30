@@ -1,6 +1,6 @@
 # Restrukturierungsordnung (ReO)
 
-Federal act, first published BGBl. I Nr. 147/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011622) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/reo.md)
+Federal act, first published BGBl. I Nr. 147/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011622) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/reo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/reo.md)
 
 **Enacted changes:** § 2 (new from 2028-01-01)
 

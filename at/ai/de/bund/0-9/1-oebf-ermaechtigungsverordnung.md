@@ -1,6 +1,6 @@
 # 1. ÖBf-Ermächtigungsverordnung
 
-Ordinance, first published BGBl. II Nr. 95/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008836) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-oebf-ermaechtigungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 95/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008836) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-oebf-ermaechtigungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-oebf-ermaechtigungsverordnung.md)
 
 ## § 1 1. ÖBf-Ermächtigungsverordnung
 § 1. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ermächtigt die Österreichische Bundesforste AG zu Verfügungen im Sinne von Absatz 4 über unbewegliches Bundesvermögen, wie sie sich aufgrund des Eigentumsrechtes des Bundes an dem an die Österreichische Bundesforste AG zur Verwaltung übertragenen Liegenschaftsbestand ergeben.

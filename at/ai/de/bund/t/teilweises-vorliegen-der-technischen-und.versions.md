@@ -1,0 +1,10 @@
+# Teilweises Vorliegen der technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises in der zentralen Zulassungsevidenz: earlier versions
+
+[Teilweises Vorliegen der technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises in der zentralen Zulassungsevidenz, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/teilweises-vorliegen-der-technischen-und.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012524&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-02-15 (BGBl. II Nr. 40/2024): [Teilweises Vorliegen der technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Dokumentennachweises in der zentralen Zulassungsevidenz as it stood](https://raw.githubusercontent.com/internetztube/recht/03bc6eed08644f0799b4213a8b90c2a56aa9477e/at/law/de/bund/t/teilweises-vorliegen-der-technischen-und.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

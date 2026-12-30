@@ -1,6 +1,6 @@
 # Bioethanolgemischverordnung
 
-Ordinance, first published BGBl. II Nr. 378/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bioethanolgemischverordnung.md)
+Ordinance, first published BGBl. II Nr. 378/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004426) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bioethanolgemischverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bioethanolgemischverordnung.md)
 
 ## § 1 Bioethanolgemischverordnung
 § 1. (1) Für in einem Steuerlager gemäß § 25 Abs. 2 des Mineralölsteuergesetzes 1995 hergestellte Gemische, die einen Gehalt an Bioethanol von mindestens 70% und höchstens 85% vol aufweisen, ist auf Antrag des Steuerlagerinhabers gemäß Abs. 3 von der Mineralölsteuer, die auf die beigemischte Menge entfällt, je Liter beigemischtem Bioethanol ein Betrag von 0,482 Euro zu erstatten. Das beigemischte Bioethanol muss die Nachhaltigkeitskriterien der Nachhaltigkeitsverordnung, BGBl. II Nr. 157/2014, erfüllen.

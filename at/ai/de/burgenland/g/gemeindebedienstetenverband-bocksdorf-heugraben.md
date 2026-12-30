@@ -1,6 +1,6 @@
 # Gemeindebedienstetenverband Bocksdorf-Heugraben-Rohr im Burgenland (GEMEINDEBEDIENSTETENVERBAND-BOCKSDORF-HEUGRABEN)
 
-State law, first published LGBl. Nr. 56/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001425) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeindebedienstetenverband-bocksdorf-heugraben.md)
+State law, first published LGBl. Nr. 56/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001425) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindebedienstetenverband-bocksdorf-heugraben.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeindebedienstetenverband-bocksdorf-heugraben.md)
 
 ## § 1 GEMEINDEBEDIENSTETENVERBAND-BOCKSDORF-HEUGRABEN
 **§ 1**

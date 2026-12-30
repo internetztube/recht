@@ -1,6 +1,6 @@
 # Wappen und Nationalfahne - Kanada, Embleme - Regierung von Kanada
 
-Notice, first published BGBl. II Nr. 335/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006001) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wappen-und-nationalfahne-kanada-embleme-regierung.md)
+Notice, first published BGBl. II Nr. 335/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006001) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wappen-und-nationalfahne-kanada-embleme-regierung.md)
 
 ## § 0 Wappen und Nationalfahne - Kanada, Embleme - Regierung von Kanada
 *No text in this corpus, open it in RIS.*

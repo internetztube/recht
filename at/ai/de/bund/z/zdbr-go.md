@@ -1,6 +1,6 @@
 # Geschäftsordnung des Unabhängigen Beirates für Zivildienstbeschwerdeangelegenheiten (ZDBR-GO)
 
-Ordinance, first published BGBl. Nr. 706/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005793) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zdbr-go.md)
+Ordinance, first published BGBl. Nr. 706/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005793) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zdbr-go.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zdbr-go.md)
 
 ## Art. 1 § 1 ZDBR-GO
 **Artikel I**

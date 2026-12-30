@@ -1,6 +1,6 @@
 # Passverordnung (PassV)
 
-Ordinance, first published BGBl. Nr. 861/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005961) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/passv.md)
+Ordinance, first published BGBl. Nr. 861/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005961) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/passv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/passv.md)
 
 ## § 1 PassV
 § 1. Gewöhnliche Reisepässe werden nach dem Muster der Anlage A ausgestellt; das Format wird mit 8,8 cm x 12,5 cm festgelegt. Die Farbe des Einbandes ist purpurrot, der Paß umfaßt 34 Seiten. Die Personaldatenseite besteht aus Kunststoff. Die maschinenlesbare Zone erstreckt sich mit einer Höhe von 2,1 cm entlang des unteren, 12,5 cm langen Randes der Personaldatenseite.

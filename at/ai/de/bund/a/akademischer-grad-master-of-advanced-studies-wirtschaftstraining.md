@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Wirtschaftstraining)“
 
-Ordinance, first published BGBl. II Nr. 116/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-wirtschaftstraining.md)
+Ordinance, first published BGBl. II Nr. 116/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001237) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-wirtschaftstraining.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-wirtschaftstraining.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Wirtschaftstraining)“
 § 1. An Absolventinnen und Absolventen des Universitätslehrganges „Wirtschaftstraining (Masterprogramm)“ der Universität Salzburg, Rechtswissenschaftliche Fakultät, ist der akademische Grad „Master of Advanced Studies (Wirtschaftstraining)“, abgekürzt „MAS“, zu verleihen.

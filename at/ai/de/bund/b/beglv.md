@@ -1,6 +1,6 @@
 # Beglaubigungsverordnung (BeglV)
 
-Ordinance, first published BGBl. II Nr. 494/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000294) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beglv.md)
+Ordinance, first published BGBl. II Nr. 494/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000294) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beglv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beglv.md)
 
 ## § 1 BeglV
 **Kanzlei**

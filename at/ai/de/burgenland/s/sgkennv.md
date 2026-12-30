@@ -1,6 +1,6 @@
 # Burgenländische Sicherheits- und Gesundheitsschutzkennzeichnungsverordnung (Bgld. SGKennV)
 
-State law, first published LGBl. Nr. 59/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001081) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sgkennv.md)
+State law, first published LGBl. Nr. 59/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001081) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sgkennv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sgkennv.md)
 
 ## § 1 Bgld. SGKennV
 **§ 1**

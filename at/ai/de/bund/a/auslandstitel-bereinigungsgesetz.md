@@ -1,6 +1,6 @@
 # Auslandstitel-Bereinigungsgesetz
 
-Federal act, first published BGBl. Nr. 22/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003840) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auslandstitel-bereinigungsgesetz.md)
+Federal act, first published BGBl. Nr. 22/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003840) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auslandstitel-bereinigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auslandstitel-bereinigungsgesetz.md)
 
 ## § 1 Auslandstitel-Bereinigungsgesetz
 § 1. (1) Auslandstitel im Sinne dieses Bundesgesetzes sind Schuldverschreibungen der im Anhang dieses Bundesgesetzes angeführten Anleihen.

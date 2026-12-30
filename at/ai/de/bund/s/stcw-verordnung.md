@@ -1,6 +1,6 @@
 # STCW-Verordnung
 
-Ordinance, first published BGBl. II Nr. 228/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000799) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stcw-verordnung.md)
+Ordinance, first published BGBl. II Nr. 228/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000799) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stcw-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stcw-verordnung.md)
 
 ## § 1 STCW-Verordnung
 **1. Teil**

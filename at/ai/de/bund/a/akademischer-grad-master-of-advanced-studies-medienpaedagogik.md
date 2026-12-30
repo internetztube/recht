@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Medienpädagogik)“
 
-Ordinance, first published BGBl. II Nr. 67/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000406) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-medienpaedagogik.md)
+Ordinance, first published BGBl. II Nr. 67/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000406) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-medienpaedagogik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-medienpaedagogik.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Medienpädagogik)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an Absolventinnen und Absolventen des Universitätslehrganges „Medienpädagogik“ den akademischen Grad „Master of Advanced Studies (Medienpädagogik)“, abgekürzt „MAS“, zu verleihen.

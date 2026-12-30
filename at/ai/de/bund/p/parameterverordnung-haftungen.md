@@ -1,6 +1,6 @@
 # Parameterverordnung – Haftungen
 
-Ordinance, first published BGBl. II Nr. 331/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008008) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/parameterverordnung-haftungen.md)
+Ordinance, first published BGBl. II Nr. 331/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008008) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/parameterverordnung-haftungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/parameterverordnung-haftungen.md)
 
 ## § 1 Parameterverordnung – Haftungen
 § 1. Der Auszahlungsrahmen der variablen Auszahlungen im Bereich der Haftungen (§ 1 Z 6 der Verordnung der Bundesministerin für Finanzen über die Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind, BGBl. II Nr. 325/2012) ändert sich in jenem Ausmaß, in dem Auszahlungen auf Grund der von der Bundesministerin für Finanzen gemäß § 82 BHG 2013 oder besonderen bundesgesetzlichen Ermächtigungen übernommenen Haftungen – mit Ausnahme jener aus Ausfallsbürgschaften (§ 1356 des Allgemeinen Bürgerlichen Gesetzbuches) – notwendig werden.

@@ -1,6 +1,6 @@
 # 14. Wiederauffüllung der Mittel der Internationalen Entwicklungsorganisation (IDA-14) und des HIPC-Trust Fund
 
-Federal act, first published BGBl. I Nr. 110/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004325) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/14-wiederauffuellung-der-mittel-der.md)
+Federal act, first published BGBl. I Nr. 110/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004325) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/14-wiederauffuellung-der-mittel-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/14-wiederauffuellung-der-mittel-der.md)
 
 ## § 1 14. Wiederauffüllung der Mittel der Internationalen Entwicklungsorganisation (IDA-14) und des HIPC-Trust Fund
 § 1. Der Bund beteiligt sich an der 14. Wiederauffüllung der Internationalen Entwicklungsorganisation mit einem Betrag in Höhe von 239 710 000 EUR.

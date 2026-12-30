@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „Internationales Zentrum Wien“
 
-Federal act, first published BGBl. Nr. 296/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004301) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-internationales-zentrum-wien.md)
+Federal act, first published BGBl. Nr. 296/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004301) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-internationales-zentrum-wien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-internationales-zentrum-wien.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „Internationales Zentrum Wien“
 § 1. Anläßlich der Inbetriebnahme des Internationalen Zentrum Wiens werden ab dem 23. August 1979 Scheidemünzen zu 100 Schilling ausgegeben.

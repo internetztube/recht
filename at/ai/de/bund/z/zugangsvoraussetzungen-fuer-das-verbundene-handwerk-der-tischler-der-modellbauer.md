@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 
-Ordinance, first published BGBl. II Nr. 91/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002506) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-tischler-der-modellbauer.md)
+Ordinance, first published BGBl. II Nr. 91/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002506) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-tischler-der-modellbauer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-tischler-der-modellbauer.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundene Handwerk der Tischler, der Modellbauer, der Bootbauer, der Binder, der Drechsler und der Bildhauer
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Tischler (§ 94 Z 71 GewO 1994) als erfüllt anzusehen:

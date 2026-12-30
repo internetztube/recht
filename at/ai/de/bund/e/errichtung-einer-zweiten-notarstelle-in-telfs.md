@@ -1,6 +1,6 @@
 # Errichtung einer zweiten Notarstelle in Telfs
 
-Ordinance, first published BGBl. II Nr. 383/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003647) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-zweiten-notarstelle-in-telfs.md)
+Ordinance, first published BGBl. II Nr. 383/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003647) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-zweiten-notarstelle-in-telfs.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-zweiten-notarstelle-in-telfs.md)
 
 ## Art. 1 Errichtung einer zweiten Notarstelle in Telfs
 Im Sprengel des Landesgerichtes Innsbruck wird mit Wirksamkeit vom 1. August 2005 eine weitere Notarstelle mit dem Amtssitz in Telfs errichtet.

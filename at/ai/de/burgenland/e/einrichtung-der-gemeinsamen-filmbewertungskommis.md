@@ -1,6 +1,6 @@
 # Einrichtung der Gemeinsamen Filmbewertungskommission der Länder (EINRICHTUNG-DER-GEMEINSAMEN-FILMBEWERTUNGSKOMMIS)
 
-State law, first published LGBl. Nr. 34/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000125) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einrichtung-der-gemeinsamen-filmbewertungskommis.md)
+State law, first published LGBl. Nr. 34/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000125) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einrichtung-der-gemeinsamen-filmbewertungskommis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einrichtung-der-gemeinsamen-filmbewertungskommis.md)
 
 ## Art. 1 EINRICHTUNG-DER-GEMEINSAMEN-FILMBEWERTUNGSKOMMIS
 **Artikel 1**

@@ -1,6 +1,6 @@
 # Krebsstatistikverordnung 2019
 
-Ordinance, first published BGBl. II Nr. 124/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010646) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krebsstatistikverordnung-2019.md)
+Ordinance, first published BGBl. II Nr. 124/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010646) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krebsstatistikverordnung-2019.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krebsstatistikverordnung-2019.md)
 
 ## § 1 Krebsstatistikverordnung 2019
 § 1. (1) Daten über Geschwulstkrankheiten (§ 2 des Krebsstatistikgesetzes, BGBl. Nr. 138/1969 in der jeweils geltenden Fassung) sind für statistische Zwecke nach dem Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, in der Fassung des BGBl. I Nr. 32/2018, durch die gemäß § 4 des Krebsstatistikgesetzes zur Meldung Verpflichteten (im Folgenden: Meldepflichtige) über eine gesicherte Verbindung mittels einer von der Bundesanstalt „Statistik Österreich“ (im Folgenden: Bundesanstalt) zur Verfügung zu stellenden elektronischen Schnittstelle unter Verwendung des verschlüsselten bereichsspezifischen Personenkennzeichens „Amtliche Statistik“ (vbPK-AS) ohne Identitätsdaten des oder der Betroffenen an die Bundesanstalt zu übermitteln.

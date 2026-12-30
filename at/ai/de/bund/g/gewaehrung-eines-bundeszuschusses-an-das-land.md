@@ -1,6 +1,6 @@
 # Gewährung eines Bundeszuschusses an das Land Tirol aus Anlass des Jubiläumsjahres 2009 – 200 Jahre Erhebung Tirols
 
-Federal act, first published BGBl. I Nr. 21/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-eines-bundeszuschusses-an-das-land.md)
+Federal act, first published BGBl. I Nr. 21/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006237) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-eines-bundeszuschusses-an-das-land.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-eines-bundeszuschusses-an-das-land.md)
 
 ## § 1 Gewährung eines Bundeszuschusses an das Land Tirol aus Anlass des Jubiläumsjahres 2009 – 200 Jahre Erhebung Tirols
 § 1. Dem Land Tirol wird aus Anlass des Jubiläumsjahres 2009 – 200 Jahre Erhebung Tirols aus Bundesmitteln im Jahre 2009 ein einmaliger Zweckzuschuss von vier Millionen Euro gewährt. Dieser Zuschuss ist zur Stärkung der Landesmittel für infrastrukturelle Maßnahmen im Zusammenhang mit dem Jubiläumsjahr 2009, insbesonders für die Errichtung eines neuen Ausstellungsgebäudes am Bergisel und für die Sanierung und Adaptierung des Kaiserjägermuseums zu verwenden.

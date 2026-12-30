@@ -1,6 +1,6 @@
 # Biomasseenergie-Nachhaltigkeitsverordnung (BMEN-VO)
 
-Ordinance, first published BGBl. II Nr. 86/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bmen-vo.md)
+Ordinance, first published BGBl. II Nr. 86/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012220) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmen-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bmen-vo.md)
 
 ## § 1 BMEN-VO
 **Ziele und Geltungsbereich**

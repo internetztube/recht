@@ -1,6 +1,6 @@
 # Burgenländisches Ragweed-Bekämpfungsgesetz (Bgld. RBG)
 
-State law, first published LGBl. Nr. 58/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001331) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/rbg.md)
+State law, first published LGBl. Nr. 58/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001331) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/rbg.md)
 
 ## § 1 Bgld. RBG
 **§ 1**

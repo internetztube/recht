@@ -1,6 +1,6 @@
 # Ausnahmen vom Wochenend- und Feiertagsfahrverbot
 
-Ordinance, first published BGBl. II Nr. 252/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012691) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausnahmen-vom-wochenend-und-feiertagsfahrverbot.md)
+Ordinance, first published BGBl. II Nr. 252/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012691) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausnahmen-vom-wochenend-und-feiertagsfahrverbot.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausnahmen-vom-wochenend-und-feiertagsfahrverbot.md)
 
 ## § 1 Ausnahmen vom Wochenend- und Feiertagsfahrverbot
 § 1. Im Rahmen des Kombinierten Verkehrs im Sinne des § 2 Abs. 1 Z 40 des Kraftfahrgesetzes 1967, BGBl. Nr. 267/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2023, dürfen Fahrten innerhalb eines Umkreises mit einem Radius von 65 km Luftlinie gemäß § 42 Abs. 2a der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2023, von und zu folgenden Bahnhöfen und Häfen durchgeführt werden:

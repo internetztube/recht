@@ -1,6 +1,6 @@
 # Magnetfeldtherapiegeräteverordnung (MFTGV)
 
-Ordinance, first published BGBl. II Nr. 343/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002826) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mftgv.md)
+Ordinance, first published BGBl. II Nr. 343/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002826) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mftgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mftgv.md)
 
 ## § 1 MFTGV
 § 1. „Magnetfeldtherapiegeräte zur Eigenanwendung“ sind Medizinprodukte, deren medizinische Zweckbestimmung gemäß § 2 Abs. 1 des Medizinproduktegesetzes durch die Einwirkung von Magnetfeldern auf den menschlichen Körper erreicht werden soll und die nach der vom Hersteller festgelegten Zweckbestimmung von Laien in der häuslichen Umgebung angewendet werden können.

@@ -1,6 +1,6 @@
 # Regelung der Bescheinigung der Voraussetzungen für die Steuereinheit an ausländische Vertretungsbehörden
 
-Ordinance, first published BGBl. II Nr. 581/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regelung-der-bescheinigung-der-voraussetzungen.md)
+Ordinance, first published BGBl. II Nr. 581/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003091) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regelung-der-bescheinigung-der-voraussetzungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regelung-der-bescheinigung-der-voraussetzungen.md)
 
 ## § 1 Regelung der Bescheinigung der Voraussetzungen für die Steuereinheit an ausländische Vertretungsbehörden
 § 1. (1) Das Bundesministerium für auswärtige Angelegenheiten hat über Antrag der im § 6 Abs. 1 Z 6 lit. d UStG 1994 genannten Personen und Einrichtungen zu bescheinigen, dass die Voraussetzungen für die Steuerbefreiung gemäß § 6 Abs. 1 Z 6 lit. d UStG 1994 vorliegen bzw. im Sinne des § 3 Z 4 lit. d NoVAG 1991 vorliegen würden. Der Antragsteller hat den amtlichen beziehungsweise persönlichen Gebrauch des Kraftfahrzeuges oder Grundstückes glaubhaft zu machen.

@@ -1,6 +1,6 @@
 # Allgemeine Strahlenschutzverordnung 2020 (AllgStrSchV 2020)
 
-Ordinance, first published BGBl. II Nr. 339/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/allgstrschv-2020.md)
+Ordinance, first published BGBl. II Nr. 339/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011249) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/allgstrschv-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/allgstrschv-2020.md)
 
 Open the part you need:
 

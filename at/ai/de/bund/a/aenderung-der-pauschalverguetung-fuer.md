@@ -1,6 +1,6 @@
 # Änderung der Pauschalvergütung für Zivildienstleistende
 
-Ordinance, first published BGBl. II Nr. 112/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013171) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-pauschalverguetung-fuer.md)
+Ordinance, first published BGBl. II Nr. 112/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013171) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-pauschalverguetung-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-pauschalverguetung-fuer.md)
 
 ## Art. 1 Änderung der Pauschalvergütung für Zivildienstleistende
 Mit Wirksamkeit vom 1. Juli 2026 beträgt die Grundvergütung für Zivildienstleistende nach

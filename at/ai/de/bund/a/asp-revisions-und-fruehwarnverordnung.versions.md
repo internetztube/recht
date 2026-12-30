@@ -1,0 +1,10 @@
+# ASP-Revisions- und Frühwarnverordnung: earlier versions
+
+[ASP-Revisions- und Frühwarnverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asp-revisions-und-fruehwarnverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010860&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2019-12-15 (BGBl. II Nr. 399/2019): [ASP-Revisions- und Frühwarnverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/95348d42eb450706f3894c24871a83a9e5999e69/at/law/de/bund/a/asp-revisions-und-fruehwarnverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

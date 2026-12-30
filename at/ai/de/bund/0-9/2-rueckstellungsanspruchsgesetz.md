@@ -1,6 +1,6 @@
 # 2. Rückstellungsanspruchsgesetz
 
-Federal act, first published BGBl. Nr. 176/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001667) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-rueckstellungsanspruchsgesetz.md)
+Federal act, first published BGBl. Nr. 176/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001667) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-rueckstellungsanspruchsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-rueckstellungsanspruchsgesetz.md)
 
 ## § 1 2. Rückstellungsanspruchsgesetz
 § 1. Die in Spalte A der nachfolgenden Aufstellung genannten Vermögensträger werden durch dieses Gesetz berechtigt, die Rückstellungsansprüche im Sinne der Rückstellungsgesetze auf das Vermögen der in Spalte B unter der gleichen Ziffer angeführten juristischen Personen geltend zu machen, soweit diese ihre Rechtspersönlichkeit während der deutschen Besetzung Österreichs verloren und im Zeitpunkte der Geltendmachung des Rückstellungsanspruches nicht wiederlangt haben:

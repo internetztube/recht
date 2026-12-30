@@ -1,6 +1,6 @@
 # Hochschülerinnen- und Hochschülerschafts-Dienstvertragsverordnung (HS-DVV)
 
-Ordinance, first published BGBl. II Nr. 356/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009708) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hs-dvv.md)
+Ordinance, first published BGBl. II Nr. 356/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009708) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hs-dvv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hs-dvv.md)
 
 ## § 1 HS-DVV
 **Geltungsbereich**
@@ -80,7 +80,7 @@ bis zum Ausmaß von insgesamt höchstens vier Jahren.
 (8) Bezogen auf das Arbeitsjahr gebühren Weihnachtsremuneration und Urlaubszuschuss (Sonderzahlungen).
 Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188001)
 Decisions (1 of 1):
-- [VfGH E771/2026](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2026/06/JFT_20260617_26E00771_00.md) 2026-06-17: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte betreffend die Feststellung der Rechtswidrigkeit der Einreihung des Dienstvertrags einer ÖH-Mitarbeiterin durch die Beschwerdeführerin in ihrer Funktion als ehemalige Vorsitzende … | cites: … nt und seine Kognitionsbefugnis überschritten, indem es in seiner Entscheidung – anders als der Bundesminister für Bildung, Wissenschaft und Forschung im Bescheid – davon ausgehe, dass die Beschwerdeführerin nicht gegen §7 HS-DVV, sondern gegen §9 Abs1 HS-DVV verstoßen habe.
+- [VfGH E771/2026](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2026/06/JFT_20260617_26E00771_00.md) 2026-06-17: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte betreffend die Feststellung der Rechtswidrigkeit der Einreihung des Dienstvertrags einer ÖH-Mitarbeiterin durch die … | cites: … nt und seine Kognitionsbefugnis überschritten, indem es in seiner Entscheidung – anders als der Bundesminister für Bildung, Wissenschaft und Forschung im Bescheid – davon ausgehe, dass die Beschwerdeführerin nicht gegen §7 HS-DVV, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HS-DVV%20%C2%A77)
 
 ## § 8 HS-DVV
@@ -97,7 +97,7 @@ Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (4) Mehr- bzw. Überstunden sind ausnahmslos nur nach vorheriger Anordnung durch die Dienstgeberin zu leisten. Die Abgeltung von Mehr- bzw. Überstundenarbeit durch Zeitausgleich ist primär anzustreben und dienstvertraglich zu vereinbaren.
 Version since 2017-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40188003)
 Decisions (1 of 1):
-- [VfGH E771/2026](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2026/06/JFT_20260617_26E00771_00.md) 2026-06-17: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte betreffend die Feststellung der Rechtswidrigkeit der Einreihung des Dienstvertrags einer ÖH-Mitarbeiterin durch die Beschwerdeführerin in ihrer Funktion als ehemalige Vorsitzende … | cites: Ob das Bundesverwaltungsgericht den Sachverhalt im Lichte der §§7 und 9 HS-DVV zutreffend beurteilt hat und die Entscheidung des Bundesverwaltungsgerichtes in jeder Hinsicht rechtmäßig ist, hat nicht der Verfassungsgerichtshof, sondern gegebenenfalls der Verwaltungsgerichtshof zu beurteilen.
+- [VfGH E771/2026](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2026/06/JFT_20260617_26E00771_00.md) 2026-06-17: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte betreffend die Feststellung der Rechtswidrigkeit der Einreihung des Dienstvertrags einer ÖH-Mitarbeiterin durch die … | cites: Ob das Bundesverwaltungsgericht den Sachverhalt im Lichte der §§7 und 9 HS-DVV zutreffend beurteilt hat und die Entscheidung des Bundesverwaltungsgerichtes in jeder Hinsicht rechtmäßig ist, hat nicht der Verfassungsgerichtshof, sondern …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HS-DVV%20%C2%A79)
 
 ## § 10 HS-DVV

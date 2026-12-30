@@ -1,6 +1,6 @@
 # Vereinheitlichung des Gesundheitswesens
 
-Federal act, first published dRGBl. I S 531/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vereinheitlichung-des-gesundheitswesens.md)
+Federal act, first published dRGBl. I S 531/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vereinheitlichung-des-gesundheitswesens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vereinheitlichung-des-gesundheitswesens.md)
 
 ## § 1 Vereinheitlichung des Gesundheitswesens
 **§ 1**

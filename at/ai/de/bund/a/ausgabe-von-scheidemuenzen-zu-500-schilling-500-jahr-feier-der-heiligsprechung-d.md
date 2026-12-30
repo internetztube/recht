@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahr-Feier der Heiligsprechung des Markgrafen Leopold III.“
 
-Federal act, first published BGBl. Nr. 432/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004439) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500-jahr-feier-der-heiligsprechung-d.md)
+Federal act, first published BGBl. Nr. 432/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004439) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500-jahr-feier-der-heiligsprechung-d.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-500-jahr-feier-der-heiligsprechung-d.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „500 Jahr-Feier der Heiligsprechung des Markgrafen Leopold III.“
 § 1. Ab 14. November 1985 werden Scheidemünzen zu 500 Schilling „500 Jahr-Feier der Heiligsprechung des Markgrafen Leopold III.“ ausgegeben.

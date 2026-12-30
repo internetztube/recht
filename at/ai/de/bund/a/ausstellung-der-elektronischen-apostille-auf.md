@@ -1,6 +1,6 @@
 # Ausstellung der elektronischen Apostille auf bestimmten elektronischen Urkunden
 
-Ordinance, first published BGBl. II Nr. 99/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010197) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausstellung-der-elektronischen-apostille-auf.md)
+Ordinance, first published BGBl. II Nr. 99/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010197) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausstellung-der-elektronischen-apostille-auf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausstellung-der-elektronischen-apostille-auf.md)
 
 ## § 1 Ausstellung der elektronischen Apostille auf bestimmten elektronischen Urkunden
 § 1. Die Bundesministerin für Europa, Integration und Äußeres ist zusätzlich zu den in § 3 Z 1 sowie § 4 Abs. 2 Z 2 des Apostillegesetzes erfassten Urkunden für die Ausstellung der elektronischen Unterzeichnungsbestätigung (Apostille) auf folgenden elektronisch ausgestellten und mit einem elektronischen Signatur- oder Siegelzertifikat versehenen Urkunden von nachgeordneten Dienststellen der Bundesministerien oder von sonstigen Einrichtungen in Vollziehung behördlicher Aufgaben des Bundes zuständig, wenn diese Urkunden ohne Medienbruch elektronisch übermittelt werden:

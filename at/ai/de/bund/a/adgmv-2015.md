@@ -1,6 +1,6 @@
 # Anti-Doping-Grenzmengenverordnung 2015 (ADGMV 2015)
 
-Ordinance, first published BGBl. II Nr. 384/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009052) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adgmv-2015.md)
+Ordinance, first published BGBl. II Nr. 384/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009052) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adgmv-2015.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adgmv-2015.md)
 
 ## § 1 ADGMV 2015
 § 1. Die Grenzmenge der Stoffe nach § 22a Abs. 7 des Anti-Doping-Bundesgesetzes 2007, BGBl. I Nr. 30/2007, ist die in der Anlage bestimmte Menge.

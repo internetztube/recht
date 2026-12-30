@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung und Verarbeitung von Kunststoffen, Gummi und Kautschuk (AEV Kunststoffe)
 
-Ordinance, first published BGBl. II Nr. 8/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011165) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-kunststoffe.md)
+Ordinance, first published BGBl. II Nr. 8/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011165) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-kunststoffe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-kunststoffe.md)
 
 ## § 1 AEV Kunststoffe
 § 1. (1) Im Sinne dieser Verordnung ist

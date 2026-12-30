@@ -1,6 +1,6 @@
 # Energiekrisenbeitrag-fossile Energieträger (EKBFG)
 
-Federal act, first published BGBl. I Nr. 220/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012142) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ekbfg.md)
+Federal act, first published BGBl. I Nr. 220/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012142) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekbfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ekbfg.md)
 
 **Enacted changes:** § 1 (until 2029-12-31), § 2 (until 2029-12-31), § 3 (until 2029-12-31), § 4 (until 2029-12-31), § 5 (until 2029-12-31), § 6 (until 2029-12-31), § 7 (until 2029-12-31), § 8 (until 2029-12-31), § 9 (until 2029-12-31)
 
@@ -14,7 +14,7 @@ Federal act, first published BGBl. I Nr. 220/2022. [in force today (official)](h
 Version since 2025-04-01 (BGBl. I Nr. 7/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268834)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G14/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240620_24G00014_00.md) 2024-06-20 [before current version]: Zurückweisung eines Individualantrags mehrerer aus erneuerbaren Energien stromerzeugenden Gesellschaften auf gänzliche Aufhebung des Energiekrisenbeitrag-StromG, der Energiekrisenbeitrag-Strom-UmsetzungsV sowie der Energiekrisenbeitrags-Inv … | cites: … ssungsgrundlage des Energiekrisenbeitrages-fossile Energieträger sei jener Betrag, um den der steuerpflichtige Gewinn des Erhebungszeitraumes um mehr als 20 % über dem Durchschnittsbetrag des Vergleichszeitraumes liege (§§1 bis 3 EKBFG). Die Abgabe betrage 40 % dieser Bemessungsgrundlage, wobei Absetzbeträge für begünstigte Investitionen vorgesehen seien.
+- [VfGH G14/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240620_24G00014_00.md) 2024-06-20 [before current version]: Zurückweisung eines Individualantrags mehrerer aus erneuerbaren Energien stromerzeugenden Gesellschaften auf gänzliche Aufhebung des Energiekrisenbeitrag-StromG, der … | cites: … ssungsgrundlage des Energiekrisenbeitrages-fossile Energieträger sei jener Betrag, um den der steuerpflichtige Gewinn des Erhebungszeitraumes um mehr als 20 % über dem Durchschnittsbetrag des Vergleichszeitraumes liege (§§1 bis 3 EKBFG). …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EKBFG%20%C2%A71)
 
 ## § 2 EKBFG
@@ -31,7 +31,7 @@ Decisions (1 of 1):
 Version since 2025-04-01 (BGBl. I Nr. 7/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40268835)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VwGH Ro 2025/16/0009](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/12/JWT_2025160009_20251215J00.md) 2025-12-15: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzes … | cites: … em näher genannten, früheren Zeitraum ermittelt wurden vergleiche , zum Hintergrund dieser Anknüpfung Erwägungsgrund 45 der EU-NotfallmaßnahmenVO). 37 Die Revisionswerberin kann nicht aufzeigen, dass die Regelungen des § 2 EKBFG über die Bemessungsgrundlage für den EKB-F - in denen den Vorgaben der EU-NotfallmaßnahmenVO entsprechend auf die steuerpflichtigen Gewinne der erfassten Unternehmen abgestellt wird - gegen Bestimmungen der EU-NotfallmaßnahmenVO (etwa gegen die Vorgaben des A …
+- [VwGH Ro 2025/16/0009](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/12/JWT_2025160009_20251215J00.md) 2025-12-15: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur … | cites: … em näher genannten, früheren Zeitraum ermittelt wurden vergleiche , zum Hintergrund dieser Anknüpfung Erwägungsgrund 45 der EU-NotfallmaßnahmenVO). 37 Die Revisionswerberin kann nicht aufzeigen, dass die Regelungen des § 2 EKBFG über die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EKBFG%20%C2%A72)
 
 ## § 3 EKBFG
@@ -43,7 +43,7 @@ Decisions (1 of 1):
 Version since 2025-07-01 (BGBl. I Nr. 25/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40269950)
 NOTE: in force only until 2029-12-31
 Decisions (1 of 1):
-- [VfGH G14/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240620_24G00014_00.md) 2024-06-20 [before current version]: Zurückweisung eines Individualantrags mehrerer aus erneuerbaren Energien stromerzeugenden Gesellschaften auf gänzliche Aufhebung des Energiekrisenbeitrag-StromG, der Energiekrisenbeitrag-Strom-UmsetzungsV sowie der Energiekrisenbeitrags-Inv … | cites: … ssungsgrundlage des Energiekrisenbeitrages-fossile Energieträger sei jener Betrag, um den der steuerpflichtige Gewinn des Erhebungszeitraumes um mehr als 20 % über dem Durchschnittsbetrag des Vergleichszeitraumes liege (§§1 bis 3 EKBFG). Die Abgabe betrage 40 % dieser Bemessungsgrundlage, wobei Absetzbeträge für begünstigte Investitionen vorgesehen seien.
+- [VfGH G14/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2024/06/JFT_20240620_24G00014_00.md) 2024-06-20 [before current version]: Zurückweisung eines Individualantrags mehrerer aus erneuerbaren Energien stromerzeugenden Gesellschaften auf gänzliche Aufhebung des Energiekrisenbeitrag-StromG, der … | cites: … ssungsgrundlage des Energiekrisenbeitrages-fossile Energieträger sei jener Betrag, um den der steuerpflichtige Gewinn des Erhebungszeitraumes um mehr als 20 % über dem Durchschnittsbetrag des Vergleichszeitraumes liege (§§1 bis 3 EKBFG). …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EKBFG%20%C2%A73)
 
 ## § 4 EKBFG

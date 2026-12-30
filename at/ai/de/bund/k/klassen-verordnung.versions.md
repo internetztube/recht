@@ -1,0 +1,10 @@
+# Klassen-Verordnung: earlier versions
+
+[Klassen-Verordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/klassen-verordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007457&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2011-09-14 (BGBl. II Nr. 307/2011): [Klassen-Verordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/882d801f978f5d2837b6a590a3f1474ecbbc97d5/at/law/de/bund/k/klassen-verordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

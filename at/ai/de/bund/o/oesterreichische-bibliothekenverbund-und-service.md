@@ -1,6 +1,6 @@
 # Österreichische Bibliothekenverbund und Service Gesellschaft mit beschränkter Haftung
 
-Federal act, first published BGBl. I Nr. 15/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001734) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oesterreichische-bibliothekenverbund-und-service.md)
+Federal act, first published BGBl. I Nr. 15/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001734) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreichische-bibliothekenverbund-und-service.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oesterreichische-bibliothekenverbund-und-service.md)
 
 Open the part you need:
 

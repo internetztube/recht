@@ -1,6 +1,6 @@
 # KMA-Verordnung
 
-Ordinance, first published BGBl. II Nr. 70/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009830) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kma-verordnung.md)
+Ordinance, first published BGBl. II Nr. 70/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009830) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kma-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kma-verordnung.md)
 
 Open the part you need:
 

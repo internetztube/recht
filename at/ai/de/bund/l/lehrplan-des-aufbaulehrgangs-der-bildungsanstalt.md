@@ -1,6 +1,6 @@
 # Lehrplan des Aufbaulehrgangs der Bildungsanstalt für Elementarpädagogik (einschließlich des Aufbaulehrgangs für Berufstätige)
 
-Ordinance, first published BGBl. II Nr. 183/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012287) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-des-aufbaulehrgangs-der-bildungsanstalt.md)
+Ordinance, first published BGBl. II Nr. 183/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012287) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-des-aufbaulehrgangs-der-bildungsanstalt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-des-aufbaulehrgangs-der-bildungsanstalt.md)
 
 Open the part you need:
 

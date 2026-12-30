@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraße in Großpetersdorf, Auflassung (EISENBAHNZUFAHRTSSTRASSE-IN-GROSSPETERSDORF-AUFL)
 
-State law, first published LGBl. Nr. 55/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000154) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-grosspetersdorf-aufl.md)
+State law, first published LGBl. Nr. 55/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000154) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrasse-in-grosspetersdorf-aufl.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-grosspetersdorf-aufl.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSE-IN-GROSSPETERSDORF-AUFL
 § 1

@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes Piringsdorf-Unterrabnitz (BILDUNG-DES-GEMEINDEVERBANDES-PIRINGSDORF-UNTERR)
 
-State law, first published LGBl. Nr. 6/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000281) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-piringsdorf-unterr.md)
+State law, first published LGBl. Nr. 6/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000281) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-piringsdorf-unterr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-piringsdorf-unterr.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-PIRINGSDORF-UNTERR
 **§ 1**

@@ -1,6 +1,6 @@
 # DAC-Verordnung „Kremstal“
 
-Ordinance, first published BGBl. II Nr. 273/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010006) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-kremstal.md)
+Ordinance, first published BGBl. II Nr. 273/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010006) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-kremstal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-kremstal.md)
 
 ## § 1 DAC-Verordnung „Kremstal“
 § 1. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Kremstal in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:

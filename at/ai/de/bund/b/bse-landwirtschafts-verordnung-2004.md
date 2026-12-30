@@ -1,6 +1,6 @@
 # BSE-Landwirtschafts-Verordnung 2004
 
-Ordinance, first published BGBl. II Nr. 258/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003443) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bse-landwirtschafts-verordnung-2004.md)
+Ordinance, first published BGBl. II Nr. 258/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003443) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bse-landwirtschafts-verordnung-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bse-landwirtschafts-verordnung-2004.md)
 
 ## § 1 BSE-Landwirtschafts-Verordnung 2004
 **Anwendungsbereich**

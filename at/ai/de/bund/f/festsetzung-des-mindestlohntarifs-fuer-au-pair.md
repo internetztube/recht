@@ -1,6 +1,6 @@
 # Festsetzung des Mindestlohntarifs für Au-Pair-Kräfte
 
-Ordinance, first published BGBl. II Nr. 286/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013043) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-au-pair.md)
+Ordinance, first published BGBl. II Nr. 286/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013043) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-au-pair.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-au-pair.md)
 
 ## § 1 Festsetzung des Mindestlohntarifs für Au-Pair-Kräfte
 **Mindestlohntarif für Au-Pair-Kräfte**

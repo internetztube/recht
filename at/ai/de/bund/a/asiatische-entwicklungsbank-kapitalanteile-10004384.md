@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Asiatische Entwicklungsbank - Kapitalanteile](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asiatische-entwicklungsbank-kapitalanteile.md) (2 provisions)
 
-Federal act, first published BGBl. Nr. 571/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004384) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/asiatische-entwicklungsbank-kapitalanteile-10004384.md)
+Federal act, first published BGBl. Nr. 571/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004384) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asiatische-entwicklungsbank-kapitalanteile-10004384.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/asiatische-entwicklungsbank-kapitalanteile-10004384.md)
 
 ## § 1 Asiatische Entwicklungsbank - Kapitalanteile
 § 1. (1) Die Republik Österreich übernimmt bei der Asiatischen Entwicklungsbank 3 083 zusätzliche Kapitalanteile in Höhe von je 10 000 US-Dollar mit dem Gewicht und Feingehalt vom 31. Jänner 1966.

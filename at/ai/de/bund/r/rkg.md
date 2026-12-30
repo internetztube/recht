@@ -1,6 +1,6 @@
 # Rotkreuzgesetz (RKG)
 
-Federal act, first published BGBl. I Nr. 33/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005667) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rkg.md)
+Federal act, first published BGBl. I Nr. 33/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005667) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rkg.md)
 
 Open the part you need:
 

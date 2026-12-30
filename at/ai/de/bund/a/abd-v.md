@@ -1,6 +1,6 @@
 # Automatisierter Betrieb von Dampfkesseln (ABD-V)
 
-Federal act, first published BGBl. II Nr. 147/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007817) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abd-v.md)
+Federal act, first published BGBl. II Nr. 147/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007817) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abd-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abd-v.md)
 
 ## § 1 ABD-V
 **Geltungsbereich**

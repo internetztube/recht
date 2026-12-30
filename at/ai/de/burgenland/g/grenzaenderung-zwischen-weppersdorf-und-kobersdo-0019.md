@@ -1,6 +1,6 @@
 # Grenzänderung zwischen Weppersdorf und Kobersdorf (GRENZAENDERUNG-ZWISCHEN-WEPPERSDORF-UND-KOBERSDO-0019)
 
-State law, first published LGBl. Nr. 72/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000019) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-weppersdorf-und-kobersdo-0019.md)
+State law, first published LGBl. Nr. 72/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000019) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-weppersdorf-und-kobersdo-0019.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-weppersdorf-und-kobersdo-0019.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-WEPPERSDORF-UND-KOBERSDO-0019
 **§ 1**

@@ -1,6 +1,6 @@
 # Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten
 
-Ordinance, first published BGBl. Nr. 227/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008301) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-pauschalierten.md)
+Ordinance, first published BGBl. Nr. 227/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008301) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-pauschalierten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-pauschalierten.md)
 
 ## § 1 Festsetzung von pauschalierten Aufwandsentschädigungen für Beamte im Gefangenenaufsichtsdienst an Justizanstalten
 § 1. Den Beamten der Justizwache sowie den Beamten des Dienstzweiges „Höherer Dienst an Justizanstalten“, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.

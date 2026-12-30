@@ -1,6 +1,6 @@
 # Einrichtung eines Beirats für das Gedenk- und Erinnerungsjahr 2018
 
-Ordinance, first published BGBl. II Nr. 256/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009636) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-eines-beirats-fuer-das-gedenk-und.md)
+Ordinance, first published BGBl. II Nr. 256/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009636) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-eines-beirats-fuer-das-gedenk-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-eines-beirats-fuer-das-gedenk-und.md)
 
 ## § 1 Einrichtung eines Beirats für das Gedenk- und Erinnerungsjahr 2018
 **Einsetzung des Beirats für das Gedenk- und Erinnerungsjahr 2018**

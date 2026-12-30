@@ -1,6 +1,6 @@
 # Beginn und Durchführung der automatisierten Datenübermittlung mit den lokalen Evidenzen gemäß § 5 des Bildungsdokumentationsgesetzes 2020
 
-Ordinance, first published BGBl. II Nr. 353/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012018) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beginn-und-durchfuehrung-der-automatisierten.md)
+Ordinance, first published BGBl. II Nr. 353/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012018) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beginn-und-durchfuehrung-der-automatisierten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beginn-und-durchfuehrung-der-automatisierten.md)
 
 ## § 1 Beginn und Durchführung der automatisierten Datenübermittlung mit den lokalen Evidenzen gemäß § 5 des Bildungsdokumentationsgesetzes 2020
 **Regelungsgegenstand**

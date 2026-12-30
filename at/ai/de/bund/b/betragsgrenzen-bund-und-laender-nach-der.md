@@ -1,6 +1,6 @@
 # Betragsgrenzen (Bund und Länder) nach der Vereinbarung über einen Konsultationsmechanismus für das Jahr 2026
 
-Ordinance, first published BGBl. II Nr. 147/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013197) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/betragsgrenzen-bund-und-laender-nach-der.md)
+Ordinance, first published BGBl. II Nr. 147/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013197) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betragsgrenzen-bund-und-laender-nach-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/betragsgrenzen-bund-und-laender-nach-der.md)
 
 ## § 1 Betragsgrenzen (Bund und Länder) nach der Vereinbarung über einen Konsultationsmechanismus für das Jahr 2026
 § 1. Die Betragsgrenze für das Jahr 2026 gemäß Art. 4 Abs. 5 der Vereinbarung über einen Konsultationsmechanismus, BGBl. I Nr. 35/1999, für Vorhaben des Bundes, die in Höhe von 0,1 vT der Ertragsanteile aller Länder und Gemeinden gemäß dem Bundesvoranschlag 2026 festzusetzen ist, beträgt 3 589 890 Euro.

@@ -1,0 +1,10 @@
+# AIF-Warnhinweisverordnung: earlier versions
+
+[AIF-Warnhinweisverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aif-warnhinweisverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008526&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2013-07-31 (BGBl. II Nr. 224/2013): [AIF-Warnhinweisverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/7d7dee85f41177299d4a922503539212ea481363/at/law/de/bund/a/aif-warnhinweisverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

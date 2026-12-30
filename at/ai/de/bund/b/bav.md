@@ -1,6 +1,6 @@
 # Betriebsmittelanzeigeverordnung (BAV)
 
-Ordinance, first published BGBl. II Nr. 301/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013315) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bav.md)
+Ordinance, first published BGBl. II Nr. 301/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013315) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bav.md)
 
 ## § 1 BAV
 **Regelungsgegenstand**

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes bezüglich der A 21 Wiener Außenring Autobahn im Bereich der Gemeinde Brunn am Gebirge
 
-Ordinance, first published BGBl. Nr. 780/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012433) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-bezueglich-der-a.md)
+Ordinance, first published BGBl. Nr. 780/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012433) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-bezueglich-der-a.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-bezueglich-der-a.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes bezüglich der A 21 Wiener Außenring Autobahn im Bereich der Gemeinde Brunn am Gebirge
 - 1. Im Bereich der Anschlußstelle Brunn am Gebirge werden folgende Anschlüsse von Gemeindestraßen in die Zu- und Abfahrtsstraßen der Autobahn hergestellt:

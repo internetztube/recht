@@ -1,6 +1,6 @@
 # Pflanzgutverordnung
 
-Ordinance, first published BGBl. II Nr. 425/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011025) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pflanzgutverordnung.md)
+Ordinance, first published BGBl. II Nr. 425/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011025) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflanzgutverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pflanzgutverordnung.md)
 
 Open the part you need:
 

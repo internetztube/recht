@@ -1,6 +1,6 @@
 # Lehrplan – Evangelischer Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen
 
-Notice, first published BGBl. II Nr. 479/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001732) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-evangelischer-religionsunterricht-des.md)
+Notice, first published BGBl. II Nr. 479/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001732) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-evangelischer-religionsunterricht-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-evangelischer-religionsunterricht-des.md)
 
 ## Art. 1 Lehrplan – Evangelischer Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen
 Der in der Anlage wiedergegebene Lehrplan für den evangelischen Religionsunterricht des Berufsvorbereitungsjahres an Sonderschulen (ausgenommen die Sonderschule für schwerstbehinderte Kinder) wurde vom Evangelischen Oberkirchenrat A. und H. B. erlassen und wird hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.

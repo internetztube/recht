@@ -1,6 +1,6 @@
 # Grundstücksverkehr-Vereinbarung (GruVe-VE)
 
-State law, first published LGBl. Nr. 53/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000348) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gruve-ve.md)
+State law, first published LGBl. Nr. 53/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000348) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gruve-ve.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gruve-ve.md)
 
 ## Art. 1 GruVe-VE
 **Abschnitt I**

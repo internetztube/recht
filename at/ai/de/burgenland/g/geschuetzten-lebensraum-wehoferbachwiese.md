@@ -1,6 +1,6 @@
 # Geschützten Lebensraum Wehoferbachwiese (GESCHUETZTEN-LEBENSRAUM-WEHOFERBACHWIESE)
 
-State law, first published LGBl. Nr. 37/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000786) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschuetzten-lebensraum-wehoferbachwiese.md)
+State law, first published LGBl. Nr. 37/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000786) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschuetzten-lebensraum-wehoferbachwiese.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschuetzten-lebensraum-wehoferbachwiese.md)
 
 ## § 1 GESCHUETZTEN-LEBENSRAUM-WEHOFERBACHWIESE
 **§ 1**

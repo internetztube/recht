@@ -1,6 +1,6 @@
 # Beitragsfreie pauschalierte Aufwandsentschädigungen
 
-Ordinance, first published BGBl. II Nr. 409/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002282) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beitragsfreie-pauschalierte.md)
+Ordinance, first published BGBl. II Nr. 409/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002282) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beitragsfreie-pauschalierte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beitragsfreie-pauschalierte.md)
 
 ## § 1 Beitragsfreie pauschalierte Aufwandsentschädigungen
 § 1. Nicht als Entgelt im Sinne des § 49 Abs. 1 ASVG gelten Aufwandsentschädigungen bis zur Höhe von 537,78 € im Kalendermonat, soweit sie an Dienstnehmer oder diesen nach § 4 Abs. 4 ASVG gleichgestellte Personen (freie Dienstnehmer) geleistet werden, die als

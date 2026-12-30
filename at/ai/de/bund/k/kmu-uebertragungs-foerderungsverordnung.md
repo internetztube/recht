@@ -1,6 +1,6 @@
 # KMU-Übertragungs-Förderungsverordnung
 
-Ordinance, first published BGBl. II Nr. 483/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002366) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kmu-uebertragungs-foerderungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 483/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002366) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kmu-uebertragungs-foerderungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kmu-uebertragungs-foerderungsverordnung.md)
 
 ## § 1 KMU-Übertragungs-Förderungsverordnung
 **Förderung der Übertragung**
@@ -20,7 +20,7 @@ Version since 2015-11-28 (BGBl. II Nr. 389/2015), [source](https://www.ris.bka.g
 (4) Keine Betriebsübertragung im Sinne des § 5a Abs. 1 NeuFöG liegt vor, wenn der neue Betriebsinhaber sich innerhalb der letzten 5 Jahre vor dem Zeitpunkt der Übertragung als Betriebsinhaber eines Betriebes vergleichbarer Art betätigt hat. Vergleichbare Betriebe sind solche der selben Klasse im Sinne der Systematik der Wirtschaftstätigkeiten, ÖNACE in der geltenden Fassung (herausgegeben von der Bundesanstalt Statistik Österreich).
 Version since 2016-01-01 (BGBl. II Nr. 389/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176380)
 Decisions (1 of 1):
-- [VwGH Ro 2017/15/0020](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/05/JWT_2017150020_20180529J00.md) 2018-05-29: … ebs als funktionsfähige Sachgesamtheit und daher derjenigen wesentlichen Betriebsmittel, durch die der Erwerber in die Lage versetzt werde, den Betrieb fortzuführen, eine Betriebsübertragung im Sinne des § 5a NeuFöG iVm § 2 Abs. 3 der KMU-Übertragungs-Förderungsverordnung vor.
+- [VwGH Ro 2017/15/0020](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2018/05/JWT_2017150020_20180529J00.md) 2018-05-29: … ebs als funktionsfähige Sachgesamtheit und daher derjenigen wesentlichen Betriebsmittel, durch die der Erwerber in die Lage versetzt werde, den Betrieb fortzuführen, eine Betriebsübertragung im Sinne des § 5a NeuFöG iVm § 2 Abs. 3 der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KMU-%C3%9Cbertragungs-F%C3%B6rderungsverordnung%20%C2%A72)
 
 ## § 3 KMU-Übertragungs-Förderungsverordnung
@@ -37,7 +37,7 @@ Version since 2002-12-18, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (5) Die Bestätigung über die Beratung durch die Sozialversicherungsanstalt der gewerblichen Wirtschaft kann entfallen, wenn ausschließlich die Wirkungen des § 1 Z 1 NeuFöG eintreten.
 Version since 2015-11-28 (BGBl. II Nr. 389/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176378)
 Decisions (1 of 1):
-- [VwGH Ra 2019/16/0153](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/11/JWT_2019160153_20191112L00.md) 2019-11-12: … etriebsübertragungen sind die Bestimmungen des Paragraph eins, Ziffer eins, 3, und 5 sowie der Paragraphen 3, 4 und 7 sinngemäß anzuwenden (Paragraph 5 a, Absatz 2, Ziffer eins, leg. cit.) ... Dementsprechend führt auch § 4 Abs. 1 der KMU-Übertragungs-Förderungsverordnung, BGBl. II 2002/483 idF BGBl. II 2015/389 aus:Dementsprechend führt auch Paragraph 4, Absatz eins, der KMU-Übertragungs-Förderungsverordnung, BGBl. römisch zwei 2002/483 in der Fassung BGBl. römisch zwei 2015/389 aus: 'Ab 1. Jänner 2004 treten die Wirkungen de …
+- [VwGH Ra 2019/16/0153](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/11/JWT_2019160153_20191112L00.md) 2019-11-12: … etriebsübertragungen sind die Bestimmungen des Paragraph eins, Ziffer eins, 3, und 5 sowie der Paragraphen 3, 4 und 7 sinngemäß anzuwenden (Paragraph 5 a, Absatz 2, Ziffer eins, leg. cit.) ... Dementsprechend führt auch § 4 Abs. 1 der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KMU-%C3%9Cbertragungs-F%C3%B6rderungsverordnung%20%C2%A74)
 
 ## § 5 KMU-Übertragungs-Förderungsverordnung

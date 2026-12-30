@@ -1,6 +1,6 @@
 # Vermögenswerte nach den ehemaligen Landkreisen (VERMOEGENSWERTE-NACH-DEN-EHEMALIGEN-LANDKREISEN)
 
-State law, first published LGBl. Nr. 26/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000087) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vermoegenswerte-nach-den-ehemaligen-landkreisen.md)
+State law, first published LGBl. Nr. 26/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000087) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vermoegenswerte-nach-den-ehemaligen-landkreisen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vermoegenswerte-nach-den-ehemaligen-landkreisen.md)
 
 ## § 1 VERMOEGENSWERTE-NACH-DEN-EHEMALIGEN-LANDKREISEN
 **§1**

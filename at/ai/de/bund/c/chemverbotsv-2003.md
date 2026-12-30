@@ -1,6 +1,6 @@
 # Chemikalien-Verbotsverordnung 2003 (ChemVerbotsV 2003)
 
-Ordinance, first published BGBl. II Nr. 477/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002993) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/chemverbotsv-2003.md)
+Ordinance, first published BGBl. II Nr. 477/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002993) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/chemverbotsv-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/chemverbotsv-2003.md)
 
 ## § 1 ChemVerbotsV 2003
 **I. Abschnitt**

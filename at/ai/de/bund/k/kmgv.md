@@ -1,6 +1,6 @@
 # Kilometergeldverordnung (KmGV)
 
-Ordinance, first published BGBl. II Nr. 289/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012716) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kmgv.md)
+Ordinance, first published BGBl. II Nr. 289/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012716) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kmgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kmgv.md)
 
 ## § 1 KmGV
 § 1. Die pauschale Berücksichtigung von Aufwendungen aus der betrieblichen oder beruflichen Nutzung von Fahrzeugen hat entsprechend den folgenden Bestimmungen durch den Ansatz des Kilometergeldes zu erfolgen, das gemäß Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, in der jeweils geltenden Fassung, für Personen- und Kombinationskraftwagen, Motorräder, Motorfahrräder und Fahrräder vorgesehen ist.

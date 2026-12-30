@@ -1,6 +1,6 @@
 # Erhebung eines Zuschlags zur Bundesautomaten- und VLT-Abgabe (ERHEBUNG-EINES-ZUSCHLAGS-ZUR-BUNDESAUTOMATEN)
 
-State law, first published LGBl. Nr. 78/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000810) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erhebung-eines-zuschlags-zur-bundesautomaten.md)
+State law, first published LGBl. Nr. 78/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000810) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erhebung-eines-zuschlags-zur-bundesautomaten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erhebung-eines-zuschlags-zur-bundesautomaten.md)
 
 ## § 1 ERHEBUNG-EINES-ZUSCHLAGS-ZUR-BUNDESAUTOMATEN
 **§ 1**

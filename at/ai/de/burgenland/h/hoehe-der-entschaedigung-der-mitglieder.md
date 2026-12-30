@@ -1,6 +1,6 @@
 # Höhe der Entschädigung der Mitglieder und Ersatzmitglieder der Schiedskommission nach dem Bgld. KAG 2000 (HOEHE-DER-ENTSCHAEDIGUNG-DER-MITGLIEDER)
 
-State law, first published LGBl. Nr. 51/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000799) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/hoehe-der-entschaedigung-der-mitglieder.md)
+State law, first published LGBl. Nr. 51/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000799) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hoehe-der-entschaedigung-der-mitglieder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/hoehe-der-entschaedigung-der-mitglieder.md)
 
 ## § 1 HOEHE-DER-ENTSCHAEDIGUNG-DER-MITGLIEDER
 **§ 1**

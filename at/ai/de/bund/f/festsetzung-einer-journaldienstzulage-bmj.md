@@ -1,6 +1,6 @@
 # Festsetzung einer Journaldienstzulage - BMJ
 
-Ordinance, first published BGBl. Nr. 551/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-einer-journaldienstzulage-bmj.md)
+Ordinance, first published BGBl. Nr. 551/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008288) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-einer-journaldienstzulage-bmj.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-einer-journaldienstzulage-bmj.md)
 
 ## § 1 Festsetzung einer Journaldienstzulage - BMJ
 § 1. Den Richtern, staatsanwaltschaftlichen Beamten und nichtrichterlichen Bediensteten der Justiz, die bei den mit Strafsachen befaßten Gerichten und den Staatsanwaltschaften zu einem Journaldienst herangezogen werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 4.

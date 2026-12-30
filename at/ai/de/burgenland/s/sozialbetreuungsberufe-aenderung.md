@@ -1,6 +1,6 @@
 # Sozialbetreuungsberufe, Änderung (SOZIALBETREUUNGSBERUFE-AENDERUNG)
 
-State law, first published LGBl. Nr. 109/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001495) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sozialbetreuungsberufe-aenderung.md)
+State law, first published LGBl. Nr. 109/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001495) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sozialbetreuungsberufe-aenderung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sozialbetreuungsberufe-aenderung.md)
 
 ## Art. 1 SOZIALBETREUUNGSBERUFE-AENDERUNG
 **Artikel I**

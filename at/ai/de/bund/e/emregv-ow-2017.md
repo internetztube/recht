@@ -1,6 +1,6 @@
 # Emissionsregisterverordnung 2017 (EmRegV-OW 2017)
 
-Ordinance, first published BGBl. II Nr. 207/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009954) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/emregv-ow-2017.md)
+Ordinance, first published BGBl. II Nr. 207/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009954) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/emregv-ow-2017.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/emregv-ow-2017.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Abschlusstermine für das Finanzjahr 2012
 
-Ordinance, first published BGBl. II Nr. 356/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007520) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abschlusstermine-fuer-das-finanzjahr-2012.md)
+Ordinance, first published BGBl. II Nr. 356/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007520) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abschlusstermine-fuer-das-finanzjahr-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abschlusstermine-fuer-das-finanzjahr-2012.md)
 
 ## § 1 Abschlusstermine für das Finanzjahr 2012
 **Gegenstand**

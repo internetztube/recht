@@ -1,6 +1,6 @@
 # Schiffahrt auf einer Teilfläche des Neusiedler Sees, Verbot (SCHIFFAHRT-AUF-EINER-TEILFLAECHE-DES)
 
-State law, first published LGBl. Nr. 60/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schiffahrt-auf-einer-teilflaeche-des.md)
+State law, first published LGBl. Nr. 60/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000217) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schiffahrt-auf-einer-teilflaeche-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schiffahrt-auf-einer-teilflaeche-des.md)
 
 ## § 1 SCHIFFAHRT-AUF-EINER-TEILFLAECHE-DES
 **§ 1**

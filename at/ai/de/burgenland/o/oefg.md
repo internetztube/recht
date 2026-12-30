@@ -1,6 +1,6 @@
 # Burgenländisches Ökoförderungsgesetz (Bgld. ÖFG)
 
-State law, first published LGBl. Nr. 40/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000626) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/o/oefg.md)
+State law, first published LGBl. Nr. 40/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000626) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/o/oefg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/o/oefg.md)
 
 ## § 1 Bgld. ÖFG
 **§ 1**

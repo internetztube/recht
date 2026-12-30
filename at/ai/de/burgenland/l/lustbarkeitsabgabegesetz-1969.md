@@ -1,6 +1,6 @@
 # Lustbarkeitsabgabegesetz 1969 (LUSTBARKEITSABGABEGESETZ-1969)
 
-State law, first published LGBl. Nr. 40/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000079) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lustbarkeitsabgabegesetz-1969.md)
+State law, first published LGBl. Nr. 40/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000079) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lustbarkeitsabgabegesetz-1969.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lustbarkeitsabgabegesetz-1969.md)
 
 ## § 1 LUSTBARKEITSABGABEGESETZ-1969
 **I. Allgemeine Bestimmungen**

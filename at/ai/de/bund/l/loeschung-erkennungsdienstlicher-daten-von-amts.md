@@ -1,6 +1,6 @@
 # Löschung erkennungsdienstlicher Daten von Amts wegen
 
-Ordinance, first published BGBl. II Nr. 361/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002857) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/loeschung-erkennungsdienstlicher-daten-von-amts.md)
+Ordinance, first published BGBl. II Nr. 361/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002857) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/loeschung-erkennungsdienstlicher-daten-von-amts.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/loeschung-erkennungsdienstlicher-daten-von-amts.md)
 
 ## § 1 Löschung erkennungsdienstlicher Daten von Amts wegen
 **Anwendungsbereich**

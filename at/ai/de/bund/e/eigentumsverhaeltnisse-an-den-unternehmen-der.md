@@ -1,6 +1,6 @@
 # Eigentumsverhältnisse an den Unternehmen der österreichischen Elektrizitätswirtschaft
 
-Federal constitutional act, first published BGBl. I Nr. 143/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007996) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eigentumsverhaeltnisse-an-den-unternehmen-der.md)
+Federal constitutional act, first published BGBl. I Nr. 143/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007996) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eigentumsverhaeltnisse-an-den-unternehmen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eigentumsverhaeltnisse-an-den-unternehmen-der.md)
 
 ## § 1 Eigentumsverhältnisse an den Unternehmen der österreichischen Elektrizitätswirtschaft
 § 1. (1) Vom Aktienkapital der Österreichischen Elektrizitätswirtschafts-Aktiengesellschaft (Verbundgesellschaft) muß mindestens 51 vH im Eigentum des Bundes stehen. Mit Ausnahme von Gebietskörperschaften und Unternehmungen, an denen Gebietskörperschaften mit mindestens 51 vH beteiligt sind, ist das Stimmrecht jedes Aktionärs in der Hauptversammlung mit 5 vH des Grundkapitals beschränkt.

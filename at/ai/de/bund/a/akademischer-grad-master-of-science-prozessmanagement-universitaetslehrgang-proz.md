@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Science (Prozessmanagement)“, Universitätslehrgang „Prozessmanagement (MSc.)“
 
-Ordinance, first published BGBl. II Nr. 4/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002413) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-science-prozessmanagement-universitaetslehrgang-proz.md)
+Ordinance, first published BGBl. II Nr. 4/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002413) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-prozessmanagement-universitaetslehrgang-proz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-science-prozessmanagement-universitaetslehrgang-proz.md)
 
 ## § 1 Akademischer Grad „Master of Science (Prozessmanagement)“, Universitätslehrgang „Prozessmanagement (MSc.)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an die Absolventinnen und Absolventen des Universitätslehrganges „Prozessmanagement, Master of Science“, der Donau-Universität Krems den akademischen Grad „Master of Science (Prozessmanagement)“, abgekürzt „MSc.“, zu verleihen.

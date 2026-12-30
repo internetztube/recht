@@ -1,6 +1,6 @@
 # Auslandskatastrophenfondsgesetz
 
-Federal act, first published BGBl. I Nr. 23/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004014) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auslandskatastrophenfondsgesetz.md)
+Federal act, first published BGBl. I Nr. 23/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004014) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auslandskatastrophenfondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auslandskatastrophenfondsgesetz.md)
 
 ## § 1 Auslandskatastrophenfondsgesetz
 **1. Abschnitt**

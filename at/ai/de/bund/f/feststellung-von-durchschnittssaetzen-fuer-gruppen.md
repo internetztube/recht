@@ -1,6 +1,6 @@
 # Feststellung von Durchschnittssätzen für Gruppen von Bestandobjekten für die Selbstberechnung der Bestandvertragsgebühr
 
-Ordinance, first published BGBl. II Nr. 242/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005154) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feststellung-von-durchschnittssaetzen-fuer-gruppen.md)
+Ordinance, first published BGBl. II Nr. 242/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005154) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feststellung-von-durchschnittssaetzen-fuer-gruppen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feststellung-von-durchschnittssaetzen-fuer-gruppen.md)
 
 ## § 1 Feststellung von Durchschnittssätzen für Gruppen von Bestandobjekten für die Selbstberechnung der Bestandvertragsgebühr
 § 1. Gemäß § 17 Abs. 1 GebG ist für die Festsetzung der Gebühren der Inhalt der über das Rechtsgeschäft errichteten Vertragsurkunde maßgebend. Zum Urkundeninhalt zählt auch der Inhalt von Schriften, der durch Bezugnahme zum rechtsgeschäftlichen Inhalt gemacht wird. Dies hat zur Folge, daß Leistungen, zu deren Erbringung sich der Bestandnehmer vertraglich verpflichtet hat, für die Ermittlung der Bemessungsgrundlage der Gebühr mit den in der Vertragsurkunde angeführten Werten anzusetzen sind.

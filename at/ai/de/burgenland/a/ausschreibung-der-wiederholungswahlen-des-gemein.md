@@ -1,6 +1,6 @@
 # Ausschreibung der Wiederholungswahlen des Gemeinderates und des Bürgermeisters in der Marktgemeinde Wiesen (AUSSCHREIBUNG-DER-WIEDERHOLUNGSWAHLEN-DES-GEMEIN)
 
-State law, first published LGBl. Nr. 19/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000659) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-wiederholungswahlen-des-gemein.md)
+State law, first published LGBl. Nr. 19/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000659) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-wiederholungswahlen-des-gemein.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-wiederholungswahlen-des-gemein.md)
 
 ## § 1 AUSSCHREIBUNG-DER-WIEDERHOLUNGSWAHLEN-DES-GEMEIN
 § 1. Für die Marktgemeinde Wiesen wird infolge teilweiser Aufhebung der am 7. Oktober 2007 stattgefundenen Wahl des Gemeinderates und des Bürgermeisters durch die Landeswahlbehörde die Wiederholung der Wahl des Gemeinderates und des Bürgermeisters der Marktgemeinde Wiesen ab dem Zeitpunkt des Ablaufs der Frist für die Einbringung von Wahlvorschlägen für die Wahl des Gemeinderates und des Bürgermeisters ausgeschrieben.

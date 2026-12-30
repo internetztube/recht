@@ -1,6 +1,6 @@
 # Schwerkriegsbeschädigtenausweis
 
-Ordinance, first published RVBl. S 4/1944. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008109) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schwerkriegsbeschaedigtenausweis.md)
+Ordinance, first published RVBl. S 4/1944. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008109) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schwerkriegsbeschaedigtenausweis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schwerkriegsbeschaedigtenausweis.md)
 
 ## Art. 1 Schwerkriegsbeschädigtenausweis
 **I. Vergünstigungen.**

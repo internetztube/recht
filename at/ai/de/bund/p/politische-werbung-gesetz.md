@@ -1,6 +1,6 @@
 # Politische-Werbung-Gesetz
 
-Federal act, first published BGBl. I Nr. 21/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013159) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/politische-werbung-gesetz.md)
+Federal act, first published BGBl. I Nr. 21/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013159) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/politische-werbung-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/politische-werbung-gesetz.md)
 
 Open the part you need:
 

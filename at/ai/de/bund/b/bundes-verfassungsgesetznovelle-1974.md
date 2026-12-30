@@ -1,6 +1,6 @@
 # Bundes-Verfassungsgesetznovelle 1974
 
-Federal constitutional act, first published BGBl. Nr. 444/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000558) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-verfassungsgesetznovelle-1974.md)
+Federal constitutional act, first published BGBl. Nr. 444/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000558) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-verfassungsgesetznovelle-1974.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-verfassungsgesetznovelle-1974.md)
 
 ## Art. 1 Bundes-Verfassungsgesetznovelle 1974
 **Artikel I**

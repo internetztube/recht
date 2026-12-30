@@ -1,6 +1,6 @@
 # VfGH-Aufhebung V d. Landeshauptmannes von Tirol
 
-Notice, first published BGBl. Nr. 591/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000926) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von-tirol.md)
+Notice, first published BGBl. Nr. 591/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000926) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von-tirol.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-v-d-landeshauptmannes-von-tirol.md)
 
 ## Art. 1 VfGH-Aufhebung V d. Landeshauptmannes von Tirol
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 23. Juni 1988, V 29/88-12, V 102/88-61,

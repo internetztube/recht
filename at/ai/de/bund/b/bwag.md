@@ -1,6 +1,6 @@
 # Bodenwertabgabegesetz (BWAG)
 
-Federal act, first published BGBl. Nr. 285/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003924) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bwag.md)
+Federal act, first published BGBl. Nr. 285/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003924) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bwag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bwag.md)
 
 ## § 1 BWAG
 **§ 1. Gegenstand der Bodenwertabgabe.**
@@ -27,8 +27,8 @@ Version since 1961-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Tritt ein Befreiungsgrund erstmalig ein oder fällt ein Befreiungsgrund weg, so hat der Abgabepflichtige dies dem Finanzamt innerhalb eines Monates anzuzeigen.
 Version since 2000-12-30 (BGBl. I Nr. 142/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40013786)
 Decisions (2 of 2):
-- [VwGH 2002/16/0145](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2002/06/JWT_2002160145_20020618X00.md) 2002-06-18: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Planung Widmung BauRallg3 | cites: Der Verwaltungsgerichtshof hat erwogen: § 3 Abs. 2 BWAG lautet auszugsweise: Paragraph 3, Absatz 2, BWAG lautet auszugsweise: "(2)Absatz 2,Die Entrichtung der Bodenwertabgabe entfällt außerdem ... 2. für unbebaute Grundstücke, ... f) für die ein den flächenmäßig überwiegenden Teil des Grundstückes betreffende …
-- [VwGH 2001/16/0192](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2001/04/JWT_2001160192_20010426X00.md) 2001-04-26: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Planung Widmung BauRallg3 | cites: Der Verwaltungsgerichtshof hat erwogen: § 3 Abs. 2 BWAG lautet auszugsweise: Paragraph 3, Absatz 2, BWAG lautet auszugsweise: "(2)Absatz 2,Die Entrichtung der Bodenwertabgabe entfällt außerdem ... 2. für unbebaute Grundstücke, ... f) für die ein den flächenmäßig überwiegenden Teil des Grundstückes betreffende …
+- [VwGH 2002/16/0145](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2002/06/JWT_2002160145_20020618X00.md) 2002-06-18: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Planung Widmung BauRallg3 | cites: Der Verwaltungsgerichtshof hat erwogen: § 3 Abs. 2 BWAG lautet auszugsweise: Paragraph 3, Absatz 2, BWAG lautet auszugsweise: "(2)Absatz 2,Die Entrichtung der Bodenwertabgabe entfällt außerdem ... 2. für unbebaute Grundstücke, ... f) für …
+- [VwGH 2001/16/0192](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2001/04/JWT_2001160192_20010426X00.md) 2001-04-26: Auslegung Anwendung der Auslegungsmethoden Bindung an den Wortlaut des Gesetzes VwRallg3/2/1 Planung Widmung BauRallg3 | cites: Der Verwaltungsgerichtshof hat erwogen: § 3 Abs. 2 BWAG lautet auszugsweise: Paragraph 3, Absatz 2, BWAG lautet auszugsweise: "(2)Absatz 2,Die Entrichtung der Bodenwertabgabe entfällt außerdem ... 2. für unbebaute Grundstücke, ... f) für …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BWAG%20%C2%A73)
 
 ## § 4 BWAG

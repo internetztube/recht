@@ -1,6 +1,6 @@
 # Besteuerung von Einkünften von Unternehmensberatern
 
-Ordinance, first published BGBl. II Nr. 437/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004464) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/besteuerung-von-einkuenften-von.md)
+Ordinance, first published BGBl. II Nr. 437/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004464) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/besteuerung-von-einkuenften-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/besteuerung-von-einkuenften-von.md)
 
 ## § 1 Besteuerung von Einkünften von Unternehmensberatern
 § 1. Die Tätigkeit eines Unternehmensberaters fällt unter Artikel 7 des Abkommens.

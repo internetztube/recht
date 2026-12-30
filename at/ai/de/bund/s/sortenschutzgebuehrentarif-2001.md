@@ -1,6 +1,6 @@
 # Sortenschutzgebührentarif 2001
 
-Ordinance, first published BGBl. II Nr. 314/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001490) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sortenschutzgebuehrentarif-2001.md)
+Ordinance, first published BGBl. II Nr. 314/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001490) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sortenschutzgebuehrentarif-2001.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sortenschutzgebuehrentarif-2001.md)
 
 ## § 1 Sortenschutzgebührentarif 2001
 § 1. Die Anmeldegebühr beträgt für alle Pflanzenarten 200 Euro und ist bei der Antragstellung zu entrichten.

@@ -1,6 +1,6 @@
 # Ermächtigung zur Verfügung über bewegliches Bundesvermögen
 
-Federal act, first published BGBl. I Nr. 61/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012617) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-zur-verfuegung-ueber-bewegliches.md)
+Federal act, first published BGBl. I Nr. 61/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012617) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-zur-verfuegung-ueber-bewegliches.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigung-zur-verfuegung-ueber-bewegliches.md)
 
 ## § 1 Ermächtigung zur Verfügung über bewegliches Bundesvermögen
 § 1. Der Bundesminister für Finanzen wird zu nachstehenden Verfügungen über bewegliches Bundesvermögen ermächtigt:

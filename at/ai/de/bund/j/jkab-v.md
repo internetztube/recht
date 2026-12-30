@@ -1,6 +1,6 @@
 # Jahres- und Konzernabschluss-Verordnung (JKAB-V)
 
-Ordinance, first published BGBl. II Nr. 470/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005159) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/jkab-v.md)
+Ordinance, first published BGBl. II Nr. 470/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005159) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jkab-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/jkab-v.md)
 
 ## § 1 JKAB-V
 § 1. Kreditinstitute haben die Daten des geprüften Jahresabschlusses gemäß § 44 Abs. 1 BWG und die sonstigen Vermögens und Erfolgsdaten entsprechend Anlage A1 zu gliedern.

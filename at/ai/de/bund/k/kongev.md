@@ -1,6 +1,6 @@
 # Kontrollgerätekartenverordnung (KonGeV)
 
-Ordinance, first published BGBl. II Nr. 48/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003934) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kongev.md)
+Ordinance, first published BGBl. II Nr. 48/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003934) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kongev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kongev.md)
 
 ## § 1 KonGeV
 **Definition**
@@ -30,7 +30,7 @@ Version since 2005-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (5) Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre.
 Version since 2020-05-29 (BGBl. II Nr. 238/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223505)
 Decisions (1 of 1):
-- [OGH 9ObA92/06d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/10/JJT_20061018_OGH0002_009OBA00092_06D0000_000.md) 2006-10-18 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in ZAS-Judikatur 2007/7 = ARD 5744/1/07 (Adamovic, ARD 5744/4/07) = Heilegger, infas 2007,4 = infas 2007,15/A4 infas 2007 A4 = ecolex 2007/64 S 133 ecolex 1007,133 = RZ 2007,74  … | cites: Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre (§ 2 Abs 5 KonGeV). Für ihre Ausstellung ist ein Kostenersatz von 70 Euro zu entrichten (§ 6 Z 2 KonGeV).In Entsprechung gemeinschaftsrechtlicher Vorgaben, auf die noch eingegangen werden wird, wurden durch die 25. KFG-Novelle Bundesgesetzblatt Teil eins, Nr 175 aus 2004,) ges …
+- [OGH 9ObA92/06d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/10/JJT_20061018_OGH0002_009OBA00092_06D0000_000.md) 2006-10-18 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in ZAS-Judikatur 2007/7 = ARD 5744/1/07 (Adamovic, ARD 5744/4/07) = Heilegger, infas 2007,4 = infas 2007,15/A4 infas … | cites: Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre (§ 2 Abs 5 KonGeV). Für ihre Ausstellung ist ein Kostenersatz von 70 Euro zu entrichten (§ 6 Z 2 KonGeV).In Entsprechung gemeinschaftsrechtlicher Vorgaben, auf die noch eingegangen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KonGeV%20%C2%A72)
 
 ## § 3 KonGeV
@@ -83,7 +83,7 @@ Version since 2005-02-26, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Wird in den Fällen des § 4 eine neue Fahrerkarte beantragt (Ersatzkarte), so ist für die Ausstellung der Ersatz-Fahrerkarte ein Kostenersatz von 9 Euro pro angefangenem Jahr der verbleibenden Gültigkeitsdauer zu entrichten.
 Version since 2020-06-01 (BGBl. II Nr. 238/2020), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40223507)
 Decisions (1 of 1):
-- [OGH 9ObA92/06d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/10/JJT_20061018_OGH0002_009OBA00092_06D0000_000.md) 2006-10-18 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in ZAS-Judikatur 2007/7 = ARD 5744/1/07 (Adamovic, ARD 5744/4/07) = Heilegger, infas 2007,4 = infas 2007,15/A4 infas 2007 A4 = ecolex 2007/64 S 133 ecolex 1007,133 = RZ 2007,74  … | cites: Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre (§ 2 Abs 5 KonGeV). Für ihre Ausstellung ist ein Kostenersatz von 70 Euro zu entrichten (§ 6 Z 2 KonGeV).In Entsprechung gemeinschaftsrechtlicher Vorgaben, auf die noch eingegangen werden wird, wurden durch die 25. KFG-Novelle Bundesgesetzblatt Teil eins, Nr 175 aus 2004,) gesetzliche Bestimmungen über die Ausrüstung von bestimmten Lastkraftwagen und Autobussen …
+- [OGH 9ObA92/06d](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2006/10/JJT_20061018_OGH0002_009OBA00092_06D0000_000.md) 2006-10-18 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in ZAS-Judikatur 2007/7 = ARD 5744/1/07 (Adamovic, ARD 5744/4/07) = Heilegger, infas 2007,4 = infas 2007,15/A4 infas … | cites: Die Gültigkeitsdauer der Fahrerkarte beträgt fünf Jahre (§ 2 Abs 5 KonGeV). Für ihre Ausstellung ist ein Kostenersatz von 70 Euro zu entrichten (§ 6 Z 2 KonGeV).In Entsprechung gemeinschaftsrechtlicher Vorgaben, auf die noch eingegangen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KonGeV%20%C2%A76)
 
 ## § 8 KonGeV

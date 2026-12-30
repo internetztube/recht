@@ -1,6 +1,6 @@
 # Abgeltung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirtschaft
 
-Federal act, first published BGBl. Nr. 319/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000380) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abgeltung-gewisser-ansprueche-aus.md)
+Federal act, first published BGBl. Nr. 319/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000380) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgeltung-gewisser-ansprueche-aus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abgeltung-gewisser-ansprueche-aus.md)
 
 ## § 1 Abgeltung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirtschaft
 § 1. Die Bestimmungen dieses Bundesgesetzes regeln die Abgeltung der auf Grund des Bundesgesetzes vom 5. Juli 1962, BGBl. Nr. 187, über die Anmeldung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirtschaft angemeldeten Ansprüche.

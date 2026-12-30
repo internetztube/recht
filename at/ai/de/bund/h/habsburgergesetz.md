@@ -1,6 +1,6 @@
 # Habsburgergesetz
 
-Federal constitutional act, first published StGBl. Nr. 209/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000038) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/habsburgergesetz.md)
+Federal constitutional act, first published StGBl. Nr. 209/1919. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000038) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/habsburgergesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/habsburgergesetz.md)
 
 ## § 1 Habsburgergesetz
 **I. Abschnitt.**

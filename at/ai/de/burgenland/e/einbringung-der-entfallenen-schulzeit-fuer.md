@@ -1,6 +1,6 @@
 # Einbringung der entfallenen Schulzeit für Berufsschulen (EINBRINGUNG-DER-ENTFALLENEN-SCHULZEIT-FUER)
 
-State law, first published LGBl. Nr. 20/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001268) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einbringung-der-entfallenen-schulzeit-fuer.md)
+State law, first published LGBl. Nr. 20/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001268) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einbringung-der-entfallenen-schulzeit-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einbringung-der-entfallenen-schulzeit-fuer.md)
 
 ## § 1 EINBRINGUNG-DER-ENTFALLENEN-SCHULZEIT-FUER
 **§ 1**

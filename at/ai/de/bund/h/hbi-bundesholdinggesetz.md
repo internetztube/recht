@@ -1,6 +1,6 @@
 # HBI-Bundesholdinggesetz
 
-Federal act, first published BGBl. I Nr. 51/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008906) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hbi-bundesholdinggesetz.md)
+Federal act, first published BGBl. I Nr. 51/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008906) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbi-bundesholdinggesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hbi-bundesholdinggesetz.md)
 
 ## § 1 HBI-Bundesholdinggesetz
 **Gründung der HBI-Bundesholding AG**

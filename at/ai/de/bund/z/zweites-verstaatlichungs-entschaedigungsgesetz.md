@@ -1,6 +1,6 @@
 # Zweites Verstaatlichungs-Entschädigungsgesetz
 
-Federal act, first published BGBl. Nr. 3/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006246) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweites-verstaatlichungs-entschaedigungsgesetz.md)
+Federal act, first published BGBl. Nr. 3/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006246) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweites-verstaatlichungs-entschaedigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweites-verstaatlichungs-entschaedigungsgesetz.md)
 
 ## § 1 Zweites Verstaatlichungs-Entschädigungsgesetz
 **ERSTER ABSCHNITT.**

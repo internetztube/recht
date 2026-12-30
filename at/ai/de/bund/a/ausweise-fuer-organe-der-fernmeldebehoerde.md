@@ -1,6 +1,6 @@
 # Ausweise für Organe der Fernmeldebehörde
 
-Ordinance, first published BGBl. II Nr. 306/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009308) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausweise-fuer-organe-der-fernmeldebehoerde.md)
+Ordinance, first published BGBl. II Nr. 306/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009308) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausweise-fuer-organe-der-fernmeldebehoerde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausweise-fuer-organe-der-fernmeldebehoerde.md)
 
 ## § 1 Ausweise für Organe der Fernmeldebehörde
 **Anwendungsbereich**

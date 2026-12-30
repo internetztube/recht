@@ -1,6 +1,6 @@
 # CRR-Begleitverordnung 2021 (CRR-BV 2021)
 
-Ordinance, first published BGBl. II Nr. 542/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011752) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/crr-bv-2021.md)
+Ordinance, first published BGBl. II Nr. 542/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011752) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/crr-bv-2021.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/crr-bv-2021.md)
 
 Open the part you need:
 

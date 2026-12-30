@@ -1,6 +1,6 @@
 # Rebenverkehrs-Übertragungsverordnung (REBENVERKEHRS-UEBERTRAGUNGSVERORDNUNG)
 
-State law, first published LGBl. Nr. 2/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000460) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/rebenverkehrs-uebertragungsverordnung.md)
+State law, first published LGBl. Nr. 2/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000460) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rebenverkehrs-uebertragungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/rebenverkehrs-uebertragungsverordnung.md)
 
 ## § 1 REBENVERKEHRS-UEBERTRAGUNGSVERORDNUNG
 **§ 1**

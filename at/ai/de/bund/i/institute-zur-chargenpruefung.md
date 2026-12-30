@@ -1,6 +1,6 @@
 # Institute zur Chargenprüfung
 
-Ordinance, first published BGBl. II Nr. 281/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010379) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/institute-zur-chargenpruefung.md)
+Ordinance, first published BGBl. II Nr. 281/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010379) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/institute-zur-chargenpruefung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/institute-zur-chargenpruefung.md)
 
 ## § 1 Institute zur Chargenprüfung
 § 1. Als zuständiges Institut für die Chargenprüfung von Arzneispezialitäten gemäß § 26 des Arzneimittelgesetzes wird das behördliche Arzneimittelkontrolllabor, Official Medicines Control Laboratory (OMCL), des Bundesamts für Sicherheit im Gesundheitswesen benannt.

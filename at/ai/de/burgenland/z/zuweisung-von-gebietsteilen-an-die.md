@@ -1,6 +1,6 @@
 # Zuweisung von Gebietsteilen an die Gemeinde Burgauberg-Neudauberg (ZUWEISUNG-VON-GEBIETSTEILEN-AN-DIE)
 
-State law, first published LGBl. Nr. 66/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001336) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zuweisung-von-gebietsteilen-an-die.md)
+State law, first published LGBl. Nr. 66/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001336) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zuweisung-von-gebietsteilen-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zuweisung-von-gebietsteilen-an-die.md)
 
 ## § 1 ZUWEISUNG-VON-GEBIETSTEILEN-AN-DIE
 **§ 1**

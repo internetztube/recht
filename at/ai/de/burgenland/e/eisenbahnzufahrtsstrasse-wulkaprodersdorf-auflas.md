@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraße Wulkaprodersdorf, Auflassung (EISENBAHNZUFAHRTSSTRASSE-WULKAPRODERSDORF-AUFLAS)
 
-State law, first published LGBl. Nr. 57/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000424) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-wulkaprodersdorf-auflas.md)
+State law, first published LGBl. Nr. 57/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000424) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrasse-wulkaprodersdorf-auflas.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-wulkaprodersdorf-auflas.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSE-WULKAPRODERSDORF-AUFLAS
 **§ 1**

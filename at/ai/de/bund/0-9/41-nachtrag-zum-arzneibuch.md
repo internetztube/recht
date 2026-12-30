@@ -1,6 +1,6 @@
 # 41. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 46/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007706) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/41-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 46/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007706) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/41-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/41-nachtrag-zum-arzneibuch.md)
 
 ## § 1 41. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung der revidierten Monographie „Immunglobulin vom Menschen zur intravenösen Anwendung" mit den dazugehörigen revidierten Methoden „2.6.20 Anti-A- und Anti-B-Hämagglutinine“ und „2.6.26 Prüfung auf Anti-D-Antikörper in Immunglobulin vom Menschen“ des Europäischen Arzneibuchs, siebente Ausgabe, Amtliche Österreichische Ausgabe, wird in Kraft gesetzt.

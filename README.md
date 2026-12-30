@@ -99,6 +99,10 @@ The folder `at/raw/` holds what the official source returned, unchanged: for eve
 
 The crawler (`src/ris.ts`, workflow `crawl.yml`) keeps the rules of the Austrian legal information system for automated access: one request every two seconds, never in parallel, bulk queries only between 20:00 and 05:00 Vienna time, on weekends and on public holidays, and only after the operator has been told. Federal and state law together are about 730,000 documents, which takes several weeks at that pace.
 
+## The law on a past date
+
+For events in the past the law of that time applies. Every act has a list of its earlier versions (`<act>.versions.md` next to the act in `ai/`): one entry per amendment, linking to the whole act as it stood from that day. The same is available with git, see [History](#history).
+
 ## Traceability
 
 Nothing here stands without its source. Every act names its address at the official source, every provision its document there, every decision its record, every EU text the CELEX number of the exact document used, and every raw record the address and day it was fetched ([FORMAT.md](FORMAT.md#traceability)). Before anything is published, `node src/cli.ts check` verifies that every link between the files resolves and that every act carries its source.

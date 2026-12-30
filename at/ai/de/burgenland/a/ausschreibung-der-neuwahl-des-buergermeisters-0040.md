@@ -1,6 +1,6 @@
 # Ausschreibung der Neuwahl des Bürgermeisters in Neufeld an der Leitha (AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0040)
 
-State law, first published LGBl. Nr. 31/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000040) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0040.md)
+State law, first published LGBl. Nr. 31/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000040) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0040.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0040.md)
 
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0040
 § 1. Für die Stadtgemeinde Neufeld an der Leitha wird die Neuwahl des Bürgermeisters ausgeschrieben.

@@ -1,6 +1,6 @@
 # Medaille für Verdienste um die Vorbereitung und Durchführung der XII. Olympischen Winterspiele Innsbruck 1976
 
-Federal act, first published BGBl. Nr. 255/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009424) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/medaille-fuer-verdienste-um-die-vorbereitung-und-durchfuehrung-der-xii-olympisch.md)
+Federal act, first published BGBl. Nr. 255/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009424) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/medaille-fuer-verdienste-um-die-vorbereitung-und-durchfuehrung-der-xii-olympisch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/medaille-fuer-verdienste-um-die-vorbereitung-und-durchfuehrung-der-xii-olympisch.md)
 
 ## § 1 Medaille für Verdienste um die Vorbereitung und Durchführung der XII. Olympischen Winterspiele Innsbruck 1976
 § 1. Für den persönlichen und vorbildlichen Einsatz bei der Vorbereitung und Durchführung der XII. Olympischen Winterspiele Innsbruck 1976 wird die österreichische Olympia-Medaille 1976 – im folgenden kurz Medaille genannt – geschaffen.

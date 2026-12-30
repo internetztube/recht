@@ -1,6 +1,6 @@
 # Dienstordnung – Allgemeiner Teil
 
-Ordinance, first published dRGBl. I S 215/1935. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010218) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstordnung-allgemeiner-teil.md)
+Ordinance, first published dRGBl. I S 215/1935. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010218) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstordnung-allgemeiner-teil.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstordnung-allgemeiner-teil.md)
 
 ## § 1 Dienstordnung – Allgemeiner Teil
 **Abschnitt I**

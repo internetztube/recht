@@ -1,6 +1,6 @@
 # Seeschifffahrts-Verordnung (SeeSchFVO)
 
-Ordinance, first published BGBl. Nr. 189/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011538) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/seeschfvo.md)
+Ordinance, first published BGBl. Nr. 189/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011538) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/seeschfvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/seeschfvo.md)
 
 Open the part you need:
 

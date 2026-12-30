@@ -1,6 +1,6 @@
 # IngG-Fachrichtungsverordnung
 
-Ordinance, first published BGBl. II Nr. 74/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009834) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ingg-fachrichtungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 74/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009834) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ingg-fachrichtungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ingg-fachrichtungsverordnung.md)
 
 ## § 1 IngG-Fachrichtungsverordnung
 § 1. Diese Verordnung legt gemäß § 3 Abs. 1 Ingenieurgesetz 2017 die technischen und gewerblichen Fachrichtungen gemäß § 2 Z 1 lit. a Ingenieurgesetz 2017 sowie Tätigkeiten, die als Praxistätigkeit auf technischem Gebiet anzurechnen sind, für die Erlangung der Qualifikationsbezeichnung „Ingenieur“ bzw. „Ingenieurin“ fest.
@@ -71,7 +71,7 @@ d) Material- und Umwelttechnologie
   - n) Wirtschaftsingenieurwesen
 Version since 2022-09-01 (BGBl. II Nr. 310/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246786)
 Decisions (1 of 1):
-- [VwGH Ra 2026/04/0085](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/09/JWT_2026040085_20260925L00.md) 2026-09-25: … erordnung, BGBl. II Nr. 310/2022, sind im Rahmen des Zertifizierungsverfahrens Praxistätigkeiten in wesentlichem Ausmaß aus zumindest einem der nachfolgend genannten Arbeitsbereiche in einem Berufsfeld, das einer der in § 2 IngG-Fachrichtungsverordnung genannten Fachrichtungen entspricht, nachzuweisen.
+- [VwGH Ra 2026/04/0085](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/09/JWT_2026040085_20260925L00.md) 2026-09-25: … erordnung, BGBl. II Nr. 310/2022, sind im Rahmen des Zertifizierungsverfahrens Praxistätigkeiten in wesentlichem Ausmaß aus zumindest einem der nachfolgend genannten Arbeitsbereiche in einem Berufsfeld, das einer der in § 2 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IngG-Fachrichtungsverordnung%20%C2%A72)
 
 ## § 3 IngG-Fachrichtungsverordnung

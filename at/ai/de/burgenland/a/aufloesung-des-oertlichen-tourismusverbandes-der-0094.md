@@ -1,6 +1,6 @@
 # Auflösung des örtlichen Tourismusverbandes der Gemeinde Hirm (AUFLOESUNG-DES-OERTLICHEN-TOURISMUSVERBANDES-DER-0094)
 
-State law, first published LGBl. Nr. 25/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000094) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-oertlichen-tourismusverbandes-der-0094.md)
+State law, first published LGBl. Nr. 25/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000094) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-oertlichen-tourismusverbandes-der-0094.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-oertlichen-tourismusverbandes-der-0094.md)
 
 ## § 1 AUFLOESUNG-DES-OERTLICHEN-TOURISMUSVERBANDES-DER-0094
 § 1

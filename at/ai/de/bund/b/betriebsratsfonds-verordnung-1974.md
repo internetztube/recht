@@ -1,6 +1,6 @@
 # Betriebsratsfonds-Verordnung 1974
 
-Ordinance, first published BGBl. Nr. 524/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008336) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/betriebsratsfonds-verordnung-1974.md)
+Ordinance, first published BGBl. Nr. 524/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008336) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betriebsratsfonds-verordnung-1974.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/betriebsratsfonds-verordnung-1974.md)
 
 Open the part you need:
 

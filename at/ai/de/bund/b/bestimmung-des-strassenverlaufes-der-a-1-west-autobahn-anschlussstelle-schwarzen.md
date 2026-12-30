@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 1 West Autobahn – Anschlußstelle Schwarzenbergkaserne im Bereich der Gemeinden Salzburg und Wels-Siezenheim
 
-Ordinance, first published BGBl. Nr. 593/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012216) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-autobahn-anschlussstelle-schwarzen.md)
+Ordinance, first published BGBl. Nr. 593/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012216) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-autobahn-anschlussstelle-schwarzen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-1-west-autobahn-anschlussstelle-schwarzen.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 1 West Autobahn – Anschlußstelle Schwarzenbergkaserne im Bereich der Gemeinden Salzburg und Wels-Siezenheim
 Die Anschlußstelle Schwarzenbergkaserne der A 1 West Autobahn wird im Bereich der Gemeinden Salzburg und Wals-Siezenheim wie folgt bestimmt (Umbau des Rampensystems):

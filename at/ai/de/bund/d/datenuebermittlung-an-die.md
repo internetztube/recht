@@ -1,6 +1,6 @@
 # Datenübermittlung an die Sozialversicherungsanstalt der Selbständigen
 
-Ordinance, first published BGBl. Nr. 202/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008654) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/datenuebermittlung-an-die.md)
+Ordinance, first published BGBl. Nr. 202/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008654) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/datenuebermittlung-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/datenuebermittlung-an-die.md)
 
 ## § 1 Datenübermittlung an die Sozialversicherungsanstalt der Selbständigen
 § 1. Die Übermittlung der in § 217 Abs. 2 BSVG genannten Daten hat über Datenleitung zu erfolgen. Die Durchführung obliegt dem Finanzamt Österreich. Dieses hat sich der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung zu bedienen, die in Angelegenheiten des § 2 Abs. 3 Z 1 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, in ihrer Eigenschaft als Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung, ABl. Nr. L 119 vom 04.05.2016 S. 1, tätig ist.

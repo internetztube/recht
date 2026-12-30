@@ -1,6 +1,6 @@
 # Burgenländische Gassicherheitsverordnung 2011 (GASSICHERHEITSVERORDNUNG-2011)
 
-State law, first published LGBl. Nr. 34/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000843) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gassicherheitsverordnung-2011.md)
+State law, first published LGBl. Nr. 34/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000843) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gassicherheitsverordnung-2011.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gassicherheitsverordnung-2011.md)
 
 ## § 1 GASSICHERHEITSVERORDNUNG-2011
 **§ 1**

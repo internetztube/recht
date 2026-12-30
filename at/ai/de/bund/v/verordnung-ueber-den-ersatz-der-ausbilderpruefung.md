@@ -1,6 +1,6 @@
 # Verordnung über den Ersatz der Ausbilderprüfung durch andere Prüfungen
 
-Ordinance, first published BGBl. Nr. 253/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006634) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-den-ersatz-der-ausbilderpruefung.md)
+Ordinance, first published BGBl. Nr. 253/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006634) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-den-ersatz-der-ausbilderpruefung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-den-ersatz-der-ausbilderpruefung.md)
 
 ## § 1 Verordnung über den Ersatz der Ausbilderprüfung durch andere Prüfungen
 § 1. Die durch Bestätigung der zuständigen Stelle nachgewiesene erfolgreiche Ablegung der nachstehend angeführten Prüfungen ersetzt gemäß § 29 h Abs. 1 des Berufsaufbildungsgesetzes die Ausbilderprüfung:

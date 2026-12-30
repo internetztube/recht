@@ -1,6 +1,6 @@
 # Burgenländisches Vergaberechtsschutzgesetz - Bgld. VergRSG (Bgld. VergRSG)
 
-State law, first published LGBl. Nr. 66/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000601) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vergrsg.md)
+State law, first published LGBl. Nr. 66/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000601) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vergrsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vergrsg.md)
 
 Open the part you need:
 

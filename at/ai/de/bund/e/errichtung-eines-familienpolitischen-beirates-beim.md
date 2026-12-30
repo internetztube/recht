@@ -1,6 +1,6 @@
 # Errichtung eines Familienpolitischen Beirates beim Bundesministerium für Familie, Jugend und Konsumentenschutz
 
-Federal act, first published BGBl. Nr. 112/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008221) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-eines-familienpolitischen-beirates-beim.md)
+Federal act, first published BGBl. Nr. 112/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008221) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-eines-familienpolitischen-beirates-beim.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-eines-familienpolitischen-beirates-beim.md)
 
 ## § 1 Errichtung eines Familienpolitischen Beirates beim Bundesministerium für Familie, Jugend und Konsumentenschutz
 § 1. Beim Bundesministerium für Familie, Jugend und Konsumentenschutz ist ein familienpolitischer Beirat (im folgenden Beirat genannt) zu errichten.

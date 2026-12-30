@@ -1,6 +1,6 @@
 # Objektivierungskatalog (OBJEKTIVIERUNGSKATALOG)
 
-State law, first published LGBl. Nr. 20/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000240) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/o/objektivierungskatalog.md)
+State law, first published LGBl. Nr. 20/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000240) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/o/objektivierungskatalog.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/o/objektivierungskatalog.md)
 
 ## § 1 OBJEKTIVIERUNGSKATALOG
 **§ 1**

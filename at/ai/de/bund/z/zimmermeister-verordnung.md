@@ -1,6 +1,6 @@
 # Zimmermeister-Verordnung
 
-Ordinance, first published BGBl. II Nr. 102/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002526) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zimmermeister-verordnung.md)
+Ordinance, first published BGBl. II Nr. 102/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002526) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zimmermeister-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zimmermeister-verordnung.md)
 
 ## § 1 Zimmermeister-Verordnung
 **Zugangsvoraussetzungen**
@@ -27,7 +27,7 @@ Ordinance, first published BGBl. II Nr. 102/2003. [in force today (official)](ht
 - 5. In den Z 1 bis 4 nicht angeführte berufsbildende Schule oder deren Sonderform, deren Ausbildung im Bereich Bautechnik mit einem für das reglementierte Gewerbe spezifischen Schwerpunkt liegt, oder andere vorher erfolgreich abgeschlossene Ausbildung, die durch ein staatlich anerkanntes Zeugnis bestätigt oder von einer zuständigen Berufs- oder Handelsinstitution als vollwertig anerkannt ist, mit vergleichbarer Schwerpunktsetzung.
 Version since 2008-11-22 (BGBl. II Nr. 399/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102664)
 Decisions (1 of 1):
-- [VwGH Ra 2026/04/0077](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/06/JWT_2026040077_20260612L00.md) 2026-06-12: 17 5.3. Der Verwaltungsgerichtshof hat zum Vorliegen der Voraussetzung der „einschlägigen Tätigkeit“ (dort im Zusammenhang mit § 1 Abs. 3 Z 3 der Zimmermeister-Verordnung) festgehalten, dass dies fallbezogen zu beurteilen ist und eine solche fallbezogene Beurteilung im Allgemeinen - wenn sie auf einer verfahrensrechtlich einwandfreien Grundlage erfolgte und in vertretbarer Weise im Rahmen der von der Rechtsprechung entwickelte …
+- [VwGH Ra 2026/04/0077](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2026/06/JWT_2026040077_20260612L00.md) 2026-06-12: 17 5.3. Der Verwaltungsgerichtshof hat zum Vorliegen der Voraussetzung der „einschlägigen Tätigkeit“ (dort im Zusammenhang mit § 1 Abs. 3 Z 3 der Zimmermeister-Verordnung) festgehalten, dass dies fallbezogen zu beurteilen ist und eine …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Zimmermeister-Verordnung%20%C2%A71)
 
 ## § 2 Zimmermeister-Verordnung

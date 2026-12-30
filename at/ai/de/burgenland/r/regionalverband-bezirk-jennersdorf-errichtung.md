@@ -1,6 +1,6 @@
 # Regionalverband Bezirk Jennersdorf, Errichtung (REGIONALVERBAND-BEZIRK-JENNERSDORF-ERRICHTUNG)
 
-State law, first published LGBl. Nr. 44/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000351) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/regionalverband-bezirk-jennersdorf-errichtung.md)
+State law, first published LGBl. Nr. 44/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000351) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/regionalverband-bezirk-jennersdorf-errichtung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/regionalverband-bezirk-jennersdorf-errichtung.md)
 
 ## Art. 1 REGIONALVERBAND-BEZIRK-JENNERSDORF-ERRICHTUNG
 Eltendorf

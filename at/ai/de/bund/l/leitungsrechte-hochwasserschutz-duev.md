@@ -1,6 +1,6 @@
 # Leitungsrechte-Hochwasserschutz-Datenübermittlungsverordnung (Leitungsrechte-Hochwasserschutz-DÜV)
 
-Ordinance, first published BGBl. II Nr. 321/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010491) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leitungsrechte-hochwasserschutz-duev.md)
+Ordinance, first published BGBl. II Nr. 321/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010491) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leitungsrechte-hochwasserschutz-duev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leitungsrechte-hochwasserschutz-duev.md)
 
 ## § 1 Leitungsrechte-Hochwasserschutz-DÜV
 § 1. (1) Ein Abzugsverpflichteter hat in einer Anmeldung die Daten und den Steuerbetrag für jene Personen oder Einrichtungen zu übermitteln, gegenüber denen er zahlungsverpflichtet ist.

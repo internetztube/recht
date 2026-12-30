@@ -1,6 +1,6 @@
 # Verlängerung der Nacheichfrist für Wasserzähler
 
-Ordinance, first published BGBl. II Nr. 94/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010190) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-nacheichfrist-fuer-wasserzaehler.md)
+Ordinance, first published BGBl. II Nr. 94/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010190) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-nacheichfrist-fuer-wasserzaehler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-der-nacheichfrist-fuer-wasserzaehler.md)
 
 ## § 1 Verlängerung der Nacheichfrist für Wasserzähler
 § 1. Für Kalt-, Warm- und Heißwasserzähler gemäß § 15 Z 5 lit. a MEG, BGBl. Nr. 152/1950, in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2017, wird die dort festgelegte Nacheichfrist

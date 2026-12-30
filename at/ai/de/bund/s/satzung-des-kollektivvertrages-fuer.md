@@ -1,6 +1,6 @@
 # Satzung des Kollektivvertrages für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
 
-Ordinance, first published BGBl. II Nr. 196/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008491) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/satzung-des-kollektivvertrages-fuer.md)
+Ordinance, first published BGBl. II Nr. 196/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008491) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/satzung-des-kollektivvertrages-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/satzung-des-kollektivvertrages-fuer.md)
 
 ## § 1 Satzung des Kollektivvertrages für Orthopädieschuhmacher in Kärnten, Salzburg und Steiermark
 **Satzung des Kollektivvertrages für Orthopädieschuhmacher**

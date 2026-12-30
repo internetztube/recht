@@ -1,6 +1,6 @@
 # BBU-Errichtungsgesetz (BBU-G)
 
-Federal act, first published BGBl. I Nr. 53/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010683) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bbu-g.md)
+Federal act, first published BGBl. I Nr. 53/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010683) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bbu-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bbu-g.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Verpflegungsverordnung
 
-Ordinance, first published BGBl. II Nr. 43/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004581) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verpflegungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 43/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004581) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verpflegungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verpflegungsverordnung.md)
 
 ## § 1 Verpflegungsverordnung
 § 1. Eine angemessene Verpflegung von Zivildienstleistenden gemäß § 28 Abs. 1 ZDG besteht täglich aus Frühstück, einer warmen Hauptmahlzeit und einer weiteren Mahlzeit.

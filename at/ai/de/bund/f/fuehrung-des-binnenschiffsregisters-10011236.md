@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Führung des Binnenschiffsregisters](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuehrung-des-binnenschiffsregisters.md) (1 provisions)
 
-Ordinance, first published DJ S 1902/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011236) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuehrung-des-binnenschiffsregisters-10011236.md)
+Ordinance, first published DJ S 1902/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011236) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuehrung-des-binnenschiffsregisters-10011236.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuehrung-des-binnenschiffsregisters-10011236.md)
 
 ## Art. 1 Führung des Binnenschiffsregisters
 Die Führung des Binnenschiffsregisters für Schiffe, deren Heimatort an einem der nachstehend aufgeführten Gewässer liegt, wird folgenden Amtsgerichten übertragen:

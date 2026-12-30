@@ -1,6 +1,6 @@
 # Name, Abkürzung und Emblem - Latin American Integration Association
 
-Notice, first published BGBl. II Nr. 154/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001275) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-abkuerzung-und-emblem-latin-american.md)
+Notice, first published BGBl. II Nr. 154/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001275) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/name-abkuerzung-und-emblem-latin-american.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-abkuerzung-und-emblem-latin-american.md)
 
 ## Art. 1 Name, Abkürzung und Emblem - Latin American Integration Association
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 111/1999 und BGBl. I Nr. 191/1999, wird im Einvernehmen mit der Bundesministerin für auswärtige Angelegenheiten kundgemacht, dass der Name, die Abkürzung und das Emblem der Latin American Integration Association, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.

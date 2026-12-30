@@ -1,6 +1,6 @@
 # Sommerzeit in den Kalenderjahren 2022 bis 2026
 
-Ordinance, first published BGBl. II Nr. 58/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011822) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sommerzeit-in-den-kalenderjahren-2022-bis-2026.md)
+Ordinance, first published BGBl. II Nr. 58/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011822) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sommerzeit-in-den-kalenderjahren-2022-bis-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sommerzeit-in-den-kalenderjahren-2022-bis-2026.md)
 
 **Enacted changes:** Art. 1 (until 2026-12-31)
 

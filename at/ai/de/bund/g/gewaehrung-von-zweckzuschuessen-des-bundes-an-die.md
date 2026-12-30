@@ -1,6 +1,6 @@
 # Gewährung von Zweckzuschüssen des Bundes an die Gemeinde Graz für die Finanzierung von Straßenbahnvorhaben in Graz
 
-Federal act, first published BGBl. I Nr. 202/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012476) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-von-zweckzuschuessen-des-bundes-an-die.md)
+Federal act, first published BGBl. I Nr. 202/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012476) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-von-zweckzuschuessen-des-bundes-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-von-zweckzuschuessen-des-bundes-an-die.md)
 
 **Enacted changes:** § 1 (until 2030-12-31), § 2 (until 2030-12-31), § 3 (until 2030-12-31), § 4 (until 2030-12-31), § 5 (until 2030-12-31), § 6 (until 2030-12-31), § 7 (until 2030-12-31), § 8 (until 2030-12-31), § 9 (until 2030-12-31), Anl. 1 (until 2030-12-31), Anl. 2 (until 2030-12-31), Anl. 3 (until 2030-12-31)
 

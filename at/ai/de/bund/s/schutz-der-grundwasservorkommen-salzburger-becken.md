@@ -1,6 +1,6 @@
 # Schutz der Grundwasservorkommen – Salzburger Becken, Lammertal
 
-Ordinance, first published BGBl. Nr. 315/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010414) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-der-grundwasservorkommen-salzburger-becken.md)
+Ordinance, first published BGBl. Nr. 315/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010414) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-der-grundwasservorkommen-salzburger-becken.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-der-grundwasservorkommen-salzburger-becken.md)
 
 ## § 1 Schutz der Grundwasservorkommen – Salzburger Becken, Lammertal
 § 1. Die Grundwasservorkommen im südlichen Teil des Salzburger Beckens und im unteren Lammertal sowie die Karstwasservorräte der Gebirgsstöcke Tennengebirge, Hagengebirge und Hoher Göll werden – unbeschadet bestehender Rechte – vorzugsweise der Trinkwasserversorgung gewidmet.

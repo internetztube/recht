@@ -1,6 +1,6 @@
 # Landschaftsschutzgebiet, "Kellerviertel" in der KG Heiligenbrunn (LANDSCHAFTSSCHUTZGEBIET-KELLERVIERTEL-IN-DER-KG)
 
-State law, first published LGBl. Nr. 28/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000568) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzgebiet-kellerviertel-in-der-kg.md)
+State law, first published LGBl. Nr. 28/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000568) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzgebiet-kellerviertel-in-der-kg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzgebiet-kellerviertel-in-der-kg.md)
 
 ## § 1 LANDSCHAFTSSCHUTZGEBIET-KELLERVIERTEL-IN-DER-KG
 **§ 1**

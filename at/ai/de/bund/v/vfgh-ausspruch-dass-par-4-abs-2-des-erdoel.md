@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 4 Abs. 2 des Erdöl-Bevorratungs- und Meldegesetzes 1982 verfassungswidrig war und eine Wortfolge in § 2 und § 3 des Erdöl- Bevorratungs- und Meldegesetzes 1982 aufgehoben wird
 
-Notice, first published BGBl. Nr. 90/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001049) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-4-abs-2-des-erdoel.md)
+Notice, first published BGBl. Nr. 90/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001049) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-4-abs-2-des-erdoel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-4-abs-2-des-erdoel.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 4 Abs. 2 des Erdöl-Bevorratungs- und Meldegesetzes 1982 verfassungswidrig war und eine Wortfolge in § 2 und § 3 des Erdöl- Bevorratungs- und Meldegesetzes 1982 aufgehoben wird
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 30. November 1989, G 139/88-13, G 140/88-12, G 141/88-12, G 146/88-12,

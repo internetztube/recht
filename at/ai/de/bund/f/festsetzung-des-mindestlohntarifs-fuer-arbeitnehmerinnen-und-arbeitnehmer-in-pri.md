@@ -1,6 +1,6 @@
 # Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 
-Ordinance, first published BGBl. II Nr. 311/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013059) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-arbeitnehmerinnen-und-arbeitnehmer-in-pri.md)
+Ordinance, first published BGBl. II Nr. 311/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013059) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-arbeitnehmerinnen-und-arbeitnehmer-in-pri.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-arbeitnehmerinnen-und-arbeitnehmer-in-pri.md)
 
 ## § 1 Festsetzung des Mindestlohntarifs für Arbeitnehmerinnen und Arbeitnehmer in privaten Kinderbildungseinrichtungen und in privaten Kinderbetreuungseinrichtungen
 **Mindestlohntarif**

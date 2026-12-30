@@ -1,6 +1,6 @@
 # Schongebiet Purbach am Neusiedler See (SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE)
 
-State law, first published LGBl. Nr. 44/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000847) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schongebiet-purbach-am-neusiedler-see.md)
+State law, first published LGBl. Nr. 44/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000847) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebiet-purbach-am-neusiedler-see.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schongebiet-purbach-am-neusiedler-see.md)
 
 ## § 1 SCHONGEBIET-PURBACH-AM-NEUSIEDLER-SEE
 **§ 1**

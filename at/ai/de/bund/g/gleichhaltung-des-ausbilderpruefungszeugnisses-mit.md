@@ -1,6 +1,6 @@
 # Gleichhaltung des Ausbilderprüfungszeugnisses mit dem Prüfungszeugnis der Meisterprüfung der Autonomen Provinz Bozen
 
-Ordinance, first published BGBl. II Nr. 164/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichhaltung-des-ausbilderpruefungszeugnisses-mit.md)
+Ordinance, first published BGBl. II Nr. 164/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010249) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichhaltung-des-ausbilderpruefungszeugnisses-mit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichhaltung-des-ausbilderpruefungszeugnisses-mit.md)
 
 ## § 1 Gleichhaltung des Ausbilderprüfungszeugnisses mit dem Prüfungszeugnis der Meisterprüfung der Autonomen Provinz Bozen
 § 1. (1) Das in der Autonomen Provinz Bozen (Südtirol) erworbene Prüfungszeugnis über den Prüfungsteil Berufspädagogik der Meisterprüfung ist mit dem österreichischen Ausbilderprüfungszeugnis hinsichtlich sämtlicher damit verbundener Rechte gleichgehalten.

@@ -1,6 +1,6 @@
 # Rentenanpassung sowie Feststellung bestimmter Werte im Sozialentschädigungsrecht für das Kalenderjahr 2026
 
-Ordinance, first published BGBl. II Nr. 247/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013023) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rentenanpassung-sowie-feststellung-bestimmter.md)
+Ordinance, first published BGBl. II Nr. 247/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013023) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rentenanpassung-sowie-feststellung-bestimmter.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rentenanpassung-sowie-feststellung-bestimmter.md)
 
 **Enacted changes:** Art. 1 § 1 (until 2026-12-31), Art. 1 § 2 (until 2026-12-31), Art. 1 § 3 (until 2026-12-31), Art. 2 § 1 (until 2026-12-31), Art. 2 § 2 (until 2026-12-31), Art. 3 (until 2026-12-31), Art. 4 (until 2026-12-31)
 

@@ -1,6 +1,6 @@
 # Änderungsvereinbarung betreffend Klimaschutzmaßnahmen im Gebäudesektor (AENDERUNGSVEREINBARUNG-BETREFFEND-KLIMASCHUTZMAS)
 
-State law, first published LGBl. Nr. 57/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001143) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderungsvereinbarung-betreffend-klimaschutzmas.md)
+State law, first published LGBl. Nr. 57/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001143) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderungsvereinbarung-betreffend-klimaschutzmas.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderungsvereinbarung-betreffend-klimaschutzmas.md)
 
 ## Art. 1 AENDERUNGSVEREINBARUNG-BETREFFEND-KLIMASCHUTZMAS
 **VEREINBARUNG**

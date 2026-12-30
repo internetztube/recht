@@ -1,6 +1,6 @@
 # Gesundheitsreformfonds-Gesetz (GRFG)
 
-Federal act, first published BGBl. I Nr. 104/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013078) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grfg.md)
+Federal act, first published BGBl. I Nr. 104/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013078) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grfg.md)
 
 **Enacted changes:** § 1 (until 2031-12-30), § 2 (until 2031-12-30), § 3 (until 2031-12-30), § 4 (until 2031-12-30), § 5 (until 2031-12-30), § 6 (until 2031-12-30), § 7 (until 2031-12-30)
 

@@ -1,6 +1,6 @@
 # Einführung der halbtägig kostenlosen und verpflichtenden frühen Förderung in institutionellen Kinderbetreuungseinrichtungen (EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND)
 
-State law, first published LGBl. Nr. 66/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000746) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einfuehrung-der-halbtaegig-kostenlosen-und.md)
+State law, first published LGBl. Nr. 66/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000746) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einfuehrung-der-halbtaegig-kostenlosen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einfuehrung-der-halbtaegig-kostenlosen-und.md)
 
 ## Art. 1 EINFUEHRUNG-DER-HALBTAEGIG-KOSTENLOSEN-UND
 **Artikel 1**

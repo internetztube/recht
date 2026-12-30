@@ -1,6 +1,6 @@
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches von Gemeinden aus dem Bereich der örtlichen Baupolizei (BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN)
 
-State law, first published LGBl. Nr. 26/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000328) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen.md)
+State law, first published LGBl. Nr. 26/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000328) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/besorgung-von-angelegenheiten-des-eigenen.md)
 
 ## Art. 1 BESORGUNG-VON-ANGELEGENHEITEN-DES-EIGENEN
 **I.**

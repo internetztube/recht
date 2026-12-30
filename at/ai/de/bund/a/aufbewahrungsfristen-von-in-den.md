@@ -1,6 +1,6 @@
 # Aufbewahrungsfristen von in den Zentrallehranstalten für Berufstätige zu führenden Aufzeichnungen
 
-Ordinance, first published BGBl. II Nr. 334/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010028) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufbewahrungsfristen-von-in-den.md)
+Ordinance, first published BGBl. II Nr. 334/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010028) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufbewahrungsfristen-von-in-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufbewahrungsfristen-von-in-den.md)
 
 **Enacted changes:** § 1 (until 2076-08-31), § 2 (until 2076-08-31), § 3 (until 2076-08-31), § 4 (until 2076-08-31), § 5 (until 2076-08-31)
 

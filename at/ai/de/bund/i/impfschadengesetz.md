@@ -1,6 +1,6 @@
 # Impfschadengesetz
 
-Federal act, first published BGBl. Nr. 371/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/impfschadengesetz.md)
+Federal act, first published BGBl. Nr. 371/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010356) · [earlier versions (40)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/impfschadengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/impfschadengesetz.md)
 
 Open the part you need:
 

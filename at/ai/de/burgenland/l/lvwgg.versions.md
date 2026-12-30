@@ -1,0 +1,48 @@
+# Burgenländisches Landesverwaltungsgerichtsgesetz: earlier versions
+
+[Bgld. LVwGG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lvwgg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000946&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-07-01 (LGBl. Nr. 50/2026): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/ceacc933b176f19c6b80a87447205b9f0e239765/at/law/de/burgenland/l/lvwgg.md)
+- from 2025-09-01 (LGBl. Nr. 58/2025): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/dca8df890c23add1a70193ed8e0725de1bbfad49/at/law/de/burgenland/l/lvwgg.md)
+- from 2025-05-24 (LGBl. Nr. 35/2025): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/71f9ca47e91cba89cf85faeb89f76bfb0e6dd549/at/law/de/burgenland/l/lvwgg.md)
+- from 2024-12-20 (LGBl. Nr. 104/2024): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/aa9c16af7089d7fa8192735c58667bbcfba5b84a/at/law/de/burgenland/l/lvwgg.md)
+- from 2024-06-01 (LGBl. Nr. 34/2024): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/b5dfc8b0f89bf3fa9604966857c4146f09dab3fd/at/law/de/burgenland/l/lvwgg.md)
+- from 2024-03-19 (LGBl. Nr. 13/2024): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/c4e1b5ec5b0f213a6f2f627e826138f1719753a8/at/law/de/burgenland/l/lvwgg.md)
+- from 2024-01-01 (LGBl. Nr. 34/2024): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/a46f78f15c49c16a00a1ced30682799732047f8b/at/law/de/burgenland/l/lvwgg.md)
+- from 2023-03-10 (LGBl. Nr. 17/2023): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/de98af6526461c63548b2edf471afddfb18758d1/at/law/de/burgenland/l/lvwgg.md)
+- from 2023-01-01 (LGBl. Nr. 17/2023): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/3c4f409cce1962e60295be7450127b638929a05b/at/law/de/burgenland/l/lvwgg.md)
+- from 2022-10-28 (LGBl. Nr. 84/2022): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/b1bbeca94b53d2c3b40f738609e8bd935fb62bf9/at/law/de/burgenland/l/lvwgg.md)
+- from 2022-04-21 (LGBl. Nr. 25/2022): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/79c097bf01ad620c4583f6612e972fcaee85ae43/at/law/de/burgenland/l/lvwgg.md)
+- from 2022-01-01 (LGBl. Nr. 84/2022): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/5dca9eb43171f9bebd4e8d34d8695b7195d68059/at/law/de/burgenland/l/lvwgg.md)
+- from 2022-01-01 (LGBl. Nr. 25/2022): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/98276a5ba50a0ac32d4a561e600282885755a9dd/at/law/de/burgenland/l/lvwgg.md)
+- from 2021-07-10 (LGBl. Nr. 56/2021): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/ca489ceb7820bec11eb727cfe336e28513218ffa/at/law/de/burgenland/l/lvwgg.md)
+- from 2021-01-01 (LGBl. Nr. 56/2021): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/0ef000509596891f67d7c97b86557343794d6761/at/law/de/burgenland/l/lvwgg.md)
+- from 2020-12-17 (LGBl. Nr. 83/2020): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/bea10c0c58f16d1251e7d7bac012f68587567e6d/at/law/de/burgenland/l/lvwgg.md)
+- from 2020-10-24 (LGBl. Nr. 64/2020): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/7b4d6bdfb90f7bfdc3ef18a22d42b71687b50180/at/law/de/burgenland/l/lvwgg.md)
+- from 2020-08-08 (LGBl. Nr. 54/2020): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/c107fce1b6d5ca7f5c31d4b5d2fac22b1f152a9a/at/law/de/burgenland/l/lvwgg.md)
+- from 2020-04-17 (LGBl. Nr. 25/2020): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/50e628709074171928be95d59166797559ba391a/at/law/de/burgenland/l/lvwgg.md)
+- from 2020-01-01 (LGBl. Nr. 64/2020): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/2eb63e78444fdb7447c08b7bbe39a42d4eaeba6b/at/law/de/burgenland/l/lvwgg.md)
+- from 2019-11-20 (LGBl. Nr. 85/2019): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/4d34d99a1a3afd7d3cd1bec078a7a51e0ac02796/at/law/de/burgenland/l/lvwgg.md)
+- from 2019-06-13 (LGBl. Nr. 39/2019): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/5b1d8dc81ff0d18053d70084d32cfef0e806de36/at/law/de/burgenland/l/lvwgg.md)
+- from 2019-01-01 (LGBl. Nr. 39/2019): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/3a4e6323d12552d6f7ec2c15fc2741eae95a13ee/at/law/de/burgenland/l/lvwgg.md)
+- from 2018-12-20 (LGBl. Nr. 73/2018): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/9e700c84856009192ee0cb07d02c4f89e121541b/at/law/de/burgenland/l/lvwgg.md)
+- from 2018-07-24 (LGBl. Nr. 40/2018): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/0f26560909f88060d3b691f92195900536c97bb0/at/law/de/burgenland/l/lvwgg.md)
+- from 2018-05-25 (LGBl. Nr. 40/2018): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/dcbd9615b37ec6ed3b172738fc8f1d4cf726c809/at/law/de/burgenland/l/lvwgg.md)
+- from 2018-01-01 (LGBl. Nr. 73/2018): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/2e89e867db3231c148f2616cbaba14fb3a20f1d4/at/law/de/burgenland/l/lvwgg.md)
+- from 2017-05-25 (LGBl. Nr. 31/2017): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/47432b57709cf968951fa1611bafff68043814a3/at/law/de/burgenland/l/lvwgg.md)
+- from 2017-01-01 (LGBl. Nr. 31/2017): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/8bd59f91269bbee027a45337cce429cd6fcedee9/at/law/de/burgenland/l/lvwgg.md)
+- from 2016-10-05 (LGBl. Nr. 64/2016): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/f6b3c1226c828d3dc89620744c75036a4fbaaa76/at/law/de/burgenland/l/lvwgg.md)
+- from 2016-01-01 (LGBl. Nr. 64/2016): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/3fcaf441acc6e2722b53cd6b27cc8d86986adba2/at/law/de/burgenland/l/lvwgg.md)
+- from 2015-11-05 (LGBl. Nr. 50/2015): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/55a22d1aa3a1e68fde3a012c3c2620fa704fbc76/at/law/de/burgenland/l/lvwgg.md)
+- from 2015-11-01 (text as recorded by the source): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/1995c2ff48788e097b55581558cd7624e76ccc9b/at/law/de/burgenland/l/lvwgg.md)
+- from 2015-11-01 (LGBl. Nr. 50/2015): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/8228b4ebeaac6fb3401ab620a546008a8fbd7b20/at/law/de/burgenland/l/lvwgg.md)
+- from 2015-03-01 (LGBl. Nr. 50/2015): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/d916ecceb1303acccba65befcdc8d72f89e5ae35/at/law/de/burgenland/l/lvwgg.md)
+- from 2014-11-26 (LGBl. Nr. 57/2014): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/6140a9c2a715f79a3c2a9285f2bca5fc0e95bd2e/at/law/de/burgenland/l/lvwgg.md)
+- from 2014-03-01 (LGBl. Nr. 57/2014): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/59da78dd8424cba9bf9a8027a404b1e54d5d3cea/at/law/de/burgenland/l/lvwgg.md)
+- from 2014-01-01 (LGBl. Nr. 57/2014): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/feb38ebeca5b7834d452b683e2aff677458be9f4/at/law/de/burgenland/l/lvwgg.md)
+- from 2014-01-01 (LGBl. Nr. 44/2013): [Bgld. LVwGG as it stood](https://raw.githubusercontent.com/internetztube/recht/619fc259a272bca356fd48075089db17b8a3f2e4/at/law/de/burgenland/l/lvwgg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

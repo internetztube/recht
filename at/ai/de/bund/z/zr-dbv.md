@@ -1,6 +1,6 @@
 # Zentrale Rufnummern-Datenbank Verordnung (ZR-DBV)
 
-Ordinance, first published BGBl. II Nr. 535/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011375) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zr-dbv.md)
+Ordinance, first published BGBl. II Nr. 535/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011375) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zr-dbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zr-dbv.md)
 
 ## § 1 ZR-DBV
 **1. Abschnitt**

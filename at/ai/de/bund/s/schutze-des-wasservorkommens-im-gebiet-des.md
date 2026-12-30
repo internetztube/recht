@@ -1,6 +1,6 @@
 # Schutze des Wasservorkommens im Gebiet des Sarstein, Sandling und Loser
 
-Ordinance, first published BGBl. Nr. 736/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutze-des-wasservorkommens-im-gebiet-des.md)
+Ordinance, first published BGBl. Nr. 736/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010362) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutze-des-wasservorkommens-im-gebiet-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutze-des-wasservorkommens-im-gebiet-des.md)
 
 ## § 1 Schutze des Wasservorkommens im Gebiet des Sarstein, Sandling und Loser
 § 1. Das Quell- und Grundwasservorkommen des im § 2 umschriebenen Gebietes im Bereiche der Marktgemeinden Bad Aussee und Bad Goisern und der Gemeinden Altaussee und Obertraun wird – unbeschadet bestehender Rechte – vorzugsweise der Trinkwasserversorgung gewidmet und als Schon- und Widmungsgebiet bestimmt.

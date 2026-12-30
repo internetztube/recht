@@ -1,6 +1,6 @@
 # Lehrpläne für den katholischen Religionsunterricht an VS, MS, Unterstufe AHS, allgemeinen Sonderschulen, im Berufsvorbereitungsjahr an Sonderschulen, Berufsschulen, BMS und BHS (einschließlich des Lehrgangs für Früherziehung inklusive des Lehrgangs für Berufstätige, einschließlich des Aufbaulehrgangs der Bildungsanstalt für Elementarpädagogik inklusive des Aufbaulehrgangs für Berufstätige und ausgenommen Bildungsanstalten für Elementarpädagogik und Sozialpädagogik sowie deren Kollegs und Sonderformen)
 
-Ordinance, first published BGBl. II Nr. 571/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003080) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-fuer-den-katholischen.md)
+Ordinance, first published BGBl. II Nr. 571/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003080) · [earlier versions (24)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-den-katholischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-fuer-den-katholischen.md)
 
 Open the part you need:
 

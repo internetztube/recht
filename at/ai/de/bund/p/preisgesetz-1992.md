@@ -1,6 +1,6 @@
 # Preisgesetz 1992
 
-Federal act, first published BGBl. Nr. 145/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007215) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/preisgesetz-1992.md)
+Federal act, first published BGBl. Nr. 145/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007215) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/preisgesetz-1992.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/preisgesetz-1992.md)
 
 **Enacted changes:** Art. 2 § 5aa (until 2026-12-30), Art. 2 § 8 (new from 2026-12-31)
 

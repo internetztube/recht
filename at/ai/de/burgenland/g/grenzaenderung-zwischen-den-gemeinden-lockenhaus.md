@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Lockenhaus und Piringsdorf (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-LOCKENHAUS)
 
-State law, first published LGBl. Nr. 66/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000434) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-lockenhaus.md)
+State law, first published LGBl. Nr. 66/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000434) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-lockenhaus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-lockenhaus.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-LOCKENHAUS
 **§ 1**

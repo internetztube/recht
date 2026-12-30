@@ -1,6 +1,6 @@
 # Erklärung des Zusatzkollektivvertrages „Zweckzuschuss“ zum SWÖ-KV 2026 über einen Pflegezuschuss zur Satzung
 
-Ordinance, first published BGBl. II Nr. 107/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erklaerung-des-zusatzkollektivvertrages.md)
+Ordinance, first published BGBl. II Nr. 107/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013167) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erklaerung-des-zusatzkollektivvertrages.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erklaerung-des-zusatzkollektivvertrages.md)
 
 ## § 1 Erklärung des Zusatzkollektivvertrages „Zweckzuschuss“ zum SWÖ-KV 2026 über einen Pflegezuschuss zur Satzung
 **Satzung des Zusatzkollektivvertrages „Zweckzuschuss“ zum SWÖ‐KV 2026 über einen Pflegezuschuss**

@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Polizeikostenersätze für die Städte Krems an der Donau und Waidhofen an der Ybbs](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polizeikostenersaetze-fuer-die-staedte-krems-an.md) (3 provisions)
 
-Ordinance, first published BGBl. II Nr. 200/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012644) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/polizeikostenersaetze-fuer-die-staedte-krems-an-der-donau-und-waidhofen-an-der-y.md)
+Ordinance, first published BGBl. II Nr. 200/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012644) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/polizeikostenersaetze-fuer-die-staedte-krems-an-der-donau-und-waidhofen-an-der-y.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/polizeikostenersaetze-fuer-die-staedte-krems-an-der-donau-und-waidhofen-an-der-y.md)
 
 ## § 1 Polizeikostenersätze für die Städte Krems an der Donau und Waidhofen an der Ybbs
 § 1. Der Bund gewährt den Städten mit eigenem Statut Krems an der Donau und Waidhofen an der Ybbs ab dem Jahr 2024 Pauschalbeträge als Abgeltung für den Aufwand, der dadurch entsteht, dass für ihr Gebiet die Landespolizeidirektion nicht zugleich Sicherheitsbehörde erster Instanz ist. Diese Finanzzuweisungen erfolgen jeweils bis zum 30. Juni des jeweiligen Jahres.

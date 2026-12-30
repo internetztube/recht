@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 4 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
 
-Notice, first published BGBl. II Nr. 340/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011246) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-2-abs-4-der.md)
+Notice, first published BGBl. II Nr. 340/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011246) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-2-abs-4-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-wortfolgen-in-par-2-abs-4-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass Wortfolgen in § 2 Abs. 4 der Verordnung betreffend vorläufige Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gesetzwidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 14. Juli 2020, V 411/2020-17, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 22. Juli 2020, zu Recht erkannt:

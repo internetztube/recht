@@ -1,6 +1,6 @@
 # Festsetzung des Anpassungsfaktors und der Pensionserhöhung für das Jahr 2009
 
-Ordinance, first published BGBl. II Nr. 365/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006037) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-und-der-pensionserhoehung-fuer-das-jahr-2009.md)
+Ordinance, first published BGBl. II Nr. 365/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006037) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-anpassungsfaktors-und-der-pensionserhoehung-fuer-das-jahr-2009.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-und-der-pensionserhoehung-fuer-das-jahr-2009.md)
 
 ## § 1 Festsetzung des Anpassungsfaktors und der Pensionserhöhung für das Jahr 2009
 § 1. Unter Bedachtnahme auf den Richtwert nach § 108e Abs. 9 Z 1 ASVG wird der Anpassungsfaktor für das Jahr 2009 mit 1,032 festgesetzt.

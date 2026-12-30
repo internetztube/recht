@@ -1,6 +1,6 @@
 # Festlegung der Nutzungsentgelte für die Nutzung des Registers der wirtschaftlichen Eigentümer (WiEReG-NutzungsentgelteV)
 
-Ordinance, first published BGBl. II Nr. 77/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wiereg-nutzungsentgeltev.md)
+Ordinance, first published BGBl. II Nr. 77/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010186) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg-nutzungsentgeltev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wiereg-nutzungsentgeltev.md)
 
 ## § 1 WiEReG-NutzungsentgelteV
 **Einzelverrechnung des Nutzungsentgeltes**

@@ -1,6 +1,6 @@
 # Schriftstücke-Bereinigungsgesetz
 
-Federal act, first published BGBl. Nr. 3/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schriftstuecke-bereinigungsgesetz.md)
+Federal act, first published BGBl. Nr. 3/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005213) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schriftstuecke-bereinigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schriftstuecke-bereinigungsgesetz.md)
 
 ## § 1 Schriftstücke-Bereinigungsgesetz
 § 1. (1) Die gemäß Verordnung vom 17. August 1938, R. G. Bl. I S. 1044 (G. Bl. für das Land Österreich Nr. 144/1939), zusätzlich beigelegten Vornamen Israel und Sara gelten in allen amtlichen Aufzeichnungen, ferner in Urkunden und sonstigen Schriftstücken aller Art als nicht beigesetzt.

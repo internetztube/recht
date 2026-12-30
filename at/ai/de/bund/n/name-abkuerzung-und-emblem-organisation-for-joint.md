@@ -1,6 +1,6 @@
 # Name, Abkürzung und Emblem - Organisation for Joint Armament Co-operation
 
-Notice, first published BGBl. II Nr. 400/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002274) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-abkuerzung-und-emblem-organisation-for-joint.md)
+Notice, first published BGBl. II Nr. 400/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002274) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-abkuerzung-und-emblem-organisation-for-joint.md)
 
 ## § 0 Name, Abkürzung und Emblem - Organisation for Joint Armament Co-operation
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Personenkraftwagen-Verbraucherinformationsgesetz (Pkw-VIG)
 
-Federal act, first published BGBl. I Nr. 26/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001212) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pkw-vig.md)
+Federal act, first published BGBl. I Nr. 26/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001212) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pkw-vig.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pkw-vig.md)
 
 ## § 1 Pkw-VIG
 **Ziel des Gesetzes**

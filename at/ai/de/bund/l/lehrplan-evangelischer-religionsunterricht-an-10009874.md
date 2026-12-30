@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Lehrplan – Evangelischer Religionsunterricht an Hauptschulen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-evangelischer-religionsunterricht-an-20001986.md) (2 provisions)
 
-Notice, first published BGBl. Nr. 492/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009874) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-evangelischer-religionsunterricht-an-10009874.md)
+Notice, first published BGBl. Nr. 492/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009874) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-evangelischer-religionsunterricht-an-10009874.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-evangelischer-religionsunterricht-an-10009874.md)
 
 Open the part you need:
 

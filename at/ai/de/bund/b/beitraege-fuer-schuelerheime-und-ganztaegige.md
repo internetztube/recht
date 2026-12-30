@@ -1,6 +1,6 @@
 # Beiträge für Schülerheime und ganztägige Schulformen
 
-Ordinance, first published BGBl. Nr. 428/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009945) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beitraege-fuer-schuelerheime-und-ganztaegige.md)
+Ordinance, first published BGBl. Nr. 428/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009945) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beitraege-fuer-schuelerheime-und-ganztaegige.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beitraege-fuer-schuelerheime-und-ganztaegige.md)
 
 ## § 1 Beiträge für Schülerheime und ganztägige Schulformen
 **1. ABSCHNITT**

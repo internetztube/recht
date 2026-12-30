@@ -1,6 +1,6 @@
 # Aufhebung des Getränke- und Speiseeisabgabegesetz 1994 (AUFHEBUNG-DES-GETRAENKE-UND-SPEISEEISABGABEGESET)
 
-State law, first published LGBl. Nr. 35/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000106) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufhebung-des-getraenke-und-speiseeisabgabegeset.md)
+State law, first published LGBl. Nr. 35/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000106) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufhebung-des-getraenke-und-speiseeisabgabegeset.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufhebung-des-getraenke-und-speiseeisabgabegeset.md)
 
 ## § 1 AUFHEBUNG-DES-GETRAENKE-UND-SPEISEEISABGABEGESET
 **§ 1**

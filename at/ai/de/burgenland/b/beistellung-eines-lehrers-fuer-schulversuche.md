@@ -1,6 +1,6 @@
 # Beistellung eines Lehrers für Schulversuche (BEISTELLUNG-EINES-LEHRERS-FUER-SCHULVERSUCHE)
 
-State law, first published LGBl. Nr. 33/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000298) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/beistellung-eines-lehrers-fuer-schulversuche.md)
+State law, first published LGBl. Nr. 33/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000298) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/beistellung-eines-lehrers-fuer-schulversuche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/beistellung-eines-lehrers-fuer-schulversuche.md)
 
 ## Art. 1 BEISTELLUNG-EINES-LEHRERS-FUER-SCHULVERSUCHE
 Artikel I

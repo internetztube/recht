@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Erweiterung des Knotens Graz-Ost um eine Anschlussstelle im Bereich der Gemeinden Gössendorf, Grambach, Graz und Raaba
 
-Ordinance, first published BGBl. II Nr. 268/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006421) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-erweiterung-des-knotens-g.md)
+Ordinance, first published BGBl. II Nr. 268/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006421) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-erweiterung-des-knotens-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-erweiterung-des-knotens-g.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Erweiterung des Knotens Graz-Ost um eine Anschlussstelle im Bereich der Gemeinden Gössendorf, Grambach, Graz und Raaba
 Die Erweiterung des Knotens Graz-Ost um eine Anschlussstelle im Zuge der A 2 Süd Autobahn im Bereich der Gemeinden Gössendorf, Grambach, Graz und Raaba wird wie folgt bestimmt:

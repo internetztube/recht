@@ -1,6 +1,6 @@
 # Errichtung einer Notarstelle in Wilhelmsburg
 
-Ordinance, first published BGBl. Nr. 487/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003104) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-notarstelle-in-wilhelmsburg.md)
+Ordinance, first published BGBl. Nr. 487/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003104) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-notarstelle-in-wilhelmsburg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-notarstelle-in-wilhelmsburg.md)
 
 ## Art. 1 Errichtung einer Notarstelle in Wilhelmsburg
 Im Sprengel des Landesgerichtes St. Pölten wird mit Wirksamkeit vom 1. Jänner 1994 eine weitere Notarstelle mit dem Amtssitz in der Stadt Wilhelmsburg errichtet.

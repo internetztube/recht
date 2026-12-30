@@ -1,6 +1,6 @@
 # Vbg. Verordnung über die Gemeindevermittlungsämter
 
-Ordinance, first published LGBlVbg. Nr. 27/1910. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011035) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vbg-verordnung-ueber-die.md)
+Ordinance, first published LGBlVbg. Nr. 27/1910. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011035) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vbg-verordnung-ueber-die.md)
 
 ## § 0 Vbg. Verordnung über die Gemeindevermittlungsämter
 *No text in this corpus, open it in RIS.*

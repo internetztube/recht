@@ -1,6 +1,6 @@
 # Vorgang bei der Erledigung des Besetzungsaktes über eine Notarstelle
 
-Ordinance, first published JMVBl. Nr. 5/1885. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001689) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorgang-bei-der-erledigung-des-besetzungsaktes.md)
+Ordinance, first published JMVBl. Nr. 5/1885. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001689) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorgang-bei-der-erledigung-des-besetzungsaktes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorgang-bei-der-erledigung-des-besetzungsaktes.md)
 
 ## Art. 1 Vorgang bei der Erledigung des Besetzungsaktes über eine Notarstelle
 Zur Erzielung eines gleichförmigen Vorganges bei der Erledigung des Besetzungsactes über eine Notarstelle bezüglich der Ausfertigung und Zustellung der Ernennungsdecretes und bezüglich der Erledigung und Zurückstellung der nicht berücksichtigten Competenzgesuche findet das Justizministerium anzuorden:

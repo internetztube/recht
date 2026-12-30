@@ -1,6 +1,6 @@
 # Änderung des Gemeindeverbandes Ollersdorf im Burgenland-Wörterberg- Hackerberg (AENDERUNG-DES-GEMEINDEVERBANDES-OLLERSDORF-IM)
 
-State law, first published LGBl. Nr. 75/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000378) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-des-gemeindeverbandes-ollersdorf-im.md)
+State law, first published LGBl. Nr. 75/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000378) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-des-gemeindeverbandes-ollersdorf-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-des-gemeindeverbandes-ollersdorf-im.md)
 
 ## § 1 AENDERUNG-DES-GEMEINDEVERBANDES-OLLERSDORF-IM
 **§ 1**

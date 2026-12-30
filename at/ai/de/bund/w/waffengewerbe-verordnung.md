@@ -1,6 +1,6 @@
 # Waffengewerbe-Verordnung
 
-Ordinance, first published BGBl. II Nr. 100/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002522) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/waffengewerbe-verordnung.md)
+Ordinance, first published BGBl. II Nr. 100/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002522) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waffengewerbe-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/waffengewerbe-verordnung.md)
 
 ## § 1 Waffengewerbe-Verordnung
 1. Zugangsvoraussetzungen

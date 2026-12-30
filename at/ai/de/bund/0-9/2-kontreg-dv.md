@@ -1,6 +1,6 @@
 # 2. Kontenregister-Durchführungsverordnung (2. KontReg-DV)
 
-Ordinance, first published BGBl. II Nr. 176/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011526) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-kontreg-dv.md)
+Ordinance, first published BGBl. II Nr. 176/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011526) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-kontreg-dv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-kontreg-dv.md)
 
 ## § 1 2. KontReg-DV
 **Verfahren**

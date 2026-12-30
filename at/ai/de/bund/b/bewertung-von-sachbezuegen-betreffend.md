@@ -1,6 +1,6 @@
 # Bewertung von Sachbezügen betreffend Kraftfahrzeuge, Krafträder und Fahrräder bei wesentlich beteiligten Gesellschafter-Geschäftsführern
 
-Ordinance, first published BGBl. II Nr. 70/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010180) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bewertung-von-sachbezuegen-betreffend.md)
+Ordinance, first published BGBl. II Nr. 70/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010180) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bewertung-von-sachbezuegen-betreffend.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bewertung-von-sachbezuegen-betreffend.md)
 
 ## § 1 Bewertung von Sachbezügen betreffend Kraftfahrzeuge, Krafträder und Fahrräder bei wesentlich beteiligten Gesellschafter-Geschäftsführern
 **Privatnutzung eines überlassenen Kraftfahrzeuges, Kraftrades oder Fahrrades**

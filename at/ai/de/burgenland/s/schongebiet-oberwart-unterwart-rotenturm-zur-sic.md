@@ -1,6 +1,6 @@
 # Schongebiet Oberwart-Unterwart-Rotenturm zur Sicherung des Grundwasservorkommens des Wasserverbandes Südliches Burgenland I (SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC)
 
-State law, first published LGBl. Nr. 70/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001153) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schongebiet-oberwart-unterwart-rotenturm-zur-sic.md)
+State law, first published LGBl. Nr. 70/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001153) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebiet-oberwart-unterwart-rotenturm-zur-sic.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schongebiet-oberwart-unterwart-rotenturm-zur-sic.md)
 
 ## § 1 SCHONGEBIET-OBERWART-UNTERWART-ROTENTURM-ZUR-SIC
 **§ 1**

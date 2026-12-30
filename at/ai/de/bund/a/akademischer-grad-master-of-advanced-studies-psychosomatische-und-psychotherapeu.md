@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Advanced Studies (Psychosomatische und Psychotherapeutische Medizin)“
 
-Ordinance, first published BGBl. II Nr. 99/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000497) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-psychosomatische-und-psychotherapeu.md)
+Ordinance, first published BGBl. II Nr. 99/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000497) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-psychosomatische-und-psychotherapeu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-psychosomatische-und-psychotherapeu.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Psychosomatische und Psychotherapeutische Medizin)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an Absolventinnen und Absolventen des Universitätslehrganges „Psychosomatische und Psychotherapeutische Medizin“ den akademischen Grad „Master of Advanced Studies (Psychosomatische und Psychotherapeutische Medizin)“, abgekürzt „MAS“, zu verleihen.

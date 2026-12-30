@@ -1,6 +1,6 @@
 # Freisetzung von N-Nitrosaminen und N-nitrosierbaren Stoffen
 
-Ordinance, first published BGBl. Nr. 104/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010894) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freisetzung-von-n-nitrosaminen-und-n.md)
+Ordinance, first published BGBl. Nr. 104/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010894) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freisetzung-von-n-nitrosaminen-und-n.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freisetzung-von-n-nitrosaminen-und-n.md)
 
 ## § 1 Freisetzung von N-Nitrosaminen und N-nitrosierbaren Stoffen
 § 1. Gegenstand dieser Verordnung sind N-Nitrosamine und in N-Nitrosamine umsetzbare Stoffe (nachstehend „N-nitrosierbare Stoffe“ genannt), die von Flaschen- und Beruhigungssaugern aus Elastomeren oder Gummi freigesetzt werden.

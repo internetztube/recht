@@ -1,6 +1,6 @@
 # ESG-Rating-Verordnung-Vollzugsgesetz
 
-Federal act, first published BGBl. I Nr. 28/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013160) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/esg-rating-verordnung-vollzugsgesetz.md)
+Federal act, first published BGBl. I Nr. 28/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013160) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/esg-rating-verordnung-vollzugsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/esg-rating-verordnung-vollzugsgesetz.md)
 
 ## § 1 ESG-Rating-Verordnung-Vollzugsgesetz
 **Zweck dieses Gesetzes**

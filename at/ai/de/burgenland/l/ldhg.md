@@ -1,6 +1,6 @@
 # Burgenländisches Landeslehrerinnen und -lehrer Diensthoheitsgesetz 1995 (Bgld. LDHG)
 
-State law, first published LGBl. Nr. 62/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000393) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/ldhg.md)
+State law, first published LGBl. Nr. 62/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000393) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/ldhg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/ldhg.md)
 
 ## § 1 Bgld. LDHG
 **§ 1**

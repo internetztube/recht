@@ -1,6 +1,6 @@
 # Post-Bezügeverordnung 2026
 
-Ordinance, first published BGBl. II Nr. 174/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013222) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/post-bezuegeverordnung-2026.md)
+Ordinance, first published BGBl. II Nr. 174/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013222) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/post-bezuegeverordnung-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/post-bezuegeverordnung-2026.md)
 
 ## § 1 Post-Bezügeverordnung 2026
 § 1. Die in Geldbeträgen ausgedrückten Bezugs- und Zulagenansätze der Beamt*innen, die gemäß § 17 Abs. 1a PTSG der Österreichischen Post Aktiengesellschaft oder der Gebühren Info Service GmbH (gemäß § 21 ORF-Beitrags-Gesetz nunmehr „ORF-Beitrags Service GmbH (OBS)“) oder einem dieser Gesetzesbestimmung unterliegenden Tochterunternehmen der Österreichischen Post Aktiengesellschaft zur Dienstleistung zugewiesen sind, werden unter Bedachtnahme auf die am 28. April 2026 vereinbarte Gehaltserhöhung ab 15. September 2026 wie folgt angepasst:

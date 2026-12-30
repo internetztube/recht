@@ -1,6 +1,6 @@
 # Beiratsmitglieder-Vergütungsverordnung
 
-Ordinance, first published BGBl. II Nr. 22/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012507) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beiratsmitglieder-verguetungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 22/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012507) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beiratsmitglieder-verguetungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beiratsmitglieder-verguetungsverordnung.md)
 
 ## § 1 Beiratsmitglieder-Vergütungsverordnung
 § 1. Dem Vorsitzenden, dessen Stellvertreter und den weiteren Mitgliedern sowie Ersatzmitgliedern des Beirats Ermittlungs- und Beschwerdestelle Misshandlungsvorwürfe (Beiratsmitglieder) gebührt eine Vergütung für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben.

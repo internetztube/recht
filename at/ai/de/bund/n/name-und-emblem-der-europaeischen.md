@@ -1,6 +1,6 @@
 # Name und Emblem der Europäischen Fischereiaufsichtsagentur
 
-Notice, first published BGBl. II Nr. 393/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006556) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-und-emblem-der-europaeischen.md)
+Notice, first published BGBl. II Nr. 393/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006556) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-und-emblem-der-europaeischen.md)
 
 ## § 0 Name und Emblem der Europäischen Fischereiaufsichtsagentur
 *No text in this corpus, open it in RIS.*

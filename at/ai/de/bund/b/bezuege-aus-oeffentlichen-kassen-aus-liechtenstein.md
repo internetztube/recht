@@ -1,6 +1,6 @@
 # Bezüge aus öffentlichen Kassen aus Liechtenstein
 
-Ordinance, first published BGBl. II Nr. 192/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005067) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bezuege-aus-oeffentlichen-kassen-aus-liechtenstein.md)
+Ordinance, first published BGBl. II Nr. 192/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005067) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bezuege-aus-oeffentlichen-kassen-aus-liechtenstein.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bezuege-aus-oeffentlichen-kassen-aus-liechtenstein.md)
 
 ## § 1 Bezüge aus öffentlichen Kassen aus Liechtenstein
 § 1. Bei der Einkommensbesteuerung österreichischer Grenzgänger im Sinn des Art. 15 Abs. 4 des Abkommens zwischen der Republik Österreich und dem Fürstentum Liechtenstein zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA), BGBl. Nr. 24/1971, sind zur Vermeidung einer doppelten Besteuerung jedenfalls nach Maßgabe der folgenden Bestimmungen die in Liechtenstein gezahlten Steuern anzurechnen.

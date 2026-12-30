@@ -1,6 +1,6 @@
 # Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach dem Vierten Rückstellungsgesetz
 
-Ordinance, first published BGBl. Nr. 199/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000242) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-frist-zur-anmeldung-von.md)
+Ordinance, first published BGBl. Nr. 199/1952. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000242) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-frist-zur-anmeldung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-der-frist-zur-anmeldung-von.md)
 
 ## § 1 Verlängerung der Frist zur Anmeldung von Rückstellungsansprüchen nach dem Vierten Rückstellungsgesetz
 § 1. Die Frist für die Anmeldung der fortzuführenden Firmen zur Registrierung gemäß § 5 Abs. 1 des Vierten Rückstellungsgesetzes wird

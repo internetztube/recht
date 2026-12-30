@@ -1,6 +1,6 @@
 # EU-Besteuerungsstreitbeilegungsgesetz (EU-BStbG)
 
-Federal act, first published BGBl. I Nr. 62/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010728) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eu-bstbg.md)
+Federal act, first published BGBl. I Nr. 62/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010728) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eu-bstbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eu-bstbg.md)
 
 Open the part you need:
 

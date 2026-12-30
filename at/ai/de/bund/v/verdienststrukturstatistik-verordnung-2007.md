@@ -1,6 +1,6 @@
 # Verdienststrukturstatistik-Verordnung 2007
 
-Ordinance, first published BGBl. II Nr. 66/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005275) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verdienststrukturstatistik-verordnung-2007.md)
+Ordinance, first published BGBl. II Nr. 66/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005275) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verdienststrukturstatistik-verordnung-2007.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verdienststrukturstatistik-verordnung-2007.md)
 
 ## § 1 Verdienststrukturstatistik-Verordnung 2007
 **Anordnung zur Erstellung der Statistik**

@@ -1,6 +1,6 @@
 # Veröffentlichung der Bezugsnummern und Umsetzung der Richtlinie über Verpackungen und Verpackungsabfälle
 
-Notice, first published BGBl. II Nr. 57/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005271) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veroeffentlichung-der-bezugsnummern-und-umsetzung.md)
+Notice, first published BGBl. II Nr. 57/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005271) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veroeffentlichung-der-bezugsnummern-und-umsetzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veroeffentlichung-der-bezugsnummern-und-umsetzung.md)
 
 ## Art. 1 Veröffentlichung der Bezugsnummern und Umsetzung der Richtlinie über Verpackungen und Verpackungsabfälle
 Die Europäische Kommission hat die Titel und Bezugsdaten der harmonisierten Normen im Sinne der Richtlinie 94/62/EG über Verpackungen und Verpackungsabfälle im Amtsblatt der Europäischen Gemeinschaften C 44/23 vom 19. Februar 2005 unter der Nummer 2005/C 44/13 verlautbart. Die Mitgliedstaaten sind verpflichtet, die Bezugsnummern der nationalen Normen zu veröffentlichen.

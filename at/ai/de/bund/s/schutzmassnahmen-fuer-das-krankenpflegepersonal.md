@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Schutzmaßnahmen für das Krankenpflegepersonal](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutzmassnahmen-fuer-das-krankenpflegepersonal-10008901.md) (2 provisions)
 
-Federal act, first published BGBl. Nr. 473/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008815) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutzmassnahmen-fuer-das-krankenpflegepersonal.md)
+Federal act, first published BGBl. Nr. 473/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008815) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutzmassnahmen-fuer-das-krankenpflegepersonal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutzmassnahmen-fuer-das-krankenpflegepersonal.md)
 
 ## Art. 1 Schutzmaßnahmen für das Krankenpflegepersonal
 **Artikel I**

@@ -1,6 +1,6 @@
 # Personenstandsbücher in den Gemeinden Großpetersdorf und Jabing (PERSONENSTANDSBUECHER-IN-DEN-GEMEINDEN-GROSSPETE)
 
-State law, first published LGBl. Nr. 6/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/personenstandsbuecher-in-den-gemeinden-grosspete.md)
+State law, first published LGBl. Nr. 6/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000323) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/personenstandsbuecher-in-den-gemeinden-grosspete.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/personenstandsbuecher-in-den-gemeinden-grosspete.md)
 
 ## § 1 PERSONENSTANDSBUECHER-IN-DEN-GEMEINDEN-GROSSPETE
 **§ 1**

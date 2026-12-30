@@ -1,6 +1,6 @@
 # Vergütungen und Gebühren für die Rechtsanwaltsprüfung, die Notariatsprüfung und die Prüfung der Gleichwertigkeit nach dem ABAG
 
-Ordinance, first published BGBl. II Nr. 272/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006425) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verguetungen-und-gebuehren-fuer-die.md)
+Ordinance, first published BGBl. II Nr. 272/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006425) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verguetungen-und-gebuehren-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verguetungen-und-gebuehren-fuer-die.md)
 
 ## § 1 Vergütungen und Gebühren für die Rechtsanwaltsprüfung, die Notariatsprüfung und die Prüfung der Gleichwertigkeit nach dem ABAG
 § 1. Die Mitglieder der Ausbildungsprüfungskommission erhalten für ihre Tätigkeit je Bewerber folgende Vergütungen:

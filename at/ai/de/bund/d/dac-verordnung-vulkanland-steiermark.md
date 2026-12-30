@@ -1,6 +1,6 @@
 # DAC Verordnung „Vulkanland Steiermark“
 
-Ordinance, first published BGBl. II Nr. 299/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010439) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-vulkanland-steiermark.md)
+Ordinance, first published BGBl. II Nr. 299/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010439) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-vulkanland-steiermark.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-vulkanland-steiermark.md)
 
 ## § 1 DAC Verordnung „Vulkanland Steiermark“
 § 1. Das Herkunftsgebiet für Vulkanland Steiermark DAC entspricht dem Weinbaugebiet Vulkanland Steiermark.

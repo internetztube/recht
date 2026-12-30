@@ -1,6 +1,6 @@
 # Aufstellung von Durchschnittssätzen für die Ermittlung des Gewinnes aus Land- und Forstwirtschaft (LuF-PauschVO 2011)
 
-Ordinance, first published BGBl. II Nr. 471/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007079) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/luf-pauschvo-2011.md)
+Ordinance, first published BGBl. II Nr. 471/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007079) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/luf-pauschvo-2011.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/luf-pauschvo-2011.md)
 
 ## § 1 LuF-PauschVO 2011
 **I. Anwendung und maßgebender Einheitswert**

@@ -1,6 +1,6 @@
 # Bergbuchverordnung (BergBV)
 
-Ordinance, first published BGBl. Nr. 224/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001928) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bergbv.md)
+Ordinance, first published BGBl. Nr. 224/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001928) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bergbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bergbv.md)
 
 ## § 1 BergBV
 § 1. Das Bergbuch wird aus den Bergbucheinlagen gebildet, die entweder mit Zahlen oder in anderer Weise, wenn möglich unter Angabe des Namens des Betriebes (zum Beispiel „Eisenerzbergbau Höllenstein“) zu bezeichnen sind. Die Bergbucheinlagen bestehen aus dem Besitzstandsblatt, dem Eigentumsblatt und dem Lastenblatt.

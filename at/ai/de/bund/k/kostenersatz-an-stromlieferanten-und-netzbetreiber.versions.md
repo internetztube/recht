@@ -1,0 +1,10 @@
+# Kostenersatz an Stromlieferanten und Netzbetreiber für die Abwicklung der Strom- und Netzkostenzuschüsse: earlier versions
+
+[Kostenersatz an Stromlieferanten und Netzbetreiber für die Abwicklung der Strom- und Netzkostenzuschüsse, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kostenersatz-an-stromlieferanten-und-netzbetreiber.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012910&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2025-07-01 (BGBl. II Nr. 123/2025): [Kostenersatz an Stromlieferanten und Netzbetreiber für die Abwicklung der Strom- und Netzkostenzuschüsse as it stood](https://raw.githubusercontent.com/internetztube/recht/67ad1692a245c113bdebb05e6e4d12cf6e372ec4/at/law/de/bund/k/kostenersatz-an-stromlieferanten-und-netzbetreiber.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

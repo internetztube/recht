@@ -1,6 +1,6 @@
 # Statut für das Ehrenzeichen für Verdienste um die Republik Österreich
 
-Ordinance, first published BGBl. II Nr. 380/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012441) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statut-fuer-das-ehrenzeichen-fuer-verdienste-um.md)
+Ordinance, first published BGBl. II Nr. 380/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012441) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statut-fuer-das-ehrenzeichen-fuer-verdienste-um.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statut-fuer-das-ehrenzeichen-fuer-verdienste-um.md)
 
 ## Art. 1 Statut für das Ehrenzeichen für Verdienste um die Republik Österreich
 **Statut für das Ehrenzeichen für Verdienste um die Republik Österreich**

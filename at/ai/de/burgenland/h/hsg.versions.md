@@ -1,0 +1,10 @@
+# Burgenländisches Haushaltsstabilitätsgesetz: earlier versions
+
+[Bgld. HSG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/hsg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001559&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-01-01 (LGBl. Nr. 15/2026): [Bgld. HSG as it stood](https://raw.githubusercontent.com/internetztube/recht/70171e24db87075b5427a0bd544da6b705508b4b/at/law/de/burgenland/h/hsg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

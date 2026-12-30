@@ -1,6 +1,6 @@
 # Normalkostentarif
 
-Ordinance, first published BGBl. II Nr. 226/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013259) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/normalkostentarif.md)
+Ordinance, first published BGBl. II Nr. 226/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013259) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/normalkostentarif.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/normalkostentarif.md)
 
 ## § 1 Normalkostentarif
 § 1. (1) Die Entlohnung, die den Rechtsanwältinnen und Rechtsanwälten für regelmäßig vorkommende Leistungen in einfachen und häufig wiederkehrenden Fällen gebührt, ergibt sich aus den in den Anlagen enthaltenen Berechnungen.

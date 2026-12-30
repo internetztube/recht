@@ -2,7 +2,7 @@
 
 > NOTE: 3 other acts carry the same title; make sure this is the one you need: [Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber.md) (3 provisions), [Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20009551.md) (2 provisions), [Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20009889.md) (2 provisions)
 
-Federal act, first published BGBl. I Nr. 17/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008793) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20008793.md)
+Federal act, first published BGBl. I Nr. 17/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008793) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20008793.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erteilung-einer-ermaechtigung-zur-verfuegung-ueber-20008793.md)
 
 ## § 1 Erteilung einer Ermächtigung zur Verfügung über Bundesvermögen
 § 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über bewegliches Bundesvermögen ermächtigt:

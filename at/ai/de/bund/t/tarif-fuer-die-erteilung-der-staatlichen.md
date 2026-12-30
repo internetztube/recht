@@ -1,6 +1,6 @@
 # Tarif für die Erteilung der staatlichen Prüfnummer
 
-Ordinance, first published BGBl. II Nr. 221/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007361) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tarif-fuer-die-erteilung-der-staatlichen.md)
+Ordinance, first published BGBl. II Nr. 221/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007361) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tarif-fuer-die-erteilung-der-staatlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tarif-fuer-die-erteilung-der-staatlichen.md)
 
 ## § 1 Tarif für die Erteilung der staatlichen Prüfnummer
 § 1. Das Entgelt für die gemäß § 25 Abs. 1 des Weingesetzes 2009 vorzunehmenden Untersuchungen wird laut den Anlagen 1 und 2 festgesetzt. Ein Punkt der in den Anlagen angeführten Untersuchungen entspricht einem Betrag von 1,42 Euro. Je Betrieb mit festem Sitz in Österreich haben pro Kalenderjahr bis zu fünf Untersuchungen kostenlos zu erfolgen. Die diesen Untersuchungen zu Grunde liegende Weinmenge darf insgesamt 20.000 Liter nicht übersteigen. Voraussetzung für die kostenlose Untersuchung ist, dass die staatliche Prüfnummer erteilt wurde.

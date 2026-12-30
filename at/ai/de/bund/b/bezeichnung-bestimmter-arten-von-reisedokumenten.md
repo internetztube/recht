@@ -1,6 +1,6 @@
 # Bezeichnung bestimmter Arten von Reisedokumenten
 
-Ordinance, first published BGBl. II Nr. 263/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005485) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bezeichnung-bestimmter-arten-von-reisedokumenten.md)
+Ordinance, first published BGBl. II Nr. 263/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005485) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bezeichnung-bestimmter-arten-von-reisedokumenten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bezeichnung-bestimmter-arten-von-reisedokumenten.md)
 
 ## § 1 Bezeichnung bestimmter Arten von Reisedokumenten
 § 1. Folgende Arten von Reisedokumenten, die von anderen als Vertragsstaaten (§ 2 Abs. 4 Z 7 FPG) ausgestellt werden, sind nicht für die Erfüllung der Passpflicht geeignet:

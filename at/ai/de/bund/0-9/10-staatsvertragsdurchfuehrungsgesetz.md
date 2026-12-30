@@ -1,6 +1,6 @@
 # 10. Staatsvertragsdurchführungsgesetz
 
-Federal act, first published BGBl. Nr. 6/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000376) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/10-staatsvertragsdurchfuehrungsgesetz.md)
+Federal act, first published BGBl. Nr. 6/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000376) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/10-staatsvertragsdurchfuehrungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/10-staatsvertragsdurchfuehrungsgesetz.md)
 
 ## § 1 10. Staatsvertragsdurchführungsgesetz
 **Artikel I.**

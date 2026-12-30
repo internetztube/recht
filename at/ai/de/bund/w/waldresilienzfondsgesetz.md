@@ -1,6 +1,6 @@
 # Waldresilienzfondsgesetz
 
-Federal act, first published BGBl. I Nr. 91/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/waldresilienzfondsgesetz.md)
+Federal act, first published BGBl. I Nr. 91/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011241) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/waldresilienzfondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/waldresilienzfondsgesetz.md)
 
 **Enacted changes:** § 1 (new from 2027-02-01), § 2 (new from 2027-02-01), § 3 (new from 2027-02-01), § 4 (new from 2027-02-01), § 6 (new from 2027-02-01)
 

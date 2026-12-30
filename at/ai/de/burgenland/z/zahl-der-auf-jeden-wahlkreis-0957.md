@@ -1,6 +1,6 @@
 # Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Landtages (ZAHL-DER-AUF-JEDEN-WAHLKREIS-0957)
 
-State law, first published LGBl. Nr. 70/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000957) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zahl-der-auf-jeden-wahlkreis-0957.md)
+State law, first published LGBl. Nr. 70/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000957) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zahl-der-auf-jeden-wahlkreis-0957.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zahl-der-auf-jeden-wahlkreis-0957.md)
 
 ## § 1 ZAHL-DER-AUF-JEDEN-WAHLKREIS-0957
 **§ 1**

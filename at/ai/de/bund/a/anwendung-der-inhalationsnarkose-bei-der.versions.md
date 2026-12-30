@@ -1,0 +1,10 @@
+# Anwendung der Inhalationsnarkose bei der Ferkelkastration: earlier versions
+
+[Anwendung der Inhalationsnarkose bei der Ferkelkastration, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anwendung-der-inhalationsnarkose-bei-der.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012495&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-01-01 (BGBl. II Nr. 438/2023): [Anwendung der Inhalationsnarkose bei der Ferkelkastration as it stood](https://raw.githubusercontent.com/internetztube/recht/c3ee355d2f35eb4beae6d8254ae07cb27a513cff/at/law/de/bund/a/anwendung-der-inhalationsnarkose-bei-der.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

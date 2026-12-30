@@ -1,6 +1,6 @@
 # Schaffung von Einrichtungen mit eigener Rechtspersönlichkeit
 
-Ordinance, first published BGBl. II Nr. 359/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012775) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaffung-von-einrichtungen-mit-eigener.md)
+Ordinance, first published BGBl. II Nr. 359/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012775) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaffung-von-einrichtungen-mit-eigener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaffung-von-einrichtungen-mit-eigener.md)
 
 ## § 1 Schaffung von Einrichtungen mit eigener Rechtspersönlichkeit
 **Schaffung von Einrichtungen mit eigener Rechtspersönlichkeit**

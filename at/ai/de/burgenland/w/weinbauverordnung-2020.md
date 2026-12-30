@@ -1,6 +1,6 @@
 # Burgenländische Weinbauverordnung 2020 (WEINBAUVERORDNUNG-2020)
 
-State law, first published LGBl. Nr. 18/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001267) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/weinbauverordnung-2020.md)
+State law, first published LGBl. Nr. 18/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001267) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/weinbauverordnung-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/weinbauverordnung-2020.md)
 
 ## § 1 WEINBAUVERORDNUNG-2020
 **§ 1**

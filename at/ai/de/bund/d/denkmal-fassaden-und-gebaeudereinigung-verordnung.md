@@ -1,6 +1,6 @@
 # Denkmal-, Fassaden- und Gebäudereinigung-Verordnung
 
-Ordinance, first published BGBl. II Nr. 39/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002431) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/denkmal-fassaden-und-gebaeudereinigung-verordnung.md)
+Ordinance, first published BGBl. II Nr. 39/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002431) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/denkmal-fassaden-und-gebaeudereinigung-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/denkmal-fassaden-und-gebaeudereinigung-verordnung.md)
 
 ## Art. 1 Denkmal-, Fassaden- und Gebäudereinigung-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Denkmal-, Fassaden- und Gebäudereinigung (§ 94 Z 13 GewO 1994) als erfüllt anzusehen:

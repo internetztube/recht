@@ -1,6 +1,6 @@
 # Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 
-Ordinance, first published BGBl. II Nr. 254/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012692) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/naehere-bestimmungen-zu-transportfaehigkeit.md)
+Ordinance, first published BGBl. II Nr. 254/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012692) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/naehere-bestimmungen-zu-transportfaehigkeit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/naehere-bestimmungen-zu-transportfaehigkeit.md)
 
 ## § 1 Nähere Bestimmungen zu Transportfähigkeit, Transportmittel und zusätzliche Bedingungen für lange Beförderungen von Tieren
 **Inhalt**

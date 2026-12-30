@@ -1,6 +1,6 @@
 # Straßenverlauf der A 1 West Autobahn – Anschlußstelle Lindach
 
-Ordinance, first published BGBl. Nr. 576/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012673) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassenverlauf-der-a-1-west-autobahn-anschlussstelle-lindach.md)
+Ordinance, first published BGBl. Nr. 576/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012673) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassenverlauf-der-a-1-west-autobahn-anschlussstelle-lindach.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassenverlauf-der-a-1-west-autobahn-anschlussstelle-lindach.md)
 
 ## Art. 1 Straßenverlauf der A 1 West Autobahn – Anschlußstelle Lindach
 Die Anschlußstelle Lindach der A 1 West Autobahn wird im Bereich der Gemeinden Laakirchen und Roitham wie folgt bestimmt:

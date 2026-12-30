@@ -1,6 +1,6 @@
 # Festsetzung einer Journaldienstzulage
 
-Ordinance, first published BGBl. Nr. 123/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008356) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-einer-journaldienstzulage.md)
+Ordinance, first published BGBl. Nr. 123/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008356) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-einer-journaldienstzulage.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-einer-journaldienstzulage.md)
 
 ## § 1 Festsetzung einer Journaldienstzulage
 § 1. Den Beamten und Vertragsbediensteten, die im Bereich des Bundesministeriums für Inneres zu einem Journaldienst herangezogen werden, gebührt eine Journaldienstzulage nach Maßgabe der §§ 2 bis 5.

@@ -1,6 +1,6 @@
 # Aufhebungs- und Rehabilitationsgesetz
 
-Federal act, first published BGBl. I Nr. 110/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006523) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebungs-und-rehabilitationsgesetz.md)
+Federal act, first published BGBl. I Nr. 110/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006523) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebungs-und-rehabilitationsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebungs-und-rehabilitationsgesetz.md)
 
 ## § 1 Aufhebungs- und Rehabilitationsgesetz
 **Rückwirkende Aufhebung gerichtlicher Entscheidungen**

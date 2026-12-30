@@ -1,6 +1,6 @@
 # Bäderhygienegesetz (BHygG)
 
-Federal act, first published BGBl. Nr. 254/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010382) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bhygg.md)
+Federal act, first published BGBl. Nr. 254/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010382) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bhygg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bhygg.md)
 
 Open the part you need:
 

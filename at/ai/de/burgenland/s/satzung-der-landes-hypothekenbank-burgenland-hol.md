@@ -1,6 +1,6 @@
 # Satzung der Landes-Hypothekenbank Burgenland Holding (SATZUNG-DER-LANDES-HYPOTHEKENBANK-BURGENLAND-HOL)
 
-State law, first published LGBl. Nr. 77/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000259) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/satzung-der-landes-hypothekenbank-burgenland-hol.md)
+State law, first published LGBl. Nr. 77/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000259) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/satzung-der-landes-hypothekenbank-burgenland-hol.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/satzung-der-landes-hypothekenbank-burgenland-hol.md)
 
 ## § 1 SATZUNG-DER-LANDES-HYPOTHEKENBANK-BURGENLAND-HOL
 **§ 1**

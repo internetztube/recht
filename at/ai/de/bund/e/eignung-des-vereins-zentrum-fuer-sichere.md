@@ -1,6 +1,6 @@
 # Eignung des Vereins „Zentrum für sichere Informationstechnologie – Austria (A-SIT)“ als Bestätigungsstelle
 
-Ordinance, first published BGBl. II Nr. 208/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009620) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eignung-des-vereins-zentrum-fuer-sichere.md)
+Ordinance, first published BGBl. II Nr. 208/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009620) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eignung-des-vereins-zentrum-fuer-sichere.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eignung-des-vereins-zentrum-fuer-sichere.md)
 
 ## Art. 1 Eignung des Vereins „Zentrum für sichere Informationstechnologie – Austria (A-SIT)“ als Bestätigungsstelle
 **Eignung des Vereins „Zentrum für sichere Informationstechnologie – Austria (A-SIT)“**

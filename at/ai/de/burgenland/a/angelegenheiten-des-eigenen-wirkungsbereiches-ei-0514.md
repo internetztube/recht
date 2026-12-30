@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches einzelner Verwaltungsgemeinschaften auf die Landesregierung, Übertragung (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-EI-0514)
 
-State law, first published LGBl. Nr. 46/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000514) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-ei-0514.md)
+State law, first published LGBl. Nr. 46/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000514) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-ei-0514.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-ei-0514.md)
 
 ## § 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-EI-0514
 **§ 1**

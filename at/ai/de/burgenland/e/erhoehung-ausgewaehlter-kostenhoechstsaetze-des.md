@@ -1,6 +1,6 @@
 # Erhöhung ausgewählter Kostenhöchstsätze des Art. 9 der Grundversorgungsvereinbarung sowie Erstversorgungspauschale (ERHOEHUNG-AUSGEWAEHLTER-KOSTENHOECHSTSAETZE-DES)
 
-State law, first published LGBl. Nr. 94/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001388) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erhoehung-ausgewaehlter-kostenhoechstsaetze-des.md)
+State law, first published LGBl. Nr. 94/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001388) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erhoehung-ausgewaehlter-kostenhoechstsaetze-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erhoehung-ausgewaehlter-kostenhoechstsaetze-des.md)
 
 ## Art. 1 ERHOEHUNG-AUSGEWAEHLTER-KOSTENHOECHSTSAETZE-DES
 **Artikel 1**

@@ -1,6 +1,6 @@
 # TT-Akkreditierungsverordnung (TT-AkkV)
 
-Ordinance, first published BGBl. II Nr. 276/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008975) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tt-akkv.md)
+Ordinance, first published BGBl. II Nr. 276/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008975) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tt-akkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tt-akkv.md)
 
 ## § 1 TT-AkkV
 § 1. Folgende Universitätsstudien für Sportwissenschaften sind gemäß § 30 Abs. 1 Z 1 MABG generell akkreditiert:

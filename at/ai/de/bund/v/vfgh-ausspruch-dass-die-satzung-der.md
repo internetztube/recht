@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass die Satzung der Vorsorgeeinrichtung und die Beitragsordnung für die Vorsorgeeinrichtung der Kammer der Wirtschaftstreuhänder gesetzwidrig waren
 
-Notice, first published BGBl. II Nr. 273/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-satzung-der.md)
+Notice, first published BGBl. II Nr. 273/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001458) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-die-satzung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-satzung-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass die Satzung der Vorsorgeeinrichtung und die Beitragsordnung für die Vorsorgeeinrichtung der Kammer der Wirtschaftstreuhänder gesetzwidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 19. Juni 2001,

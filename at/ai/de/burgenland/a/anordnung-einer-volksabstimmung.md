@@ -1,6 +1,6 @@
 # Anordnung einer Volksabstimmung (ANORDNUNG-EINER-VOLKSABSTIMMUNG)
 
-State law, first published LGBl. Nr. 61/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000200) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anordnung-einer-volksabstimmung.md)
+State law, first published LGBl. Nr. 61/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000200) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anordnung-einer-volksabstimmung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anordnung-einer-volksabstimmung.md)
 
 ## Art. 1 ANORDNUNG-EINER-VOLKSABSTIMMUNG
 Artikel I

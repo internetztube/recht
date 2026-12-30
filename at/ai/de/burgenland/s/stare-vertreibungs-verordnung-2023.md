@@ -1,6 +1,6 @@
 # Burgenländische Stare-Vertreibungs-Verordnung 2023 (STARE-VERTREIBUNGS-VERORDNUNG-2023)
 
-State law, first published LGBl. Nr. 45/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/stare-vertreibungs-verordnung-2023.md)
+State law, first published LGBl. Nr. 45/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001416) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/stare-vertreibungs-verordnung-2023.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/stare-vertreibungs-verordnung-2023.md)
 
 ## § 1 STARE-VERTREIBUNGS-VERORDNUNG-2023
 **§ 1**

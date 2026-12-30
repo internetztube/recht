@@ -1,6 +1,6 @@
 # Halbtägig kostenlose und verpflichtende frühe Förderung in institutionellen Kinderbildungs- und -betreuungseinrichtungen 2015-2018 (HALBTAEGIG-KOSTENLOSE-UND-VERPFLICHTENDE-FRUEHE)
 
-State law, first published LGBl. Nr. 61/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001044) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/h/halbtaegig-kostenlose-und-verpflichtende-fruehe.md)
+State law, first published LGBl. Nr. 61/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001044) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/h/halbtaegig-kostenlose-und-verpflichtende-fruehe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/h/halbtaegig-kostenlose-und-verpflichtende-fruehe.md)
 
 ## Art. 1 HALBTAEGIG-KOSTENLOSE-UND-VERPFLICHTENDE-FRUEHE
 **Artikel 1**

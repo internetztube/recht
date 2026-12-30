@@ -1,6 +1,6 @@
 # Tourismus-Statistik-Verordnung 2002
 
-Ordinance, first published BGBl. II Nr. 498/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002382) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tourismus-statistik-verordnung-2002.md)
+Ordinance, first published BGBl. II Nr. 498/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002382) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tourismus-statistik-verordnung-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tourismus-statistik-verordnung-2002.md)
 
 ## § 1 Tourismus-Statistik-Verordnung 2002
 **Anordnung zur Erstellung der Statistik**
@@ -37,7 +37,7 @@ Version since 2012-01-27 (BGBl. II Nr. 24/2012), [source](https://www.ris.bka.gv
 (2) Die Bundesanstalt Statistik Österreich hat nach Anhörung der zuständigen Landesregierung festzustellen, bei welchen Gemeinden die Voraussetzungen gemäß Abs. 1 Z 7 vorliegen und bei welchen Erhebungsgemeinden diese wieder weggefallen sind.
 Version since 2003-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038075)
 Decisions (1 of 1):
-- [VwGH Ra 2021/13/0111](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/09/JWT_2021130111_20210922L00.md) 2021-09-22: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 Gemeinschaftsrecht Richtlinie EURallg4 Gemeinschaftsrecht Verordnung … | cites: Es wird in der lit. a der Begriff ‚Tourismus‘ definiert, und die Auslegung des Wortes ‚Gast‘ in der lit. b orientiert sich am § 2 Abs. 1 Z. 1 der Tourismus-Statistik-Verordnung 2002, BGBl. II Nr. 498. [...]Es wird in der Litera a, der Begriff ‚Tourismus‘ definiert, und die Auslegung des Wortes ‚Gast‘ in der Litera b, orientiert sich am Paragraph 2, Absatz eins, Ziffer eins, der Tourismus-Statistik-Verordnung 2002, Bundesgesetzblatt , II …
+- [VwGH Ra 2021/13/0111](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/09/JWT_2021130111_20210922L00.md) 2021-09-22: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 … | cites: Es wird in der lit. a der Begriff ‚Tourismus‘ definiert, und die Auslegung des Wortes ‚Gast‘ in der lit. b orientiert sich am § 2 Abs. 1 Z. 1 der Tourismus-Statistik-Verordnung 2002, BGBl. II Nr. 498. [...]Es wird in der Litera a, der …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Tourismus-Statistik-Verordnung%202002%20%C2%A72)
 
 ## § 3 Tourismus-Statistik-Verordnung 2002

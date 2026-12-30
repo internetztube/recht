@@ -1,6 +1,6 @@
 # Rechtsschutzbeauftragten-Entschädigungsverordnung (RSB-EntschädigungsV)
 
-Ordinance, first published BGBl. II Nr. 116/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009534) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rsb-entschaedigungsv.md)
+Ordinance, first published BGBl. II Nr. 116/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009534) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rsb-entschaedigungsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rsb-entschaedigungsv.md)
 
 ## § 1 RSB-EntschädigungsV
 § 1. Dem Rechtsschutzbeauftragten und seinen Stellvertretern (§ 91a SPG) gebührt als Entschädigung für die Erfüllung der ihnen gesetzlich übertragenen Aufgaben für jede, wenn auch nur begonnene Stunde ein Zehntel der Entschädigung eines Ersatzmitgliedes des Verfassungsgerichtshofes für einen Sitzungstag (§ 4 Abs. 3 Verfassungsgerichtshofgesetz 1953 – VfGG, BGBl. Nr. 85/1953). Für die Vergütung der Reisekosten gelten die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, sinngemäß mit der Maßgabe, dass der Hauptwohnsitz als Dienstort gilt.

@@ -1,0 +1,10 @@
+# Freisetzung von N-Nitrosaminen und N-nitrosierbaren Stoffen: earlier versions
+
+[Freisetzung von N-Nitrosaminen und N-nitrosierbaren Stoffen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freisetzung-von-n-nitrosaminen-und-n.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010894&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1995-02-11 (BGBl. Nr. 104/1995): [Freisetzung von N-Nitrosaminen und N-nitrosierbaren Stoffen as it stood](https://raw.githubusercontent.com/internetztube/recht/91ce454dfc97c6e08aaeff021b6d678093b3bfda/at/law/de/bund/f/freisetzung-von-n-nitrosaminen-und-n.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

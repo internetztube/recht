@@ -1,6 +1,6 @@
 # Sicherheitsrat der Vereinten Nationen – Resolution 661 (1990)
 
-Notice, first published BGBl. Nr. 524a/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001076) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-661-1990.md)
+Notice, first published BGBl. Nr. 524a/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001076) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-661-1990.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-661-1990.md)
 
 ## Art. 1 Sicherheitsrat der Vereinten Nationen – Resolution 661 (1990)
 | (Übersetzung) |

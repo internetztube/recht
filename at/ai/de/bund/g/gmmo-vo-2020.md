@@ -1,6 +1,6 @@
 # Gas-Marktmodell-Verordnung 2020 (GMMO-VO 2020)
 
-Ordinance, first published BGBl. II Nr. 425/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010887) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gmmo-vo-2020.md)
+Ordinance, first published BGBl. II Nr. 425/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010887) · [earlier versions (18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gmmo-vo-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gmmo-vo-2020.md)
 
 Open the part you need:
 

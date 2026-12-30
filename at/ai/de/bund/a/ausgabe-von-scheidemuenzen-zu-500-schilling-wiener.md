@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „Wiener Folgetreffen der Konferenz für Sicherheit und Zusammenarbeit in Europa KSZE“
 
-Federal act, first published BGBl. Nr. 525/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004475) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-wiener.md)
+Federal act, first published BGBl. Nr. 525/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004475) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-wiener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-wiener.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „Wiener Folgetreffen der Konferenz für Sicherheit und Zusammenarbeit in Europa KSZE“
 § 1. Ab 4. November 1986 werden Scheidemünzen zu 500 Schilling anläßlich des Wiener Folgetreffens der „Konferenz für Sicherheit und Zusammenarbeit in Europa“ ausgegeben.

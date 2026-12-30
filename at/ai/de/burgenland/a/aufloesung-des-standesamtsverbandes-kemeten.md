@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Kemeten (AUFLOESUNG-DES-STANDESAMTSVERBANDES-KEMETEN)
 
-State law, first published LGBl. Nr. 83/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000311) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-kemeten.md)
+State law, first published LGBl. Nr. 83/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000311) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-kemeten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-kemeten.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-KEMETEN
 **§ 1**

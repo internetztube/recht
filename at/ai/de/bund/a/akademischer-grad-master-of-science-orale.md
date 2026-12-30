@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Science (Orale Chirurgie)“, Universitätslehrgang „Orale Chirurgie“ der Donau-Universität Krems
 
-Ordinance, first published BGBl. II Nr. 405/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003679) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-science-orale.md)
+Ordinance, first published BGBl. II Nr. 405/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003679) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-orale.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-science-orale.md)
 
 ## § 1 Akademischer Grad „Master of Science (Orale Chirurgie)“, Universitätslehrgang „Orale Chirurgie“ der Donau-Universität Krems
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat den Absolventinnen und Absolventen des Universitätslehrganges „Orale Chirurgie“ der Donau-Universität Krems den akademischen Grad „Master of Science (Orale Chirurgie)“, abgekürzt „MSc“, zu verleihen.

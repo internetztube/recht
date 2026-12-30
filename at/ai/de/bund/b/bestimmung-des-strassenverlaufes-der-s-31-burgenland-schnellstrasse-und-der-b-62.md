@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße und der B 62 Deutschkreutzer Straße im Bereich der Gemeinden Weppersdorf, Kobersdorf, Markt St. Martin und Neutal
 
-Ordinance, first published BGBl. Nr. 445/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012077) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-und-der-b-62.md)
+Ordinance, first published BGBl. Nr. 445/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012077) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-und-der-b-62.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-und-der-b-62.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße und der B 62 Deutschkreutzer Straße im Bereich der Gemeinden Weppersdorf, Kobersdorf, Markt St. Martin und Neutal
 - 1. Der Straßenverlauf eines Abschnittes der S 31 Burgenland Schnellstraße wird im Bereich der Gemeinden Weppersdorf, Kobersdorf, Markt St. Martin und Neutal wie folgt bestimmt:

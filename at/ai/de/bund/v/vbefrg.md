@@ -1,6 +1,6 @@
 # Volksbefragungsgesetz 1989 (VBefrG)
 
-Federal act, first published BGBl. Nr. 356/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001008) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vbefrg.md)
+Federal act, first published BGBl. Nr. 356/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001008) · [earlier versions (31)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vbefrg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vbefrg.md)
 
 ## § 1 VBefrG
 § 1. Volksbefragungen auf Grund des Artikels 49b des Bundes-Verfassungsgesetzes unterliegen dem in diesem Bundesgesetz geregelten Verfahren.

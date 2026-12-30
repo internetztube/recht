@@ -1,6 +1,6 @@
 # Strafregistergesetz 1968
 
-Federal act, first published BGBl. Nr. 277/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002116) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strafregistergesetz-1968.md)
+Federal act, first published BGBl. Nr. 277/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002116) · [earlier versions (39)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strafregistergesetz-1968.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strafregistergesetz-1968.md)
 
 **Enacted changes:** § 9 (new from open), § 10b (new from open)
 

@@ -1,6 +1,6 @@
 # Gesetz, mit dem die XVIII. Gesetzgebungsperiode des Burgenländischen Landtages vorzeitig beendet wird (GESETZ-MIT-DEM-DIE-XVIII)
 
-State law, first published LGBl. Nr. 51/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000344) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gesetz-mit-dem-die-xviii.md)
+State law, first published LGBl. Nr. 51/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000344) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-mit-dem-die-xviii.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gesetz-mit-dem-die-xviii.md)
 
 ## § 1 GESETZ-MIT-DEM-DIE-XVIII
 § 1. Der Landtag wird gemäß Artikel 13 L-VG vor Ablauf der XVIII. Gesetzgebungsperiode aufgelöst.

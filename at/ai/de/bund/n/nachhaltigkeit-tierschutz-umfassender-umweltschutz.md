@@ -1,6 +1,6 @@
 # Nachhaltigkeit, Tierschutz, umfassender Umweltschutz, Sicherstellung der Wasser- und Lebensmittelversorgung und Forschung
 
-Federal constitutional act, first published BGBl. I Nr. 111/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008504) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nachhaltigkeit-tierschutz-umfassender-umweltschutz.md)
+Federal constitutional act, first published BGBl. I Nr. 111/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008504) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nachhaltigkeit-tierschutz-umfassender-umweltschutz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nachhaltigkeit-tierschutz-umfassender-umweltschutz.md)
 
 ## § 1 Nachhaltigkeit, Tierschutz, umfassender Umweltschutz, Sicherstellung der Wasser- und Lebensmittelversorgung und Forschung
 § 1. Die Republik Österreich (Bund, Länder und Gemeinden) bekennt sich zum Prinzip der Nachhaltigkeit bei der Nutzung der natürlichen Ressourcen, um auch zukünftigen Generationen bestmögliche Lebensqualität zu gewährleisten.

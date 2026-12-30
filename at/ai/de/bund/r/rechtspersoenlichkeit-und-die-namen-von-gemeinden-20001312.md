@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Rechtspersönlichkeit und die Namen von Gemeinden und Einrichtungen der Evangelischen Kirche](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden-20000214.md) (1 provisions), [Rechtspersönlichkeit und die Namen von Gemeinden und Einrichtungen der Evangelischen Kirche](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden-20001647.md) (1 provisions)
 
-Notice, first published BGBl. II Nr. 182/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001312) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden-20001312.md)
+Notice, first published BGBl. II Nr. 182/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001312) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden-20001312.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden-20001312.md)
 
 ## Art. 1 Rechtspersönlichkeit und die Namen von Gemeinden und Einrichtungen der Evangelischen Kirche
 1. Der Name der Evangelischen Tochtergemeinde A.B. Murau wurde mit Wirkung vom 2. Mai 2000 in Evangelische Tochtergemeinde A.B. Murau-Lungau geändert.

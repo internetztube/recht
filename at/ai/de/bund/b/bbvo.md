@@ -1,6 +1,6 @@
 # Bedarfsberechnungs- und Budgetantragsverordnung (BBVO)
 
-Ordinance, first published BGBl. II Nr. 378/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001011) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bbvo.md)
+Ordinance, first published BGBl. II Nr. 378/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001011) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bbvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bbvo.md)
 
 ## § 1 BBVO
 **GELTUNGSBEREICH**

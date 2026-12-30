@@ -1,6 +1,6 @@
 # Reisebüroassistent/Reisebüroassistentin-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 67/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011047) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/reisebueroassistent-reisebueroassistentin.md)
+Ordinance, first published BGBl. II Nr. 67/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011047) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/reisebueroassistent-reisebueroassistentin.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/reisebueroassistent-reisebueroassistentin.md)
 
 Open the part you need:
 

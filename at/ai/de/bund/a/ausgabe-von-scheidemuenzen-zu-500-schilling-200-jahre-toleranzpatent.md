@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „200 Jahre Toleranzpatent“
 
-Federal act, first published BGBl. Nr. 368/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004343) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-200-jahre-toleranzpatent.md)
+Federal act, first published BGBl. Nr. 368/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004343) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-200-jahre-toleranzpatent.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-200-jahre-toleranzpatent.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „200 Jahre Toleranzpatent“
 § 1. Anläßlich der 200. Wiederkehr des Tages der Erlassung des Toleranzpatentes werden ab dem 13. Oktober 1981 Scheidemünzen zu 500 Schilling ausgegeben.

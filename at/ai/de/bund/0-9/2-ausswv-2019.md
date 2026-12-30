@@ -1,6 +1,6 @@
 # Zweite Außenwirtschaftsverordnung 2019 (2. AußWV 2019)
 
-Ordinance, first published BGBl. II Nr. 6/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009073) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-ausswv-2019.md)
+Ordinance, first published BGBl. II Nr. 6/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009073) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-ausswv-2019.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-ausswv-2019.md)
 
 ## § 1 2. AußWV 2019
 **Verteidigungsgüter**

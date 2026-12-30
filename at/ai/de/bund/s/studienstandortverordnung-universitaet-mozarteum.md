@@ -1,6 +1,6 @@
 # Studienstandortverordnung Universität Mozarteum Salzburg
 
-Ordinance, first published BGBl. II Nr. 178/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001930) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-mozarteum.md)
+Ordinance, first published BGBl. II Nr. 178/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001930) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-universitaet-mozarteum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-universitaet-mozarteum.md)
 
 ## § 1 Studienstandortverordnung Universität Mozarteum Salzburg
 § 1. An der Universität Mozarteum Salzburg wird eingerichtet:

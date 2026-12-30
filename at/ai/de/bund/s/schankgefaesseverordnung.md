@@ -1,6 +1,6 @@
 # Schankgefäßeverordnung
 
-Ordinance, first published BGBl. Nr. 572/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012084) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schankgefaesseverordnung.md)
+Ordinance, first published BGBl. Nr. 572/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012084) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schankgefaesseverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schankgefaesseverordnung.md)
 
 ## § 1 Schankgefäßeverordnung
 § 1. Der Ausschank folgender Getränke muß in Schankgefäßen erfolgen: Getränke aller Art außer Tee, Kaffee und Milchmischgetränke.

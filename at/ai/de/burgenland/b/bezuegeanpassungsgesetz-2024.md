@@ -1,6 +1,6 @@
 # Bezügeanpassungsgesetz 2024 (BEZUEGEANPASSUNGSGESETZ-2024)
 
-State law, first published LGBl. Nr. 34/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001463) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bezuegeanpassungsgesetz-2024.md)
+State law, first published LGBl. Nr. 34/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001463) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bezuegeanpassungsgesetz-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bezuegeanpassungsgesetz-2024.md)
 
 ## Art. 1 BEZUEGEANPASSUNGSGESETZ-2024
 (Anm.: Die Änderungen der Gesetze laut dem Inhaltsverzeichnis wurden vorgenommen.)

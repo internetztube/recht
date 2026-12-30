@@ -1,6 +1,6 @@
 # Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde
 
-Federal act, first published RGBl. Nr. 150/1869. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001675) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/exekutionsfaehigkeit-von-vergleichen-von.md)
+Federal act, first published RGBl. Nr. 150/1869. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001675) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/exekutionsfaehigkeit-von-vergleichen-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/exekutionsfaehigkeit-von-vergleichen-von.md)
 
 ## § 1 Exekutionsfähigkeit von Vergleichen von Vertrauensmännern der Gemeinde
 **§ 1.**

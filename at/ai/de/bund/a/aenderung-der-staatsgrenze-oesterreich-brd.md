@@ -1,6 +1,6 @@
 # Änderung der Staatsgrenze Österreich – BRD
 
-Federal act, first published BGBl. Nr. 389/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000644) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-staatsgrenze-oesterreich-brd.md)
+Federal act, first published BGBl. Nr. 389/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000644) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-staatsgrenze-oesterreich-brd.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-staatsgrenze-oesterreich-brd.md)
 
 ## § 1 Änderung der Staatsgrenze Österreich – BRD
 **Begriffsbestimmungen**

@@ -1,6 +1,6 @@
 # IFI-Beitragsgesetz 2014
 
-Federal act, first published BGBl. I Nr. 86/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009031) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ifi-beitragsgesetz-2014.md)
+Federal act, first published BGBl. I Nr. 86/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009031) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ifi-beitragsgesetz-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ifi-beitragsgesetz-2014.md)
 
 ## § 1 IFI-Beitragsgesetz 2014
 § 1. Der Bund beteiligt sich an den Wiederauffüllungen der Mittel internationaler Finanzinstitutionen, bei denen die Republik Österreich Mitglied ist, mit folgenden Beträgen:

@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Science (Implantologie)“, Universitätslehrgang „Implantologie (MSc)“ der Donau-Universität Krems
 
-Ordinance, first published BGBl. II Nr. 404/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003678) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-science-implantologie.md)
+Ordinance, first published BGBl. II Nr. 404/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003678) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-implantologie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-science-implantologie.md)
 
 ## § 1 Akademischer Grad „Master of Science (Implantologie)“, Universitätslehrgang „Implantologie (MSc)“ der Donau-Universität Krems
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat den Absolventinnen und Absolventen des Universitätslehrganges „Implantologie (MSc)“ der Donau-Universität Krems den akademischen Grad „Master of Science (Implantologie)“, abgekürzt „MSc“, zu verleihen.

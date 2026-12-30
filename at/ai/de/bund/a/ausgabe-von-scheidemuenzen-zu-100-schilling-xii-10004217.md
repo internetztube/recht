@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „XII. Olympische Winterspiele in Innsbruck“ (3. Ausgabe)
 
-Federal act, first published BGBl. Nr. 454/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-xii-10004217.md)
+Federal act, first published BGBl. Nr. 454/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004217) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-xii-10004217.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-xii-10004217.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „XII. Olympische Winterspiele in Innsbruck“ (3. Ausgabe)
 § 1. Anläßlich der XII. Olympischen Winterspiele in Innsbruck im Jahre 1976 werden ab dem 21. Oktober 1975 (Prägestätte Wien) und ab dem 18. November 1975 (Prägestätte Hall/Tirol) Scheidemünzen zu 100 Schilling ausgegeben.

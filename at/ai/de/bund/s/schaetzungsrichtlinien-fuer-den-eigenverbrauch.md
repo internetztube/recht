@@ -1,6 +1,6 @@
 # Schätzungsrichtlinien für den Eigenverbrauch
 
-Ordinance, first published BGBl. Nr. 499/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaetzungsrichtlinien-fuer-den-eigenverbrauch.md)
+Ordinance, first published BGBl. Nr. 499/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004377) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaetzungsrichtlinien-fuer-den-eigenverbrauch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaetzungsrichtlinien-fuer-den-eigenverbrauch.md)
 
 ## § 1 Schätzungsrichtlinien für den Eigenverbrauch
 § 1. Soweit die Höhe des Eigenverbrauches eines Unternehmers nicht durch ordnungsgemäß geführte Aufzeichnungen im Sinne des § 18 des Umsatzsteuergesetzes 1972 nachgewiesen wird und auch nicht außergewöhnliche Umstände vorliegen, die eine diesen Umständen entsprechende Ermittlung der Bemessungsgrundlage erforderlich machen, ist bei der Berechnung der Umsatzsteuer für den Eigenverbrauch die Bemessungsgrundlage wie folgt zu ermitteln:

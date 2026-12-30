@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 25 Schilling „100. Geburtstag von Max Reinhardt“
 
-Federal act, first published BGBl. Nr. 236/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004158) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-25-schilling-100.md)
+Federal act, first published BGBl. Nr. 236/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004158) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-25-schilling-100.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-25-schilling-100.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 25 Schilling „100. Geburtstag von Max Reinhardt“
 § 1. Anläßlich des 100. Geburtstages von Max Reinhardt werden ab 2. Juli 1973 Scheidemünzen zu 25 Schilling ausgegeben.

@@ -1,6 +1,6 @@
 # BUAG-Überbrückungsgeldverordnung
 
-Ordinance, first published BGBl. II Nr. 250/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009269) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/buag-ueberbrueckungsgeldverordnung.md)
+Ordinance, first published BGBl. II Nr. 250/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009269) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buag-ueberbrueckungsgeldverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/buag-ueberbrueckungsgeldverordnung.md)
 
 ## § 1 BUAG-Überbrückungsgeldverordnung
 § 1. Abweichend von § 13l Abs. 3 BUAG gebührt das Überbrückungsgeld für einen Zeitraum von höchstens 18 Monaten.

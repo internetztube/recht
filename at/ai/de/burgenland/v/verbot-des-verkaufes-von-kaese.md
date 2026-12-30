@@ -1,6 +1,6 @@
 # Verbot des Verkaufes von Käse einschließlich Topfen (VERBOT-DES-VERKAUFES-VON-KAESE)
 
-State law, first published LGBl. Nr. 45/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000191) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verbot-des-verkaufes-von-kaese.md)
+State law, first published LGBl. Nr. 45/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000191) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verbot-des-verkaufes-von-kaese.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verbot-des-verkaufes-von-kaese.md)
 
 ## § 1 VERBOT-DES-VERKAUFES-VON-KAESE
 **§ 1**

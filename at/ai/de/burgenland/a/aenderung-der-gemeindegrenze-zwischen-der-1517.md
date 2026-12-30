@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen der Stadtgemeinde Stadtschlaining und der Marktgemeinde Rotenturm an der Pinka (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1517)
 
-State law, first published LGBl. Nr. 40/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001517) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1517.md)
+State law, first published LGBl. Nr. 40/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001517) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1517.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1517.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1517
 **§ 1**

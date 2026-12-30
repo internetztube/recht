@@ -1,6 +1,6 @@
 # Standesamtsverband Bocksdorf in Stegersbach, Umbildung (STANDESAMTSVERBAND-BOCKSDORF-IN-STEGERSBACH-UMBI)
 
-State law, first published LGBl. Nr. 8/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000313) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-bocksdorf-in-stegersbach-umbi.md)
+State law, first published LGBl. Nr. 8/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000313) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-bocksdorf-in-stegersbach-umbi.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-bocksdorf-in-stegersbach-umbi.md)
 
 ## § 1 STANDESAMTSVERBAND-BOCKSDORF-IN-STEGERSBACH-UMBI
 **§ 1**

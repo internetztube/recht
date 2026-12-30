@@ -1,6 +1,6 @@
 # Olympia 2014-Ermächtigungsgesetz
 
-Federal act, first published BGBl. I Nr. 146/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004890) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/olympia-2014-ermaechtigungsgesetz.md)
+Federal act, first published BGBl. I Nr. 146/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004890) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/olympia-2014-ermaechtigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/olympia-2014-ermaechtigungsgesetz.md)
 
 ## § 1 Olympia 2014-Ermächtigungsgesetz
 § 1. Die Bundesregierung wird ermächtigt, sich im erforderlichen Ausmaß zu Leistungen im Zusammenhang mit der Durchführung von Investitionen für Zwecke der Durchführung der Olympischen Winterspiele 2014 in Salzburg gegenüber dem Internationalen Olympischen Comité (IOC) zu verpflichten, wobei auf die innerösterreichisch entsprechend vereinbarte Kostentragung abzustellen und die Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu berücksichtigen sind.

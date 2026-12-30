@@ -1,6 +1,6 @@
 # Brunnenfeld Heiligenkreuz-Wallendorf (BRUNNENFELD-HEILIGENKREUZ-WALLENDORF)
 
-State law, first published LGBl. Nr. 26/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000244) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/brunnenfeld-heiligenkreuz-wallendorf.md)
+State law, first published LGBl. Nr. 26/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000244) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/brunnenfeld-heiligenkreuz-wallendorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/brunnenfeld-heiligenkreuz-wallendorf.md)
 
 ## § 1 BRUNNENFELD-HEILIGENKREUZ-WALLENDORF
 **§ 1**

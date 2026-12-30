@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Anschlußstelle Seiersberg im Bereich der Gemeinde Seiersberg
 
-Ordinance, first published BGBl. Nr. 690/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012281) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-seiersbe.md)
+Ordinance, first published BGBl. Nr. 690/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012281) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-seiersbe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-seiersbe.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Anschlußstelle Seiersberg im Bereich der Gemeinde Seiersberg
 Die Anschlußstelle Seiersberg der A 9 Pyhrn Autobahn wird im Bereich der Gemeinde Seiersberg wie folgt bestimmt:

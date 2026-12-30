@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called SpG. That is [Sicherheitspolizeigesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/spg.md) (136 provisions); this file has 45.
 
-Federal act, first published BGBl. Nr. 64/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004285) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sparkassengesetz.md)
+Federal act, first published BGBl. Nr. 64/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004285) · [earlier versions (36)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sparkassengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sparkassengesetz.md)
 
 Open the part you need:
 

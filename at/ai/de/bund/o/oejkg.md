@@ -1,6 +1,6 @@
 # Österreichisch-Jüdisches Kulturerbegesetz (ÖJKG)
 
-Federal act, first published BGBl. I Nr. 39/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011500) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oejkg.md)
+Federal act, first published BGBl. I Nr. 39/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011500) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oejkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oejkg.md)
 
 ## § 1 ÖJKG
 **Zielsetzung**

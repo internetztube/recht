@@ -1,6 +1,6 @@
 # Verlauf der Staatsgrenze zwischen der Republik Österreich und der Republik Ungarn in den Unterabschnitten C II und C IV, Änderung (VERLAUF-DER-STAATSGRENZE-ZWISCHEN-DER)
 
-State law, first published LGBl. Nr. 24/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000641) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlauf-der-staatsgrenze-zwischen-der.md)
+State law, first published LGBl. Nr. 24/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000641) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlauf-der-staatsgrenze-zwischen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlauf-der-staatsgrenze-zwischen-der.md)
 
 ## § 1 VERLAUF-DER-STAATSGRENZE-ZWISCHEN-DER
 **§ 1**

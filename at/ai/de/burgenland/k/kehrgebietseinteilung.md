@@ -1,6 +1,6 @@
 # Kehrgebietseinteilung (KEHRGEBIETSEINTEILUNG)
 
-State law, first published LGBl. Nr. 103/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000260) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kehrgebietseinteilung.md)
+State law, first published LGBl. Nr. 103/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000260) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kehrgebietseinteilung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kehrgebietseinteilung.md)
 
 ## § 1 KEHRGEBIETSEINTEILUNG
 **§ 1**

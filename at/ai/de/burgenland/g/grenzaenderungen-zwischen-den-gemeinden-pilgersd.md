@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Pilgersdorf, Bubendorf und Deutsch Gerisdorf (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-PILGERSD)
 
-State law, first published LGBl. Nr. 29/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000476) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-pilgersd.md)
+State law, first published LGBl. Nr. 29/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000476) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-pilgersd.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-pilgersd.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-PILGERSD
 **§ 1**

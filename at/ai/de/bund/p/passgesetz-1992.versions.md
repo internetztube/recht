@@ -1,0 +1,48 @@
+# Passgesetz 1992: earlier versions
+
+[PassG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/passgesetz-1992.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005798&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2025-09-01 (BGBl. I Nr. 50/2025): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/9a7e233acfdf7abf35bf9f5ed93df9673e61f85b/at/law/de/bund/p/passgesetz-1992.md)
+- from 2025-07-25 (BGBl. I Nr. 50/2025): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/0b3bba056e5e57d21af46feeeb3b6d2ac057e2f7/at/law/de/bund/p/passgesetz-1992.md)
+- from 2021-08-02 (BGBl. I Nr. 123/2021): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/7ed231f14c3f3bd57cf6ff275cd422c7a2cfe4cd/at/law/de/bund/p/passgesetz-1992.md)
+- from 2021-07-07 (BGBl. I Nr. 123/2021): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/f0c28ddb9df6aa3d550d07288d54e5c3bc1baf01/at/law/de/bund/p/passgesetz-1992.md)
+- from 2021-01-01 (BGBl. I Nr. 169/2020): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/9ba9bca39538915294081ecd5ff106411d031907/at/law/de/bund/p/passgesetz-1992.md)
+- from 2019-03-01 (BGBl. I Nr. 104/2018): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/b6f7bbca8df5da990489fe9c64918bb5b39046d2/at/law/de/bund/p/passgesetz-1992.md)
+- from 2018-12-28 (BGBl. I Nr. 104/2018): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/ad185b946148f94d20173b84825465abc688ce22/at/law/de/bund/p/passgesetz-1992.md)
+- from 2018-05-25 (BGBl. I Nr. 32/2018): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/302ee8eaab98c9cf7628fade79085f758127bb91/at/law/de/bund/p/passgesetz-1992.md)
+- from 2018-05-18 (BGBl. I Nr. 32/2018): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/f5de44dce6b505e295975eae4b42a0980bb255f5/at/law/de/bund/p/passgesetz-1992.md)
+- from 2015-04-23 (BGBl. I Nr. 52/2015): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/052e1525b3607115ebbf324ae566647c5312bcb4/at/law/de/bund/p/passgesetz-1992.md)
+- from 2014-01-01 (BGBl. I Nr. 161/2013): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/6709bd2a4c52ceadf7737de8ab8af14491b4136c/at/law/de/bund/p/passgesetz-1992.md)
+- from 2013-08-01 (BGBl. I Nr. 161/2013): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/9cf394670610dba80d82d2e59e5612d11e5f5744/at/law/de/bund/p/passgesetz-1992.md)
+- from 2012-09-01 (text as recorded by the source): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/ecd33714b07757d19d966829eeab4e50168351e0/at/law/de/bund/p/passgesetz-1992.md)
+- from 2012-09-01 (BGBl. I Nr. 50/2012): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/1621943b1fa7b7019bcb0e457b6070909caca53e/at/law/de/bund/p/passgesetz-1992.md)
+- from 2012-07-25 (BGBl. I Nr. 60/2012): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/f2651dee04103a50074d842bb81660d3ba793f04/at/law/de/bund/p/passgesetz-1992.md)
+- from 2012-06-15 (BGBl. I Nr. 48/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/506c270a8cf38ceedb5954a487a76cee7a073c3e/at/law/de/bund/p/passgesetz-1992.md)
+- from 2012-05-24 (BGBl. I Nr. 50/2012): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/40a6718f16a691cb2b1d105118a26bde5fa5546a/at/law/de/bund/p/passgesetz-1992.md)
+- from 2010-01-01 (BGBl. I Nr. 135/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/08be29da60ee961d9047596f8003a9ac9e03fa8a/at/law/de/bund/p/passgesetz-1992.md)
+- from 2009-12-31 (BGBl. I Nr. 135/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/14b02877a706967d8c7f7001d0652766e551cbab/at/law/de/bund/p/passgesetz-1992.md)
+- from 2009-06-16 (BGBl. I Nr. 48/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/db8ec849b64a90a209a72e8557966229de3937d3/at/law/de/bund/p/passgesetz-1992.md)
+- from 2009-06-15 (BGBl. I Nr. 48/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/224177b1fac90aaf56eccd8975ab2a2144a8b07b/at/law/de/bund/p/passgesetz-1992.md)
+- from 2009-03-30 (BGBl. I Nr. 6/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/b85b2c2214d510861e91bdf046b521b72fb1d31c/at/law/de/bund/p/passgesetz-1992.md)
+- from 2009-02-12 (BGBl. I Nr. 6/2009): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/bfd3aaec97c58206158c8d6de416be78fd4e0ed3/at/law/de/bund/p/passgesetz-1992.md)
+- from 2006-06-16 (BGBl. I Nr. 44/2006): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/8d1d5fd0df0d3105d52c7bdd6b02c354fe61e605/at/law/de/bund/p/passgesetz-1992.md)
+- from 2006-03-31 (BGBl. I Nr. 44/2006): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/98b402a7499f890dde4b271b270a3a2597e19614/at/law/de/bund/p/passgesetz-1992.md)
+- from 2006-01-01 (text as recorded by the source): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/cd2b855493111f21720545ab7c9978d1ce14d182/at/law/de/bund/p/passgesetz-1992.md)
+- from 2005-11-12 (BGBl. I Nr. 125/2005): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/9d1b8d8d0155befb7e92d1a05ff7fb9a6bad30c5/at/law/de/bund/p/passgesetz-1992.md)
+- from 2005-10-26 (BGBl. I Nr. 125/2005): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/c26feea721112dd6ac4803b28a6cc9003b6191ee/at/law/de/bund/p/passgesetz-1992.md)
+- from 2003-02-01 (BGBl. I Nr. 104/2002): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/8cae96d3874116abeb4529a581d88aa1c9c4cdf1/at/law/de/bund/p/passgesetz-1992.md)
+- from 2002-07-17 (BGBl. I Nr. 104/2002): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/ac0573a7860b08d8e46f73c1f5858ff57be0ee13/at/law/de/bund/p/passgesetz-1992.md)
+- from 2002-01-01 (BGBl. I Nr. 98/2001): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/2c2f4015079eaa54ed534199ca86f93ed23beb6e/at/law/de/bund/p/passgesetz-1992.md)
+- from 2001-10-01 (text as recorded by the source): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/53749b62527987631483411386bfc3e6058fac43/at/law/de/bund/p/passgesetz-1992.md)
+- from 2001-08-08 (BGBl. I Nr. 98/2001): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/ba17b6d0889db80fd85e4e951a6e9837309bd991/at/law/de/bund/p/passgesetz-1992.md)
+- from 2001-05-01 (BGBl. I Nr. 44/2001): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/1695b74c753df30f0ec198dc8294d33517db27c0/at/law/de/bund/p/passgesetz-1992.md)
+- from 2001-04-28 (BGBl. I Nr. 44/2001): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/2095c676611f1a2f7a02ff9a96edabda08af2eb7/at/law/de/bund/p/passgesetz-1992.md)
+- from 2001-01-01 (text as recorded by the source): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/c49874b12d9cf6e7381033d3cb9be42272aff820/at/law/de/bund/p/passgesetz-1992.md)
+- from 1996-01-01 (text as recorded by the source): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/0e200775c66067e1d560a64bd617733f0722ccda/at/law/de/bund/p/passgesetz-1992.md)
+- from 1996-01-01 (BGBl. Nr. 507/1995): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/1c37b9b69da0063e8994df293c30f36d13258c2e/at/law/de/bund/p/passgesetz-1992.md)
+- from 1993-01-01 (BGBl. Nr. 839/1992): [PassG as it stood](https://raw.githubusercontent.com/internetztube/recht/a4ec73a8098a1b166b85ae591c083d84136b7c2a/at/law/de/bund/p/passgesetz-1992.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

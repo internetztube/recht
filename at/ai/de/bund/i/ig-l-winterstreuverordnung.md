@@ -1,6 +1,6 @@
 # IG-L - Winterstreuverordnung
 
-Ordinance, first published BGBl. II Nr. 131/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007791) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ig-l-winterstreuverordnung.md)
+Ordinance, first published BGBl. II Nr. 131/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007791) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ig-l-winterstreuverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ig-l-winterstreuverordnung.md)
 
 ## § 1 IG-L - Winterstreuverordnung
 **Anwendungsbereich**
@@ -21,7 +21,7 @@ Version since 2012-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Stehen an einer Messstelle, an welcher der Beitrag der Splittstreuung an der PM10Konzentration beurteilt werden soll, keine ausreichenden PM2,5Daten gemäß Abs. 2 zur Verfügung, sind die Daten der nächstgelegenen PM2,5Messstelle heranzuziehen, an der vergleichbare topographische Gegebenheiten und Ausbreitungsbedingungen herrschen, deren Umgebung eine vergleichbare Emittentenstruktur aufweist und deren Seehöhe um weniger als 200 m von der der PM10Messstelle abweicht.
 Version since 2012-04-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40138295)
 Decisions (1 of 1):
-- [VwGH Ro 2014/07/0096](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/05/JWT_2014070096_20150528J00.md) 2015-05-28: Maßgebende Rechtslage maßgebender Sachverhalt Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Verordnungen Verhältnis Verordnung - Bescheid VwRallg4 Gemeinschaftsrecht Richtlinie EURallg4 Maßgebender Zeitpunkt Gemeinschaftsrecht Auslegun … | cites: Ausdrücklich wurde darauf hingewiesen, dass die Quantifizierung des Beitrags von Streusplitt gemäß § 3 der IG-L-Winterstreuverordnung erfolgte.
+- [VwGH Ro 2014/07/0096](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/05/JWT_2014070096_20150528J00.md) 2015-05-28: Maßgebende Rechtslage maßgebender Sachverhalt Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Verordnungen Verhältnis Verordnung - Bescheid VwRallg4 Gemeinschaftsrecht … | cites: Ausdrücklich wurde darauf hingewiesen, dass die Quantifizierung des Beitrags von Streusplitt gemäß § 3 der IG-L-Winterstreuverordnung erfolgte.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IG-L%20-%20Winterstreuverordnung%20%C2%A73)
 
 ## § 4 IG-L - Winterstreuverordnung

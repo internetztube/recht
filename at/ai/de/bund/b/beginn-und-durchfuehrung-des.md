@@ -1,6 +1,6 @@
 # Beginn und Durchführung des automationsunterstützten Datenverkehrs mit dem Datenverbund der Universitäten und Hochschulen
 
-Ordinance, first published BGBl. II Nr. 317/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011994) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beginn-und-durchfuehrung-des.md)
+Ordinance, first published BGBl. II Nr. 317/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011994) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beginn-und-durchfuehrung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beginn-und-durchfuehrung-des.md)
 
 ## § 1 Beginn und Durchführung des automationsunterstützten Datenverkehrs mit dem Datenverbund der Universitäten und Hochschulen
 **Regelungsgegenstand**

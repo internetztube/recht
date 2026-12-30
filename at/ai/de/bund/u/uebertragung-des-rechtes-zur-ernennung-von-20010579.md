@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von nachgeordneten Dienstbehörden](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-20010982.md) (3 provisions)
 
-Ordinance, first published BGBl. II Nr. 43/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010579) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-20010579.md)
+Ordinance, first published BGBl. II Nr. 43/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010579) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-20010579.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-20010579.md)
 
 ## § 1 Übertragung des Rechtes zur Ernennung von Bundesbeamten an Leiter von nachgeordneten Dienstbehörden
 § 1. Den Leitern von nachgeordneten Dienstbehörden wird das Recht übertragen, in ihrem Verwaltungsbereich Beamte auf folgende Planstellen zu ernennen:

@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung Gemeinden (GAusbV-Gem)
 
-State law, first published LGBl. Nr. 54/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001080) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gausbv-gem.md)
+State law, first published LGBl. Nr. 54/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001080) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gausbv-gem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gausbv-gem.md)
 
 ## § 1 GAusbV-Gem
 **1. Abschnitt**

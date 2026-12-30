@@ -1,6 +1,6 @@
 # Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 
-Ordinance, first published BGBl. II Nr. 543/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011384) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatliche-wirtschaftskommission-beim.md)
+Ordinance, first published BGBl. II Nr. 543/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011384) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatliche-wirtschaftskommission-beim.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatliche-wirtschaftskommission-beim.md)
 
 ## § 1 Staatliche Wirtschaftskommission beim Bundesministerium für Digitalisierung und Wirtschaftsstandort
 § 1. Für Unternehmen und Betriebe, die nicht unter die Angelegenheiten der Anlage zu § 2, Teil 2 J des Bundesministeriengesetzes 1986 – BMG, BGBl. Nr. 76/1986, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 8/2020, fallen, wird beim Bundesministerium für Digitalisierung und Wirtschaftsstandort eine Staatliche Wirtschaftskommission errichtet.

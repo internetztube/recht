@@ -1,6 +1,6 @@
 # Studienstandortverordnung Universität Salzburg
 
-Ordinance, first published BGBl. II Nr. 300/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000895) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-salzburg.md)
+Ordinance, first published BGBl. II Nr. 300/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000895) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-universitaet-salzburg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-universitaet-salzburg.md)
 
 ## § 1 Studienstandortverordnung Universität Salzburg
 § 1. An der Universität Salzburg werden eingerichtet:

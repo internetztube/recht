@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 10 Abs. 1 Z 1 des Wirtschaftliche Eigentümer Registergesetzes verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 62/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012991) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-10-abs-1-z-1-des.md)
+Notice, first published BGBl. I Nr. 62/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012991) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-10-abs-1-z-1-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-10-abs-1-z-1-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 10 Abs. 1 Z 1 des Wirtschaftliche Eigentümer Registergesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 7. Oktober 2025, G 62/2025-12, dem Bundeskanzler zugestellt am 15. Oktober 2025, zu Recht erkannt:

@@ -1,0 +1,10 @@
+# Parameterverordnung – Bankenabwicklung: earlier versions
+
+[Parameterverordnung – Bankenabwicklung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/parameterverordnung-bankenabwicklung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009634&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2016-04-30 (BGBl. II Nr. 252/2016): [Parameterverordnung – Bankenabwicklung as it stood](https://raw.githubusercontent.com/internetztube/recht/9a2cc9ae3868eec96ef7bf40fa4b643f26017204/at/law/de/bund/p/parameterverordnung-bankenabwicklung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

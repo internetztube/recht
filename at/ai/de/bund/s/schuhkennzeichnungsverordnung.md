@@ -1,6 +1,6 @@
 # Schuhkennzeichnungsverordnung
 
-Ordinance, first published BGBl. Nr. 587/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003297) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schuhkennzeichnungsverordnung.md)
+Ordinance, first published BGBl. Nr. 587/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003297) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schuhkennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schuhkennzeichnungsverordnung.md)
 
 ## § 1 Schuhkennzeichnungsverordnung
 § 1. (1) Schuherzeugnisse im Sinne dieser Verordnung sind alle Erzeugnisse mit Sohle, die den Fuß schützen oder bedecken, einschließlich der in der Anlage 1 angeführten, getrennt verkauften Bestandteile. Anlage 2 enthält ein nicht erschöpfendes Verzeichnis von Waren im Sinne dieser Verordnung.

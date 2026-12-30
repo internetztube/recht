@@ -1,6 +1,6 @@
 # Unzulässige Nebenbeschäftigungen
 
-Ordinance, first published BGBl. II Nr. 100/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unzulaessige-nebenbeschaeftigungen.md)
+Ordinance, first published BGBl. II Nr. 100/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unzulaessige-nebenbeschaeftigungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unzulaessige-nebenbeschaeftigungen.md)
 
 ## § 1 Unzulässige Nebenbeschäftigungen
 §1. (1) Jedenfalls unzulässig sind Nebenbeschäftigungen für Bedienstete, die als militärische Organe mit Aufgaben der nachrichtendienstlichen Aufklärung oder Abwehr betraut sind, im Rahmen

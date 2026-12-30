@@ -1,6 +1,6 @@
 # Lehrgangsdauer an den berufsbildenden Pflichtschulen (LEHRGANGSDAUER-AN-DEN-BERUFSBILDENDEN-PFLICHTSCH)
 
-State law, first published LGBl. Nr. 53/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000415) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lehrgangsdauer-an-den-berufsbildenden-pflichtsch.md)
+State law, first published LGBl. Nr. 53/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000415) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lehrgangsdauer-an-den-berufsbildenden-pflichtsch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lehrgangsdauer-an-den-berufsbildenden-pflichtsch.md)
 
 ## § 1 LEHRGANGSDAUER-AN-DEN-BERUFSBILDENDEN-PFLICHTSCH
 **§ 1**

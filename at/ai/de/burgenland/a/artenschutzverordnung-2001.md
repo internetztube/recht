@@ -1,6 +1,6 @@
 # Bgld. Artenschutzverordnung 2001 (ARTENSCHUTZVERORDNUNG-2001)
 
-State law, first published LGBl. Nr. 36/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000110) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/artenschutzverordnung-2001.md)
+State law, first published LGBl. Nr. 36/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000110) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/artenschutzverordnung-2001.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/artenschutzverordnung-2001.md)
 
 ## § 1 ARTENSCHUTZVERORDNUNG-2001
 **§ 1**

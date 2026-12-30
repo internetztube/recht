@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus Abwasserreinigungsanlagen für Einzelobjekte in Extremlage (3. AEV für kommunales Abwasser)
 
-Ordinance, first published BGBl. II Nr. 249/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004810) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/3-aev-fuer-kommunales-abwasser.md)
+Ordinance, first published BGBl. II Nr. 249/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004810) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/3-aev-fuer-kommunales-abwasser.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/3-aev-fuer-kommunales-abwasser.md)
 
 ## § 1 3. AEV für kommunales Abwasser
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus einer Abwasserreinigungsanlage für ein Einzelobjekt in Extremlage in ein Fließgewässer sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben.

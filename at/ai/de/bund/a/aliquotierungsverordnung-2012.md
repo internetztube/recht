@@ -1,6 +1,6 @@
 # Aliquotierungsverordnung 2012
 
-Ordinance, first published BGBl. II Nr. 124/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007786) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aliquotierungsverordnung-2012.md)
+Ordinance, first published BGBl. II Nr. 124/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007786) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aliquotierungsverordnung-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aliquotierungsverordnung-2012.md)
 
 ## § 1 Aliquotierungsverordnung 2012
 § 1. Die aliquoten administrativen und finanziellen Aufwendungen (§ 21 Z 2 ÖSG) für Ökostromanlagen gemäß § 10 Z 4 ÖSG, die bei der Bestimmung des kontrahierbaren Einspeisetarifvolumens für das Kalenderjahr 2012 zu berücksichtigen sind, betragen 0,095 Cent/kWh.

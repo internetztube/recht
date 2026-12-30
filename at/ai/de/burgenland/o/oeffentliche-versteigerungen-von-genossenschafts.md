@@ -1,6 +1,6 @@
 # Öffentliche Versteigerungen von Genossenschaftsjagdgebieten und Jagdpachtverträge (OEFFENTLICHE-VERSTEIGERUNGEN-VON-GENOSSENSCHAFTS)
 
-State law, first published LGBl. Nr. 79/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001341) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/o/oeffentliche-versteigerungen-von-genossenschafts.md)
+State law, first published LGBl. Nr. 79/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001341) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/o/oeffentliche-versteigerungen-von-genossenschafts.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/o/oeffentliche-versteigerungen-von-genossenschafts.md)
 
 ## § 1 OEFFENTLICHE-VERSTEIGERUNGEN-VON-GENOSSENSCHAFTS
 **§ 1**

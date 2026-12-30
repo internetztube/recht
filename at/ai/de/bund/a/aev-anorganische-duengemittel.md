@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von anorganischen Düngemitteln sowie von Phosphorsäure und deren Salzen (AEV anorganische Düngemittel)
 
-Ordinance, first published BGBl. Nr. 669/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011006) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-anorganische-duengemittel.md)
+Ordinance, first published BGBl. Nr. 669/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011006) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-anorganische-duengemittel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-anorganische-duengemittel.md)
 
 Open the part you need:
 

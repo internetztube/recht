@@ -1,6 +1,6 @@
 # Drittes Rückgabegesetz
 
-Federal act, first published BGBl. Nr. 208/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000222) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/drittes-rueckgabegesetz.md)
+Federal act, first published BGBl. Nr. 208/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000222) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/drittes-rueckgabegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/drittes-rueckgabegesetz.md)
 
 ## § 1 Drittes Rückgabegesetz
 § 1. (1) Gegenstand dieses Bundesgesetzes sind Ansprüche aus Privatdienstverhältnissen in Österreich, die die Berechtigten zwischen dem 5. März 1933 und dem 13. März 1938 auf Grund von Gesetzen oder anderen Anordnungen aus politischen Gründen – außer wegen nationalsozialistischer Betätigung – verloren haben; als ein solcher Verlust ist auch eine tatsächliche Beendigung des Dienstverhältnisses sowie die Nichterfüllung von Dienstnehmeransprüchen bei fortdauerndem Dienstverhältnis anzusehen, sofern sie durch politische Gründe bedingt waren.

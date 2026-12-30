@@ -1,6 +1,6 @@
 # Unabhängigkeitserklärung
 
-Federal constitutional act, first published StGBl. Nr. 1/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000204) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unabhaengigkeitserklaerung.md)
+Federal constitutional act, first published StGBl. Nr. 1/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000204) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unabhaengigkeitserklaerung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unabhaengigkeitserklaerung.md)
 
 ## Art. 1 Unabhängigkeitserklärung
 Art. I: Die demokratische Republik Österreich ist wiederhergestellt und im Geiste der Verfassung von 1920 einzurichten.

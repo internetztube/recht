@@ -1,6 +1,6 @@
 # Dienstausweise – Oberste Eisenbahnbehörde
 
-Ordinance, first published BGBl. II Nr. 230/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006399) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstausweise-oberste-eisenbahnbehoerde.md)
+Ordinance, first published BGBl. II Nr. 230/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006399) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstausweise-oberste-eisenbahnbehoerde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstausweise-oberste-eisenbahnbehoerde.md)
 
 ## § 1 Dienstausweise – Oberste Eisenbahnbehörde
 **Anwendungsbereich**

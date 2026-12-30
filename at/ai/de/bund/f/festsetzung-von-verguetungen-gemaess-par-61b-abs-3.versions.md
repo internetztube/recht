@@ -1,0 +1,18 @@
+# Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956: earlier versions
+
+[Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001494&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2018-10-19 (BGBl. II Nr. 268/2018): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/f10296d275a8a4f726cc5d1da0a366d229c1ba4c/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2018-09-01 (BGBl. II Nr. 268/2018): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/998d1ef0171bb69a8006d8294982eaafbbef28b8/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2017-04-01 (BGBl. II Nr. 90/2017): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/6242a5b2441277b797eebb7708f16b3090620e6c/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2010-09-01 (BGBl. II Nr. 292/2010): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/28caf659d4d4a3a6c31dd98cb8c7784accd16746/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2007-10-01 (BGBl. II Nr. 257/2007): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/be9907e8555b0a626b295ddd5ee77656305d5d8a/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2007-09-28 (BGBl. II Nr. 257/2007): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/db7eda0c237ab72c792e0f86d142283971d321ac/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2003-02-01 (BGBl. II Nr. 24/2003): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/0b29ded7703a4878998a0b4d2c04ea444e6b7619/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2003-01-25 (BGBl. II Nr. 24/2003): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/f24c37b496fc9052ac156518933b31295bb9a96c/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+- from 2001-09-01 (BGBl. II Nr. 324/2001): [Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956 as it stood](https://raw.githubusercontent.com/internetztube/recht/e4f4ec67404517c91e75933e495f5ff9cb71674b/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

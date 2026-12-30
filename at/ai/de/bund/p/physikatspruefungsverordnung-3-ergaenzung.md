@@ -1,6 +1,6 @@
 # Physikatsprüfungsverordnung – 3. Ergänzung
 
-Ordinance, first published RGBl. Nr. 126/1875. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008061) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/physikatspruefungsverordnung-3-ergaenzung.md)
+Ordinance, first published RGBl. Nr. 126/1875. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008061) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/physikatspruefungsverordnung-3-ergaenzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/physikatspruefungsverordnung-3-ergaenzung.md)
 
 ## Art. 1 Physikatsprüfungsverordnung – 3. Ergänzung
 Im Nachhange zur Verordnung vom 21. März 1873 (RGBl. Nr. 37), betreffend die Prüfung der Ärzte zur Erlangung einer bleibenden Anstellung im öffentlichen Sanitätsdienste bei den politischen Behörden, und mit Beziehung auf die Verordnung vom 20. Jänner 1875 (RGBl. Nr. 8) werden auf Grund der bei der bisherigen Handhabung dieser Verordnungen gesammelten Erfahrungen folgende Bestimmungen getroffen:

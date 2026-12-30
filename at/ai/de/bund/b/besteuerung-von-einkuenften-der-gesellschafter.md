@@ -1,6 +1,6 @@
 # Besteuerung von Einkünften der Gesellschafter-Dienstnehmer liechtensteinischer Kapitalgesellschaften
 
-Ordinance, first published BGBl. II Nr. 215/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001368) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/besteuerung-von-einkuenften-der-gesellschafter.md)
+Ordinance, first published BGBl. II Nr. 215/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001368) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/besteuerung-von-einkuenften-der-gesellschafter.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/besteuerung-von-einkuenften-der-gesellschafter.md)
 
 ## § 1 Besteuerung von Einkünften der Gesellschafter-Dienstnehmer liechtensteinischer Kapitalgesellschaften
 § 1. Die Aufteilung der Besteuerungsrechte richtet sich bei Dienstnehmern von Kapitalgesellschaften ungeachtet einer allfälligen Beteiligung des Dienstnehmers an der Gesellschaft stets nach Artikel 15 des Abkommens.

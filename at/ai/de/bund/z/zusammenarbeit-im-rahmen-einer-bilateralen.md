@@ -1,6 +1,6 @@
 # Zusammenarbeit im Rahmen einer Bilateralen Kommission
 
-Notice, first published BGBl. III Nr. 173/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005146) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zusammenarbeit-im-rahmen-einer-bilateralen.md)
+Notice, first published BGBl. III Nr. 173/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005146) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zusammenarbeit-im-rahmen-einer-bilateralen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zusammenarbeit-im-rahmen-einer-bilateralen.md)
 
 ## Art. 1 Zusammenarbeit im Rahmen einer Bilateralen Kommission
 **Artikel 1 – Zusammenarbeit im Rahmen einer Bilateralen Kommission (CB)**

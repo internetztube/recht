@@ -1,6 +1,6 @@
 # 1. Tierhaltungsverordnung
 
-Ordinance, first published BGBl. II Nr. 485/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003820) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-tierhaltungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 485/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003820) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-tierhaltungsverordnung.md)
 
 Open the part you need:
 

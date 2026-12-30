@@ -1,6 +1,6 @@
 # Burgenländisches Raumplanungseinführungsgesetz (Bgld. RPEG)
 
-State law, first published LGBl. Nr. 50/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001225) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/rpeg.md)
+State law, first published LGBl. Nr. 50/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001225) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rpeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/rpeg.md)
 
 ## § 0 Bgld. RPEG
 *No text in this corpus, open it in RIS.*

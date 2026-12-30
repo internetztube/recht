@@ -1,6 +1,6 @@
 # Abwasseremissionsverordnung Getränke (AEV Getränke)
 
-Ordinance, first published BGBl. II Nr. 159/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012613) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-getraenke.md)
+Ordinance, first published BGBl. II Nr. 159/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012613) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-getraenke.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-getraenke.md)
 
 ## § 1 AEV Getränke
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen mit den Tätigkeiten:

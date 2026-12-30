@@ -1,0 +1,10 @@
+# Festsetzung des Grundbetrages im Auslandseinsatzpräsenzdienst: earlier versions
+
+[Festsetzung des Grundbetrages im Auslandseinsatzpräsenzdienst, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-grundbetrages-im.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012780&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-12-15 (BGBl. II Nr. 366/2024): [Festsetzung des Grundbetrages im Auslandseinsatzpräsenzdienst as it stood](https://raw.githubusercontent.com/internetztube/recht/9a105fa71f51e6836e9c62b00f0599964c8635b5/at/law/de/bund/f/festsetzung-des-grundbetrages-im.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

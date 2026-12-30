@@ -1,6 +1,6 @@
 # HVDC Anforderungs-V
 
-Ordinance, first published BGBl. II Nr. 352/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012017) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hvdc-anforderungs-v.md)
+Ordinance, first published BGBl. II Nr. 352/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012017) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hvdc-anforderungs-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hvdc-anforderungs-v.md)
 
 **Enacted changes:** § 1 (until 2027-09-30), § 2 (until 2027-09-30), § 3 (until 2027-09-30), § 4 (until 2027-09-30), § 5 (until 2027-09-30), § 6 (until 2027-09-30), § 7 (until 2027-09-30), § 8 (until 2027-09-30), § 9 (until 2027-09-30), § 10 (until 2027-09-30), § 11 (until 2027-09-30), § 12 (until 2027-09-30), § 13 (until 2027-09-30), § 14 (until 2027-09-30), § 15 (until 2027-09-30), § 16 (until 2027-09-30), § 17 (until 2027-09-30), § 18 (until 2027-09-30), § 19 (until 2027-09-30), § 20 (until 2027-09-30)
 

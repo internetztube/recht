@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 50 Burgenland Straße und der B 51 Neusiedler Straße – Kreisverkehrsanlage im Zuge der B 50 mit Neuanbindung der B 51 im Bereich der Stadtgemeinde Neusiedl am See
 
-Ordinance, first published BGBl. II Nr. 287/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001471) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-50.md)
+Ordinance, first published BGBl. II Nr. 287/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001471) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-50.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-50.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 50 Burgenland Straße und der B 51 Neusiedler Straße – Kreisverkehrsanlage im Zuge der B 50 mit Neuanbindung der B 51 im Bereich der Stadtgemeinde Neusiedl am See
 - 1. Der Straßenverlauf eines Abschnittes der B 50 Burgenland Straße wird im Bereich der Stadtgemeinde Neusiedl am See wie folgt bestimmt:

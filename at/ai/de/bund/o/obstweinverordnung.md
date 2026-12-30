@@ -1,6 +1,6 @@
 # Obstweinverordnung
 
-Ordinance, first published BGBl. II Nr. 18/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008768) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/obstweinverordnung.md)
+Ordinance, first published BGBl. II Nr. 18/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008768) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/obstweinverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/obstweinverordnung.md)
 
 Open the part you need:
 

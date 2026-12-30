@@ -1,0 +1,10 @@
+# Statistiken zu landwirtschaftlichen Betriebsmitteln und zur landwirtschaftlichen Erzeugung: earlier versions
+
+[Statistiken zu landwirtschaftlichen Betriebsmitteln und zur landwirtschaftlichen Erzeugung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statistiken-zu-landwirtschaftlichen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012812&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-12-31 (BGBl. II Nr. 420/2024): [Statistiken zu landwirtschaftlichen Betriebsmitteln und zur landwirtschaftlichen Erzeugung as it stood](https://raw.githubusercontent.com/internetztube/recht/be75ff053c56faacc9748f47a6938e52384f3dcb/at/law/de/bund/s/statistiken-zu-landwirtschaftlichen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

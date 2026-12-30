@@ -1,6 +1,6 @@
 # Frauenförderungsplan des Bundesministeriums für Arbeit, Soziales, Gesundheit, Pflege und Konsumentenschutz
 
-Ordinance, first published BGBl. II Nr. 275/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013036) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/frauenfoerderungsplan-des-bundesministeriums-fuer-arbeit-soziales-gesundheit-pfl.md)
+Ordinance, first published BGBl. II Nr. 275/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013036) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-des-bundesministeriums-fuer-arbeit-soziales-gesundheit-pfl.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/frauenfoerderungsplan-des-bundesministeriums-fuer-arbeit-soziales-gesundheit-pfl.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Beförderung von Personen, die mit übertragbaren Krankheiten behaftet oder solcher Krankheiten verdächtig sind
 
-Ordinance, first published BGBl. Nr. 199/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befoerderung-von-personen-die-mit-uebertragbaren.md)
+Ordinance, first published BGBl. Nr. 199/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010280) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befoerderung-von-personen-die-mit-uebertragbaren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befoerderung-von-personen-die-mit-uebertragbaren.md)
 
 ## § 1 Beförderung von Personen, die mit übertragbaren Krankheiten behaftet oder solcher Krankheiten verdächtig sind
 **A. Beförderung mit der Eisenbahn.**

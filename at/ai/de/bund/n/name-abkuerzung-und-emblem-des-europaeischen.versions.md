@@ -1,0 +1,10 @@
+# Name, Abkürzung und Emblem des Europäischen Investitionsfonds: earlier versions
+
+[Name, Abkürzung und Emblem des Europäischen Investitionsfonds, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/name-abkuerzung-und-emblem-des-europaeischen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004349&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2005-10-19 (BGBl. II Nr. 335/2005): [Name, Abkürzung und Emblem des Europäischen Investitionsfonds as it stood](https://raw.githubusercontent.com/internetztube/recht/676ca20bc9fa708ae1da9c4f9649415e3413b5cd/at/law/de/bund/n/name-abkuerzung-und-emblem-des-europaeischen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

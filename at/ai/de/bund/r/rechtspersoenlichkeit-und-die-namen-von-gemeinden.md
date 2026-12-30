@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit und die Namen von Gemeinden der Evangelischen Kirche
 
-Notice, first published BGBl. Nr. 291/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009981) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden.md)
+Notice, first published BGBl. Nr. 291/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009981) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-und-die-namen-von-gemeinden.md)
 
 ## Art. 1 Rechtspersönlichkeit und die Namen von Gemeinden der Evangelischen Kirche
 - 1. Die Evangelische Tochtergemeinde A. B. Villach-Nord, bisher zugehörig zur Evangelischen Pfarrgemeinde A. B. Villach, wurde mit Wirkung vom 13. Juni 1989 in die selbständige Pfarrgemeinde Evangelische Pfarrgemeinde A. B. Villach-Nord umgewandelt. Sie genießt gem. § 4 Abs. 1 leg. cit. die Stellung einer Körperschaft des öffentlichen Rechtes.

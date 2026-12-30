@@ -1,6 +1,6 @@
 # Gewerbelegitimationen-Verordnung 2024
 
-Ordinance, first published BGBl. II Nr. 312/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012732) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewerbelegitimationen-verordnung-2024.md)
+Ordinance, first published BGBl. II Nr. 312/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012732) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewerbelegitimationen-verordnung-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewerbelegitimationen-verordnung-2024.md)
 
 ## § 1 Gewerbelegitimationen-Verordnung 2024
 **Bezeichnungen**

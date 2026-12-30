@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Genehmigung der Begründung von Vorbelastungen durch den Bundesminister für Innovation, Mobilität und Infrastruktur](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20013258.md) (3 provisions)
 
-Federal act, first published BGBl. I Nr. 27/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012913) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20012913.md)
+Federal act, first published BGBl. I Nr. 27/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012913) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20012913.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-20012913.md)
 
 ## § 2 Genehmigung der Begründung von Vorbelastungen durch den Bundesminister für Innovation, Mobilität und Infrastruktur
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Innovation, Mobilität und Infrastruktur im Einvernehmen mit dem Bundesminister für Finanzen betraut.

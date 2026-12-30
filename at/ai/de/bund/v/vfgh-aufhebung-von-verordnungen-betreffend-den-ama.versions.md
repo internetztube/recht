@@ -1,0 +1,10 @@
+# VfGH-Aufhebung von Verordnungen betreffend den AMA-Marketingbeitrag für Wein: earlier versions
+
+[VfGH-Aufhebung von Verordnungen betreffend den AMA-Marketingbeitrag für Wein, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-verordnungen-betreffend-den-ama.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005330&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2007-05-09 (BGBl. II Nr. 106/2007): [VfGH-Aufhebung von Verordnungen betreffend den AMA-Marketingbeitrag für Wein as it stood](https://raw.githubusercontent.com/internetztube/recht/3a473ddad82216e28d5ffb5f7ab914edb571b807/at/law/de/bund/v/vfgh-aufhebung-von-verordnungen-betreffend-den-ama.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

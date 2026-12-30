@@ -1,6 +1,6 @@
 # Errichtung einer Autobahnen- und Schnellstraßen-Gesellschaft
 
-Federal act, first published BGBl. Nr. 300/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011536) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-autobahnen-und-schnellstrassen.md)
+Federal act, first published BGBl. Nr. 300/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011536) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-autobahnen-und-schnellstrassen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-autobahnen-und-schnellstrassen.md)
 
 ## § 1 Errichtung einer Autobahnen- und Schnellstraßen-Gesellschaft
 § 1. Der Bund hat die Planung und Errichtung folgender Abschnitte der im Bundesstraßengesetz 1971, BGBl. Nr. 286, angeführten Autobahnen und Schnellstraßen einer Kapitalgesellschaft zu übertragen:

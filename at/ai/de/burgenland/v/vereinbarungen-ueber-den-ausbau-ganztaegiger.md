@@ -1,6 +1,6 @@
 # Vereinbarungen über den Ausbau ganztägiger Schulformen, Änderung (VEREINBARUNGEN-UEBER-DEN-AUSBAU-GANZTAEGIGER)
 
-State law, first published LGBl. Nr. 71/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vereinbarungen-ueber-den-ausbau-ganztaegiger.md)
+State law, first published LGBl. Nr. 71/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001013) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vereinbarungen-ueber-den-ausbau-ganztaegiger.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vereinbarungen-ueber-den-ausbau-ganztaegiger.md)
 
 ## Art. 1 VEREINBARUNGEN-UEBER-DEN-AUSBAU-GANZTAEGIGER
 **Artikel 1**

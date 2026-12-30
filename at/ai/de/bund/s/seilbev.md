@@ -1,6 +1,6 @@
 # Seilbahn Bauentwurfsverordnung (SeilBEV)
 
-Ordinance, first published BGBl. II Nr. 227/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011547) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/seilbev.md)
+Ordinance, first published BGBl. II Nr. 227/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011547) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/seilbev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/seilbev.md)
 
 ## § 1 SeilBEV
 **1. Abschnitt**

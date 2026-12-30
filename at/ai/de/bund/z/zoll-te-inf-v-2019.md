@@ -1,6 +1,6 @@
 # Zoll-Touristenexport-Informatikverordnung 2019 (Zoll-TE-Inf-V 2019)
 
-Ordinance, first published BGBl. II Nr. 344/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010511) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zoll-te-inf-v-2019.md)
+Ordinance, first published BGBl. II Nr. 344/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010511) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zoll-te-inf-v-2019.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zoll-te-inf-v-2019.md)
 
 ## § 1 Zoll-TE-Inf-V 2019
 **Gegenstand**

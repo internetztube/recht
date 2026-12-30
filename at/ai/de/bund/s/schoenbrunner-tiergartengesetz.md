@@ -1,6 +1,6 @@
 # Schönbrunner Tiergartengesetz
 
-Federal act, first published BGBl. Nr. 420/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007128) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schoenbrunner-tiergartengesetz.md)
+Federal act, first published BGBl. Nr. 420/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007128) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schoenbrunner-tiergartengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schoenbrunner-tiergartengesetz.md)
 
 ## § 1 Schönbrunner Tiergartengesetz
 § 1. (1) Der Bundesminister für wirtschaftliche Angelegenheiten wird ermächtigt, zur Fortführung der betriebsähnlichen Einrichtung des Bundes „Tiergarten Schönbrunn“ eine Gesellschaft m.b.H. mit dem Firmenwortlaut „Schönbrunner Tiergarten-Gesellschaft m.b.H.“, im folgenden Gesellschaft bezeichnet, und dem Sitz in Wien zu gründen. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für wirtschaftliche Angelegenheiten.

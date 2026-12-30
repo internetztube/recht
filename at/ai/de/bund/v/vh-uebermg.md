@@ -1,6 +1,6 @@
 # Verfahrenshilfeanträge-Übermittlungsgesetz (VH-ÜbermG)
 
-Federal act, first published BGBl. Nr. 191/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002571) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vh-uebermg.md)
+Federal act, first published BGBl. Nr. 191/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002571) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vh-uebermg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vh-uebermg.md)
 
 ## § 1 VH-ÜbermG
 **I. Abschnitt**

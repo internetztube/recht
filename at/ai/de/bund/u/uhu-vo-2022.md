@@ -1,6 +1,6 @@
 # Urkundenhinterlegungsumstellungs-Verordnung 2022 (UHU-VO 2022)
 
-Ordinance, first published BGBl. II Nr. 192/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011907) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uhu-vo-2022.md)
+Ordinance, first published BGBl. II Nr. 192/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011907) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhu-vo-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uhu-vo-2022.md)
 
 ## § 1 UHU-VO 2022
 § 1. Für alle Grundbuchsgerichte wird die Umstellung der nach § 6 UHG zu führenden Verzeichnisse (Tagebuch und Karteien) sowie der Sammlung der nach § 1 UHG bei Gericht hinterlegten und eingereihten Urkunden auf automationsunterstützte Datenverarbeitung nach Maßgabe der folgenden Bestimmungen angeordnet.

@@ -1,6 +1,6 @@
 # Internationale Markenregistrierung
 
-Ordinance, first published BGBl. Nr. 59/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002183) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationale-markenregistrierung.md)
+Ordinance, first published BGBl. Nr. 59/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002183) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationale-markenregistrierung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationale-markenregistrierung.md)
 
 ## § 1 Internationale Markenregistrierung
 § 1. (1) Der Antrag auf internationale Registrierung einer im österreichischen Markenregister eingetragenen Marke ist beim Österreichischen Patentamt zu überreichen und hat folgende Angaben zu enthalten:

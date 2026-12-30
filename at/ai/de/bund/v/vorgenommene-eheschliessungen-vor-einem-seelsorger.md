@@ -1,6 +1,6 @@
 # Vorgenommene Eheschließungen vor einem Seelsorger einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft
 
-Federal act, first published BGBl. Nr. 208/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010371) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorgenommene-eheschliessungen-vor-einem-seelsorger.md)
+Federal act, first published BGBl. Nr. 208/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010371) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorgenommene-eheschliessungen-vor-einem-seelsorger.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorgenommene-eheschliessungen-vor-einem-seelsorger.md)
 
 ## § 1 Vorgenommene Eheschließungen vor einem Seelsorger einer gesetzlich anerkannten Kirche oder Religionsgemeinschaft
 § 1. (1) Haben Verlobte in der Zeit vom 29. Juni 1945 bis 30. April 1946 ohne Eheschließung in der gesetzlichen Form vor einem Seelsorger einer gesetzlich anerkannten Kirche oder Religionsgesellschaft in Österreich eine Trauung erwirkt, so hat das Gericht auf Antrag auszusprechen, daß zwischen ihnen eine Ehe als an dem Tage der Abgabe der konfessionellen Eheschließungserklärung zustandegekommen gilt.

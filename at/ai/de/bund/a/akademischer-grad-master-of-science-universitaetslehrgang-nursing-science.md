@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Science“, Universitätslehrgang „Nursing Science“
 
-Ordinance, first published BGBl. II Nr. 174/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002609) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-science-universitaetslehrgang-nursing-science.md)
+Ordinance, first published BGBl. II Nr. 174/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002609) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-universitaetslehrgang-nursing-science.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-science-universitaetslehrgang-nursing-science.md)
 
 ## § 1 Akademischer Grad „Master of Science“, Universitätslehrgang „Nursing Science“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an die Absolventinnen und Absolventen des Universitätslehrgangs „Nursing Science“ der Donau-Universität Krems den akademischen Grad „Master of Science“, abgekürzt „MSc“, zu verleihen.

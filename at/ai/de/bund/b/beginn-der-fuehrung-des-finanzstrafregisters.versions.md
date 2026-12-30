@@ -1,0 +1,10 @@
+# Beginn der Führung des Finanzstrafregisters: earlier versions
+
+[Beginn der Führung des Finanzstrafregisters, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beginn-der-fuehrung-des-finanzstrafregisters.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005064&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1997-11-29 (BGBl. II Nr. 351/1997): [Beginn der Führung des Finanzstrafregisters as it stood](https://raw.githubusercontent.com/internetztube/recht/2a1ad4bdf565b9a09be8870894a8a3325b581709/at/law/de/bund/b/beginn-der-fuehrung-des-finanzstrafregisters.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

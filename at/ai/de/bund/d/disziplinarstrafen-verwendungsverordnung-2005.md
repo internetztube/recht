@@ -1,6 +1,6 @@
 # Disziplinarstrafen-Verwendungsverordnung 2005
 
-Ordinance, first published BGBl. II Nr. 199/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004150) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/disziplinarstrafen-verwendungsverordnung-2005.md)
+Ordinance, first published BGBl. II Nr. 199/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004150) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/disziplinarstrafen-verwendungsverordnung-2005.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/disziplinarstrafen-verwendungsverordnung-2005.md)
 
 ## § 1 Disziplinarstrafen-Verwendungsverordnung 2005
 § 1. Geldstrafen und Geldbußen nach § 92 Abs. 1 Beamten-Dienstrechtsgesetz 1979, die über Beamte des Verwaltungsdienstes verhängt worden sind, hat die Bundesministerin für Inneres zur Linderung von Notlagen zu verwenden, in die Beamte dieser Besoldungsgruppe unverschuldet geraten sind.

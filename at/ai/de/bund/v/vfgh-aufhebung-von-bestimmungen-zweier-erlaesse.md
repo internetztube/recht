@@ -1,6 +1,6 @@
 # VfGH-Aufhebung von Bestimmungen zweier Erlässe der Bundesministerin für Landesverteidigung
 
-Notice, first published BGBl. II Nr. 130/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011864) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-zweier-erlaesse.md)
+Notice, first published BGBl. II Nr. 130/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011864) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-bestimmungen-zweier-erlaesse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-zweier-erlaesse.md)
 
 ## Art. 1 VfGH-Aufhebung von Bestimmungen zweier Erlässe der Bundesministerin für Landesverteidigung
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 1. März 2022, V 282-283/2021-7, zugestellt der Bundesministerin für Landesverteidigung am 15. März 2022, zu Recht erkannt:

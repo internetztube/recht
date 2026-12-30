@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Bauvorhaben „Vollausbau (2. Röhre) Tauerntunnel“ im Bereich der Gemeinden Flachau und Zederhaus
 
-Ordinance, first published BGBl. II Nr. 302/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004314) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-20004314.md)
+Ordinance, first published BGBl. II Nr. 302/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004314) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-20004314.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-20004314.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Bauvorhaben „Vollausbau (2. Röhre) Tauerntunnel“ im Bereich der Gemeinden Flachau und Zederhaus
 Der Straßenverlauf der A 10 Tauern Autobahn wird im Bereich der Gemeinden Flachau und Zederhaus wie folgt bestimmt:

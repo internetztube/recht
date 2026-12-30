@@ -1,6 +1,6 @@
 # Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von Investitionen
 
-Federal act, first published BGBl. I Nr. 140/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011981) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-eines-zweckzuschusses-an-die-laender.md)
+Federal act, first published BGBl. I Nr. 140/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011981) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-eines-zweckzuschusses-an-die-laender.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-eines-zweckzuschusses-an-die-laender.md)
 
 ## § 1 Gewährung eines Zweckzuschusses an die Länder zur Unterstützung von Investitionen
 § 1. (1) Der Bund gewährt den Ländern im Jahr 2022 einen einmaligen Zweckzuschuss in Höhe von 500 Millionen Euro.

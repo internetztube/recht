@@ -1,6 +1,6 @@
 # FWF-Stimmgewichtungsverordnung
 
-Ordinance, first published BGBl. II Nr. 370/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003604) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fwf-stimmgewichtungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 370/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003604) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fwf-stimmgewichtungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fwf-stimmgewichtungsverordnung.md)
 
 ## § 1 FWF-Stimmgewichtungsverordnung
 § 1. Die Anzahl der Stimmen der Vertreterinnen und Vertreter der Universitäten in der Delegiertenversammlung des Fonds zur Förderung der wissenschaftlichen Forschung beträgt für

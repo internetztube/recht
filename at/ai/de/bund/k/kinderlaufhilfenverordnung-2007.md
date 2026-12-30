@@ -1,6 +1,6 @@
 # Kinderlaufhilfenverordnung 2007
 
-Ordinance, first published BGBl. II Nr. 285/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005947) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kinderlaufhilfenverordnung-2007.md)
+Ordinance, first published BGBl. II Nr. 285/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005947) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kinderlaufhilfenverordnung-2007.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kinderlaufhilfenverordnung-2007.md)
 
 ## § 1 Kinderlaufhilfenverordnung 2007
 **Verbindlicherklärung von Normen**

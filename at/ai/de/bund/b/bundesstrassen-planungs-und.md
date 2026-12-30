@@ -1,6 +1,6 @@
 # Bundesstraßen-Planungs- und Errichtungsgesellschaft für Wien
 
-Federal act, first published BGBl. Nr. 372/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011605) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesstrassen-planungs-und.md)
+Federal act, first published BGBl. Nr. 372/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011605) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstrassen-planungs-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesstrassen-planungs-und.md)
 
 ## § 1 Bundesstraßen-Planungs- und Errichtungsgesellschaft für Wien
 § 1. (1) Der Bund hat die Planung und Errichtung der im Bundesstraßengesetz 1971, BGBl. Nr. 286, in der Fassung des Bundesgesetzes BGBl. Nr. 165/1986 angeführten Strecken

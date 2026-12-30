@@ -1,6 +1,6 @@
 # Ausübungsregeln für das Piercen und Tätowieren
 
-Ordinance, first published BGBl. II Nr. 141/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002568) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausuebungsregeln-fuer-das-piercen-und-taetowieren.md)
+Ordinance, first published BGBl. II Nr. 141/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002568) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausuebungsregeln-fuer-das-piercen-und-taetowieren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausuebungsregeln-fuer-das-piercen-und-taetowieren.md)
 
 ## § 1 Ausübungsregeln für das Piercen und Tätowieren
 § 1. (1) Piercen im Sinne dieser Verordnung ist das Durchstechen der Haut zwecks Anbringung von Schmuck an Hautfalten, verknorpelten Stellen des Ohres oder des Nasenflügels, oder an der Zunge vor dem Zungenbändchen, sofern dazu ein Gerät verwendet wird, das höchstens zwei Millimeter durchmessend in die Haut eindringt und keine strich- oder flächenförmigen Verletzungen oder Vernarbungen verursacht.

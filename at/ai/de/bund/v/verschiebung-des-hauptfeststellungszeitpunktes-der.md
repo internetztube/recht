@@ -1,6 +1,6 @@
 # Verschiebung des Hauptfeststellungszeitpunktes der Einheitswerte
 
-Federal act, first published BGBl. Nr. 393/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004047) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verschiebung-des-hauptfeststellungszeitpunktes-der.md)
+Federal act, first published BGBl. Nr. 393/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004047) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verschiebung-des-hauptfeststellungszeitpunktes-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verschiebung-des-hauptfeststellungszeitpunktes-der.md)
 
 ## § 1 Verschiebung des Hauptfeststellungszeitpunktes der Einheitswerte
 § 1. Die gemäß § 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148, in Verbindung mit § 1 des Bundesgesetzes vom 18. Juli 1962, BGBl. Nr. 226, zum 1. Jänner 1969 vorgesehene Hauptfeststellung der Einheitswerte ist

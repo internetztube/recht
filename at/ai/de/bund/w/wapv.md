@@ -1,6 +1,6 @@
 # Waldbrand-Pauschaltarifverordnung (WaPV)
 
-Ordinance, first published BGBl. II Nr. 401/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wapv.md)
+Ordinance, first published BGBl. II Nr. 401/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012458) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wapv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wapv.md)
 
 ## § 1 WaPV
 § 1. Die Pauschaltarife für die Waldbrandbekämpfungskosten betreffend Kleinbrände, Mittelbrände und Großbrände werden wie folgt festgelegt:

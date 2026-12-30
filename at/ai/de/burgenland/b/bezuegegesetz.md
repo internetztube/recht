@@ -1,6 +1,6 @@
 # Burgenländisches Bezügegesetz (BEZUEGEGESETZ)
 
-State law, first published LGBl. Nr. 14/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000099) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bezuegegesetz.md)
+State law, first published LGBl. Nr. 14/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000099) · [earlier versions (36)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bezuegegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bezuegegesetz.md)
 
 Open the part you need:
 

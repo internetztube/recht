@@ -1,6 +1,6 @@
 # Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik
 
-Ordinance, first published BGBl. II Nr. 239/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009975) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+Ordinance, first published BGBl. II Nr. 239/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009975) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
 
 Open the part you need:
 

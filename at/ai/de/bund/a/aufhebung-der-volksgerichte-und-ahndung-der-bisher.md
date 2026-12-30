@@ -1,6 +1,6 @@
 # Aufhebung der Volksgerichte und Ahndung der bisher diesen Gerichten zur Aburteilung zugewiesenen Verbrechen
 
-Federal act, first published BGBl. Nr. 285/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001933) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-der-volksgerichte-und-ahndung-der-bisher.md)
+Federal act, first published BGBl. Nr. 285/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001933) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-der-volksgerichte-und-ahndung-der-bisher.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-der-volksgerichte-und-ahndung-der-bisher.md)
 
 ## Art. 1 § 1 Aufhebung der Volksgerichte und Ahndung der bisher diesen Gerichten zur Aburteilung zugewiesenen Verbrechen
 **Artikel I.**

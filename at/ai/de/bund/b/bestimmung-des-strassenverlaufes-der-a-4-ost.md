@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gemeinden Fischamend, Haslau-Maria Ellend, Enzersdorf an der Fischa und Göttlesbrunn-Arbesthal
 
-Ordinance, first published BGBl. Nr. 388/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011702) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost.md)
+Ordinance, first published BGBl. Nr. 388/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011702) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gemeinden Fischamend, Haslau-Maria Ellend, Enzersdorf an der Fischa und Göttlesbrunn-Arbesthal
 Der Straßenverlauf eines Abschnittes der A 4 Ost Autobahn wird im Bereich der Gemeinden Fischamend, Haslau-Maria Ellend, Enzersdorf an der Fischa und Göttlesbrunn-Arbesthal wie folgt bestimmt:

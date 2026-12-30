@@ -1,6 +1,6 @@
 # Anerkennung von eichtechnischen Prüfungen
 
-Ordinance, first published BGBl. II Nr. 169/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000713) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anerkennung-von-eichtechnischen-pruefungen.md)
+Ordinance, first published BGBl. II Nr. 169/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000713) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-von-eichtechnischen-pruefungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anerkennung-von-eichtechnischen-pruefungen.md)
 
 ## § 1 Anerkennung von eichtechnischen Prüfungen
 § 1. (1) An Messgeräten, die in einem anderen Mitgliedstaat der Europäischen Union, einem Vertragsstaat des EWR-Abkommens, der Schweiz oder der Türkei hergestellt worden sind, ist die ausländische eichtechnische Prüfung der inländischen gleichwertig, wenn

@@ -1,6 +1,6 @@
 # Gebühren für Impfungen nach den Internationalen Gesundheitsregelungen
 
-Ordinance, first published BGBl. Nr. 245/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010483) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebuehren-fuer-impfungen-nach-den-internationalen.md)
+Ordinance, first published BGBl. Nr. 245/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010483) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehren-fuer-impfungen-nach-den-internationalen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gebuehren-fuer-impfungen-nach-den-internationalen.md)
 
 ## § 1 Gebühren für Impfungen nach den Internationalen Gesundheitsregelungen
 § 1. Für die auf Grund der Internationalen Gesundheitsregelungen vorgenommene Impfung einer Person und die Ausstellung des Zeugnisses darüber sind Gebühren in nachstehender Höhe zu entrichten:

@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Unterrabnitz-Schwendgraben (KG Unterrabnitz) und Piringsdorf (KG Piringsdorf) (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-UNTERRABNI)
 
-State law, first published LGBl. Nr. 97/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000372) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-unterrabni.md)
+State law, first published LGBl. Nr. 97/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000372) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-unterrabni.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-unterrabni.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-UNTERRABNI
 **§ 1**

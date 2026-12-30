@@ -1,6 +1,6 @@
 # Gleichhaltung von Meisterprüfungszeugnissen und Befähigungsprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 
-Ordinance, first published BGBl. II Nr. 166/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010251) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichhaltung-von-meisterpruefungszeugnissen-und.md)
+Ordinance, first published BGBl. II Nr. 166/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010251) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichhaltung-von-meisterpruefungszeugnissen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichhaltung-von-meisterpruefungszeugnissen-und.md)
 
 ## § 1 Gleichhaltung von Meisterprüfungszeugnissen und Befähigungsprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 § 1. (1) Die in der Anlage angeführten Meisterprüfungszeugnisse, die in der Autonomen Provinz Bozen (Südtirol) erworben wurden, sind den in der Anlage angeführten entsprechenden österreichischen Meisterprüfungszeugnissen und Befähigungsprüfungszeugnissen hinsichtlich sämtlicher damit verbundener Rechte gleichgehalten.

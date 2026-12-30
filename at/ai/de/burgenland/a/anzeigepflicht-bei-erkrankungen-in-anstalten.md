@@ -1,6 +1,6 @@
 # Anzeigepflicht bei Erkrankungen in Anstalten und Internaten (ANZEIGEPFLICHT-BEI-ERKRANKUNGEN-IN-ANSTALTEN)
 
-State law, first published LGBl. Nr. 13/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000034) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/anzeigepflicht-bei-erkrankungen-in-anstalten.md)
+State law, first published LGBl. Nr. 13/1956. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000034) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/anzeigepflicht-bei-erkrankungen-in-anstalten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/anzeigepflicht-bei-erkrankungen-in-anstalten.md)
 
 ## § 1 ANZEIGEPFLICHT-BEI-ERKRANKUNGEN-IN-ANSTALTEN
 Unter Internaten sind nur Anstalten zu verstehen, die Zöglinge beherbergen. Die Vorschriften des § 1 der Verordnung bezieht sich auf Lehr- und Erziehungsanstalten nur dann, wenn sie Internate sind.

@@ -1,6 +1,6 @@
 # Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung (UHSBV)
 
-Ordinance, first published BGBl. II Nr. 301/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011989) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uhsbv.md)
+Ordinance, first published BGBl. II Nr. 301/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011989) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uhsbv.md)
 
 Open the part you need:
 

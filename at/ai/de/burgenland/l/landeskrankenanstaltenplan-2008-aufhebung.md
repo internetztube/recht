@@ -1,6 +1,6 @@
 # Landeskrankenanstaltenplan 2008, Aufhebung (LANDESKRANKENANSTALTENPLAN-2008-AUFHEBUNG)
 
-State law, first published LGBl. Nr. 14/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001403) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landeskrankenanstaltenplan-2008-aufhebung.md)
+State law, first published LGBl. Nr. 14/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001403) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landeskrankenanstaltenplan-2008-aufhebung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landeskrankenanstaltenplan-2008-aufhebung.md)
 
 ## § 1 LANDESKRANKENANSTALTENPLAN-2008-AUFHEBUNG
 **§ 1**

@@ -1,6 +1,6 @@
 # Konsularbeglaubigungsverordnung (KBeglV)
 
-Ordinance, first published BGBl. II Nr. 467/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008144) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kbeglv.md)
+Ordinance, first published BGBl. II Nr. 467/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008144) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kbeglv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kbeglv.md)
 
 ## § 1 KBeglV
 **1. Abschnitt**
@@ -80,7 +80,7 @@ Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 8. Auf der Grundlage von § 3 Abs. 1 Z 2. lit. b sublit. aa KBeglG nehmen Vertretungsbehörden Überbeglaubigungen auf mit Urkunden verbundenen Übersetzungen von vom jeweils dafür zuständigen ausländischen Außenministerium beglaubigten Originalen, Duplikaten und Abschriften (Kopien) zum Zweck der Verwendung in Österreich oder für österreichische Staatsbürger und Österreich zuzurechnende juristische Personen vor, wenn die ausländische Rechtsordnung eine Überbeglaubigung auf mit Urkunden verbundenen Übersetzungen, nicht aber eine direkte Überbeglaubigung von Beglaubigungsvermerken des jeweils dafür zuständigen ausländischen Außenministeriums auf Originalen, Duplikaten und Abschriften (Kopien) von Quellendokumenten ermöglicht.
 Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145620)
 Decisions (1 of 1):
-- [VwGH Ra 2023/01/0208](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2023/10/JWT_2023010208_20231016L00.md) 2023-10-16: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: … auf Verfälschungen aufweist) im Verbund mit einem dieselben Identitätsdaten und dasselbe Lichtbild enthaltenden Auszug aus dem syrischen Personenstandsregister (welcher durch die österreichische Botschaft Damaskus gemäß § 8 KBeglV überbeglaubigt wurde) als für den Nachweis der Identität des Mitbeteiligten ausreichende unbedenkliche Urkunde nach § 5 Abs. 3 StbG ansieht und so dessen Identität feststellt (vgl. zu den für den Identitätsnachweis grundsätzlich in Betracht kommenden Beweismi …
+- [VwGH Ra 2023/01/0208](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2023/10/JWT_2023010208_20231016L00.md) 2023-10-16: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: … auf Verfälschungen aufweist) im Verbund mit einem dieselben Identitätsdaten und dasselbe Lichtbild enthaltenden Auszug aus dem syrischen Personenstandsregister (welcher durch die österreichische Botschaft Damaskus gemäß § 8 KBeglV …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KBeglV%20%C2%A78)
 
 ## § 9 KBeglV
@@ -101,7 +101,7 @@ Südsudan
 Tschad
 Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145621)
 Decisions (1 of 1):
-- [VwGH Ro 2021/01/0010](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/04/JWT_2021010010_20210402J00.md) 2021-04-02: Individuelle Normen und Parteienrechte Bindung der Verwaltungsbehörden an gerichtliche Entscheidungen VwRallg9/4 Verwaltungsrecht Internationales Rechtsbeziehungen zum Ausland VwRallg12 | cites: Als ausländische Urkunde bedürfe diese grundsätzlich der Beglaubigung (Verweis auf § 311 Abs. 2 ZPO). Aufgrund § 9 der KBeglV, BGBl. II Nr. 467/2012, sei jedoch die Beglaubigung von Urkunden aus Somalia seit 1. Jänner 2013 ausgesetzt.
+- [VwGH Ro 2021/01/0010](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/04/JWT_2021010010_20210402J00.md) 2021-04-02: Individuelle Normen und Parteienrechte Bindung der Verwaltungsbehörden an gerichtliche Entscheidungen VwRallg9/4 Verwaltungsrecht Internationales Rechtsbeziehungen zum Ausland … | cites: Als ausländische Urkunde bedürfe diese grundsätzlich der Beglaubigung (Verweis auf § 311 Abs. 2 ZPO). Aufgrund § 9 der KBeglV, BGBl. II Nr. 467/2012, sei jedoch die Beglaubigung von Urkunden aus Somalia seit 1. Jänner 2013 ausgesetzt.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KBeglV%20%C2%A79)
 
 ## § 10 KBeglV

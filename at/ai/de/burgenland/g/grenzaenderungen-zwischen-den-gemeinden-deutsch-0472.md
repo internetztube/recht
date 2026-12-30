@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Deutsch Bieling, Hagensdorf und Heiligenbrunn (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-DEUTSCH-0472)
 
-State law, first published LGBl. Nr. 37/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000472) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-deutsch-0472.md)
+State law, first published LGBl. Nr. 37/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000472) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-deutsch-0472.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-deutsch-0472.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-DEUTSCH-0472
 **§ 1**

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „900 Jahre Festung Hohensalzburg“
 
-Federal act, first published BGBl. Nr. 372/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004260) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-900.md)
+Federal act, first published BGBl. Nr. 372/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004260) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-900.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-900.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „900 Jahre Festung Hohensalzburg“
 § 1. Anläßlich des 900jährigen Bestehens der Festung Hohensalzburg werden ab dem 19. Juli 1977 Scheidemünzen zu 100 Schilling ausgegeben.

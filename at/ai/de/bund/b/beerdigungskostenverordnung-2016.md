@@ -1,6 +1,6 @@
 # Beerdigungskostenverordnung 2016
 
-Ordinance, first published BGBl. II Nr. 172/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009209) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beerdigungskostenverordnung-2016.md)
+Ordinance, first published BGBl. II Nr. 172/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009209) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beerdigungskostenverordnung-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beerdigungskostenverordnung-2016.md)
 
 ## § 1 Beerdigungskostenverordnung 2016
 § 1. Der Höchstbetrag für gewöhnliche Beerdigungskosten im Sinne des § 159 des Versicherungsvertragsgesetzes – VersVG, BGBl. Nr. 2/1959, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2018, beträgt 20 000 Euro. Beerdigungskosten im Sinne dieser Bestimmung setzen sich zusammen aus den Kosten eines Begräbnisses und den Kosten eines Grabmals.

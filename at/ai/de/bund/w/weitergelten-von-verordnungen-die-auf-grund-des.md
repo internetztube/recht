@@ -1,6 +1,6 @@
 # Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen wurden
 
-Ordinance, first published BGBl. Nr. 4/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011348) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/weitergelten-von-verordnungen-die-auf-grund-des.md)
+Ordinance, first published BGBl. Nr. 4/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011348) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/weitergelten-von-verordnungen-die-auf-grund-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/weitergelten-von-verordnungen-die-auf-grund-des.md)
 
 ## § 1 Weitergelten von Verordnungen, die auf Grund des Straßenpolizeigesetzes erlassen wurden
 § 1. Verordnungen, die auf Grund des Straßenpolizeigesetzes, BGBl. Nr. 46/1947, erlassen und durch eines der im § 2 Abs. 1 angeführten Verkehrsschilder (Straßenverkehrszeichen) kenntlich gemacht worden sind, gelten, soweit sich aus § 2 Abs. 2 und § 3 nichts anderes ergibt, bis zur Erlassung einer Verordnung auf Grund der Straßenverkehrsordnung 1960, BGBl. Nr. 159, weiter.

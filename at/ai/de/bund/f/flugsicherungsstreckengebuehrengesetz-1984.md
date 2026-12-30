@@ -1,6 +1,6 @@
 # Flugsicherungsstreckengebührengesetz 1984
 
-Federal act, first published BGBl. Nr. 137/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011644) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/flugsicherungsstreckengebuehrengesetz-1984.md)
+Federal act, first published BGBl. Nr. 137/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011644) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flugsicherungsstreckengebuehrengesetz-1984.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/flugsicherungsstreckengebuehrengesetz-1984.md)
 
 ## § 1 Flugsicherungsstreckengebührengesetz 1984
 § 1. (1) Der Inhalt von Beschlüssen der Erweiterten Kommission der Europäischen Organisation für Flugsicherung (EUROCONTROL) gemäß Art. 3 Abs. 2 lit. a bis f in Verbindung mit Art. 6 Abs. 1 lit. a der Mehrseitigen Vereinbarung über Flugsicherungs-Streckengebühren, BGBl. Nr. 136/1986, ist – soweit diese Beschlüsse in Österreich zur Anwendung kommen können – vom Bundesminister für Verkehr in luftfahrtüblicher Weise kundzumachen.

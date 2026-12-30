@@ -1,6 +1,6 @@
 # Gebühren der Legalisatoren in Tirol und Vorarlberg
 
-Ordinance, first published BGBl. II Nr. 135/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012253) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gebuehren-der-legalisatoren-in-tirol-und.md)
+Ordinance, first published BGBl. II Nr. 135/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012253) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gebuehren-der-legalisatoren-in-tirol-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gebuehren-der-legalisatoren-in-tirol-und.md)
 
 ## § 1 Gebühren der Legalisatoren in Tirol und Vorarlberg
 § 1. (1) Die Gebühren der Legalisatoren für die Beglaubigung einer Unterschrift werden festgesetzt

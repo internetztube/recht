@@ -1,6 +1,6 @@
 # Hoheitszeichen sowie amtliche Prüfungs- und Gewährzeichen der Ungarischen Volksrepublik
 
-Notice, first published BGBl. Nr. 133/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002112) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-sowie-amtliche-pruefungs-und-gewaehrzeichen-der-ungarischen-volks.md)
+Notice, first published BGBl. Nr. 133/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002112) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoheitszeichen-sowie-amtliche-pruefungs-und-gewaehrzeichen-der-ungarischen-volks.md)
 
 ## § 0 Hoheitszeichen sowie amtliche Prüfungs- und Gewährzeichen der Ungarischen Volksrepublik
 *No text in this corpus, open it in RIS.*

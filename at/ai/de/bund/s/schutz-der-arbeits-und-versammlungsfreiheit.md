@@ -1,6 +1,6 @@
 # Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 
-Federal act, first published BGBl. Nr. 113/1930. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-der-arbeits-und-versammlungsfreiheit.md)
+Federal act, first published BGBl. Nr. 113/1930. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008091) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-der-arbeits-und-versammlungsfreiheit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-der-arbeits-und-versammlungsfreiheit.md)
 
 ## § 1 Schutz der Arbeits- und Versammlungsfreiheit – Antiterrorgesetz
 § 1. (1) Bestimmungen in kollektiven Arbeitsverträgen und anderen Gesamtvereinbarungen zwischen Arbeitgebern und Arbeitnehmern sind nichtig, wenn sie unmittelbar oder mittelbar

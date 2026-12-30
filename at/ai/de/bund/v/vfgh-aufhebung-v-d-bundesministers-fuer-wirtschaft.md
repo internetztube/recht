@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts go by the name VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit: [VfGH-Aufhebung V d. Bundesministers für Wirtschaft und Arbeit](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft-20003948.md) (1 provisions), [VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft-20005961.md) (1 provisions)
 
-Ordinance, first published BGBl. II Nr. 382/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005605) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft.md)
+Ordinance, first published BGBl. II Nr. 382/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005605) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-v-d-bundesministers-fuer-wirtschaft.md)
 
 ## Art. 1 VfGH-Aufhebung V. d. Bundesministers für Wirtschaft und Arbeit
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 11. Oktober 2007, G 221-223/06-26, V 89-95/06-26, dem Bundesminister für Wirtschaft und Arbeit zugestellt am 12. November 2007, zu Recht erkannt:

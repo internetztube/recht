@@ -1,6 +1,6 @@
 # Landschaftsschutzgebiet Biri - Noplerberg Stoob (LANDSCHAFTSSCHUTZGEBIET-BIRI-NOPLERBERG-STOOB)
 
-State law, first published LGBl. Nr. 69/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000956) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzgebiet-biri-noplerberg-stoob.md)
+State law, first published LGBl. Nr. 69/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000956) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzgebiet-biri-noplerberg-stoob.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzgebiet-biri-noplerberg-stoob.md)
 
 ## § 1 LANDSCHAFTSSCHUTZGEBIET-BIRI-NOPLERBERG-STOOB
 **§ 1**

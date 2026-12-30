@@ -1,6 +1,6 @@
 # Journaldienstzulage im Bereich der Justizanstalten
 
-Ordinance, first published BGBl. Nr. 306/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008637) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/journaldienstzulage-im-bereich-der-justizanstalten.md)
+Ordinance, first published BGBl. Nr. 306/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008637) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/journaldienstzulage-im-bereich-der-justizanstalten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/journaldienstzulage-im-bereich-der-justizanstalten.md)
 
 ## § 1 Journaldienstzulage im Bereich der Justizanstalten
 § 1. Den Beamten und Vertragsbediensteten, die im Bereich der Justizanstalten außerhalb der im Dienstplan vorgeschriebenen Dienststunden zu einem Journaldienst herangezogen werden, gebührt für die im Journaldienst enthaltene Dienstleistung und für Bereitschaftszeiten, soweit Zeiten einer Dienstleistung nicht durch Freizeit ausgeglichen werden, eine Journaldienstzulage.

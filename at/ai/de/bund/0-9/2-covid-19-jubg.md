@@ -1,6 +1,6 @@
 # 2. COVID-19-Justiz-Begleitgesetz (2. COVID-19-JuBG)
 
-Federal act, first published BGBl. I Nr. 24/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011115) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-covid-19-jubg.md)
+Federal act, first published BGBl. I Nr. 24/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011115) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-covid-19-jubg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-covid-19-jubg.md)
 
 ## § 2 2. COVID-19-JuBG
 **Verschiebung der Fälligkeit von Zahlungen bei Kreditverträgen**

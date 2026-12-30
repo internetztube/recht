@@ -1,6 +1,6 @@
 # Höhe bestimmter veränderlicher Werte nach dem Pensionsgesetz 1965 und dem Gehaltsgesetz 1956 für das Kalenderjahr 2026
 
-Notice, first published BGBl. II Nr. 2/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013087) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoehe-bestimmter-veraenderlicher-werte-nach-dem.md)
+Notice, first published BGBl. II Nr. 2/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013087) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoehe-bestimmter-veraenderlicher-werte-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoehe-bestimmter-veraenderlicher-werte-nach-dem.md)
 
 **Enacted changes:** Art. 1 (until 2026-12-31)
 

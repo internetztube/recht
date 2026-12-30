@@ -1,6 +1,6 @@
 # 3. MBA-Verordnung
 
-Ordinance, first published BGBl. II Nr. 16/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000349) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/3-mba-verordnung.md)
+Ordinance, first published BGBl. II Nr. 16/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000349) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/3-mba-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/3-mba-verordnung.md)
 
 ## § 1 3. MBA-Verordnung
 § 1. Die Studiendekanin oder der Studiendekan der Wirtschaftsuniversität Wien hat an Absolventinnen und Absolventen des Aufbaustudiums Executive MBA der Wirtschaftsuniversität Wien den akademischen Grad „Master of Business Administration“, abgekürzt „MBA“, zu verleihen.

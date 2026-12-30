@@ -1,6 +1,6 @@
 # Arbeit-und-Gesundheit-Gesetz (AGG)
 
-Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007058) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/agg.md)
+Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007058) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/agg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/agg.md)
 
 Open the part you need:
 

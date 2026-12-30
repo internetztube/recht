@@ -1,6 +1,6 @@
 # 12. ÖBB-Übertragungs-Verordnung (12. ÖBB-Ü-VO)
 
-Ordinance, first published BGBl. II Nr. 200/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003340) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/12-oebb-ue-vo.md)
+Ordinance, first published BGBl. II Nr. 200/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003340) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/12-oebb-ue-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/12-oebb-ue-vo.md)
 
 ## § 1 12. ÖBB-Ü-VO
 § 1. Den Österreichischen Bundesbahnen werden folgende Eisenbahninfrastrukturvorhaben zur Planung übertragen, wobei sich nach den von den Österreichischen Bundesbahnen glaubhaft gemachten Plänen ein Planungskostenvolumen (ohne Eigenleistungen) auf Preisbasis 1. Jänner 2004 in der Höhe von insgesamt 11,550 Millionen Euro ergibt:

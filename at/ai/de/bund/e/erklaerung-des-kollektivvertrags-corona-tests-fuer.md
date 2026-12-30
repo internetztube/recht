@@ -1,6 +1,6 @@
 # Erklärung des Kollektivvertrags Corona-Tests für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen zur Satzung
 
-Ordinance, first published BGBl. II Nr. 117/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011498) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erklaerung-des-kollektivvertrags-corona-tests-fuer.md)
+Ordinance, first published BGBl. II Nr. 117/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011498) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erklaerung-des-kollektivvertrags-corona-tests-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erklaerung-des-kollektivvertrags-corona-tests-fuer.md)
 
 ## § 1 Erklärung des Kollektivvertrags Corona-Tests für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen zur Satzung
 **Satzung des Kollektivvertrages Corona-Tests für die Arbeitnehmerinnen und Arbeitnehmer der privaten Bildungseinrichtungen**

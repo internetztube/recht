@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Rechnitz (AUFLOESUNG-DES-STANDESAMTSVERBANDES-RECHNITZ)
 
-State law, first published LGBl. Nr. 71/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000375) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-rechnitz.md)
+State law, first published LGBl. Nr. 71/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000375) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-rechnitz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-rechnitz.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-RECHNITZ
 **§ 1**

@@ -1,6 +1,6 @@
 # Zeichen, Registrierungsausschluß – UNO
 
-Ordinance, first published BGBl. Nr. 147/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002023) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-registrierungsausschluss-uno.md)
+Ordinance, first published BGBl. Nr. 147/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002023) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-registrierungsausschluss-uno.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-registrierungsausschluss-uno.md)
 
 ## § 1 Zeichen, Registrierungsausschluß – UNO
 § 1. Auf Grund des § 3 Abs. 1 Z 1 lit. d des Markenschutzgesetzes 1953, BGBl. Nr. 38, werden folgende Namen und Zeichen der Vereinten Nationen und anderer internationaler Organisationen von der Registrierung nach dem Markenschutzgesetz ausgeschlossen:

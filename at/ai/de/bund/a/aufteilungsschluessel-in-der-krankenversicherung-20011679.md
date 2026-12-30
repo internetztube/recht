@@ -1,6 +1,6 @@
 # Aufteilungsschlüssel in der Krankenversicherung der Pensionistinnen und Pensionisten (Kalenderjahr 2020)
 
-Ordinance, first published BGBl. II Nr. 447/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011679) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20011679.md)
+Ordinance, first published BGBl. II Nr. 447/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011679) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20011679.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufteilungsschluessel-in-der-krankenversicherung-20011679.md)
 
 ## Art. 1 Aufteilungsschlüssel in der Krankenversicherung der Pensionistinnen und Pensionisten (Kalenderjahr 2020)
 Für das Kalenderjahr 2020 wird für die Aufteilung der Beiträge in der Krankenversicherung der Pensionistinnen und Pensionisten (Rentnerinnen und Rentner) auf die Krankenversicherungsträger folgender endgültiger Aufteilungsschlüssel festgesetzt:

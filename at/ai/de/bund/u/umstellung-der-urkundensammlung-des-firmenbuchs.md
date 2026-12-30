@@ -1,6 +1,6 @@
 # Umstellung der Urkundensammlung des Firmenbuchs auf ADV
 
-Ordinance, first published BGBl. II Nr. 125/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004067) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umstellung-der-urkundensammlung-des-firmenbuchs.md)
+Ordinance, first published BGBl. II Nr. 125/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004067) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umstellung-der-urkundensammlung-des-firmenbuchs.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umstellung-der-urkundensammlung-des-firmenbuchs.md)
 
 ## § 1 Umstellung der Urkundensammlung des Firmenbuchs auf ADV
 § 1. Die Umstellung der Urkundensammlung des Firmenbuchs auf automationsunterstützte Datenverarbeitung wird für die mit Handelssachen betrauten Gerichtshöfe erster Instanz angeordnet.

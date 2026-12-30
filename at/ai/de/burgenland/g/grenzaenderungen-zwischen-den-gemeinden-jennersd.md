@@ -1,6 +1,6 @@
 # Grenzänderungen zwischen den Gemeinden Jennersdorf, Gritsch und Welten (GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-JENNERSD)
 
-State law, first published LGBl. Nr. 16/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000473) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-jennersd.md)
+State law, first published LGBl. Nr. 16/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000473) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-jennersd.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderungen-zwischen-den-gemeinden-jennersd.md)
 
 ## § 1 GRENZAENDERUNGEN-ZWISCHEN-DEN-GEMEINDEN-JENNERSD
 **§ 1**

@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Sicherheitsvertrauenspersonen-Verordnung (LF-SVP-VO)
 
-Ordinance, first published BGBl. II Nr. 126/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012247) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lf-svp-vo.md)
+Ordinance, first published BGBl. II Nr. 126/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012247) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-svp-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lf-svp-vo.md)
 
 ## § 1 LF-SVP-VO
 **Mindestanzahl der Sicherheitsvertrauenspersonen**

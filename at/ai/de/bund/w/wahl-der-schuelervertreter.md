@@ -1,6 +1,6 @@
 # Wahl der Schülervertreter
 
-Ordinance, first published BGBl. Nr. 388/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009897) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wahl-der-schuelervertreter.md)
+Ordinance, first published BGBl. Nr. 388/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009897) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wahl-der-schuelervertreter.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wahl-der-schuelervertreter.md)
 
 ## § 1 Wahl der Schülervertreter
 **1. Abschnitt**

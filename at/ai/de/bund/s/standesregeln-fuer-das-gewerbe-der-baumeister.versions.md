@@ -1,0 +1,10 @@
+# Standesregeln für das Gewerbe der Baumeister: earlier versions
+
+[Standesregeln für das Gewerbe der Baumeister, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standesregeln-fuer-das-gewerbe-der-baumeister.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005870&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2008-07-01 (BGBl. II Nr. 226/2008): [Standesregeln für das Gewerbe der Baumeister as it stood](https://raw.githubusercontent.com/internetztube/recht/7fd08758fb9f9e4345ce06e9280fd7a1ec359daf/at/law/de/bund/s/standesregeln-fuer-das-gewerbe-der-baumeister.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Ermächtigung zur Veräußerung von unbeweglichem und beweglichem Bundesvermögen
 
-Federal act, first published BGBl. I Nr. 75/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-zur-veraeusserung-von-unbeweglichem-und-beweglichem-bundesvermoege.md)
+Federal act, first published BGBl. I Nr. 75/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008968) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-zur-veraeusserung-von-unbeweglichem-und-beweglichem-bundesvermoege.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigung-zur-veraeusserung-von-unbeweglichem-und-beweglichem-bundesvermoege.md)
 
 ## Art. 1 Ermächtigung zur Veräußerung von unbeweglichem und beweglichem Bundesvermögen
 Der Bundesminister für Finanzen wird zur Verwertung nachstehenden beweglichen und unbeweglichen Bundesvermögens ermächtigt, wobei die Verwertung bestmöglich zu erfolgen hat.

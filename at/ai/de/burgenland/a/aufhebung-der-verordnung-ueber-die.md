@@ -1,6 +1,6 @@
 # Aufhebung der Verordnung über die Geschäftsordnung der Sozialkommissionen nach dem Burgenländischen Sozialhilfegesetz (AUFHEBUNG-DER-VERORDNUNG-UEBER-DIE)
 
-State law, first published LGBl. Nr. 42/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001041) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufhebung-der-verordnung-ueber-die.md)
+State law, first published LGBl. Nr. 42/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001041) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufhebung-der-verordnung-ueber-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufhebung-der-verordnung-ueber-die.md)
 
 ## Art. 1 AUFHEBUNG-DER-VERORDNUNG-UEBER-DIE
 Die Verordnung über die Geschäftsordnung der Sozialkommissionen nach dem Burgenländischen Sozialhilfegesetz, LGBl. Nr. 14/2000, wird aufgehoben.

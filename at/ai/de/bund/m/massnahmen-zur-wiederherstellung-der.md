@@ -1,6 +1,6 @@
 # Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 
-Federal act, first published StGBl. Nr. 188/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001884) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/massnahmen-zur-wiederherstellung-der.md)
+Federal act, first published StGBl. Nr. 188/1945. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001884) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/massnahmen-zur-wiederherstellung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/massnahmen-zur-wiederherstellung-der.md)
 
 ## Art. 1 Maßnahmen zur Wiederherstellung der österreichischen bürgerlichen Rechtspflege
 **Artikel I.**

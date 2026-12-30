@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 11 Karawanken Autobahn im Bereich der Stadt Villach
 
-Ordinance, first published BGBl. Nr. 341/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011864) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-11.md)
+Ordinance, first published BGBl. Nr. 341/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011864) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-11.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-11.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 11 Karawanken Autobahn im Bereich der Stadt Villach
 Der Straßenverlauf eines Abschnittes der A 11 Karawanken Autobahn wird im Bereich der Stadt Villach wie folgt bestimmt:

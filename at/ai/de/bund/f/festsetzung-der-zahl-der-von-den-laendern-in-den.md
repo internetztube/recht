@@ -1,6 +1,6 @@
 # Festsetzung der Zahl der von den Ländern in den Bundesrat zu entsendenden Mitglieder
 
-Other, first published BGBl. II Nr. 197/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012299) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-zahl-der-von-den-laendern-in-den.md)
+Other, first published BGBl. II Nr. 197/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012299) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-zahl-der-von-den-laendern-in-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-zahl-der-von-den-laendern-in-den.md)
 
 ## Art. 1 Festsetzung der Zahl der von den Ländern in den Bundesrat zu entsendenden Mitglieder
 **Artikel 1**

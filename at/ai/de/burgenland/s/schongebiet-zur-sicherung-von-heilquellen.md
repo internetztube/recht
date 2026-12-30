@@ -1,6 +1,6 @@
 # Schongebiet zur Sicherung von Heilquellen und Mineralwasservorkommen im Raume Bad Tatzmannsdorf (SCHONGEBIET-ZUR-SICHERUNG-VON-HEILQUELLEN)
 
-State law, first published LGBl. Nr. 31/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000115) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schongebiet-zur-sicherung-von-heilquellen.md)
+State law, first published LGBl. Nr. 31/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000115) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebiet-zur-sicherung-von-heilquellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schongebiet-zur-sicherung-von-heilquellen.md)
 
 ## § 1 SCHONGEBIET-ZUR-SICHERUNG-VON-HEILQUELLEN
 **§ 1**

@@ -1,6 +1,6 @@
 # Bekämpfung des Kartoffelkrebses (BEKAEMPFUNG-DES-KARTOFFELKREBSES)
 
-State law, first published LGBl. Nr. 28/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000466) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-des-kartoffelkrebses.md)
+State law, first published LGBl. Nr. 28/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000466) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-des-kartoffelkrebses.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-des-kartoffelkrebses.md)
 
 ## § 1 BEKAEMPFUNG-DES-KARTOFFELKREBSES
 **§ 1**

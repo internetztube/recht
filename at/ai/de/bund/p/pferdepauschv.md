@@ -1,6 +1,6 @@
 # PferdePauschV
 
-Ordinance, first published BGBl. II Nr. 48/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008791) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pferdepauschv.md)
+Ordinance, first published BGBl. II Nr. 48/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008791) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pferdepauschv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pferdepauschv.md)
 
 ## § 1 PferdePauschV
 § 1. Unternehmer, die weder buchführungspflichtig sind noch freiwillig Bücher führen, können die mit Umsätzen im Sinne des § 2 Abs. 1 zusammenhängenden Vorsteuerbeträge, die gemäß § 12 und Art. 12 des Umsatzsteuergesetzes 1994 abziehbar sind, ausgenommen solcher des § 2 Abs. 2, nach dem Durchschnittssatz gemäß § 3 berechnen.

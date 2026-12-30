@@ -1,6 +1,6 @@
 # Gesetz über die Errichtung eines landwirtschaftlichen Siedlungsfonds für das Land Burgenland, Aufhebung (GESETZ-UEBER-DIE-ERRICHTUNG-EINES)
 
-State law, first published LGBl. Nr. 25/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000994) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gesetz-ueber-die-errichtung-eines.md)
+State law, first published LGBl. Nr. 25/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000994) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-die-errichtung-eines.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gesetz-ueber-die-errichtung-eines.md)
 
 ## § 1 GESETZ-UEBER-DIE-ERRICHTUNG-EINES
 **§ 1**

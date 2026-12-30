@@ -1,6 +1,6 @@
 # Grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche
 
-Federal act, first published RGBl. Nr. 48/1868. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009170) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundsaetzliche-bestimmungen-ueber-das-verhaeltnis.md)
+Federal act, first published RGBl. Nr. 48/1868. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009170) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundsaetzliche-bestimmungen-ueber-das-verhaeltnis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundsaetzliche-bestimmungen-ueber-das-verhaeltnis.md)
 
 ## § 1 Grundsätzliche Bestimmungen über das Verhältnis der Schule zur Kirche
 §. 1. Die oberste Leitung und Aufsicht über das gesammte Unterrichts- und Erziehungswesen steht dem Staate zu und wird durch die hiezu gesetzlich berufenen Organe ausgeübt.

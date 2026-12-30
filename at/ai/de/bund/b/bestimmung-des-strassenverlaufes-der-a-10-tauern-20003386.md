@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Bauvorhaben „Vollausbau (2. Röhre) Katschbergtunnel“ im Bereich der Gemeinden Sankt Michael im Lungau, Muhr und Rennweg am Katschberg
 
-Ordinance, first published BGBl. II Nr. 227/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003386) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-20003386.md)
+Ordinance, first published BGBl. II Nr. 227/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003386) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-20003386.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-20003386.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn – Bauvorhaben „Vollausbau (2. Röhre) Katschbergtunnel“ im Bereich der Gemeinden Sankt Michael im Lungau, Muhr und Rennweg am Katschberg
 Der Straßenverlauf der A 10 Tauern Autobahn wird im Bereich der Gemeinden Sankt Michael im Lungau, Muhr und Rennweg am Katschberg wie folgt bestimmt:

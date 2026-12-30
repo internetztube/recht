@@ -1,6 +1,6 @@
 # Studienbeiträge an der Hochschule für Agrar- und Umweltpädagogik Wien (HStBV-HAUP)
 
-Ordinance, first published BGBl. II Nr. 255/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005479) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hstbv-haup.md)
+Ordinance, first published BGBl. II Nr. 255/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005479) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hstbv-haup.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hstbv-haup.md)
 
 ## § 1 HStBV-HAUP
 **Geltungsbereich**

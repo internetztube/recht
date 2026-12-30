@@ -1,6 +1,6 @@
 # Spielzeugverordnung 2011
 
-Ordinance, first published BGBl. II Nr. 203/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007342) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/spielzeugverordnung-2011.md)
+Ordinance, first published BGBl. II Nr. 203/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007342) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/spielzeugverordnung-2011.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/spielzeugverordnung-2011.md)
 
 Open the part you need:
 

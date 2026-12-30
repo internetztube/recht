@@ -1,6 +1,6 @@
 # Einsatz von Jagdhunden, Fallen und Munition bei der Ausübung der Jagd sowie Kennzeichnung von Wildschutzgebieten (EINSATZ-VON-JAGDHUNDEN-FALLEN-UND)
 
-State law, first published LGBl. Nr. 36/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einsatz-von-jagdhunden-fallen-und.md)
+State law, first published LGBl. Nr. 36/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001129) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einsatz-von-jagdhunden-fallen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einsatz-von-jagdhunden-fallen-und.md)
 
 ## § 1 EINSATZ-VON-JAGDHUNDEN-FALLEN-UND
 **§ 1**

@@ -1,6 +1,6 @@
 # Ermächtigungen des Österreichischen Gemeindebundes und des Österreichischen Städtebundes
 
-Federal constitutional act, first published BGBl. I Nr. 61/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001522) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigungen-des-oesterreichischen.md)
+Federal constitutional act, first published BGBl. I Nr. 61/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001522) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigungen-des-oesterreichischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigungen-des-oesterreichischen.md)
 
 ## Art. 1 Ermächtigungen des Österreichischen Gemeindebundes und des Österreichischen Städtebundes
 **Artikel 1**

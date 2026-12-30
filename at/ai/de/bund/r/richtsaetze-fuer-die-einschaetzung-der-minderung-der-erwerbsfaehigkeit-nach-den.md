@@ -1,6 +1,6 @@
 # Richtsätze für die Einschätzung der Minderung der Erwerbsfähigkeit nach den Vorschriften des Heeresversorgungsgesetzes
 
-Ordinance, first published BGBl. Nr. 151/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008207) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/richtsaetze-fuer-die-einschaetzung-der-minderung-der-erwerbsfaehigkeit-nach-den.md)
+Ordinance, first published BGBl. Nr. 151/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008207) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtsaetze-fuer-die-einschaetzung-der-minderung-der-erwerbsfaehigkeit-nach-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/richtsaetze-fuer-die-einschaetzung-der-minderung-der-erwerbsfaehigkeit-nach-den.md)
 
 ## § 1 Richtsätze für die Einschätzung der Minderung der Erwerbsfähigkeit nach den Vorschriften des Heeresversorgungsgesetzes
 § 1. (1) Die Minderung der Erwerbsfähigkeit im Sinne des § 21 Abs. 1 des Heeresversorgungsgesetzes ist nach den Richtsätzen einzuschätzen, die nach Art und Schwere des Leidenszustandes in festen Sätzen oder Rahmensätzen festgelegt sind. Hiebei sind die Richtsätze der Anlage zur Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150, anzuwenden.

@@ -1,6 +1,6 @@
 # Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 
-Ordinance, first published BGBl. Nr. 116/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008374) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/betriebsbewilligung-nach-dem.md)
+Ordinance, first published BGBl. Nr. 116/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008374) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/betriebsbewilligung-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/betriebsbewilligung-nach-dem.md)
 
 ## § 1 Betriebsbewilligung nach dem Arbeitnehmerschutzgesetz
 **Geltungsbereich**

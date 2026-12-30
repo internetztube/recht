@@ -1,6 +1,6 @@
 # Burgenländisches Abgabengesetz (Bgld. AbgG)
 
-State law, first published LGBl. Nr. 14/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000768) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/abgg.md)
+State law, first published LGBl. Nr. 14/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000768) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/abgg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/abgg.md)
 
 ## § 1 Bgld. AbgG
 **1. Abschnitt**

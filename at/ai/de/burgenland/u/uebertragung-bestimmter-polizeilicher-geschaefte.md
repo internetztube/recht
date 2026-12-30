@@ -1,6 +1,6 @@
 # Übertragung bestimmter polizeilicher Geschäfte (UEBERTRAGUNG-BESTIMMTER-POLIZEILICHER-GESCHAEFTE)
 
-State law, first published LGBl. Nr. 1/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000032) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-bestimmter-polizeilicher-geschaefte.md)
+State law, first published LGBl. Nr. 1/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000032) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-bestimmter-polizeilicher-geschaefte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-bestimmter-polizeilicher-geschaefte.md)
 
 ## § 1 UEBERTRAGUNG-BESTIMMTER-POLIZEILICHER-GESCHAEFTE
 **§ 1**

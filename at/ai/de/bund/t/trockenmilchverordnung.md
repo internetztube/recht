@@ -1,6 +1,6 @@
 # Trockenmilchverordnung
 
-Ordinance, first published BGBl. II Nr. 45/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003177) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/trockenmilchverordnung.md)
+Ordinance, first published BGBl. II Nr. 45/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003177) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/trockenmilchverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/trockenmilchverordnung.md)
 
 ## § 1 Trockenmilchverordnung
 **Geltungsbereich**

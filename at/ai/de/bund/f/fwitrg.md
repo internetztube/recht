@@ -1,6 +1,6 @@
 # FWIT-Rat-Gesetz (FWITRG)
 
-Federal act, first published BGBl. I Nr. 52/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012266) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fwitrg.md)
+Federal act, first published BGBl. I Nr. 52/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012266) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fwitrg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fwitrg.md)
 
 Open the part you need:
 

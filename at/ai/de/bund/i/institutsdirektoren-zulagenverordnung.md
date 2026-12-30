@@ -1,6 +1,6 @@
 # Institutsdirektoren-Zulagenverordnung
 
-Ordinance, first published BGBl. Nr. 426/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008258) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/institutsdirektoren-zulagenverordnung.md)
+Ordinance, first published BGBl. Nr. 426/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008258) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/institutsdirektoren-zulagenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/institutsdirektoren-zulagenverordnung.md)
 
 ## § 1 Institutsdirektoren-Zulagenverordnung
 § 1. Es werden zugewiesen:

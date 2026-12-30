@@ -1,6 +1,6 @@
 # Sbg. Schutzvorschriften vor Gefährdung durch künstliche optische Strahlung (S.koS-V)
 
-Ordinance, first published LGBlSbg. Nr. 55/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010956) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/s-kos-v.md)
+Ordinance, first published LGBlSbg. Nr. 55/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010956) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/s-kos-v.md)
 
 ## § 0 S.koS-V
 *No text in this corpus, open it in RIS.*

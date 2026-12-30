@@ -1,6 +1,6 @@
 # Burgenländische Rettungsdienststandorteverordnung (Bgld. RDSt-VO)
 
-State law, first published LGBl. Nr. 56/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001478) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/rdst-vo.md)
+State law, first published LGBl. Nr. 56/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001478) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/rdst-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/rdst-vo.md)
 
 ## § 1 Bgld. RDSt-VO
 **§ 1**

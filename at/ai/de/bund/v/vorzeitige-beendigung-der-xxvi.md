@@ -1,6 +1,6 @@
 # Vorzeitige Beendigung der XXVI. Gesetzgebungsperiode des Nationalrates
 
-Federal act, first published BGBl. I Nr. 52/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010676) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorzeitige-beendigung-der-xxvi.md)
+Federal act, first published BGBl. I Nr. 52/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010676) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorzeitige-beendigung-der-xxvi.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorzeitige-beendigung-der-xxvi.md)
 
 ## Art. 1 Vorzeitige Beendigung der XXVI. Gesetzgebungsperiode des Nationalrates
 **Artikel I**

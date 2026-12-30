@@ -1,6 +1,6 @@
 # Zeichen und Siegel, Bezeichnung und Abkürzung der Bezeichnung der Weltorganisation für geistiges Eigentum in arabischer Schrift
 
-Notice, first published BGBl. Nr. 609/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002291) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-und-siegel-bezeichnung-und-abkuerzung-der.md)
+Notice, first published BGBl. Nr. 609/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002291) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-und-siegel-bezeichnung-und-abkuerzung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-und-siegel-bezeichnung-und-abkuerzung-der.md)
 
 ## Art. 1 Zeichen und Siegel, Bezeichnung und Abkürzung der Bezeichnung der Weltorganisation für geistiges Eigentum in arabischer Schrift
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, wird kundgemacht daß das in Anlage 1 (Anm.: Die Anlage ist nicht darstellbar.) abgebildete Zeichen und Siegel, die in Anlage 2 abgebildete Bezeichnung und die in Anlage 3 abgebildete Abkürzung der Bezeichnung der Weltorganisation für geistiges Eigentum in arabischer Schrift von der Registrierung nach dem Markenschutzgesetz ausgeschlossen ist.

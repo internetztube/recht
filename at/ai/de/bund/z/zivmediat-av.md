@@ -1,6 +1,6 @@
 # Zivilrechts-Mediations-Ausbildungsverordnung (ZivMediat-AV)
 
-Ordinance, first published BGBl. II Nr. 47/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003180) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zivmediat-av.md)
+Ordinance, first published BGBl. II Nr. 47/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003180) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zivmediat-av.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zivmediat-av.md)
 
 ## § 1 ZivMediat-AV
 **Allgemeines**
@@ -33,7 +33,7 @@ Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 5. Das nach der Anlage 1 erforderliche Ausmaß der Ausbildung vermindert sich im Einzelfall gemäß § 10 Abs. 2 ZivMediatG, soweit der Auszubildende im Rahmen seiner Ausbildung für seine sonstige berufliche Tätigkeit Kenntnisse und Fertigkeiten erworben hat, die den in der Anlage angeführten Ausbildungsinhalten entsprechen, und soweit er auf Grund dieser beruflichen Tätigkeit in der Bearbeitung und Lösung von Konflikten praktische Erfahrung gewonnen hat, die ihm bei der Ausübung der Mediation zustatten kommt.
 Version since 2004-01-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40049504)
 Decisions (1 of 1):
-- [VwGH 2006/06/0220](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2010/06/JWT_2006060220_20100623X00.md) 2010-06-23: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 Sachverhalt Sachverhaltsfeststellung Mitwirkungspflicht
+- [VwGH 2006/06/0220](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2010/06/JWT_2006060220_20100623X00.md) 2010-06-23: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZivMediat-AV%20%C2%A75)
 
 ## § 6 ZivMediat-AV

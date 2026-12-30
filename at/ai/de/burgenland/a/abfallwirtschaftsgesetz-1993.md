@@ -1,6 +1,6 @@
 # Bgld. Abfallwirtschaftsgesetz 1993 (ABFALLWIRTSCHAFTSGESETZ-1993)
 
-State law, first published LGBl. Nr. 10/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000365) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/abfallwirtschaftsgesetz-1993.md)
+State law, first published LGBl. Nr. 10/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000365) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/abfallwirtschaftsgesetz-1993.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/abfallwirtschaftsgesetz-1993.md)
 
 Open the part you need:
 

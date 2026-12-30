@@ -1,6 +1,6 @@
 # Vorliegen der technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Studierendenausweises im Studierendenregister
 
-Ordinance, first published BGBl. II Nr. 83/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013145) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorliegen-der-technischen-und-organisatorischen.md)
+Ordinance, first published BGBl. II Nr. 83/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013145) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorliegen-der-technischen-und-organisatorischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorliegen-der-technischen-und-organisatorischen.md)
 
 ## § 1 Vorliegen der technischen und organisatorischen Voraussetzungen für den Echtbetrieb des digitalen Studierendenausweises im Studierendenregister
 **Vorliegen der technischen und organisatorischen Voraussetzungen**

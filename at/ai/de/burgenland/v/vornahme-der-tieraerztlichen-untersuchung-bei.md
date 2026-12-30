@@ -1,6 +1,6 @@
 # Vornahme der tierärztlichen Untersuchung bei der Beförderung (VORNAHME-DER-TIERAERZTLICHEN-UNTERSUCHUNG-BEI)
 
-State law, first published LGBl. Nr. 3/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000039) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vornahme-der-tieraerztlichen-untersuchung-bei.md)
+State law, first published LGBl. Nr. 3/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000039) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vornahme-der-tieraerztlichen-untersuchung-bei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vornahme-der-tieraerztlichen-untersuchung-bei.md)
 
 ## § 1 VORNAHME-DER-TIERAERZTLICHEN-UNTERSUCHUNG-BEI
 **Beibringung von Tierpässen**

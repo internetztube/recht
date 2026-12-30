@@ -1,6 +1,6 @@
 # Schrott-Umsatzsteuerverordnung (Schrott-UStV)
 
-Ordinance, first published BGBl. II Nr. 129/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005349) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schrott-ustv.md)
+Ordinance, first published BGBl. II Nr. 129/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005349) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schrott-ustv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schrott-ustv.md)
 
 ## § 1 Schrott-UStV
 § 1. Bei den im § 2 angeführten Umsätzen wird die Steuer vom Leistungsempfänger geschuldet, wenn dieser Unternehmer ist. Der leistende Unternehmer haftet für diese Steuer.

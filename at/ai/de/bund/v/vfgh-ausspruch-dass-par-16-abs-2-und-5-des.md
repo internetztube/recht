@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 16 Abs. 2 und 5 des Niederlassungs- und Aufenthaltsgesetzes verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 44/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008290) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-16-abs-2-und-5-des.md)
+Notice, first published BGBl. I Nr. 44/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008290) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-16-abs-2-und-5-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-16-abs-2-und-5-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 16 Abs. 2 und 5 des Niederlassungs- und Aufenthaltsgesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 12. Dezember 2012, G 75/12-9, dem Bundeskanzler zugestellt am 18. Februar 2013, zu Recht erkannt:

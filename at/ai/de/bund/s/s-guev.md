@@ -1,6 +1,6 @@
 # Salzburger Gesundheitsüberwachungs-Verordnung (S.GÜV)
 
-Ordinance, first published LGBlSbg. Nr. 3/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010951) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/s-guev.md)
+Ordinance, first published LGBlSbg. Nr. 3/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010951) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/s-guev.md)
 
 ## § 0 S.GÜV
 *No text in this corpus, open it in RIS.*

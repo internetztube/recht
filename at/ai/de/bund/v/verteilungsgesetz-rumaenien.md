@@ -1,6 +1,6 @@
 # Verteilungsgesetz Rumänien
 
-Federal act, first published BGBl. Nr. 71/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001709) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verteilungsgesetz-rumaenien.md)
+Federal act, first published BGBl. Nr. 71/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001709) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verteilungsgesetz-rumaenien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verteilungsgesetz-rumaenien.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Familienberatungsförderungsgesetz
 
-Federal act, first published BGBl. Nr. 80/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008327) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/familienberatungsfoerderungsgesetz.md)
+Federal act, first published BGBl. Nr. 80/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008327) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/familienberatungsfoerderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/familienberatungsfoerderungsgesetz.md)
 
 ## § 1 Familienberatungsförderungsgesetz
 § 1. Der Bund hat die von den Ländern, Gemeinden, sonstigen Rechtsträgern des öffentlichen Rechts und juristischen Personen des privaten Rechts durchgeführte Familienberatung nach diesem Bundesgesetz zu fördern.

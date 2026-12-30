@@ -1,6 +1,6 @@
 # Eisenbahn-Bauentwurfsverordnung (EBEV)
 
-Ordinance, first published BGBl. II Nr. 128/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005772) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ebev.md)
+Ordinance, first published BGBl. II Nr. 128/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005772) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ebev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ebev.md)
 
 ## § 1 EBEV
 **Geltungsbereich**
@@ -19,7 +19,7 @@ Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (8) Soweit mit einem genehmigungspflichtigen Bauvorhaben auch genehmigungsfreie Baumaßnahmen im Zusammenhang stehen, sind in den Bauentwurfsunterlagen diesbezüglich nur die zur Beurteilung der genehmigungspflichtigen Maßnahmen erforderlichen Angaben aufzunehmen.
 Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097607)
 Decisions (1 of 1):
-- [VwGH Ra 2023/03/0140](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/06/JWT_2023030140_20240619L00.md) 2024-06-19: Weitere Angaben sind nicht erforderlich (vgl. auch § 2 Abs. 8 EBEV). Die nach § 34 EisbG erforderliche Betriebsbewilligung setzt wiederum nach § 35 Abs. 1 EisbG voraus, dass die Anlage der eisenbahnrechtlichen Baugenehmigung entspricht, also im Fall eines Vorhabensteils, der aufgrund von § 36 Abs. 3 EisbG nicht anhand der Kr …
+- [VwGH Ra 2023/03/0140](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/06/JWT_2023030140_20240619L00.md) 2024-06-19: Weitere Angaben sind nicht erforderlich (vgl. auch § 2 Abs. 8 EBEV). Die nach § 34 EisbG erforderliche Betriebsbewilligung setzt wiederum nach § 35 Abs. 1 EisbG voraus, dass die Anlage der eisenbahnrechtlichen Baugenehmigung entspricht, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EBEV%20%C2%A72)
 
 ## § 3 EBEV
@@ -92,7 +92,7 @@ Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 2. Rahmenbedingungen zur Trassenfindung.
 Version since 2008-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40097611)
 Decisions (1 of 1):
-- [VwGH Ra 2019/03/0076](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2020/01/JWT_2019030076_20200128L00.md) 2020-01-28: Inhalt des Spruches Diverses Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4 Sachverständiger Erfordernis der Beiziehung Besonderes Fachgebiet Trennbarkeit gesonderter Abspruch | cites: … hen Verfahren von der Zweitmitbeteiligten ein "Bauentwurf" betreffend den "sicherungstechnische(n) Umbau der Eisenbahnkreuzung in km 63,163 ..." vorgelegt wurde, wobei entsprechend der Beschreibung des Bauvorhabens nach § 6 EBEV die gegenständliche Eisenbahnkreuzung "auf Basis des vorliegenden Projektes gem. § 49 Abs. 2 EisbG entsprechend dem Stand der Technik an die Parameter der Eisenbahnkreuzungsverordnung 2012 baulich und sicherungstechnisch umgebaut" werde.
+- [VwGH Ra 2019/03/0076](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2020/01/JWT_2019030076_20200128L00.md) 2020-01-28: Inhalt des Spruches Diverses Rechtsgrundsätze Auflagen und Bedingungen VwRallg6/4 Sachverständiger Erfordernis der Beiziehung Besonderes Fachgebiet Trennbarkeit gesonderter … | cites: … hen Verfahren von der Zweitmitbeteiligten ein "Bauentwurf" betreffend den "sicherungstechnische(n) Umbau der Eisenbahnkreuzung in km 63,163 ..." vorgelegt wurde, wobei entsprechend der Beschreibung des Bauvorhabens nach § 6 EBEV die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EBEV%20%C2%A76)
 
 ## § 7 EBEV

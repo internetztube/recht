@@ -1,6 +1,6 @@
 # Einrichtung eines Registers zur Qualitätssicherung in der Kinderkardiologie
 
-Ordinance, first published BGBl. II Nr. 434/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-eines-registers-zur.md)
+Ordinance, first published BGBl. II Nr. 434/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006102) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-eines-registers-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-eines-registers-zur.md)
 
 ## § 1 Einrichtung eines Registers zur Qualitätssicherung in der Kinderkardiologie
 § 1. (1) Durch diese Verordnung wird ein Register für die Qualitätssicherung in der Kinderkardiologie eingerichtet.

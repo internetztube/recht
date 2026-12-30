@@ -1,6 +1,6 @@
 # Kinderzuschlag-Valorisierungsverordnung 2026 (KiZuValVO 2026)
 
-Ordinance, first published BGBl. II Nr. 285/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013042) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kizuvalvo-2026.md)
+Ordinance, first published BGBl. II Nr. 285/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013042) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kizuvalvo-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kizuvalvo-2026.md)
 
 ## § 1 KiZuValVO 2026
 § 1. Der Grenzbetrag gemäß § 104 Abs. 2 Z 2 des Einkommensteuergesetzes 1988 – EStG 1988, BGBl. Nr. 400/1988, betreffend Einkommensteuerbescheide des Kalenderjahres 2025 wird auf Grund des § 108f des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, statt 25 725 Euro mit 26 419,6 Euro festgestellt.

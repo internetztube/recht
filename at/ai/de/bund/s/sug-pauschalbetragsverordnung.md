@@ -1,6 +1,6 @@
 # SUG-Pauschalbetragsverordnung
 
-Ordinance, first published BGBl. II Nr. 46/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009076) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sug-pauschalbetragsverordnung.md)
+Ordinance, first published BGBl. II Nr. 46/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009076) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sug-pauschalbetragsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sug-pauschalbetragsverordnung.md)
 
 ## § 1 SUG-Pauschalbetragsverordnung
 § 1. Als Pauschalbetrag für die anteiligen Verwaltungsaufwendungen der Versicherungsanstalt des österreichischen Bergbaues für die Vollziehung der Sonderunterstützung nach dem Sonderunterstützungsgesetz wird ein Betrag in der Höhe von 98 500 S monatlich festgesetzt.

@@ -1,6 +1,6 @@
 # Haftungsgesetz-Kärnten
 
-Federal act, first published BGBl. I Nr. 69/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009606) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/haftungsgesetz-kaernten.md)
+Federal act, first published BGBl. I Nr. 69/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009606) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/haftungsgesetz-kaernten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/haftungsgesetz-kaernten.md)
 
 ## § 1 Haftungsgesetz-Kärnten
 **Haftungsermächtigung**

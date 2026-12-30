@@ -1,0 +1,45 @@
+# AMA-Gesetz 1992: earlier versions
+
+[AMA-Gesetz 1992, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ama-gesetz-1992.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007244&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-01-01 (text as recorded by the source): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/63001df3e5ddfceb974b24f397c218ad4a00aa7d/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2023-01-01 (BGBl. I Nr. 209/2022): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/2d31cd4c91f71384f3159d894f610f0dbd0ccb54/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2022-12-30 (BGBl. I Nr. 209/2022): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/090bb23f906b1bfa16e8f41298d49d2abc8e05ad/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2022-06-11 (BGBl. I Nr. 77/2022): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/03ff7b2bb850833c2860bcda750e7c7bb3a53d89/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2022-01-01 (BGBl. I Nr. 248/2021): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/ae2cb37f48cf138ec288f847182124b8543ab544/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2021-01-01 (BGBl. I Nr. 162/2020): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/d0dfa63645d08b74569cfa4932d3597bbdf440bb/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2020-05-15 (BGBl. I Nr. 42/2020): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/ad0c1e1ca93f36b1b715da5fc16183d2f68b2504/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2015-01-01 (BGBl. I Nr. 46/2014): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/54d6662c07acfb992393be80014c464ff922a77e/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2014-07-10 (BGBl. I Nr. 46/2014): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/9f888a059ca66910d302f4c809d11d1192bbb95b/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2014-01-01 (text as recorded by the source): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/9239d07d6900affe5f527da4e57fca7d59e6f617/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2014-01-01 (BGBl. I Nr. 177/2013): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/27a3f91eadd7c4b7a0d2b665605a9df68e88a3dd/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2013-08-07 (text as recorded by the source): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/1beb99c3e6c76f2c73aea80a541b903974b4ffdb/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2013-08-07 (BGBl. I Nr. 177/2013): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/9dea76d666f0662a515b007267624567c8aadcd4/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2013-08-01 (BGBl. I Nr. 177/2013): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/6aedf2b9fe6eee9f9655ad9d784f5ccbb3cded43/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2008-01-01 (text as recorded by the source): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/41ef89877362f0770bcf2558e91136992d1c7b13/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2008-01-01 (BGBl. I Nr. 2/2008): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/5b25ba35c3e2e907a1feb52856e88191c652a11e/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2008-01-01 (BGBl. I Nr. 55/2007): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/c338afe5a5e4fbcf94660d20f311f8e676f14947/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2007-08-01 (BGBl. I Nr. 55/2007): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/90a5ddc55772a8228f591e29b58ac964f208edf8/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2007-07-01 (BGBl. I Nr. 55/2007): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/fdbbde3c1a6c4db25f805e91178bab68e3059078/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2006-01-21 (BGBl. I Nr. 13/2006): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/93d856edad6d72e03a1b0cf96b3c88672ad0b7ca/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2002-01-01 (BGBl. I Nr. 108/2001): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/c053048c45ff57c82313bfdf17d3598b07981f7c/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 2001-08-11 (BGBl. I Nr. 108/2001): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/576123851a8bf74aedc42d4e00c9403b83c61086/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1999-08-18 (BGBl. I Nr. 154/1999): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/6bf603ed47cfc8c470f67a0efa11b6735b8cb50c/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1998-01-01 (BGBl. I Nr. 133/1997): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/3f76dad52fa12d6a570c3b99d93fe3bde3283203/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1997-12-05 (BGBl. I Nr. 133/1997): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/1d482c8b67b2a9d5c41808fcc5ad9ecfe39c2331/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1996-08-21 (BGBl. Nr. 420/1996): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/c05ec7403b49a590610fe9a7260e9a00e378eb05/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1996-07-01 (BGBl. Nr. 420/1996): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/a04742c33b6f1241533758232c21ea79104dfb6e/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1995-05-05 (BGBl. Nr. 298/1995): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/f0ff9ba06da57da3795f9c8886e989bce20f0d7e/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1995-01-01 (BGBl. Nr. 298/1995): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/3472cec7ae9355b1e5babf932b8d1f4bc5b69d85/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1994-11-01 (BGBl. Nr. 664/1994): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/4aec9efe7fce50321f73f9524e63c2d0419d2d67/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1994-08-24 (text as recorded by the source): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/20499711807af60f5acbefe46f5a6e35c649a87d/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1993-07-01 (text as recorded by the source): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/e42e1ed7e6e89c46690726439f7801e3c443320b/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1993-07-01 (BGBl. Nr. 664/1994): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/8fd42c688e3711ad41ae00f3f4ef13715af5e402/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1993-07-01 (BGBl. Nr. 376/1992): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/ec5f38b5d6a4464d49d682ba483e9f6866f6cf6a/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1993-01-01 (BGBl. Nr. 376/1992): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/507f468b67e741d8c4baeb89cd67978c64b629d2/at/law/de/bund/a/ama-gesetz-1992.md)
+- from 1992-07-01 (BGBl. Nr. 376/1992): [AMA-Gesetz 1992 as it stood](https://raw.githubusercontent.com/internetztube/recht/66a484734788c4533fef1f32bb2815fb019aa56e/at/law/de/bund/a/ama-gesetz-1992.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

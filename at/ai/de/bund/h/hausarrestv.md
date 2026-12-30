@@ -1,6 +1,6 @@
 # Vollzug von Strafen und der Untersuchungshaft durch elektronisch überwachten Hausarrest (HausarrestV)
 
-Ordinance, first published BGBl. II Nr. 279/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006885) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hausarrestv.md)
+Ordinance, first published BGBl. II Nr. 279/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006885) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hausarrestv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hausarrestv.md)
 
 ## § 1 HausarrestV
 **Justizanstalten mit Einrichtungen zur elektronischen Aufsicht**
@@ -37,7 +37,7 @@ Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 12. Zustimmung der überwachten Person zur automationsunterstützten Verarbeitung der sie betreffenden personenbezogenen Daten zum Zweck der Durchführung des elektronisch überwachten Hausarrests.
 Version since 2010-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40121496)
 Decisions (1 of 1):
-- [VwGH 2012/01/0123](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/10/JWT_2012010123_20121011X00.md) 2012-10-11: Dem Antragsteller wird gemäß §§ 156b Abs 2, 156d Abs 2 StVG iVm § 3 Z 11 HausarrestV aufgetragen, sich einer psychotherapeutischen Behandlung zu unterziehen und dem Anstaltsleiter monatlich über den Verlauf derselben eine Bescheinigung vorzulegen.
+- [VwGH 2012/01/0123](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/10/JWT_2012010123_20121011X00.md) 2012-10-11: Dem Antragsteller wird gemäß §§ 156b Abs 2, 156d Abs 2 StVG iVm § 3 Z 11 HausarrestV aufgetragen, sich einer psychotherapeutischen Behandlung zu unterziehen und dem Anstaltsleiter monatlich über den Verlauf derselben eine Bescheinigung …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=HausarrestV%20%C2%A73)
 
 ## § 4 HausarrestV

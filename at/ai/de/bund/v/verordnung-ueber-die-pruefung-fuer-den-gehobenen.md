@@ -1,6 +1,6 @@
 # Verordnung über die Prüfung für den gehobenen sozialen Betreuungsdienst
 
-Federal act, first published BGBl. Nr. 9/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008255) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-pruefung-fuer-den-gehobenen.md)
+Federal act, first published BGBl. Nr. 9/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008255) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-pruefung-fuer-den-gehobenen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-pruefung-fuer-den-gehobenen.md)
 
 ## § 1 Verordnung über die Prüfung für den gehobenen sozialen Betreuungsdienst
 § 1. Die Prüfung für den gehobenen sozialen Betreuungsdienst ist schriftlich und mündlich abzulegen.

@@ -1,6 +1,6 @@
 # Genehmigung der Begründung weiterer Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie
 
-Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007062) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-der-begruendung-weiterer.md)
+Federal act, first published BGBl. I Nr. 111/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007062) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-weiterer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-der-begruendung-weiterer.md)
 
 ## § 1 Genehmigung der Begründung weiterer Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie
 § 1. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 45/2012)

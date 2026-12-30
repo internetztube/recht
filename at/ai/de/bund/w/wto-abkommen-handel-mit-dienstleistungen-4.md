@@ -1,6 +1,6 @@
 # WTO-Abkommen – Handel mit Dienstleistungen (4. Protokoll) – Kundmachung
 
-Ordinance, first published BGBl. III Nr. 45/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007976) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wto-abkommen-handel-mit-dienstleistungen-4.md)
+Ordinance, first published BGBl. III Nr. 45/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007976) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wto-abkommen-handel-mit-dienstleistungen-4.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wto-abkommen-handel-mit-dienstleistungen-4.md)
 
 ## Art. 1 WTO-Abkommen – Handel mit Dienstleistungen (4. Protokoll) – Kundmachung
 Das Vierte Protokoll zum Allgemeinen Abkommen über den Handel mit Dienstleistungen (BGBl. III Nr. 44/1998) ist hinsichtlich der authentischen Textfassungen in französischer und spanischer Sprache dadurch kundzumachen, daß diese beim Bundesministerium für wirtschaftliche Angelegenheiten zur Einsicht während der Amtsstunden aufliegen.

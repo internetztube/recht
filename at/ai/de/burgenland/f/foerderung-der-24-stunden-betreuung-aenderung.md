@@ -1,6 +1,6 @@
 # Förderung der 24-Stunden-Betreuung, Änderung (FOERDERUNG-DER-24-STUNDEN-BETREUUNG-AENDERUNG)
 
-State law, first published LGBl. Nr. 53/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001139) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/foerderung-der-24-stunden-betreuung-aenderung.md)
+State law, first published LGBl. Nr. 53/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001139) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-der-24-stunden-betreuung-aenderung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/foerderung-der-24-stunden-betreuung-aenderung.md)
 
 ## Art. 1 FOERDERUNG-DER-24-STUNDEN-BETREUUNG-AENDERUNG
 **Artikel I**

@@ -1,6 +1,6 @@
 # Verlängerung von Prioritätsfristen und Fristen für die Abgabe einer Prioritätserklärung zugunsten der deutschen Staatsangehörigen
 
-Notice, first published BGBl. Nr. 251/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010353) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-und-fristen.md)
+Notice, first published BGBl. Nr. 251/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010353) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-und-fristen.md)
 
 ## § 0 Verlängerung von Prioritätsfristen und Fristen für die Abgabe einer Prioritätserklärung zugunsten der deutschen Staatsangehörigen
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Burgenländische Bauverordnung 2008 (Bgld. BauVO 2008)
 
-State law, first published LGBl. Nr. 63/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bgld-bauvo-2008.md)
+State law, first published LGBl. Nr. 63/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000684) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bgld-bauvo-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bgld-bauvo-2008.md)
 
 Open the part you need:
 

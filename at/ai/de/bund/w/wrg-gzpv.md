@@ -1,6 +1,6 @@
 # WRG-Gefahrenzonenplanungsverordnung (WRG-GZPV)
 
-Ordinance, first published BGBl. II Nr. 145/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008876) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wrg-gzpv.md)
+Ordinance, first published BGBl. II Nr. 145/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008876) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wrg-gzpv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wrg-gzpv.md)
 
 ## § 1 WRG-GZPV
 **Ziel**

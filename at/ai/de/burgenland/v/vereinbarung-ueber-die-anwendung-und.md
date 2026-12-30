@@ -1,6 +1,6 @@
 # Vereinbarung über die Anwendung und Umsetzung der VRV 2015 durch die Länder (VEREINBARUNG-UEBER-DIE-ANWENDUNG-UND)
 
-State law, first published LGBl. Nr. 51/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001528) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vereinbarung-ueber-die-anwendung-und.md)
+State law, first published LGBl. Nr. 51/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001528) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vereinbarung-ueber-die-anwendung-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vereinbarung-ueber-die-anwendung-und.md)
 
 ## Art. 1 VEREINBARUNG-UEBER-DIE-ANWENDUNG-UND
 **Artikel 1**

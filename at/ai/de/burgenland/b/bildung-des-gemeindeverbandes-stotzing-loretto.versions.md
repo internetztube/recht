@@ -1,0 +1,10 @@
+# Bildung des Gemeindeverbandes Stotzing-Loretto: earlier versions
+
+[BILDUNG-DES-GEMEINDEVERBANDES-STOTZING-LORETTO, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-stotzing-loretto.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000278&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1991-01-01 (LGBl. Nr. 2/1991): [BILDUNG-DES-GEMEINDEVERBANDES-STOTZING-LORETTO as it stood](https://raw.githubusercontent.com/internetztube/recht/9463f43ca054a7da298d9c933f5e9a25d1a56f42/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-stotzing-loretto.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

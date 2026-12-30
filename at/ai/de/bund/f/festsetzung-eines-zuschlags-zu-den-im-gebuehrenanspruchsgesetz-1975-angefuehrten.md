@@ -1,6 +1,6 @@
 # Festsetzung eines Zuschlags zu den im Gebührenanspruchsgesetz 1975 angeführten festen Beträgen
 
-Ordinance, first published BGBl. II Nr. 134/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012549) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-gebuehrenanspruchsgesetz-1975-angefuehrten.md)
+Ordinance, first published BGBl. II Nr. 134/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012549) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-gebuehrenanspruchsgesetz-1975-angefuehrten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-gebuehrenanspruchsgesetz-1975-angefuehrten.md)
 
 ## § 1 Festsetzung eines Zuschlags zu den im Gebührenanspruchsgesetz 1975 angeführten festen Beträgen
 § 1. (1) Zu den im Gebührenanspruchsgesetz 1975 angeführten festen Beträgen in der Fassung des 1. Euro-Umstellungsgesetzes - Bund, BGBl. I Nr. 98/2001, wird – soweit in Abs. 2 nichts anderes bestimmt wird - ein Zuschlag von 17 vH festgesetzt.

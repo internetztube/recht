@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „700 Jahre Stift Stams“
 
-Federal act, first published BGBl. Nr. 326/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004419) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-700.md)
+Federal act, first published BGBl. Nr. 326/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004419) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-700.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-700.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „700 Jahre Stift Stams“
 § 1. Anläßlich des 700 Jahr-Jubiläums des Stiftes Stams werden ab dem 2. Oktober 1984 Scheidemünzen zu 500 Schilling ausgegeben.

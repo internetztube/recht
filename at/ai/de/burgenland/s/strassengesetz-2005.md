@@ -1,6 +1,6 @@
 # Burgenländisches Straßengesetz 2005 (STRASSENGESETZ-2005)
 
-State law, first published LGBl. Nr. 79/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000352) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/strassengesetz-2005.md)
+State law, first published LGBl. Nr. 79/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000352) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/strassengesetz-2005.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/strassengesetz-2005.md)
 
 Open the part you need:
 

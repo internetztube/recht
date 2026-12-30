@@ -1,6 +1,6 @@
 # Zustellformularverordnung (ZustFormV)
 
-Ordinance, first published BGBl. Nr. 600/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005515) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zustformv.md)
+Ordinance, first published BGBl. Nr. 600/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005515) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zustformv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zustformv.md)
 
 ## § 1 ZustFormV
 § 1. (1) Für Zustellungen im Inland gemäß dem 2. Abschnitt des Zustellgesetzes stehen folgende in der Anlage angeschlossene Formulare zur Verfügung:
@@ -16,7 +16,7 @@ Ordinance, first published BGBl. Nr. 600/1982. [in force today (official)](https
 (2) Soweit die Handhabung der Verwaltungsverfahrensgesetze im behördlichen Verfahren gemäß § 13 Abs. 1 des Volksgruppengesetzes – VoGrG, BGBl. Nr. 396/1976, in der Sprache einer Volksgruppe zu erfolgen hat, stehen für sie die in der Anlage angeschlossenen Formulare 1 und 7 in kroatischer, slowenischer und ungarischer Sprache zur Verfügung.
 Version since 2018-04-01 (BGBl. II Nr. 34/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200494)
 Decisions (1 of 1):
-- [VwGH 2001/03/0210](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/11/JWT_2001030210_20051122X00.md) 2005-11-22 [before current version]: Parteiengehör Erhebungen Ermittlungsverfahren Inhalt der Berufungsentscheidung Voraussetzungen der meritorischen Erledigung Zurückweisung (siehe auch §63 Abs1, 3 und 5 AVG) Zustellung
+- [VwGH 2001/03/0210](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2005/11/JWT_2001030210_20051122X00.md) 2005-11-22 [before current version]: Parteiengehör Erhebungen Ermittlungsverfahren Inhalt der Berufungsentscheidung Voraussetzungen der meritorischen Erledigung Zurückweisung (siehe auch §63 Abs1, 3 und 5 AVG) …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZustFormV%20%C2%A71)
 
 ## § 2 ZustFormV
@@ -43,7 +43,7 @@ Version since 2018-04-01 (BGBl. II Nr. 34/2018), [source](https://www.ris.bka.gv
 - 3. Von den für das Formular 1 bestehenden technischen Spezifikationen gemäß Z 1 und 2 der Anlage darf nicht abgewichen werden.
 Version since 2018-04-01 (BGBl. II Nr. 34/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40200497)
 Decisions (1 of 1):
-- [VwGH Ra 2020/12/0085](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/03/JWT_2020120085_20210323L00.md) 2021-03-23: … Geschäftsbedingungen der Österreichischen Post AG sowie dem entsprechenden Produkt- und Preisverzeichnis für Rückscheinbriefe der Ämter und Behörden, und zwar insbesondere auf dessen Punkt 4.1., zu verweisen (vgl. zudem § 3a Abs. 1 Z 4 ZustFormV).2. Dass auf die im Revisionsfall zu beurteilende, unter Verwendung des Formulars 4/1 der ZustFormV erfolgte Zustellung des Bescheides vom 23. Juli 2020 die Bestimmungen des Zustellgesetzes Anwendung finden, unterliegt keinem Zweifel vergleiche , Paragraphen …
+- [VwGH Ra 2020/12/0085](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/03/JWT_2020120085_20210323L00.md) 2021-03-23: … Geschäftsbedingungen der Österreichischen Post AG sowie dem entsprechenden Produkt- und Preisverzeichnis für Rückscheinbriefe der Ämter und Behörden, und zwar insbesondere auf dessen Punkt 4.1., zu verweisen (vgl. zudem § 3a Abs. 1 Z 4 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=ZustFormV%20%C2%A73a)
 
 ## § 4 ZustFormV

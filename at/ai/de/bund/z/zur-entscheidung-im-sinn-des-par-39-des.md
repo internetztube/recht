@@ -1,6 +1,6 @@
 # Zur Entscheidung im Sinn des § 39 des Mietrechtsgesetzes berufene Gemeinden
 
-Notice, first published BGBl. II Nr. 158/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011515) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zur-entscheidung-im-sinn-des-par-39-des.md)
+Notice, first published BGBl. II Nr. 158/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011515) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zur-entscheidung-im-sinn-des-par-39-des.md)
 
 ## § 0 Zur Entscheidung im Sinn des § 39 des Mietrechtsgesetzes berufene Gemeinden
 *No text in this corpus, open it in RIS.*

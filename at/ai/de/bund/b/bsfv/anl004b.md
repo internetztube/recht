@@ -1,6 +1,6 @@
 # BSFV, Anl. 4B
 
-[BSFV overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bsfv.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002188) · [previous: § 1 to Anl. 4A](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bsfv/p001_anl004a.md)
+[BSFV overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bsfv.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002188) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bsfv.versions.md) · [previous: § 1 to Anl. 4A](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bsfv/p001_anl004a.md)
 
 ## Anl. 4B BSFV
 **Anlage 4 B**

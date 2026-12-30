@@ -1,6 +1,6 @@
 # Bekämpfung des Maiswurzelbohrers (BEKAEMPFUNG-DES-MAISWURZELBOHRERS)
 
-State law, first published LGBl. Nr. 17/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000205) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-des-maiswurzelbohrers.md)
+State law, first published LGBl. Nr. 17/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000205) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-des-maiswurzelbohrers.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-des-maiswurzelbohrers.md)
 
 ## § 1 BEKAEMPFUNG-DES-MAISWURZELBOHRERS
 **§1**

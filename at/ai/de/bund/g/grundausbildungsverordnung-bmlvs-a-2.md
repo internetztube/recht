@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung BMLVS - A 2
 
-Ordinance, first published BGBl. II Nr. 221/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildungsverordnung-bmlvs-a-2.md)
+Ordinance, first published BGBl. II Nr. 221/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005458) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildungsverordnung-bmlvs-a-2.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildungsverordnung-bmlvs-a-2.md)
 
 Open the part you need:
 

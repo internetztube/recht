@@ -1,6 +1,6 @@
 # Voraussetzungen für die Übernahme von Haftungen durch Gemeinden (VORAUSSETZUNGEN-FUER-DIE-UEBERNAHME-VON)
 
-State law, first published LGBl. Nr. 58/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000895) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/voraussetzungen-fuer-die-uebernahme-von.md)
+State law, first published LGBl. Nr. 58/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000895) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/voraussetzungen-fuer-die-uebernahme-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/voraussetzungen-fuer-die-uebernahme-von.md)
 
 ## § 1 VORAUSSETZUNGEN-FUER-DIE-UEBERNAHME-VON
 **§ 1**

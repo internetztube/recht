@@ -1,6 +1,6 @@
 # Bundes-Grenzwerteverordnung (B-GKV)
 
-Ordinance, first published BGBl. II Nr. 393/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-gkv.md)
+Ordinance, first published BGBl. II Nr. 393/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002241) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-gkv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-gkv.md)
 
 ## § 1 B-GKV
 **Anwendung von Bestimmungen der Verordnung des Bundesministers für Arbeit über Grenzwerte für Arbeitsstoffe sowie über krebserzeugende und fortpflanzungsgefährdende (reproduktionstoxische) Arbeitsstoffe**

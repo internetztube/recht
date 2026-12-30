@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Oberpullendorf, Frankenau- Unterpullendorf und Großwarasdorf (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-OBERPULLEN-0465)
 
-State law, first published LGBl. Nr. 9/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000465) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberpullen-0465.md)
+State law, first published LGBl. Nr. 9/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000465) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberpullen-0465.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberpullen-0465.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-OBERPULLEN-0465
 **§ 1**

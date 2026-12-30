@@ -1,0 +1,24 @@
+# Ausbildungsvorschriften für Lehrberufe: earlier versions
+
+[Ausbildungsvorschriften für Lehrberufe, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006297&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2020-02-29 (BGBl. II Nr. 42/2020): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/8e601351194913fbc38547fa13422a628ec2c40b/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2013-09-02 (BGBl. II Nr. 408/2008): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/63d94267478f2e03fb9b024ce8d48d9cf67282ec/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2013-06-01 (BGBl. II Nr. 147/2013): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/c269ba147f398176fa2d99f378ff6eceecd97636/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2011-06-01 (BGBl. II Nr. 138/2011): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/b60158ec25d3b9c7a35e3761f600af2a9c60075d/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2005-04-01 (BGBl. II Nr. 177/2005): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/eda252f33c8efe0b96dc0054b50a9bdc44336f79/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2003-07-01 (BGBl. II Nr. 344/1999): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/ed76bf0d06f60aa72364998e79e2babdf1b4d1df/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2001-07-01 (BGBl. II Nr. 269/1997): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/cdee49482f94b177e179bef57045cc23d92a6572/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 2000-07-01 (BGBl. II Nr. 181/2000): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/10ad911d7e45a48ef9d10dd90910766e7b48f2e8/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1999-07-01 (BGBl. II Nr. 269/1997): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/b18febf9f14773c46a9275288c49cc8b6220ccf5/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1998-07-01 (BGBl. II Nr. 269/1997): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/ba3ce9631328ea8e11b7d5b92ff7145380528f0c/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1981-02-07 (BGBl. Nr. 37/1981): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/4a2c4f73f1bb8053b2c3f801e977a7dc8017461b/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1980-07-01 (BGBl. Nr. 277/1980): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/de6101d122463d02e45e379f8b18aa7bfbe19275/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1980-01-02 (BGBl. Nr. 15/1980): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/0b8caf5d85a676316e2c5fce5026eb460d389da3/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1980-01-01 (BGBl. Nr. 15/1980): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/845c692f098e66e5441a20ff771b13d5d71d09f1/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+- from 1972-03-15 (BGBl. Nr. 75/1972): [Ausbildungsvorschriften für Lehrberufe as it stood](https://raw.githubusercontent.com/internetztube/recht/2ed47e4ee60e6c8adf8bf49ba08de0c025bcdc25/at/law/de/bund/a/ausbildungsvorschriften-fuer-lehrberufe-10006297.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

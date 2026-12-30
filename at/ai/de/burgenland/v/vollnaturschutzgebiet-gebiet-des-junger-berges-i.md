@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet des Junger-Berges in der Katastralgemeinde Jois (VOLLNATURSCHUTZGEBIET-GEBIET-DES-JUNGER-BERGES-I)
 
-State law, first published LGBl. Nr. 36/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000560) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-junger-berges-i.md)
+State law, first published LGBl. Nr. 36/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000560) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-junger-berges-i.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-junger-berges-i.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DES-JUNGER-BERGES-I
 § 1. Das Gebiet des Junger-Berges in der KG. Jois wird zum Naturschutzgebiet (Vollnaturschutzgebiet) erklärt.

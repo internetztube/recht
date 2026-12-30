@@ -1,6 +1,6 @@
 # Bildungsdokumentationsverordnung 2021 (BilDokV 2021)
 
-Ordinance, first published BGBl. II Nr. 268/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011570) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bildokv-2021.md)
+Ordinance, first published BGBl. II Nr. 268/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011570) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokv-2021.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bildokv-2021.md)
 
 **Enacted changes:** Anl. 1 (new from 2032-09-01), Anl. 3 (new from 2032-09-01)
 

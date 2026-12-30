@@ -1,6 +1,6 @@
 # Zinsvortrags-Übergangsverordnung (Zinsvortrags-ÜbergangsV)
 
-Ordinance, first published BGBl. II Nr. 210/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011918) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zinsvortrags-uebergangsv.md)
+Ordinance, first published BGBl. II Nr. 210/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011918) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zinsvortrags-uebergangsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zinsvortrags-uebergangsv.md)
 
 ## § 1 Zinsvortrags-ÜbergangsV
 § 1. Der Übergang eines nicht verrechneten Zinsvortrages gemäß § 12a Abs. 6 Z 1 des Körperschaftsteuergesetzes 1988 (KStG 1988), BGBl. Nr. 401/1988, oder eines nicht verrechneten EBITDA-Vortrages gemäß § 12a Abs. 6 Z 2 lit. a KStG 1988 im Rahmen von Umgründungen im Sinne des Umgründungssteuergesetzes (UmgrStG), BGBl. Nr. 699/1991, auf Rechtsnachfolger erfolgt nur unter den folgenden Voraussetzungen:

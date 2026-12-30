@@ -1,6 +1,6 @@
 # Transportbetontechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 195/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006328) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/transportbetontechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 195/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006328) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/transportbetontechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/transportbetontechnik-ausbildungsordnung.md)
 
 ## § 1 Transportbetontechnik-Ausbildungsordnung
 **Lehrberuf Transportbetontechnik**

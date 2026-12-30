@@ -1,6 +1,6 @@
 # APAB-Qualitätssicherungsprüfberichtsverordnung (APAB-QPBV)
 
-Ordinance, first published BGBl. II Nr. 168/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apab-qpbv.md)
+Ordinance, first published BGBl. II Nr. 168/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apab-qpbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/apab-qpbv.md)
 
 ## § 1 APAB-QPBV
 § 1. Der schriftliche Prüfbericht hat sich am folgenden Aufbau zu orientieren und jedenfalls folgende Angaben zu enthalten:

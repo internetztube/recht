@@ -1,6 +1,6 @@
 # Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 
-Federal act, first published BGBl. I Nr. 61/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesgesetz-ueber-die-agentur-fuer-passagier-und.md)
+Federal act, first published BGBl. I Nr. 61/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009167) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesgesetz-ueber-die-agentur-fuer-passagier-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesgesetz-ueber-die-agentur-fuer-passagier-und.md)
 
 ## § 1 Bundesgesetz über die Agentur für Passagier- und Fahrgastrechte
 **Zweck**

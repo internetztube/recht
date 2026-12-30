@@ -1,6 +1,6 @@
 # Aufgaben und Organisation des auswärtigen Dienstes – Statut
 
-Federal act, first published BGBl. I Nr. 129/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001572) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufgaben-und-organisation-des-auswaertigen.md)
+Federal act, first published BGBl. I Nr. 129/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001572) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufgaben-und-organisation-des-auswaertigen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufgaben-und-organisation-des-auswaertigen.md)
 
 Open the part you need:
 

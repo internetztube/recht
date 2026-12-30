@@ -1,6 +1,6 @@
 # Anerkennung der Anhänger des Buddhismus als Religionsgesellschaft
 
-Ordinance, first published BGBl. Nr. 72/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009525) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anerkennung-der-anhaenger-des-buddhismus-als.md)
+Ordinance, first published BGBl. Nr. 72/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009525) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-anhaenger-des-buddhismus-als.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anerkennung-der-anhaenger-des-buddhismus-als.md)
 
 ## Art. 1 Anerkennung der Anhänger des Buddhismus als Religionsgesellschaft
 Die Anerkennung der Anhänger des Buddhismus als Religionsgesellschaft unter der Bezeichnung „Österreichische Buddhistische Religionsgesellschaft“ wird hiemit ausgesprochen.

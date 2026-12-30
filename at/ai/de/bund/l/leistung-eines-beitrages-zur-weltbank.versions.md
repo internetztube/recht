@@ -1,0 +1,10 @@
+# Leistung eines Beitrages zur Weltbank-Konsultativgruppe für internationale landwirtschaftliche Forschung (CGIAR): earlier versions
+
+[Leistung eines Beitrages zur Weltbank-Konsultativgruppe für internationale landwirtschaftliche Forschung (CGIAR), version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistung-eines-beitrages-zur-weltbank.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004429&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1985-11-29 (BGBl. Nr. 486/1985): [Leistung eines Beitrages zur Weltbank-Konsultativgruppe für internationale landwirtschaftliche Forschung (CGIAR) as it stood](https://raw.githubusercontent.com/internetztube/recht/ab8edf37caebf234cbaf520ac1488600bb268064/at/law/de/bund/l/leistung-eines-beitrages-zur-weltbank.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

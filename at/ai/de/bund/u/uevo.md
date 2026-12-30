@@ -1,6 +1,6 @@
 # Überwachungsverordnung (ÜVO)
 
-Ordinance, first published BGBl. II Nr. 418/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001655) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uevo.md)
+Ordinance, first published BGBl. II Nr. 418/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001655) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uevo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uevo.md)
 
 ## § 1 ÜVO
 **Geltungsbereich**
@@ -20,7 +20,7 @@ Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 Version since 2019-04-02 (BGBl. II Nr. 4/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211362)
 Decisions (2 of 2):
 - [OGH 12Os93/14i](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2015/03/JJT_20150305_OGH0002_0120OS00093_14I0000_000.md) 2015-03-05 [before current version]: ErläutRV 1074 BlgNR 24. GP 14 und 24; § 2 Z 2 ÜVO idF BGBl II 418/2001 und BGBl II 559/2003]).
-- [OGH 11Os57/05z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/07/JJT_20050726_OGH0002_0110OS00057_05Z0000_000.md) 2005-07-26 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in MR 2005,352 (Daum) = Jus-Extra OGH-St 3801 = Jus-Extra OGH-St 3802 = Jus-Extra OGH-St 3805 = ÖJZ-LSK 2005/228 = EvBl 2005/176 S 847 - EvBl 2005,847 = RZ 2006,47 EÜ36, 37 - RZ … | cites: Der Begriff des „Teilnehmeranschlusses" wird in § 149a Abs 1 Z 3 StPO - angelehnt an § 2 Z 2 ÜVO (Überwachungsverordnung, eine Ausführungsverordnung nach dem TKG) - definiert: Dies ist die Adresse, welche die technische Einrichtung, die Ursprung oder Ziel einer Telekommunikation ist, kennzeichnet.
+- [OGH 11Os57/05z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/07/JJT_20050726_OGH0002_0110OS00057_05Z0000_000.md) 2005-07-26 [before current version]: Kennung XPUBL - XBEITR Diese Entscheidung wurde veröffentlicht in MR 2005,352 (Daum) = Jus-Extra OGH-St 3801 = Jus-Extra OGH-St 3802 = Jus-Extra OGH-St 3805 = ÖJZ-LSK 2005/228 = … | cites: Der Begriff des „Teilnehmeranschlusses" wird in § 149a Abs 1 Z 3 StPO - angelehnt an § 2 Z 2 ÜVO (Überwachungsverordnung, eine Ausführungsverordnung nach dem TKG) - definiert: Dies ist die Adresse, welche die technische Einrichtung, die …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=%C3%9CVO%20%C2%A72)
 
 ## § 3 ÜVO
@@ -50,7 +50,7 @@ Decisions (2 of 2):
 - 3. Fälle, in denen für den zu überwachenden Teilnehmeranschluss mehrere Telekommunikationsverbindungen gleichzeitig bestehen.
 Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40025340)
 Decisions (1 of 1):
-- [VfGH G37/02 ua, V42/02 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2003/02/JFT_09969773_02G00037_00.md) 2003-02-27: Zulässigkeit der Individualanträge von Mobilfunkund Festnetzbetreibern auf Aufhebung der im Telekommunikationsgesetz normierten Verpflichtung zur kostenlosen Bereitstellung von Einrichtungen zur Überwachung des Fernmeldeverkehrs nach den Be … | cites: … r von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits Telekommunikationsdienste erbracht werden (was auf die Antragstellerin zutrifft), die Verpflichtungen gemäß §§3 und 4 ÜVO unverzüglich, spätestens jedoch sechs Monate nach Inkrafttreten dieser Verordnung zu erfüllen.
+- [VfGH G37/02 ua, V42/02 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2003/02/JFT_09969773_02G00037_00.md) 2003-02-27: Zulässigkeit der Individualanträge von Mobilfunkund Festnetzbetreibern auf Aufhebung der im Telekommunikationsgesetz normierten Verpflichtung zur kostenlosen Bereitstellung von … | cites: … r von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits Telekommunikationsdienste erbracht werden (was auf die Antragstellerin zutrifft), die Verpflichtungen gemäß §§3 und 4 ÜVO …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=%C3%9CVO%20%C2%A73)
 
 ## § 4 ÜVO
@@ -66,7 +66,7 @@ Decisions (1 of 1):
 (5) Betreiber haben in ihren Anlagen die Funktionen bereitzuhalten, die sicherstellen, dass Überwachungsmaßnahmen so durchgeführt werden können, dass sie weder von den an der Telekommunikation Beteiligten noch von Dritten feststellbar ist. Insbesondere dürfen die Betriebsmöglichkeiten des zu überwachenden Teilnehmeranschlusses durch die Überwachungsmaßnahme nicht verändert werden.
 Version since 2019-04-02 (BGBl. II Nr. 4/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211363)
 Decisions (1 of 1):
-- [VfGH G37/02 ua, V42/02 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2003/02/JFT_09969773_02G00037_00.md) 2003-02-27 [before current version]: Zulässigkeit der Individualanträge von Mobilfunkund Festnetzbetreibern auf Aufhebung der im Telekommunikationsgesetz normierten Verpflichtung zur kostenlosen Bereitstellung von Einrichtungen zur Überwachung des Fernmeldeverkehrs nach den Be … | cites: … r von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits Telekommunikationsdienste erbracht werden (was auf die Antragstellerin zutrifft), die Verpflichtungen gemäß §§3 und 4 ÜVO unverzüglich, spätestens jedoch sechs Monate nach Inkrafttreten dieser Verordnung zu erfüllen.
+- [VfGH G37/02 ua, V42/02 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2003/02/JFT_09969773_02G00037_00.md) 2003-02-27 [before current version]: Zulässigkeit der Individualanträge von Mobilfunkund Festnetzbetreibern auf Aufhebung der im Telekommunikationsgesetz normierten Verpflichtung zur kostenlosen Bereitstellung von … | cites: … r von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits Telekommunikationsdienste erbracht werden (was auf die Antragstellerin zutrifft), die Verpflichtungen gemäß §§3 und 4 ÜVO …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=%C3%9CVO%20%C2%A74)
 
 ## § 5 ÜVO
@@ -83,7 +83,7 @@ Version since 2001-12-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (5) § 2 Z 3a und § 4 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 4/2019 treten drei Monate nach deren Kundmachung in Kraft.
 Version since 2019-01-03 (BGBl. II Nr. 4/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40211364)
 Decisions (1 of 1):
-- [VfGH G37/02 ua, V42/02 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2003/02/JFT_09969773_02G00037_00.md) 2003-02-27 [before current version]: Zulässigkeit der Individualanträge von Mobilfunkund Festnetzbetreibern auf Aufhebung der im Telekommunikationsgesetz normierten Verpflichtung zur kostenlosen Bereitstellung von Einrichtungen zur Überwachung des Fernmeldeverkehrs nach den Be … | cites: Einer näheren Auseinandersetzung bedarf in diesem Zusammenhang aber der mit 'Zeitlicher Geltungsbereich' überschriebene §6 ÜVO: Gemäß §6 Abs2 ÜVO haben Betreiber von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits Telekommunikationsdienste erbracht werden (was auf die Antragstellerin zutrifft), die Verpflichtungen gemäß §§3 un …
+- [VfGH G37/02 ua, V42/02 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2003/02/JFT_09969773_02G00037_00.md) 2003-02-27 [before current version]: Zulässigkeit der Individualanträge von Mobilfunkund Festnetzbetreibern auf Aufhebung der im Telekommunikationsgesetz normierten Verpflichtung zur kostenlosen Bereitstellung von … | cites: Einer näheren Auseinandersetzung bedarf in diesem Zusammenhang aber der mit 'Zeitlicher Geltungsbereich' überschriebene §6 ÜVO: Gemäß §6 Abs2 ÜVO haben Betreiber von Telekommunikationseinrichtungen, mittels derer zum Zeitpunkt des …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=%C3%9CVO%20%C2%A76)
 
 ---

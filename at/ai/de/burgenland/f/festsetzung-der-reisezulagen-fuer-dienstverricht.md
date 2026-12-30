@@ -1,6 +1,6 @@
 # Festsetzung der Reisezulagen für Dienstverrichtungen im Ausland (FESTSETZUNG-DER-REISEZULAGEN-FUER-DIENSTVERRICHT)
 
-State law, first published LGBl. Nr. 35/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000135) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festsetzung-der-reisezulagen-fuer-dienstverricht.md)
+State law, first published LGBl. Nr. 35/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000135) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festsetzung-der-reisezulagen-fuer-dienstverricht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festsetzung-der-reisezulagen-fuer-dienstverricht.md)
 
 ## § 1 FESTSETZUNG-DER-REISEZULAGEN-FUER-DIENSTVERRICHT
 **§ 1**

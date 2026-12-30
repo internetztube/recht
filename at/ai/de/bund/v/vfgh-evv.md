@@ -1,6 +1,6 @@
 # VfGH-elektronischer Verkehr-Verordnung (VfGH-EVV)
 
-Ordinance, first published BGBl. II Nr. 82/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008352) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-evv.md)
+Ordinance, first published BGBl. II Nr. 82/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008352) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-evv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-evv.md)
 
 ## § 1 VfGH-EVV
 **Elektronische Einbringung von Schriftsätzen und von Beilagen zu Schriftsätzen**
@@ -17,10 +17,10 @@ E-Mail ist keine zulässige Form der elektronischen Einbringung von Schriftsätz
 (5) Schriftsätze und Beilagen zu Schriftsätzen, die im Wege des elektronischen Rechtsverkehrs (Abs. 1 Z 1) eingebracht werden, haben den Anschriftcode des Einbringers zu enthalten. § 8 ERV 2021 findet sinngemäß Anwendung.
 Version since 2022-03-22 (BGBl. II Nr. 117/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40242987)
 Decisions (4 of 4):
-- [VfGH DS1/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/08/JFT_20250812_25DS00001_00.md) 2025-08-12: Abweisung einer Beschwerde betreffend die verpflichtende Verwendung des Web-basierten Elektronischen Rechtsverkehrs (Web-ERV) zur Einbringung von Schriftsätzen in Verfahren vor dem VfGH; Zuständigkeit des VfGH – und nicht der Datenschutzbeh …
+- [VfGH DS1/2025](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/08/JFT_20250812_25DS00001_00.md) 2025-08-12: Abweisung einer Beschwerde betreffend die verpflichtende Verwendung des Web-basierten Elektronischen Rechtsverkehrs (Web-ERV) zur Einbringung von Schriftsätzen in Verfahren vor …
 - [VfGH E2314/2023](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2023/11/JFT_20231128_23E02314_00.md) 2023-11-28: Abweisung eines Antrags auf Wiedereinsetzung in den vorigen Stand; Sorgfaltspflichtverletzung mangels Überprüfung der elektronischen Versendung der Eingabe
-- [VfGH E644/2019](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2019/06/JFT_20190611_19E00644_00.md) 2019-06-11 [before current version]: Zurückweisung eines Verfahrenshilfeantrags wegen Nichterfüllung des Verbesserungsauftrages; keine zulässige elektronische Einbringung durch Vorlage der angefochtenen Entscheidung mittels einer CD
-- [VfGH B648/2013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2014/09/JFT_20140918_13B00648_00.md) 2014-09-18 [before current version]: Zurückweisung des Antrags auf Ersatz von Barauslagen für den als Verfahrenshelfer einschreitenden Rechtsanwalt wegen Versäumung der Frist zur elektronischen Einbringung des Antrags und Vorlage von Belegen
+- [VfGH E644/2019](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2019/06/JFT_20190611_19E00644_00.md) 2019-06-11 [before current version]: Zurückweisung eines Verfahrenshilfeantrags wegen Nichterfüllung des Verbesserungsauftrages; keine zulässige elektronische Einbringung durch Vorlage der angefochtenen Entscheidung …
+- [VfGH B648/2013](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2014/09/JFT_20140918_13B00648_00.md) 2014-09-18 [before current version]: Zurückweisung des Antrags auf Ersatz von Barauslagen für den als Verfahrenshelfer einschreitenden Rechtsanwalt wegen Versäumung der Frist zur elektronischen Einbringung des …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VfGH-EVV%20%C2%A71)
 
 ## § 2 VfGH-EVV

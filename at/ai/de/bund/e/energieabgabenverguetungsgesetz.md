@@ -1,6 +1,6 @@
 # Energieabgabenvergütungsgesetz
 
-Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005029) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/energieabgabenverguetungsgesetz.md)
+Federal act, first published BGBl. Nr. 201/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005029) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/energieabgabenverguetungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/energieabgabenverguetungsgesetz.md)
 
 ## § 1 Energieabgabenvergütungsgesetz
 § 1. (1) Die entrichteten Energieabgaben auf die in Abs. 3 genannten Energieträger sind für ein Kalenderjahr (Wirtschaftsjahr) auf Antrag insoweit zu vergüten, als sie (insgesamt) 0,5 % des Unterschiedsbetrages zwischen

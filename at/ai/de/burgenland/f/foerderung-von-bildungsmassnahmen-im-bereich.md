@@ -1,6 +1,6 @@
 # Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie Nachholen des Pflichtschulabschlusses für die Jahre 2015 bis 2017 (FOERDERUNG-VON-BILDUNGSMASSNAHMEN-IM-BEREICH)
 
-State law, first published LGBl. Nr. 15/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001018) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich.md)
+State law, first published LGBl. Nr. 15/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001018) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/foerderung-von-bildungsmassnahmen-im-bereich.md)
 
 Open the part you need:
 

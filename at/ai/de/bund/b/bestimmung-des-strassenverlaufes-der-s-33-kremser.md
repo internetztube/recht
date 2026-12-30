@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 33 Kremser Schnellstraße, Abschnitt Donaubrücke Traismauer, und der S 5 Stockerauer Schnellstraße, Knoten Jettsdorf, im Bereich der Gemeinden Traismauer, Krems, Gedersdorf, Grafenegg und Grafenwörth
 
-Ordinance, first published BGBl. II Nr. 390/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005030) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-33-kremser.md)
+Ordinance, first published BGBl. II Nr. 390/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005030) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-33-kremser.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-33-kremser.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 33 Kremser Schnellstraße, Abschnitt Donaubrücke Traismauer, und der S 5 Stockerauer Schnellstraße, Knoten Jettsdorf, im Bereich der Gemeinden Traismauer, Krems, Gedersdorf, Grafenegg und Grafenwörth
 Der Abschnitt Donaubrücke Traismauer der S 33 Kremser Schnellstraße und der Knoten Jettsdorf im Zuge der S 5 Stockerauer Schnellstraße werden im Bereich der Gemeinden Traismauer, Krems, Gedersdorf, Grafenegg und Grafenwörth wie folgt bestimmt:

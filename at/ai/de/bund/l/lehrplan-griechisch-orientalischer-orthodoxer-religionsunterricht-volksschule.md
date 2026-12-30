@@ -1,6 +1,6 @@
 # Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht Volksschule
 
-Notice, first published BGBl. II Nr. 248/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005887) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht-volksschule.md)
+Notice, first published BGBl. II Nr. 248/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005887) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht-volksschule.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-griechisch-orientalischer-orthodoxer-religionsunterricht-volksschule.md)
 
 ## Art. 1 Lehrplan – griechisch-orientalischer (orthodoxer) Religionsunterricht Volksschule
 Der in der Anlage wiedergegebene Lehrplan für den griechisch-orientalischen (orthodoxen) Religionsunterricht an der Volksschule (Grundschule) wurde von der griechisch-orientalischen Kirche in Österreich erlassen und wird mit Wirksamkeit vom 1. September 2008 gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.

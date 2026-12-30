@@ -1,6 +1,6 @@
 # Genossenschaftsinsolvenzgesetz (GenIG)
 
-Federal act, first published RGBl. Nr. 105/1918. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001739) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genig.md)
+Federal act, first published RGBl. Nr. 105/1918. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001739) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genig.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genig.md)
 
 ## § 1 GenIG
 **§ 1.**

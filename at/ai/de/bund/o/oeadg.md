@@ -1,6 +1,6 @@
 # OeAD-Gesetz (OeADG)
 
-Federal act, first published BGBl. I Nr. 99/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005873) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oeadg.md)
+Federal act, first published BGBl. I Nr. 99/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005873) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeadg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oeadg.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Feststellung der Gesetzwidrigkeit der Verordnung der Gesundheitsplanungs GmbH zur Verbindlichmachung von Teilen des Österreichischen Strukturplans Gesundheit 2017 und der ÖSG VO 2018, soweit sie als Verordnungen des Bundes in Geltung standen
 
-Notice, first published BGBl. II Nr. 336/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012007) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/feststellung-der-gesetzwidrigkeit-der-verordnung.md)
+Notice, first published BGBl. II Nr. 336/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012007) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/feststellung-der-gesetzwidrigkeit-der-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/feststellung-der-gesetzwidrigkeit-der-verordnung.md)
 
 ## Art. 1 Feststellung der Gesetzwidrigkeit der Verordnung der Gesundheitsplanungs GmbH zur Verbindlichmachung von Teilen des Österreichischen Strukturplans Gesundheit 2017 und der ÖSG VO 2018, soweit sie als Verordnungen des Bundes in Geltung standen
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 30. Juni 2022, G 334-341/2021-29, V 265/2021-29, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 19. August 2022, zu Recht erkannt:

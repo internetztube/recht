@@ -1,6 +1,6 @@
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen, Abänderung (ERKLAERUNG-VON-STRASSEN-ALS-EISENBAHNZUFAHRTSSTR-0782)
 
-State law, first published LGBl. Nr. 15/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000782) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr-0782.md)
+State law, first published LGBl. Nr. 15/1959. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000782) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr-0782.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erklaerung-von-strassen-als-eisenbahnzufahrtsstr-0782.md)
 
 ## Art. 1 ERKLAERUNG-VON-STRASSEN-ALS-EISENBAHNZUFAHRTSSTR-0782
 Der Abschnitt E. Ziffer 7 der Verordnung der Burgenländischen Landesregierung vom 15. Oktober 1934, LGBl. II Nr. 3, hat zu lauten:

@@ -1,6 +1,6 @@
 # Beantwortung der in BGBl. I Nr. 55/2020 kundgemachten Rechtsfragen gemäß § 38a des Verwaltungsgerichtshofgesetzes 1985
 
-Notice, first published BGBl. II Nr. 105/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011847) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beantwortung-der-in-bgbl-i-nr-55-2020.md)
+Notice, first published BGBl. II Nr. 105/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011847) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beantwortung-der-in-bgbl-i-nr-55-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beantwortung-der-in-bgbl-i-nr-55-2020.md)
 
 ## Art. 1 Beantwortung der in BGBl. I Nr. 55/2020 kundgemachten Rechtsfragen gemäß § 38a des Verwaltungsgerichtshofgesetzes 1985
 Der Verwaltungsgerichtshof hat mit Erkenntnis vom 10. Dezember 2021, Zl. Ra 2020/17/0013-26, dem Bundeskanzler zugestellt am 20. Jänner 2022, in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a VwGG zu Recht erkannt:

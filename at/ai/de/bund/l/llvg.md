@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz (LLVG)
 
-Federal act, first published BGBl. Nr. 244/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008235) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/llvg.md)
+Federal act, first published BGBl. Nr. 244/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008235) · [earlier versions (90)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/llvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/llvg.md)
 
 Open the part you need:
 

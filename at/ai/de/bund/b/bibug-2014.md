@@ -1,6 +1,6 @@
 # Bilanzbuchhaltungsgesetz 2014 (BiBuG 2014)
 
-Federal act, first published BGBl. I Nr. 191/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008571) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bibug-2014.md)
+Federal act, first published BGBl. I Nr. 191/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008571) · [earlier versions (28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bibug-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bibug-2014.md)
 
 Open the part you need:
 

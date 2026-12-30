@@ -1,6 +1,6 @@
 # Fahrradverordnung
 
-Ordinance, first published BGBl. II Nr. 146/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001272) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrradverordnung.md)
+Ordinance, first published BGBl. II Nr. 146/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001272) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrradverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrradverordnung.md)
 
 ## § 1 Fahrradverordnung
 **Allgemeines**

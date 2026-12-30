@@ -1,6 +1,6 @@
 # Fischereigesetz 1949 (FISCHEREIGESETZ-1949)
 
-State law, first published LGBl. Nr. 1/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000019) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/fischereigesetz-1949.md)
+State law, first published LGBl. Nr. 1/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000019) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fischereigesetz-1949.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/fischereigesetz-1949.md)
 
 ## Art. 1 FISCHEREIGESETZ-1949
 **Artikel I**

@@ -1,6 +1,6 @@
 # DAC-Verordnung „Neusiedlersee“
 
-Ordinance, first published BGBl. II Nr. 431/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011293) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-neusiedlersee.md)
+Ordinance, first published BGBl. II Nr. 431/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011293) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-neusiedlersee.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-neusiedlersee.md)
 
 ## § 1 DAC-Verordnung „Neusiedlersee“
 § 1. Der politische Bezirk Neusiedl am See, mit Ausnahme der Gemeinden Winden und Jois, bildet das Weinbaugebiet Neusiedlersee.

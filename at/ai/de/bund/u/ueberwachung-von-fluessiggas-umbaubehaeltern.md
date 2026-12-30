@@ -1,6 +1,6 @@
 # Überwachung von Flüssiggas-Umbaubehältern
 
-Federal act, first published BGBl. II Nr. 136/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007801) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/ueberwachung-von-fluessiggas-umbaubehaeltern.md)
+Federal act, first published BGBl. II Nr. 136/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007801) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ueberwachung-von-fluessiggas-umbaubehaeltern.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/ueberwachung-von-fluessiggas-umbaubehaeltern.md)
 
 ## § 1 Überwachung von Flüssiggas-Umbaubehältern
 **Geltungsbereich**

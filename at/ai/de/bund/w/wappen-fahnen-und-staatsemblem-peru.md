@@ -1,6 +1,6 @@
 # Wappen, Fahnen und Staatsemblem - Peru
 
-Notice, first published BGBl. II Nr. 2/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007622) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wappen-fahnen-und-staatsemblem-peru.md)
+Notice, first published BGBl. II Nr. 2/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007622) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wappen-fahnen-und-staatsemblem-peru.md)
 
 ## § 0 Wappen, Fahnen und Staatsemblem - Peru
 *No text in this corpus, open it in RIS.*

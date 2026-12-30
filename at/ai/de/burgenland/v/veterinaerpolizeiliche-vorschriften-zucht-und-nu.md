@@ -1,6 +1,6 @@
 # Veterinärpolizeiliche Vorschriften, Zucht- und Nutzrinder (VETERINAERPOLIZEILICHE-VORSCHRIFTEN-ZUCHT-UND-NU)
 
-State law, first published LGBl. Nr. 32/1936. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000014) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/veterinaerpolizeiliche-vorschriften-zucht-und-nu.md)
+State law, first published LGBl. Nr. 32/1936. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000014) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/veterinaerpolizeiliche-vorschriften-zucht-und-nu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/veterinaerpolizeiliche-vorschriften-zucht-und-nu.md)
 
 ## § 1 VETERINAERPOLIZEILICHE-VORSCHRIFTEN-ZUCHT-UND-NU
 I. Der gewerbsmäßige Handel mit Zucht- und Nutzrindern darf unbeschadet der gewerblichen Vorschriften nur auf Märkten und in solchen Handelsstätten stattfinden, welche von der zuständigen Bezirksverwaltungsbehörde in veterinär- und sanitätspolizeilicher Hinsicht hiezu geeignet befunden werden; es ist jedoch zufällig, daß aus solchen Handelsstätten und von Märkten Nutz- und Zuchtrinder seitens des Händlers über Bestellung den Käufern zum Zwecke des Kaufes zugeführt werden. Die Handelsstätten für Zucht- und Nutzrindern unterliegen der amtstierärztlichen Aufsicht und Kontrolle.

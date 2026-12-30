@@ -1,6 +1,6 @@
 # Berechtigung zur Abfrage von Daten aus der Gesamtevidenz der Schülerinnen und Schüler
 
-Ordinance, first published BGBl. II Nr. 244/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011557) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/berechtigung-zur-abfrage-von-daten-aus-der.md)
+Ordinance, first published BGBl. II Nr. 244/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011557) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berechtigung-zur-abfrage-von-daten-aus-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/berechtigung-zur-abfrage-von-daten-aus-der.md)
 
 ## § 1 Berechtigung zur Abfrage von Daten aus der Gesamtevidenz der Schülerinnen und Schüler
 **1. Abschnitt**

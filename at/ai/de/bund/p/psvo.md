@@ -1,6 +1,6 @@
 # Personalstellenverordnung (PSVO)
 
-Ordinance, first published BGBl. II Nr. 153/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009161) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/psvo.md)
+Ordinance, first published BGBl. II Nr. 153/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009161) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/psvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/psvo.md)
 
 ## § 2 PSVO
 § 2. Nachgeordnete Personalstelle ist im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie das Österreichische Patentamt.

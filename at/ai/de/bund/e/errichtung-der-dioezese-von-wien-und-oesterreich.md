@@ -1,6 +1,6 @@
 # Errichtung der Diözese von Wien und Österreich der Russischen Orthodoxen Kirche (Moskauer Patriarchat)
 
-Notice, first published BGBl. II Nr. 54/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007721) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-der-dioezese-von-wien-und-oesterreich.md)
+Notice, first published BGBl. II Nr. 54/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007721) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-der-dioezese-von-wien-und-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-der-dioezese-von-wien-und-oesterreich.md)
 
 ## Art. 1 Errichtung der Diözese von Wien und Österreich der Russischen Orthodoxen Kirche (Moskauer Patriarchat)
 Die Russisch Orthodoxe Kirche (Moskauer Patriarchat), vertreten durch den Leiter des Amtes des Moskauer Patriarchates für die Einrichtungen im Ausland, Erzbischof von Egor’evsk Mark, hat gemäß § 3a Orthodoxengesetz 1967 den Antrag gestellt, die Errichtung der Diözese der Russischen Orthodoxen Kirche (Moskauer Patriarchat) von Wien und Österreich kundzumachen.

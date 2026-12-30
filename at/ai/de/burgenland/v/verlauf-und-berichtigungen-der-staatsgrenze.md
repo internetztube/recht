@@ -1,6 +1,6 @@
 # Verlauf und Berichtigungen der Staatsgrenze (VERLAUF-UND-BERICHTIGUNGEN-DER-STAATSGRENZE)
 
-State law, first published LGBl. Nr. 63/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000234) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlauf-und-berichtigungen-der-staatsgrenze.md)
+State law, first published LGBl. Nr. 63/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000234) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlauf-und-berichtigungen-der-staatsgrenze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlauf-und-berichtigungen-der-staatsgrenze.md)
 
 ## § 1 VERLAUF-UND-BERICHTIGUNGEN-DER-STAATSGRENZE
 **§ 1**

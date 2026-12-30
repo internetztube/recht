@@ -1,0 +1,10 @@
+# Eignungskriterien für Netze zur Stareabwehr: earlier versions
+
+[EIGNUNGSKRITERIEN-FUER-NETZE-ZUR-STAREABWEHR, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eignungskriterien-fuer-netze-zur-stareabwehr.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000693&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2008-08-01 (LGBl. Nr. 72/2008): [EIGNUNGSKRITERIEN-FUER-NETZE-ZUR-STAREABWEHR as it stood](https://raw.githubusercontent.com/internetztube/recht/39e833796c46d0c539c403937ede8657c3d5170f/at/law/de/burgenland/e/eignungskriterien-fuer-netze-zur-stareabwehr.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

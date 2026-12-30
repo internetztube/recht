@@ -1,6 +1,6 @@
 # Aufteilung des Vermögens der Betriebskrankenkasse der Wiener Verkehrsbetriebe (BKKWVB-VO)
 
-Ordinance, first published BGBl. II Nr. 355/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010816) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bkkwvb-vo.md)
+Ordinance, first published BGBl. II Nr. 355/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010816) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bkkwvb-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bkkwvb-vo.md)
 
 ## § 1 BKKWVB-VO
 § 1. Die Betriebskrankenkasse der Wiener Verkehrsbetriebe wird mit Wirksamkeit ab 1. Jänner 2020 aufgelöst. Die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau (BVAEB) übernimmt im Rahmen ihrer gesetzlich festgelegten Zuständigkeit für die Abwicklung der Betriebskrankenkasse der Wiener Verkehrsbetriebe das zum Stichtag 31. Dezember 2019 vorhandene Vermögen und die zum 1. Jänner 2020 bestehenden Verbindlichkeiten der Betriebskrankenkasse bis zur nach § 2 vorgesehenen Vermögensteilung zunächst zur Gänze.

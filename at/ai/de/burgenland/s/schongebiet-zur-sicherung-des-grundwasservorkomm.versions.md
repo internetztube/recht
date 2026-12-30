@@ -1,0 +1,10 @@
+# Schongebiet zur Sicherung des Grundwasservorkommens, Windener Quelle: earlier versions
+
+[SCHONGEBIET-ZUR-SICHERUNG-DES-GRUNDWASSERVORKOMM, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebiet-zur-sicherung-des-grundwasservorkomm.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000129&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1978-01-24 (LGBl. Nr. 4/1978): [SCHONGEBIET-ZUR-SICHERUNG-DES-GRUNDWASSERVORKOMM as it stood](https://raw.githubusercontent.com/internetztube/recht/f5f32c04fe16be016f5231b75f4653a63f972f2a/at/law/de/burgenland/s/schongebiet-zur-sicherung-des-grundwasservorkomm.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

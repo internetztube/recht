@@ -1,6 +1,6 @@
 # Erstellung von Indizes der Preisentwicklung in der Wirtschaft
 
-Ordinance, first published BGBl. II Nr. 147/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005364) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erstellung-von-indizes-der-preisentwicklung-in-der.md)
+Ordinance, first published BGBl. II Nr. 147/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005364) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erstellung-von-indizes-der-preisentwicklung-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erstellung-von-indizes-der-preisentwicklung-in-der.md)
 
 Open the part you need:
 

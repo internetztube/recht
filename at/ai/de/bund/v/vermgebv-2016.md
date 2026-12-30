@@ -1,6 +1,6 @@
 # Vermessungsgebührenverordnung 2016 (VermGebV 2016)
 
-Ordinance, first published BGBl. II Nr. 320/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermgebv-2016.md)
+Ordinance, first published BGBl. II Nr. 320/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009684) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermgebv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermgebv-2016.md)
 
 ## § 1 VermGebV 2016
 § 1. Für die Ausstellung von Auszügen gemäß § 47 Abs. 2 Z 2 des Vermessungsgesetzes (VermG), BGBl. Nr. 306/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 sowie für Amtshandlungen und Beurkundungen gemäß § 47 Abs. 2 Z 3 VermG sind folgende Bauschbeträge als besondere Verwaltungsabgaben zu entrichten:

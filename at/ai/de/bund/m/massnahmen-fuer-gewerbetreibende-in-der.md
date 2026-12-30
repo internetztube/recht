@@ -1,6 +1,6 @@
 # Maßnahmen für Gewerbetreibende in der Personenbetreuung zur Vermeidung einer Gefährdung von Leben oder Gesundheit
 
-Ordinance, first published BGBl. II Nr. 152/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005370) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/massnahmen-fuer-gewerbetreibende-in-der.md)
+Ordinance, first published BGBl. II Nr. 152/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005370) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/massnahmen-fuer-gewerbetreibende-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/massnahmen-fuer-gewerbetreibende-in-der.md)
 
 ## § 1 Maßnahmen für Gewerbetreibende in der Personenbetreuung zur Vermeidung einer Gefährdung von Leben oder Gesundheit
 § 1. (1) Gewerbetreibende haben bei der Erbringung von Dienstleistungen in der Personenbetreuung für eine Vermeidung der Gefährdung von Gesundheit und Leben der zu betreuenden Person Sorge zu tragen.

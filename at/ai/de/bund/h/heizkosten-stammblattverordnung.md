@@ -1,6 +1,6 @@
 # Heizkosten-Stammblattverordnung
 
-Ordinance, first published BGBl. Nr. 905/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007580) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heizkosten-stammblattverordnung.md)
+Ordinance, first published BGBl. Nr. 905/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007580) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heizkosten-stammblattverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heizkosten-stammblattverordnung.md)
 
 ## § 1 Heizkosten-Stammblattverordnung
 § 1. Die Stammblätter nach § 8 Abs. 1 des Heizkostenabrechnungsgesetzes sind von den Wärmeabgebern gemäß den Anlagen A und B zu führen.

@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012555.md) (3 provisions)
 
-Ordinance, first published BGBl. II Nr. 217/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012553) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012553.md)
+Ordinance, first published BGBl. II Nr. 217/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012553) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012553.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012553.md)
 
 ## § 1 Festsetzung eines Zuschlags zu den im Gerichtskommissionstarifgesetz angeführten festen Gebührenbeträgen
 § 1. (1) Zu den im Gerichtskommissionstarifgesetz, in der Fassung der Verordnungen des Bundesministers für Justiz BGBl. Nr. 603/1978, BGBl. Nr. 100/1985 und BGBl. II Nr. 148/1997, angeführten festen Gebührenbeträgen wird ein Zuschlag von 20 vH festgesetzt.

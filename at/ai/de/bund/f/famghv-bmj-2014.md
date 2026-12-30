@@ -1,6 +1,6 @@
 # Anordnung für welche Bezirksgerichte die Familiengerichtshilfe eingerichtet ist (FamGHV-BMJ 2014)
 
-Ordinance, first published BGBl. II Nr. 122/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008854) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/famghv-bmj-2014.md)
+Ordinance, first published BGBl. II Nr. 122/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008854) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/famghv-bmj-2014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/famghv-bmj-2014.md)
 
 ## § 1 FamGHV-BMJ 2014
 **Standorte**

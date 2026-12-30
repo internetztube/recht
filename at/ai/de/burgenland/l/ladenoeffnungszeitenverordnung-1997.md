@@ -1,6 +1,6 @@
 # Bgld. Ladenöffnungszeitenverordnung 1997 (LADENOEFFNUNGSZEITENVERORDNUNG-1997)
 
-State law, first published LGBl. Nr. 31/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000472) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/ladenoeffnungszeitenverordnung-1997.md)
+State law, first published LGBl. Nr. 31/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000472) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/ladenoeffnungszeitenverordnung-1997.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/ladenoeffnungszeitenverordnung-1997.md)
 
 ## § 1 LADENOEFFNUNGSZEITENVERORDNUNG-1997
 Sonderregelungen für bestimmte Gebiete

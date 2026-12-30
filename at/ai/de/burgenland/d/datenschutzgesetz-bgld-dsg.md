@@ -1,6 +1,6 @@
 # Burgenländisches Datenschutzgesetz - Bgld. DSG (DATENSCHUTZGESETZ-BGLD-DSG)
 
-State law, first published LGBl. Nr. 87/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000361) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/d/datenschutzgesetz-bgld-dsg.md)
+State law, first published LGBl. Nr. 87/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000361) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/d/datenschutzgesetz-bgld-dsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/d/datenschutzgesetz-bgld-dsg.md)
 
 ## § 1 DATENSCHUTZGESETZ-BGLD-DSG
 **§ 1**

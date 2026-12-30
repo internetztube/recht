@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 63 Steinamangerer Straße – Baulos „Großpetersdorf-Dürnbach (2. Teil)“ im Bereich der Gemeinden Schachendorf und Weiden bei Rechnitz
 
-Ordinance, first published BGBl. II Nr. 39/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001114) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-63.md)
+Ordinance, first published BGBl. II Nr. 39/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001114) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-63.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-63.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 63 Steinamangerer Straße – Baulos „Großpetersdorf-Dürnbach (2. Teil)“ im Bereich der Gemeinden Schachendorf und Weiden bei Rechnitz
 Der Straßenverlauf eines Abschnittes der B 63 Steinamangerer Straße wird im Bereich der Gemeinden Schachendorf und Weiden bei Rechnitz wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Ausstellung von Dienstausweisen, die die Anforderungen des § 60 Abs. 2a BDG nicht erfüllen
 
-Ordinance, first published BGBl. II Nr. 250/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009981) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausstellung-von-dienstausweisen-die-die.md)
+Ordinance, first published BGBl. II Nr. 250/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009981) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausstellung-von-dienstausweisen-die-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausstellung-von-dienstausweisen-die-die.md)
 
 ## Art. 1 Ausstellung von Dienstausweisen, die die Anforderungen des § 60 Abs. 2a BDG nicht erfüllen
 Für Bedienstete folgender Ressorts können Dienstausweise in Abweichung von § 233a Abs. 1 BDG 1979 noch bis 31. Dezember 2021 ausgestellt werden:

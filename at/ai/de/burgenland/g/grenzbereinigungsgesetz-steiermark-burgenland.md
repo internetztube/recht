@@ -1,6 +1,6 @@
 # Grenzbereinigungsgesetz Steiermark-Burgenland (GRENZBEREINIGUNGSGESETZ-STEIERMARK-BURGENLAND)
 
-State law, first published LGBl. Nr. 66/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001289) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzbereinigungsgesetz-steiermark-burgenland.md)
+State law, first published LGBl. Nr. 66/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001289) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzbereinigungsgesetz-steiermark-burgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzbereinigungsgesetz-steiermark-burgenland.md)
 
 ## § 1 GRENZBEREINIGUNGSGESETZ-STEIERMARK-BURGENLAND
 **§ 1**

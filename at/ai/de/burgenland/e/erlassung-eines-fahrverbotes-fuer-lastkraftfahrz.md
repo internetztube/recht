@@ -1,6 +1,6 @@
 # Erlassung eines Fahrverbotes für Lastkraftfahrzeuge und Anhänger auf einer Teilstrecke der B 50 (ERLASSUNG-EINES-FAHRVERBOTES-FUER-LASTKRAFTFAHRZ)
 
-State law, first published LGBl. Nr. 21/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000486) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erlassung-eines-fahrverbotes-fuer-lastkraftfahrz.md)
+State law, first published LGBl. Nr. 21/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000486) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erlassung-eines-fahrverbotes-fuer-lastkraftfahrz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erlassung-eines-fahrverbotes-fuer-lastkraftfahrz.md)
 
 ## § 1 ERLASSUNG-EINES-FAHRVERBOTES-FUER-LASTKRAFTFAHRZ
 **§ 1**

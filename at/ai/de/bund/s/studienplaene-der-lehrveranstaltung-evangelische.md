@@ -1,6 +1,6 @@
 # Studienpläne der Lehrveranstaltung Evangelische Religionspädagogik
 
-Notice, first published BGBl. II Nr. 116/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000562) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienplaene-der-lehrveranstaltung-evangelische.md)
+Notice, first published BGBl. II Nr. 116/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000562) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienplaene-der-lehrveranstaltung-evangelische.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienplaene-der-lehrveranstaltung-evangelische.md)
 
 ## Art. 1 Studienpläne der Lehrveranstaltung Evangelische Religionspädagogik
 Die in den Anlagen A und B wiedergegebenen Studienpläne für die Lehrveranstaltung Evangelische Religionspädagogik und für die zusätzliche Lehrveranstaltung Evangelische Religionspädagogik an Pädagogischen Akademien wurden vom Evangelischen Oberkirchenrat A. und H. B. erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.

@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das reglementierte Gewerbe der Herstellung von Arzneimitteln und Giften und des Großhandels mit Arzneimitteln und Giften
 
-Ordinance, first published BGBl. II Nr. 128/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002556) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-reglementierte-gewerbe-der-herstellung-von-arzne.md)
+Ordinance, first published BGBl. II Nr. 128/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002556) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-reglementierte-gewerbe-der-herstellung-von-arzne.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-reglementierte-gewerbe-der-herstellung-von-arzne.md)
 
 ## § 1 Zugangsvoraussetzungen für das reglementierte Gewerbe der Herstellung von Arzneimitteln und Giften und des Großhandels mit Arzneimitteln und Giften
 **Zugangsvoraussetzungen**

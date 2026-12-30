@@ -1,6 +1,6 @@
 # Meldepflicht der innergemeinschaftlichen Lieferung neuer Fahrzeuge
 
-Ordinance, first published BGBl. II Nr. 308/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002775) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldepflicht-der-innergemeinschaftlichen-lieferung.md)
+Ordinance, first published BGBl. II Nr. 308/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002775) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldepflicht-der-innergemeinschaftlichen-lieferung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/meldepflicht-der-innergemeinschaftlichen-lieferung.md)
 
 ## § 1 Meldepflicht der innergemeinschaftlichen Lieferung neuer Fahrzeuge
 § 1. (1) Unternehmer (§ 2 UStG 1994) haben ihre innergemeinschaftlichen Lieferungen neuer Fahrzeuge im Sinne des Art. 1 UStG 1994 an Abnehmer ohne Umsatzsteuer-Identifikationsnummer nach amtlichem Vordruck zu melden.

@@ -1,6 +1,6 @@
 # Brand- und Unfallbekämpfungsvorschrift (BUV)
 
-State law, first published LGBl. Nr. 86/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000402) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/buv.md)
+State law, first published LGBl. Nr. 86/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000402) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/buv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/buv.md)
 
 ## § 1 BUV
 **1. ABSCHNITT**

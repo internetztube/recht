@@ -1,6 +1,6 @@
 # Gesamtheit der offenen Transiträume
 
-Notice, first published BGBl. II Nr. 32/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008780) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gesamtheit-der-offenen-transitraeume.md)
+Notice, first published BGBl. II Nr. 32/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008780) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gesamtheit-der-offenen-transitraeume.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gesamtheit-der-offenen-transitraeume.md)
 
 ## Art. 1 Gesamtheit der offenen Transiträume
 Offene Transiträume bestehen an folgenden Grenzübergangsstellen:

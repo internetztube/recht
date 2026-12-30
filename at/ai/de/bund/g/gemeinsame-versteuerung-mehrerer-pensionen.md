@@ -1,6 +1,6 @@
 # Gemeinsame Versteuerung mehrerer Pensionen
 
-Ordinance, first published BGBl. II Nr. 55/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gemeinsame-versteuerung-mehrerer-pensionen.md)
+Ordinance, first published BGBl. II Nr. 55/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001157) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gemeinsame-versteuerung-mehrerer-pensionen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gemeinsame-versteuerung-mehrerer-pensionen.md)
 
 ## § 1 Gemeinsame Versteuerung mehrerer Pensionen
 § 1. Eine gemeinsame Versteuerung ist vorzunehmen, wenn steuerpflichtige Bezüge im Sinne des § 2 gleichzeitig einer Person zufließen.

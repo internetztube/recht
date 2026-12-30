@@ -1,6 +1,6 @@
 # Studienstandortverordnung Universität Graz
 
-Ordinance, first published BGBl. II Nr. 323/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001493) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-graz.md)
+Ordinance, first published BGBl. II Nr. 323/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001493) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-universitaet-graz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-universitaet-graz.md)
 
 ## § 1 Studienstandortverordnung Universität Graz
 § 1. An der Universität Graz werden eingerichtet:

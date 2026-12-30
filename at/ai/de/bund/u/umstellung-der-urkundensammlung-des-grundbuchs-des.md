@@ -1,6 +1,6 @@
 # Umstellung der Urkundensammlung des Grundbuchs des Bezirksgerichtes St. Pölten
 
-Ordinance, first published BGBl. II Nr. 388/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004435) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umstellung-der-urkundensammlung-des-grundbuchs-des.md)
+Ordinance, first published BGBl. II Nr. 388/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004435) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umstellung-der-urkundensammlung-des-grundbuchs-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umstellung-der-urkundensammlung-des-grundbuchs-des.md)
 
 ## § 1 Umstellung der Urkundensammlung des Grundbuchs des Bezirksgerichtes St. Pölten
 § 1. Die Umstellung der Urkundensammlung des Grundbuchs des Bezirksgerichtes St. Pölten auf automationsunterstützte Datenverbarbeitung wird zzeinlangenden Grundbuchsanträgen vorgelegt werden.

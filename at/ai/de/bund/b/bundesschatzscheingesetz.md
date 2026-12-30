@@ -1,6 +1,6 @@
 # Bundesschatzscheingesetz
 
-Federal act, first published BGBl. Nr. 172/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesschatzscheingesetz.md)
+Federal act, first published BGBl. Nr. 172/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004684) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesschatzscheingesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesschatzscheingesetz.md)
 
 ## § 1 Bundesschatzscheingesetz
 § 1. (1) Die Bundesministerin oder der Bundesminister für Finanzen wird ermächtigt, zum Zwecke des Erlages der österreichischen Quoten zum Kapital bei internationalen Finanzinstitutionen, bei denen Österreich Mitglied ist, namens der Republik Österreich Bundesschatzscheine in elektronischer Form zu begeben.

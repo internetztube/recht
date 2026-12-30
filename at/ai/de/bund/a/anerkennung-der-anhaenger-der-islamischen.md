@@ -1,6 +1,6 @@
 # Anerkennung der Anhänger der Islamischen Alevitischen Glaubensgemeinschaft als Religionsgesellschaft
 
-Ordinance, first published BGBl. II Nr. 133/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anerkennung-der-anhaenger-der-islamischen.md)
+Ordinance, first published BGBl. II Nr. 133/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008416) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-anhaenger-der-islamischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anerkennung-der-anhaenger-der-islamischen.md)
 
 ## Art. 1 Anerkennung der Anhänger der Islamischen Alevitischen Glaubensgemeinschaft als Religionsgesellschaft
 Die Anerkennung der Anhänger der Islamischen Alevitischen Glaubensgemeinschaft als Religionsgesellschaft unter der Bezeichnung „Islamische Alevitische Glaubensgemeinschaft in Österreich“ wird hiermit ausgesprochen.

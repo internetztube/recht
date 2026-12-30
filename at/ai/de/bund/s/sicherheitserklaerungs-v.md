@@ -1,6 +1,6 @@
 # Sicherheitserklärungs-V
 
-Ordinance, first published BGBl. II Nr. 386/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012791) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitserklaerungs-v.md)
+Ordinance, first published BGBl. II Nr. 386/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012791) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitserklaerungs-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitserklaerungs-v.md)
 
 ## § 1 Sicherheitserklärungs-V
 § 1. Die Sicherheitserklärung einer neu in den Dienst aufzunehmenden Person an einer Einrichtung zur Betreuung, Erziehung oder Unterrichtung von Kindern und Jugendlichen ist nach dem Muster der Anlage abzugeben.

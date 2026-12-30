@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „80. Geburtstag von Leopold Figl“
 
-Federal act, first published BGBl. Nr. 468/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004366) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-80.md)
+Federal act, first published BGBl. Nr. 468/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004366) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-80.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-80.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „80. Geburtstag von Leopold Figl“
 § 1. Anläßlich der 80. Wiederkehr des Geburtstages von Leopold Figl werden ab dem 1. Oktober 1982 Scheidemünzen zu 500 Schilling ausgegeben.

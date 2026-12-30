@@ -1,6 +1,6 @@
 # Burgenländisches Gesundheitsfondsgesetz (Bgld. GFG)
 
-State law, first published LGBl. Nr. 6/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001161) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gfg.md)
+State law, first published LGBl. Nr. 6/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001161) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gfg.md)
 
 Open the part you need:
 

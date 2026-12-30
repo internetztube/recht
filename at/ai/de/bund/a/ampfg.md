@@ -1,6 +1,6 @@
 # Arbeitsmarktpolitik-Finanzierungsgesetz (AMPFG)
 
-Federal act, first published BGBl. Nr. 315/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008903) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ampfg.md)
+Federal act, first published BGBl. Nr. 315/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008903) · [earlier versions (160)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ampfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ampfg.md)
 
 **Enacted changes:** § 2a (until 2026-12-31), § 6 (new from 2027-01-01), § 6a (new from 2027-01-01), § 13 (new from 2027-01-01), § 14 (new from 2029-01-01), § 15 (new from 2027-01-01)
 

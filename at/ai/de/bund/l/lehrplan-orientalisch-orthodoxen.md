@@ -1,6 +1,6 @@
 # Lehrplan – orientalisch-orthodoxen Religionsunterricht
 
-Notice, first published BGBl. II Nr. 201/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003341) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-orientalisch-orthodoxen.md)
+Notice, first published BGBl. II Nr. 201/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003341) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-orientalisch-orthodoxen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-orientalisch-orthodoxen.md)
 
 Open the part you need:
 

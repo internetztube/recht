@@ -1,6 +1,6 @@
 # Kontrolle der Vermarktung von Erzeugnissen der Fischerei und der Aquakultur
 
-Ordinance, first published BGBl. II Nr. 49/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009480) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der.md)
+Ordinance, first published BGBl. II Nr. 49/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009480) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kontrolle-der-vermarktung-von-erzeugnissen-der.md)
 
 Open the part you need:
 

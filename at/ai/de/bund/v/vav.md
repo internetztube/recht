@@ -1,6 +1,6 @@
 # Umsetzung der Richtlinie 1999/13/EG über die Begrenzung der Emissionen bei der Verwendung organischer Lösungsmittel in gewerblichen Betriebsanlagen (VOC-Anlagen-Verordnung – VAV) (VAV)
 
-Ordinance, first published BGBl. II Nr. 301/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002112) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vav.md)
+Ordinance, first published BGBl. II Nr. 301/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002112) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vav.md)
 
 Open the part you need:
 

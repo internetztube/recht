@@ -1,6 +1,6 @@
 # LaserpointerV
 
-Ordinance, first published BGBl. II Nr. 321/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000012) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/laserpointerv.md)
+Ordinance, first published BGBl. II Nr. 321/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000012) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/laserpointerv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/laserpointerv.md)
 
 ## § 1 LaserpointerV
 § 1. Laserpointer im Sinne dieser Verordnung sind handgeführte Lasergeräte zur Projektion eines Lichtzeichens.

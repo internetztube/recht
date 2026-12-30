@@ -1,6 +1,6 @@
 # Privatbahngesetz 2004 (PrivbG)
 
-Federal act, first published BGBl. I Nr. 39/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003309) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/privbg.md)
+Federal act, first published BGBl. I Nr. 39/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003309) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/privbg.md)
 
 ## § 1 PrivbG
 § 1. Privatbahnen im Sinne dieses Bundesgesetzes sind Haupt- und Nebenbahnen, deren Betreiber ein im Bundesbahngesetz nicht angeführtes Eisenbahnunternehmen ist.
@@ -26,7 +26,7 @@ Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Die eine Privatbahn betreibenden Eisenbahnunternehmen sind mit 66% der Bemessungsgrundlage von der Kommunalsteuer befreit, wenn deren Unternehmensschwerpunkt im Betreiben des Eisenbahnunternehmens liegt.
 Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40051543)
 Decisions (1 of 1):
-- [VwGH 2009/16/0073](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/02/JWT_2009160073_20110224X00.md) 2011-02-24: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: … ungsgesetzes zweifelsfrei keine Gesellschaftsteuerbefreiung bestand, vermag auch der von den zitierten Materialien des PrivbG 2004 verwendete Begriff "Klarstellung" nur zu bedeuten, dass eben erst mit der Einführung des § 5 Abs. 1 PrivbG 2004 und daher erst ab 1. Jänner 2004 die dort vorgesehene Gesellschaftsteuerbefreiung geschaffen wurde.
+- [VwGH 2009/16/0073](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/02/JWT_2009160073_20110224X00.md) 2011-02-24: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: … ungsgesetzes zweifelsfrei keine Gesellschaftsteuerbefreiung bestand, vermag auch der von den zitierten Materialien des PrivbG 2004 verwendete Begriff "Klarstellung" nur zu bedeuten, dass eben erst mit der Einführung des § 5 Abs. 1 PrivbG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PrivbG%20%C2%A75)
 
 ## § 6 PrivbG

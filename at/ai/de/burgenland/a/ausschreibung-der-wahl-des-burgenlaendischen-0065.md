@@ -1,6 +1,6 @@
 # Ausschreibung der Wahl des Burgenländischen Landtages (AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN-0065)
 
-State law, first published LGBl. Nr. 65/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000065) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-wahl-des-burgenlaendischen-0065.md)
+State law, first published LGBl. Nr. 65/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000065) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-wahl-des-burgenlaendischen-0065.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-wahl-des-burgenlaendischen-0065.md)
 
 ## § 1 AUSSCHREIBUNG-DER-WAHL-DES-BURGENLAENDISCHEN-0065
 **§ 1**

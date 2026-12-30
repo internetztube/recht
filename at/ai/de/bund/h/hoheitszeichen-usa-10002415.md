@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Hoheitszeichen - USA](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-usa-10002436.md) (1 provisions), [Hoheitszeichen - USA](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-usa.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 256/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002415) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-usa-10002415.md)
+Notice, first published BGBl. Nr. 256/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002415) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-usa-10002415.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoheitszeichen-usa-10002415.md)
 
 ## Art. 1 Hoheitszeichen - USA
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der Fassung der Markenschutzgesetz-Novelle 1977, BGBl. Nr. 350, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf die nachstehenden staatlichen Hoheitszeichen der Vereinigten Staaten von Amerika Anwendung findet, die im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen:

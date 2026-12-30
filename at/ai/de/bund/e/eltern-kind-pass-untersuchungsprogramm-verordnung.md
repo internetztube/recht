@@ -1,6 +1,6 @@
 # Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 
-Ordinance, first published BGBl. II Nr. 241/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013273) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eltern-kind-pass-untersuchungsprogramm-verordnung.md)
+Ordinance, first published BGBl. II Nr. 241/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013273) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eltern-kind-pass-untersuchungsprogramm-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eltern-kind-pass-untersuchungsprogramm-verordnung.md)
 
 ## § 1 Eltern-Kind-Pass-Untersuchungsprogramm-Verordnung
 **1. Abschnitt**

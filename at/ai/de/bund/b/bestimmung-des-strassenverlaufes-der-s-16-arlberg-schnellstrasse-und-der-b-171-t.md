@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße und der B 171 Tiroler Straße im Bereich der Gemeinden Pians, Grins, Strengen und Flirsch
 
-Ordinance, first published BGBl. Nr. 658/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012537) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg-schnellstrasse-und-der-b-171-t.md)
+Ordinance, first published BGBl. Nr. 658/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012537) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg-schnellstrasse-und-der-b-171-t.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-16-arlberg-schnellstrasse-und-der-b-171-t.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 16 Arlberg Schnellstraße und der B 171 Tiroler Straße im Bereich der Gemeinden Pians, Grins, Strengen und Flirsch
 - 1. Der Straßenverlauf eines Abschnittes der S 16 Arlberg Schnellstraße wird im Bereich der Gemeinden Pians, Grins, Strengen und Flirsch wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Grundbetrag der Kammerumlagen, Neufestsetzung (GRUNDBETRAG-DER-KAMMERUMLAGEN-NEUFESTSETZUNG)
 
-State law, first published LGBl. Nr. 40/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000666) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grundbetrag-der-kammerumlagen-neufestsetzung.md)
+State law, first published LGBl. Nr. 40/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000666) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grundbetrag-der-kammerumlagen-neufestsetzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grundbetrag-der-kammerumlagen-neufestsetzung.md)
 
 ## § 1 GRUNDBETRAG-DER-KAMMERUMLAGEN-NEUFESTSETZUNG
 § 1. Der Grundbetrag der Kammerumlagen wird mit 17 Euro festgesetzt.

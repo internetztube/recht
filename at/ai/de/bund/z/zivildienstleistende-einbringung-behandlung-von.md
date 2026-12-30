@@ -1,6 +1,6 @@
 # Zivildienstleistende - Einbringung, Behandlung von Wünschen
 
-Ordinance, first published BGBl. Nr. 611/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005507) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zivildienstleistende-einbringung-behandlung-von.md)
+Ordinance, first published BGBl. Nr. 611/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005507) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zivildienstleistende-einbringung-behandlung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zivildienstleistende-einbringung-behandlung-von.md)
 
 ## § 1 Zivildienstleistende - Einbringung, Behandlung von Wünschen
 **Wünsche**

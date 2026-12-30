@@ -1,6 +1,6 @@
 # Festsetzung von Pauschalsätzen für die Entschädigung des Rechtsschutzbeauftragten
 
-Ordinance, first published BGBl. II Nr. 223/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013255) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-pauschalsaetzen-fuer-die.md)
+Ordinance, first published BGBl. II Nr. 223/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013255) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-pauschalsaetzen-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-pauschalsaetzen-fuer-die.md)
 
 ## § 1 Festsetzung von Pauschalsätzen für die Entschädigung des Rechtsschutzbeauftragten
 § 1. Die Pauschalsätze für die Entschädigung des Rechtsschutzbeauftragten und seiner Stellvertreter werden wie folgt festgesetzt:

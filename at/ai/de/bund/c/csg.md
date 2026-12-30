@@ -1,6 +1,6 @@
 # Containersicherheitsgesetz (CSG)
 
-Federal act, first published BGBl. Nr. 385/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012651) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/csg.md)
+Federal act, first published BGBl. Nr. 385/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012651) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/csg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/csg.md)
 
 ## § 1 CSG
 **Anwendungsbereich, Begriffsbestimmungen, Verweise**

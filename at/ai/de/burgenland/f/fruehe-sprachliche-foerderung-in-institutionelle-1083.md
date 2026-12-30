@@ -1,6 +1,6 @@
 # Frühe sprachliche Förderung in institutionellen Kinderbetreuungseinrichtungen (FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE-1083)
 
-State law, first published LGBl. Nr. 71/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001083) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/fruehe-sprachliche-foerderung-in-institutionelle-1083.md)
+State law, first published LGBl. Nr. 71/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001083) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fruehe-sprachliche-foerderung-in-institutionelle-1083.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/fruehe-sprachliche-foerderung-in-institutionelle-1083.md)
 
 ## Art. 1 FRUEHE-SPRACHLICHE-FOERDERUNG-IN-INSTITUTIONELLE-1083
 Die Vereinbarung zwischen dem Bund und den Ländern gemäß Art. 15a B-VG über die frühe sprachliche Förderung in institutionellen Kinderbetreuungseinrichtungen, LGBl. Nr. 52/2012, ist gemäß ihrem Art. 10 nach positiver Entscheidung über die gemäß Art. 5 erfolgten Abrechnungen

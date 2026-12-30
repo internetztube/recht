@@ -1,6 +1,6 @@
 # Controlling-Richtlinien
 
-Notice, first published BGBl. II Nr. 319/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002160) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/c/controlling-richtlinien.md)
+Notice, first published BGBl. II Nr. 319/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002160) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/c/controlling-richtlinien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/c/controlling-richtlinien.md)
 
 ## § 1 Controlling-Richtlinien
 **Ziele**

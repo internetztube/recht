@@ -1,6 +1,6 @@
 # Vermessungsverordnung 2016 (VermV 2016)
 
-Ordinance, first published BGBl. II Nr. 307/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009675) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermv-2016.md)
+Ordinance, first published BGBl. II Nr. 307/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009675) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermv-2016.md)
 
 Open the part you need:
 

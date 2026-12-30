@@ -1,6 +1,6 @@
 # Postsparkassengesetz 1969
 
-Federal act, first published BGBl. Nr. 458/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/postsparkassengesetz-1969.md)
+Federal act, first published BGBl. Nr. 458/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006280) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/postsparkassengesetz-1969.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/postsparkassengesetz-1969.md)
 
 ## § 1 Postsparkassengesetz 1969
 **ABSCHNITT I**
@@ -49,7 +49,7 @@ Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.
 (7) Die Österreichische Postsparkasse Aktiengesellschaft kann mit ausländischen Postverwaltungen vertraglich vereinbaren, dass Einlagen auf ausländische Postsparbücher und Rückzahlungen aus diesen im Gebiet der Republik Österreich und Einlagen auf österreichische Postsparbücher und Rückzahlungen aus diesem im Ausland erfolgen.
 Version since 2000-05-17 (BGBl. I Nr. 25/2000), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40007592)
 Decisions (1 of 1):
-- [OGH 5Ob109/75](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1975/07/JJT_19750708_OGH0002_0050OB00109_7500000_000.md) 1975-07-08 [before current version]: Postsparbuch, Rechtsnatur eines auf den Namen lautenden -, Postsparbuch, zur schenkungsweisen Übergabe eines genügt nicht die bloße, Übergabe der Berechtigungskarte, Schenkungsweise Abtretung, zur eines Postsparbuches genügt nicht die, bloß …
+- [OGH 5Ob109/75](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1975/07/JJT_19750708_OGH0002_0050OB00109_7500000_000.md) 1975-07-08 [before current version]: Postsparbuch, Rechtsnatur eines auf den Namen lautenden -, Postsparbuch, zur schenkungsweisen Übergabe eines genügt nicht die bloße, Übergabe der Berechtigungskarte, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Postsparkassengesetz%201969%20%C2%A715)
 
 ## § 17 Postsparkassengesetz 1969

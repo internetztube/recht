@@ -1,6 +1,6 @@
 # Tierversicherungsförderungsgesetz
 
-Federal act, first published BGBl. Nr. 442/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006277) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tierversicherungsfoerderungsgesetz.md)
+Federal act, first published BGBl. Nr. 442/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006277) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tierversicherungsfoerderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tierversicherungsfoerderungsgesetz.md)
 
 ## § 1 Tierversicherungsförderungsgesetz
 § 1. Zwecks Verbilligung der Tierversicherung wird den kleinen Rindvieh- und Pferdeversicherungsvereinen auf Gegenseitigkeit eine Beihilfe zu der von ihnen zu leistenden Rückversicherungsprämie gewährt. Diese beträgt maximal 25% des jährlichen Versicherungsentgeltes der einzelnen Versicherungsvereine und wird zu gleichen Teilen vom Bund und dem für den betreffenden Versicherungsverein zuständigen Bundesland aufgebracht. Sie darf nur gewährt werden, wenn aus Landesmitteln hiefür ein gleichhoher Betrag gewährt wird. Die Beihilfe dient zur Verbilligung der Prämie für die Tierversicherung.

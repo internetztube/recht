@@ -1,6 +1,6 @@
 # Zwischenstaatlicher Luftverkehr 2008 (BGzLV 2008)
 
-Federal act, first published BGBl. I Nr. 96/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005872) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bgzlv-2008.md)
+Federal act, first published BGBl. I Nr. 96/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005872) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bgzlv-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bgzlv-2008.md)
 
 Open the part you need:
 

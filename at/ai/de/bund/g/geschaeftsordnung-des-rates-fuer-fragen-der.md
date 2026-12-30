@@ -1,6 +1,6 @@
 # Geschäftsordnung des Rates für Fragen der österreichischen Integrations- und Außenpolitik
 
-Ordinance, first published BGBl. II Nr. 255/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002069) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-des-rates-fuer-fragen-der.md)
+Ordinance, first published BGBl. II Nr. 255/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002069) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-des-rates-fuer-fragen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-des-rates-fuer-fragen-der.md)
 
 ## § 1 Geschäftsordnung des Rates für Fragen der österreichischen Integrations- und Außenpolitik
 **Geschäftsordnung des Rates für Fragen der österreichischen Integrations- und Außenpolitik**

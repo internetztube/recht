@@ -1,6 +1,6 @@
 # Ausnahmen von der Wochenend- und Feiertagsruhe
 
-Ordinance, first published BGBl. Nr. 150/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008557) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausnahmen-von-der-wochenend-und-feiertagsruhe.md)
+Ordinance, first published BGBl. Nr. 150/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008557) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausnahmen-von-der-wochenend-und-feiertagsruhe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausnahmen-von-der-wochenend-und-feiertagsruhe.md)
 
 ## § 1 Ausnahmen von der Wochenend- und Feiertagsruhe
 § 1. (1) Die Anlage zur Verordnung des Bundesministers für soziale Verwaltung vom 18. Jänner 1984, BGBl. Nr. 149, betreffend Ausnahmen von der Wochenend- und Feiertagsruhe, gilt sinngemäß auch als Anlage zu dieser Verordnung. Während der Wochenend- und Feiertagsruhe dürfen die Land- und Forstarbeiter daher zu denjenigen von ihnen zu besorgenden Tätigkeiten – gegebenenfalls beschränkt auf in der Anlage angeführte Zeiträume – herangezogen werden, die in der Anlage angeführt sind.

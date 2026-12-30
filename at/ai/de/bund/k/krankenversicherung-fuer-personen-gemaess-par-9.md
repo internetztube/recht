@@ -1,6 +1,6 @@
 # Krankenversicherung für Personen gemäß § 9 ASVG
 
-Ordinance, first published BGBl. Nr. 420/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008229) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/krankenversicherung-fuer-personen-gemaess-par-9.md)
+Ordinance, first published BGBl. Nr. 420/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008229) · [earlier versions (21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/krankenversicherung-fuer-personen-gemaess-par-9.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/krankenversicherung-fuer-personen-gemaess-par-9.md)
 
 **Enacted changes:** § 1 (new from 2027-01-01)
 

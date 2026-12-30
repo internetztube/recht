@@ -1,6 +1,6 @@
 # Postbus – Weiterbildungsverordnung
 
-Ordinance, first published BGBl. II Nr. 450/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007611) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/postbus-weiterbildungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 450/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007611) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/postbus-weiterbildungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/postbus-weiterbildungsverordnung.md)
 
 ## § 1 Postbus – Weiterbildungsverordnung
 § 1. (1) Die Verordnung regelt die Dienstpflicht und Kostentragung von Weiterbildungsmaßnahmen gem. der „Grundqualifikations- und Weiterbildungsverordnung - Berufskraftfahrer - GWB“, BGBl. II Nr. 139/2008.

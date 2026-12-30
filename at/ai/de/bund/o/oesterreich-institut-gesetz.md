@@ -1,6 +1,6 @@
 # Österreich Institut-Gesetz
 
-Federal act, first published BGBl. Nr. 177/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010007) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oesterreich-institut-gesetz.md)
+Federal act, first published BGBl. Nr. 177/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010007) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oesterreich-institut-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oesterreich-institut-gesetz.md)
 
 ## § 1 Österreich Institut-Gesetz
 § 1. (1) Der Bundesminister für auswärtige Angelegenheiten wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen eine gemeinnützige Gesellschaft mit beschränkter Haftung mit dem Firmennamen „Österreich Institut G.m.b.H.“ (im folgenden als „Gesellschaft“ bezeichnet) zu gründen, deren Aufgabe es ist, kulturelle Auslandsbeziehungen insbesondere über das Medium der deutschen Sprache zu pflegen. Die Anteile der Gesellschaft sind zu 100% dem Bund vorbehalten. Das Stammkapital beträgt eine Million Schilling. Die Verwaltung der Anteilsrechte für den Bund obliegt dem Bundesminister für auswärtige Angelegenheiten.

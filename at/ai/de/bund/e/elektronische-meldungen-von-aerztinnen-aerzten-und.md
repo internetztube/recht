@@ -1,6 +1,6 @@
 # Elektronische Meldungen von Ärztinnen/Ärzten und Krankenanstalten in das Register anzeigepflichtiger Krankheiten
 
-Ordinance, first published BGBl. II Nr. 200/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008502) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-meldungen-von-aerztinnen-aerzten-und.md)
+Ordinance, first published BGBl. II Nr. 200/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008502) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-meldungen-von-aerztinnen-aerzten-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-meldungen-von-aerztinnen-aerzten-und.md)
 
 ## § 1 Elektronische Meldungen von Ärztinnen/Ärzten und Krankenanstalten in das Register anzeigepflichtiger Krankheiten
 § 1. (1) Meldepflichtige nach § 3 Abs. 1 Z 1 des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, sind berechtigt, ihrer Meldeverpflichtung elektronisch durch Eingabe der Meldung in das Register anzeigepflichtiger Krankheiten nachzukommen.

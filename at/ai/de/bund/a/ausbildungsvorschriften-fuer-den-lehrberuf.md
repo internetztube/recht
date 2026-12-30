@@ -1,6 +1,6 @@
 # Ausbildungsvorschriften für den Lehrberuf Textilreiniger
 
-Ordinance, first published BGBl. Nr. 346/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007130) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausbildungsvorschriften-fuer-den-lehrberuf.md)
+Ordinance, first published BGBl. Nr. 346/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007130) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausbildungsvorschriften-fuer-den-lehrberuf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausbildungsvorschriften-fuer-den-lehrberuf.md)
 
 ## § 1 Ausbildungsvorschriften für den Lehrberuf Textilreiniger
 Berufsbild

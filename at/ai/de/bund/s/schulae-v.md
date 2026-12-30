@@ -1,6 +1,6 @@
 # Übernahme von Aufgaben der Gesundheitsvorsorge für die schulbesuchende Jugend durch Schulärztinnen und Schulärzte (SchulÄ-V)
 
-Ordinance, first published BGBl. II Nr. 388/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010840) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schulae-v.md)
+Ordinance, first published BGBl. II Nr. 388/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010840) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schulae-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schulae-v.md)
 
 ## § 1 SchulÄ-V
 **Regelungsgegenstand**

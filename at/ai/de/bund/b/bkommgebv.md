@@ -1,6 +1,6 @@
 # Bundes-Kommissionsgebührenverordnung 2007 (BKommGebV)
 
-Ordinance, first published BGBl. II Nr. 262/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005484) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bkommgebv.md)
+Ordinance, first published BGBl. II Nr. 262/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005484) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bkommgebv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bkommgebv.md)
 
 ## § 1 BKommGebV
 **Ausmaß der Kommissionsgebühren**
@@ -30,7 +30,7 @@ Version since 2007-11-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Auf die Entrichtung der Kommissionsgebühren ist § 6 der Bundesverwaltungsabgabenverordnung 1983 – BVwAbgV, BGBl. Nr. 24/1983, in der jeweils geltenden Fassung sinngemäß anzuwenden.
 Version since 2014-01-01 (BGBl. II Nr. 403/2013), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40158714)
 Decisions (1 of 1):
-- [VwGH 99/11/0200](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2000/05/JWT_1999110200_20000523X00.md) 2000-05-23 [before current version]: Soweit die Beschwerdeführerin die Aufteilung der Kommissionsgebühren im Sinne des § 4 BKommGebV 1976 auf die insgesamt acht beaufsichtigten Kandidaten begehre, sei ihr entgegenzuhalten, dass sich der Begriff "Beteiligte" im Sinne des § 4 der genannten Verordnung nur auf das der betreffenden Amtshandlung zugrunde liegende Verfahren beziehen könne.
+- [VwGH 99/11/0200](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2000/05/JWT_1999110200_20000523X00.md) 2000-05-23 [before current version]: Soweit die Beschwerdeführerin die Aufteilung der Kommissionsgebühren im Sinne des § 4 BKommGebV 1976 auf die insgesamt acht beaufsichtigten Kandidaten begehre, sei ihr entgegenzuhalten, dass sich der Begriff "Beteiligte" im Sinne des § 4 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BKommGebV%20%C2%A74)
 
 ## § 5 BKommGebV

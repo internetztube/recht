@@ -1,6 +1,6 @@
 # Duale Druckgeräteverordnung (DDGV)
 
-Ordinance, first published BGBl. II Nr. 59/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009491) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/ddgv.md)
+Ordinance, first published BGBl. II Nr. 59/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009491) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/ddgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/ddgv.md)
 
 Open the part you need:
 

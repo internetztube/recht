@@ -1,6 +1,6 @@
 # Maßnahmen im Gebäudesektor zum Zweck der Reduktion des Ausstoßes an Treibhausgasen (MASSNAHMEN-IM-GEBAEUDESEKTOR-ZUM-ZWECK)
 
-State law, first published LGBl. Nr. 64/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000745) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/m/massnahmen-im-gebaeudesektor-zum-zweck.md)
+State law, first published LGBl. Nr. 64/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000745) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/m/massnahmen-im-gebaeudesektor-zum-zweck.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/m/massnahmen-im-gebaeudesektor-zum-zweck.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Namensänderungsverordnung 1997 (NÄV)
 
-Ordinance, first published BGBl. II Nr. 387/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006006) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/naev.md)
+Ordinance, first published BGBl. II Nr. 387/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006006) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/naev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/naev.md)
 
 ## § 1 NÄV
 **Antrag auf Namensänderung**

@@ -1,6 +1,6 @@
 # Einräumung der Rechtsfähigkeit an Sonstige Internationale Einrichtungen
 
-Ordinance, first published BGBl. II Nr. 594/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011773) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einraeumung-der-rechtsfaehigkeit-an-sonstige.md)
+Ordinance, first published BGBl. II Nr. 594/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011773) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einraeumung-der-rechtsfaehigkeit-an-sonstige.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einraeumung-der-rechtsfaehigkeit-an-sonstige.md)
 
 ## § 1 Einräumung der Rechtsfähigkeit an Sonstige Internationale Einrichtungen
 § 1. Folgenden Sonstigen Internationalen Einrichtungen gemäß § 2 Z 3 ASG wird Rechtsfähigkeit gemäß 4 ASG eingeräumt:

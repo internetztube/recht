@@ -1,6 +1,6 @@
 # Statistik der betrieblichen Bildung
 
-Ordinance, first published BGBl. II Nr. 139/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009554) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statistik-der-betrieblichen-bildung.md)
+Ordinance, first published BGBl. II Nr. 139/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009554) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statistik-der-betrieblichen-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statistik-der-betrieblichen-bildung.md)
 
 ## § 1 Statistik der betrieblichen Bildung
 **Anordnung zur Erstellung der Statistik der betrieblichen Bildung**

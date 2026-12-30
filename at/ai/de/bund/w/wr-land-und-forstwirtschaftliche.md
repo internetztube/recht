@@ -1,6 +1,6 @@
 # Wr. Land- und forstwirtschaftliche Dienstnehmerschutzverordnung
 
-Ordinance, first published LGBlW. Nr. 10/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011005) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wr-land-und-forstwirtschaftliche.md)
+Ordinance, first published LGBlW. Nr. 10/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011005) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wr-land-und-forstwirtschaftliche.md)
 
 ## § 0 Wr. Land- und forstwirtschaftliche Dienstnehmerschutzverordnung
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Veranschlagungsverordnung
 
-Ordinance, first published BGBl. II Nr. 162/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007835) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veranschlagungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 162/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007835) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veranschlagungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veranschlagungsverordnung.md)
 
 ## § 1 Veranschlagungsverordnung
 **Gegenstand**

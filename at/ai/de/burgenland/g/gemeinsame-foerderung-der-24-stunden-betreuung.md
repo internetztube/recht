@@ -1,6 +1,6 @@
 # Gemeinsame Förderung der 24-Stunden-Betreuung (GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG)
 
-State law, first published LGBl. Nr. 27/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000722) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung.md)
+State law, first published LGBl. Nr. 27/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000722) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung.md)
 
 ## Art. 1 GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG
 **Artikel 1**

@@ -1,6 +1,6 @@
 # Offizielles Garantiezeichen für die Herkunft von Rum der Republik Kuba
 
-Notice, first published BGBl. II Nr. 392/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000188) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/offizielles-garantiezeichen-fuer-die-herkunft-von.md)
+Notice, first published BGBl. II Nr. 392/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000188) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/offizielles-garantiezeichen-fuer-die-herkunft-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/offizielles-garantiezeichen-fuer-die-herkunft-von.md)
 
 ## Art. 1 Offizielles Garantiezeichen für die Herkunft von Rum der Republik Kuba
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 111/1999, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, dass § 6 Abs. 1 des Markenschutzgesetzes 1970 auf das offizielle Garantiezeichen für die Herkunft von Rum der Republik Kuba Anwendung findet, welches im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegt.

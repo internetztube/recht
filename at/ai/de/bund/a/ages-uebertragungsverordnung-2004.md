@@ -1,6 +1,6 @@
 # AGES – Übertragungsverordnung 2004
 
-Ordinance, first published BGBl. II Nr. 356/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003568) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ages-uebertragungsverordnung-2004.md)
+Ordinance, first published BGBl. II Nr. 356/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003568) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ages-uebertragungsverordnung-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ages-uebertragungsverordnung-2004.md)
 
 ## § 1 AGES – Übertragungsverordnung 2004
 § 1. Zur Erreichung der in § 8 Abs. 3 Z 6 GESG genannten Aufgaben werden der Österreichischen Agentur für Gesundheit und Ernährungssicherheit GmbH (im Folgenden: AGES) die Durchführung des Lehrbetriebs gemäß den §§ 2 und 3 für Schüler der Höheren Landwirtschaftlichen Bundeslehranstalt Francisco Josephinum Wieselburg als weitere Aufgabe übertragen.

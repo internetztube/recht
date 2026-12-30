@@ -1,6 +1,6 @@
 # Verlängerung von Prioritätsfristen zu Gunsten der Staatsangehörigen des Königreiches Belgien
 
-Notice, first published BGBl. Nr. 64/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010347) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zu-gunsten.md)
+Notice, first published BGBl. Nr. 64/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010347) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zu-gunsten.md)
 
 ## § 0 Verlängerung von Prioritätsfristen zu Gunsten der Staatsangehörigen des Königreiches Belgien
 *No text in this corpus, open it in RIS.*

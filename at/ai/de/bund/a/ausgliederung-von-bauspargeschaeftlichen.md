@@ -1,6 +1,6 @@
 # Ausgliederung von bauspargeschäftlichen Teilbetrieben
 
-Federal act, first published BGBl. Nr. 19/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004723) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgliederung-von-bauspargeschaeftlichen.md)
+Federal act, first published BGBl. Nr. 19/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004723) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgliederung-von-bauspargeschaeftlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgliederung-von-bauspargeschaeftlichen.md)
 
 ## Art. 1 § 1 Ausgliederung von bauspargeschäftlichen Teilbetrieben
 § 1. (1) Ein Kreditinstitut, das neben anderen Bankgeschäften nach § 1 Abs. 2 KWG auch einen Teilbetrieb führt, der Geschäfte im Sinne des § 112 des Gesetzes über die Beaufsichtigung der privaten Versicherungsunternehmen und der Bausparkassen betreibt, kann diesen Teilbetrieb nach Maßgabe dieses Bundesgesetzes in eine von ihm als alleinigen Gründer zu gründende Aktiengesellschaft im Wege der Sachgründung oder im Wege der Sacheinlage gegen Übernahme von Aktien an einer Aktiengesellschaft, deren alleiniger Aktionär es ist, einbringen.

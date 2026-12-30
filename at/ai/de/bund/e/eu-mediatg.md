@@ -1,6 +1,6 @@
 # EU-Mediations-Gesetz (EU-MediatG)
 
-Federal act, first published BGBl. I Nr. 21/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007234) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eu-mediatg.md)
+Federal act, first published BGBl. I Nr. 21/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007234) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eu-mediatg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eu-mediatg.md)
 
 ## § 1 EU-MediatG
 **Anwendungsbereich**

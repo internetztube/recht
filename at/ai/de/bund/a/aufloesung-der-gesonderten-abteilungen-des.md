@@ -1,6 +1,6 @@
 # Auflösung der gesonderten Abteilungen des Hauptbuchs in den Katastralgemeinden Wiener Neustadt, Salzburg und Klagenfurt
 
-Ordinance, first published BGBl. II Nr. 471/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006624) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufloesung-der-gesonderten-abteilungen-des.md)
+Ordinance, first published BGBl. II Nr. 471/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006624) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufloesung-der-gesonderten-abteilungen-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufloesung-der-gesonderten-abteilungen-des.md)
 
 ## § 1 Auflösung der gesonderten Abteilungen des Hauptbuchs in den Katastralgemeinden Wiener Neustadt, Salzburg und Klagenfurt
 § 1. (1) Die Einlagezahlen der Katastralgemeinden Wiener Neustadt, Salzburg und Klagenfurt sind im Weg der elektronischen Datenverarbeitung um die folgenden Grundzahlen der jeweiligen Abteilung zu erhöhen, ohne dass es eines gerichtlichen Beschlusses bedarf.

@@ -1,6 +1,6 @@
 # Blauschimmel, Peronospora tabacina Adam (BLAUSCHIMMEL-PERONOSPORA-TABACINA-ADAM)
 
-State law, first published LGBl. Nr. 10/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000042) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/blauschimmel-peronospora-tabacina-adam.md)
+State law, first published LGBl. Nr. 10/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000042) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/blauschimmel-peronospora-tabacina-adam.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/blauschimmel-peronospora-tabacina-adam.md)
 
 ## § 1 BLAUSCHIMMEL-PERONOSPORA-TABACINA-ADAM
 **§ 1**

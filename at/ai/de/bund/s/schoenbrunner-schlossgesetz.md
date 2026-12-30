@@ -1,6 +1,6 @@
 # Schönbrunner Schloßgesetz
 
-Federal act, first published BGBl. Nr. 208/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007225) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schoenbrunner-schlossgesetz.md)
+Federal act, first published BGBl. Nr. 208/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007225) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schoenbrunner-schlossgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schoenbrunner-schlossgesetz.md)
 
 ## Art. 1 § 1 Schönbrunner Schloßgesetz
 **Artikel 1**

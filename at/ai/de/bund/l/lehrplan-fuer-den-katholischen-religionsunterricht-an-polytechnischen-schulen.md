@@ -1,6 +1,6 @@
 # Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen
 
-Notice, first published BGBl. II Nr. 198/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009936) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-polytechnischen-schulen.md)
+Notice, first published BGBl. II Nr. 198/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009936) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-polytechnischen-schulen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-polytechnischen-schulen.md)
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Polytechnischen Schulen wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht. Diese Bekanntmachung und die Anlage zu dieser Bekanntmachung treten jeweils mit Wirksamkeit vom 1. September 2017 an die Stelle der Bekanntmachung BGBl. II Nr. 235/1999.

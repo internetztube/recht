@@ -1,6 +1,6 @@
 # Errichtung einer dritten Notarstelle in Wels
 
-Ordinance, first published BGBl. Nr. 144/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010406) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-wels.md)
+Ordinance, first published BGBl. Nr. 144/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010406) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-dritten-notarstelle-in-wels.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-wels.md)
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Wels
 Im Sprengel des Kreisgerichtes Wels wird mit Wirksamkeit vom 1. Jänner 1978 eine weitere Notarstelle mit dem Amtssitz in Wels errichtet.

@@ -1,6 +1,6 @@
 # Tiermehl-Gesetz-Anpassungsverordnung 2002
 
-Ordinance, first published BGBl. II Nr. 235/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003227) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tiermehl-gesetz-anpassungsverordnung-2002.md)
+Ordinance, first published BGBl. II Nr. 235/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003227) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiermehl-gesetz-anpassungsverordnung-2002.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tiermehl-gesetz-anpassungsverordnung-2002.md)
 
 ## § 1 Tiermehl-Gesetz-Anpassungsverordnung 2002
 **Ergänzungen zu und Abweichungen von Bestimmungen des Tiermehl-Gesetzes**

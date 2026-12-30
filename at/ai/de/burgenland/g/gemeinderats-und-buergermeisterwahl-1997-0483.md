@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahl 1997 (GEMEINDERATS-UND-BUERGERMEISTERWAHL-1997-0483)
 
-State law, first published LGBl. Nr. 43/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000483) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahl-1997-0483.md)
+State law, first published LGBl. Nr. 43/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000483) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahl-1997-0483.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahl-1997-0483.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHL-1997-0483
 § 1. Im Burgenland werden mit Ausnahme der im § 4 angeführten Gemeinden die allgemeinen Wahlen des Gemeinderates und des Bürgermeisters ausgeschrieben.

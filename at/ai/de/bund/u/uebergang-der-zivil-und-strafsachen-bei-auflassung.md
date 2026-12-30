@@ -1,6 +1,6 @@
 # Übergang der Zivil- und Strafsachen bei Auflassung von Bezirksgerichten
 
-Federal act, first published BGBl. Nr. 67/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebergang-der-zivil-und-strafsachen-bei-auflassung.md)
+Federal act, first published BGBl. Nr. 67/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000503) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebergang-der-zivil-und-strafsachen-bei-auflassung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebergang-der-zivil-und-strafsachen-bei-auflassung.md)
 
 ## § 1 Übergang der Zivil- und Strafsachen bei Auflassung von Bezirksgerichten
 § 1. (1) Mit der Auflassung eines Bezirksgerichts gelten die Zivil- und Strafsachen, die bei dem aufgelassenen Bezirksgericht anhängig sind, als an das Bezirksgericht überwiesen, dem der Sprengel des aufgelassenen Bezirksgerichts zufällt (aufnehmendes Bezirksgericht). Dies gilt auch für die Verwahrung der im Aktenlager befindlichen Akten eines aufgelassenen Bezirksgerichts und die damit zusammenhängenden Geschäfte.

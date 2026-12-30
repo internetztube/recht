@@ -1,0 +1,10 @@
+# Akademischer Grad „Master of Science (Finance)“, Universitätslehrgang „Finance (MSc)“: earlier versions
+
+[Akademischer Grad „Master of Science (Finance)“, Universitätslehrgang „Finance (MSc)“, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-finance.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002847&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2003-09-01 (BGBl. II Nr. 352/2003): [Akademischer Grad „Master of Science (Finance)“, Universitätslehrgang „Finance (MSc)“ as it stood](https://raw.githubusercontent.com/internetztube/recht/493681f62f96147b393c5a33243f8576142585eb/at/law/de/bund/a/akademischer-grad-master-of-science-finance.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

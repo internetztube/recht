@@ -1,6 +1,6 @@
 # Allgemeine Umstellung der Urkundensammlung des Grundbuchs
 
-Ordinance, first published BGBl. II Nr. 23/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004548) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/allgemeine-umstellung-der-urkundensammlung-des.md)
+Ordinance, first published BGBl. II Nr. 23/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004548) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/allgemeine-umstellung-der-urkundensammlung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/allgemeine-umstellung-der-urkundensammlung-des.md)
 
 ## § 1 Allgemeine Umstellung der Urkundensammlung des Grundbuchs
 § 1. (1) Für alle Grundbuchsgerichte, für die die Umstellung der Urkundensammlung des Grundbuchs noch nicht angeordnet worden ist, wird diese Umstellung nunmehr angeordnet.

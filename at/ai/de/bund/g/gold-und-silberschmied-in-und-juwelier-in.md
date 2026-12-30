@@ -1,6 +1,6 @@
 # Gold- und Silberschmied/in und Juwelier/in-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 115/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009164) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gold-und-silberschmied-in-und-juwelier-in.md)
+Ordinance, first published BGBl. II Nr. 115/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009164) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gold-und-silberschmied-in-und-juwelier-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gold-und-silberschmied-in-und-juwelier-in.md)
 
 ## § 1 Gold- und Silberschmied/in und Juwelier/in-Ausbildungsordnung
 **Lehrberuf Gold- und Silberschmied/in und Juwelier/in**

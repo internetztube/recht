@@ -1,6 +1,6 @@
 # Berufsausbildung eines Kindes außerhalb des Wohnortes
 
-Ordinance, first published BGBl. Nr. 624/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004937) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/berufsausbildung-eines-kindes-ausserhalb-des.md)
+Ordinance, first published BGBl. Nr. 624/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004937) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/berufsausbildung-eines-kindes-ausserhalb-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/berufsausbildung-eines-kindes-ausserhalb-des.md)
 
 ## § 1 Berufsausbildung eines Kindes außerhalb des Wohnortes
 § 1. Ausbildungsstätten, die vom Wohnort mehr als 80 km entfernt sind, liegen nicht innerhalb des Einzugsbereiches des Wohnortes.

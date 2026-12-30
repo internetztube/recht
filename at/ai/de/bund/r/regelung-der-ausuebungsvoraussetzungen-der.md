@@ -1,6 +1,6 @@
 # Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 
-Federal act, first published BGBl. I Nr. 121/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001026) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regelung-der-ausuebungsvoraussetzungen-der.md)
+Federal act, first published BGBl. I Nr. 121/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001026) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regelung-der-ausuebungsvoraussetzungen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regelung-der-ausuebungsvoraussetzungen-der.md)
 
 ## § 1 Regelung der Ausübungsvoraussetzungen, der Aufgaben und der Befugnisse der Verrechnungsstellen für Transaktionen und Preisbildung für die Ausgleichsenergie
 **Anwendungsbereich**

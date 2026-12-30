@@ -1,6 +1,6 @@
 # Flächenmäßige Beschränkung des Weinbaues sowie die Errichtung einer gemeinsamen Weinbaukommission der Länder (FLAECHENMAESSIGE-BESCHRAENKUNG-DES-WEINBAUES-SOW)
 
-State law, first published LGBl. Nr. 31/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000140) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/flaechenmaessige-beschraenkung-des-weinbaues-sow.md)
+State law, first published LGBl. Nr. 31/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000140) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/flaechenmaessige-beschraenkung-des-weinbaues-sow.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/flaechenmaessige-beschraenkung-des-weinbaues-sow.md)
 
 ## Art. 1 FLAECHENMAESSIGE-BESCHRAENKUNG-DES-WEINBAUES-SOW
 **Artikel 1**

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 2 Wiener Nordrand Schnellstraße, Bauvorhaben Niveaufreimachung Breitenleer Straße und Rautenweg, im Bereich der Gemeinde Wien
 
-Ordinance, first published BGBl. II Nr. 78/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005289) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-2-wiener-nordrand-schnellstrasse-bauvorha.md)
+Ordinance, first published BGBl. II Nr. 78/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005289) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-2-wiener-nordrand-schnellstrasse-bauvorha.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-2-wiener-nordrand-schnellstrasse-bauvorha.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 2 Wiener Nordrand Schnellstraße, Bauvorhaben Niveaufreimachung Breitenleer Straße und Rautenweg, im Bereich der Gemeinde Wien
 Der Straßenverlauf der S 2 Wiener Nordrand Schnellstraße im Abschnitt zwischen km 1,00 und km 2,87 im Bereich der Gemeinde Wien wird wie folgt bestimmt:

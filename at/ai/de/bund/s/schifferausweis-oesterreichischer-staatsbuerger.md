@@ -1,6 +1,6 @@
 # Schifferausweis österreichischer Staatsbürger als Paßersatz
 
-Ordinance, first published BGBl. Nr. 377/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005860) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schifferausweis-oesterreichischer-staatsbuerger.md)
+Ordinance, first published BGBl. Nr. 377/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005860) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schifferausweis-oesterreichischer-staatsbuerger.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schifferausweis-oesterreichischer-staatsbuerger.md)
 
 ## § 1 Schifferausweis österreichischer Staatsbürger als Paßersatz
 § 1. Die gemäß § 9 des Bundesgesetzes vom 26. Jänner 1989 über die Binnenschiffahrt (Schiffahrtsgesetz 1990), BGBl. Nr. 87/1989, in der Fassung BGBl. Nr. 452/1992 in Verbindung mit § 11.08 sowie Anlage 7 der Wasserstraßen-Verkehrsordnung vom 27. April 1993, BGBl. Nr. 265, für österreichische Staatsbürger ausgestellten Schifferausweise werden als Paßersatz anerkannt.

@@ -1,6 +1,6 @@
 # Wahlkartenverordnung 2012 (WAHLKARTENVERORDNUNG-2012)
 
-State law, first published LGBl. Nr. 50/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000890) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/wahlkartenverordnung-2012.md)
+State law, first published LGBl. Nr. 50/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000890) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/wahlkartenverordnung-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/wahlkartenverordnung-2012.md)
 
 ## § 1 WAHLKARTENVERORDNUNG-2012
 **§ 1**

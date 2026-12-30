@@ -1,6 +1,6 @@
 # Nicht klimaschädliche Infrastrukturprojekte-VO
 
-Ordinance, first published BGBl. II Nr. 319/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012386) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nicht-klimaschaedliche-infrastrukturprojekte-vo.md)
+Ordinance, first published BGBl. II Nr. 319/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012386) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nicht-klimaschaedliche-infrastrukturprojekte-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nicht-klimaschaedliche-infrastrukturprojekte-vo.md)
 
 ## § 1 Nicht klimaschädliche Infrastrukturprojekte-VO
 § 1. (1) Gemäß § 12a Abs. 9 KStG 1988 bleiben bei der Ermittlung des Zinsüberhangs im Sinne des § 12a Abs. 3 KStG 1988 Zinsaufwendungen außer Ansatz, die nachweislich und ausschließlich zur Finanzierung von langfristigen öffentlichen Infrastrukturprojekten innerhalb der Europäischen Union von allgemeinem öffentlichen Interesse verwendet werden; dies gilt korrespondierend für Einkünfte aus solchen Infrastrukturprojekten bei der Ermittlung des steuerlichen EBITDA im Sinne des § 12a Abs. 4 KStG 1988. Ausgenommen davon sind Atomkraftwerke und klimaschädliche Infrastrukturprojekte.

@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass die Wortfolge „Sachverständigen oder“ in § 126 Abs. 4 dritter Satz der Strafprozessordnung 1975 verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 40/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009132) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-wortfolge.md)
+Notice, first published BGBl. I Nr. 40/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009132) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-die-wortfolge.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-wortfolge.md)
 
 ## Art. 1 VfGH-Ausspruch, dass die Wortfolge „Sachverständigen oder“ in § 126 Abs. 4 dritter Satz der Strafprozessordnung 1975 verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 10. März 2015, G 180/2014-30, G 216/2014-25, G 232/2014-27, G 42/2015-4, G 77/2015-5, dem Bundeskanzler zugestellt am 7. April 2015, zu Recht erkannt:

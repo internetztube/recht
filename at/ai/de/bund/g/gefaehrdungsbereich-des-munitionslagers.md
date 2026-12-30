@@ -1,6 +1,6 @@
 # Gefährdungsbereich des Munitionslagers Langenlebarn
 
-Ordinance, first published BGBl. Nr. 216/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005324) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gefaehrdungsbereich-des-munitionslagers.md)
+Ordinance, first published BGBl. Nr. 216/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005324) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gefaehrdungsbereich-des-munitionslagers.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gefaehrdungsbereich-des-munitionslagers.md)
 
 ## § 1 Gefährdungsbereich des Munitionslagers Langenlebarn
 § 1. Als Gefährdungsbereich des Munitionslagers Langenlebarn wer die im § 2 näher bezeichneten Teile der Katastralgemeinden Langenlebarn-Oberaigen, -Unteraigen, Königstetten und Tulbing (Gerichtsbezirk Tulln) bestimmt. Die genaue Abgrenzung der vom Gefährdungsbereich erfaßten Teile ist aus den einen Bestandteil dieser Verordnung bildenden Anlagen 1 und 2 im einzelnen ersichtlich.

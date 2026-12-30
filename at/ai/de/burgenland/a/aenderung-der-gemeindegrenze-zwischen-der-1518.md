@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen der Stadtgemeinde Stadtschlaining und der Gemeinde Weiden bei Rechnitz (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1518)
 
-State law, first published LGBl. Nr. 41/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001518) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1518.md)
+State law, first published LGBl. Nr. 41/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001518) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1518.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-der-1518.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DER-1518
 **§ 1**

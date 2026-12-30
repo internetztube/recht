@@ -1,6 +1,6 @@
 # Verbot des Inverkehrbringens des Maises Zea mays L., Linie MON 810 zum Zweck des Anbaus in Österreich
 
-Ordinance, first published BGBl. II Nr. 181/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005834) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-des-inverkehrbringens-des-maises-zea-mays-l-linie-mon-810-zum-zweck-des-a.md)
+Ordinance, first published BGBl. II Nr. 181/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005834) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-des-inverkehrbringens-des-maises-zea-mays-l-linie-mon-810-zum-zweck-des-a.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-des-inverkehrbringens-des-maises-zea-mays-l-linie-mon-810-zum-zweck-des-a.md)
 
 ## § 1 Verbot des Inverkehrbringens des Maises Zea mays L., Linie MON 810 zum Zweck des Anbaus in Österreich
 § 1. (1) Das Inverkehrbringen der im Folgenden beschriebenen Erzeugnisse zum Zweck des Anbaus in Österreich ist verboten:

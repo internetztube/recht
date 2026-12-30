@@ -1,6 +1,6 @@
 # Sperrgebiet Feliferhof
 
-Ordinance, first published BGBl. II Nr. 334/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002210) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-feliferhof.md)
+Ordinance, first published BGBl. II Nr. 334/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002210) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-feliferhof.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-feliferhof.md)
 
 ## § 1 Sperrgebiet Feliferhof
 § 1. (1) Bestimmte Gebiete im Bereich des Garnisonsübungs- und Schießplatzes Feliferhof werden zum Sperrgebiet erklärt. Diese Gebiete liegen in der Gemeinde Graz.

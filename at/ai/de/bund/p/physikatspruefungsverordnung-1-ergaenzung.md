@@ -1,6 +1,6 @@
 # Physikatsprüfungsverordnung – 1. Ergänzung
 
-Ordinance, first published RGBl. Nr. 139/1873. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008291) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/physikatspruefungsverordnung-1-ergaenzung.md)
+Ordinance, first published RGBl. Nr. 139/1873. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008291) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/physikatspruefungsverordnung-1-ergaenzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/physikatspruefungsverordnung-1-ergaenzung.md)
 
 ## Art. 1 Physikatsprüfungsverordnung – 1. Ergänzung
 Im Nachhange zur Verordnung vom 21. März 1873 (RGBl. Nr. 37), betreffend die Prüfung der Ärzte zur Erlangung einer bleibenden Anstellung im öffentlichen Sanitätsdienste bei den politischen Behörden werden rücksichtlich des Umfanges der Prüfungsgegenstände, soweit derselbe nicht ohnehin aus jener Verordnung ersichtlich ist, nachstehende Bestimmungen getroffen:

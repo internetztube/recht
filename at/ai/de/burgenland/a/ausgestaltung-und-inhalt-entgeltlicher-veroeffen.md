@@ -1,6 +1,6 @@
 # Ausgestaltung und Inhalt entgeltlicher Veröffentlichungen von Rechtsträgern des Landes und der Gemeinden, Richtlinien (AUSGESTALTUNG-UND-INHALT-ENTGELTLICHER-VEROEFFEN)
 
-State law, first published LGBl. Nr. 56/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000894) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausgestaltung-und-inhalt-entgeltlicher-veroeffen.md)
+State law, first published LGBl. Nr. 56/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000894) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausgestaltung-und-inhalt-entgeltlicher-veroeffen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausgestaltung-und-inhalt-entgeltlicher-veroeffen.md)
 
 ## § 1 AUSGESTALTUNG-UND-INHALT-ENTGELTLICHER-VEROEFFEN
 **§ 1**

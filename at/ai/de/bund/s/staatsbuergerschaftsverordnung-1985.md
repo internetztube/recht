@@ -1,6 +1,6 @@
 # Staatsbürgerschaftsverordnung 1985
 
-Ordinance, first published BGBl. Nr. 329/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005589) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatsbuergerschaftsverordnung-1985.md)
+Ordinance, first published BGBl. Nr. 329/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005589) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatsbuergerschaftsverordnung-1985.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatsbuergerschaftsverordnung-1985.md)
 
 Open the part you need:
 

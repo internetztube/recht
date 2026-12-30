@@ -1,6 +1,6 @@
 # Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein
 
-Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002868) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufnahme-in-ein-dienstverhaeltnis-zum-fuerstentum.md)
+Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002868) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufnahme-in-ein-dienstverhaeltnis-zum-fuerstentum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufnahme-in-ein-dienstverhaeltnis-zum-fuerstentum.md)
 
 ## § 1 Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein
 **Begriffsbestimmungen**

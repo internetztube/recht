@@ -1,6 +1,6 @@
 # Kraftstoffverordnung 2012
 
-Ordinance, first published BGBl. II Nr. 398/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008075) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kraftstoffverordnung-2012.md)
+Ordinance, first published BGBl. II Nr. 398/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008075) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kraftstoffverordnung-2012.md)
 
 Open the part you need:
 

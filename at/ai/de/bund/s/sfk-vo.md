@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act goes by the name SFK-VO: [Stmk. Fachausbildung der Sicherheitsfachkräfte](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stmk-fachausbildung-der-sicherheitsfachkraefte.md) (1 provisions)
 
-Ordinance, first published BGBl. Nr. 277/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008960) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sfk-vo.md)
+Ordinance, first published BGBl. Nr. 277/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008960) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sfk-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sfk-vo.md)
 
 ## § 1 SFK-VO
 **Inhalt und Umfang der Fachausbildung**

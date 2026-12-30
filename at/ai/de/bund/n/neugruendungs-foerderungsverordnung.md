@@ -1,6 +1,6 @@
 # Neugründungs-Förderungsverordnung
 
-Ordinance, first published BGBl. II Nr. 278/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005155) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/neugruendungs-foerderungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 278/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005155) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/neugruendungs-foerderungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/neugruendungs-foerderungsverordnung.md)
 
 ## § 1 Neugründungs-Förderungsverordnung
 **Förderung der Neugründung**
@@ -23,7 +23,7 @@ Version since 2015-11-28 (BGBl. II Nr. 390/2015), [source](https://www.ris.bka.g
 (3) Keine Neugründung liegt vor, wenn sich der Betriebsinhaber (Abs. 2) innerhalb der letzten 5 Jahre vor dem Zeitpunkt der Neugründung als Betriebsinhaber (Abs. 2) eines Betriebes vergleichbarer Art betätigt hat. Vergleichbare Betriebe sind solche der selben Klasse im Sinne der Systematik der Wirtschaftstätigkeiten, ÖNACE in der geltenden Fassung (herausgegeben von der Bundesanstalt Statistik Österreich).
 Version since 2016-01-01 (BGBl. II Nr. 390/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40176386)
 Decisions (1 of 1):
-- [VwGH Ra 2016/13/0043](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2017/07/JWT_2016130043_20170726L00.md) 2017-07-26: … dnen, die konkrete Zuordnung ist auch bekämpfbar vergleiche , die Erkenntnisse vom 27. Februar 2003, 2002/09/0116, und vom 22. März 2007, 2005/09/0104, VwSlg. 17.143/A): 47 Das Bundesfinanzgericht hat nicht im Sinne des § 2 Abs. 1 Neugründungs-Förderungsverordnung geprüft, ob die für den konkreten Betrieb wesentlichen Betriebsgrundlagen neu geschaffen wurden, sondern ist davon ausgegangen, dass schon deswegen keine Neugründung vorliegt, weil sich der Betriebsinhaber bereits in vergleichbarer Art betätigt hat (§ 2 Abs.
+- [VwGH Ra 2016/13/0043](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2017/07/JWT_2016130043_20170726L00.md) 2017-07-26: … dnen, die konkrete Zuordnung ist auch bekämpfbar vergleiche , die Erkenntnisse vom 27. Februar 2003, 2002/09/0116, und vom 22. März 2007, 2005/09/0104, VwSlg. 17.143/A): 47 Das Bundesfinanzgericht hat nicht im Sinne des § 2 Abs. 1 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Neugr%C3%BCndungs-F%C3%B6rderungsverordnung%20%C2%A72)
 
 ## § 3 Neugründungs-Förderungsverordnung

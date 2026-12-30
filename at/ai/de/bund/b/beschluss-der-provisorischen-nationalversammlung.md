@@ -1,6 +1,6 @@
 # Beschluß der Provisorischen Nationalversammlung über die Aufhebung der Zensur
 
-Federal constitutional act, first published StGBl. Nr. 3/1918. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000033) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-der-provisorischen-nationalversammlung.md)
+Federal constitutional act, first published StGBl. Nr. 3/1918. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000033) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-der-provisorischen-nationalversammlung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschluss-der-provisorischen-nationalversammlung.md)
 
 ## Art. 1 Beschluß der Provisorischen Nationalversammlung über die Aufhebung der Zensur
 1. Jede Zensur ist als dem Grundrecht der Staatsbürger widersprechend als rechtsungültig aufgehoben.

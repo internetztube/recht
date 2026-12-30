@@ -1,6 +1,6 @@
 # Bgld. BH-Übertragungsverordnung – Arbeits- und Sozialrechtsdelikte (BGLD-BH-UEV-ARBEITS-UND-SOZIALRECHTSDELIKTE)
 
-State law, first published LGBl. Nr. 6/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001554) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bgld-bh-uev-arbeits-und-sozialrechtsdelikte.md)
+State law, first published LGBl. Nr. 6/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001554) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bgld-bh-uev-arbeits-und-sozialrechtsdelikte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bgld-bh-uev-arbeits-und-sozialrechtsdelikte.md)
 
 ## § 1 BGLD-BH-UEV-ARBEITS-UND-SOZIALRECHTSDELIKTE
 **§ 1**

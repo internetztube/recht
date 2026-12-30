@@ -1,6 +1,6 @@
 # Feuerwehr- und Rettungsverordnung (FSG-FRV)
 
-Ordinance, first published BGBl. II Nr. 378/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012831) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fsg-frv.md)
+Ordinance, first published BGBl. II Nr. 378/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012831) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg-frv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fsg-frv.md)
 
 ## § 1 FSG-FRV
 **Form und Inhalt des Feuerwehrführerscheines**

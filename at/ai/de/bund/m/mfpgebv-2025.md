@@ -1,6 +1,6 @@
 # Militärflugplatz-Gebührenverordnung 2025 (MFPGebV 2025)
 
-Ordinance, first published BGBl. II Nr. 174/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mfpgebv-2025.md)
+Ordinance, first published BGBl. II Nr. 174/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012944) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mfpgebv-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mfpgebv-2025.md)
 
 ## § 1 MFPGebV 2025
 **Allgemeines**

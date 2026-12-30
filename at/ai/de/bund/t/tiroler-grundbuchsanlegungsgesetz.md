@@ -1,6 +1,6 @@
 # Tiroler Grundbuchsanlegungsgesetz
 
-Federal act, first published GVBlTirVbg.Nr. 9/1897. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001706) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tiroler-grundbuchsanlegungsgesetz.md)
+Federal act, first published GVBlTirVbg.Nr. 9/1897. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001706) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiroler-grundbuchsanlegungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tiroler-grundbuchsanlegungsgesetz.md)
 
 ## § 3 Tiroler Grundbuchsanlegungsgesetz
 **2. Innere Einrichtung der Grundbücher.**

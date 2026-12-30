@@ -1,6 +1,6 @@
 # Schutz der persönlichen Freiheit
 
-Federal constitutional act, first published BGBl. Nr. 684/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000950) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutz-der-persoenlichen-freiheit.md)
+Federal constitutional act, first published BGBl. Nr. 684/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000950) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutz-der-persoenlichen-freiheit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutz-der-persoenlichen-freiheit.md)
 
 ## Art. 1 Schutz der persönlichen Freiheit
 **Artikel 1**

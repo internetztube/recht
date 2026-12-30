@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called Änderung der Landesgrenze Oberösterreich – Salzburg. That is [Änderung der Landesgrenze Oberösterreich - Salzburg](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-landesgrenze-oberoesterreich.md) (5 provisions); this file has 3.
 
-Federal act, first published BGBl. Nr. 246/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000438) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-landesgrenze-oberoesterreich-salzburg.md)
+Federal act, first published BGBl. Nr. 246/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000438) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-landesgrenze-oberoesterreich-salzburg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-landesgrenze-oberoesterreich-salzburg.md)
 
 ## § 1 Änderung der Landesgrenze Oberösterreich – Salzburg
 § 1. Die Landesgrenze zwischen den Bundesländern Oberösterreich und Salzburg wird wie folgt geändert:

@@ -1,6 +1,6 @@
 # Übertragung einzelner Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde Leithaprodersdorf auf die Landesregierung (UEBERTRAGUNG-EINZELNER-ANGELEGENHEITEN-DES-EIGEN)
 
-State law, first published LGBl. Nr. 27/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001405) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-einzelner-angelegenheiten-des-eigen.md)
+State law, first published LGBl. Nr. 27/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001405) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-einzelner-angelegenheiten-des-eigen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-einzelner-angelegenheiten-des-eigen.md)
 
 ## § 1 UEBERTRAGUNG-EINZELNER-ANGELEGENHEITEN-DES-EIGEN
 **§ 1**

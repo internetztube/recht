@@ -1,6 +1,6 @@
 # Freistellung von vertikalen Vertriebsbindungen
 
-Ordinance, first published BGBl. II Nr. 486/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002368) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freistellung-von-vertikalen-vertriebsbindungen.md)
+Ordinance, first published BGBl. II Nr. 486/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002368) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freistellung-von-vertikalen-vertriebsbindungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freistellung-von-vertikalen-vertriebsbindungen.md)
 
 ## § 1 Freistellung von vertikalen Vertriebsbindungen
 § 1. (1) Für vertikale Vertriebsbindungen, auf die Art. 81 EG-Vertrag nicht anzuwenden ist, liegt kein Untersagungsgrund nach § 30c KartG 1988 vor, wenn sie sinngemäß den Freistellungsvoraussetzungen nach den unter Z 1 und 2 genannten Verordnungen nach Art. 81 Abs. 3 EG-Vertrag in der im Zeitpunkt des In-Kraft-Tretens dieser Verordnung geltenden Fassung entsprechen:

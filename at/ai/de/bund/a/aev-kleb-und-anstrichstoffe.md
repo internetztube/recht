@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Klebstoffen, Druckfarben, Farben und Lacken sowie Holzschutz- und Bautenschutzmitteln (AEV Kleb- und Anstrichstoffe)
 
-Ordinance, first published BGBl. II Nr. 5/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-kleb-und-anstrichstoffe.md)
+Ordinance, first published BGBl. II Nr. 5/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011163) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-kleb-und-anstrichstoffe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-kleb-und-anstrichstoffe.md)
 
 ## § 1 AEV Kleb- und Anstrichstoffe
 § 1. (1) Im Sinne dieser Verordnung ist:

@@ -1,6 +1,6 @@
 # Änderung des Gemeindeverbandes Bocksdorf-Heugraben-Rohr im Burgenland (AENDERUNG-DES-GEMEINDEVERBANDES-BOCKSDORF-HEUGRA)
 
-State law, first published LGBl. Nr. 42/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000499) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-des-gemeindeverbandes-bocksdorf-heugra.md)
+State law, first published LGBl. Nr. 42/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000499) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-des-gemeindeverbandes-bocksdorf-heugra.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-des-gemeindeverbandes-bocksdorf-heugra.md)
 
 ## § 1 AENDERUNG-DES-GEMEINDEVERBANDES-BOCKSDORF-HEUGRA
 **§ 1**

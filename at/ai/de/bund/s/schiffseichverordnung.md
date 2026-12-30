@@ -1,6 +1,6 @@
 # Schiffseichverordnung
 
-Ordinance, first published BGBl. Nr. 667/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011850) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schiffseichverordnung.md)
+Ordinance, first published BGBl. Nr. 667/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011850) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schiffseichverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schiffseichverordnung.md)
 
 Open the part you need:
 

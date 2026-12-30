@@ -1,6 +1,6 @@
 # Führerscheingesetz-Durchführungsverordnung (FSG-DV)
 
-Ordinance, first published BGBl. II Nr. 320/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012724) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fsg-dv.md)
+Ordinance, first published BGBl. II Nr. 320/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012724) · [earlier versions (55)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg-dv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fsg-dv.md)
 
 Open the part you need:
 

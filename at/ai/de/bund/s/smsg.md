@@ -1,6 +1,6 @@
 # Sozialministeriumservicegesetz (SMSG)
 
-Federal act, first published BGBl. I Nr. 150/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002179) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/smsg.md)
+Federal act, first published BGBl. I Nr. 150/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002179) · [earlier versions (20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/smsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/smsg.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Limit-Verordnung 2026/26
 
-Ordinance, first published BGBl. II Nr. 33/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013110) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/limit-verordnung-2026-26.md)
+Ordinance, first published BGBl. II Nr. 33/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013110) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/limit-verordnung-2026-26.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/limit-verordnung-2026-26.md)
 
 **Enacted changes:** § 1 (until 2027-08-31), § 2 (until 2027-08-31), § 3 (until 2027-08-31), § 4 (until 2027-08-31), § 5 (until 2027-08-31), § 6 (until 2027-08-31), § 7 (until 2027-08-31)
 

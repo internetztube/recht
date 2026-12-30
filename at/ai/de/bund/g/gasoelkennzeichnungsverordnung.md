@@ -1,6 +1,6 @@
 # Gasölkennzeichnungsverordnung
 
-Ordinance, first published BGBl. II Nr. 450/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001682) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gasoelkennzeichnungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 450/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001682) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gasoelkennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gasoelkennzeichnungsverordnung.md)
 
 ## § 1 Gasölkennzeichnungsverordnung
 § 1. Gasöl, das besonders zu kennzeichnen ist, sind folgende Kennzeichnungsstoffe, jeweils gleichmäßig verteilt, beizumengen:

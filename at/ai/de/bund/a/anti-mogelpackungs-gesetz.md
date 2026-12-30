@@ -1,6 +1,6 @@
 # Anti-Mogelpackungs-Gesetz
 
-Federal act, first published BGBl. I Nr. 9/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013127) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anti-mogelpackungs-gesetz.md)
+Federal act, first published BGBl. I Nr. 9/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013127) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anti-mogelpackungs-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anti-mogelpackungs-gesetz.md)
 
 **Enacted changes:** § 1 (until 2030-06-30), § 2 (until 2030-06-30), § 3 (until 2030-06-30), § 4 (until 2030-06-30), § 5 (until 2030-06-30), § 6 (until 2030-06-30)
 

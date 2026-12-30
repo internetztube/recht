@@ -1,6 +1,6 @@
 # Gemeindestrukturverbesserungsgesetz (GEMEINDESTRUKTURVERBESSERUNGSGESETZ)
 
-State law, first published LGBl. Nr. 44/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000088) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeindestrukturverbesserungsgesetz.md)
+State law, first published LGBl. Nr. 44/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000088) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindestrukturverbesserungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeindestrukturverbesserungsgesetz.md)
 
 ## § 1 GEMEINDESTRUKTURVERBESSERUNGSGESETZ
 **I. Abschnitt**

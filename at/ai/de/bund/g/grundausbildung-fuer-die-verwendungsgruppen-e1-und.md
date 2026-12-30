@@ -1,6 +1,6 @@
 # Grundausbildung für die Verwendungsgruppen E1 und W1 im Bereich der Justizwache
 
-Ordinance, first published BGBl. II Nr. 337/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000951) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildung-fuer-die-verwendungsgruppen-e1-und.md)
+Ordinance, first published BGBl. II Nr. 337/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000951) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildung-fuer-die-verwendungsgruppen-e1-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildung-fuer-die-verwendungsgruppen-e1-und.md)
 
 ## § 1 Grundausbildung für die Verwendungsgruppen E1 und W1 im Bereich der Justizwache
 § 1. (1) Die für die Zulassung zur Grundausbildung für die Verwendungsgruppe E1 nach Z 8.15 Abs. 1 lit. c sublit. bb oder für die Verwendungsgruppe W1 nach Z 55.2 Abs. 1 lit. c sublit. bb der Anlage 1 zum BDG 1979 erforderliche praktische Verwendung hat in einer Verwendung als Dienstführender im Justizwach- oder Werkstättendienst zu bestehen.

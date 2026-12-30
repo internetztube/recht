@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Rechtsstellung von Gemeinden der Evangelischen Kirche](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtsstellung-von-gemeinden-der-evangelischen-10009456.md) (1 provisions), [Rechtsstellung von Gemeinden der Evangelischen Kirche](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtsstellung-von-gemeinden-der-evangelischen-10009480.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 512/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009443) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtsstellung-von-gemeinden-der-evangelischen.md)
+Notice, first published BGBl. Nr. 512/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009443) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtsstellung-von-gemeinden-der-evangelischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtsstellung-von-gemeinden-der-evangelischen.md)
 
 ## Art. 1 Rechtsstellung von Gemeinden der Evangelischen Kirche
 - 1. Der

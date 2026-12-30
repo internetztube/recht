@@ -1,6 +1,6 @@
 # Verbot von Halonen
 
-Ordinance, first published BGBl. Nr. 576/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010627) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-von-halonen.md)
+Ordinance, first published BGBl. Nr. 576/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010627) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-von-halonen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-von-halonen.md)
 
 ## § 1 Verbot von Halonen
 **Verbote**

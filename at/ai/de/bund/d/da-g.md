@@ -1,6 +1,6 @@
 # Diplomatische Akademie-Gesetz (DA-G)
 
-Federal act, first published BGBl. Nr. 178/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009008) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/da-g.md)
+Federal act, first published BGBl. Nr. 178/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009008) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/da-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/da-g.md)
 
 Open the part you need:
 

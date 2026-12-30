@@ -1,6 +1,6 @@
 # Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 
-Ordinance, first published BGBl. Nr. 141/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007798) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoechstsaetze-der-inkassoinstituten-gebuehrenden.md)
+Ordinance, first published BGBl. Nr. 141/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007798) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoechstsaetze-der-inkassoinstituten-gebuehrenden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoechstsaetze-der-inkassoinstituten-gebuehrenden.md)
 
 ## § 1 Höchstsätze der Inkassoinstituten gebührenden Vergütungen
 § 1. Für die den Inkassoinstituten für ihre Tätigkeiten bei der Einziehung fremder Forderungen gebührenden Vergütungen werden in den §§ 2 und 3 folgende Höchstbeträge festgelegt.

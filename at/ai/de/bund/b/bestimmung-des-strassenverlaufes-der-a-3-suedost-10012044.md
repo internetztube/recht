@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 3 Südost Autobahn und der B 16 Ödenburger Straße im Bereich der Gemeinde Wulkaprodersdorf
 
-Ordinance, first published BGBl. Nr. 673/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012044) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-3-suedost-10012044.md)
+Ordinance, first published BGBl. Nr. 673/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012044) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-3-suedost-10012044.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-3-suedost-10012044.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 3 Südost Autobahn und der B 16 Ödenburger Straße im Bereich der Gemeinde Wulkaprodersdorf
 - 1. Der Straßenverlauf eines Abschnittes der A 3 Südost Autobahn wird im Bereich der Gemeinde Wulkaprodersdorf wie folgt bestimmt:

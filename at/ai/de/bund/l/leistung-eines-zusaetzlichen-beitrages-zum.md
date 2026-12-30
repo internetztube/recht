@@ -1,6 +1,6 @@
 # Leistung eines zusätzlichen Beitrages zum internationalen Fonds für landwirtschaftliche Entwicklung
 
-Federal act, first published BGBl. Nr. 348/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004352) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistung-eines-zusaetzlichen-beitrages-zum.md)
+Federal act, first published BGBl. Nr. 348/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004352) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistung-eines-zusaetzlichen-beitrages-zum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistung-eines-zusaetzlichen-beitrages-zum.md)
 
 ## § 1 Leistung eines zusätzlichen Beitrages zum internationalen Fonds für landwirtschaftliche Entwicklung
 § 1. (1) Die Republik Österreich leistet zum Internationalen Fonds für landwirtschaftliche Entwicklung einen zusätzlichen Beitrag in Höhe von 74 550 000 S.

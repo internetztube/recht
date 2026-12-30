@@ -1,6 +1,6 @@
 # Pflichtschulerhaltungs-Grundsatzgesetz
 
-Federal act, first published BGBl. Nr. 163/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pflichtschulerhaltungs-grundsatzgesetz.md)
+Federal act, first published BGBl. Nr. 163/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009231) · [earlier versions (23)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflichtschulerhaltungs-grundsatzgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pflichtschulerhaltungs-grundsatzgesetz.md)
 
 Open the part you need:
 

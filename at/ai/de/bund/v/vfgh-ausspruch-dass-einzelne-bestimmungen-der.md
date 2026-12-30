@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass einzelne Bestimmungen der Marktordnungsgesetz-Novellen 1985, 1986 und 1987 verfassungswidrig waren und einzelne Bestimmungen der Marktordnungsgesetz-Novellen 1985, 1986, 1987 und 1988 aufgehoben werden
 
-Notice, first published BGBl. Nr. 220/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001123) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-einzelne-bestimmungen-der.md)
+Notice, first published BGBl. Nr. 220/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001123) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-einzelne-bestimmungen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-einzelne-bestimmungen-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass einzelne Bestimmungen der Marktordnungsgesetz-Novellen 1985, 1986 und 1987 verfassungswidrig waren und einzelne Bestimmungen der Marktordnungsgesetz-Novellen 1985, 1986, 1987 und 1988 aufgehoben werden
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 8. März 1991,

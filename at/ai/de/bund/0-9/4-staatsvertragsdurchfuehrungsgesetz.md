@@ -1,6 +1,6 @@
 # 4. Staatsvertragsdurchführungsgesetz
 
-Federal act, first published BGBl. Nr. 177/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000298) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/4-staatsvertragsdurchfuehrungsgesetz.md)
+Federal act, first published BGBl. Nr. 177/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000298) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/4-staatsvertragsdurchfuehrungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/4-staatsvertragsdurchfuehrungsgesetz.md)
 
 ## § 1 4. Staatsvertragsdurchführungsgesetz
 **Artikel II.**

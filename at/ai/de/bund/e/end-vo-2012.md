@@ -1,6 +1,6 @@
 # NetzdienstleistungsVO Strom 2012 (END-VO 2012)
 
-Ordinance, first published BGBl. II Nr. 477/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008149) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/end-vo-2012.md)
+Ordinance, first published BGBl. II Nr. 477/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008149) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/end-vo-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/end-vo-2012.md)
 
 **Enacted changes:** § 2 (new from 2027-01-01), § 8 (new from 2027-01-01), § 14 (new from 2027-01-01), § 16 (new from 2027-01-01)
 

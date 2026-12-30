@@ -1,6 +1,6 @@
 # Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 194/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006327) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/foto-und-multimediakaufmann-frau.md)
+Ordinance, first published BGBl. II Nr. 194/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006327) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foto-und-multimediakaufmann-frau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/foto-und-multimediakaufmann-frau.md)
 
 ## § 1 Foto- und Multimediakaufmann/-frau-Ausbildungsordnung
 **Lehrberuf Foto- und Multimediakaufmann/-frau**

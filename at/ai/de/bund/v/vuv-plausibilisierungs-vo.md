@@ -1,6 +1,6 @@
 # VuV-Plausibilisierungs-VO
 
-Ordinance, first published BGBl. II Nr. 324/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012745) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vuv-plausibilisierungs-vo.md)
+Ordinance, first published BGBl. II Nr. 324/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012745) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vuv-plausibilisierungs-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vuv-plausibilisierungs-vo.md)
 
 ## § 1 VuV-Plausibilisierungs-VO
 § 1. (1) In Fällen, in denen keine Förderung des Bundes gemäß dem 3. Abschnitt des Umweltförderungsgesetzes – UFG, BGBl. Nr. 185/1993, ausbezahlt wird, kann das Vorliegen der materiellen Fördervoraussetzungen plausibilisiert werden durch

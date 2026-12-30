@@ -1,6 +1,6 @@
 # Burgenländisches Landessicherheitsgesetz (Bgld. LSG)
 
-State law, first published LGBl. Nr. 30/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001216) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lsg.md)
+State law, first published LGBl. Nr. 30/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001216) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lsg.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Kreditinstitute-Risikomanagementverordnung (KI-RMV)
 
-Ordinance, first published BGBl. II Nr. 487/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008739) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/ki-rmv.md)
+Ordinance, first published BGBl. II Nr. 487/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008739) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/ki-rmv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/ki-rmv.md)
 
 ## § 1 KI-RMV
 **1. Abschnitt**

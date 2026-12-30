@@ -1,6 +1,6 @@
 # Errichtung eines örtlichen Tourismusverbandes in Hackerberg (ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-I)
 
-State law, first published LGBl. Nr. 2/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000191) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-i.md)
+State law, first published LGBl. Nr. 2/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000191) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-i.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-i.md)
 
 ## Art. 1 ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-I
 In der Gemeinde Hackerberg wird ein örtlicher Tourismusverband errichtet.

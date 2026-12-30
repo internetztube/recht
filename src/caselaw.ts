@@ -157,6 +157,8 @@ export class Matcher {
 export function summary(head: Record<string, any>, text: string): string {
   const note = text.match(/^(?:Leitsatz|Rechtssatz)\n([^\n]+)/m)?.[1] ?? (typeof head.keywords === "string" ? head.keywords : "");
   const s = note.split(/\s+/).filter(Boolean).join(" ").replace(/-\s(?=[a-zäöü])/g, "");
+  // The source's placeholder for a decision it has not indexed yet.
+  if (/^Auswertung in Arbeit/.test(s)) return "";
   return s.length > 240 ? `${s.slice(0, 240)} …` : s;
 }
 

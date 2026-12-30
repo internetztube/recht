@@ -1,6 +1,6 @@
 # Presseförderungsgesetz 2004 (PresseFG 2004)
 
-Federal act, first published BGBl. I Nr. 136/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003079) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pressefg-2004.md)
+Federal act, first published BGBl. I Nr. 136/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003079) · [earlier versions (20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pressefg-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pressefg-2004.md)
 
 Open the part you need:
 

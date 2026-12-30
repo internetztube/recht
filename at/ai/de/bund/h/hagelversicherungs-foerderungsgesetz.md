@@ -1,6 +1,6 @@
 # Hagelversicherungs-Förderungsgesetz
 
-Federal act, first published BGBl. Nr. 64/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006223) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hagelversicherungs-foerderungsgesetz.md)
+Federal act, first published BGBl. Nr. 64/1955. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006223) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hagelversicherungs-foerderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hagelversicherungs-foerderungsgesetz.md)
 
 ## § 1 Hagelversicherungs-Förderungsgesetz
 § 1. (1) Der Bund gewährt den Versicherungsnehmerinnen und Versicherungsnehmern für die Versicherungsprämien gegen Schäden

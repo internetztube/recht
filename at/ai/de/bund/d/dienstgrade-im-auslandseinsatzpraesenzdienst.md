@@ -1,6 +1,6 @@
 # Dienstgrade im Auslandseinsatzpräsenzdienst
 
-Ordinance, first published BGBl. II Nr. 309/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004320) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstgrade-im-auslandseinsatzpraesenzdienst.md)
+Ordinance, first published BGBl. II Nr. 309/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004320) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstgrade-im-auslandseinsatzpraesenzdienst.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstgrade-im-auslandseinsatzpraesenzdienst.md)
 
 ## § 1 Dienstgrade im Auslandseinsatzpräsenzdienst
 § 1. (1) Die in der nachstehenden Tabelle angeführten Dienste von Soldaten, die den Auslandseinsatzpräsenzdienst leisten, werden den folgenden Funktionen und diese hinsichtlich ihrer besoldungsrechtlichen Stellung den folgenden Dienstgraden zugeordnet:

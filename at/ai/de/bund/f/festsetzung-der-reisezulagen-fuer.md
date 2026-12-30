@@ -1,6 +1,6 @@
 # Festsetzung der Reisezulagen für Dienstverrichtungen im Ausland
 
-Federal act, first published BGBl. II Nr. 434/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001671) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-reisezulagen-fuer.md)
+Federal act, first published BGBl. II Nr. 434/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001671) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-reisezulagen-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-reisezulagen-fuer.md)
 
 ## § 1 Festsetzung der Reisezulagen für Dienstverrichtungen im Ausland
 § 1. Die Reisezulagen für Dienstverrichtungen im Ausland werden wie folgt festgesetzt:

@@ -1,6 +1,6 @@
 # Einkommens- und Lebensbedingungen-Statistikverordnung (ELStV)
 
-Ordinance, first published BGBl. II Nr. 277/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006884) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elstv.md)
+Ordinance, first published BGBl. II Nr. 277/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006884) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elstv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elstv.md)
 
 ## § 1 ELStV
 **Anordnung zur Erstellung der Statistik der Einkommens- und Lebensbedingungen**

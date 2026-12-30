@@ -1,0 +1,10 @@
+# Festsetzung eines Zuschlags zu den im Notariatstarifgesetz angeführten festen Gebührenbeträgen: earlier versions
+
+[Festsetzung eines Zuschlags zu den im Notariatstarifgesetz angeführten festen Gebührenbeträgen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012554.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012554&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2010-08-01 (BGBl. II Nr. 218/2010): [Festsetzung eines Zuschlags zu den im Notariatstarifgesetz angeführten festen Gebührenbeträgen as it stood](https://raw.githubusercontent.com/internetztube/recht/a63095179bf924b33b5ec692bd522842a9a51a4c/at/law/de/bund/f/festsetzung-eines-zuschlags-zu-den-im-20012554.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

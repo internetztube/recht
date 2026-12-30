@@ -1,6 +1,6 @@
 # Embleme der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung
 
-Ordinance, first published BGBl. II Nr. 12/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008193) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/embleme-der-organisation-fuer-wirtschaftliche.md)
+Ordinance, first published BGBl. II Nr. 12/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008193) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/embleme-der-organisation-fuer-wirtschaftliche.md)
 
 ## § 0 Embleme der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung
 *No text in this corpus, open it in RIS.*

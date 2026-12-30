@@ -1,6 +1,6 @@
 # Schulsprengel der Vorschulklassen (SCHULSPRENGEL-DER-VORSCHULKLASSEN)
 
-State law, first published LGBl. Nr. 31/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000168) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schulsprengel-der-vorschulklassen.md)
+State law, first published LGBl. Nr. 31/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000168) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schulsprengel-der-vorschulklassen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schulsprengel-der-vorschulklassen.md)
 
 ## § 1 SCHULSPRENGEL-DER-VORSCHULKLASSEN
 **§ 1**

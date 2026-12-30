@@ -1,6 +1,6 @@
 # Bodenmarkierungsverordnung (BMVO)
 
-Ordinance, first published BGBl. Nr. 848/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012574) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bmvo.md)
+Ordinance, first published BGBl. Nr. 848/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012574) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bmvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bmvo.md)
 
 Open the part you need:
 

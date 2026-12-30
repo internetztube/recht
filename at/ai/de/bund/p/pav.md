@@ -1,6 +1,6 @@
 # Pflichtenaufteilungsverordnung (PAV)
 
-Ordinance, first published BGBl. II Nr. 107/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010205) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pav.md)
+Ordinance, first published BGBl. II Nr. 107/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010205) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pav.md)
 
 ## § 1 PAV
 **Gegenstand**

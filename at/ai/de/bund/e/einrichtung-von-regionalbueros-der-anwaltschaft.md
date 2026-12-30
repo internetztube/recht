@@ -1,6 +1,6 @@
 # Einrichtung von Regionalbüros der Anwaltschaft für Gleichbehandlung in den Bundesländern
 
-Ordinance, first published BGBl. II Nr. 126/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009869) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-von-regionalbueros-der-anwaltschaft.md)
+Ordinance, first published BGBl. II Nr. 126/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009869) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-von-regionalbueros-der-anwaltschaft.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-von-regionalbueros-der-anwaltschaft.md)
 
 ## § 1 Einrichtung von Regionalbüros der Anwaltschaft für Gleichbehandlung in den Bundesländern
 § 1. Es werden Regionalbüros der Anwaltschaft für Gleichbehandlung in

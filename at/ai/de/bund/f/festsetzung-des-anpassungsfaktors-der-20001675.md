@@ -1,6 +1,6 @@
 # Festsetzung des Anpassungsfaktors, der Anpassungsfaktormesszahl, der Anpassungsrichtwertmesszahl sowie des Wertausgleichs für das Jahr 2002
 
-Ordinance, first published BGBl. II Nr. 439/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001675) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-der-20001675.md)
+Ordinance, first published BGBl. II Nr. 439/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001675) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-anpassungsfaktors-der-20001675.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-anpassungsfaktors-der-20001675.md)
 
 ## § 1 Festsetzung des Anpassungsfaktors, der Anpassungsfaktormesszahl, der Anpassungsrichtwertmesszahl sowie des Wertausgleichs für das Jahr 2002
 § 1. Der Anpassungsfaktor für die Anpassung der in den §§ 108g und 108h ASVG angeführten Renten und Pensionen wird für das Jahr 2002 mit 1,011 festgesetzt; die Anpassungsfaktormesszahl wird für das Jahr 2002 mit 118,78, die Anpassungsrichtwertmesszahl wird für das Jahr 2002 mit 118,65 festgesetzt.

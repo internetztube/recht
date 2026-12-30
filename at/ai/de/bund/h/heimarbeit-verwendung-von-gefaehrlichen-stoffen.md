@@ -1,6 +1,6 @@
 # Heimarbeit - Verwendung von gefährlichen Stoffen
 
-Ordinance, first published BGBl. Nr. 178/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008539) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heimarbeit-verwendung-von-gefaehrlichen-stoffen.md)
+Ordinance, first published BGBl. Nr. 178/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008539) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heimarbeit-verwendung-von-gefaehrlichen-stoffen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heimarbeit-verwendung-von-gefaehrlichen-stoffen.md)
 
 ## § 1 Heimarbeit - Verwendung von gefährlichen Stoffen
 § 1. (1) In allen in Betracht kommenden Erzeugungszweigen ist verboten

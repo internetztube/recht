@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Leithaprodersdorf (AUFLOESUNG-DES-STANDESAMTSVERBANDES-LEITHAPRODER)
 
-State law, first published LGBl. Nr. 71/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001154) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-leithaproder.md)
+State law, first published LGBl. Nr. 71/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001154) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-leithaproder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-leithaproder.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-LEITHAPRODER
 **§ 1**

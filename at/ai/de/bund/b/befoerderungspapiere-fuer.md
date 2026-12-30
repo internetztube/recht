@@ -1,6 +1,6 @@
 # Beförderungspapiere für Beförderungstätigkeiten Eisenbahnunternehmen
 
-Ordinance, first published BGBl. II Nr. 340/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007875) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befoerderungspapiere-fuer.md)
+Ordinance, first published BGBl. II Nr. 340/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007875) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befoerderungspapiere-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befoerderungspapiere-fuer.md)
 
 ## § 1 Beförderungspapiere für Beförderungstätigkeiten Eisenbahnunternehmen
 § 1. (1) Für bestimmte Beförderungstätigkeiten von Eisenbahnunternehmen, soweit diese nicht gemäß § 4 Abs. 1 Z 5 Güterbeförderungsgesetz, BGBl. Nr. 593/1995, in Ausübung des Rollfuhrdienstes von der Konzessionspflicht ausgenommen sind, werden die in den nachfolgenden Bestimmungen angeführten (Eisenbahn)Beförderungspapiere anstelle des für Güterbeförderungen über die Grenze sowie bei Beförderungen im Güterfernverkehr (§ 2 Abs. 5 leg. cit.) vorgesehenen Frachtbriefes als Beförderungspapier anerkannt.

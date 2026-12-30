@@ -1,6 +1,6 @@
 # Gemeinsame Förderung der 24-Stunden-Betreuung, Änderung (GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG-A-0903)
 
-State law, first published LGBl. Nr. 66/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000903) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung-a-0903.md)
+State law, first published LGBl. Nr. 66/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000903) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung-a-0903.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinsame-foerderung-der-24-stunden-betreuung-a-0903.md)
 
 ## Art. 1 GEMEINSAME-FOERDERUNG-DER-24-STUNDEN-BETREUUNG-A-0903
 **Artikel I**

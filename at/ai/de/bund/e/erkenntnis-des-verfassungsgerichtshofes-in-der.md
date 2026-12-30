@@ -1,6 +1,6 @@
 # Erkenntnis des Verfassungsgerichtshofes in der Zahl E 4624/2024-15 gemäß § 86a Abs. 2 VfGG
 
-Notice, first published BGBl. II Nr. 153/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012937) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erkenntnis-des-verfassungsgerichtshofes-in-der.md)
+Notice, first published BGBl. II Nr. 153/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012937) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erkenntnis-des-verfassungsgerichtshofes-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erkenntnis-des-verfassungsgerichtshofes-in-der.md)
 
 ## Art. 1 Erkenntnis des Verfassungsgerichtshofes in der Zahl E 4624/2024-15 gemäß § 86a Abs. 2 VfGG
 - 1. Die in BGBl. II Nr. 49/2025 gemäß § 86a VfGG kundgemachten Rechtsfragen werden wie folgt beantwortet:

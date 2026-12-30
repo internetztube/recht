@@ -1,6 +1,6 @@
 # Schusswaffenkennzeichnungsgesetz (SchKG)
 
-Federal act, first published BGBl. I Nr. 117/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011325) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schkg.md)
+Federal act, first published BGBl. I Nr. 117/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011325) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schkg.md)
 
 ## § 1 SchKG
 **Kennzeichnung von Schusswaffen und wesentlichen Bestandteilen von Schusswaffen**

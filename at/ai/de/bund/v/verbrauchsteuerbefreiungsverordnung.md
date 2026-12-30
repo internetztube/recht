@@ -1,6 +1,6 @@
 # Verbrauchsteuerbefreiungsverordnung
 
-Ordinance, first published BGBl. Nr. 3/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004946) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbrauchsteuerbefreiungsverordnung.md)
+Ordinance, first published BGBl. Nr. 3/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004946) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbrauchsteuerbefreiungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbrauchsteuerbefreiungsverordnung.md)
 
 ## § 1 Verbrauchsteuerbefreiungsverordnung
 § 1. (1) Verbrauchsteuerpflichtige Waren, die aus einem Drittland in das Steuergebiet im Sinne der Verbrauchsteuergesetze eingeführt werden, sind, soweit in den §§ 2 bis 5 nicht anderes bestimmt ist, von den Verbrauchsteuern befreit, wenn sie bei einer Einfuhr in das Zollgebiet der Union nach

@@ -1,6 +1,6 @@
 # Aufwertung und Anpassung nach dem ASVG, GSVG, BSVG, B-KUVG sowie dem Bundespflegegeldgesetz für das Kalenderjahr 2026
 
-Notice, first published BGBl. II Nr. 263/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013024) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufwertung-und-anpassung-nach-dem-asvg-gsvg-bsvg-b.md)
+Notice, first published BGBl. II Nr. 263/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013024) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufwertung-und-anpassung-nach-dem-asvg-gsvg-bsvg-b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufwertung-und-anpassung-nach-dem-asvg-gsvg-bsvg-b.md)
 
 **Enacted changes:** Art. 1 § 1 (until 2026-12-31), Art. 1 § 2 (until 2026-12-31), Art. 1 § 3 (until 2026-12-31), Art. 1 § 4 (until 2026-12-31), Art. 1 § 5 (until 2026-12-31), Art. 1 § 6 (until 2026-12-31), Art. 1 § 7 (until 2026-12-31), Art. 1 § 8 (until 2026-12-31), Art. 2 § 1 (until 2026-12-31), Art. 2 § 2 (until 2026-12-31), Art. 2 § 3 (until 2026-12-31), Art. 2 § 4 (until 2026-12-31), Art. 2 § 5 (until 2026-12-31), Art. 3 § 1 (until 2026-12-31), Art. 3 § 2 (until 2026-12-31), Art. 3 § 3 (until 2026-12-31)
 

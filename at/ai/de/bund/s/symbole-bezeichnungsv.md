@@ -1,6 +1,6 @@
 # Symbole-BezeichnungsV
 
-Ordinance, first published BGBl. II Nr. 23/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009091) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/symbole-bezeichnungsv.md)
+Ordinance, first published BGBl. II Nr. 23/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009091) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/symbole-bezeichnungsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/symbole-bezeichnungsv.md)
 
 ## § 1 Symbole-BezeichnungsV
 **Bezeichnung der Symbole**

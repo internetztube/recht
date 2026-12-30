@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A4 Ost Autobahn im Bereich der Gemeinden Göttlesbrunn-Arbesthal und Bruck an der Leitha
 
-Ordinance, first published BGBl. Nr. 52/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011783) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a4-ost.md)
+Ordinance, first published BGBl. Nr. 52/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011783) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a4-ost.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a4-ost.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A4 Ost Autobahn im Bereich der Gemeinden Göttlesbrunn-Arbesthal und Bruck an der Leitha
 Der Straßenverlauf eines Abschnittes der A 4 Ost Autobahn wird im Bereich der Gemeinden Göttlesbrunn-Arbesthal und Bruck an der Leitha wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Kundmachung betreffend die von der Europäischen Kommission festgesetzten Schwellenwerte für Auftragsvergabeverfahren ab 1. Jänner 2022
 
-Notice, first published BGBl. II Nr. 560/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011760) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kundmachung-betreffend-die-von-der-europaeischen-20011760.md)
+Notice, first published BGBl. II Nr. 560/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011760) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kundmachung-betreffend-die-von-der-europaeischen-20011760.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kundmachung-betreffend-die-von-der-europaeischen-20011760.md)
 
 ## § 1 Kundmachung betreffend die von der Europäischen Kommission festgesetzten Schwellenwerte für Auftragsvergabeverfahren ab 1. Jänner 2022
 **Schwellenwerte im Bundesvergabegesetz 2018**

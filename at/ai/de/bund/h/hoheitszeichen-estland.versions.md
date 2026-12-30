@@ -1,0 +1,10 @@
+# Hoheitszeichen - Estland: earlier versions
+
+[Hoheitszeichen - Estland, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-estland.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003332&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1995-05-20 (BGBl. Nr. 345/1995): [Hoheitszeichen - Estland as it stood](https://raw.githubusercontent.com/internetztube/recht/6157e62fe8b9403f9812aeba3c87f7f9c6175829/at/law/de/bund/h/hoheitszeichen-estland.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

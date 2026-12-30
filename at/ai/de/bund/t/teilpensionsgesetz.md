@@ -1,6 +1,6 @@
 # Teilpensionsgesetz
 
-Federal act, first published BGBl. I Nr. 138/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009046) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/teilpensionsgesetz.md)
+Federal act, first published BGBl. I Nr. 138/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009046) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/teilpensionsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/teilpensionsgesetz.md)
 
 ## § 1 Teilpensionsgesetz
 **1. Abschnitt**

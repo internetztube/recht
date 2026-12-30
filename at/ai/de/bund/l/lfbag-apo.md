@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Ausbildungs- und Prüfungsordnung (LFBAG-APO)
 
-Ordinance, first published BGBl. II Nr. 135/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013189) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfbag-apo.md)
+Ordinance, first published BGBl. II Nr. 135/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013189) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lfbag-apo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfbag-apo.md)
 
 Open the part you need:
 

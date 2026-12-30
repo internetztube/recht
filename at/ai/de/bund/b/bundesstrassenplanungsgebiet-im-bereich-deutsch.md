@@ -1,6 +1,6 @@
 # Bundesstraßenplanungsgebiet im Bereich Deutsch-Wagram, Gerasdorf bei Wien, Pillichsdorf, Wolkersdorf im Weinviertel und Großebersdorf
 
-Ordinance, first published BGBl. II Nr. 354/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002848) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesstrassenplanungsgebiet-im-bereich-deutsch.md)
+Ordinance, first published BGBl. II Nr. 354/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002848) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesstrassenplanungsgebiet-im-bereich-deutsch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesstrassenplanungsgebiet-im-bereich-deutsch.md)
 
 ## Art. 1 Bundesstraßenplanungsgebiet im Bereich Deutsch-Wagram, Gerasdorf bei Wien, Pillichsdorf, Wolkersdorf im Weinviertel und Großebersdorf
 Zur Sicherung des Baues eines Abschnittes der S 1 Wiener Außenring Schnellstraße wird das aus der Anlage ersichtliche umrandete Gelände, das für die spätere Führung der S 1 Wiener Außenring Schnellstraße in Betracht kommt, zum Bundesstraßenplanungsgebiet erklärt.

@@ -1,6 +1,6 @@
 # Dienstrechtsverfahrens- und Personalstellenverordnung – BMLV 2023 (DVPV BMLV 2023)
 
-Ordinance, first published BGBl. II Nr. 232/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012328) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dvpv-bmlv-2023.md)
+Ordinance, first published BGBl. II Nr. 232/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012328) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dvpv-bmlv-2023.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dvpv-bmlv-2023.md)
 
 ## § 1 DVPV BMLV 2023
 **Nachgeordnete Dienstbehörde**

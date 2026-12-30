@@ -1,6 +1,6 @@
 # Finanzierung der Autobahn Innsbruck–Brenner
 
-Federal act, first published BGBl. Nr. 135/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011369) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/finanzierung-der-autobahn-innsbruck-brenner.md)
+Federal act, first published BGBl. Nr. 135/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011369) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/finanzierung-der-autobahn-innsbruck-brenner.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/finanzierung-der-autobahn-innsbruck-brenner.md)
 
 ## § 1 Finanzierung der Autobahn Innsbruck–Brenner
 § 1. Der Bund hat für die Benützung der im Verzeichnis 1 des Bundesstraßengesetzes 1971, BGBl. Nr. 286, angeführten A 13 Brenner Autobahn ein Entgelt einzuheben. Dieses ist in allgemeinen Richtlinien nach Fahrzeuggattung und Entfernung festzusetzen. Die Höhe des Entgeltes kann auch von anderen Merkmalen abhängig gemacht werden, insoweit dies im Interesse der Wirtschaftlichkeit des Straßenbetriebes geboten ist.

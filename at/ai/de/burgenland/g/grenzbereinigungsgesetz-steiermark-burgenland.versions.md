@@ -1,0 +1,10 @@
+# Grenzbereinigungsgesetz Steiermark-Burgenland: earlier versions
+
+[GRENZBEREINIGUNGSGESETZ-STEIERMARK-BURGENLAND, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzbereinigungsgesetz-steiermark-burgenland.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001289&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2021-01-01 (LGBl. Nr. 66/2020): [GRENZBEREINIGUNGSGESETZ-STEIERMARK-BURGENLAND as it stood](https://raw.githubusercontent.com/internetztube/recht/cce53c19f03b986671b3858b14ebb2439b8942d9/at/law/de/burgenland/g/grenzbereinigungsgesetz-steiermark-burgenland.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

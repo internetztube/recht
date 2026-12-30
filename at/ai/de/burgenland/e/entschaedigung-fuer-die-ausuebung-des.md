@@ -1,6 +1,6 @@
 # Entschädigung für die Ausübung des Amtes eines Bürgermeisters (ENTSCHAEDIGUNG-FUER-DIE-AUSUEBUNG-DES)
 
-State law, first published LGBl. Nr. 14/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000135) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/entschaedigung-fuer-die-ausuebung-des.md)
+State law, first published LGBl. Nr. 14/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000135) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/entschaedigung-fuer-die-ausuebung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/entschaedigung-fuer-die-ausuebung-des.md)
 
 ## § 1 ENTSCHAEDIGUNG-FUER-DIE-AUSUEBUNG-DES
 **§ 1**

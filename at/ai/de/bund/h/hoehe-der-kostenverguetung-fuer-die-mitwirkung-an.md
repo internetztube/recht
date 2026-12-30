@@ -1,6 +1,6 @@
 # Höhe der Kostenvergütung für die Mitwirkung an der Beitragseinhebung von ausländischen Renten
 
-Ordinance, first published BGBl. II Nr. 23/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009789) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoehe-der-kostenverguetung-fuer-die-mitwirkung-an.md)
+Ordinance, first published BGBl. II Nr. 23/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009789) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoehe-der-kostenverguetung-fuer-die-mitwirkung-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoehe-der-kostenverguetung-fuer-die-mitwirkung-an.md)
 
 ## Art. 1 Höhe der Kostenvergütung für die Mitwirkung an der Beitragseinhebung von ausländischen Renten
 Zur Abgeltung der Kosten für die Mitwirkung an der Beitragseinhebung nach § 73a ASVG ab dem Kalenderjahr 2016 gebührt der Pensionsversicherungsanstalt eine Vergütung in der Höhe von 6,91% der jeweils einbehaltenen und abgeführten Krankenversicherungsbeiträge mit Ausnahme der Zusatzbeiträge.

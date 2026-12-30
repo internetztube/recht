@@ -1,6 +1,6 @@
 # Bedarfsgerechte Nachtkennzeichnung-Gebührenverordnung (BNK-GV)
 
-Ordinance, first published BGBl. II Nr. 202/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012967) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bnk-gv.md)
+Ordinance, first published BGBl. II Nr. 202/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012967) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bnk-gv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bnk-gv.md)
 
 ## § 1 BNK-GV
 **1. Abschnitt**

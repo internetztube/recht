@@ -1,6 +1,6 @@
 # Nichtigerklärung von Rechtsgeschäften und sonstigen Rechtshandlungen
 
-Federal act, first published BGBl. Nr. 106/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001639) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nichtigerklaerung-von-rechtsgeschaeften-und.md)
+Federal act, first published BGBl. Nr. 106/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001639) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nichtigerklaerung-von-rechtsgeschaeften-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nichtigerklaerung-von-rechtsgeschaeften-und.md)
 
 ## § 1 Nichtigerklärung von Rechtsgeschäften und sonstigen Rechtshandlungen
 § 1. Entgeltliche und unentgeltliche Rechtsgeschäfte und sonstige Rechtshandlungen während der deutschen Besetzung Österreichs sind null und nichtig, wenn sie im Zuge seiner durch das Deutsche Reich erfolgten politischen oder wirtschaftlichen Durchdringung vorgenommen worden sind, um natürlichen oder juristischen Personen Vermögenschaften oder Vermögensrechte zu entziehen, die ihnen am 13. März 1938 zugestanden sind.

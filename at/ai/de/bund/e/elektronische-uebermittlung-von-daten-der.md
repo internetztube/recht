@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Daten der Lohnzettel
 
-Ordinance, first published BGBl. II Nr. 345/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003537) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von-daten-der.md)
+Ordinance, first published BGBl. II Nr. 345/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003537) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von-daten-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von-daten-der.md)
 
 ## § 1 Elektronische Übermittlung von Daten der Lohnzettel
 § 1. (1) Die elektronische Übermittlung der Daten von

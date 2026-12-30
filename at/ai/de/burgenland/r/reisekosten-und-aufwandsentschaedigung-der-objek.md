@@ -1,6 +1,6 @@
 # Reisekosten und Aufwandsentschädigung der Objektivierungskommission (REISEKOSTEN-UND-AUFWANDSENTSCHAEDIGUNG-DER-OBJEK)
 
-State law, first published LGBl. Nr. 14/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/reisekosten-und-aufwandsentschaedigung-der-objek.md)
+State law, first published LGBl. Nr. 14/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000237) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/reisekosten-und-aufwandsentschaedigung-der-objek.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/reisekosten-und-aufwandsentschaedigung-der-objek.md)
 
 ## § 1 REISEKOSTEN-UND-AUFWANDSENTSCHAEDIGUNG-DER-OBJEK
 **§ 1**

@@ -1,6 +1,6 @@
 # Führen von Dienstgraden im Exekutivdienst
 
-Ordinance, first published BGBl. II Nr. 204/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuehren-von-dienstgraden-im-exekutivdienst.md)
+Ordinance, first published BGBl. II Nr. 204/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004157) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuehren-von-dienstgraden-im-exekutivdienst.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuehren-von-dienstgraden-im-exekutivdienst.md)
 
 ## § 1 Führen von Dienstgraden im Exekutivdienst
 § 1. (1) Für die Beamten des Exekutivdienstes des Wachkörpers Bundespolizei sind folgende Dienstgrade vorgesehen:

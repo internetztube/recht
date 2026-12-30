@@ -1,6 +1,6 @@
 # Symbole-Verordnung (SymboleV)
 
-Ordinance, first published BGBl. II Nr. 512/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011727) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/symbolev.md)
+Ordinance, first published BGBl. II Nr. 512/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011727) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/symbolev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/symbolev.md)
 
 ## § 1 SymboleV
 **Benennung von Teil- und Nachfolgeorganisationen**

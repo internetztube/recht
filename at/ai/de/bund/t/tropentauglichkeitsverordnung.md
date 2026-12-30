@@ -1,6 +1,6 @@
 # Tropentauglichkeitsverordnung
 
-Ordinance, first published BGBl. Nr. 630/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008537) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tropentauglichkeitsverordnung.md)
+Ordinance, first published BGBl. Nr. 630/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008537) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tropentauglichkeitsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tropentauglichkeitsverordnung.md)
 
 ## § 1 Tropentauglichkeitsverordnung
 § 1. Diese Verordnung gilt für Dienststellen, auf die das Bundesbediensteten-Schutzgesetz anzuwenden ist, deren Bedienstete auf Grund einer Dienstreise, einer Dienstzuteilung oder einer Versetzung zu Tätigkeiten in Dienststellen des Bundes in Tropenländern herangezogen werden.

@@ -1,6 +1,6 @@
 # Verwaltungs- und Kontrollsystem in Österreich für die Durchführung der operationellen Programme für die Periode 2014 - 2020 (VERWALTUNGS-UND-KONTROLLSYSTEM-IN-OESTERREICH-1132)
 
-State law, first published LGBl. Nr. 43/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001132) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich-1132.md)
+State law, first published LGBl. Nr. 43/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001132) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich-1132.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verwaltungs-und-kontrollsystem-in-oesterreich-1132.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Anerkennungs- und Bewertungsgesetz (AuBG)
 
-Federal act, first published BGBl. I Nr. 55/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009588) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aubg.md)
+Federal act, first published BGBl. I Nr. 55/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009588) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aubg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aubg.md)
 
 ## § 1 AuBG
 **Ziel**
@@ -71,7 +71,7 @@ Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (6) Ausländische Studienabschlüsse im Anwendungsbereich des Universitätsgesetzes, des Fachhochschul-Studiengesetzes, des Privatuniversitätengesetzes und des Hochschulgesetzes sowie ausländische Studien, die in Österreich oder von Österreich aus mit der erforderlichen Meldung gemäß § 27 des Hochschul-Qualitätssicherungsgesetzes – HS-QSG, BGBl. I Nr. 74/2011, durchgeführt werden, sind vom Bundesminister für Wissenschaft, Forschung und Wirtschaft zu bewerten. Im Falle von grenzüberschreitenden Studien gemäß § 27 HS-QSG ist der ausländische Studienteil zu bewerten.
 Version since 2016-07-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40184798)
 Decisions (1 of 1):
-- [OGH 9ObA58/20z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/11/JJT_20201125_OGH0002_009OBA00058_20Z0000_000.md) 2020-11-25: … en“, BGBl III 71/1999) im Rahmen des Anerkennungs- und Bewertungsgesetzes (AuBG) auch ausländische Studien, die in Österreich oder von Österreich aus mit der erforderlichen Meldung gemäß § 27 HS-QSG durchgeführt werden (§ 6 Abs 6 AuBG). Im Anlassfall ist aber nach § 2 DB V nicht entscheidend, ob der deutsche Hochschulabschluss des Klägers im Sinne der genannten Bestimmungen in Österreich (formal) „anzuerkennen“ ist.
+- [OGH 9ObA58/20z](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2020/11/JJT_20201125_OGH0002_009OBA00058_20Z0000_000.md) 2020-11-25: … en“, BGBl III 71/1999) im Rahmen des Anerkennungs- und Bewertungsgesetzes (AuBG) auch ausländische Studien, die in Österreich oder von Österreich aus mit der erforderlichen Meldung gemäß § 27 HS-QSG durchgeführt werden (§ 6 Abs 6 AuBG). …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=AuBG%20%C2%A76)
 
 ## § 7 AuBG

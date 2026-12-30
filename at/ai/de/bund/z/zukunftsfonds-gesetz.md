@@ -1,6 +1,6 @@
 # Zukunftsfonds-Gesetz
 
-Federal act, first published BGBl. I Nr. 146/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004422) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zukunftsfonds-gesetz.md)
+Federal act, first published BGBl. I Nr. 146/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004422) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zukunftsfonds-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zukunftsfonds-gesetz.md)
 
 ## § 1 Zukunftsfonds-Gesetz
 **I. Abschnitt: Errichtung und Aufgaben des Zukunftsfonds**

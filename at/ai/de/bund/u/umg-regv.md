@@ -1,6 +1,6 @@
 # Errichtung weiterer nationaler Register für Organisationen, die zu EMAS gleichwertige Umweltmanagementsysteme anwenden (UMG-RegV)
 
-Ordinance, first published BGBl. II Nr. 152/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007820) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umg-regv.md)
+Ordinance, first published BGBl. II Nr. 152/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007820) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umg-regv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umg-regv.md)
 
 ## § 1 UMG-RegV
 **Ziel**

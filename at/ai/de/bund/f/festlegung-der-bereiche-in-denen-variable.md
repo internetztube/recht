@@ -1,6 +1,6 @@
 # Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind
 
-Ordinance, first published BGBl. II Nr. 325/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008004) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-bereiche-in-denen-variable.md)
+Ordinance, first published BGBl. II Nr. 325/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008004) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-bereiche-in-denen-variable.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-der-bereiche-in-denen-variable.md)
 
 ## § 1 Festlegung der Bereiche, in denen variable Auszahlungsgrenzen zulässig sind
 § 1. Für folgende Bereiche werden variable Auszahlungsgrenzen festgelegt:

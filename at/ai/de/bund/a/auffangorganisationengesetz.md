@@ -1,6 +1,6 @@
 # Auffangorganisationengesetz
 
-Federal act, first published BGBl. Nr. 73/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001663) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auffangorganisationengesetz.md)
+Federal act, first published BGBl. Nr. 73/1957. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001663) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auffangorganisationengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auffangorganisationengesetz.md)
 
 ## § 1 Auffangorganisationengesetz
 § 1. Die in Artikel 26 § 2 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, genannten Vermögenschaften, gesetzlichen Rechte und Interessen werden mit 26. Jänner 1957 zwei,Sammelstellenʻ, die als juristische Personen des Privatrechtes errichtet werden, nach Maßgabe der nachstehenden Bestimmungen übertragen.

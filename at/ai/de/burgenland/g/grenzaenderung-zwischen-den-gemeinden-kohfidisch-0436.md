@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Kohfidisch - Mischendorf (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KOHFIDISCH-0436)
 
-State law, first published LGBl. Nr. 68/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000436) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kohfidisch-0436.md)
+State law, first published LGBl. Nr. 68/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000436) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kohfidisch-0436.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-kohfidisch-0436.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-KOHFIDISCH-0436
 **§ 1**

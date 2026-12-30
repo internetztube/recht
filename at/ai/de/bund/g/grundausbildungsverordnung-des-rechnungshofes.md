@@ -1,6 +1,6 @@
 # Grundausbildungsverordnung des Rechnungshofes
 
-Ordinance, first published BGBl. II Nr. 203/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012647) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildungsverordnung-des-rechnungshofes.md)
+Ordinance, first published BGBl. II Nr. 203/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012647) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildungsverordnung-des-rechnungshofes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildungsverordnung-des-rechnungshofes.md)
 
 ## § 1 Grundausbildungsverordnung des Rechnungshofes
 **Anwendungsbereich**

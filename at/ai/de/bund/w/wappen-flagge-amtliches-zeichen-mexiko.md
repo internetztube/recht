@@ -1,6 +1,6 @@
 # Wappen, Flagge, amtliches Zeichen - Mexiko
 
-Notice, first published BGBl. Nr. 438/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002733) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wappen-flagge-amtliches-zeichen-mexiko.md)
+Notice, first published BGBl. Nr. 438/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002733) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wappen-flagge-amtliches-zeichen-mexiko.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wappen-flagge-amtliches-zeichen-mexiko.md)
 
 ## Art. 1 Wappen, Flagge, amtliches Zeichen - Mexiko
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der Fassung der Markenschutzgesetz-Novelle 1977, BGBl. Nr. 350, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf die in der Anlage angeführte Staatsflagge, das Staatswappen und ein amtliches Zeichen für Qualitätskontrolle in drei Ausführungsformen der Vereinigten Mexikanischen Staaten Anwendung findet.

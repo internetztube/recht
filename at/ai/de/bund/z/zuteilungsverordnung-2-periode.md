@@ -1,6 +1,6 @@
 # Zuteilungsverordnung 2. Periode
 
-Ordinance, first published BGBl. II Nr. 279/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005495) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zuteilungsverordnung-2-periode.md)
+Ordinance, first published BGBl. II Nr. 279/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005495) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zuteilungsverordnung-2-periode.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zuteilungsverordnung-2-periode.md)
 
 Open the part you need:
 

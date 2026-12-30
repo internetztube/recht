@@ -1,6 +1,6 @@
 # Dienstzeit-Verordnung für Zivildienstleistende (DZ-V)
 
-Ordinance, first published BGBl. Nr. 678/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005658) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dz-v.md)
+Ordinance, first published BGBl. Nr. 678/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005658) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dz-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dz-v.md)
 
 ## § 1 DZ-V
 **Dienstplan und Diensterfolgsnachweis**

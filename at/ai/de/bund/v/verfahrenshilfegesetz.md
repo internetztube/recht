@@ -1,6 +1,6 @@
 # Verfahrenshilfegesetz
 
-Federal act, first published BGBl. Nr. 569/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010174) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verfahrenshilfegesetz.md)
+Federal act, first published BGBl. Nr. 569/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010174) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verfahrenshilfegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verfahrenshilfegesetz.md)
 
 ## Art. 8 § 1 Verfahrenshilfegesetz
 **Artikel VIII**

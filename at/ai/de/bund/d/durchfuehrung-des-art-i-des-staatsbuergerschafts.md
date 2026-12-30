@@ -1,6 +1,6 @@
 # Durchführung des Art. I des Staatsbürgerschafts-Übergangsrechts 1985
 
-Ordinance, first published BGBl. Nr. 330/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-art-i-des-staatsbuergerschafts.md)
+Ordinance, first published BGBl. Nr. 330/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005583) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-art-i-des-staatsbuergerschafts.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-art-i-des-staatsbuergerschafts.md)
 
 ## § 1 Durchführung des Art. I des Staatsbürgerschafts-Übergangsrechts 1985
 § 1. (1) Der Bescheid über den Erwerb der Staatsbürgerschaft durch Erklärung (Art. I § 1 Abs. 4 des Staatsbürgerschafts-Übergangsrechts 1985) ist nach dem Muster der Anlage auszufertigen.

@@ -1,6 +1,6 @@
 # Vertretung der Besitzer von Pfandbriefen oder von auf Inhaber lautenden oder durch Indossament übertragbaren Teilschuldverschreibungen
 
-Federal act, first published RGBl. Nr. 111/1877. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001685) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vertretung-der-besitzer-von-pfandbriefen-oder-von.md)
+Federal act, first published RGBl. Nr. 111/1877. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001685) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vertretung-der-besitzer-von-pfandbriefen-oder-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vertretung-der-besitzer-von-pfandbriefen-oder-von.md)
 
 ## § 1 Vertretung der Besitzer von Pfandbriefen oder von auf Inhaber lautenden oder durch Indossament übertragbaren Teilschuldverschreibungen
 **§. 1.**

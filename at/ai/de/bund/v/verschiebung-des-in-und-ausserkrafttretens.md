@@ -1,6 +1,6 @@
 # Verschiebung des In- und Außerkrafttretens
 
-Ordinance, first published BGBl. II Nr. 79/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000470) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verschiebung-des-in-und-ausserkrafttretens.md)
+Ordinance, first published BGBl. II Nr. 79/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000470) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verschiebung-des-in-und-ausserkrafttretens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verschiebung-des-in-und-ausserkrafttretens.md)
 
 ## § 1 Verschiebung des In- und Außerkrafttretens
 § 1. § 6 Z 5, § 30 Abs. 1, Abs. 2 Abs. 8 und § 37 Abs. 4 Z 2 lit. a des Einkommensteuergesetzes 1988, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 sind anzuwenden, wenn die Anschaffung des eingelegten oder veräußerten Wirtschaftsgutes nach dem 30. September 2001 erfolgt ist.

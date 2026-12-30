@@ -1,0 +1,10 @@
+# Bundesweite bedarfsorientierte Mindestsicherung: earlier versions
+
+[BUNDESWEITE-BEDARFSORIENTIERTE-MINDESTSICHERUNG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bundesweite-bedarfsorientierte-mindestsicherung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000808&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2010-12-01 (LGBl. Nr. 75/2010): [BUNDESWEITE-BEDARFSORIENTIERTE-MINDESTSICHERUNG as it stood](https://raw.githubusercontent.com/internetztube/recht/fb3cb82f6660f7acc56f36699247012e357197d8/at/law/de/burgenland/b/bundesweite-bedarfsorientierte-mindestsicherung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

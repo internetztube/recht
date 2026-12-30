@@ -1,6 +1,6 @@
 # Tuberkulosegesetz
 
-Federal act, first published BGBl. Nr. 127/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010326) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tuberkulosegesetz.md)
+Federal act, first published BGBl. Nr. 127/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010326) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tuberkulosegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tuberkulosegesetz.md)
 
 Open the part you need:
 

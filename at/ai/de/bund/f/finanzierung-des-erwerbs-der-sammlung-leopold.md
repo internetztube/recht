@@ -1,6 +1,6 @@
 # Finanzierung des Erwerbs der „Sammlung Leopold“
 
-Federal act, first published BGBl. Nr. 621/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004872) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/finanzierung-des-erwerbs-der-sammlung-leopold.md)
+Federal act, first published BGBl. Nr. 621/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004872) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/finanzierung-des-erwerbs-der-sammlung-leopold.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/finanzierung-des-erwerbs-der-sammlung-leopold.md)
 
 ## § 1 Finanzierung des Erwerbs der „Sammlung Leopold“
 § 1. Der Bundesminister für Bildung, Wissenschaft und Kultur wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen

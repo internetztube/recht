@@ -1,6 +1,6 @@
 # Regelung der Satzungen neugebildeter Verwaltungsgemeinschaften (REGELUNG-DER-SATZUNGEN-NEUGEBILDETER-VERWALTUNGS)
 
-State law, first published LGBl. Nr. 58/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000085) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/regelung-der-satzungen-neugebildeter-verwaltungs.md)
+State law, first published LGBl. Nr. 58/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000085) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/regelung-der-satzungen-neugebildeter-verwaltungs.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/regelung-der-satzungen-neugebildeter-verwaltungs.md)
 
 ## § 1 REGELUNG-DER-SATZUNGEN-NEUGEBILDETER-VERWALTUNGS
 **§ 1**

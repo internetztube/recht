@@ -1,6 +1,6 @@
 # Errichtung einer dritten Notarstelle in Feldbach
 
-Ordinance, first published BGBl. II Nr. 444/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001678) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-feldbach.md)
+Ordinance, first published BGBl. II Nr. 444/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001678) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-dritten-notarstelle-in-feldbach.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-dritten-notarstelle-in-feldbach.md)
 
 ## Art. 1 Errichtung einer dritten Notarstelle in Feldbach
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Graz wird mit Wirksamkeit vom 1. Februar 2002 eine weitere Notarstelle mit dem Amtssitz in Feldbach errichtet.

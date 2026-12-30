@@ -1,6 +1,6 @@
 # Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 
-Ordinance, first published BGBl. Nr. 97/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010688) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-bestimmter-gefaehrlicher-stoffe-in.md)
+Ordinance, first published BGBl. Nr. 97/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010688) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-bestimmter-gefaehrlicher-stoffe-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-bestimmter-gefaehrlicher-stoffe-in.md)
 
 ## § 1 Verbot bestimmter gefährlicher Stoffe in Pflanzenschutzmitteln
 § 1. (1) Pflanzenschutzmittel im Sinne dieser Verordnung sind Stoffe und Zubereitungen, die dazu bestimmt sind,

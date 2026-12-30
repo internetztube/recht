@@ -1,6 +1,6 @@
 # Erneuerbaren-Förderpauschale-Verordnung 2025
 
-Ordinance, first published BGBl. II Nr. 416/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012807) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erneuerbaren-foerderpauschale-verordnung-2025.md)
+Ordinance, first published BGBl. II Nr. 416/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012807) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erneuerbaren-foerderpauschale-verordnung-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erneuerbaren-foerderpauschale-verordnung-2025.md)
 
 ## § 1 Erneuerbaren-Förderpauschale-Verordnung 2025
 § 1. Die von allen an das öffentliche Netz angeschlossenen Endverbrauchern gemäß § 73 Abs. 1 des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021, in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2024, zu entrichtende Erneuerbaren-Förderpauschale beträgt für die Kalenderjahre 2025 bis einschließlich 2027:

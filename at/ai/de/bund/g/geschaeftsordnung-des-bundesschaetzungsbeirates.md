@@ -1,6 +1,6 @@
 # Geschäftsordnung des Bundesschätzungsbeirates, der Landesschätzungsbeiräte sowie der Schätzungsausschüsse
 
-Ordinance, first published BGBl. II Nr. 329/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013075) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-des-bundesschaetzungsbeirates.md)
+Ordinance, first published BGBl. II Nr. 329/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013075) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-des-bundesschaetzungsbeirates.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-des-bundesschaetzungsbeirates.md)
 
 ## § 1 Geschäftsordnung des Bundesschätzungsbeirates, der Landesschätzungsbeiräte sowie der Schätzungsausschüsse
 **Bundesschätzungsbeirat**

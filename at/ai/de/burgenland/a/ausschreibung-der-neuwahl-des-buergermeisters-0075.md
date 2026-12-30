@@ -1,6 +1,6 @@
 # Ausschreibung der Neuwahl des Bürgermeisters in Frauenkirchen und Purbach (AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0075)
 
-State law, first published LGBl. Nr. 1/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000075) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0075.md)
+State law, first published LGBl. Nr. 1/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000075) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0075.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters-0075.md)
 
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS-0075
 § 1. Für die Stadtgemeinden Frauenkirchen und Purbach am Neusiedler See wird die Neuwahl des Bürgermeisters ausgeschrieben.

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 304 Stockerauer Straße – Anschlussstelle „Frauendorf (Umbau)“ im Bereich der Marktgemeinde Königsbrunn am Wagram
 
-Ordinance, first published BGBl. II Nr. 18/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001758) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-304.md)
+Ordinance, first published BGBl. II Nr. 18/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001758) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-304.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-304.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 304 Stockerauer Straße – Anschlussstelle „Frauendorf (Umbau)“ im Bereich der Marktgemeinde Königsbrunn am Wagram
 Die Anschlussstelle “Frauendorf (Umbau)” der B 304 Stockerauer Straße wird im Bereich der Marktgemeinde Königsbrunn am Wagram wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Personenstandsdatenverordnung
 
-Ordinance, first published BGBl. II Nr. 239/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003401) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/personenstandsdatenverordnung.md)
+Ordinance, first published BGBl. II Nr. 239/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003401) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/personenstandsdatenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/personenstandsdatenverordnung.md)
 
 ## § 1 Personenstandsdatenverordnung
 **Gegenstand**

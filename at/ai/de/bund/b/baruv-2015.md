@@ -1,6 +1,6 @@
 # Barumsatzverordnung 2015 (BarUV 2015)
 
-Ordinance, first published BGBl. II Nr. 247/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009267) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/baruv-2015.md)
+Ordinance, first published BGBl. II Nr. 247/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009267) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/baruv-2015.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/baruv-2015.md)
 
 ## § 1 BarUV 2015
 **Vereinfachte Losungsermittlung**
@@ -17,7 +17,7 @@ Version since 2016-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Wird die Umsatzgrenze (Abs. 1) in einem Folgejahr nicht überschritten und ist aufgrund besonderer Umstände absehbar, dass diese Grenze auch künftig nicht überschritten wird, so fallen die Verpflichtungen zur Losungsermittlung mit elektronischem Aufzeichnungssystem gemäß § 131b BAO und zur Belegerteilung gemäß § 132a BAO mit Beginn des nächstfolgenden Kalenderjahres weg.
 Version since 2026-01-01 (BGBl. II Nr. 321/2025), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40274671)
 Decisions (1 of 1):
-- [VfGH G606/2015 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2016/03/JFT_20160309_15G00606_00.md) 2016-03-09 [before current version]: Keine Verfassungswidrigkeit der Bestimmungen über die Registrierkassenpflicht; Verpflichtung der Betriebe zur Erfassung von Bareinnahmen mit einem elektronischen Aufzeichnungssystem zwecks Reduzierung von Manipulationsmöglichkeiten im öffen … | cites: Ohne eine Qualifikation der Umsätze, die die Antragstellerin auf Märkten erziele, als Umsätze im Freien und daher als nach §2 BarUV 2015 möglicherweise von der Registrierkassenpflicht befreite Umsätze vornehmen zu müssen, stehe fest, dass für die im Atelier erzielten Umsätze ab 1. Jänner 2016 eine Registrierkassenpflicht bestehe.
+- [VfGH G606/2015 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2016/03/JFT_20160309_15G00606_00.md) 2016-03-09 [before current version]: Keine Verfassungswidrigkeit der Bestimmungen über die Registrierkassenpflicht; Verpflichtung der Betriebe zur Erfassung von Bareinnahmen mit einem elektronischen … | cites: Ohne eine Qualifikation der Umsätze, die die Antragstellerin auf Märkten erziele, als Umsätze im Freien und daher als nach §2 BarUV 2015 möglicherweise von der Registrierkassenpflicht befreite Umsätze vornehmen zu müssen, stehe fest, dass …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=BarUV%202015%20%C2%A72)
 
 ## § 3 BarUV 2015

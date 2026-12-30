@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called FBG. That is [Firmenbuchgesetz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fbg.md) (69 provisions); this file has 22.
 
-Federal act, first published BGBl. I Nr. 97/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012788) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/flughafen-bodenabfertigungsgesetz.md)
+Federal act, first published BGBl. I Nr. 97/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012788) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/flughafen-bodenabfertigungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/flughafen-bodenabfertigungsgesetz.md)
 
 Open the part you need:
 

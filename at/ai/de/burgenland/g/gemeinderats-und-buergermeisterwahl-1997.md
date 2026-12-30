@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahl 1997 (GEMEINDERATS-UND-BUERGERMEISTERWAHL-1997)
 
-State law, first published LGBl. Nr. 70/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000480) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahl-1997.md)
+State law, first published LGBl. Nr. 70/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000480) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahl-1997.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahl-1997.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHL-1997
 § 1. Für die Gemeinde Riedlingsdorf wird infolge Aufhebung der am 5. Oktober 1997 stattgefundenen Wahl des Gemeinderates und der Wahl des Bürgermeisters durch die Landeswahlbehörde die Wiederholung der Wahl des Gemeinderates und des Bürgermeisters der Gemeinde Riedlingsdorf ab dem Beginn des Abstimmungsverfahrens ausgeschrieben.

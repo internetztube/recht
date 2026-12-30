@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Textil-, Leder- und Papierhilfsmitteln (AEV Textil-, Leder- und Papierhilfsmittel)
 
-Ordinance, first published BGBl. II Nr. 215/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000782) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-textil-leder-und-papierhilfsmittel.md)
+Ordinance, first published BGBl. II Nr. 215/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000782) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-textil-leder-und-papierhilfsmittel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-textil-leder-und-papierhilfsmittel.md)
 
 ## § 1 AEV Textil-, Leder- und Papierhilfsmittel
 § 1. (1) Im Sinne dieser Verordnung sind:

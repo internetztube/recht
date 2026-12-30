@@ -1,16 +1,15 @@
 # Parteiengesetz 2012 (PartG)
 
-Federal act, first published BGBl. I Nr. 56/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007889) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/partg.md)
+Federal act, first published BGBl. I Nr. 56/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007889) · [earlier versions (27)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/partg.md)
 
 Open the part you need:
 
-- [§ 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p001.md): Politische Parteien · Gründung, Satzung, Transparenz
-- [§ 2 to § 3](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p002_p003.md): Begriffsbestimmungen · Höhe und Aufteilung der Fördermittel · Parteienförderung
-- [§ 4 to § 4a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p004_p004a.md): Beschränkung der Wahlwerbungsaufwendungen und Rechenschaftspflicht · Wahlwerbungsaufwendungen und Wahlwerbungsbericht · Die gesetzlichen beruflichen Vertretungen
+- [§ 1 to § 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p001_p002.md): Politische Parteien · Gründung, Satzung, Transparenz · Begriffsbestimmungen
+- [§ 3 to § 4a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p003_p004a.md): Höhe und Aufteilung der Fördermittel · Parteienförderung · Beschränkung der Wahlwerbungsaufwendungen und Rechenschaftspflicht · Wahlwerbungsaufwendungen und Wahlwerbungsbericht · Die gesetzlichen beruflichen Vertretungen
 - [§ 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p005.md): Rechenschaftspflicht · Jährlicher Rechenschaftsbericht
-- [§ 6 to § 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p006_p008.md): Spenden · Sponsoring und Inserate · Veröffentlichungen · Kontrolle der Rechenschaftspflicht · Prüfung durch Wirtschaftsprüfer
-- [§ 9 to § 11](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p009_p011.md): Unvereinbarkeiten für Wirtschaftsprüfer · Prüfung durch den Rechnungshof · Personenkomitees · Unabhängiger Parteien-Transparenz-Senat
-- [§ 11a to § 15a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p011a_p015a.md): Transparenz · Sanktionen · Geldbußen · Verwaltungsstrafen · Verfahren · Anwendung auf andere Rechtsträger · Wahlwerbende Parteien · Schlussbestimmungen · Valorisierungsregel · Vollziehung und Anwendung anderer Bundesgesetze · Übergangsbestimmungen
+- [§ 6 to § 9](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p006_p009.md): Spenden · Sponsoring und Inserate · Veröffentlichungen · Kontrolle der Rechenschaftspflicht · Prüfung durch Wirtschaftsprüfer · Unvereinbarkeiten für Wirtschaftsprüfer
+- [§ 10 to § 11a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p010_p011a.md): Prüfung durch den Rechnungshof · Personenkomitees · Unabhängiger Parteien-Transparenz-Senat · Transparenz
+- [§ 12 to § 15a](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p012_p015a.md): Sanktionen · Geldbußen · Verwaltungsstrafen · Verfahren · Anwendung auf andere Rechtsträger · Wahlwerbende Parteien · Schlussbestimmungen · Valorisierungsregel · Vollziehung und Anwendung anderer Bundesgesetze · Übergangsbestimmungen
 - [§ 16](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partg/p016.md): Inkrafttreten und Übergangsbestimmungen
 
 ---

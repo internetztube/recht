@@ -1,6 +1,6 @@
 # Nachschulungsverordnung (FSG-NV)
 
-Ordinance, first published BGBl. II Nr. 357/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002159) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fsg-nv.md)
+Ordinance, first published BGBl. II Nr. 357/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002159) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg-nv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fsg-nv.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 61a Pullendorfer Straße (BESTIMMUNG-DES-STRASSENVERLAUFES-DER-B-1166)
 
-State law, first published LGBl. Nr. 13/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001166) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b-1166.md)
+State law, first published LGBl. Nr. 13/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001166) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b-1166.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufes-der-b-1166.md)
 
 ## § 1 BESTIMMUNG-DES-STRASSENVERLAUFES-DER-B-1166
 **§ 1**

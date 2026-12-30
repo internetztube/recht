@@ -1,6 +1,6 @@
 # VfGH-Aufhebung Importausgleich für Erzeugnisse der Geflügelwirtsch.
 
-Notice, first published BGBl. Nr. 554/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001462) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-importausgleich-fuer-erzeugnisse.md)
+Notice, first published BGBl. Nr. 554/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001462) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-importausgleich-fuer-erzeugnisse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-importausgleich-fuer-erzeugnisse.md)
 
 ## Art. 1 VfGH-Aufhebung Importausgleich für Erzeugnisse der Geflügelwirtsch.
 Gemäß Art. 139 Abs. 5 B-VG und § 60 Abs. 2 des Verfassungsgerichtshofgesetzes 1953 wird kundgemacht:

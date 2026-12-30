@@ -1,6 +1,6 @@
 # Pauschalsätze für die Entschädigung des Rechtsschutzbeauftragten
 
-Ordinance, first published BGBl. II Nr. 225/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009622) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pauschalsaetze-fuer-die-entschaedigung-des.md)
+Ordinance, first published BGBl. II Nr. 225/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009622) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalsaetze-fuer-die-entschaedigung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pauschalsaetze-fuer-die-entschaedigung-des.md)
 
 ## § 1 Pauschalsätze für die Entschädigung des Rechtsschutzbeauftragten
 § 1. (1) Dem Rechtsschutzbeauftragten gebührt eine Entschädigung im Ausmaß von 67,69 vH des Referenzbetrages nach § 3 Abs. 4 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, pro Kalendermonat.

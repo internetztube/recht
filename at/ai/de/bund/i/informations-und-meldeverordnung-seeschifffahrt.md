@@ -1,6 +1,6 @@
 # Informations- und Meldeverordnung – Seeschifffahrt
 
-Ordinance, first published BGBl. II Nr. 439/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003774) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/informations-und-meldeverordnung-seeschifffahrt.md)
+Ordinance, first published BGBl. II Nr. 439/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003774) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/informations-und-meldeverordnung-seeschifffahrt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/informations-und-meldeverordnung-seeschifffahrt.md)
 
 ## § 1 Informations- und Meldeverordnung – Seeschifffahrt
 **Geltungsbereich**

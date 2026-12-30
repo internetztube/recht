@@ -1,6 +1,6 @@
 # Verordnung über die Statuten der Haselbach-Genossenschaft
 
-Ordinance, first published GVBlTirVbg.Nr. 40/1913. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010175) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-statuten-der-haselbach.md)
+Ordinance, first published GVBlTirVbg.Nr. 40/1913. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010175) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-statuten-der-haselbach.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-statuten-der-haselbach.md)
 
 Open the part you need:
 

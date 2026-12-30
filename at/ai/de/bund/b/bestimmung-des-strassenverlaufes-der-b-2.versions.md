@@ -1,0 +1,10 @@
+# Bestimmung des Straßenverlaufes der B 2 Waldviertler Straße und der B 5 Waidhofener Straße im Bereich der Marktgemeinde Göpfritz an der Wild: earlier versions
+
+[Bestimmung des Straßenverlaufes der B 2 Waldviertler Straße und der B 5 Waidhofener Straße im Bereich der Marktgemeinde Göpfritz an der Wild, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-2.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001637&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2001-11-22 (BGBl. II Nr. 398/2001): [Bestimmung des Straßenverlaufes der B 2 Waldviertler Straße und der B 5 Waidhofener Straße im Bereich der Marktgemeinde Göpfritz an der Wild as it stood](https://raw.githubusercontent.com/internetztube/recht/d3b67d649873c573082ff455fbad327e8058effc/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-2.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

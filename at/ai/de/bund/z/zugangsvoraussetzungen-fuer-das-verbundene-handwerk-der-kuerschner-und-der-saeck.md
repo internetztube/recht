@@ -1,6 +1,6 @@
 # Zugangsvoraussetzungen für das verbundene Handwerk der Kürschner und der Säckler (Lederbekleidungserzeugung)
 
-Ordinance, first published BGBl. II Nr. 65/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002469) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-kuerschner-und-der-saeck.md)
+Ordinance, first published BGBl. II Nr. 65/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002469) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-kuerschner-und-der-saeck.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zugangsvoraussetzungen-fuer-das-verbundene-handwerk-der-kuerschner-und-der-saeck.md)
 
 ## § 1 Zugangsvoraussetzungen für das verbundene Handwerk der Kürschner und der Säckler (Lederbekleidungserzeugung)
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Kürschner (§ 94 Z 44 GewO 1994) als erfüllt anzusehen:

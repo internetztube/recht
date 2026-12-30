@@ -1,6 +1,6 @@
 # Landschaftschutzgebiet, Südburgenländisches Hügel- und Terrassenland (Eisenberg - Königsberg – Csaterberg – Punitzer Wald) (LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE)
 
-State law, first published LGBl. Nr. 30/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000566) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftschutzgebiet-suedburgenlaendisches-hue.md)
+State law, first published LGBl. Nr. 30/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000566) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftschutzgebiet-suedburgenlaendisches-hue.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftschutzgebiet-suedburgenlaendisches-hue.md)
 
 ## § 1 LANDSCHAFTSCHUTZGEBIET-SUEDBURGENLAENDISCHES-HUE
 **§ 1**

@@ -1,6 +1,6 @@
 # Gewährung von Krediten an internationale Finanzinstitutionen
 
-Federal act, first published BGBl. Nr. 382/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004138) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-von-krediten-an-internationale.md)
+Federal act, first published BGBl. Nr. 382/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004138) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-von-krediten-an-internationale.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-von-krediten-an-internationale.md)
 
 ## § 1 Gewährung von Krediten an internationale Finanzinstitutionen
 § 1. (1) der Bundesminister für Finanzen wird ermächtigt, mit der Oesterreichischen Nationalbank eine Vereinbarung, wie sie in der Anlage enthalten ist, über die Aufnahme eines Kredites der Republik Österreich in Höhe von Milliarde Schilling für den Ankauf von Krediten an internationale Finanzinstitutionen abzuschließen.

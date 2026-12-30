@@ -1,6 +1,6 @@
 # Gemeindeverband Bocksdorf-Burgauberg-Neudauberg, Änderung (GEMEINDEVERBAND-BOCKSDORF-BURGAUBERG-NEUDAUBERG)
 
-State law, first published LGBl. Nr. 3/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000316) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeindeverband-bocksdorf-burgauberg-neudauberg.md)
+State law, first published LGBl. Nr. 3/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000316) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindeverband-bocksdorf-burgauberg-neudauberg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeindeverband-bocksdorf-burgauberg-neudauberg.md)
 
 ## § 1 GEMEINDEVERBAND-BOCKSDORF-BURGAUBERG-NEUDAUBERG
 **§ 1**

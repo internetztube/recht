@@ -1,6 +1,6 @@
 # Grenzänderung zwischen Weppersdorf und Lackenbach (GRENZAENDERUNG-ZWISCHEN-WEPPERSDORF-UND-LACKENBA)
 
-State law, first published LGBl. Nr. 73/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000021) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-weppersdorf-und-lackenba.md)
+State law, first published LGBl. Nr. 73/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000021) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-weppersdorf-und-lackenba.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-weppersdorf-und-lackenba.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-WEPPERSDORF-UND-LACKENBA
 **§ 1**

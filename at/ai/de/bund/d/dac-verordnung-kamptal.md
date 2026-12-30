@@ -1,6 +1,6 @@
 # DAC-Verordnung „Kamptal“
 
-Ordinance, first published BGBl. II Nr. 250/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012689) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-kamptal.md)
+Ordinance, first published BGBl. II Nr. 250/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012689) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-kamptal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-kamptal.md)
 
 ## § 1 DAC-Verordnung „Kamptal“
 § 1. Im Sinne dieser Verordnung bezeichnet der Begriff

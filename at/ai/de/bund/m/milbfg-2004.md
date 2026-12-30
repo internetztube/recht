@@ -1,6 +1,6 @@
 # Militärberufsförderungsgesetz 2004 (MilBFG 2004)
 
-Federal act, first published BGBl. I Nr. 130/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003064) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/milbfg-2004.md)
+Federal act, first published BGBl. I Nr. 130/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003064) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/milbfg-2004.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/milbfg-2004.md)
 
 ## § 1 MilBFG 2004
 **Allgemeines**
@@ -9,8 +9,8 @@ Federal act, first published BGBl. I Nr. 130/2003. [in force today (official)](h
 Version since 2004-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047239)
 Decisions (3 of 3):
 - [VwGH 2013/11/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/09/JWT_2013110255_20140923X00.md) 2014-09-23
-- [VwGH 2010/12/0028](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/02/JWT_2010120028_20110222X00.md) 2011-02-22: Auslegung Anwendung der Auslegungsmethoden Analogie Schließung von Gesetzeslücken VwRallg3/2/3 | cites: Nämlich Militärpersonen auf Zeit (angeführt im § 1 Abs. 1 des MilBFG 2004) und Personen mit einem befristeten Dienstvertrag , die sich gemäß § 25 Auslandszulagen - und -hilfeleistungsgesetz ,BGBl. I Nr. 87/2002, zu einer Auslandseinsatzbereitschaft verpflichten (angeführt im § 1 Abs. 2 des MilBFG 2004). Sie fallen weder unter die A …
-- [VwGH 98/12/0486](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1999/07/JWT_1998120486_19990722X00.md) 1999-07-22 [before current version]: … Juli 1998 dagegen keinen Einwand erhoben hatte.) Mit dem angefochtenen Bescheid hat die belangte Behörde den Antrag des Beschwerdeführers vom 8. Juli 1998 auf Ersatz der Kosten der Ausbildung zum Privatpiloten gemäß den §§ 1 und 2 MilBFG in Verbindung mit § 28 der Zivilluftfahrt-Personalverordnung abgewiesen.
+- [VwGH 2010/12/0028](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/02/JWT_2010120028_20110222X00.md) 2011-02-22: Auslegung Anwendung der Auslegungsmethoden Analogie Schließung von Gesetzeslücken VwRallg3/2/3 | cites: Nämlich Militärpersonen auf Zeit (angeführt im § 1 Abs. 1 des MilBFG 2004) und Personen mit einem befristeten Dienstvertrag , die sich gemäß § 25 Auslandszulagen - und -hilfeleistungsgesetz ,BGBl. I Nr. 87/2002, zu einer …
+- [VwGH 98/12/0486](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1999/07/JWT_1998120486_19990722X00.md) 1999-07-22 [before current version]: … Juli 1998 dagegen keinen Einwand erhoben hatte.) Mit dem angefochtenen Bescheid hat die belangte Behörde den Antrag des Beschwerdeführers vom 8. Juli 1998 auf Ersatz der Kosten der Ausbildung zum Privatpiloten gemäß den §§ 1 und 2 MilBFG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MilBFG%202004%20%C2%A71)
 
 ## § 2 MilBFG 2004
@@ -35,8 +35,8 @@ Decisions (1 of 1):
 (5) Die ehemalige Militärperson auf Zeit hat der zuständigen Behörde den angemessenen Fortschritt der Absolvierung der Berufsförderungsmaßnahme nachzuweisen. Dieser Nachweis hat innerhalb von zwei Wochen nach Ablauf eines Kalendervierteljahres zu erfolgen. Wird ein solcher Nachweis nicht erbracht, tritt der Bescheid gemäß Abs. 1 mit Ablauf des Kalendermonats, in dem die Nachweisfrist endet, außer Kraft.
 Version since 2015-06-30 (BGBl. I Nr. 65/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172096)
 Decisions (2 of 2):
-- [VwGH 2013/11/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/09/JWT_2013110255_20140923X00.md) 2014-09-23 [before current version]: Aufgrund der Dauer des Dienstverhältnisses im Umfang von 3 Jahren und des Umstands, dass mindestens ein Jahr außerhalb der Grundausbildung gelegen gewesen sei, seien dem Beschwerdeführer gemäß § 3 MilBFG 2004 zwölf Kalendermonate an Berufsförderung nach dem Dienstverhältnis zugestanden.
-- [VwGH 2010/12/0028](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/02/JWT_2010120028_20110222X00.md) 2011-02-22 [before current version]: Auslegung Anwendung der Auslegungsmethoden Analogie Schließung von Gesetzeslücken VwRallg3/2/3 | cites: Am 8. Oktober 2009 wiederholte der Beschwerdeführer vor dem Militärkommando Oberösterreich mündlich zu Protokoll in seiner Stellungnahme zu diesem Behördenvorhalt seinen Antrag auf Berufsförderung nach § 3 MilBFG. Das auf unbestimmte Zeit eingegangene Dienstverhältnis habe bis 30. April 2009 bestanden.
+- [VwGH 2013/11/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/09/JWT_2013110255_20140923X00.md) 2014-09-23 [before current version]: Aufgrund der Dauer des Dienstverhältnisses im Umfang von 3 Jahren und des Umstands, dass mindestens ein Jahr außerhalb der Grundausbildung gelegen gewesen sei, seien dem Beschwerdeführer gemäß § 3 MilBFG 2004 zwölf Kalendermonate an …
+- [VwGH 2010/12/0028](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2011/02/JWT_2010120028_20110222X00.md) 2011-02-22 [before current version]: Auslegung Anwendung der Auslegungsmethoden Analogie Schließung von Gesetzeslücken VwRallg3/2/3 | cites: Am 8. Oktober 2009 wiederholte der Beschwerdeführer vor dem Militärkommando Oberösterreich mündlich zu Protokoll in seiner Stellungnahme zu diesem Behördenvorhalt seinen Antrag auf Berufsförderung nach § 3 MilBFG. Das auf unbestimmte Zeit …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MilBFG%202004%20%C2%A73)
 
 ## § 4 MilBFG 2004
@@ -54,7 +54,7 @@ Version since 2018-05-25 (BGBl. I Nr. 37/2018), [source](https://www.ris.bka.gv.
 (4) Wird eine Berufsförderungsmaßnahme gemäß § 2 erst nach Beendigung des Dienstverhältnisses im Rahmen einer Berufsförderung gemäß § 3 erfolgreich abgeschlossen, besteht Anspruch auf Kostenersatz gemäß Abs. 1.
 Version since 2015-06-30 (BGBl. I Nr. 65/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172097)
 Decisions (1 of 1):
-- [VwGH 2013/11/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/09/JWT_2013110255_20140923X00.md) 2014-09-23 [before current version]: … r Berufsförderung ein Verfahren zu führen, welches Voraussetzung für eine genehmigungsfähige Berufsförderungsmaßnahme gewesen sei, habe dieser keinen Nachweis erbringen können, dass die begonnene Ausbildung im Sinne des § 5 Abs. 2 MilBFG 2004 erfolgreich abgeschlossen worden sei und somit habe refundiert werden können.
+- [VwGH 2013/11/0255](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2014/09/JWT_2013110255_20140923X00.md) 2014-09-23 [before current version]: … r Berufsförderung ein Verfahren zu führen, welches Voraussetzung für eine genehmigungsfähige Berufsförderungsmaßnahme gewesen sei, habe dieser keinen Nachweis erbringen können, dass die begonnene Ausbildung im Sinne des § 5 Abs. 2 MilBFG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=MilBFG%202004%20%C2%A75)
 
 ## § 6 MilBFG 2004

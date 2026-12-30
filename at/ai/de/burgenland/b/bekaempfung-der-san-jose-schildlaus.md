@@ -1,6 +1,6 @@
 # Bekämpfung der San-Jose-Schildlaus (BEKAEMPFUNG-DER-SAN-JOSE-SCHILDLAUS)
 
-State law, first published LGBl. Nr. 72/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000481) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfung-der-san-jose-schildlaus.md)
+State law, first published LGBl. Nr. 72/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000481) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfung-der-san-jose-schildlaus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfung-der-san-jose-schildlaus.md)
 
 ## § 1 BEKAEMPFUNG-DER-SAN-JOSE-SCHILDLAUS
 **§ 1**

@@ -1,6 +1,6 @@
 # Nationalpark-Kennzeichnungsverordnung (NATIONALPARK-KENNZEICHNUNGSVERORDNUNG)
 
-State law, first published LGBl. Nr. 15/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000387) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/nationalpark-kennzeichnungsverordnung.md)
+State law, first published LGBl. Nr. 15/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000387) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/nationalpark-kennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/nationalpark-kennzeichnungsverordnung.md)
 
 ## § 1 NATIONALPARK-KENNZEICHNUNGSVERORDNUNG
 **§ 1**

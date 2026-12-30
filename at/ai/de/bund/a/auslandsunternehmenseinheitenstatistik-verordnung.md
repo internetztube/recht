@@ -1,6 +1,6 @@
 # Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 
-Ordinance, first published BGBl. II Nr. 365/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012026) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auslandsunternehmenseinheitenstatistik-verordnung.md)
+Ordinance, first published BGBl. II Nr. 365/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012026) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auslandsunternehmenseinheitenstatistik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auslandsunternehmenseinheitenstatistik-verordnung.md)
 
 ## § 1 Auslandsunternehmenseinheitenstatistik-Verordnung 2022
 **Anordnung zur Erstellung der Statistik**

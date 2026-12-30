@@ -1,6 +1,6 @@
 # Bestätigung der Arbeitslosenversicherung für Strafgefangene
 
-Ordinance, first published BGBl. Nr. 6/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008892) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestaetigung-der-arbeitslosenversicherung-fuer.md)
+Ordinance, first published BGBl. Nr. 6/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008892) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestaetigung-der-arbeitslosenversicherung-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestaetigung-der-arbeitslosenversicherung-fuer.md)
 
 ## § 1 Bestätigung der Arbeitslosenversicherung für Strafgefangene
 § 1. Zum Nachweis der arbeitslosenversicherungspflichtigen Zeiten während einer Strafhaft hat der Arbeitslose eine Bestätigung der Justizanstalt, die die Entlassung durchführt, beizubringen. Diese Bestätigung hat zu enthalten:

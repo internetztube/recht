@@ -1,6 +1,6 @@
 # Festsetzung von Mehrleistungszulagen für Maschinschreibarbeiten (Schreib- und Ansageprämien) - BMJ
 
-Ordinance, first published BGBl. Nr. 604/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008299) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-mehrleistungszulagen-fuer.md)
+Ordinance, first published BGBl. Nr. 604/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008299) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-mehrleistungszulagen-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-mehrleistungszulagen-fuer.md)
 
 ## § 1 Festsetzung von Mehrleistungszulagen für Maschinschreibarbeiten (Schreib- und Ansageprämien) - BMJ
 § 1. Diese Verordnung ist auf die in den besonderen Schreibdiensten der Gerichte und staatsanwaltschaftlichen Behörden eingesetzten Bediensteten sowie auf die bei Gerichten mit besonderem Schreibdienst als Verhandlungsschriftführer in Strafsachen eingesetzten Bediensteten anzuwenden.

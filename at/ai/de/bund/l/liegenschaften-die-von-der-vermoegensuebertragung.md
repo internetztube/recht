@@ -1,6 +1,6 @@
 # Liegenschaften, die von der Vermögensübertragung ausgenommen sind
 
-Ordinance, first published BGBl. II Nr. 79/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012739) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/liegenschaften-die-von-der-vermoegensuebertragung.md)
+Ordinance, first published BGBl. II Nr. 79/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012739) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/liegenschaften-die-von-der-vermoegensuebertragung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/liegenschaften-die-von-der-vermoegensuebertragung.md)
 
 ## § 1 Liegenschaften, die von der Vermögensübertragung ausgenommen sind
 § 1. (1) Nachstehend genannte ausschließlich für die Erfüllung fernmeldebehördlicher Aufgaben verwendete Liegenschaften sind von der Vermögensübertragung auf die Post- und Telekom Austria Aktiengesellschaft ausgenommen:

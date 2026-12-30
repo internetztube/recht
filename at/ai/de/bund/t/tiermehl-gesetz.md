@@ -1,6 +1,6 @@
 # Tiermehl-Gesetz
 
-Federal act, first published BGBl. I Nr. 143/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001064) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tiermehl-gesetz.md)
+Federal act, first published BGBl. I Nr. 143/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001064) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiermehl-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tiermehl-gesetz.md)
 
 ## § 1 Tiermehl-Gesetz
 **Zielbestimmung**

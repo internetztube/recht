@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling „250. Geburtstag von Joseph Haydn“
 
-Federal act, first published BGBl. Nr. 184/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004363) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-250.md)
+Federal act, first published BGBl. Nr. 184/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004363) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-250.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-250.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling „250. Geburtstag von Joseph Haydn“
 § 1. Aus Anlaß der 250. Wiederkehr des Geburtstages von Joseph Haydn werden ab dem 27. April 1982 Scheidemünzen zu 20 Schilling ausgegeben.

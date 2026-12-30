@@ -1,6 +1,6 @@
 # Studienstandortverordnung Universität für Musik und darstellende Kunst Graz
 
-Ordinance, first published BGBl. II Nr. 175/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001929) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-fuer-musik.md)
+Ordinance, first published BGBl. II Nr. 175/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001929) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-universitaet-fuer-musik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-universitaet-fuer-musik.md)
 
 ## § 1 Studienstandortverordnung Universität für Musik und darstellende Kunst Graz
 § 1. An der Universität für Musik und darstellende Kunst Graz werden eingerichtet:

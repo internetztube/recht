@@ -1,6 +1,6 @@
 # Art und Umfang der Berichterstattung über den Umsetzungsstand der Zusammenführung der Gebietskrankenkassen
 
-Ordinance, first published BGBl. II Nr. 125/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010644) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/art-und-umfang-der-berichterstattung-ueber-den.md)
+Ordinance, first published BGBl. II Nr. 125/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010644) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/art-und-umfang-der-berichterstattung-ueber-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/art-und-umfang-der-berichterstattung-ueber-den.md)
 
 ## § 1 Art und Umfang der Berichterstattung über den Umsetzungsstand der Zusammenführung der Gebietskrankenkassen
 **Gegenstand**

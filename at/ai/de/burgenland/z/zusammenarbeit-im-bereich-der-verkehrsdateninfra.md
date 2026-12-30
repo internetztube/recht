@@ -1,6 +1,6 @@
 # Zusammenarbeit im Bereich der Verkehrsdateninfrastruktur durch die Österreichische Graphenintegrationsplattform GIP (ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA)
 
-State law, first published LGBl. Nr. 1/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001055) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zusammenarbeit-im-bereich-der-verkehrsdateninfra.md)
+State law, first published LGBl. Nr. 1/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001055) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zusammenarbeit-im-bereich-der-verkehrsdateninfra.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zusammenarbeit-im-bereich-der-verkehrsdateninfra.md)
 
 ## Art. 1 ZUSAMMENARBEIT-IM-BEREICH-DER-VERKEHRSDATENINFRA
 **Artikel 1**

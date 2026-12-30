@@ -1,0 +1,14 @@
+# DAC-Verordnung „Südsteiermark“: earlier versions
+
+[DAC-Verordnung „Südsteiermark“, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-suedsteiermark.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010438&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2024-09-17 (BGBl. II Nr. 250/2024): [DAC-Verordnung „Südsteiermark“ as it stood](https://raw.githubusercontent.com/internetztube/recht/ee3081a0d97ecc3f75c07557f8c536e145df3e11/at/law/de/bund/d/dac-verordnung-suedsteiermark.md)
+- from 2023-06-24 (BGBl. II Nr. 191/2023): [DAC-Verordnung „Südsteiermark“ as it stood](https://raw.githubusercontent.com/internetztube/recht/b28d403768a40b6a4ec8a0d77c282b20ec84e24f/at/law/de/bund/d/dac-verordnung-suedsteiermark.md)
+- from 2022-01-27 (BGBl. II Nr. 30/2022): [DAC-Verordnung „Südsteiermark“ as it stood](https://raw.githubusercontent.com/internetztube/recht/5020b615e510e609b6048a4541cffe436b2ee0c5/at/law/de/bund/d/dac-verordnung-suedsteiermark.md)
+- from 2020-12-22 (BGBl. II Nr. 587/2020): [DAC-Verordnung „Südsteiermark“ as it stood](https://raw.githubusercontent.com/internetztube/recht/f6440d92638b2fc2c75510808956e3a6f76ad44e/at/law/de/bund/d/dac-verordnung-suedsteiermark.md)
+- from 2018-11-30 (BGBl. II Nr. 299/2018): [DAC-Verordnung „Südsteiermark“ as it stood](https://raw.githubusercontent.com/internetztube/recht/8013b1c200e9de0dc96f8f76b2898be181f82e12/at/law/de/bund/d/dac-verordnung-suedsteiermark.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

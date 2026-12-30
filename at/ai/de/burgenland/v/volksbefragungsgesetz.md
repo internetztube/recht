@@ -1,6 +1,6 @@
 # Burgenländisches Volksbefragungsgesetz (VOLKSBEFRAGUNGSGESETZ)
 
-State law, first published LGBl. Nr. 45/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000146) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/volksbefragungsgesetz.md)
+State law, first published LGBl. Nr. 45/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000146) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/volksbefragungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/volksbefragungsgesetz.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Gleichstellung von Südtirolern mit österreichischen Staatsbürgern auf bestimmten Verwaltungsgebieten
 
-Federal act, first published BGBl. Nr. 57/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005469) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichstellung-von-suedtirolern-mit.md)
+Federal act, first published BGBl. Nr. 57/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005469) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichstellung-von-suedtirolern-mit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichstellung-von-suedtirolern-mit.md)
 
 ## § 1 Gleichstellung von Südtirolern mit österreichischen Staatsbürgern auf bestimmten Verwaltungsgebieten
 § 1. (1) Dieses Bundesgesetz gilt für Personen deutscher oder ladinischer Sprachzugehörigkeit, die im Gebiet der Provinz Bozen geboren wurden, sich bei der jeweils letzten in der Provinz Bozen durchgeführten Volkszählung zur deutschen oder ladinischen Sprachgruppe bekannt haben und nicht die österreichische Staatsbürgerschaft besitzen.

@@ -1,6 +1,6 @@
 # LFBIS-Gesetz
 
-Federal act, first published BGBl. Nr. 448/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010415) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfbis-gesetz.md)
+Federal act, first published BGBl. Nr. 448/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010415) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lfbis-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfbis-gesetz.md)
 
 ## § 1 LFBIS-Gesetz
 § 1. (1) Der Bundesminister für Land- und Forstwirtschaft hat ein land- und forstwirtschaftliches Betriebsinformationssystem (LFBIS) einzurichten und zu führen. Hiebei kann er sich der automationunterstützten Datenverarbeitung bedienen.
@@ -103,7 +103,7 @@ Version since 1980-10-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (8) Gültige Beschlüsse des Beirates bedürfen der einfachen Mehrheit der abgegebenen Stimmen.
 Version since 1995-01-01 (BGBl. Nr. 505/1994), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12132866)
 Decisions (1 of 1):
-- [VwGH 89/12/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1993/02/JWT_1989120124_19930217X00.md) 1993-02-17 [before current version]: Auch ist mit der fachlichen Betreuung des LFBIS-Beirates nicht die im § 12 Abs. 1 LFBIS-Gesetz vorgesehene Möglichkeit als beauftragter Beamter aus dem Personalstand des Bundesministeriums an Stelle des Bundesministers für Land- und Forstwirtschaft den Vorsitz in diesem Beirat zu führen verbunden.
+- [VwGH 89/12/0124](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1993/02/JWT_1989120124_19930217X00.md) 1993-02-17 [before current version]: Auch ist mit der fachlichen Betreuung des LFBIS-Beirates nicht die im § 12 Abs. 1 LFBIS-Gesetz vorgesehene Möglichkeit als beauftragter Beamter aus dem Personalstand des Bundesministeriums an Stelle des Bundesministers für Land- und …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=LFBIS-Gesetz%20%C2%A712)
 
 ## § 13 LFBIS-Gesetz

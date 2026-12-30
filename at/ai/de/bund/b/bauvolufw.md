@@ -1,6 +1,6 @@
 # Stmk. Bauarbeiterschutzverordnung (BauVOLuFw)
 
-Ordinance, first published LGBlStmk. Nr. 99/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010993) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bauvolufw.md)
+Ordinance, first published LGBlStmk. Nr. 99/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010993) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bauvolufw.md)
 
 ## § 0 BauVOLuFw
 *No text in this corpus, open it in RIS.*

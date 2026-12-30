@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches der Gemeinden Bocksdorf, Heugraben und Rohr im Burgenland, örtlichene Baupolizei (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1108)
 
-State law, first published LGBl. Nr. 31/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001108) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1108.md)
+State law, first published LGBl. Nr. 31/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001108) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1108.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1108.md)
 
 ## Art. 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1108
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

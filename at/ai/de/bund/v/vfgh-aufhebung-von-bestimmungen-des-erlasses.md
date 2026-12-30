@@ -1,6 +1,6 @@
 # VfGH-Aufhebung von Bestimmungen des Erlasses „Verhaltensnormen für Soldatinnen und Soldaten“ der Bundesministerin für Landesverteidigung
 
-Notice, first published BGBl. II Nr. 86/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013146) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-des-erlasses.md)
+Notice, first published BGBl. II Nr. 86/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013146) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-bestimmungen-des-erlasses.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-des-erlasses.md)
 
 ## Art. 1 VfGH-Aufhebung von Bestimmungen des Erlasses „Verhaltensnormen für Soldatinnen und Soldaten“ der Bundesministerin für Landesverteidigung
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 9. März 2026, V 243/2025-8, der Bundesministerin für Landesverteidigung am 2. April 2026 zugestellt, zu Recht erkannt:

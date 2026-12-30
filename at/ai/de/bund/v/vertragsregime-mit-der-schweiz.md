@@ -1,6 +1,6 @@
 # Vertragsregime mit der Schweiz
 
-Notice, first published BGBl. Nr. 56/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000087) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vertragsregime-mit-der-schweiz.md)
+Notice, first published BGBl. Nr. 56/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000087) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vertragsregime-mit-der-schweiz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vertragsregime-mit-der-schweiz.md)
 
 ## Art. 1 Vertragsregime mit der Schweiz
 1. Die nachstehend bezeichneten internationalen Übereinkommen finden im Verhältnisse zwischen der Republik Österreich und der Schweizerischen Eidgenossenschaft Anwendung, und zwar:

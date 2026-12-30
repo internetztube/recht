@@ -1,6 +1,6 @@
 # Grubenwehrehrenzeichen
 
-Federal act, first published BGBl. Nr. 63/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grubenwehrehrenzeichen.md)
+Federal act, first published BGBl. Nr. 63/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006213) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grubenwehrehrenzeichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grubenwehrehrenzeichen.md)
 
 ## § 1 Grubenwehrehrenzeichen
 § 1. (1) Zur Anerkennung von besonderen Rettungstaten im Bergbau sowie von Verdiensten im Grubenwehrdienst und um das Grubenrettungswesen wird das Grubenwehrehrenzeichen geschaffen.

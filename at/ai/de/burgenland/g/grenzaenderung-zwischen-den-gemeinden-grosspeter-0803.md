@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Großpetersdorf (KG 34038 Kleinzicken) und Mischendorf (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-GROSSPETER-0803)
 
-State law, first published LGBl. Nr. 54/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000803) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-grosspeter-0803.md)
+State law, first published LGBl. Nr. 54/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000803) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-grosspeter-0803.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-grosspeter-0803.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-GROSSPETER-0803
 **§ 1**

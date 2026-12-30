@@ -1,6 +1,6 @@
 # Informationspflicht hinsichtlich der Wählerevidenz
 
-Ordinance, first published BGBl. II Nr. 353/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008034) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/informationspflicht-hinsichtlich-der.md)
+Ordinance, first published BGBl. II Nr. 353/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008034) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/informationspflicht-hinsichtlich-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/informationspflicht-hinsichtlich-der.md)
 
 ## § 1 Informationspflicht hinsichtlich der Wählerevidenz
 § 1. Die Bürgermeister werden im Hinblick auf die entsprechend Art. 49b B-VG absehbare Volksbefragung verpflichtet, mit 30. Oktober 2012

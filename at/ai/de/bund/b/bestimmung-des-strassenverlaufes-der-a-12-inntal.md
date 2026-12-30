@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlußstelle Imsterau im Bereich der Stadtgemeinde Imst
 
-Ordinance, first published BGBl. Nr. 230/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011893) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal.md)
+Ordinance, first published BGBl. Nr. 230/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011893) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlußstelle Imsterau im Bereich der Stadtgemeinde Imst
 Die Anschlußstelle Imsterau der A 12 Inntal Autobahn wird im Bereich der Stadtgemeinde Imst wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Standesamtsverband Kohfidisch, Bildung (STANDESAMTSVERBAND-KOHFIDISCH-BILDUNG)
 
-State law, first published LGBl. Nr. 86/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000319) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-kohfidisch-bildung.md)
+State law, first published LGBl. Nr. 86/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000319) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-kohfidisch-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-kohfidisch-bildung.md)
 
 ## § 1 STANDESAMTSVERBAND-KOHFIDISCH-BILDUNG
 **§ 1**

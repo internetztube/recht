@@ -1,6 +1,6 @@
 # Name, Emblem der Inter-Amerikanischen Bank für Entwicklung
 
-Notice, first published BGBl. II Nr. 183/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003712) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-emblem-der-inter-amerikanischen-bank-fuer.md)
+Notice, first published BGBl. II Nr. 183/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003712) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-emblem-der-inter-amerikanischen-bank-fuer.md)
 
 ## § 0 Name, Emblem der Inter-Amerikanischen Bank für Entwicklung
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Informationssicherheitsgesetz (InfoSiG)
 
-Federal act, first published BGBl. I Nr. 23/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001740) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/infosig.md)
+Federal act, first published BGBl. I Nr. 23/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001740) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/infosig.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/infosig.md)
 
 ## § 1 InfoSiG
 **1. Abschnitt**
@@ -10,7 +10,7 @@ Federal act, first published BGBl. I Nr. 23/2002. [in force today (official)](ht
 (3) Dieses Bundesgesetz berührt nicht die den in Abs. 2 genannten Organen und Einrichtungen übertragenen Verpflichtungen und Aufgaben.
 Version since 2003-12-31 (BGBl. I Nr. 129/2003), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40047190)
 Decisions (1 of 1):
-- [VwGH 2004/09/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2007/01/JWT_2004090139_20070118X00.md) 2007-01-18: "Die als erwiesen angenommene Tat" Begriff Tatbild Beschreibung (siehe auch Umfang der Konkretisierung) Inhalt des Spruches Diverses Mängel im Spruch unvollständige Angabe der verletzten Verwaltungsvorschrift Mängel im Spruch Fehlen von wes … | cites: … fochtenen Bescheides kommt die belangte Behörde zu dem - auch für den Verwaltungsgerichtshof unzweifelhaften - Ergebnis, dass gegenüber der Volksanwaltschaft im Grunde des Art. 148b Abs. 1 zweiter Satz B-VG wie auch des § 1 Abs. 2 InfoSiG keine Amtsverschwiegenheit besteht und dass dem Beschwerdeführer eine diesbezügliche Dienstpflichtverletzung nicht vorgeworden werden kann.
+- [VwGH 2004/09/0139](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2007/01/JWT_2004090139_20070118X00.md) 2007-01-18: "Die als erwiesen angenommene Tat" Begriff Tatbild Beschreibung (siehe auch Umfang der Konkretisierung) Inhalt des Spruches Diverses Mängel im Spruch unvollständige Angabe der … | cites: … fochtenen Bescheides kommt die belangte Behörde zu dem - auch für den Verwaltungsgerichtshof unzweifelhaften - Ergebnis, dass gegenüber der Volksanwaltschaft im Grunde des Art. 148b Abs. 1 zweiter Satz B-VG wie auch des § 1 Abs. 2 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=InfoSiG%20%C2%A71)
 
 ## § 2 InfoSiG

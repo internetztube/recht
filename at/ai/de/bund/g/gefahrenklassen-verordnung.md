@@ -1,6 +1,6 @@
 # Gefahrenklassen-Verordnung
 
-Ordinance, first published BGBl. II Nr. 239/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002058) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gefahrenklassen-verordnung.md)
+Ordinance, first published BGBl. II Nr. 239/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002058) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gefahrenklassen-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gefahrenklassen-verordnung.md)
 
 ## § 1 Gefahrenklassen-Verordnung
 § 1. Die unter den Geltungsbereich des Bundesbediensteten-Schutzgesetzes fallenden Dienststellen (Dienststellenteile) werden je nach den in diesen auftretenden Gefährdungen für die Gesundheit der Bediensteten (Gefährdungspotenzial) nach Maßgabe folgender Bestimmungen den Gefahrenklassen I bis III zugeordnet.

@@ -1,6 +1,6 @@
 # Garantiegesetz 1977
 
-Federal act, first published BGBl. Nr. 296/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004257) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/garantiegesetz-1977.md)
+Federal act, first published BGBl. Nr. 296/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004257) · [earlier versions (32)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/garantiegesetz-1977.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/garantiegesetz-1977.md)
 
 ## § 1 Garantiegesetz 1977
 **Abschnitt I**

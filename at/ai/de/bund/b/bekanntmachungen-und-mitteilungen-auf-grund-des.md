@@ -1,6 +1,6 @@
 # Bekanntmachungen und Mitteilungen auf Grund des Bundesvergabegesetzes 2006 und des Bundesvergabegesetzes Verteidigung und Sicherheit 2012
 
-Notice, first published BGBl. II Nr. 105/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007759) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bekanntmachungen-und-mitteilungen-auf-grund-des.md)
+Notice, first published BGBl. II Nr. 105/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007759) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bekanntmachungen-und-mitteilungen-auf-grund-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bekanntmachungen-und-mitteilungen-auf-grund-des.md)
 
 ## Art. 1 Bekanntmachungen und Mitteilungen auf Grund des Bundesvergabegesetzes 2006 und des Bundesvergabegesetzes Verteidigung und Sicherheit 2012
 - 1. Bekanntmachungen und Mitteilungen sind im online-Verfahren über die Internetseite http://simap.europa.eu der Kommission zur Verfügung zu stellen.

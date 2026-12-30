@@ -1,6 +1,6 @@
 # E-PRTR-Begleitverordnung (E-PRTR-BV)
 
-Ordinance, first published BGBl. II Nr. 380/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005603) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-prtr-bv.md)
+Ordinance, first published BGBl. II Nr. 380/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005603) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-prtr-bv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/e-prtr-bv.md)
 
 ## § 1 E-PRTR-BV
 **Gegenstand**

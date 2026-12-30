@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-20002607.md) (1 provisions), [Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess.md) (1 provisions)
 
-Notice, first published BGBl. II Nr. 16/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002454) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-20002454.md)
+Notice, first published BGBl. II Nr. 16/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002454) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-20002454.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-20002454.md)
 
 ## Art. 1 Beschluss des VwGH – anhängiges Verfahren gemäß § 26a VwGG
 Der Verwaltungsgerichtshof hat am 20. November 2002, dem Bundeskanzler zugestellt am 28. November 2002, in dem zur Zl. 2002/08/0038-9 anhängigen Verfahren gemäß § 26a des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2002 folgenden Beschluss gefasst:

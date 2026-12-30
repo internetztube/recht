@@ -1,6 +1,6 @@
 # Straßenverlauf der Bundesstraßen in Wien
 
-Ordinance, first published BGBl. II Nr. 284/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001468) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassenverlauf-der-bundesstrassen-in-wien.md)
+Ordinance, first published BGBl. II Nr. 284/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001468) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassenverlauf-der-bundesstrassen-in-wien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassenverlauf-der-bundesstrassen-in-wien.md)
 
 ## Art. 1 Straßenverlauf der Bundesstraßen in Wien
 Die nähere Beschreibung der in den Verzeichnissen zum Bundesstraßengesetz 1971 enthaltenen Straßenzüge in Wien - soweit sie bereits unter Verkehr stehen - wird wie folgt festgelegt:

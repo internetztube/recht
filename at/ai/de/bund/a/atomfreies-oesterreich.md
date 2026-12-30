@@ -1,6 +1,6 @@
 # Atomfreies Österreich
 
-Federal constitutional act, first published BGBl. I Nr. 149/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008058) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/atomfreies-oesterreich.md)
+Federal constitutional act, first published BGBl. I Nr. 149/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008058) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/atomfreies-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/atomfreies-oesterreich.md)
 
 ## § 1 Atomfreies Österreich
 § 1. In Österreich dürfen Atomwaffen nicht hergestellt, gelagert, transportiert, getestet oder verwendet werden. Einrichtungen für die Stationierung von Atomwaffen dürfen nicht geschaffen werden.

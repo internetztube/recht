@@ -1,6 +1,6 @@
 # Einführung des neuen Kennzeichnungssystems, Inkrafttretungstermine (EINFUEHRUNG-DES-NEUEN-KENNZEICHNUNGSSYSTEMS-INKR)
 
-State law, first published LGBl. Nr. 59/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einfuehrung-des-neuen-kennzeichnungssystems-inkr.md)
+State law, first published LGBl. Nr. 59/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einfuehrung-des-neuen-kennzeichnungssystems-inkr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einfuehrung-des-neuen-kennzeichnungssystems-inkr.md)
 
 ## § 1 EINFUEHRUNG-DES-NEUEN-KENNZEICHNUNGSSYSTEMS-INKR
 **§ 1**

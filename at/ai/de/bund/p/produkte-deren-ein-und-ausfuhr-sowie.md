@@ -1,6 +1,6 @@
 # Produkte, deren Ein- und Ausfuhr sowie Inverkehrbringen aus Tierschutzgründen verboten ist
 
-Federal act, first published BGBl. I Nr. 19/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006711) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/produkte-deren-ein-und-ausfuhr-sowie.md)
+Federal act, first published BGBl. I Nr. 19/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006711) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/produkte-deren-ein-und-ausfuhr-sowie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/produkte-deren-ein-und-ausfuhr-sowie.md)
 
 ## § 1 Produkte, deren Ein- und Ausfuhr sowie Inverkehrbringen aus Tierschutzgründen verboten ist
 **Inhalt und Definitionen**

@@ -1,6 +1,6 @@
 # Verordnung der Nacheichfrist für Balgengaszähler
 
-Ordinance, first published BGBl. II Nr. 74/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006269) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-der-nacheichfrist-fuer-balgengaszaehler.md)
+Ordinance, first published BGBl. II Nr. 74/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006269) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-der-nacheichfrist-fuer-balgengaszaehler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-der-nacheichfrist-fuer-balgengaszaehler.md)
 
 ## § 1 Verordnung der Nacheichfrist für Balgengaszähler
 § 1. Für die in § 15 Z 9 lit. a des Maß- und Eichgesetzes (MEG), BGBl. Nr. 152/1950, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 72/2017, angeführten Balgengaszähler wird die dort festgelegte Nacheichfrist um jeweils fünf Jahre verlängert, wenn die Richtigkeit der Balgengaszähler vor Ablauf der Gültigkeit der Eichung durch eine Stichprobenprüfung nachgewiesen worden ist.

@@ -1,6 +1,6 @@
 # VfGH-Aufhebung von Bestimmungen der Systemnutzungstarife-Verordnung 2003
 
-Notice, first published BGBl. II Nr. 472/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006139) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-der.md)
+Notice, first published BGBl. II Nr. 472/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006139) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-von-bestimmungen-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-von-bestimmungen-der.md)
 
 ## Art. 1 VfGH-Aufhebung von Bestimmungen der Systemnutzungstarife-Verordnung 2003
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. September 2008, V 354/08-10, dem Bundesminister für Wirtschaft und Arbeit zugestellt am 14. November 2008, zu Recht erkannt:

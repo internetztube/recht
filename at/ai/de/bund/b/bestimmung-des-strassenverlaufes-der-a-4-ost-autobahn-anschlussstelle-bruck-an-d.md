@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 4 Ost Autobahn – Anschlußstelle Bruck an der Leitha/Ost im Bereich der Stadtgemeinde Bruck an der Leitha
 
-Ordinance, first published BGBl. Nr. 318/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011972) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-anschlussstelle-bruck-an-d.md)
+Ordinance, first published BGBl. Nr. 318/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011972) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-anschlussstelle-bruck-an-d.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-anschlussstelle-bruck-an-d.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 4 Ost Autobahn – Anschlußstelle Bruck an der Leitha/Ost im Bereich der Stadtgemeinde Bruck an der Leitha
 Der Straßenverlauf eines Abschnittes der A 4 Ost Autobahn wird im Bereich der Stadtgemeinde Bruck an der Leitha wie folgt bestimmt:

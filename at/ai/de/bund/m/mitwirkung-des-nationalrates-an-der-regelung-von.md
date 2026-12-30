@@ -1,6 +1,6 @@
 # Mitwirkung des Nationalrates an der Regelung von Tarifen etc. - Aufh.
 
-Federal constitutional act, first published BGBl. I Nr. 2/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001496) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mitwirkung-des-nationalrates-an-der-regelung-von.md)
+Federal constitutional act, first published BGBl. I Nr. 2/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001496) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mitwirkung-des-nationalrates-an-der-regelung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mitwirkung-des-nationalrates-an-der-regelung-von.md)
 
 ## Art. 4 Mitwirkung des Nationalrates an der Regelung von Tarifen etc. - Aufh.
 Artikel IV

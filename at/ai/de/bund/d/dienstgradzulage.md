@@ -1,6 +1,6 @@
 # Dienstgradzulage
 
-Ordinance, first published BGBl. II Nr. 395/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009737) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstgradzulage.md)
+Ordinance, first published BGBl. II Nr. 395/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009737) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstgradzulage.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstgradzulage.md)
 
 ## § 1 Dienstgradzulage
 § 1. (1) Die Höhe der für einen Kalendermonat gebührenden Dienstgradzulage wird durch einen Hundertsatz des Referenzbetrages nach § 2 Abs. 3 des Heeresgebührengesetzes 2001 (HGG 2001), BGBl. I Nr. 31/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, in Verbindung mit § 3 Abs. 4 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2015, wie folgt festgesetzt:

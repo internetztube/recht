@@ -1,6 +1,6 @@
 # Handelsabkommen zwischen Österreich und Chile - Kündigung
 
-Notice, first published BGBl. Nr. 306/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007810) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/handelsabkommen-zwischen-oesterreich-und-chile.md)
+Notice, first published BGBl. Nr. 306/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007810) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/handelsabkommen-zwischen-oesterreich-und-chile.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/handelsabkommen-zwischen-oesterreich-und-chile.md)
 
 ## Art. 1 Handelsabkommen zwischen Österreich und Chile - Kündigung
 Das am 24. Februar 1955 unterzeichnete Handelsabkommen zwischen Österreich und Chile wurde gemäß der vereinbarten Regelung durch Österreich mit Schreiben vom 5. Juni 1996 mit Wirkung zum 1. Dezember 1996 gekündigt.

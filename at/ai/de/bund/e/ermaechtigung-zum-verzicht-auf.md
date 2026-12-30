@@ -1,6 +1,6 @@
 # Ermächtigung zum Verzicht auf Darlehensforderungen aus der bilateralen Entwicklungshilfegebarung des Bundes gegenüber Entwicklungsländern
 
-Federal act, first published BGBl. I Nr. 84/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005068) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-zum-verzicht-auf.md)
+Federal act, first published BGBl. I Nr. 84/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005068) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-zum-verzicht-auf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigung-zum-verzicht-auf.md)
 
 ## § 1 Ermächtigung zum Verzicht auf Darlehensforderungen aus der bilateralen Entwicklungshilfegebarung des Bundes gegenüber Entwicklungsländern
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten auf die aus den Finanzhilfeabkommen zwischen Österreich und den am wenigsten entwickelten Ländern, den hochverschuldeten Niedrigeinkommensländern, sowie den Schwerpunkt- und Kooperationsländern der österreichischen Entwicklungszusammenarbeit resultierenden Darlehensforderungen des Bundes zu verzichten. Der Verzicht darf insgesamt eine Höhe von 1 700 Millionen Schilling nicht übersteigen.

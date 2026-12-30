@@ -1,6 +1,6 @@
 # Übertragung von Dienstrechtsangelegenheiten der Beamten an Bundesmuseen
 
-Ordinance, first published BGBl. II Nr. 186/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008904) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-dienstrechtsangelegenheiten-der.md)
+Ordinance, first published BGBl. II Nr. 186/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008904) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-dienstrechtsangelegenheiten-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-von-dienstrechtsangelegenheiten-der.md)
 
 ## § 1 Übertragung von Dienstrechtsangelegenheiten der Beamten an Bundesmuseen
 § 1. (1) Den für die Personalangelegenheiten zuständigen Geschäftsführungsmitgliedern der in § 1 des Bundesmuseen-Gesetzes angeführten Einrichtungen werden folgende Dienstrechtsangelegenheiten der diesen Einrichtungen zur dauernden Dienstleistung zugewiesenen Bundesbeamten übertragen:

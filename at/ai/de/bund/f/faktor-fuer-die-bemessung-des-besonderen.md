@@ -1,6 +1,6 @@
 # Faktor für die Bemessung des besonderen Höherversicherungsbetrages
 
-Ordinance, first published BGBl. II Nr. 523/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003850) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/faktor-fuer-die-bemessung-des-besonderen.md)
+Ordinance, first published BGBl. II Nr. 523/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003850) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/faktor-fuer-die-bemessung-des-besonderen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/faktor-fuer-die-bemessung-des-besonderen.md)
 
 ## Art. 1 Faktor für die Bemessung des besonderen Höherversicherungsbetrages
 Der Faktor, mit dem die nach § 248c Abs. 1 ASVG, § 143 Abs. 1 GSVG und § 134 Abs. 1 BSVG geleisteten Beiträge zur Pensionsversicherung, die auf die versicherte Person entfallen, zu vervielfachen sind, ist das Produkt des ersten und zweiten Faktors gemäß der folgenden Tabelle, wobei das Ergebnis auf fünf Dezimalstellen zu runden ist.

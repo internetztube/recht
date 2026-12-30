@@ -1,6 +1,6 @@
 # Grundversorgungsänderungsvereinbarung (GRUNDVERSORGUNGSAENDERUNGSVEREINBARUNG)
 
-State law, first published LGBl. Nr. 5/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001503) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grundversorgungsaenderungsvereinbarung.md)
+State law, first published LGBl. Nr. 5/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001503) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grundversorgungsaenderungsvereinbarung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grundversorgungsaenderungsvereinbarung.md)
 
 ## Art. 1 GRUNDVERSORGUNGSAENDERUNGSVEREINBARUNG
 (Anm.: Die Änderungen wurden in die Grundversorgungsvereinbarung, LGBl. Nr. 63/2004, eingearbeitet.)

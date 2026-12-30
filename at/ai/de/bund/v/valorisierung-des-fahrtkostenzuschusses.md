@@ -1,6 +1,6 @@
 # Valorisierung des Fahrtkostenzuschusses
 
-Notice, first published BGBl. II Nr. 175/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012945) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/valorisierung-des-fahrtkostenzuschusses.md)
+Notice, first published BGBl. II Nr. 175/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012945) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/valorisierung-des-fahrtkostenzuschusses.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/valorisierung-des-fahrtkostenzuschusses.md)
 
 ## Art. 1 Valorisierung des Fahrtkostenzuschusses
 Auf Grund der Verlautbarung der Bundesanstalt Statistik Österreich vom 18. Juni 2025 ändert sich die Höhe des Fahrtkostenzuschusses in den Fällen

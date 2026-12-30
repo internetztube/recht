@@ -1,6 +1,6 @@
 # Übertragung der Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches einzelner Gemeinden auf die Landesregierung (UEBERTRAGUNG-DER-BESORGUNG-EINZELNER-ANGELEGENHE-0508)
 
-State law, first published LGBl. Nr. 70/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000508) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-der-besorgung-einzelner-angelegenhe-0508.md)
+State law, first published LGBl. Nr. 70/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000508) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-der-besorgung-einzelner-angelegenhe-0508.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-der-besorgung-einzelner-angelegenhe-0508.md)
 
 ## § 1 UEBERTRAGUNG-DER-BESORGUNG-EINZELNER-ANGELEGENHE-0508
 **§ 1**

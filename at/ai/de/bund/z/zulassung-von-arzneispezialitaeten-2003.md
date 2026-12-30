@@ -1,6 +1,6 @@
 # Zulassung von Arzneispezialitäten 2003
 
-Ordinance, first published BGBl. II Nr. 487/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002961) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zulassung-von-arzneispezialitaeten-2003.md)
+Ordinance, first published BGBl. II Nr. 487/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002961) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zulassung-von-arzneispezialitaeten-2003.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zulassung-von-arzneispezialitaeten-2003.md)
 
 ## § 1 Zulassung von Arzneispezialitäten 2003
 § 1. Der Antrag auf Zulassung einer Arzneispezialität hat alle Daten und Angaben gemäß dem Anhang I der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel (ABl. Nr. L 311 vom 28. November 2001, S 67) in der Fassung der Richtlinie 2009/120/EG (ABl. Nr. L 242 vom 15. September 2009, S 3) zu enthalten.

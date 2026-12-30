@@ -1,6 +1,6 @@
 # DAC-Verordnung „Wachau“
 
-Ordinance, first published BGBl. II Nr. 200/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011163) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-wachau.md)
+Ordinance, first published BGBl. II Nr. 200/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011163) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-wachau.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-wachau.md)
 
 ## § 1 DAC-Verordnung „Wachau“
 § 1. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Wachau in Verkehr gebracht werden, wenn er den Anforderungen für Qualitäts-, Kabinetts- oder Prädikatswein sowie folgenden Anforderungen entspricht:

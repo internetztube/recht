@@ -1,6 +1,6 @@
 # Auflösung des Standesamtsverbandes Schattendorf (AUFLOESUNG-DES-STANDESAMTSVERBANDES-SCHATTENDORF)
 
-State law, first published LGBl. Nr. 98/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000276) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-schattendorf.md)
+State law, first published LGBl. Nr. 98/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000276) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-standesamtsverbandes-schattendorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-standesamtsverbandes-schattendorf.md)
 
 ## § 1 AUFLOESUNG-DES-STANDESAMTSVERBANDES-SCHATTENDORF
 **§ 1**

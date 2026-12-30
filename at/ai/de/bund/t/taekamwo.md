@@ -1,6 +1,6 @@
 # Tierärztekammer-Wahlordnung (TÄKamWO)
 
-Ordinance, first published BGBl. II Nr. 420/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008103) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/taekamwo.md)
+Ordinance, first published BGBl. II Nr. 420/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008103) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/taekamwo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/taekamwo.md)
 
 Open the part you need:
 

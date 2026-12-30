@@ -1,6 +1,6 @@
 # Daten-Governance-Benennungsverordnung (DGBenV)
 
-Ordinance, first published BGBl. II Nr. 186/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012954) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dgbenv.md)
+Ordinance, first published BGBl. II Nr. 186/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012954) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dgbenv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dgbenv.md)
 
 ## § 1 DGBenV
 **Gegenstand**

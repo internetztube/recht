@@ -1,6 +1,6 @@
 # Richtsätze für die Einschätzung der Minderung der Erwerbsfähigkeit nach den Vorschriften des Kriegsopferversorgungsgesetzes 1957
 
-Ordinance, first published BGBl. Nr. 150/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008206) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/richtsaetze-fuer-die-einschaetzung-der-minderung.md)
+Ordinance, first published BGBl. Nr. 150/1965. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008206) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtsaetze-fuer-die-einschaetzung-der-minderung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/richtsaetze-fuer-die-einschaetzung-der-minderung.md)
 
 ## § 1 Richtsätze für die Einschätzung der Minderung der Erwerbsfähigkeit nach den Vorschriften des Kriegsopferversorgungsgesetzes 1957
 § 1. (1) Die Minderung der Erwerbsfähigkeit im Sinne des § 7 Abs. 1 des Kriegsopferversorgungsgesetzes 1957 ist nach den Richtsätzen einzuschätzen, die nach Art und Schwere des Leidenszustandes in festen Sätzen oder Rahmensätzen in der Anlage festgelegt sind. Die Anlage bildet einen Bestandteil dieser Verordnung.

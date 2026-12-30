@@ -1,6 +1,6 @@
 # Europäische Bank für Wiederaufbau und Entwicklung (EBRD) - Kapitalanteile
 
-Federal act, first published BGBl. Nr. 750/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005020) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/europaeische-bank-fuer-wiederaufbau-und.md)
+Federal act, first published BGBl. Nr. 750/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005020) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/europaeische-bank-fuer-wiederaufbau-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/europaeische-bank-fuer-wiederaufbau-und.md)
 
 ## § 1 Europäische Bank für Wiederaufbau und Entwicklung (EBRD) - Kapitalanteile
 § 1. Der Bund übernimmt bei der Europäischen Bank für Wiederaufbau und Entwicklung 22 800 zusätzliche Kapitalanteile in Höhe von je 10 000 ECU.

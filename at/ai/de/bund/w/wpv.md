@@ -1,6 +1,6 @@
 # Wertpapierleih- und Pensionsgeschäfteverordnung (WPV)
 
-Ordinance, first published BGBl. II Nr. 101/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008377) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wpv.md)
+Ordinance, first published BGBl. II Nr. 101/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008377) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wpv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wpv.md)
 
 ## § 1 WPV
 **Anwendungsbereich**
@@ -19,7 +19,7 @@ Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (7) Die mit den Wertpapierleih- oder Pensionsgeschäften in Zusammenhang stehenden Risikopositionen sind bei der Berechnung der Ausfallsrisikogrenze für OTC-Derivate gemäß § 74 Abs. 2 InvFG 2011 einzurechnen.
 Version since 2013-05-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40149712)
 Decisions (1 of 1):
-- [OGH 9Ob64/20g](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/03/JJT_20210324_OGH0002_0090OB00064_20G0000_000.md) 2021-03-24: Die Bedeutung des im französischen Text verwendeten Begriffs 'confectionner', der sich allgemein mit 'herstellen, anfertigen' übersetzen läßt, erlaubt ohne weiteres eine Auslegung des Art. 25 § 2 WPV 1989 dahin, daß auch vollständig im Ausland hergestellte Sendungen Inlandspost im Sinne des § 1 sein können (…).“„... Der Begriff 'versandfertig machen' legt die Deutung nahe, daß nur die der eigentlichen Postdienstleistung unmittelbar vorangehenden Tätigkeiten, n …
+- [OGH 9Ob64/20g](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2021/03/JJT_20210324_OGH0002_0090OB00064_20G0000_000.md) 2021-03-24: Die Bedeutung des im französischen Text verwendeten Begriffs 'confectionner', der sich allgemein mit 'herstellen, anfertigen' übersetzen läßt, erlaubt ohne weiteres eine Auslegung des Art. 25 § 2 WPV 1989 dahin, daß auch vollständig im …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=WPV%20%C2%A72)
 
 ## § 3 WPV

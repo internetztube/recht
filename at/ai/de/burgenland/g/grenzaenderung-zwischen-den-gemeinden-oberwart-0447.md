@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Oberwart und Oberschützen (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-OBERWART-0447)
 
-State law, first published LGBl. Nr. 34/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000447) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberwart-0447.md)
+State law, first published LGBl. Nr. 34/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000447) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberwart-0447.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-oberwart-0447.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-OBERWART-0447
 **§ 1**

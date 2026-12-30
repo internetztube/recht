@@ -1,6 +1,6 @@
 # NCK-Bekämpfungsverordnung (NCK-BV)
 
-Ordinance, first published BGBl. II Nr. 24/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012839) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nck-bv.md)
+Ordinance, first published BGBl. II Nr. 24/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012839) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nck-bv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nck-bv.md)
 
 ## § 1 NCK-BV
 **1. Abschnitt**

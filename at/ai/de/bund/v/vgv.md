@@ -1,6 +1,6 @@
 # Vogelgesundheitsverordnung (VGV)
 
-Ordinance, first published BGBl. II Nr. 303/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012727) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vgv.md)
+Ordinance, first published BGBl. II Nr. 303/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012727) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vgv.md)
 
 ## § 1 VGV
 **1. Abschnitt**
@@ -69,7 +69,7 @@ Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 zu melden.
 Version since 2024-11-08, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40266227)
 Decisions (1 of 1):
-- [OGH 8Ob555/87](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1987/10/JJT_19871021_OGH0002_0080OB00555_8700000_000.md) 1987-10-21 [before current version]: Nach dem hier in Frage kommenden § 6 lit b VGV sei die grundverkehrsbehördliche Genehmigung eines Rechtserwerbes zu versagen, wenn anzunehmen ist, daß das Grundstück nur zur Kapitalanlage oder zum Zwecke erworben wird, um es als Ganzes oder geteilt mit Gewinn weiterzuveräußern.
+- [OGH 8Ob555/87](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1987/10/JJT_19871021_OGH0002_0080OB00555_8700000_000.md) 1987-10-21 [before current version]: Nach dem hier in Frage kommenden § 6 lit b VGV sei die grundverkehrsbehördliche Genehmigung eines Rechtserwerbes zu versagen, wenn anzunehmen ist, daß das Grundstück nur zur Kapitalanlage oder zum Zwecke erworben wird, um es als Ganzes …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=VGV%20%C2%A76)
 
 ## § 7 VGV

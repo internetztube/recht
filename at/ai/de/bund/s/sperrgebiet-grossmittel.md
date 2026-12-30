@@ -1,6 +1,6 @@
 # Sperrgebiet Großmittel
 
-Ordinance, first published BGBl. Nr. 623/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-grossmittel.md)
+Ordinance, first published BGBl. Nr. 623/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005968) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-grossmittel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-grossmittel.md)
 
 ## § 1 Sperrgebiet Großmittel
 § 1. (1) Der im Bereich der Gemeinden Eggendorf, Ebenfurth, Sollenau, Pottendorf und Tattendorf gelegene Übungsplatz Großmittel wird, soweit im folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt.

@@ -1,6 +1,6 @@
 # Eisenbahnbuch für die burgenländischen Eisenbahnen
 
-Federal act, first published BGBl. I Nr. 233/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eisenbahnbuch-fuer-die-burgenlaendischen.md)
+Federal act, first published BGBl. I Nr. 233/1934. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011220) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisenbahnbuch-fuer-die-burgenlaendischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eisenbahnbuch-fuer-die-burgenlaendischen.md)
 
 ## § 1 Eisenbahnbuch für die burgenländischen Eisenbahnen
 § 1. Zur Führung des Eisenbahnbuches über die bereits bestehenden burgenländischen Eisenbahnen mit Ausnahme der burgenländischen Strecke der Eisenbahnlinie Friedberg-Pinkafeld ist das Landesgericht für Zivilrechtssachen Wien zuständig.

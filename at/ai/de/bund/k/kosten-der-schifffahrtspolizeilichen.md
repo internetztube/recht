@@ -1,6 +1,6 @@
 # Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 
-Ordinance, first published BGBl. II Nr. 192/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009596) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kosten-der-schifffahrtspolizeilichen.md)
+Ordinance, first published BGBl. II Nr. 192/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009596) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kosten-der-schifffahrtspolizeilichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kosten-der-schifffahrtspolizeilichen.md)
 
 ## § 1 Kosten der schifffahrtspolizeilichen Verkehrsregelung, Überwachung und Hilfeleistung auf Wasserstraßen
 **Zweck der Norm**

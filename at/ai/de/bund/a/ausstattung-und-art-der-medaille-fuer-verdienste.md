@@ -1,6 +1,6 @@
 # Ausstattung und Art der Medaille für Verdienste um die Vorbereitung und Durchführung der IX. Olympischen Winterspiele Innsbruck 1964
 
-Ordinance, first published BGBl. Nr. 244/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009283) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausstattung-und-art-der-medaille-fuer-verdienste.md)
+Ordinance, first published BGBl. Nr. 244/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009283) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausstattung-und-art-der-medaille-fuer-verdienste.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausstattung-und-art-der-medaille-fuer-verdienste.md)
 
 ## § 1 Ausstattung und Art der Medaille für Verdienste um die Vorbereitung und Durchführung der IX. Olympischen Winterspiele Innsbruck 1964
 § 1. Die Medaille ist nach der in der Anlage enthaltenen Beschreibung zu gestalten.

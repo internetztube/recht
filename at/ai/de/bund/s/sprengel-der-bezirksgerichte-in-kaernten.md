@@ -1,6 +1,6 @@
 # Sprengel der Bezirksgerichte in Kärnten
 
-Ordinance, first published BGBl. Nr. 437/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000504) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sprengel-der-bezirksgerichte-in-kaernten.md)
+Ordinance, first published BGBl. Nr. 437/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000504) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprengel-der-bezirksgerichte-in-kaernten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sprengel-der-bezirksgerichte-in-kaernten.md)
 
 ## Art. 1 § 3 Sprengel der Bezirksgerichte in Kärnten
 § 3. Der Sprengel des Bezirksgerichts Bleiburg umfaßt folgende Gemeinden:

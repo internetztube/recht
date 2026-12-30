@@ -1,6 +1,6 @@
 # Statistik über die Arbeitsmarktsituation von Zuwanderern und ihren direkten Nachkommen im Jahr 2014
 
-Ordinance, first published BGBl. II Nr. 496/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008724) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statistik-ueber-die-arbeitsmarktsituation-von.md)
+Ordinance, first published BGBl. II Nr. 496/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008724) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statistik-ueber-die-arbeitsmarktsituation-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statistik-ueber-die-arbeitsmarktsituation-von.md)
 
 ## § 1 Statistik über die Arbeitsmarktsituation von Zuwanderern und ihren direkten Nachkommen im Jahr 2014
 **Erstellung der Statistik über die Arbeitsmarktsituation von Zuwanderern und ihren direkten Nachkommen**

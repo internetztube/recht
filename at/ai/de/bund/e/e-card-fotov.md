@@ -1,6 +1,6 @@
 # Nähere Vorgangsweise betreffend die Anbringung von Lichtbildern auf e-cards (e-card FotoV)
 
-Ordinance, first published BGBl. II Nr. 231/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010735) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-card-fotov.md)
+Ordinance, first published BGBl. II Nr. 231/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010735) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-card-fotov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/e-card-fotov.md)
 
 ## § 1 e-card FotoV
 **Übermittlung von Lichtbildern aus behördlichen Beständen**

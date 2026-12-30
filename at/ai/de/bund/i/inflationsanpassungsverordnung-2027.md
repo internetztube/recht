@@ -1,6 +1,6 @@
 # Inflationsanpassungsverordnung 2027
 
-Ordinance, first published BGBl. II Nr. 260/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013291) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inflationsanpassungsverordnung-2027.md)
+Ordinance, first published BGBl. II Nr. 260/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013291) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inflationsanpassungsverordnung-2027.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inflationsanpassungsverordnung-2027.md)
 
 ## § 1 Inflationsanpassungsverordnung 2027
 § 1. Mit dieser Verordnung werden die im Ausmaß von zwei Dritteln der positiven Inflationsrate angepassten Beträge gemäß § 33 Abs. 1a EStG 1988 für das Jahr 2027 kundgemacht.

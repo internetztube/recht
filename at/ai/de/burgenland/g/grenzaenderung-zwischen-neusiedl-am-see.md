@@ -1,6 +1,6 @@
 # Grenzänderung zwischen Neusiedl am See und Podersdorf (GRENZAENDERUNG-ZWISCHEN-NEUSIEDL-AM-SEE)
 
-State law, first published LGBl. Nr. 2/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000024) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-neusiedl-am-see.md)
+State law, first published LGBl. Nr. 2/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000024) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-neusiedl-am-see.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-neusiedl-am-see.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-NEUSIEDL-AM-SEE
 **§ 1**

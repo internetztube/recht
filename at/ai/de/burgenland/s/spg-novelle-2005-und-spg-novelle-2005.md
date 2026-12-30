@@ -1,6 +1,6 @@
 # SPG-Novelle 2005 und SPG-Novelle 2005, Anpassung, sowie Bgld. Landes- Polizeistrafgesetz, Änderung (SPG-NOVELLE-2005-UND-SPG-NOVELLE-2005)
 
-State law, first published LGBl. Nr. 7/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000762) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/spg-novelle-2005-und-spg-novelle-2005.md)
+State law, first published LGBl. Nr. 7/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000762) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/spg-novelle-2005-und-spg-novelle-2005.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/spg-novelle-2005-und-spg-novelle-2005.md)
 
 ## Art. 1 § 1 SPG-NOVELLE-2005-UND-SPG-NOVELLE-2005
 **Artikel 1**

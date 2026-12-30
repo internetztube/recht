@@ -1,6 +1,6 @@
 # Ausgliederung der Wiener Stadtwerke
 
-Federal act, first published BGBl. I Nr. 68/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008045) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgliederung-der-wiener-stadtwerke.md)
+Federal act, first published BGBl. I Nr. 68/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008045) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgliederung-der-wiener-stadtwerke.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgliederung-der-wiener-stadtwerke.md)
 
 ## § 1 Ausgliederung der Wiener Stadtwerke
 **Kollektivvertragsfähigkeit**

@@ -1,0 +1,11 @@
+# Kreditdienstleister- und Kreditkäufergesetz: earlier versions
+
+[KKG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kkg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012856&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-10-30 (BGBl. I Nr. 93/2026): [KKG as it stood](https://raw.githubusercontent.com/internetztube/recht/ec3bd9ca91c448b4ec281d994df378fcc6e530cd/at/law/de/bund/k/kkg.md)
+- from 2025-03-18 (BGBl. I Nr. 6/2025): [KKG as it stood](https://raw.githubusercontent.com/internetztube/recht/64181a6ef6856cdb71dc9db614c06e6eadbf9ffc/at/law/de/bund/k/kkg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,0 +1,10 @@
+# Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014: earlier versions
+
+[Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prozentsaetze-fuer-die-verteilung-der.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007405&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2011-08-09 (BGBl. II Nr. 248/2011): [Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014 as it stood](https://raw.githubusercontent.com/internetztube/recht/19d5695883c0933b24b6a359e6dbd84c4153fe25/at/law/de/bund/p/prozentsaetze-fuer-die-verteilung-der.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

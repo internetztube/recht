@@ -1,6 +1,6 @@
 # Veräußerung von Binnenschiffen ins Ausland
 
-Federal act, first published dRGBl. S 40/1918. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011195) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-von-binnenschiffen-ins-ausland.md)
+Federal act, first published dRGBl. S 40/1918. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011195) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-von-binnenschiffen-ins-ausland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veraeusserung-von-binnenschiffen-ins-ausland.md)
 
 ## § 1 Veräußerung von Binnenschiffen ins Ausland
 **§ 1**

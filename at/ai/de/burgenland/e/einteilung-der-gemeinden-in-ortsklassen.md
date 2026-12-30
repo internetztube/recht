@@ -1,6 +1,6 @@
 # Einteilung der Gemeinden in Ortsklassen (EINTEILUNG-DER-GEMEINDEN-IN-ORTSKLASSEN)
 
-State law, first published LGBl. Nr. 23/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001565) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einteilung-der-gemeinden-in-ortsklassen.md)
+State law, first published LGBl. Nr. 23/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001565) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einteilung-der-gemeinden-in-ortsklassen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einteilung-der-gemeinden-in-ortsklassen.md)
 
 ## § 1 EINTEILUNG-DER-GEMEINDEN-IN-ORTSKLASSEN
 **§ 1**

@@ -1,6 +1,6 @@
 # Radonschutzverordnung (RnV)
 
-Ordinance, first published BGBl. II Nr. 470/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rnv.md)
+Ordinance, first published BGBl. II Nr. 470/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011323) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rnv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rnv.md)
 
 Open the part you need:
 

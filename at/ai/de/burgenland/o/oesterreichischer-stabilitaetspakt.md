@@ -1,6 +1,6 @@
 # Österreichischer Stabilitätspakt (OESTERREICHISCHER-STABILITAETSPAKT)
 
-State law, first published LGBl. Nr. 40/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/o/oesterreichischer-stabilitaetspakt.md)
+State law, first published LGBl. Nr. 40/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000533) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/o/oesterreichischer-stabilitaetspakt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/o/oesterreichischer-stabilitaetspakt.md)
 
 ## Art. 1 OESTERREICHISCHER-STABILITAETSPAKT
 **Artikel 1**

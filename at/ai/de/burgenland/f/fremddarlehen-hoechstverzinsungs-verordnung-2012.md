@@ -1,6 +1,6 @@
 # Fremddarlehen-Höchstverzinsungs-Verordnung 2012 (FREMDDARLEHEN-HOECHSTVERZINSUNGS-VERORDNUNG-2012)
 
-State law, first published LGBl. Nr. 51/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000891) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/fremddarlehen-hoechstverzinsungs-verordnung-2012.md)
+State law, first published LGBl. Nr. 51/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000891) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/fremddarlehen-hoechstverzinsungs-verordnung-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/fremddarlehen-hoechstverzinsungs-verordnung-2012.md)
 
 ## § 1 FREMDDARLEHEN-HOECHSTVERZINSUNGS-VERORDNUNG-2012
 **§ 1**

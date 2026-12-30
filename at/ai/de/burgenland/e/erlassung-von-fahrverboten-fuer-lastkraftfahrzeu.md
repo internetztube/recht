@@ -1,6 +1,6 @@
 # Erlassung von Fahrverboten für Lastkraftfahrzeuge und Anhänger auf Teilstrecken (ERLASSUNG-VON-FAHRVERBOTEN-FUER-LASTKRAFTFAHRZEU)
 
-State law, first published LGBl. Nr. 39/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000665) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erlassung-von-fahrverboten-fuer-lastkraftfahrzeu.md)
+State law, first published LGBl. Nr. 39/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000665) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erlassung-von-fahrverboten-fuer-lastkraftfahrzeu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erlassung-von-fahrverboten-fuer-lastkraftfahrzeu.md)
 
 ## § 1 ERLASSUNG-VON-FAHRVERBOTEN-FUER-LASTKRAFTFAHRZEU
 **§ 1**

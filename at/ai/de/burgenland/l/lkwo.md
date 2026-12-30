@@ -1,6 +1,6 @@
 # Burgenländische Landwirtschaftskammerwahlordnung (Bgld. LKWO)
 
-State law, first published LGBl. Nr. 80/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001486) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lkwo.md)
+State law, first published LGBl. Nr. 80/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001486) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lkwo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lkwo.md)
 
 Open the part you need:
 

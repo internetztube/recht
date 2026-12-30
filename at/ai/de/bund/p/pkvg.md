@@ -1,6 +1,6 @@
 # Pensionskassenvorsorgegesetz (PKVG)
 
-Federal act, first published BGBl. I Nr. 64/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007889) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pkvg.md)
+Federal act, first published BGBl. I Nr. 64/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007889) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pkvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pkvg.md)
 
 **Enacted changes:** § 7 (new from 2028-01-01)
 
@@ -22,7 +22,7 @@ Version since 1997-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (3) Die Finanzierung der Pensionskassenvorsorge erfolgt durch Zahlung von laufenden Beiträgen oder eines Überweisungsbetrages nach § 48 des PKG in der Fassung des BGBl. I Nr. 64/1997 an die Pensionskasse. Die sich daraus ergebenden Pensionsleistungen werden durch die Pensionskasse erbracht. Der Leistungsprüfung und Leistungsberechnung ist der jeweils gültige Geschäftsplan der Pensionskasse und der nach Abs. 1 abgeschlossene Pensionskassenvertrag zugrunde zu legen.
 Version since 1997-08-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12089046)
 Decisions (1 of 1):
-- [VwGH 2009/17/0024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/09/JWT_2009170024_20090908X00.md) 2009-09-08: Der Ausschluss des Mindestertrages muss im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz sowie in der Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift vereinbart werden.
+- [VwGH 2009/17/0024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/09/JWT_2009170024_20090908X00.md) 2009-09-08: Der Ausschluss des Mindestertrages muss im Kollektivvertrag, in der Betriebsvereinbarung oder in der Vereinbarung gemäß Vertragsmuster nach dem Betriebspensionsgesetz sowie in der Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PKVG%20%C2%A73)
 
 ## § 4 PKVG

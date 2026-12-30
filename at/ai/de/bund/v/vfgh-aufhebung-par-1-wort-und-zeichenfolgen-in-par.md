@@ -1,6 +1,6 @@
 # VfGH-Aufhebung § 1, Wort- und Zeichenfolgen in § 3 Abs. 1, Abs. 1 Z 2 und Abs. 3 sowie Anlage 1 der Zahnärzteausweisverordnung der Österreichischen Zahnärztekammer
 
-Notice, first published BGBl. II Nr. 327/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011610) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-par-1-wort-und-zeichenfolgen-in-par.md)
+Notice, first published BGBl. II Nr. 327/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011610) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-par-1-wort-und-zeichenfolgen-in-par.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-par-1-wort-und-zeichenfolgen-in-par.md)
 
 ## Art. 1 VfGH-Aufhebung § 1, Wort- und Zeichenfolgen in § 3 Abs. 1, Abs. 1 Z 2 und Abs. 3 sowie Anlage 1 der Zahnärzteausweisverordnung der Österreichischen Zahnärztekammer
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 17. Juni 2021, V 502/2020-15 dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 2. Juli 2021, zu Recht erkannt:

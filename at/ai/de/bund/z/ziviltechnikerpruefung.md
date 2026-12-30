@@ -1,6 +1,6 @@
 # Ziviltechnikerprüfung
 
-Federal act, first published BGBl. Nr. 750/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012428) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/ziviltechnikerpruefung.md)
+Federal act, first published BGBl. Nr. 750/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012428) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/ziviltechnikerpruefung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/ziviltechnikerpruefung.md)
 
 ## § 1 Ziviltechnikerprüfung
 **Ziviltechnikerprüfung**

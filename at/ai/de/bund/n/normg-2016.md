@@ -1,6 +1,6 @@
 # Normengesetz 2016 (NormG 2016)
 
-Federal act, first published BGBl. I Nr. 153/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009413) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/normg-2016.md)
+Federal act, first published BGBl. I Nr. 153/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009413) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/normg-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/normg-2016.md)
 
 Open the part you need:
 

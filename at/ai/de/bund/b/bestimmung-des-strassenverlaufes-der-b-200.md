@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 200 Bregenzerwald Straße im Bereich der Gemeinde Andelsbuch
 
-Ordinance, first published BGBl. II Nr. 33/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000373) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-200.md)
+Ordinance, first published BGBl. II Nr. 33/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000373) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-200.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-200.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 200 Bregenzerwald Straße im Bereich der Gemeinde Andelsbuch
 Der Straßenverlauf der B 200 Bregenzerwald Straße wird im Bereich der Gemeinde Andelsbuch wie folgt bestimmt:

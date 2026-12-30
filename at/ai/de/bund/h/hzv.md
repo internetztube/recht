@@ -1,6 +1,6 @@
 # Hochschul-Zulassungsverordnung (HZV)
 
-Ordinance, first published BGBl. II Nr. 112/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005333) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hzv.md)
+Ordinance, first published BGBl. II Nr. 112/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005333) · [earlier versions (10)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hzv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hzv.md)
 
 ## § 1 HZV
 **1. Abschnitt**

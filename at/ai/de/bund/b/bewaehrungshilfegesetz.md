@@ -1,6 +1,6 @@
 # Bewährungshilfegesetz
 
-Federal act, first published BGBl. Nr. 146/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002137) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bewaehrungshilfegesetz.md)
+Federal act, first published BGBl. Nr. 146/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002137) · [earlier versions (29)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bewaehrungshilfegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bewaehrungshilfegesetz.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Geltende bilaterale Verträge zwischen Österreich und der Ukraine
 
-Notice, first published BGBl. Nr. 291/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geltende-bilaterale-vertraege-zwischen-oesterreich.md)
+Notice, first published BGBl. Nr. 291/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003362) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geltende-bilaterale-vertraege-zwischen-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geltende-bilaterale-vertraege-zwischen-oesterreich.md)
 
 ## Art. 1 Geltende bilaterale Verträge zwischen Österreich und der Ukraine
 Auf Grund einer einvernehmlichen Prüfung des bilateralen Vertragsbestandes zwischen der Republik Österreich und der Ukraine durch die zuständigen Stellen beider Staaten wurde festgestellt, daß auf der Grundlage der allgemein anerkannten Regeln des Völkerrechts die im folgenden angeführten bilateralen Verträge zum 24. August 1991, dem Tag der Staatennachfolge der Ukraine in das betreffende Gebiet der ehemaligen Sowjetunion, im Verhältnis zwischen der Republik Österreich und der Ukraine in Kraft standen und seither von den zuständigen Behörden im Rahmen der Rechtsordnungen beider Länder angewendet werden:

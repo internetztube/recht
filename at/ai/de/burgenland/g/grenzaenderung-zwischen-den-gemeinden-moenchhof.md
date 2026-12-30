@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Mönchhof und Gols (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-MOENCHHOF)
 
-State law, first published LGBl. Nr. 84/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000440) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-moenchhof.md)
+State law, first published LGBl. Nr. 84/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000440) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-moenchhof.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-moenchhof.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-MOENCHHOF
 **§ 1**

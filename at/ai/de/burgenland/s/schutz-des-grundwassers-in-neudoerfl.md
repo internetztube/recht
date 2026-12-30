@@ -1,6 +1,6 @@
 # Schutz des Grundwassers in Neudörfl (SCHUTZ-DES-GRUNDWASSERS-IN-NEUDOERFL)
 
-State law, first published LGBl. Nr. 21/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000166) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schutz-des-grundwassers-in-neudoerfl.md)
+State law, first published LGBl. Nr. 21/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000166) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutz-des-grundwassers-in-neudoerfl.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schutz-des-grundwassers-in-neudoerfl.md)
 
 ## § 1 SCHUTZ-DES-GRUNDWASSERS-IN-NEUDOERFL
 **§ 1**

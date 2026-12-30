@@ -1,0 +1,10 @@
+# Auflösung der Religionsfonds-Treuhandstelle: earlier versions
+
+[Auflösung der Religionsfonds-Treuhandstelle, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufloesung-der-religionsfonds-treuhandstelle.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000932&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1988-02-13 (BGBl. Nr. 98/1988): [Auflösung der Religionsfonds-Treuhandstelle as it stood](https://raw.githubusercontent.com/internetztube/recht/846749c2e3fed00936abc57e8ee5762ed528998a/at/law/de/bund/a/aufloesung-der-religionsfonds-treuhandstelle.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

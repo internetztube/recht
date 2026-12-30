@@ -1,6 +1,6 @@
 # Gewährung eines Zweckzuschusses an das Bundesland Burgenland
 
-Federal act, first published BGBl. I Nr. 47/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007375) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewaehrung-eines-zweckzuschusses-an-das-bundesland.md)
+Federal act, first published BGBl. I Nr. 47/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007375) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewaehrung-eines-zweckzuschusses-an-das-bundesland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewaehrung-eines-zweckzuschusses-an-das-bundesland.md)
 
 ## § 1 Gewährung eines Zweckzuschusses an das Bundesland Burgenland
 § 1. Dem Land Burgenland wird aus Anlass der 90-jährigen Zugehörigkeit zur Republik Österreich im Jahr 2011 aus Bundesmitteln ein einmaliger Zweckzuschuss von vier Millionen Euro gewährt, der wie folgt zu verwenden ist:

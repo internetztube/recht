@@ -1,6 +1,6 @@
 # Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts
 
-Ordinance, first published BGBl. Nr. 738/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010956) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/messung-und-kontrolle-des-kondensat-teer-nikotin.md)
+Ordinance, first published BGBl. Nr. 738/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010956) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/messung-und-kontrolle-des-kondensat-teer-nikotin.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/messung-und-kontrolle-des-kondensat-teer-nikotin.md)
 
 ## § 1 Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts
 § 1. Die Messung und Kontrolle des Kondensat- (Teer-), Nikotin- und Kohlenmonoxidgehalts im Rauch einer Zigarette hat nach den Verfahren, die in den im Anhang dieser Verordnung genannten ISO-Normen beschrieben werden, zu erfolgen.

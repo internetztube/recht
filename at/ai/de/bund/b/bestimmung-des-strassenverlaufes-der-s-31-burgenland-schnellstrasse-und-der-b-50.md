@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße und der B 50 Burgenland Straße im Bereich der Gemeinden Neutal, Stoob, Oberpullendorf und Steinberg-Dörfl
 
-Ordinance, first published BGBl. II Nr. 88/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001183) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-und-der-b-50.md)
+Ordinance, first published BGBl. II Nr. 88/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001183) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-und-der-b-50.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-31-burgenland-schnellstrasse-und-der-b-50.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 31 Burgenland Schnellstraße und der B 50 Burgenland Straße im Bereich der Gemeinden Neutal, Stoob, Oberpullendorf und Steinberg-Dörfl
 - 1. Der Straßenverlauf eines Abschnittes der S 31 Burgenland Schnellstraße wird im Bereich der Gemeinden Neutal, Stoob, Oberpullendorf und Steindorf-Dörfl wie folgt bestimmt:

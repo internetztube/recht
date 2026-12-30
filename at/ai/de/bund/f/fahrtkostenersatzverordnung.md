@@ -1,6 +1,6 @@
 # Fahrtkostenersatzverordnung
 
-Ordinance, first published BGBl. II Nr. 288/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012715) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrtkostenersatzverordnung.md)
+Ordinance, first published BGBl. II Nr. 288/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012715) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrtkostenersatzverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrtkostenersatzverordnung.md)
 
 ## § 1 Fahrtkostenersatzverordnung
 § 1. (1) Werden für eine Dienstreise vom Arbeitgeber nicht die tatsächlichen Aufwendungen einer vom Arbeitnehmer gekauften Fahrkarte für ein Massenbeförderungsmittel ersetzt, ist eine nicht steuerbare pauschale Berücksichtigung dieser Aufwendungen durch Ansatz der fiktiven Kosten für das günstigste Massenbeförderungsmittel zulässig.

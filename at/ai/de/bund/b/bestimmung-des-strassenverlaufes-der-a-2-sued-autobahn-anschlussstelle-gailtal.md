@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstelle Gailtal
 
-Ordinance, first published BGBl. Nr. 237/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012307) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-gailtal.md)
+Ordinance, first published BGBl. Nr. 237/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012307) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-gailtal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-gailtal.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstelle Gailtal
 - 1. Die Anschlußstelle Gailtal der A 2 Süd Autobahn wird im Bereich der Gemeinden Arnoldstein und Hohenthurn wie folgt bestimmt:

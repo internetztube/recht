@@ -1,6 +1,6 @@
 # Aufhebung des Gefährdungsbereiches des Munitionslagers Zwölfaxing
 
-Ordinance, first published BGBl. II Nr. 274/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005492) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-des-gefaehrdungsbereiches-des-munitionslagers-zwoelfaxing.md)
+Ordinance, first published BGBl. II Nr. 274/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005492) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-des-gefaehrdungsbereiches-des-munitionslagers-zwoelfaxing.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-des-gefaehrdungsbereiches-des-munitionslagers-zwoelfaxing.md)
 
 ## § 1 Aufhebung des Gefährdungsbereiches des Munitionslagers Zwölfaxing
 § 1. Die Verordnung des Bundesministers für Landesverteidigung vom 28. Jänner 1987 über das Munitionslager ZWÖLFAXING, GZ 12.842/25-1.5/87, wird aufgehoben.

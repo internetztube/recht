@@ -1,6 +1,6 @@
 # Aufnahmsverfahrensverordnung
 
-Ordinance, first published BGBl. II Nr. 317/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004969) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufnahmsverfahrensverordnung.md)
+Ordinance, first published BGBl. II Nr. 317/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004969) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufnahmsverfahrensverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufnahmsverfahrensverordnung.md)
 
 ## § 1 Aufnahmsverfahrensverordnung
 **Geltungsbereich**

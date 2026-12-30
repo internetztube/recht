@@ -1,6 +1,6 @@
 # Maßnahmen im Bereich der Bundesstraßengesellschaften
 
-Federal act, first published BGBl. Nr. 826/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012184) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/massnahmen-im-bereich-der.md)
+Federal act, first published BGBl. Nr. 826/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012184) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/massnahmen-im-bereich-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/massnahmen-im-bereich-der.md)
 
 ## § 1 Maßnahmen im Bereich der Bundesstraßengesellschaften
 § 1. (1) Die Autobahnen- und Schnellstraßen-Aktiengesellschaft, die Pyhrn Autobahn Aktiengesellschaft, die Tauernautobahn Aktiengesellschaft und die Wiener Bundesstraßen Aktiengesellschaft werden unter Ausschluß der Abwicklung zu einer neuen Aktiengesellschaft verschmolzen (§ 233 Aktiengesetz 1965). Die Verschmelzung erfolgt mit Wirkung vom 1. Jänner 1993.

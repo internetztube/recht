@@ -1,0 +1,10 @@
+# Ermächtigung bestimmter Vertretungsbehörden: earlier versions
+
+[Ermächtigung bestimmter Vertretungsbehörden, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-bestimmter-vertretungsbehoerden.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006280&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2009-05-05 (BGBl. II Nr. 129/2009): [Ermächtigung bestimmter Vertretungsbehörden as it stood](https://raw.githubusercontent.com/internetztube/recht/7ca89cafb5bbf74b7a105ab4d027dc37049fe0e2/at/law/de/bund/e/ermaechtigung-bestimmter-vertretungsbehoerden.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Befreiung der internationalen Organisationen mit Sitz in Österreich von der Werbeabgabe
 
-Ordinance, first published BGBl. II Nr. 179/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001310) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/befreiung-der-internationalen-organisationen-mit.md)
+Ordinance, first published BGBl. II Nr. 179/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001310) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/befreiung-der-internationalen-organisationen-mit.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/befreiung-der-internationalen-organisationen-mit.md)
 
 ## § 1 Befreiung der internationalen Organisationen mit Sitz in Österreich von der Werbeabgabe
 § 1. Werbeleistungen, die an eine in § 1 Abs. 7 des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen genannte Organisation mit Sitz in Österreich erbracht werden, unterliegen bei Vorliegen einer Bescheinigung des Bundesministers für auswärtige Angelegenheiten (§ 2) nicht der Werbeabgabe im Sinne des Werbeabgabegesetzes, BGBl. I Nr. 29/2000 in der jeweils geltenden Fassung.

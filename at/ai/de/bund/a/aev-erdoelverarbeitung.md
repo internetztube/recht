@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Erdölverarbeitung (AEV Erdölverarbeitung)
 
-Ordinance, first published BGBl. II Nr. 344/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011017) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-erdoelverarbeitung.md)
+Ordinance, first published BGBl. II Nr. 344/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011017) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-erdoelverarbeitung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-erdoelverarbeitung.md)
 
 ## § 1 AEV Erdölverarbeitung
 § 1. (1) Die in Anlage A, Tabelle 1, Spalte I und Tabelle 2 festgelegten Emissionsbegrenzungen sind bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser, Niederschlagswasser oder Mischwasser in ein Fließgewässer vorzuschreiben, wenn der einleitende Betrieb oder die Anlage einer oder mehreren der folgenden Tätigkeiten dient:

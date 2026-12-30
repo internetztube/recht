@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act goes by the name Gleichhaltung von Lehrabschlußprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol): [Gleichhaltung von Lehrabschlussprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichhaltung-von-lehrabschlusspruefungszeugnissen-aus-oesterreich-und-der-auton.md) (2 provisions)
 
-Ordinance, first published BGBl. II Nr. 361/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000124) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichhaltung-von-lehrabschlusspruefungszeugnissen.md)
+Ordinance, first published BGBl. II Nr. 361/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000124) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichhaltung-von-lehrabschlusspruefungszeugnissen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichhaltung-von-lehrabschlusspruefungszeugnissen.md)
 
 ## § 1 Gleichhaltung von Lehrabschlußprüfungszeugnissen aus Österreich und der Autonomen Provinz Bozen (Südtirol)
 § 1. (1) Die in der Anlage angeführten Lehrabschlußprüfungszeugnisse, die in der Autonomen Provinz Bozen (Südtirol) erworben wurden, sind den in der Anlage angeführten entsprechenden österreichischen Lehrabschlußprüfungszeugnissen gleichgehalten.

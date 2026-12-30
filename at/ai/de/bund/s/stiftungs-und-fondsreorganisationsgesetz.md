@@ -1,6 +1,6 @@
 # Stiftungs- und Fondsreorganisationsgesetz
 
-Federal act, first published BGBl. Nr. 197/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005232) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stiftungs-und-fondsreorganisationsgesetz.md)
+Federal act, first published BGBl. Nr. 197/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005232) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stiftungs-und-fondsreorganisationsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stiftungs-und-fondsreorganisationsgesetz.md)
 
 ## § 7 Stiftungs- und Fondsreorganisationsgesetz
 § 7. Für Fonds, deren Rechtspersönlichkeit durch Verfügung einer Verwaltungsbehörde anerkannt wurde, die aber in der Zeit zwischen dem 13. März 1938 und dem 27. April 1945 im Zusammenhang mit der nationalsozialistischen Machtübernahme durch Gesetz aufgelöst und seither nicht wiederhergestellt worden sind, gilt folgendes:

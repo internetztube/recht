@@ -1,6 +1,6 @@
 # Verlegung des Straßenverlaufes der L 219 Mattersburger Straße (VERLEGUNG-DES-STRASSENVERLAUFES-DER-L)
 
-State law, first published LGBl. Nr. 69/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001599) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlegung-des-strassenverlaufes-der-l.md)
+State law, first published LGBl. Nr. 69/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001599) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlegung-des-strassenverlaufes-der-l.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlegung-des-strassenverlaufes-der-l.md)
 
 ## § 1 VERLEGUNG-DES-STRASSENVERLAUFES-DER-L
 **§ 1**

@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Errichtung einer weiteren Notarstelle in Bregenz](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-weiteren-notarstelle-in-bregenz.md) (1 provisions)
 
-Ordinance, first published BGBl. II Nr. 252/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013014) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-bregenz-20013014.md)
+Ordinance, first published BGBl. II Nr. 252/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013014) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-weiteren-notarstelle-in-bregenz-20013014.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-weiteren-notarstelle-in-bregenz-20013014.md)
 
 ## Art. 1 Errichtung einer weiteren Notarstelle in Bregenz
 Im Sprengel des Landesgerichts Feldkirch wird mit Wirksamkeit vom 1. Jänner 2027 eine weitere Notarstelle mit dem Amtssitz in Bregenz errichtet.

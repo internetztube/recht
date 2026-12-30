@@ -1,6 +1,6 @@
 # WiEReG-VernetzungsV
 
-Ordinance, first published BGBl. II Nr. 82/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011836) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wiereg-vernetzungsv.md)
+Ordinance, first published BGBl. II Nr. 82/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011836) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiereg-vernetzungsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wiereg-vernetzungsv.md)
 
 ## § 1 WiEReG-VernetzungsV
 **Inhalt der zu übermittelnden Daten**

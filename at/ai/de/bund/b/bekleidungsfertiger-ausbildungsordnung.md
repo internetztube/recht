@@ -1,6 +1,6 @@
 # Bekleidungsfertiger-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 264/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007860) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bekleidungsfertiger-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 264/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007860) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bekleidungsfertiger-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bekleidungsfertiger-ausbildungsordnung.md)
 
 ## § 1 Bekleidungsfertiger-Ausbildungsordnung
 Lehrberufe in der Bekleidungsfertigung

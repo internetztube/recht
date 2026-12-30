@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „25 Jahre Staatsvertrag“
 
-Federal act, first published BGBl. Nr. 191/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004321) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-25.md)
+Federal act, first published BGBl. Nr. 191/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004321) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-25.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-25.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „25 Jahre Staatsvertrag“
 § 1. Anläßlich der 25. Wiederkehr der am 15. Mai 1955 in Wien erfolgten Unterzeichnung des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreichs werden ab dem 13. Mai 1980 Scheidemünzen zu 500 Schilling ausgegeben.

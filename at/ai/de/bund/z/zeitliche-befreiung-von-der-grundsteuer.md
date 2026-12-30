@@ -1,6 +1,6 @@
 # Zeitliche Befreiung von der Grundsteuer
 
-Federal act, first published BGBl. Nr. 157/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003828) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeitliche-befreiung-von-der-grundsteuer.md)
+Federal act, first published BGBl. Nr. 157/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003828) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeitliche-befreiung-von-der-grundsteuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeitliche-befreiung-von-der-grundsteuer.md)
 
 ## § 1 Zeitliche Befreiung von der Grundsteuer
 § 1. Die Landesgesetzgebung wird ermächtigt, für Neu-, Zu-, Auf-, Um- und Einbauten schon vor Erlassung des Grundsteuergrundsatzgesetzes (§ 11 Abs. 1 des Finanzausgleichsgesetzes) Bestimmungen über eine zeitliche Befreiung von der Grundsteuer sowie von anderen Abgaben, die von den Ländern und Gemeinden vom Gebäudebesitz oder vom Aufwand für Wohnzwecken und gewerblichen Zwecken dienende Räume zukünftig eingehoben werden, unter Beachtung folgender Grundsätze zu erlassen:

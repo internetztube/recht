@@ -1,6 +1,6 @@
 # Erdölstatistik-Verordnung 2011
 
-Ordinance, first published BGBl. II Nr. 226/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007369) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erdoelstatistik-verordnung-2011.md)
+Ordinance, first published BGBl. II Nr. 226/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007369) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erdoelstatistik-verordnung-2011.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erdoelstatistik-verordnung-2011.md)
 
 ## § 1 Erdölstatistik-Verordnung 2011
 § 1. Der Bundesminister für Wirtschaft, Familie und Jugend hat zum Zwecke einer marktorientierten Erfassung der Versorgung mit Erdöl, Erdölprodukten und Biokraftstoffen laufend statistische Erhebungen für das gesamte Bundesgebiet durchzuführen.

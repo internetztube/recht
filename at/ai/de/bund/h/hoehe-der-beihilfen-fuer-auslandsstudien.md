@@ -1,6 +1,6 @@
 # Höhe der Beihilfen für Auslandsstudien
 
-Ordinance, first published BGBl. II Nr. 268/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013029) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoehe-der-beihilfen-fuer-auslandsstudien.md)
+Ordinance, first published BGBl. II Nr. 268/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013029) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoehe-der-beihilfen-fuer-auslandsstudien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoehe-der-beihilfen-fuer-auslandsstudien.md)
 
 ## § 1 Höhe der Beihilfen für Auslandsstudien
 **Monatliche Beihilfe für ein Auslandsstudium**

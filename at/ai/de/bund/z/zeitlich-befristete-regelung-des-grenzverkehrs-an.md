@@ -1,6 +1,6 @@
 # Zeitlich befristete Regelung des Grenzverkehrs an den Binnengrenzen zur Slowakischen Republik, zur Tschechischen Republik, zur Republik Slowenien und zu Ungarn
 
-Ordinance, first published BGBl. II Nr. 292/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013049) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeitlich-befristete-regelung-des-grenzverkehrs-an.md)
+Ordinance, first published BGBl. II Nr. 292/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013049) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeitlich-befristete-regelung-des-grenzverkehrs-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeitlich-befristete-regelung-des-grenzverkehrs-an.md)
 
 **Enacted changes:** § 1 (until 2027-03-15), § 2 (until 2027-03-15)
 

@@ -1,6 +1,6 @@
 # Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 
-Federal act, first published BGBl. I Nr. 36/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008273) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inverkehrbringen-von-gasoelen-fuer-nicht-auf-see.md)
+Federal act, first published BGBl. I Nr. 36/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008273) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inverkehrbringen-von-gasoelen-fuer-nicht-auf-see.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inverkehrbringen-von-gasoelen-fuer-nicht-auf-see.md)
 
 ## § 1 Inverkehrbringen von Gasölen für nicht auf See befindliche Binnenschiffe und Sportboote sowie für mobile Maschinen und Geräte
 **Anwendungsbereich**

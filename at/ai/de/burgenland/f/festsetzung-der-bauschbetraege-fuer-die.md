@@ -1,6 +1,6 @@
 # Festsetzung der Bauschbeträge für die Führung der Staatbürgerschaftsevidenz (FESTSETZUNG-DER-BAUSCHBETRAEGE-FUER-DIE)
 
-State law, first published LGBl. Nr. 58/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000156) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festsetzung-der-bauschbetraege-fuer-die.md)
+State law, first published LGBl. Nr. 58/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000156) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festsetzung-der-bauschbetraege-fuer-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festsetzung-der-bauschbetraege-fuer-die.md)
 
 ## § 1 FESTSETZUNG-DER-BAUSCHBETRAEGE-FUER-DIE
 **§ 1**

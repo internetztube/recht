@@ -1,6 +1,6 @@
 # Änderung des Gemeindeverbandes Bocksdorf - Burgauberg-Neudauberg (AENDERUNG-DES-GEMEINDEVERBANDES-BOCKSDORF)
 
-State law, first published LGBl. Nr. 40/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000492) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-des-gemeindeverbandes-bocksdorf.md)
+State law, first published LGBl. Nr. 40/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000492) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-des-gemeindeverbandes-bocksdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-des-gemeindeverbandes-bocksdorf.md)
 
 ## § 1 AENDERUNG-DES-GEMEINDEVERBANDES-BOCKSDORF
 **§ 1**

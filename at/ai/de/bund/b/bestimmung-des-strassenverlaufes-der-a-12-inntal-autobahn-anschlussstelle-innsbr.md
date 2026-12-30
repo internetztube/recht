@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlussstelle Innsbruck Mitte im Bereich der Stadt Innsbruck
 
-Ordinance, first published BGBl. II Nr. 71/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003955) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-innsbr.md)
+Ordinance, first published BGBl. II Nr. 71/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003955) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-innsbr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-innsbr.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlussstelle Innsbruck Mitte im Bereich der Stadt Innsbruck
 Die Anschlussstelle Innsbruck Mitte der A 12 Inntal Autobahn wird wie folgt bestimmt:

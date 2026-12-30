@@ -1,6 +1,6 @@
 # Pharmareferentinnenprüfung/Pharmareferentenprüfung 2007
 
-Ordinance, first published BGBl. II Nr. 460/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005160) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pharmareferentinnenpruefung.md)
+Ordinance, first published BGBl. II Nr. 460/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005160) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pharmareferentinnenpruefung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pharmareferentinnenpruefung.md)
 
 ## § 1 Pharmareferentinnenprüfung/Pharmareferentenprüfung 2007
 § 1. Durch Ablegung der Pharmareferentinnenprüfung/Pharmareferentenprüfung (im folgenden „Prüfung“ genannt) haben die Kandidatinnen/Kandidaten nachzuweisen, dass sie eine Berufsvorbildung aufweisen, die im Hinblick auf die Tätigkeit einer/eines Pharmareferentin/Pharmareferenten einem erfolgreich abgeschlossenen Universitätsstudium aus den Studienrichtungen Humanmedizin, Zahnmedizin, Veterinärmedizin oder Pharmazie gleichzuhalten ist.

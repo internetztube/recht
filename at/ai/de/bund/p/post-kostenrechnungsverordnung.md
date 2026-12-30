@@ -1,6 +1,6 @@
 # Post-Kostenrechnungsverordnung
 
-Ordinance, first published BGBl. II Nr. 433/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007052) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/post-kostenrechnungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 433/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007052) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/post-kostenrechnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/post-kostenrechnungsverordnung.md)
 
 ## § 1 Post-Kostenrechnungsverordnung
 **Ziel und Geltungsbereich**
@@ -21,7 +21,7 @@ Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Werden im Rahmen der Erbringung der Postdienstleistung durch die Hauptkostenstellen gemäß §3 Abs.1 Leistungen von anderen Kostenstellen im Unternehmen des Universaldienstbetreibers bezogen, für die ein veröffentlichter Preis vorliegt, ist als Wertansatz der für Abnehmer der entsprechenden Kategorie geltende öffentliche Preis anzusetzen. Liegt kein veröffentlichter Preis vor, so ist der mit dem für die entsprechende Leistung unter Berücksichtigung von §2 Abs.2 ermittelten Kostenverrechnungssatz als Wertansatz heranzuziehen. Werden im Rahmen der Erbringung der Postdienstleistung Leistungen von verbundenen Unternehmen in Anspruch genommen, so ist der Universaldienstbetreiber so zu behandeln, wie ein gleichartiger anderer Abnehmer („Drittvergleich“). Bei Fehlen entsprechender Vergleichswerte sind die dadurch anfallenden Kosten anzusetzen („Quersubventionierungsverbot“).
 Version since 2011-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40124381)
 Decisions (1 of 1):
-- [VwGH 2010/03/0093](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/08/JWT_2010030093_20130823X00.md) 2013-08-23: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Die Beschwerdeführerin habe entsprechend § 3 Abs 1 Post-Kostenrechnungsverordnung die Filialen als Kostenstellen eingerichtet; sie sei zur Führung eines den Vorgaben dieser Verordnung entsprechenden, auf Vollkosten basierenden Kostenrechnungssystems verpflichtet.
+- [VwGH 2010/03/0093](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/08/JWT_2010030093_20130823X00.md) 2013-08-23: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Die Beschwerdeführerin habe entsprechend § 3 Abs 1 Post-Kostenrechnungsverordnung die Filialen als Kostenstellen eingerichtet; sie sei zur Führung eines den Vorgaben dieser Verordnung entsprechenden, auf Vollkosten basierenden …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Post-Kostenrechnungsverordnung%20%C2%A73)
 
 ## § 4 Post-Kostenrechnungsverordnung

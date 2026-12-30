@@ -1,6 +1,6 @@
 # 86. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 110/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012900) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/86-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 110/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012900) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/86-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/86-nachtrag-zum-arzneibuch.md)
 
 ## § 1 86. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des fünften Nachtrags zum Europäischen Arzneibuch, elfte Ausgabe 2023, Nachtrag 11.5, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

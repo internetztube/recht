@@ -1,6 +1,6 @@
 # VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 
-Ordinance, first published BGBl. II Nr. 21/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010559) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-passiveinkuenfte-niedrigbesteuerter.md)
+Ordinance, first published BGBl. II Nr. 21/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010559) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-passiveinkuenfte-niedrigbesteuerter.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-passiveinkuenfte-niedrigbesteuerter.md)
 
 ## § 1 VO-Passiveinkünfte niedrigbesteuerter Körperschaften
 **1. Abschnitt**

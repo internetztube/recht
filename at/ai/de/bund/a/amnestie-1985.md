@@ -1,6 +1,6 @@
 # Amnestie 1985
 
-Federal act, first published BGBl. Nr. 204/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002695) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amnestie-1985.md)
+Federal act, first published BGBl. Nr. 204/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002695) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amnestie-1985.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amnestie-1985.md)
 
 ## § 1 Amnestie 1985
 **Einstellung von Strafverfahren**

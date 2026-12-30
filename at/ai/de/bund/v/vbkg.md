@@ -1,6 +1,6 @@
 # Verbraucherbehördenkooperationsgesetz (VBKG)
 
-Federal act, first published BGBl. I Nr. 148/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004891) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vbkg.md)
+Federal act, first published BGBl. I Nr. 148/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004891) · [earlier versions (23)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vbkg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vbkg.md)
 
 Open the part you need:
 

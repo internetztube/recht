@@ -1,6 +1,6 @@
 # Nachtschwerarbeitsgesetz - Belastungen
 
-Ordinance, first published BGBl. Nr. 53/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008841) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nachtschwerarbeitsgesetz-belastungen.md)
+Ordinance, first published BGBl. Nr. 53/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008841) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nachtschwerarbeitsgesetz-belastungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nachtschwerarbeitsgesetz-belastungen.md)
 
 ## § 1 Nachtschwerarbeitsgesetz - Belastungen
 **Belastung durch Hitze**

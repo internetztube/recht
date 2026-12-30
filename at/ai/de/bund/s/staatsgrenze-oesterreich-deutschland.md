@@ -1,6 +1,6 @@
 # Staatsgrenze Österreich – Deutschland
 
-Federal act, first published BGBl. Nr. 634/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001274) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatsgrenze-oesterreich-deutschland.md)
+Federal act, first published BGBl. Nr. 634/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001274) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatsgrenze-oesterreich-deutschland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatsgrenze-oesterreich-deutschland.md)
 
 ## § 1 Staatsgrenze Österreich – Deutschland
 **Begriffsbestimmungen**

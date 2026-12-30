@@ -1,6 +1,6 @@
 # VfGH-elektronischer Verkehr-Geschäftsordnung (VfGH-EV-GO)
 
-Notice, first published BGBl. II Nr. 218/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008523) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ev-go.md)
+Notice, first published BGBl. II Nr. 218/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008523) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ev-go.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ev-go.md)
 
 ## § 1 VfGH-EV-GO
 **Anlage**

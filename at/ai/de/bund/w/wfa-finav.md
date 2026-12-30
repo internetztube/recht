@@ -1,6 +1,6 @@
 # WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV)
 
-Ordinance, first published BGBl. II Nr. 490/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008151) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wfa-finav.md)
+Ordinance, first published BGBl. II Nr. 490/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008151) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wfa-finav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wfa-finav.md)
 
 Open the part you need:
 

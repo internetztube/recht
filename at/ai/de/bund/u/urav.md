@@ -1,6 +1,6 @@
 # Universitäten-Rechnungsabschlussverordnung (URAV)
 
-Ordinance, first published BGBl. II Nr. 292/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002762) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/urav.md)
+Ordinance, first published BGBl. II Nr. 292/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002762) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/urav.md)
 
 Open the part you need:
 

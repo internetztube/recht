@@ -1,6 +1,6 @@
 # Klima- und Energiefondsgesetz (KLI.EN-FondsG)
 
-Federal act, first published BGBl. I Nr. 40/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005371) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kli-en-fondsg.md)
+Federal act, first published BGBl. I Nr. 40/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005371) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kli-en-fondsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kli-en-fondsg.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Widerspruch bei international gehandelten Inhaberpapieren
 
-Federal act, first published BGBl. Nr. 583/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002422) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/widerspruch-bei-international-gehandelten.md)
+Federal act, first published BGBl. Nr. 583/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002422) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/widerspruch-bei-international-gehandelten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/widerspruch-bei-international-gehandelten.md)
 
 ## § 1 Widerspruch bei international gehandelten Inhaberpapieren
 § 1. (1) Die Wiener Börsekammer wird mit der Wahrnehmung der Aufgaben betraut, die durch das Übereinkommen vom 28. Mai 1970, BGBl. Nr. 582/1978, über den Widerspruch bei international gehandelten Inhaberpapieren der österreichischen nationalen Stelle zugewiesen sind.

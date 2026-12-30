@@ -1,6 +1,6 @@
 # Naturpark Geschriebenstein (NATURPARK-GESCHRIEBENSTEIN-1587)
 
-State law, first published LGBl. Nr. 48/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001587) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturpark-geschriebenstein-1587.md)
+State law, first published LGBl. Nr. 48/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001587) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturpark-geschriebenstein-1587.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturpark-geschriebenstein-1587.md)
 
 ## § 1 NATURPARK-GESCHRIEBENSTEIN-1587
 **§ 1**

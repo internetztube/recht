@@ -1,6 +1,6 @@
 # Recycling-Baustoffverordnung (RBV)
 
-Ordinance, first published BGBl. II Nr. 181/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009212) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rbv.md)
+Ordinance, first published BGBl. II Nr. 181/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009212) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rbv.md)
 
 Open the part you need:
 

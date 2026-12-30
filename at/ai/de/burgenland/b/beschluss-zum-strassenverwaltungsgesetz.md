@@ -1,6 +1,6 @@
 # Beschluß zum Straßenverwaltungsgesetz (BESCHLUSS-ZUM-STRASSENVERWALTUNGSGESETZ)
 
-State law, first published LGBl. Nr. 26/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000006) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/beschluss-zum-strassenverwaltungsgesetz.md)
+State law, first published LGBl. Nr. 26/1926. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000006) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/beschluss-zum-strassenverwaltungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/beschluss-zum-strassenverwaltungsgesetz.md)
 
 ## § 1 BESCHLUSS-ZUM-STRASSENVERWALTUNGSGESETZ
 - 1. Der Bau und die Instandhaltung der im Anhang zum Straßenverwaltungsgesetz aufgezählten Straßen ist in der nachstehenden zeitlichen Reihenfolge zu bewirken:

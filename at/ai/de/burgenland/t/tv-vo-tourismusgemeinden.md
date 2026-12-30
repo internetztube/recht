@@ -1,6 +1,6 @@
 # TV-VO Tourismusgemeinden (TV-VO-TOURISMUSGEMEINDEN)
 
-State law, first published LGBl. Nr. 67/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001049) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/tv-vo-tourismusgemeinden.md)
+State law, first published LGBl. Nr. 67/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001049) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/tv-vo-tourismusgemeinden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/tv-vo-tourismusgemeinden.md)
 
 ## § 1 TV-VO-TOURISMUSGEMEINDEN
 **§ 1**

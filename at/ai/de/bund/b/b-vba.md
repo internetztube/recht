@@ -1,6 +1,6 @@
 # Bundes-Verordnung biologische Arbeitsstoffe (B-VbA)
 
-Ordinance, first published BGBl. II Nr. 415/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000209) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-vba.md)
+Ordinance, first published BGBl. II Nr. 415/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000209) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-vba.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-vba.md)
 
 ## § 1 B-VbA
 **Anwendung von Bestimmungen der VbA**

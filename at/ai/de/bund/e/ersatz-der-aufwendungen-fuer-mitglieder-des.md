@@ -1,6 +1,6 @@
 # Ersatz der Aufwendungen für Mitglieder des Hochschulrates an der Hochschule für Agrar- und Umweltpädagogik Wien
 
-Ordinance, first published BGBl. II Nr. 457/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006127) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ersatz-der-aufwendungen-fuer-mitglieder-des.md)
+Ordinance, first published BGBl. II Nr. 457/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006127) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ersatz-der-aufwendungen-fuer-mitglieder-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ersatz-der-aufwendungen-fuer-mitglieder-des.md)
 
 ## § 1 Ersatz der Aufwendungen für Mitglieder des Hochschulrates an der Hochschule für Agrar- und Umweltpädagogik Wien
 **Vergütung des Aufwandes der oder des Vorsitzenden des Hochschulrates**

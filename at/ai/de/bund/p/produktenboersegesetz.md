@@ -1,6 +1,6 @@
 # Produktenbörsegesetz
 
-Federal act, first published BGBl. I Nr. 104/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008466) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/produktenboersegesetz.md)
+Federal act, first published BGBl. I Nr. 104/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008466) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/produktenboersegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/produktenboersegesetz.md)
 
 ## § 1 Produktenbörsegesetz
 **Organisation und Aufgaben**

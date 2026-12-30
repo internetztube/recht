@@ -1,6 +1,6 @@
 # Ermächtigung bestimmter Vertretungsbehörden
 
-Ordinance, first published BGBl. II Nr. 129/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ermaechtigung-bestimmter-vertretungsbehoerden.md)
+Ordinance, first published BGBl. II Nr. 129/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006280) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ermaechtigung-bestimmter-vertretungsbehoerden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ermaechtigung-bestimmter-vertretungsbehoerden.md)
 
 ## § 1 Ermächtigung bestimmter Vertretungsbehörden
 **Besondere örtliche Zuständigkeit**

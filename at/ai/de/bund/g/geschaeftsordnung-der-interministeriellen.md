@@ -1,6 +1,6 @@
 # Geschäftsordnung der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen gemäß dem Bundes-Gleichbehandlungsgesetz
 
-Ordinance, first published BGBl. II Nr. 91/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009148) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geschaeftsordnung-der-interministeriellen.md)
+Ordinance, first published BGBl. II Nr. 91/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009148) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geschaeftsordnung-der-interministeriellen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geschaeftsordnung-der-interministeriellen.md)
 
 ## § 1 Geschäftsordnung der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen gemäß dem Bundes-Gleichbehandlungsgesetz
 **Einberufung**

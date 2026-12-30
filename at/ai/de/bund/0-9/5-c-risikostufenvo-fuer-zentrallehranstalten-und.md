@@ -1,6 +1,6 @@
 # 5. C-RisikostufenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten sowie die Forstfachschule des Bundes
 
-Ordinance, first published BGBl. II Nr. 462/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011691) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/5-c-risikostufenvo-fuer-zentrallehranstalten-und.md)
+Ordinance, first published BGBl. II Nr. 462/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011691) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/5-c-risikostufenvo-fuer-zentrallehranstalten-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/5-c-risikostufenvo-fuer-zentrallehranstalten-und.md)
 
 ## § 1 5. C-RisikostufenVO für Zentrallehranstalten und höhere land- und forstwirtschaftliche Lehranstalten sowie die Forstfachschule des Bundes
 **Risikostufe 2**

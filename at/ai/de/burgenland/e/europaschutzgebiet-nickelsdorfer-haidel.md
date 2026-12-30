@@ -1,6 +1,6 @@
 # Europaschutzgebiet Nickelsdorfer Haidel (EUROPASCHUTZGEBIET-NICKELSDORFER-HAIDEL)
 
-State law, first published LGBl. Nr. 56/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000678) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-nickelsdorfer-haidel.md)
+State law, first published LGBl. Nr. 56/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000678) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-nickelsdorfer-haidel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-nickelsdorfer-haidel.md)
 
 ## § 1 EUROPASCHUTZGEBIET-NICKELSDORFER-HAIDEL
 **§ 1**

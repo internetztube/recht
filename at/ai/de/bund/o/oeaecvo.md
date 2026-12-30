@@ -1,6 +1,6 @@
 # ÖAeC-Zuständigkeitsverordnung (ÖAeCVO)
 
-Ordinance, first published BGBl. Nr. 394/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012400) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oeaecvo.md)
+Ordinance, first published BGBl. Nr. 394/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012400) · [earlier versions (17)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oeaecvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oeaecvo.md)
 
 ## § 1 ÖAeCVO
 § 1. (1) Die Zuständigkeit für folgende Amtshandlungen wird dem Österreichischen Aero Club übertragen:

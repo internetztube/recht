@@ -1,6 +1,6 @@
 # Errichtung eines örtlichen Tourismusverbandes, Minihof-Liebau (ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-M)
 
-State law, first published LGBl. Nr. 21/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000463) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-m.md)
+State law, first published LGBl. Nr. 21/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000463) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-m.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-eines-oertlichen-tourismusverbandes-m.md)
 
 ## § 1 ERRICHTUNG-EINES-OERTLICHEN-TOURISMUSVERBANDES-M
 In der Gemeinde Minihof-Liebau wird ein örtlicher Tourismusverband errichtet.

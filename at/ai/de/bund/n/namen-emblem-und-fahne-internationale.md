@@ -1,6 +1,6 @@
 # Namen, Emblem und Fahne - Internationale Arbeitsorganisation (ILO) und Internationales Arbeitsbüro (ILO)
 
-Notice, first published BGBl. II Nr. 19/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005634) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/namen-emblem-und-fahne-internationale.md)
+Notice, first published BGBl. II Nr. 19/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005634) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/namen-emblem-und-fahne-internationale.md)
 
 ## § 0 Namen, Emblem und Fahne - Internationale Arbeitsorganisation (ILO) und Internationales Arbeitsbüro (ILO)
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Statistik über Junge Menschen auf dem Arbeitsmarkt
 
-Ordinance, first published BGBl. II Nr. 303/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009300) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/statistik-ueber-junge-menschen-auf-dem.md)
+Ordinance, first published BGBl. II Nr. 303/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009300) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/statistik-ueber-junge-menschen-auf-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/statistik-ueber-junge-menschen-auf-dem.md)
 
 ## § 1 Statistik über Junge Menschen auf dem Arbeitsmarkt
 **Erstellung der Statistik über Junge Menschen auf dem Arbeitsmarkt**

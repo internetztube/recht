@@ -1,6 +1,6 @@
 # Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen des Commonwealth von Australien
 
-Notice, first published BGBl. Nr. 138/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010351) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zugunsten-der-staatsangehoerigen-des-common.md)
+Notice, first published BGBl. Nr. 138/1950. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010351) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-von-prioritaetsfristen-zugunsten-der-staatsangehoerigen-des-common.md)
 
 ## § 0 Verlängerung von Prioritätsfristen zugunsten der Staatsangehörigen des Commonwealth von Australien
 *No text in this corpus, open it in RIS.*

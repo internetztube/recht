@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called UStG 1994. That is [Umsatzsteuergesetz 1994](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ustg-1994.md) (43 provisions); this file has 22.
 
-Federal act, first published BGBl. Nr. 663/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004929) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt.md)
+Federal act, first published BGBl. Nr. 663/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004929) · [earlier versions (40)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt.md)
 
 Open the part you need:
 

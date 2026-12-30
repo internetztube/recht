@@ -1,6 +1,6 @@
 # Ausmaß der Lehrverpflichtung der Bundeslehrer an Bundessportakademien
 
-Ordinance, first published BGBl. II Nr. 440/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003775) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausmass-der-lehrverpflichtung-der-bundeslehrer-an.md)
+Ordinance, first published BGBl. II Nr. 440/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003775) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausmass-der-lehrverpflichtung-der-bundeslehrer-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausmass-der-lehrverpflichtung-der-bundeslehrer-an.md)
 
 ## § 1 Ausmaß der Lehrverpflichtung der Bundeslehrer an Bundessportakademien
 § 1. Soweit die Unterrichtsgegenstände an den Bundessportakademien nicht in den Anlagen 1 bis 6 des Bundesgesetzes über das Ausmaß der Lehrverpflichtung der Bundeslehrer erfasst sind, werden sie in die Lehrverpflichtungsgruppen II bis V (§ 2 Abs. 1 des genannten Gesetzes) wie folgt eingereiht:

@@ -1,6 +1,6 @@
 # Europaschutzgebiet Auwiesen-Zickenbachtal (EUROPASCHUTZGEBIET-AUWIESEN-ZICKENBACHTAL)
 
-State law, first published LGBl. Nr. 34/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000664) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/europaschutzgebiet-auwiesen-zickenbachtal.md)
+State law, first published LGBl. Nr. 34/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000664) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/europaschutzgebiet-auwiesen-zickenbachtal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/europaschutzgebiet-auwiesen-zickenbachtal.md)
 
 ## § 1 EUROPASCHUTZGEBIET-AUWIESEN-ZICKENBACHTAL
 **§ 1**

@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „200 Jahre Burgtheater“
 
-Federal act, first published BGBl. Nr. 195/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004238) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-200.md)
+Federal act, first published BGBl. Nr. 195/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004238) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-200.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-200.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „200 Jahre Burgtheater“
 § 1. Anläßlich des 200jährigen Bestehens des Burgtheaters werden ab dem 18. Mai 1976 Scheidemünzen zu 100 Schilling ausgegeben.

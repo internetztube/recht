@@ -1,6 +1,6 @@
 # AlVG-Auszahlungsverordnung (AZV)
 
-Ordinance, first published BGBl. II Nr. 470/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000256) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/azv.md)
+Ordinance, first published BGBl. II Nr. 470/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000256) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/azv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/azv.md)
 
 ## § 1 AZV
 § 1. Die nachstehenden Vorschriften finden Anwendung auf die Auszahlung folgender Leistungen:

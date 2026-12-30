@@ -1,6 +1,6 @@
 # Bgld. BVB-Übertragungsverordnung - Verfahren nach dem WRG 1959 betreffend die Seemanagement Burgenland GmbH (BVB-UEBERTRAGUNGSVERORDNUNG-VERFAHREN-NACH-DEM)
 
-State law, first published LGBl. Nr. 65/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001379) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bvb-uebertragungsverordnung-verfahren-nach-dem.md)
+State law, first published LGBl. Nr. 65/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001379) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bvb-uebertragungsverordnung-verfahren-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bvb-uebertragungsverordnung-verfahren-nach-dem.md)
 
 ## § 1 BVB-UEBERTRAGUNGSVERORDNUNG-VERFAHREN-NACH-DEM
 **§ 1**

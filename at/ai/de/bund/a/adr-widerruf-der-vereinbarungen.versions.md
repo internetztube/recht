@@ -1,0 +1,10 @@
+# ADR - Widerruf der Vereinbarungen: earlier versions
+
+[ADR - Widerruf der Vereinbarungen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-der-vereinbarungen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012387&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1994-05-06 (BGBl. Nr. 338/1994): [ADR - Widerruf der Vereinbarungen as it stood](https://raw.githubusercontent.com/internetztube/recht/7662a99da2c1ae80c23aec002e93aec31ef66103/at/law/de/bund/a/adr-widerruf-der-vereinbarungen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

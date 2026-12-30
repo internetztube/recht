@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Sankt Michael im Burgenland (TRENNUNG-DER-GEMEINDE-SANKT-MICHAEL)
 
-State law, first published LGBl. Nr. 62/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000279) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-sankt-michael.md)
+State law, first published LGBl. Nr. 62/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000279) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-sankt-michael.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-sankt-michael.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-SANKT-MICHAEL
 **§ 1**

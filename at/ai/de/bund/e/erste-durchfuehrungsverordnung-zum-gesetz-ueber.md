@@ -1,6 +1,6 @@
 # Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 
-Ordinance, first published dRGBl. I S 177/1935. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010217) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erste-durchfuehrungsverordnung-zum-gesetz-ueber.md)
+Ordinance, first published dRGBl. I S 177/1935. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010217) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erste-durchfuehrungsverordnung-zum-gesetz-ueber.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erste-durchfuehrungsverordnung-zum-gesetz-ueber.md)
 
 ## § 1 Erste Durchführungsverordnung zum Gesetz über die Vereinheitlichung des Gesundheitswesens
 **Abschnitt I**

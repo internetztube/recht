@@ -1,6 +1,6 @@
 # Methodenverordnung
 
-Federal act, first published BGBl. Nr. 495/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010553) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/methodenverordnung.md)
+Federal act, first published BGBl. Nr. 495/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010553) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/methodenverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/methodenverordnung.md)
 
 ## § 1 Methodenverordnung
 § 1. Für die Untersuchung von Wein und Obstwein auf die im Anhang genannten Kriterien (Parameter) sind die dort vorgeschriebenen Methoden heranzuziehen.

@@ -1,6 +1,6 @@
 # Land- und Forstwirtschaftliche Schulveranstaltungen-Reisegebühren-Verordnung 2025 (LuFSchVRGV)
 
-Ordinance, first published BGBl. II Nr. 99/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012893) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lufschvrgv.md)
+Ordinance, first published BGBl. II Nr. 99/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012893) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lufschvrgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lufschvrgv.md)
 
 ## § 1 LuFSchVRGV
 **Anwendung der Reisegebührenvorschrift 1955**

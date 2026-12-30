@@ -1,6 +1,6 @@
 # Prüfungstaxengesetz, Anl. 1a to Anl. 3
 
-[Prüfungstaxengesetz overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungstaxengesetz.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009421) · [previous: Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungstaxengesetz/anl001.md)
+[Prüfungstaxengesetz overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungstaxengesetz.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009421) · [earlier versions (46)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungstaxengesetz.versions.md) · [previous: Anl. 1](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungstaxengesetz/anl001.md)
 
 ## Anl. 1a Prüfungstaxengesetz
 **Anlage Ia**

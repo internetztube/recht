@@ -1,6 +1,6 @@
 # Dorotheumsgesetz
 
-Federal act, first published BGBl. Nr. 66/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006629) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dorotheumsgesetz.md)
+Federal act, first published BGBl. Nr. 66/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006629) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dorotheumsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dorotheumsgesetz.md)
 
 ## § 1 Dorotheumsgesetz
 § 1. (1) Das am 31. Dezember 1978 im Eigentum des Dorotheums stehende Vermögen einschließlich aller Liegenschaften, Rechte, Forderungen und Verpflichtungen geht durch Gesamtrechtsnachfolge gegen Gewährung eines Geschäftsanteiles an den Bund mit 1. Jänner 1979 in das Eigentum der Dorotheum Auktions-, Versatz- und Bank-Gesellschaft mit beschränkter Haftung (im folgenden kurz „Gesellschaft“ genannt), über. Der Übergang des Vermögens hat mit den Buchwerten zu erfolgen. Mit 1. Jänner 1979 geht die dem Dorotheum erteilte Erlaubnis zum Betrieb von Geschäften von Kreditinstituten auf die Gesellschaft über.

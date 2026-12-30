@@ -1,6 +1,6 @@
 # Religiöse Kindererziehung
 
-Federal act, first published BGBl. Nr. 155/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009571) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/religioese-kindererziehung.md)
+Federal act, first published BGBl. Nr. 155/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009571) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/religioese-kindererziehung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/religioese-kindererziehung.md)
 
 ## § 1 Religiöse Kindererziehung
 § 1. Über die religiöse Erziehung eines Kindes bestimmt die freie Einigung der Eltern, soweit ihnen die Pflege und Erziehung zustehen. Die Einigung ist jederzeit widerruflich und wird durch den Tod eines Ehegatten gelöst.

@@ -1,6 +1,6 @@
 # Aus- und Nachpflanzungen zugelassener Rebsorten (AUS-UND-NACHPFLANZUNGEN-ZUGELASSENER-REBSORTEN)
 
-State law, first published LGBl. Nr. 46/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000134) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aus-und-nachpflanzungen-zugelassener-rebsorten.md)
+State law, first published LGBl. Nr. 46/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000134) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aus-und-nachpflanzungen-zugelassener-rebsorten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aus-und-nachpflanzungen-zugelassener-rebsorten.md)
 
 ## § 1 AUS-UND-NACHPFLANZUNGEN-ZUGELASSENER-REBSORTEN
 Im Burgenland dürfen von Eigentümern, Pächtern oder sonstigen über Grundstücke Verfügungsberechtigten nur folgende Rebsorten aus- oder nachgepflanzt werden:

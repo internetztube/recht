@@ -1,6 +1,6 @@
 # Landesvertragslehrpersonengesetz 1966 (LVG)
 
-Federal act, first published BGBl. Nr. 172/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lvg.md)
+Federal act, first published BGBl. Nr. 172/1966. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008213) · [earlier versions (134)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lvg.md)
 
 **Enacted changes:** § 8 (new from 2027-09-01), § 16a (new from 2027-09-01)
 

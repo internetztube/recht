@@ -1,6 +1,6 @@
 # Genehmigung des Bundesrechnungsabschlusses für das Jahr 2012
 
-Federal act, first published BGBl. I Nr. 207/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008709) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2012.md)
+Federal act, first published BGBl. I Nr. 207/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008709) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2012.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-des-bundesrechnungsabschlusses-fuer-das-jahr-2012.md)
 
 ## Art. 1 Genehmigung des Bundesrechnungsabschlusses für das Jahr 2012
 Dem vom Rechnungshof dem Nationalrat vorgelegten Bundesrechnungsabschluss für das Jahr 2012 wird die Genehmigung erteilt.

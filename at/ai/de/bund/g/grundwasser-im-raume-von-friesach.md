@@ -1,6 +1,6 @@
 # Grundwasser im Raume von Friesach
 
-Ordinance, first published BGBl. Nr. 58/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010309) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundwasser-im-raume-von-friesach.md)
+Ordinance, first published BGBl. Nr. 58/1963. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010309) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundwasser-im-raume-von-friesach.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundwasser-im-raume-von-friesach.md)
 
 ## § 1 Grundwasser im Raume von Friesach
 § 1. Das Grundwasservorkommen in dem nachstehend bezeichneten Gebiete wird der Trinkwasserversorgung gewidmet.

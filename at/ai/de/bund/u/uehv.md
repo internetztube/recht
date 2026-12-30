@@ -1,6 +1,6 @@
 # Übermittlungs- und Hinterlegungsverordnung (ÜHV)
 
-Ordinance, first published BGBl. II Nr. 263/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uehv.md)
+Ordinance, first published BGBl. II Nr. 263/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007416) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uehv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uehv.md)
 
 ## § 1 ÜHV
 **Ausschließliche elektronische Übermittlung und Hinterlegung**

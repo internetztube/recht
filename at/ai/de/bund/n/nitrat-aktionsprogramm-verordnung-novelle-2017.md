@@ -1,6 +1,6 @@
 # Nitrat-Aktionsprogramm-Verordnung – Novelle 2017
 
-Ordinance, first published BGBl. II Nr. 385/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010109) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nitrat-aktionsprogramm-verordnung-novelle-2017.md)
+Ordinance, first published BGBl. II Nr. 385/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010109) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nitrat-aktionsprogramm-verordnung-novelle-2017.md)
 
 ## § 0 Nitrat-Aktionsprogramm-Verordnung – Novelle 2017
 *No text in this corpus, open it in RIS.*

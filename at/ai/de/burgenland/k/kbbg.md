@@ -1,6 +1,6 @@
 # Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009 (Bgld. KBBG 2009)
 
-State law, first published LGBl. Nr. 7/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000713) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kbbg.md)
+State law, first published LGBl. Nr. 7/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000713) · [earlier versions (24)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kbbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kbbg.md)
 
 Open the part you need:
 

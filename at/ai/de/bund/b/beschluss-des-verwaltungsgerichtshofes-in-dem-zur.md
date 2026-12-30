@@ -1,6 +1,6 @@
 # Beschluss des Verwaltungsgerichtshofes in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a VwGG
 
-Notice, first published BGBl. I Nr. 55/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011206) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-des-verwaltungsgerichtshofes-in-dem-zur.md)
+Notice, first published BGBl. I Nr. 55/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011206) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-verwaltungsgerichtshofes-in-dem-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschluss-des-verwaltungsgerichtshofes-in-dem-zur.md)
 
 ## Art. 1 Beschluss des Verwaltungsgerichtshofes in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a VwGG
 Der Verwaltungsgerichtshof hat am 27. April 2020, der Bundesministerin für EU und Verfassung zugestellt am 2. Juni 2020, in dem zur Zl. Ra 2020/17/0013 anhängigen Verfahren gemäß § 38a des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, folgenden Beschluss gefasst:

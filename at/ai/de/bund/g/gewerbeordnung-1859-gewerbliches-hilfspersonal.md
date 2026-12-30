@@ -1,6 +1,6 @@
 # Gewerbeordnung 1859 - Gewerbliches Hilfspersonal
 
-Federal act, first published RGBl. Nr. 227/1859. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002842) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewerbeordnung-1859-gewerbliches-hilfspersonal.md)
+Federal act, first published RGBl. Nr. 227/1859. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002842) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewerbeordnung-1859-gewerbliches-hilfspersonal.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewerbeordnung-1859-gewerbliches-hilfspersonal.md)
 
 ## § 72 Gewerbeordnung 1859 - Gewerbliches Hilfspersonal
 **VI. Hauptstück.**

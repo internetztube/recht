@@ -1,6 +1,6 @@
 # Durchführung der Sozialversicherung in den Zollausschlußgebieten
 
-Ordinance, first published BGBl. Nr. 396/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008868) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-der-sozialversicherung-in-den.md)
+Ordinance, first published BGBl. Nr. 396/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008868) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-der-sozialversicherung-in-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-der-sozialversicherung-in-den.md)
 
 ## § 4 Durchführung der Sozialversicherung in den Zollausschlußgebieten
 § 4. (1) Die gemäß § 2 in Schilling festzustellenden Leistungen -

@@ -1,6 +1,6 @@
 # Zollinformationssystem-Zugangs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 53/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011467) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zollinformationssystem-zugangs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 53/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011467) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zollinformationssystem-zugangs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zollinformationssystem-zugangs-verordnung.md)
 
 ## § 1 Zollinformationssystem-Zugangs-Verordnung
 § 1. (1) Das Bundeskriminalamt erhält direkten Zugang zu dem gemäß Art. 23 der Verordnung (EG) Nr. 515/97, ABl. Nr. L 82 vom 22. 3. 1997 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1525/2015, ABl. Nr. L 243 vom 18. 9. 2015 S. 1, geschaffenen Zollinformationssystem der Europäischen Union (ZIS-EU).

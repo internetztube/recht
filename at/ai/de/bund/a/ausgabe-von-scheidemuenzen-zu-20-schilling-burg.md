@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling „Burg Hochosterwitz“
 
-Federal act, first published BGBl. Nr. 123/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004396) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-burg.md)
+Federal act, first published BGBl. Nr. 123/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004396) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-burg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-burg.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling „Burg Hochosterwitz“
 § 1. Ab dem 15. März 1983 werden Scheidemünzen zu 20 Schilling mit der Abbildung der Burg Hochosterwitz ausgegeben.

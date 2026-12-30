@@ -1,6 +1,6 @@
 # Verleihung des Rechtes zur Führung der Bezeichnung "Marktgemeinde" an die Gemeinde Andau (VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0394)
 
-State law, first published LGBl. Nr. 85/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000394) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0394.md)
+State law, first published LGBl. Nr. 85/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000394) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0394.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0394.md)
 
 ## § 1 VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0394
 **§ 1**

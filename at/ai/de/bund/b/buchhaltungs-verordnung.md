@@ -1,6 +1,6 @@
 # Buchhaltungs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 35/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/buchhaltungs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 35/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002426) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/buchhaltungs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/buchhaltungs-verordnung.md)
 
 ## Art. 1 Buchhaltungs-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes der Buchhaltung (§ 94 Z 9 GewO 1994) als erfüllt anzusehen:

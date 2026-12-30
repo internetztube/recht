@@ -1,6 +1,6 @@
 # Anzahl der vom Dienst freigestellten Personalvertreter
 
-Ordinance, first published BGBl. Nr. 379/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008402) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anzahl-der-vom-dienst-freigestellten.md)
+Ordinance, first published BGBl. Nr. 379/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008402) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anzahl-der-vom-dienst-freigestellten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anzahl-der-vom-dienst-freigestellten.md)
 
 ## § 1 Anzahl der vom Dienst freigestellten Personalvertreter
 § 1. In den Bereichen folgender Zentralausschüsse können von der zuständigen Zentralstelle über die im § 25 Abs. 4 des Bundes-Personalvertretungsgesetzes genannten Zahlen hinaus Bedienstete unter Fortzahlung der laufenden Bezüge mit Ausnahme von Entschädigungen für solche Aufwendungen, die durch die Dienstfreistellung in Wegfall kommen, vom Dienste freigestellten werden:

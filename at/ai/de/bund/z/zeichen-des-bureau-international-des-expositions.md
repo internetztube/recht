@@ -1,6 +1,6 @@
 # Zeichen des Bureau International des Expositions
 
-Notice, first published BGBl. Nr. 143/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-des-bureau-international-des-expositions.md)
+Notice, first published BGBl. Nr. 143/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002167) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-des-bureau-international-des-expositions.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-des-bureau-international-des-expositions.md)
 
 ## Art. 1 Zeichen des Bureau International des Expositions
 Auf Grund des § 3 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1953, BGBl. Nr. 38 in der Fassung des Bundesgesetzes BGBl. Nr. 79/1969, wird kundgemacht, daß das in der Anlage abgebildete Zeichen des Bureau International des Expositions von der Registrierung nach dem Markenschutzgesetz ausgeschlossen ist. Die Farbe des Zeichens ist dunkelblau auf weißem Hintergrund.

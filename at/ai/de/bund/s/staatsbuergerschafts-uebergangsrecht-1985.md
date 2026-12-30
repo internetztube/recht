@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called StbG. That is [Staatsbürgerschaftsgesetz 1985](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stbg.md) (75 provisions); this file has 5.
 
-Federal act, first published BGBl. Nr. 311/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005577) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/staatsbuergerschafts-uebergangsrecht-1985.md)
+Federal act, first published BGBl. Nr. 311/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005577) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/staatsbuergerschafts-uebergangsrecht-1985.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/staatsbuergerschafts-uebergangsrecht-1985.md)
 
 ## Art. 1 § 1 StbG
 **Artikel I**

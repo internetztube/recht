@@ -1,6 +1,6 @@
 # Fahrverbindungen im Zuge eines Betriebes an der A 4 Ost Autobahn im Bereich der Stadt Wien
 
-Ordinance, first published BGBl. II Nr. 22/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000358) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrverbindungen-im-zuge-eines-betriebes-an-der-a-4-ost-autobahn-im-bereich-der.md)
+Ordinance, first published BGBl. II Nr. 22/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000358) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrverbindungen-im-zuge-eines-betriebes-an-der-a-4-ost-autobahn-im-bereich-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrverbindungen-im-zuge-eines-betriebes-an-der-a-4-ost-autobahn-im-bereich-der.md)
 
 ## Art. 1 Fahrverbindungen im Zuge eines Betriebes an der A 4 Ost Autobahn im Bereich der Stadt Wien
 Der Straßenverlauf der Fahrverbindungen im Zuge des Betriebes “Autobahnstation Simmering” an der stadtauswärts führenden Richtungsfahrbahn der A 4 Ost Autobahn wird im Bereich der Stadt Wien wie folgt bestimmt:

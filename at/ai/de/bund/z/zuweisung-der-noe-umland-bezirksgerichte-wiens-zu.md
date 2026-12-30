@@ -1,6 +1,6 @@
 # Zuweisung der NÖ Umland-Bezirksgerichte Wiens zu NÖ Gerichtshöfen
 
-Federal act, first published BGBl. Nr. 91/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001250) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zuweisung-der-noe-umland-bezirksgerichte-wiens-zu.md)
+Federal act, first published BGBl. Nr. 91/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001250) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zuweisung-der-noe-umland-bezirksgerichte-wiens-zu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zuweisung-der-noe-umland-bezirksgerichte-wiens-zu.md)
 
 ## Art. 10 § 1 Zuweisung der NÖ Umland-Bezirksgerichte Wiens zu NÖ Gerichtshöfen
 **Artikel X**

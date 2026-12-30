@@ -1,6 +1,6 @@
 # Pharmazeutische Fachkräfteverordnung
 
-Ordinance, first published BGBl. Nr. 40/1930. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010207) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pharmazeutische-fachkraefteverordnung.md)
+Ordinance, first published BGBl. Nr. 40/1930. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010207) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pharmazeutische-fachkraefteverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pharmazeutische-fachkraefteverordnung.md)
 
 Open the part you need:
 

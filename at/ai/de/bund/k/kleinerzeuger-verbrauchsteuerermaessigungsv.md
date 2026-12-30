@@ -1,6 +1,6 @@
 # Kleinerzeuger-VerbrauchsteuerermäßigungsV
 
-Ordinance, first published BGBl. II Nr. 211/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011919) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kleinerzeuger-verbrauchsteuerermaessigungsv.md)
+Ordinance, first published BGBl. II Nr. 211/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011919) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kleinerzeuger-verbrauchsteuerermaessigungsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kleinerzeuger-verbrauchsteuerermaessigungsv.md)
 
 ## § 1 Kleinerzeuger-VerbrauchsteuerermäßigungsV
 **Allgemeines und Begriffsbestimmungen**

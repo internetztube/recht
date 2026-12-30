@@ -1,6 +1,6 @@
 # Verhältnis der land- und forstwirtschaftlichen Hauptkörperschaften zu den Bundesbehörden
 
-Federal act, first published BGBl. Nr. 259/1924. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010193) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verhaeltnis-der-land-und-forstwirtschaftlichen.md)
+Federal act, first published BGBl. Nr. 259/1924. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010193) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verhaeltnis-der-land-und-forstwirtschaftlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verhaeltnis-der-land-und-forstwirtschaftlichen.md)
 
 ## § 1 Verhältnis der land- und forstwirtschaftlichen Hauptkörperschaften zu den Bundesbehörden
 § 1. Die Bundesbehörden haben Gesetzentwürfe, die die Interessen der Land- und Forstwirtschaft berühren, vor der Einbringung in den gesetzgebenden Körperschaften sowie besonders wichtige Verordnungen, welche die erwähnten Interessen berühren, vor ihrer Erlassung den land- und forstwirtschaftlichen Hauptkörperschaften (§ 3) zur Begutachtung zu übermitteln.

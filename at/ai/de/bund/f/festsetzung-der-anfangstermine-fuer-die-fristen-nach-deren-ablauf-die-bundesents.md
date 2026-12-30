@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen.md) (4 provisions)
 
-Ordinance, first published BGBl. Nr. 162/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010361) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen-nach-deren-ablauf-die-bundesents.md)
+Ordinance, first published BGBl. Nr. 162/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010361) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen-nach-deren-ablauf-die-bundesents.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen-nach-deren-ablauf-die-bundesents.md)
 
 ## Art. 1 Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann
 Für im § 16 Abs. 1 des Kriegs- und Verfolgungssachschädengesetzes nicht genannte Personen werden die Anfangstermine für den Lauf der sechsmonatigen Frist, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann, wie folgt festgesetzt:

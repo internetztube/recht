@@ -1,0 +1,19 @@
+# Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016: earlier versions
+
+[Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009628&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-01-03 (BGBl. II Nr. 2/2023): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/572d4a63845073557b15848fa8b769fcb2e0a63c/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2022-09-05 (BGBl. II Nr. 2/2023): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/ce57edf36ed7ba0330cc0e33d719a4f0e5fb6849/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2021-09-04 (BGBl. II Nr. 383/2021): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/1cb56fc7d2eb147feb994d9772b7a13c26a900a3/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2021-09-01 (BGBl. II Nr. 383/2021): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/0f1281a8c40a3bd06bd377ed62ba7f2964fc717f/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2021-09-01 (BGBl. II Nr. 250/2021): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/cffc73a62f57b6abdc9b78e13c5d45cf66fc557e/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2021-06-08 (BGBl. II Nr. 250/2021): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/c74538cbb041f42f52b0c05dae4bb39690a667b9/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2019-12-11 (BGBl. II Nr. 395/2019): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/ccd18775c6ffcf3f63b58648351936f4e7426bbb/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2019-09-01 (BGBl. II Nr. 235/2019): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/4ff78951009d593008aae4421fe74d29ad20a785/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2019-08-10 (BGBl. II Nr. 235/2019): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/aecdf23219eba25014f19c14cfd7bd1e91ad0d48/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+- from 2016-09-01 (BGBl. II Nr. 240/2016): [Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen 2016 as it stood](https://raw.githubusercontent.com/internetztube/recht/8a3847f447fb2873a61a66dd769aad1a4fe25b6f/at/law/de/bund/l/lehrplaene-fuer-technische-gewerbliche-und.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

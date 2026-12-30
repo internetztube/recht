@@ -1,6 +1,6 @@
 # Bgld. Umgebungslärmschutzverordnung (BGLD-UMGEBUNGSLAERMSCHUTZVO)
 
-State law, first published LGBl. Nr. 22/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001212) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bgld-umgebungslaermschutzvo.md)
+State law, first published LGBl. Nr. 22/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001212) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bgld-umgebungslaermschutzvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bgld-umgebungslaermschutzvo.md)
 
 ## § 1 BGLD-UMGEBUNGSLAERMSCHUTZVO
 **§ 1**

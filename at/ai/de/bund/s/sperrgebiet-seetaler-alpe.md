@@ -1,6 +1,6 @@
 # Sperrgebiet Seetaler Alpe
 
-Ordinance, first published BGBl. II Nr. 227/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009967) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-seetaler-alpe.md)
+Ordinance, first published BGBl. II Nr. 227/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009967) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-seetaler-alpe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-seetaler-alpe.md)
 
 ## § 1 Sperrgebiet Seetaler Alpe
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Seetaler Alpe werden, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt. Diese Gebiete liegen in den Gemeinden Judenburg, Neumarkt in der Steiermark, Obdach, Sankt Peter ob Judenburg und Scheifling.

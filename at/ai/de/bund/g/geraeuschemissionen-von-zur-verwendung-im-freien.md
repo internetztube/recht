@@ -1,6 +1,6 @@
 # Geräuschemissionen von zur Verwendung im Freien vorgesehenen Geräten und Maschinen
 
-Ordinance, first published BGBl. II Nr. 249/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001417) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien.md)
+Ordinance, first published BGBl. II Nr. 249/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001417) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/geraeuschemissionen-von-zur-verwendung-im-freien.md)
 
 Open the part you need:
 

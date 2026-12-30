@@ -1,6 +1,6 @@
 # Erhöhung der Inanspruchnahme von Impfungen gegen COVID-19
 
-Federal act, first published BGBl. I Nr. 23/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011849) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhoehung-der-inanspruchnahme-von-impfungen-gegen.md)
+Federal act, first published BGBl. I Nr. 23/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011849) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhoehung-der-inanspruchnahme-von-impfungen-gegen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erhoehung-der-inanspruchnahme-von-impfungen-gegen.md)
 
 ## § 1 Erhöhung der Inanspruchnahme von Impfungen gegen COVID-19
 **Bundesgesetz zur Erhöhung der Inanspruchnahme von Impfungen gegen COVID19**

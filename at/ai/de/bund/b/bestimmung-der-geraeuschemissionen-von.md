@@ -1,6 +1,6 @@
 # Bestimmung der Geräuschemissionen von Haushaltsgeräten
 
-Ordinance, first published BGBl. Nr. 621/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007771) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-der-geraeuschemissionen-von.md)
+Ordinance, first published BGBl. Nr. 621/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007771) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-der-geraeuschemissionen-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-der-geraeuschemissionen-von.md)
 
 ## § 1 Bestimmung der Geräuschemissionen von Haushaltsgeräten
 § 1. (1) Diese Verordnung gilt für

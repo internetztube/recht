@@ -1,6 +1,6 @@
 # Gleichhaltung von Nebenleistungen der Vertragsbediensteten im Pädagogischen Dienst an land- und forstwirtschaftlichen Lehranstalten des Bundes mit der Unterrichtserteilung (LFPD-NebLV)
 
-Ordinance, first published BGBl. II Nr. 124/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012911) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfpd-neblv.md)
+Ordinance, first published BGBl. II Nr. 124/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012911) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lfpd-neblv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfpd-neblv.md)
 
 ## § 1 LFPD-NebLV
 **Tätigkeit an Lehreinrichtungen oder Versuchsanstalten**

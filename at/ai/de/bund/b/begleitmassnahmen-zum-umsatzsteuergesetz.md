@@ -1,6 +1,6 @@
 # Begleitmaßnahmen zum Umsatzsteuergesetz
 
-Federal act, first published BGBl. Nr. 21/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010496) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/begleitmassnahmen-zum-umsatzsteuergesetz.md)
+Federal act, first published BGBl. Nr. 21/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010496) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begleitmassnahmen-zum-umsatzsteuergesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/begleitmassnahmen-zum-umsatzsteuergesetz.md)
 
 ## Art. 1 Begleitmaßnahmen zum Umsatzsteuergesetz
 **Begleitmaßnahmen zum Umsatzsteuergesetz 1994**

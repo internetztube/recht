@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called GewO 1994. That is [Gewerbeordnung 1994](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewo-1994.md) (354 provisions); this file has 1.
 
-Federal act, first published BGBl. Nr. 194/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007518) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gewerbeordnung-1994-uebergangsrecht.md)
+Federal act, first published BGBl. Nr. 194/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007518) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gewerbeordnung-1994-uebergangsrecht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gewerbeordnung-1994-uebergangsrecht.md)
 
 ## Art. 1 GewO 1994
 Übergangsrecht

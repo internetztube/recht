@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Aufbereitung, Veredelung und Weiterverarbeitung von Eisenerzen sowie aus der Eisen- und Stahlherstellung und -verarbeitung (AEV Eisen – Metallindustrie)
 
-Ordinance, first published BGBl. II Nr. 345/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011018) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-eisen-metallindustrie.md)
+Ordinance, first published BGBl. II Nr. 345/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011018) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-eisen-metallindustrie.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-eisen-metallindustrie.md)
 
 Open the part you need:
 

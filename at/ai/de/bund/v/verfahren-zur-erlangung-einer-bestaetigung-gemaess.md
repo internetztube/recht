@@ -1,6 +1,6 @@
 # Verfahren zur Erlangung einer Bestätigung gemäß § 10 Abs. 6 des Staatsbürgerschaftsgesetzes 1985
 
-Ordinance, first published BGBl. II Nr. 39/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008783) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verfahren-zur-erlangung-einer-bestaetigung-gemaess.md)
+Ordinance, first published BGBl. II Nr. 39/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008783) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verfahren-zur-erlangung-einer-bestaetigung-gemaess.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verfahren-zur-erlangung-einer-bestaetigung-gemaess.md)
 
 ## § 1 Verfahren zur Erlangung einer Bestätigung gemäß § 10 Abs. 6 des Staatsbürgerschaftsgesetzes 1985
 **Vorlagepflicht**

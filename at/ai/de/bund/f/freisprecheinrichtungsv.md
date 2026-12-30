@@ -1,6 +1,6 @@
 # FreisprecheinrichtungsV
 
-Ordinance, first published BGBl. II Nr. 152/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012935) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/freisprecheinrichtungsv.md)
+Ordinance, first published BGBl. II Nr. 152/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012935) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/freisprecheinrichtungsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/freisprecheinrichtungsv.md)
 
 ## § 1 FreisprecheinrichtungsV
 **Begriffsbestimmung**

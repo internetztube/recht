@@ -1,6 +1,6 @@
 # Burgenländische Gemeinde-Personalvertretungswahlordnung (Bgld. G-PVWO)
 
-State law, first published LGBl. Nr. 33/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000044) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/g-pvwo.md)
+State law, first published LGBl. Nr. 33/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000044) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/g-pvwo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/g-pvwo.md)
 
 Open the part you need:
 

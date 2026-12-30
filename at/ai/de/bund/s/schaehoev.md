@@ -1,6 +1,6 @@
 # Schädlingsbekämpfungsmittel-Höchstwerteverordnung (SchäHöV)
 
-Ordinance, first published BGBl. II Nr. 441/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002308) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schaehoev.md)
+Ordinance, first published BGBl. II Nr. 441/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002308) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schaehoev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schaehoev.md)
 
 Open the part you need:
 

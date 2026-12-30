@@ -1,6 +1,6 @@
 # 8. Staatsvertragsdurchführungsgesetz
 
-Federal act, first published BGBl. Nr. 149/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000312) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/8-staatsvertragsdurchfuehrungsgesetz.md)
+Federal act, first published BGBl. Nr. 149/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000312) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/8-staatsvertragsdurchfuehrungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/8-staatsvertragsdurchfuehrungsgesetz.md)
 
 ## § 1 8. Staatsvertragsdurchführungsgesetz
 § 1. (1) Soweit die Republik Österreich für eine auf Grund des Art. 22 des Staatsvertrages auf sie übergegangene Forderung vertragliche oder gesetzliche Zinsen geltend macht, hat der Schuldner nur ab 1. Jänner 1953 fällig gewordene oder fällig werdende Zinsen, und zwar nur in der vereinbarten oder gesetzlichen Höhe, jedoch nicht mehr als 4% jährlich zu bezahlen.

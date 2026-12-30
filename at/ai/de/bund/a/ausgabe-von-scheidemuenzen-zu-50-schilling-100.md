@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 50 Schilling „100. Geburtstag von Bundespräsident Dr. h. c. Theodor Körner“
 
-Federal act, first published BGBl. Nr. 235/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004157) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-100.md)
+Federal act, first published BGBl. Nr. 235/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004157) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-100.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-100.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 50 Schilling „100. Geburtstag von Bundespräsident Dr. h. c. Theodor Körner“
 § 1. Anläßlich des 100. Geburtstages von Bundespräsident Dr. h. c. Theodor Körner werden ab dem 8. Oktober 1973 Scheidemünzen zu 50 Schilling ausgegeben.

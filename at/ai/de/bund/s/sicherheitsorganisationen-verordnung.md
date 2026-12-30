@@ -1,6 +1,6 @@
 # Sicherheitsorganisationen-Verordnung
 
-Ordinance, first published BGBl. II Nr. 359/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002198) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitsorganisationen-verordnung.md)
+Ordinance, first published BGBl. II Nr. 359/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002198) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitsorganisationen-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitsorganisationen-verordnung.md)
 
 ## § 1 Sicherheitsorganisationen-Verordnung
 § 1. Die Vereinten Nationen werden, soweit sie im Rahmen des durch die Resolution des Sicherheitsrates Nr. 1267/1999 eingesetzten Komitees tätig werden, zur Sicherheitsorganisation erklärt.

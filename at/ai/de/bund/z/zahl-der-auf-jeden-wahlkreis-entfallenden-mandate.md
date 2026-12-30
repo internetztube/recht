@@ -1,6 +1,6 @@
 # Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Nationalrates
 
-Notice, first published BGBl. II Nr. 180/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012284) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zahl-der-auf-jeden-wahlkreis-entfallenden-mandate.md)
+Notice, first published BGBl. II Nr. 180/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012284) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zahl-der-auf-jeden-wahlkreis-entfallenden-mandate.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zahl-der-auf-jeden-wahlkreis-entfallenden-mandate.md)
 
 ## § 1 Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Nationalrates
 § 1. Aufgrund des Ergebnisses der Volkszählung zum Stichtag 31. Oktober 2021 entfallen auf die in den §§ 2 Abs. 1 sowie 3 Abs. 2 NRWO angeführten Wahlkreise folgende Zahlen an Mandaten:

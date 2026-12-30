@@ -1,0 +1,10 @@
+# Verleihung des Rechtes zur Führung der Bezeichnung Marktgemeinde“ an die Gemeinde Kemeten: earlier versions
+
+[VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-1521, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-1521.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001521&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2025-07-08 (LGBl. Nr. 44/2025): [VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-1521 as it stood](https://raw.githubusercontent.com/internetztube/recht/7964753ac9cb60336e501d495a3f0cd811fefa1d/at/law/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-1521.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

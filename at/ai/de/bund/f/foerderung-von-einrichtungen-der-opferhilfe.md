@@ -1,6 +1,6 @@
 # Förderung von Einrichtungen der Opferhilfe
 
-Federal act, first published BGBl. I Nr. 55/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010324) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/foerderung-von-einrichtungen-der-opferhilfe.md)
+Federal act, first published BGBl. I Nr. 55/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010324) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/foerderung-von-einrichtungen-der-opferhilfe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/foerderung-von-einrichtungen-der-opferhilfe.md)
 
 ## Art. 6 Förderung von Einrichtungen der Opferhilfe
 **Förderung von Einrichtungen der Opferhilfe**

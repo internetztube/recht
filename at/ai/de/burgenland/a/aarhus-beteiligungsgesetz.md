@@ -1,6 +1,6 @@
 # Burgenländisches Aarhus-Beteiligungsgesetz (AARHUS-BETEILIGUNGSGESETZ)
 
-State law, first published LGBl. Nr. 89/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aarhus-beteiligungsgesetz.md)
+State law, first published LGBl. Nr. 89/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001241) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aarhus-beteiligungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aarhus-beteiligungsgesetz.md)
 
 ## Art. 1 AARHUS-BETEILIGUNGSGESETZ
 **Artikel 1**

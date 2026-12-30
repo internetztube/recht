@@ -1,6 +1,6 @@
 # Erinnerungszuwendung für Widerstandskämpfer und Opfer der politischen Verfolgung
 
-Federal act, first published BGBl. I Nr. 64/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005791) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erinnerungszuwendung-fuer-widerstandskaempfer-und.md)
+Federal act, first published BGBl. I Nr. 64/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005791) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erinnerungszuwendung-fuer-widerstandskaempfer-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erinnerungszuwendung-fuer-widerstandskaempfer-und.md)
 
 ## § 1 Erinnerungszuwendung für Widerstandskämpfer und Opfer der politischen Verfolgung
 § 1. (1) Aus Anlass des 70. Jahrestages des Einmarsches der Truppen des nationalsozialistischen Deutschen Reiches in Österreich erhalten nach Maßgabe der folgenden Bestimmungen einmalige Zuwendungen:

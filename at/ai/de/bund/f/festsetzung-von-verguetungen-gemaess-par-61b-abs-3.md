@@ -1,6 +1,6 @@
 # Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 
-Ordinance, first published BGBl. II Nr. 324/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001494) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
+Ordinance, first published BGBl. II Nr. 324/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001494) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-von-verguetungen-gemaess-par-61b-abs-3.md)
 
 ## § 1 Festsetzung von Vergütungen gemäß § 61b Abs. 3 des Gehaltsgesetzes 1956
 § 1. (1) Für die Tätigkeit Bildungsberatung an einer mittleren oder höheren Schule, ausgenommen die einjährige Fachschule für wirtschaftliche Berufe, gebührt eine monatliche Vergütung im nachstehend angeführten Hundertsatz der Vergütung gemäß § 61b Abs. 1 Z 1 lit. a bzw. lit. b des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, für die der jeweiligen Lehrperson entsprechende Verwendungsgruppe:

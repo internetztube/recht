@@ -1,6 +1,6 @@
 # VO Ausfallsbonus III
 
-Ordinance, first published BGBl. II Nr. 518/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011733) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-ausfallsbonus-iii.md)
+Ordinance, first published BGBl. II Nr. 518/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011733) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-ausfallsbonus-iii.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-ausfallsbonus-iii.md)
 
 Open the part you need:
 

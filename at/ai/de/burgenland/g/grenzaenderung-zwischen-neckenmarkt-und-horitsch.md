@@ -1,6 +1,6 @@
 # Grenzänderung zwischen Neckenmarkt und Horitschon (GRENZAENDERUNG-ZWISCHEN-NECKENMARKT-UND-HORITSCH)
 
-State law, first published LGBl. Nr. 4/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000023) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-neckenmarkt-und-horitsch.md)
+State law, first published LGBl. Nr. 4/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000023) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-neckenmarkt-und-horitsch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-neckenmarkt-und-horitsch.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-NECKENMARKT-UND-HORITSCH
 **§ 1**

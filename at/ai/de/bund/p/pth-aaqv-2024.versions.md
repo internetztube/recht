@@ -1,0 +1,10 @@
+# Psychotherapie-Ausbildungs-, Approbationsprüfungs- und Qualitätssicherungs-Verordnung: earlier versions
+
+[PTh-AAQV 2024, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pth-aaqv-2024.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012719&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-10-01 (BGBl. II Nr. 292/2024): [PTh-AAQV 2024 as it stood](https://raw.githubusercontent.com/internetztube/recht/62934deaddbbb58927f98b14e89dcfe659b7fc32/at/law/de/bund/p/pth-aaqv-2024.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

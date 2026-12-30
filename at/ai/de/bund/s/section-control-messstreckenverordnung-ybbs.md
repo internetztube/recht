@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung Ybbs
 
-Ordinance, first published BGBl. II Nr. 168/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007839) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-ybbs.md)
+Ordinance, first published BGBl. II Nr. 168/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007839) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-ybbs.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-ybbs.md)
 
 ## § 1 Section Control-Messstreckenverordnung Ybbs
 § 1. Als Wegstrecke, auf der die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), wird jeweils der Abschnitt zwischen km 101,85 und km 107,62 auf beiden Richtungsfahrbahnen der A 1 West Autobahn festgelegt.

@@ -1,6 +1,6 @@
 # Standesamtsverband Mannersdorf an der Rabnitz, Bildung (STANDESAMTSVERBAND-MANNERSDORF-AN-DER-RABNITZ)
 
-State law, first published LGBl. Nr. 75/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000413) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-mannersdorf-an-der-rabnitz.md)
+State law, first published LGBl. Nr. 75/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000413) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-mannersdorf-an-der-rabnitz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-mannersdorf-an-der-rabnitz.md)
 
 ## § 1 STANDESAMTSVERBAND-MANNERSDORF-AN-DER-RABNITZ
 **§ 1**

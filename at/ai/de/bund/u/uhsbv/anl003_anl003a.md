@@ -1,6 +1,6 @@
 # UHSBV, Anl. 3 to Anl. 3a
 
-[UHSBV overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011989) · [previous: Anl. 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv/anl001_anl002.md) · [next: Anl. 4 to Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv/anl004_anl008.md)
+[UHSBV overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011989) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv.versions.md) · [previous: Anl. 1 to Anl. 2](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv/anl001_anl002.md) · [next: Anl. 4 to Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uhsbv/anl004_anl008.md)
 
 ## Anl. 3 UHSBV
 **Anlage 3 zu § 18 Abs. 1 Studierendendaten für den Datenverbund der Universitäten und Hochschulen**

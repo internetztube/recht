@@ -1,6 +1,6 @@
 # Hebammen-Gremialwahlordnung
 
-Ordinance, first published BGBl. Nr. 150/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010890) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hebammen-gremialwahlordnung.md)
+Ordinance, first published BGBl. Nr. 150/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010890) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hebammen-gremialwahlordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hebammen-gremialwahlordnung.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Großpetersdorf (TRENNUNG-DER-GEMEINDE-GROSSPETERSDORF)
 
-State law, first published LGBl. Nr. 99/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000284) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-grosspetersdorf.md)
+State law, first published LGBl. Nr. 99/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000284) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-grosspetersdorf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-grosspetersdorf.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-GROSSPETERSDORF
 **§ 1**

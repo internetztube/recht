@@ -1,6 +1,6 @@
 # Vermögenswerte nach den ehemaligen Landkreisen
 
-Federal act, first published BGBl. Nr. 101/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000458) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vermoegenswerte-nach-den-ehemaligen-landkreisen.md)
+Federal act, first published BGBl. Nr. 101/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000458) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vermoegenswerte-nach-den-ehemaligen-landkreisen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vermoegenswerte-nach-den-ehemaligen-landkreisen.md)
 
 ## § 1 Vermögenswerte nach den ehemaligen Landkreisen
 **ABSCHNITT I**

@@ -1,6 +1,6 @@
 # Sektbezeichnungsverordnung
 
-Ordinance, first published BGBl. II Nr. 30/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011804) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sektbezeichnungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 30/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011804) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sektbezeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sektbezeichnungsverordnung.md)
 
 ## § 1 Sektbezeichnungsverordnung
 § 1. (1) „Qualitätsschaumwein mit geschützter Ursprungsbezeichnung“ („Qualitätsschaumwein g.U.“) und „Sekt mit geschützter Ursprungsbezeichnung“ („Sekt g.U.“) dürfen ausschließlich in Verbindung mit den Begriffen „Sekt Austria“, „Sekt Austria Reserve“ oder „Sekt Austria Große Reserve“ und unter den in dieser Verordnung festgelegten Bedingungen in Verkehr gebracht werden.

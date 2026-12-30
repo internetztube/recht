@@ -1,6 +1,6 @@
 # Mitteilungsverordnung (MitV)
 
-Ordinance, first published BGBl. II Nr. 239/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007908) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mitv.md)
+Ordinance, first published BGBl. II Nr. 239/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007908) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mitv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mitv.md)
 
 ## § 1 MitV
 **Allgemeines**

@@ -1,0 +1,10 @@
+# Forstschutzverordnung: earlier versions
+
+[Forstschutzverordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/forstschutzverordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002457&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2003-01-22 (BGBl. II Nr. 19/2003): [Forstschutzverordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/7653c80b72f327149310401fc9a3c72215e306ae/at/law/de/bund/f/forstschutzverordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

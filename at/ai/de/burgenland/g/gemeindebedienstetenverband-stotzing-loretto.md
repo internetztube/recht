@@ -1,6 +1,6 @@
 # Gemeindebedienstetenverband Stotzing-Loretto (GEMEINDEBEDIENSTETENVERBAND-STOTZING-LORETTO)
 
-State law, first published LGBl. Nr. 57/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001426) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeindebedienstetenverband-stotzing-loretto.md)
+State law, first published LGBl. Nr. 57/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001426) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindebedienstetenverband-stotzing-loretto.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeindebedienstetenverband-stotzing-loretto.md)
 
 ## § 1 GEMEINDEBEDIENSTETENVERBAND-STOTZING-LORETTO
 **§ 1**

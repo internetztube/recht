@@ -1,6 +1,6 @@
 # FamGHV-BMJ 2024
 
-Ordinance, first published BGBl. II Nr. 400/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012795) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/famghv-bmj-2024.md)
+Ordinance, first published BGBl. II Nr. 400/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012795) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/famghv-bmj-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/famghv-bmj-2024.md)
 
 ## § 1 FamGHV-BMJ 2024
 **Standorte**

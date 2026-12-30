@@ -1,6 +1,6 @@
 # Erstes Rückstellungsgesetz
 
-Federal act, first published BGBl. Nr. 156/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000695) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erstes-rueckstellungsgesetz.md)
+Federal act, first published BGBl. Nr. 156/1946. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000695) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erstes-rueckstellungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erstes-rueckstellungsgesetz.md)
 
 ## § 1 Erstes Rückstellungsgesetz
 § 1. (1) Die vom Deutschen Reich auf Grund von aufgehobenen reichsrechtlichen Vorschriften [§ 1, Abs. (2), Rechtsüberleitungsgesetz] oder durch verwaltungsbehördliche Verfügung aus den in § 1 des Gesetzes vom 10. Mai 1945, St. G. Bl. Nr. 10, genannten Gründen entzogenen und derzeit von Dienststellen des Bundes oder der Bundesländer auf Grund der Bestimmungen des BehördenÜberleitungsgesetzes verwalteten Vermögen sind den Eigentümern, denen sie entzogen worden sind, oder ihren Erben (Legataren) – im folgenden kurz geschädigter Eigentümer genannt – nach Maßgabe der folgenden Bestimmungen aus dem Grunde der Nichtigkeit des seinerzeitigen Vermögensüberganges zurückzustellen.
@@ -10,7 +10,7 @@ Federal act, first published BGBl. Nr. 156/1946. [in force today (official)](htt
 (5) Die auf den in Abs. (1) genannten Vermögen grundbücherlich zur Sicherstellung für Rückstände an Reichsfluchtsteuer und Judenvermögensabgabe eingetragenen dinglichen Rechte sind von Amts wegen oder auf Antrag zu löschen.
 Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008032)
 Decisions (1 of 1):
-- [OGH 3Ob242/48](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1948/09/JJT_19480922_OGH0002_0030OB00242_4800000_000.md) 1948-09-22: 22. Mai 1948 in seiner Eigenschaft als Verwaltungsakt einer Erörterung zu unterziehen. Fusion nach der Genossenschafts- Verschmelzungsverordnung Genossenschaft Verschmelzungsvertrag, Erlöschen der übergebenden G. Genossenschaftsregister, Ei …
+- [OGH 3Ob242/48](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1948/09/JJT_19480922_OGH0002_0030OB00242_4800000_000.md) 1948-09-22: 22. Mai 1948 in seiner Eigenschaft als Verwaltungsakt einer Erörterung zu unterziehen. Fusion nach der Genossenschafts- Verschmelzungsverordnung Genossenschaft …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Erstes%20R%C3%BCckstellungsgesetz%20%C2%A71)
 
 ## § 2 Erstes Rückstellungsgesetz
@@ -20,7 +20,7 @@ Decisions (1 of 1):
 (4) Durch ein besonderes Gesetz wird geregelt, wer zur Erhebung von Rückstellungsansprüchen in den Fällen berechtigt ist, in denen der geschädigte Eigentümer eine juristische Person war, die ihre Rechtspersönlichkeit auf Grund einer Verfügung der in § 1, Abs. (1), genannten Art verloren und nicht wieder erlangt hat.
 Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008034)
 Decisions (1 of 1):
-- [OGH 3Ob242/48](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1948/09/JJT_19480922_OGH0002_0030OB00242_4800000_000.md) 1948-09-22: 22. Mai 1948 in seiner Eigenschaft als Verwaltungsakt einer Erörterung zu unterziehen. Fusion nach der Genossenschafts- Verschmelzungsverordnung Genossenschaft Verschmelzungsvertrag, Erlöschen der übergebenden G. Genossenschaftsregister, Ei …
+- [OGH 3Ob242/48](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1948/09/JJT_19480922_OGH0002_0030OB00242_4800000_000.md) 1948-09-22: 22. Mai 1948 in seiner Eigenschaft als Verwaltungsakt einer Erörterung zu unterziehen. Fusion nach der Genossenschafts- Verschmelzungsverordnung Genossenschaft …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Erstes%20R%C3%BCckstellungsgesetz%20%C2%A72)
 
 ## § 3 Erstes Rückstellungsgesetz
@@ -31,7 +31,7 @@ Decisions (1 of 1):
 (5) Der Rückstellungsbescheid gilt als öffentliche Urkunde, auf Grund deren bücherliche Einverleibungen und Vormerkungen vollzogen werden können.
 Version since 1946-09-14, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40008036)
 Decisions (1 of 1):
-- [OGH 3Ob241/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1951/05/JJT_19510509_OGH0002_0030OB00241_5100000_000.md) 1951-05-09: Beurkundung der Verwaltungsbehörde, Überprüfung der Richtigkeit einer -, Richtigkeit verwaltungsbehördlicher Urkunden, Überprüfung der -, Überprüfung verwaltungsverfahrensrechtlicher Vorfragen durch das Gericht, Urkunde der Verwaltungsbehör …
+- [OGH 3Ob241/51](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/1951/05/JJT_19510509_OGH0002_0030OB00241_5100000_000.md) 1951-05-09: Beurkundung der Verwaltungsbehörde, Überprüfung der Richtigkeit einer -, Richtigkeit verwaltungsbehördlicher Urkunden, Überprüfung der -, Überprüfung …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Erstes%20R%C3%BCckstellungsgesetz%20%C2%A73)
 
 ## § 4 Erstes Rückstellungsgesetz

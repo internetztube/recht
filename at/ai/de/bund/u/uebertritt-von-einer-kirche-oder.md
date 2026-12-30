@@ -1,6 +1,6 @@
 # Übertritt von einer Kirche oder Religionsgesellschaft zur anderen
 
-Ordinance, first published RGBl. Nr. 13/1869. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009171) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertritt-von-einer-kirche-oder.md)
+Ordinance, first published RGBl. Nr. 13/1869. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009171) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertritt-von-einer-kirche-oder.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertritt-von-einer-kirche-oder.md)
 
 ## § 1 Übertritt von einer Kirche oder Religionsgesellschaft zur anderen
 §. 1. Die zur Entgegennahme der Erklärung des Austrittes aus einer Kirche oder Religionsgesellschaft berufene politische Behörde ist die k. k. politische Bezirksbehörde (Bezirkshauptmannschaft) des Wohn- oder Aufenthaltsortes des Meldenden, und in jenen Städten, die eigene Gemeindestatute haben, die mit der politischen Amtsführung betraute Gemeindebehörde.

@@ -1,6 +1,6 @@
 # BSE-Verordnung 2001
 
-Ordinance, first published BGBl. II Nr. 6/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001094) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bse-verordnung-2001.md)
+Ordinance, first published BGBl. II Nr. 6/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001094) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bse-verordnung-2001.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bse-verordnung-2001.md)
 
 ## Art. 1 BSE-Verordnung 2001
 Das Verbot gemäß § 3 Abs. 1 des Bundesgesetzes zur Umsetzung der Entscheidung des Rates über Schutzmaßnahmen in Bezug auf die transmissiblen spongiformen Enzephalopathien und die Verfütterung von tierischem Protein vom 4. Dezember 2000, BGBl. I Nr. 143 gilt nicht für die Verfütterung von

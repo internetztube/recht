@@ -1,6 +1,6 @@
 # ADR - Widerruf von 14 Vereinbarungen zwischen Deutschland und Österr.
 
-Notice, first published BGBl. III Nr. 61/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012755) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-14-vereinbarungen-zwischen.md)
+Notice, first published BGBl. III Nr. 61/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012755) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-14-vereinbarungen-zwischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-14-vereinbarungen-zwischen.md)
 
 ## Art. 1 ADR - Widerruf von 14 Vereinbarungen zwischen Deutschland und Österr.
 Die Vereinbarungen zwischen dem Bundesminister für Verkehr bzw. der für das ADR zuständigen Behörde der Bundesrepublik Deutschland und dem Bundesminister für Verkehr bzw. dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich

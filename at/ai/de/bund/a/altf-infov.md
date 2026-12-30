@@ -1,6 +1,6 @@
 # Alternativfinanzierungs-Informationsverordnung (AltF-InfoV)
 
-Ordinance, first published BGBl. II Nr. 242/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009263) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/altf-infov.md)
+Ordinance, first published BGBl. II Nr. 242/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009263) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/altf-infov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/altf-infov.md)
 
 ## § 1 AltF-InfoV
 § 1. Emittenten haben ihren Informationsverpflichtungen gegenüber Anlegern gemäß § 4 Abs. 1 Z 1 des Alternativfinanzierungsgesetzes – AltFG, BGBl. I Nr. 114/2015, in der Fassung BGBl. I Nr. 48/2018 nachzukommen, indem sie diesen ein Informationsblatt gemäß der Anlage zur Verfügung stellen.

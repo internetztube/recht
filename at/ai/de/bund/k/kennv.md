@@ -1,6 +1,6 @@
 # Kennzeichnungsverordnung (KennV)
 
-Ordinance, first published BGBl. II Nr. 101/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009067) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kennv.md)
+Ordinance, first published BGBl. II Nr. 101/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009067) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kennv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kennv.md)
 
 ## § 1 KennV
 **Allgemeine Vorschriften**
@@ -164,7 +164,7 @@ Version since 1997-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Arbeitgeber/innen müssen alle betroffenen Arbeitnehmer/innen in der Bedeutung von Gefahrenpiktogrammen, Warnzeichen, Leucht- und Schallzeichen sowie Sprech- und Handzeichen und in den damit in Zusammenhang stehenden zu ergreifenden Maßnahmen im Sinne des § 14 ASchG unterweisen.
 Version since 2015-07-01 (BGBl. II Nr. 184/2015), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40172674)
 Decisions (1 of 1):
-- [OGH 10ObS193/09v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/12/JJT_20091215_OGH0002_010OBS00193_09V0000_000.md) 2009-12-15 [before current version]: 9.) entgegen § 3 Abs 7 ASchG iVm § 7 Abs 2 KennV die Arbeitnehmer Stefan S***** und Christian B*****, welche sich vor dem Arbeitsunfall am 10. 7. 2006 miteinander verständigen mussten, nicht in der Bedeutung von Handzeichen im Sinne Anh 3 der KennV und nicht in den damit im Zusammenhang stehenden zu ergreif …
+- [OGH 10ObS193/09v](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2009/12/JJT_20091215_OGH0002_010OBS00193_09V0000_000.md) 2009-12-15 [before current version]: 9.) entgegen § 3 Abs 7 ASchG iVm § 7 Abs 2 KennV die Arbeitnehmer Stefan S***** und Christian B*****, welche sich vor dem Arbeitsunfall am 10. 7. 2006 miteinander verständigen mussten, nicht in der Bedeutung von Handzeichen im Sinne Anh 3 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KennV%20%C2%A77)
 
 ## § 8 KennV

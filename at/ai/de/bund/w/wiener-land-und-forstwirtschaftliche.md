@@ -1,6 +1,6 @@
 # Wiener land- und forstwirtschaftliche Berufsausbildungsordnung 1992
 
-Federal act, first published LGBlW. Nr. 35/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010908) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wiener-land-und-forstwirtschaftliche.md)
+Federal act, first published LGBlW. Nr. 35/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010908) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wiener-land-und-forstwirtschaftliche.md)
 
 ## § 0 Wiener land- und forstwirtschaftliche Berufsausbildungsordnung 1992
 *No text in this corpus, open it in RIS.*

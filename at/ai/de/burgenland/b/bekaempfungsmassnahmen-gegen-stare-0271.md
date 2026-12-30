@@ -1,6 +1,6 @@
 # Bekämpfungsmaßnahmen gegen Stare (BEKAEMPFUNGSMASSNAHMEN-GEGEN-STARE-0271)
 
-State law, first published LGBl. Nr. 45/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000271) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bekaempfungsmassnahmen-gegen-stare-0271.md)
+State law, first published LGBl. Nr. 45/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000271) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bekaempfungsmassnahmen-gegen-stare-0271.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bekaempfungsmassnahmen-gegen-stare-0271.md)
 
 ## § 1 BEKAEMPFUNGSMASSNAHMEN-GEGEN-STARE-0271
 § 1. (1) Zur Bekämpfung der Stare werden im Jahre 2004 folgende gemeinsame Bekämpfungsmaßnahmen angeordnet:

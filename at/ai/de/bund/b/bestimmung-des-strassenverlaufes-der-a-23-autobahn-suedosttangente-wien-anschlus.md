@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 23 Autobahn Südosttangente Wien – Anschlußstelle Landstraße (Rampe FB 700) im Bereich der Stadt Wien
 
-Ordinance, first published BGBl. Nr. 159/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011889) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-23-autobahn-suedosttangente-wien-anschlus.md)
+Ordinance, first published BGBl. Nr. 159/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011889) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-23-autobahn-suedosttangente-wien-anschlus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-23-autobahn-suedosttangente-wien-anschlus.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 23 Autobahn Südosttangente Wien – Anschlußstelle Landstraße (Rampe FB 700) im Bereich der Stadt Wien
 Der Straßenverlauf eines Abschnittes der A 23 Autobahn Südosttangente Wien - Anschlußstelle Landstraße (Rampe FB 700) wird im Bereich der Stadt Wien wie folgt bestimmt:

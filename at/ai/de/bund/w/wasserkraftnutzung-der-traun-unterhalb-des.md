@@ -1,6 +1,6 @@
 # Wasserkraftnutzung der Traun unterhalb des Traunsees
 
-Ordinance, first published BGBl. Nr. 144/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010313) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wasserkraftnutzung-der-traun-unterhalb-des.md)
+Ordinance, first published BGBl. Nr. 144/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010313) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wasserkraftnutzung-der-traun-unterhalb-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wasserkraftnutzung-der-traun-unterhalb-des.md)
 
 ## § 1 Wasserkraftnutzung der Traun unterhalb des Traunsees
 § 1. Das Wasserdarbieten der Traun von ihrem Ausfluss aus dem Traunsee bis Flusskilometer 8,5 (oberhalb des Kleinmünchner Wehres) – ausgenommen die Abschnitte der Traun von Flusskilometer 38,5 bis 44,0 (Saag) und Flusskilometer 51,0 bis 53,5 (Stadl-Paura) – wird, unbeschadet bestehender Rechte und unter Berücksichtigung der wasserwirtschaftlichen Erfordernisse der Abwasserbeseitigung und der Reinhaltung des Grundwassers in der Welser Heide, der Wasserkraftnutzung mit dem Ziel der Einrichtung einer möglichst geschlossenen, nach einem wasser- und energiewirtschaftlich einheitlichen Betriebsplan arbeitenden Kraftwerkskette gewidmet.

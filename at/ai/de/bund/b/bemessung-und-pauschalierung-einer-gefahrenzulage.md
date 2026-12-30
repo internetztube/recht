@@ -1,6 +1,6 @@
 # Bemessung und Pauschalierung einer Gefahrenzulage für Beamte im Sonderdienst an Justizanstalten
 
-Ordinance, first published BGBl. Nr. 608/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008611) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bemessung-und-pauschalierung-einer-gefahrenzulage.md)
+Ordinance, first published BGBl. Nr. 608/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008611) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bemessung-und-pauschalierung-einer-gefahrenzulage.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bemessung-und-pauschalierung-einer-gefahrenzulage.md)
 
 ## § 1 Bemessung und Pauschalierung einer Gefahrenzulage für Beamte im Sonderdienst an Justizanstalten
 § 1. Folgenden Beamten an Justizanstalten gebührt für dienstliche Tätigkeiten im Kontakt mit Insassen der Justizanstalten eine Gefahrenzulage:

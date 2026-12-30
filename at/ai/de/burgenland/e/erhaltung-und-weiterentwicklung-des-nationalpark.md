@@ -1,6 +1,6 @@
 # Erhaltung und Weiterentwicklung des Nationalparks Neusiedler See-Seewinkel (ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK)
 
-State law, first published LGBl. Nr. 31/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000532) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/erhaltung-und-weiterentwicklung-des-nationalpark.md)
+State law, first published LGBl. Nr. 31/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000532) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/erhaltung-und-weiterentwicklung-des-nationalpark.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/erhaltung-und-weiterentwicklung-des-nationalpark.md)
 
 ## Art. 1 ERHALTUNG-UND-WEITERENTWICKLUNG-DES-NATIONALPARK
 **Artikel I**

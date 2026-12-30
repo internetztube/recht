@@ -1,6 +1,6 @@
 # Buchhaltungsagenturgesetz (BHAG-G)
 
-Federal act, first published BGBl. I Nr. 37/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003308) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bhag-g.md)
+Federal act, first published BGBl. I Nr. 37/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003308) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bhag-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bhag-g.md)
 
 **Enacted changes:** § 9 (new from 2029-01-01), § 11 (new from 2029-01-01)
 

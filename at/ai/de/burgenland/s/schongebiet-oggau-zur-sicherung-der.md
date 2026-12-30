@@ -1,6 +1,6 @@
 # Schongebiet Oggau zur Sicherung der Wasserversorgung und zum Schutze der Wasserversorgungsanlagen (SCHONGEBIET-OGGAU-ZUR-SICHERUNG-DER)
 
-State law, first published LGBl. Nr. 50/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000798) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schongebiet-oggau-zur-sicherung-der.md)
+State law, first published LGBl. Nr. 50/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000798) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebiet-oggau-zur-sicherung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schongebiet-oggau-zur-sicherung-der.md)
 
 ## § 1 SCHONGEBIET-OGGAU-ZUR-SICHERUNG-DER
 **§ 1**

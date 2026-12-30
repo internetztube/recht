@@ -1,6 +1,6 @@
 # Verhältnis zwischen Österreich und Italien
 
-Notice, first published BGBl. Nr. 289/1921. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000058) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verhaeltnis-zwischen-oesterreich-und-italien.md)
+Notice, first published BGBl. Nr. 289/1921. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000058) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verhaeltnis-zwischen-oesterreich-und-italien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verhaeltnis-zwischen-oesterreich-und-italien.md)
 
 ## Art. 1 Verhältnis zwischen Österreich und Italien
 Die königlich italienische Regierung hat auf Grund des Artikels 241, Absatz 1, des Staatsvertrages von St. Germain mitgeteilt, daß sie gegenüber der Republik Österreich folgende von dem Kaisertum Österreich oder der österreichisch-ungarischen Monarchie mit dem Königreiche Italien abgeschlossenen Staatsverträge anzuwenden wünscht:

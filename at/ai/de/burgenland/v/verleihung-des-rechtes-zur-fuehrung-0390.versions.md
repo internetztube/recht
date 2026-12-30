@@ -1,0 +1,10 @@
+# Verleihung des Rechtes zur Führung der Bezeichnung „Marktgemeinde” an die Gemeinde Güttenbach: earlier versions
+
+[VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0390, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0390.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000390&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1986-09-01 (LGBl. Nr. 59/1986): [VERLEIHUNG-DES-RECHTES-ZUR-FUEHRUNG-0390 as it stood](https://raw.githubusercontent.com/internetztube/recht/68b6a66309e6c82a6867e5437d365e8cb82d8999/at/law/de/burgenland/v/verleihung-des-rechtes-zur-fuehrung-0390.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Verfallsverordnung (VfllV)
 
-Ordinance, first published BGBl. Nr. 386/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005194) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfllv.md)
+Ordinance, first published BGBl. Nr. 386/1927. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005194) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfllv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfllv.md)
 
 ## § 1 VfllV
 § 1. (1) Die Bestimmungen dieser Verordnung finden nur insoweit Anwendung, als in den Verwaltungsvorschriften die Verfügung über verfallene Gegenstände nicht besonders geregelt ist.

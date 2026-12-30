@@ -1,6 +1,6 @@
 # Kohleabgabegesetz
 
-Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002873) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kohleabgabegesetz.md)
+Federal act, first published BGBl. I Nr. 71/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002873) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kohleabgabegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kohleabgabegesetz.md)
 
 ## § 1 Kohleabgabegesetz
 **Steuerbare Vorgänge, Steuergebiet**

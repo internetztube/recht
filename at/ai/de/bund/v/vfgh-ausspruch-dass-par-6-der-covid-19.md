@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 6 der COVID-19-Lockerungsverordnung (COVID-19-Maßnahmenverordnung) gesetzwidrig war
 
-Notice, first published BGBl. II Nr. 488/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011332) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-6-der-covid-19.md)
+Notice, first published BGBl. II Nr. 488/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011332) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-6-der-covid-19.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-6-der-covid-19.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 6 der COVID-19-Lockerungsverordnung (COVID-19-Maßnahmenverordnung) gesetzwidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 1. Oktober 2020, V 429/2020-10, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 29. Oktober 2020, zu Recht erkannt:

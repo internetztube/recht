@@ -1,6 +1,6 @@
 # Burgenländisches Kehrgesetz 2022 (Bgld. KehrG 2022)
 
-State law, first published LGBl. Nr. 52/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001373) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/k/kehrg-2022.md)
+State law, first published LGBl. Nr. 52/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001373) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/k/kehrg-2022.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/k/kehrg-2022.md)
 
 Open the part you need:
 

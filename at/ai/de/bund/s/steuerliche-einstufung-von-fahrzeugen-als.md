@@ -1,6 +1,6 @@
 # Steuerliche Einstufung von Fahrzeugen als Personenkraftwagen und Kombinationskraftwagen
 
-Ordinance, first published BGBl. Nr. 273/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005010) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/steuerliche-einstufung-von-fahrzeugen-als.md)
+Ordinance, first published BGBl. Nr. 273/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005010) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/steuerliche-einstufung-von-fahrzeugen-als.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/steuerliche-einstufung-von-fahrzeugen-als.md)
 
 ## § 1 Steuerliche Einstufung von Fahrzeugen als Personenkraftwagen und Kombinationskraftwagen
 § 1. Lastkraftwagen und Klein-Autobusse fallen nicht unter die Begriffe Personenkraftwagen und Kombinationskraftwagen.

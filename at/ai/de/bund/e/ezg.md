@@ -1,6 +1,6 @@
 # Einsatzzulagengesetz (EZG)
 
-Federal act, first published BGBl. Nr. 423/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005814) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ezg.md)
+Federal act, first published BGBl. Nr. 423/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005814) · [earlier versions (20)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ezg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ezg.md)
 
 ## § 1 EZG
 **Anspruch auf Einsatzzulage**

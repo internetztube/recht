@@ -1,6 +1,6 @@
 # DBA-Entlastungsverordnung
 
-Ordinance, first published BGBl. III Nr. 92/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004176) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dba-entlastungsverordnung.md)
+Ordinance, first published BGBl. III Nr. 92/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004176) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dba-entlastungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dba-entlastungsverordnung.md)
 
 ## § 1 DBA-Entlastungsverordnung
 § 1. Sind Einkünfte von im Ausland ansässigen Personen auf Grund von Doppelbesteuerungsabkommen ganz oder teilweise von einer inländischen Abzugsbesteuerung zu entlasten, kann diese Entlastung in unmittelbarer Anwendung der Doppelbesteuerungsabkommen vorbehaltlich der nachfolgenden Bestimmungen vom Vergütungsschuldner (vom Abfuhrpflichtigen) herbeigeführt werden (Entlastung an der Quelle). Der Vergütungsschuldner ist in diesem Fall verpflichtet, die Richtigkeit der Unterlassung oder Einschränkung des Steuerabzuges zu beweisen oder nach Maßgabe des § 138 BAO glaubhaft zu machen.
@@ -18,7 +18,7 @@ Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 7. Art und Höhe der bezogenen Vergütung.
 Version since 2005-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40065885)
 Decisions (2 of 2):
-- [VwGH Ra 2023/15/0066](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2023150066_20241009L00.md) 2024-10-09: Nach § 2 Abs. 1 DBA-Entlastungsverordnung könne die Abkommensberechtigung des ausländischen Einkünfteempfängers dem Grunde nach durch eine von der ausländischen Steuerverwaltung ausgestellte Ansässigkeitsbescheinigung unter Verwendung der Vordrucke ZS-QU 1 (für natürliche Personen) oder ZS-QU 2 (für …
+- [VwGH Ra 2023/15/0066](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/10/JWT_2023150066_20241009L00.md) 2024-10-09: Nach § 2 Abs. 1 DBA-Entlastungsverordnung könne die Abkommensberechtigung des ausländischen Einkünfteempfängers dem Grunde nach durch eine von der ausländischen Steuerverwaltung ausgestellte Ansässigkeitsbescheinigung unter Verwendung der …
 - [VwGH 2009/15/0090](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/06/JWT_2009150090_20090624X00.md) 2009-06-24: Die Entlastung an der Quelle in unmittelbarer Anwendung von Doppelbesteuerungsabkommen setze voraus, dass den Dokumentationserfordernissen der §§ 2 bis 4 der DBA-Entlastungsverordnung, BGBl III Nr 92/2005, entsprochen werden.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DBA-Entlastungsverordnung%20%C2%A72)
 
@@ -50,8 +50,8 @@ Decisions (1 of 1):
 (Anm.: Abs. 3 aufgehoben durch Art. 2 Z 1, BGBl. II Nr. 318/2022)
 Version since 2022-09-01 (BGBl. II Nr. 318/2022), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40246888)
 Decisions (2 of 2):
-- [VwGH Ra 2020/13/0089](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/04/JWT_2020130089_20210423L00.md) 2021-04-23 [before current version]: 12 Jedoch sehe § 5 Abs. 3 der DBA-Entlastungsverordnung und der dazu ergangene Durchführungserlass des Bundesministers vor, dass bei der internationalen Arbeitskräfteüberlassung eine Freistellung der Gestellungsvergütung von der Quellensteuer gemäß § 99 Abs. 1 EStG 1988 mit Bescheid des Finanzamtes unter der Vorau …
-- [VwGH 2009/15/0174](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2009150174_20130123X00.md) 2013-01-23 [before current version]: Insoweit die belangte Behörde im angefochtenen Bescheid auf § 5 Abs. 1 Z 4 DBA-Entlastungsverordnung, BGBl. III 92/2005, verweist, der eine Entlastung an der Quelle für die Gestellung von Arbeitskräften grundsätzlich ausschließt, ist ihr entgegen zu halten, dass vor dem 1. Juli 2005 die DBA-Entlastungsverordnung nicht anwendbar war (vgl. § 6 Abs. 1 der VO). …
+- [VwGH Ra 2020/13/0089](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2021/04/JWT_2020130089_20210423L00.md) 2021-04-23 [before current version]: 12 Jedoch sehe § 5 Abs. 3 der DBA-Entlastungsverordnung und der dazu ergangene Durchführungserlass des Bundesministers vor, dass bei der internationalen Arbeitskräfteüberlassung eine Freistellung der Gestellungsvergütung von der …
+- [VwGH 2009/15/0174](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2009150174_20130123X00.md) 2013-01-23 [before current version]: Insoweit die belangte Behörde im angefochtenen Bescheid auf § 5 Abs. 1 Z 4 DBA-Entlastungsverordnung, BGBl. III 92/2005, verweist, der eine Entlastung an der Quelle für die Gestellung von Arbeitskräften grundsätzlich ausschließt, ist ihr …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DBA-Entlastungsverordnung%20%C2%A75)
 
 ## § 6 DBA-Entlastungsverordnung

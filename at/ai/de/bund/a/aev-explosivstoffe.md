@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung und Weiterverarbeitung von Explosivstoffen (AEV Explosivstoffe)
 
-Ordinance, first published BGBl. II Nr. 270/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002748) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-explosivstoffe.md)
+Ordinance, first published BGBl. II Nr. 270/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002748) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-explosivstoffe.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-explosivstoffe.md)
 
 ## § 1 AEV Explosivstoffe
 § 1. (1) Im Sinne dieser Verordnung ist:

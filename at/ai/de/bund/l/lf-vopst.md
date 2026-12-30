@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Verordnung optische Strahlung (LF-VOPST)
 
-Ordinance, first published BGBl. II Nr. 52/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012534) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lf-vopst.md)
+Ordinance, first published BGBl. II Nr. 52/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012534) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-vopst.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lf-vopst.md)
 
 ## § 1 LF-VOPST
 **Anwendungsbereich**

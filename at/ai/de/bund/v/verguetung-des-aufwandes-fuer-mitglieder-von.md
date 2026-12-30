@@ -1,6 +1,6 @@
 # Vergütung des Aufwandes für Mitglieder von Beiräten und Jurys nach dem Kunstförderungsgesetz
 
-Ordinance, first published BGBl. II Nr. 429/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009403) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verguetung-des-aufwandes-fuer-mitglieder-von.md)
+Ordinance, first published BGBl. II Nr. 429/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009403) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verguetung-des-aufwandes-fuer-mitglieder-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verguetung-des-aufwandes-fuer-mitglieder-von.md)
 
 ## § 1 Vergütung des Aufwandes für Mitglieder von Beiräten und Jurys nach dem Kunstförderungsgesetz
 **Vergütung des Aufwandes für Beiräte und Jurys**

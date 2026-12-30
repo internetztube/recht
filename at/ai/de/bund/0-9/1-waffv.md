@@ -1,6 +1,6 @@
 # 1. Waffengesetz-Durchführungsverordnung (1. WaffV)
 
-Ordinance, first published BGBl. II Nr. 164/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006017) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-waffv.md)
+Ordinance, first published BGBl. II Nr. 164/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006017) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-waffv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-waffv.md)
 
 ## § 1 1. WaffV
 **Anforderungen an die Gutachter und Eintragung in die Liste**

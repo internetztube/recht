@@ -1,6 +1,6 @@
 # Festlegung einheitlicher Standards beim Infrastrukturaufbau für alternative Kraftstoffe
 
-Federal act, first published BGBl. I Nr. 38/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010261) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-einheitlicher-standards-beim.md)
+Federal act, first published BGBl. I Nr. 38/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010261) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-einheitlicher-standards-beim.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-einheitlicher-standards-beim.md)
 
 ## § 1 Festlegung einheitlicher Standards beim Infrastrukturaufbau für alternative Kraftstoffe
 **Kompetenzgrundlage und Vollziehung**

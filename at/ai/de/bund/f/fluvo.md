@@ -1,6 +1,6 @@
 # Fleischuntersuchungsverordnung 2006 (FlUVO)
 
-Ordinance, first published BGBl. II Nr. 109/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004648) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fluvo.md)
+Ordinance, first published BGBl. II Nr. 109/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004648) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fluvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fluvo.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Wohnhaus-Wiederaufbaugesetz
 
-Federal act, first published BGBl. Nr. 130/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011255) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wohnhaus-wiederaufbaugesetz.md)
+Federal act, first published BGBl. Nr. 130/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011255) · [earlier versions (29)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wohnhaus-wiederaufbaugesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wohnhaus-wiederaufbaugesetz.md)
 
 Open the part you need:
 

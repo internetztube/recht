@@ -1,6 +1,6 @@
 # Leistungsbeurteilungsverordnung für Lehrer, Erzieher und Schulleiter
 
-Ordinance, first published BGBl. Nr. 242/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008578) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistungsbeurteilungsverordnung-fuer-lehrer.md)
+Ordinance, first published BGBl. Nr. 242/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008578) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung-fuer-lehrer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistungsbeurteilungsverordnung-fuer-lehrer.md)
 
 ## § 1 Leistungsbeurteilungsverordnung für Lehrer, Erzieher und Schulleiter
 § 1. Diese Verordnung findet auf die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund stehenden Lehrer und Erzieher an den dem Bundesminister für Unterricht, Kunst und Sport unterstehenden Schulen und Schülerheimen Anwendung.

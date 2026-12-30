@@ -1,6 +1,6 @@
 # Sperrgebiet Treffling
 
-Ordinance, first published BGBl. II Nr. 161/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009904) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-treffling.md)
+Ordinance, first published BGBl. II Nr. 161/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009904) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-treffling.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-treffling.md)
 
 ## § 1 Sperrgebiet Treffling
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Treffling werden zum Sperrgebiet erklärt. Diese Gebiete liegen in den Gemeinden Engerwitzdorf, Linz und Steyregg.

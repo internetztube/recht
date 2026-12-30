@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Informationen durch Mitarbeiterbeteiligungsstiftungen
 
-Ordinance, first published BGBl. II Nr. 290/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010771) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von-informationen.md)
+Ordinance, first published BGBl. II Nr. 290/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010771) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von-informationen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von-informationen.md)
 
 ## § 1 Elektronische Übermittlung von Informationen durch Mitarbeiterbeteiligungsstiftungen
 § 1. Eine Mitarbeiterbeteiligungsstiftung hat dem Bundesministerium für Finanzen folgende Informationen elektronisch zu übermitteln:

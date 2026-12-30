@@ -1,6 +1,6 @@
 # Zahnärztliche Fachassistenz-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 200/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006342) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zahnaerztliche-fachassistenz-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 200/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006342) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zahnaerztliche-fachassistenz-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zahnaerztliche-fachassistenz-ausbildungsordnung.md)
 
 ## § 1 Zahnärztliche Fachassistenz-Ausbildungsordnung
 **Lehrberuf Zahnärztliche Fachassistenz**

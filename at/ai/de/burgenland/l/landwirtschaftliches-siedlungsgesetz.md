@@ -1,6 +1,6 @@
 # Landwirtschaftliches Siedlungsgesetz (LANDWIRTSCHAFTLICHES-SIEDLUNGSGESETZ)
 
-State law, first published LGBl. Nr. 41/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000080) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landwirtschaftliches-siedlungsgesetz.md)
+State law, first published LGBl. Nr. 41/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000080) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landwirtschaftliches-siedlungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landwirtschaftliches-siedlungsgesetz.md)
 
 ## § 1 LANDWIRTSCHAFTLICHES-SIEDLUNGSGESETZ
 **Abschnitt I**

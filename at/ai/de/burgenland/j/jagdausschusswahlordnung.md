@@ -1,6 +1,6 @@
 # Burgenländische Jagdausschusswahlordnung (JAGDAUSSCHUSSWAHLORDNUNG)
 
-State law, first published LGBl. Nr. 50/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001330) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/j/jagdausschusswahlordnung.md)
+State law, first published LGBl. Nr. 50/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001330) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/j/jagdausschusswahlordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/j/jagdausschusswahlordnung.md)
 
 Open the part you need:
 

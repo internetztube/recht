@@ -1,6 +1,6 @@
 # Heimarbeitsgesetz 1960
 
-Federal act, first published BGBl. Nr. 105/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heimarbeitsgesetz-1960.md)
+Federal act, first published BGBl. Nr. 105/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008186) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heimarbeitsgesetz-1960.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heimarbeitsgesetz-1960.md)
 
 Open the part you need:
 

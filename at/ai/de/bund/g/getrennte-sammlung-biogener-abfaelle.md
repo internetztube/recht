@@ -1,6 +1,6 @@
 # Getrennte Sammlung biogener Abfälle
 
-Ordinance, first published BGBl. Nr. 68/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010685) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/getrennte-sammlung-biogener-abfaelle.md)
+Ordinance, first published BGBl. Nr. 68/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010685) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/getrennte-sammlung-biogener-abfaelle.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/getrennte-sammlung-biogener-abfaelle.md)
 
 ## § 1 Getrennte Sammlung biogener Abfälle
 **Geltungsbereich**

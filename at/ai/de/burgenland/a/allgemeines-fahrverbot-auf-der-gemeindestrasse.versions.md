@@ -1,0 +1,10 @@
+# Allgemeines Fahrverbot auf der Gemeindestraße von Klostermarienberg: earlier versions
+
+[ALLGEMEINES-FAHRVERBOT-AUF-DER-GEMEINDESTRASSE, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/allgemeines-fahrverbot-auf-der-gemeindestrasse.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000178&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2002-10-05 (LGBl. Nr. 100/2002): [ALLGEMEINES-FAHRVERBOT-AUF-DER-GEMEINDESTRASSE as it stood](https://raw.githubusercontent.com/internetztube/recht/eb285a006b079d9aefc43abd61bfc4decd7a2c29/at/law/de/burgenland/a/allgemeines-fahrverbot-auf-der-gemeindestrasse.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

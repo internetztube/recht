@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 5 Schilling aus Kupfer-Nickel und Einziehung von Scheidemünzen zu 5 Schilling aus Silber
 
-Federal act, first published BGBl. Nr. 439/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004045) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-5-schilling-aus.md)
+Federal act, first published BGBl. Nr. 439/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004045) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-5-schilling-aus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-5-schilling-aus.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 5 Schilling aus Kupfer-Nickel und Einziehung von Scheidemünzen zu 5 Schilling aus Silber
 § 1. Auf Grund des § 1 des Scheidemünzengesetzes 1963, BGBl. Nr. 178, werden ab 15. Jänner 1969 im Wege der Oesterreichischen Nationalbank Scheidemünzen zu 5 Schilling in folgender Ausstattung ausgegeben werden:

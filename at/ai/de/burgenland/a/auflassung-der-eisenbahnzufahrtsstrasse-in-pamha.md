@@ -1,6 +1,6 @@
 # Auflassung der Eisenbahnzufahrtsstraße in Pamhagen und in St. Andrä am Zicksee (AUFLASSUNG-DER-EISENBAHNZUFAHRTSSTRASSE-IN-PAMHA)
 
-State law, first published LGBl. Nr. 88/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000781) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrasse-in-pamha.md)
+State law, first published LGBl. Nr. 88/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000781) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrasse-in-pamha.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrasse-in-pamha.md)
 
 ## § 1 AUFLASSUNG-DER-EISENBAHNZUFAHRTSSTRASSE-IN-PAMHA
 **§ 1**

@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadt Klagenfurt
 
-Ordinance, first published BGBl. Nr. 519/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011988) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-im-bereich-der-stadt-klag.md)
+Ordinance, first published BGBl. Nr. 519/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011988) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-im-bereich-der-stadt-klag.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-im-bereich-der-stadt-klag.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadt Klagenfurt
 Die A 2 Süd Autobahn wird im Bereich der Stadt Klagenfurt wie folgt bestimmt:

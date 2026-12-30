@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 6 Abs. 2 der COVID-19-Maßnahmenverordnung gesetzwidrig war
 
-Notice, first published BGBl. II Nr. 358/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011631) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-6-abs-2-der-covid-19.md)
+Notice, first published BGBl. II Nr. 358/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011631) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-6-abs-2-der-covid-19.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-6-abs-2-der-covid-19.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 6 Abs. 2 der COVID-19-Maßnahmenverordnung gesetzwidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 8. Juni 2021, V 21/2021-7, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 20. Juli 2021, zu Recht erkannt:

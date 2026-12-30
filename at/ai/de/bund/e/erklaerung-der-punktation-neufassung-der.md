@@ -1,6 +1,6 @@
 # Erklärung der Punktation (Neufassung der kollektivvertraglichen Löhne und Gehälter sowie der Lehrlingseinkommen) zum Kollektivvertrag für DienstnehmerInnen in Zeitungsdruckereien, welche Zeitungen im Rollendruck produzieren, zur Satzung
 
-Ordinance, first published BGBl. II Nr. 201/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012304) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erklaerung-der-punktation-neufassung-der.md)
+Ordinance, first published BGBl. II Nr. 201/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012304) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erklaerung-der-punktation-neufassung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erklaerung-der-punktation-neufassung-der.md)
 
 ## § 1 Erklärung der Punktation (Neufassung der kollektivvertraglichen Löhne und Gehälter sowie der Lehrlingseinkommen) zum Kollektivvertrag für DienstnehmerInnen in Zeitungsdruckereien, welche Zeitungen im Rollendruck produzieren, zur Satzung
 **Satzung der Punktation (Neufassung der kollektivvertraglichen Löhne und Gehälter sowie der Lehrlingseinkommen) zum Kollektivvertrag für DienstnehmerInnen in Zeitungsdruckereien, welche Zeitungen im Rollendruck produzieren**

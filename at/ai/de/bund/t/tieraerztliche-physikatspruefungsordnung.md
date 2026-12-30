@@ -1,6 +1,6 @@
 # Tierärztliche Physikatsprüfungsordnung
 
-Federal act, first published BGBl. Nr. 215/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008122) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tieraerztliche-physikatspruefungsordnung.md)
+Federal act, first published BGBl. Nr. 215/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008122) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tieraerztliche-physikatspruefungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tieraerztliche-physikatspruefungsordnung.md)
 
 ## § 1 Tierärztliche Physikatsprüfungsordnung
 **Voraussetzungen zur Zulassung zur Prüfung**

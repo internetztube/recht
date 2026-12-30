@@ -1,6 +1,6 @@
 # Funker-Zeugnisgebührenverordnung (FZGV)
 
-Ordinance, first published BGBl. II Nr. 124/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012928) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fzgv.md)
+Ordinance, first published BGBl. II Nr. 124/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012928) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fzgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fzgv.md)
 
 ## § 1 FZGV
 § 1. Die Parteien haben für jede in ihrem Interesse liegende, auf Grund des Funker-Zeugnisgesetzes vorgenommene Amtshandlung die in § 6 festgesetzten Gebühren zu entrichten.

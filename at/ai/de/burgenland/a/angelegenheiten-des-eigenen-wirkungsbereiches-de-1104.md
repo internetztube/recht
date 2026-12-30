@@ -1,6 +1,6 @@
 # Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde Wallern im Burgenland aus dem Bereich der örtlichen Baupolizei (ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1104)
 
-State law, first published LGBl. Nr. 35/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001104) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1104.md)
+State law, first published LGBl. Nr. 35/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001104) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1104.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/angelegenheiten-des-eigenen-wirkungsbereiches-de-1104.md)
 
 ## Art. 1 ANGELEGENHEITEN-DES-EIGENEN-WIRKUNGSBEREICHES-DE-1104
 - 1. Erteilung von Baubewilligungen und Benützungsbewilligungen in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

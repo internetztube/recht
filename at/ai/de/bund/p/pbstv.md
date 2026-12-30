@@ -1,6 +1,6 @@
 # Prüf- und Begutachtungsstellenverordnung (PBStV)
 
-Ordinance, first published BGBl. II Nr. 78/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pbstv.md)
+Ordinance, first published BGBl. II Nr. 78/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012794) · [earlier versions (29)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pbstv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pbstv.md)
 
 Open the part you need:
 

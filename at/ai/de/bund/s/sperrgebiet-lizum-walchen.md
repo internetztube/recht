@@ -1,6 +1,6 @@
 # Sperrgebiet Lizum-Walchen
 
-Ordinance, first published BGBl. II Nr. 386/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002894) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-lizum-walchen.md)
+Ordinance, first published BGBl. II Nr. 386/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002894) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-lizum-walchen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-lizum-walchen.md)
 
 ## § 1 Sperrgebiet Lizum-Walchen
 § 1. (1) Bestimmte Gebiete im Bereich des Truppenübungsplatzes Lizum-Walchen werden, soweit im Folgenden nicht anderes bestimmt ist, zum Sperrgebiet erklärt. Diese Gebiete liegen in den Gemeinden Wattenberg, Schmirn, Tux und Navis.

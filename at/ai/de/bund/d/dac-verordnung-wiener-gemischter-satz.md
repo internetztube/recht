@@ -1,6 +1,6 @@
 # DAC-Verordnung „Wiener Gemischter Satz“
 
-Ordinance, first published BGBl. II Nr. 236/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008544) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-wiener-gemischter-satz.md)
+Ordinance, first published BGBl. II Nr. 236/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008544) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-wiener-gemischter-satz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-wiener-gemischter-satz.md)
 
 ## § 1 DAC-Verordnung „Wiener Gemischter Satz“
 § 1. Wein darf unter der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ ohne kleinere geographische Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:

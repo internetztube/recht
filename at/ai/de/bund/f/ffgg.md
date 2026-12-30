@@ -1,6 +1,6 @@
 # Forschungsförderungsgesellschaftsgesetz (FFGG)
 
-Federal act, first published BGBl. I Nr. 73/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003449) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/ffgg.md)
+Federal act, first published BGBl. I Nr. 73/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003449) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ffgg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/ffgg.md)
 
 Open the part you need:
 

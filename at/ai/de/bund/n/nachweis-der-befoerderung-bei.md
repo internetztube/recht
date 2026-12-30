@@ -1,6 +1,6 @@
 # Nachweis der Beförderung bei innergemeinschaftlichen Lieferungen
 
-Ordinance, first published BGBl. Nr. 401/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005042) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nachweis-der-befoerderung-bei.md)
+Ordinance, first published BGBl. Nr. 401/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005042) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nachweis-der-befoerderung-bei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nachweis-der-befoerderung-bei.md)
 
 ## § 1 Nachweis der Beförderung bei innergemeinschaftlichen Lieferungen
 **Nachweis der Beförderung oder Versendung bei innergemeinschaftlichen Lieferungen**

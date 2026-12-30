@@ -1,6 +1,6 @@
 # Ausübung bestimmter Befugnisse im Zusammenhang mit der Rheinregulierung
 
-Ordinance, first published BGBl. Nr. 357/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010645) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausuebung-bestimmter-befugnisse-im-zusammenhang.md)
+Ordinance, first published BGBl. Nr. 357/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010645) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausuebung-bestimmter-befugnisse-im-zusammenhang.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausuebung-bestimmter-befugnisse-im-zusammenhang.md)
 
 ## § 1 Ausübung bestimmter Befugnisse im Zusammenhang mit der Rheinregulierung
 § 1. Die Bundesregierung ermächtigt den Bundesminister für Land- und Forstwirtschaft, die ihr im Staatsvertrag zwischen der Republik Österreich und der Schweizerischen Eidgenossenschaft über die Regulierung des Rheines von der Illmündung bis zum Bodensee eingeräumten Befugnisse, mit Ausnahme der in Art. 23 Abs. 3 dieses Staatsvertrages umschriebenen, an ihrer Stelle auszuüben.

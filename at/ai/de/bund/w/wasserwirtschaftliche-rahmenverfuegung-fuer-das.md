@@ -1,6 +1,6 @@
 # Wasserwirtschaftliche Rahmenverfügung für das Einzugsgebiet des Hainbaches
 
-Ordinance, first published BGBl. Nr. 299/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010344) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wasserwirtschaftliche-rahmenverfuegung-fuer-das.md)
+Ordinance, first published BGBl. Nr. 299/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010344) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wasserwirtschaftliche-rahmenverfuegung-fuer-das.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wasserwirtschaftliche-rahmenverfuegung-fuer-das.md)
 
 ## § 1 Wasserwirtschaftliche Rahmenverfügung für das Einzugsgebiet des Hainbaches
 § 1. Im Einzugsgebiet des Hainbaches ist nach den Grundsätzen einer modernen Wasserwirtschaft unter Berücksichtigung der §§ 2 bis 4 dieser Verordnung ein ausgeglichener Wasserhaushalt herzustellen und beizubehalten.

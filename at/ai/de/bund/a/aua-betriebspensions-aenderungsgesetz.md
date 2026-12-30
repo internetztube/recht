@@ -1,6 +1,6 @@
 # AUA-Betriebspensions-Änderungsgesetz
 
-Federal act, first published BGBl. I Nr. 155/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012456) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aua-betriebspensions-aenderungsgesetz.md)
+Federal act, first published BGBl. I Nr. 155/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012456) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aua-betriebspensions-aenderungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aua-betriebspensions-aenderungsgesetz.md)
 
 ## § 1 AUA-Betriebspensions-Änderungsgesetz
 **Geltungsbereich**

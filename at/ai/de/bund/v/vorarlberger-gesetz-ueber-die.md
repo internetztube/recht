@@ -1,6 +1,6 @@
 # Vorarlberger Gesetz über die Gemeindevermittlungsämter
 
-Federal act, first published LGBlVbg. Nr. 158/1909. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010845) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorarlberger-gesetz-ueber-die.md)
+Federal act, first published LGBlVbg. Nr. 158/1909. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010845) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorarlberger-gesetz-ueber-die.md)
 
 ## § 0 Vorarlberger Gesetz über die Gemeindevermittlungsämter
 *No text in this corpus, open it in RIS.*

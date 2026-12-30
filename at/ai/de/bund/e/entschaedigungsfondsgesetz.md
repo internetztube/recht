@@ -1,6 +1,6 @@
 # Entschädigungsfondsgesetz
 
-Federal act, first published BGBl. I Nr. 12/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001181) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entschaedigungsfondsgesetz.md)
+Federal act, first published BGBl. I Nr. 12/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001181) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entschaedigungsfondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entschaedigungsfondsgesetz.md)
 
 Open the part you need:
 

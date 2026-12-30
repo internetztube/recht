@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstelle Puchwerk im Bereich der Stadt Graz
 
-Ordinance, first published BGBl. Nr. 710/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012004) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-puchwerk.md)
+Ordinance, first published BGBl. Nr. 710/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012004) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-puchwerk.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-anschlussstelle-puchwerk.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn – Anschlußstelle Puchwerk im Bereich der Stadt Graz
 Die Anschlußstelle Puchwerk der A 2 Süd Autobahn wird im Bereich der Stadt Graz wie folgt bestimmt:

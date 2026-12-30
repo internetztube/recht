@@ -1,6 +1,6 @@
 # ASOR-Durchführungsgesetz
 
-Federal act, first published BGBl. Nr. 521/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011667) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/asor-durchfuehrungsgesetz.md)
+Federal act, first published BGBl. Nr. 521/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011667) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/asor-durchfuehrungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/asor-durchfuehrungsgesetz.md)
 
 ## § 1 ASOR-Durchführungsgesetz
 **Abschnitt 1**

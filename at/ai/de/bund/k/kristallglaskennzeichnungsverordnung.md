@@ -1,6 +1,6 @@
 # Kristallglaskennzeichnungsverordnung
 
-Ordinance, first published BGBl. Nr. 89/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003388) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kristallglaskennzeichnungsverordnung.md)
+Ordinance, first published BGBl. Nr. 89/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003388) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kristallglaskennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kristallglaskennzeichnungsverordnung.md)
 
 ## § 1 Kristallglaskennzeichnungsverordnung
 § 1. (1) Diese Verordnung ist anzuwenden auf Glaswaren, die bei Tisch, in der Küche, für Toilettezwecke, im Büro, zur Ausschmückung von Wohnungen und zu ähnlichen Zwecken verwendet werden, sofern es sich bei den vorgenannten Waren nicht um Glasperlen, Nachahmungen von echten Perlen, Edelsteinen oder Schmucksteinen und ähnliche Glaskurzwaren, Würfel, Steinchen, Plättchen, Bruch und Splitter aus Glas für Mosaike und ähnliche Zierzwecke, Erzeugnisse aus Glaskurzwaren sowie Galanteriewaren aus lampengeblasenem (gesponnenem) Glas sowie Glasaugen (auch für Spielzeug), ausgenommen Prothesen, handelt.

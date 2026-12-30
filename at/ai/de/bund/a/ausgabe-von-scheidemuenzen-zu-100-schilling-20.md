@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „20 Jahre Staatsvertrag“
 
-Federal act, first published BGBl. Nr. 256/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004214) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-20.md)
+Federal act, first published BGBl. Nr. 256/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004214) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-20.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-20.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „20 Jahre Staatsvertrag“
 § 1. Anläßlich der 20. Wiederkehr des Tages, an dem der Staatsvertrag unterzeichnet wurde, werden ab dem 15. Mai 1975 Scheidemünzen zu 100 Schilling ausgegeben.

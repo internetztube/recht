@@ -1,6 +1,6 @@
 # Lohnkontenverordnung 2006
 
-Ordinance, first published BGBl. II Nr. 256/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004237) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lohnkontenverordnung-2006.md)
+Ordinance, first published BGBl. II Nr. 256/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004237) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lohnkontenverordnung-2006.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lohnkontenverordnung-2006.md)
 
 ## § 1 Lohnkontenverordnung 2006
 § 1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:

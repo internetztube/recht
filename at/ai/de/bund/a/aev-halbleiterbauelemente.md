@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von Halbleitern, Gleichrichtern und Fotozellen (AEV Halbleiterbauelemente)
 
-Ordinance, first published BGBl. II Nr. 213/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000780) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-halbleiterbauelemente.md)
+Ordinance, first published BGBl. II Nr. 213/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000780) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-halbleiterbauelemente.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-halbleiterbauelemente.md)
 
 ## § 1 AEV Halbleiterbauelemente
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionsbegrenzungen vorzuschreiben.

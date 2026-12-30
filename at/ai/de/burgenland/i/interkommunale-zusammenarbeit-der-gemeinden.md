@@ -1,6 +1,6 @@
 # Interkommunale Zusammenarbeit der Gemeinden (INTERKOMMUNALE-ZUSAMMENARBEIT-DER-GEMEINDEN)
 
-State law, first published LGBl. Nr. 58/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001186) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/i/interkommunale-zusammenarbeit-der-gemeinden.md)
+State law, first published LGBl. Nr. 58/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001186) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/i/interkommunale-zusammenarbeit-der-gemeinden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/i/interkommunale-zusammenarbeit-der-gemeinden.md)
 
 ## § 1 INTERKOMMUNALE-ZUSAMMENARBEIT-DER-GEMEINDEN
 **§ 1**

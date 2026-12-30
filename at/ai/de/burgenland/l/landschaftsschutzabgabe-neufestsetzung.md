@@ -1,6 +1,6 @@
 # Landschaftsschutzabgabe, Neufestsetzung (LANDSCHAFTSSCHUTZABGABE-NEUFESTSETZUNG)
 
-State law, first published LGBl. Nr. 100/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001394) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzabgabe-neufestsetzung.md)
+State law, first published LGBl. Nr. 100/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001394) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzabgabe-neufestsetzung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzabgabe-neufestsetzung.md)
 
 ## § 1 LANDSCHAFTSSCHUTZABGABE-NEUFESTSETZUNG
 **§ 1**

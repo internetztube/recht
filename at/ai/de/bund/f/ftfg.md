@@ -1,6 +1,6 @@
 # Forschungs- und Technologieförderungsgesetz (FTFG)
 
-Federal act, first published BGBl. Nr. 434/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009523) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/ftfg.md)
+Federal act, first published BGBl. Nr. 434/1982. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009523) · [earlier versions (25)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/ftfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/ftfg.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Milchtechnologie-Verordnung
 
-Ordinance, first published BGBl. II Nr. 70/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002474) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/milchtechnologie-verordnung.md)
+Ordinance, first published BGBl. II Nr. 70/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002474) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/milchtechnologie-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/milchtechnologie-verordnung.md)
 
 ## § 1 Milchtechnologie-Verordnung
 **Zugangsvoraussetzungen**

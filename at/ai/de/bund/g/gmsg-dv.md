@@ -1,6 +1,6 @@
 # Durchführung des Gemeinsamen Meldestandard-Gesetzes (GMSG-DV)
 
-Ordinance, first published BGBl. II Nr. 439/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009411) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gmsg-dv.md)
+Ordinance, first published BGBl. II Nr. 439/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009411) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gmsg-dv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gmsg-dv.md)
 
 ## § 1 GMSG-DV
 § 1. Unbeschadet der bereits von § 62 Z 1, 2, 4 oder 5 GMSG erfassten Fälle sind von der Meldepflicht ausgenommen:

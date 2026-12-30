@@ -1,6 +1,6 @@
 # 1000 S - Bundesgoldmünze
 
-Federal act, first published BGBl. Nr. 450/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004229) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1000-s-bundesgoldmuenze.md)
+Federal act, first published BGBl. Nr. 450/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004229) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1000-s-bundesgoldmuenze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1000-s-bundesgoldmuenze.md)
 
 ## § 1 1000 S - Bundesgoldmünze
 § 1. Aus Anlaß des Gedenkjahres „1000 Jahre Einsetzung der Babenberger in Österreich“ werden ab 22. Oktober 1976 Scheidemünzen zu 1000 Schilling ausgegeben.

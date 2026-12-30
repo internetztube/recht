@@ -1,6 +1,6 @@
 # Technische Unterwegskontrollen-Verordnung (TUK-V)
 
-Ordinance, first published BGBl. II Nr. 206/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010279) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tuk-v.md)
+Ordinance, first published BGBl. II Nr. 206/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010279) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tuk-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tuk-v.md)
 
 ## § 1 TUK-V
 **Aufgabenübertragung**

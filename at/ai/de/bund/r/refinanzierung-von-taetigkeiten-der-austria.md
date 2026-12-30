@@ -1,6 +1,6 @@
 # Refinanzierung von Tätigkeiten der Austria Wirtschaftsservice GesmbH
 
-Federal act, first published BGBl. I Nr. 137/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006071) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/refinanzierung-von-taetigkeiten-der-austria.md)
+Federal act, first published BGBl. I Nr. 137/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006071) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/refinanzierung-von-taetigkeiten-der-austria.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/refinanzierung-von-taetigkeiten-der-austria.md)
 
 ## § 1 Refinanzierung von Tätigkeiten der Austria Wirtschaftsservice GesmbH
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, namens des Bundes gemäß § 66 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung Bürgschaften oder Garantien für von der Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung gemäß § 2 Abs. 2 lit. j Austria Wirtschaftsservice-Gesetz, BGBl. I Nr. 130/2002 in der jeweils geltenden Fassung durchzuführende Kreditoperationen zu übernehmen.

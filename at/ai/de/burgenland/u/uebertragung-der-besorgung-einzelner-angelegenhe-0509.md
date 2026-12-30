@@ -1,6 +1,6 @@
 # Übertragung der Besorgung einzelner Angelegenheiten des eigenen Wirkungsbereiches einzelner Gemeinden auf die Landesregierung (UEBERTRAGUNG-DER-BESORGUNG-EINZELNER-ANGELEGENHE-0509)
 
-State law, first published LGBl. Nr. 20/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000509) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-der-besorgung-einzelner-angelegenhe-0509.md)
+State law, first published LGBl. Nr. 20/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000509) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-der-besorgung-einzelner-angelegenhe-0509.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-der-besorgung-einzelner-angelegenhe-0509.md)
 
 ## § 1 UEBERTRAGUNG-DER-BESORGUNG-EINZELNER-ANGELEGENHE-0509
 **§ 1**

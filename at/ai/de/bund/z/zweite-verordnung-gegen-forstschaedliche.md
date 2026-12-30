@@ -1,6 +1,6 @@
 # Zweite Verordnung gegen forstschädliche Luftverunreinigungen
 
-Ordinance, first published BGBl. Nr. 199/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010456) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zweite-verordnung-gegen-forstschaedliche.md)
+Ordinance, first published BGBl. Nr. 199/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010456) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zweite-verordnung-gegen-forstschaedliche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zweite-verordnung-gegen-forstschaedliche.md)
 
 Open the part you need:
 

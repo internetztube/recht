@@ -1,6 +1,6 @@
 # Repräsentative Einrichtungen im Sinne des Kunstförderungsbeitragsgesetzes 1981
 
-Ordinance, first published BGBl. Nr. 53/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009533) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/repraesentative-einrichtungen-im-sinne-des.md)
+Ordinance, first published BGBl. Nr. 53/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009533) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/repraesentative-einrichtungen-im-sinne-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/repraesentative-einrichtungen-im-sinne-des.md)
 
 ## Art. 1 Repräsentative Einrichtungen im Sinne des Kunstförderungsbeitragsgesetzes 1981
 Folgende Einrichtungen bzw. Organisationen sind im Hinblick auf ihre Aufgaben, Zielsetzungen und Mitglieder für die Bereiche der Künste als repräsentativ im Sinne des § 2 Abs. 2 Z 7 des Kunstförderungsbeitragsgesetzes 1981 anzusehen:

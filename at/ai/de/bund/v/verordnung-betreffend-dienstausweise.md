@@ -1,6 +1,6 @@
 # Verordnung betreffend Dienstausweise
 
-Ordinance, first published BGBl. II Nr. 11/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004531) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-betreffend-dienstausweise.md)
+Ordinance, first published BGBl. II Nr. 11/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004531) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-betreffend-dienstausweise.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-betreffend-dienstausweise.md)
 
 ## § 1 Verordnung betreffend Dienstausweise
 **Anwendungsbereich**

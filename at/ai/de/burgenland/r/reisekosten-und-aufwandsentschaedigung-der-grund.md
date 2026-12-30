@@ -1,6 +1,6 @@
 # Reisekosten und Aufwandsentschädigung der Grundverkehrskommission (REISEKOSTEN-UND-AUFWANDSENTSCHAEDIGUNG-DER-GRUND)
 
-State law, first published LGBl. Nr. 37/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000117) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/r/reisekosten-und-aufwandsentschaedigung-der-grund.md)
+State law, first published LGBl. Nr. 37/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000117) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/r/reisekosten-und-aufwandsentschaedigung-der-grund.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/r/reisekosten-und-aufwandsentschaedigung-der-grund.md)
 
 ## § 1 REISEKOSTEN-UND-AUFWANDSENTSCHAEDIGUNG-DER-GRUND
 **§ 1**

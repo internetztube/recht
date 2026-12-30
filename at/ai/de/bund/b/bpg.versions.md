@@ -1,0 +1,46 @@
+# Betriebspensionsgesetz: earlier versions
+
+[BPG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bpg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007036&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-10-17 (BGBl. I Nr. 88/2026): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/1564e7f126e31d26465020b74efad3c865abad4b/at/law/de/bund/b/bpg.md)
+- from 2026-01-01 (BGBl. I Nr. 47/2025): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/26ead08e97fc7cb705dd23f0118faa87aa1cb122/at/law/de/bund/b/bpg.md)
+- from 2025-07-25 (BGBl. I Nr. 47/2025): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/75fc8982f506eea9950ffa33f9c617d026509706/at/law/de/bund/b/bpg.md)
+- from 2018-12-23 (BGBl. I Nr. 100/2018): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/81f7eeeb10e775701f8beced1c6f7afa4febb687/at/law/de/bund/b/bpg.md)
+- from 2018-08-15 (BGBl. I Nr. 54/2018): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/3792b06b4adcc65534f914846d86397f25407755/at/law/de/bund/b/bpg.md)
+- from 2018-05-21 (BGBl. I Nr. 54/2018): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/92b221362977198c2d2a6c19ea0689adfe5e8b24/at/law/de/bund/b/bpg.md)
+- from 2016-06-14 (BGBl. I Nr. 44/2016): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/df57e797c1690bb3de74de391d47cd56a3f53508/at/law/de/bund/b/bpg.md)
+- from 2016-01-01 (BGBl. I Nr. 152/2015): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/8ac7f7220305d157986fba00fefb9ff6b942c7d6/at/law/de/bund/b/bpg.md)
+- from 2016-01-01 (BGBl. I Nr. 34/2015): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/10df58d610ea0a2e28f0e2a9e211cd32498140d9/at/law/de/bund/b/bpg.md)
+- from 2015-12-29 (BGBl. I Nr. 152/2015): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/f565bce3b6fb6086f4dbee491b84eb0bbcbb75bc/at/law/de/bund/b/bpg.md)
+- from 2015-02-21 (BGBl. I Nr. 34/2015): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/dd73550f06fd839071c391fddaa855a69b453541/at/law/de/bund/b/bpg.md)
+- from 2014-01-01 (BGBl. I Nr. 138/2013): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/27f2e6e01ba8cb48fed80d8ab651c9d8e2e291f5/at/law/de/bund/b/bpg.md)
+- from 2013-07-31 (BGBl. I Nr. 138/2013): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/16b768b6273635822795bf4eb3f9fe2f1b12dfc9/at/law/de/bund/b/bpg.md)
+- from 2013-07-01 (BGBl. I Nr. 67/2013): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/eedff177ed4b8b160011e5e4566a6441d8ce677d/at/law/de/bund/b/bpg.md)
+- from 2013-04-18 (BGBl. I Nr. 67/2013): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/ca567bc033498a090357a90f9bd12c4a5f2f0cd6/at/law/de/bund/b/bpg.md)
+- from 2013-01-01 (text as recorded by the source): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/29f7a196804ed48872e1f468a305ce357649273e/at/law/de/bund/b/bpg.md)
+- from 2013-01-01 (BGBl. I Nr. 54/2012): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/26ac9d7216a7a32abf22de31b3569d27a031c5f8/at/law/de/bund/b/bpg.md)
+- from 2012-06-15 (BGBl. I Nr. 54/2012): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/ca6364a3255acfe75eab7275726645fffe7889b2/at/law/de/bund/b/bpg.md)
+- from 2010-08-01 (BGBl. I Nr. 58/2010): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/1c3a6ac31cefe6ef105ba87a9c302ed11b43cf8e/at/law/de/bund/b/bpg.md)
+- from 2010-07-28 (BGBl. I Nr. 58/2010): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/3e8b9e1557d24142a2e1a2e6950729d8efcbc1f5/at/law/de/bund/b/bpg.md)
+- from 2010-07-01 (BGBl. I Nr. 29/2010): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/718d3d036940ada32d4b86ef2627a5e1e403d981/at/law/de/bund/b/bpg.md)
+- from 2009-04-01 (BGBl. I Nr. 22/2009): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/bc0a98a61a14ba0d24e60cafcc650005d03d8184/at/law/de/bund/b/bpg.md)
+- from 2009-03-26 (BGBl. I Nr. 22/2009): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/6fbfa8610ee4839e1efaf930b1f3d302f41aea76/at/law/de/bund/b/bpg.md)
+- from 2008-07-01 (BGBl. I Nr. 82/2008): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/673ea6d2648dc38b5cf3dff583ab6d4210cea893/at/law/de/bund/b/bpg.md)
+- from 2008-06-27 (BGBl. I Nr. 82/2008): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/fe4d32d938f40d5ed7fc25b9bd18895f08f0fa99/at/law/de/bund/b/bpg.md)
+- from 2005-09-23 (BGBl. I Nr. 8/2005): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/1117d9817978423734136a2686e29bec4316e03c/at/law/de/bund/b/bpg.md)
+- from 2005-02-16 (BGBl. I Nr. 8/2005): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/adc234b7348109e4defff9593222042d11586388/at/law/de/bund/b/bpg.md)
+- from 2002-03-30 (BGBl. I Nr. 51/2002): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/76b9ad0ecf80f39ae41cb8d8ffe3c051a27e86fe/at/law/de/bund/b/bpg.md)
+- from 2002-01-01 (BGBl. I Nr. 51/2002): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/e0d7396f3877d2d46313e377e1cdce38a09decbf/at/law/de/bund/b/bpg.md)
+- from 1998-01-01 (BGBl. I Nr. 139/1997): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/4cf60b69ced18e6036e681bb0e119ad8083dd322/at/law/de/bund/b/bpg.md)
+- from 1997-12-30 (BGBl. I Nr. 139/1997): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/a647b48855f5ef5545ac37aedc668dc2431726a1/at/law/de/bund/b/bpg.md)
+- from 1997-01-01 (BGBl. Nr. 754/1996): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/55451a976cff76d254b2d355664e254937aebfa0/at/law/de/bund/b/bpg.md)
+- from 1996-12-31 (BGBl. Nr. 754/1996): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/d1d67df5cb73123ee8ccb3e34bf2a7a58315cca2/at/law/de/bund/b/bpg.md)
+- from 1994-01-01 (BGBl. Nr. 532/1993): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/4d73f61950565983561c8cf38b53a5deef4e6fae/at/law/de/bund/b/bpg.md)
+- from 1993-07-01 (BGBl. Nr. 335/1993): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/6dc87172a6814158a279a50fa96179eb56135001/at/law/de/bund/b/bpg.md)
+- from 1993-05-27 (BGBl. Nr. 335/1993): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/7761da0096f0df6422f653ad150c1c24336828dd/at/law/de/bund/b/bpg.md)
+- from 1990-07-01 (BGBl. Nr. 282/1990): [BPG as it stood](https://raw.githubusercontent.com/internetztube/recht/c1f69bd3430023f470237057a041551714e07c73/at/law/de/bund/b/bpg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

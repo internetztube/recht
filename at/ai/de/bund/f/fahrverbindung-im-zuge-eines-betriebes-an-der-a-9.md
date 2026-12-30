@@ -1,6 +1,6 @@
 # Fahrverbindung im Zuge eines Betriebes an der A 9 Pyhrn Autobahn
 
-Ordinance, first published BGBl. Nr. 838/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012445) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrverbindung-im-zuge-eines-betriebes-an-der-a-9.md)
+Ordinance, first published BGBl. Nr. 838/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012445) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrverbindung-im-zuge-eines-betriebes-an-der-a-9.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrverbindung-im-zuge-eines-betriebes-an-der-a-9.md)
 
 ## Art. 1 Fahrverbindung im Zuge eines Betriebes an der A 9 Pyhrn Autobahn
 Der Straßenverlauf einer Fahrverbindung im Zuge des Betriebes „Kammern“ an der A 9 Pyhrn Autobahn wird im Bereich der Gemeinde Kammern im Liesingtal wie folgt bestimmt:

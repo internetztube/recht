@@ -1,6 +1,6 @@
 # Landes-Verfassungsgesetz (L-VG)
 
-State law, first published LGBl. Nr. 42/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000141) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/l-vg.md)
+State law, first published LGBl. Nr. 42/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000141) · [earlier versions (28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-vg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/l-vg.md)
 
 Open the part you need:
 

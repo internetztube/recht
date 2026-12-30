@@ -1,6 +1,6 @@
 # ATP-Durchführungsgesetz
 
-Federal act, first published BGBl. Nr. 82/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012052) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/atp-durchfuehrungsgesetz.md)
+Federal act, first published BGBl. Nr. 82/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012052) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/atp-durchfuehrungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/atp-durchfuehrungsgesetz.md)
 
 ## § 1 ATP-Durchführungsgesetz
 **Abschnitt I**

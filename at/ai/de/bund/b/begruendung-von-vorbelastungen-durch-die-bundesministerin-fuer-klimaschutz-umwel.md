@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Begründung von Vorbelastungen durch die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begruendung-von-vorbelastungen-durch-die.md) (3 provisions)
 
-Federal act, first published BGBl. I Nr. 69/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012637) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/begruendung-von-vorbelastungen-durch-die-bundesministerin-fuer-klimaschutz-umwel.md)
+Federal act, first published BGBl. I Nr. 69/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012637) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begruendung-von-vorbelastungen-durch-die-bundesministerin-fuer-klimaschutz-umwel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/begruendung-von-vorbelastungen-durch-die-bundesministerin-fuer-klimaschutz-umwel.md)
 
 **Enacted changes:** § 1 (until 2041-12-31), § 2 (until 2041-12-31), § 3 (until 2041-12-31)
 

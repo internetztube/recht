@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Aufbereitung, Veredelung und Weiterverarbeitung von Steinsalz und von allen anderen mit diesem vorkommenden Salzen (AEV Salzherstellung)
 
-Ordinance, first published BGBl. II Nr. 43/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001766) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-salzherstellung.md)
+Ordinance, first published BGBl. II Nr. 43/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001766) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-salzherstellung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-salzherstellung.md)
 
 ## § 1 AEV Salzherstellung
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 in ein Fließgewässer sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Mutterlauge aus der Siedesalzgewinnung darf nur soweit eingeleitet werden, als es für die darin enthaltenen Reststoffe keine sonstige ordnungsgemäße, schadlose und mit nicht unverhältnismäßigem Aufwand (§ 21a Abs. 3 lit. a WRG 1959) verbundene Möglichkeit der Verwertung oder Beseitigung gibt. Abwasser aus Betrieben oder Anlagen gemäß Abs. 2 darf nicht in eine öffentliche Kanalisation eingeleitet werden.

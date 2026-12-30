@@ -1,6 +1,6 @@
 # Gutachterkommissionen zur Eignungserklärung von Unterrichtsmitteln
 
-Ordinance, first published BGBl. Nr. 348/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009918) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gutachterkommissionen-zur-eignungserklaerung-von.md)
+Ordinance, first published BGBl. Nr. 348/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009918) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gutachterkommissionen-zur-eignungserklaerung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gutachterkommissionen-zur-eignungserklaerung-von.md)
 
 Open the part you need:
 

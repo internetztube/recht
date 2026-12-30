@@ -1,6 +1,6 @@
 # Schülerbeihilfen-Valorisierungsverordnung 2025
 
-Ordinance, first published BGBl. II Nr. 181/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012951) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schuelerbeihilfen-valorisierungsverordnung-2025.md)
+Ordinance, first published BGBl. II Nr. 181/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012951) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schuelerbeihilfen-valorisierungsverordnung-2025.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schuelerbeihilfen-valorisierungsverordnung-2025.md)
 
 ## Art. 1 Schülerbeihilfen-Valorisierungsverordnung 2025
 Die Beträge gemäß § 4 Abs. 4, § 9 Abs. 1a, § 10 Abs. 1a, § 11 Abs. 2, § 11a Abs. 1, § 12 Abs. 2, 3, 5, 6, 8, 9 und 10 sowie § 20a des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455/1983, werden mit Wirksamkeit vom 1. September 2025 aufgrund des für dieses Jahr geltenden Anpassungsfaktors der §§ 108f des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, wie folgt festgesetzt:

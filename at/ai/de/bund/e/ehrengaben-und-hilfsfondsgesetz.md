@@ -1,6 +1,6 @@
 # Ehrengaben- und Hilfsfondsgesetz
 
-Federal act, first published BGBl. Nr. 197/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004549) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ehrengaben-und-hilfsfondsgesetz.md)
+Federal act, first published BGBl. Nr. 197/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004549) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ehrengaben-und-hilfsfondsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ehrengaben-und-hilfsfondsgesetz.md)
 
 ## § 1 Ehrengaben- und Hilfsfondsgesetz
 **ABSCHNITT I**

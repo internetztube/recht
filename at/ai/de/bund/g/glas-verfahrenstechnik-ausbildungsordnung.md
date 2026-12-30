@@ -1,6 +1,6 @@
 # Glas-Verfahrenstechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 137/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012921) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/glas-verfahrenstechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 137/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012921) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/glas-verfahrenstechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/glas-verfahrenstechnik-ausbildungsordnung.md)
 
 Open the part you need:
 

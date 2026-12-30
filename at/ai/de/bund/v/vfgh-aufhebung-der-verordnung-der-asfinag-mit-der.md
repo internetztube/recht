@@ -1,6 +1,6 @@
 # VfGH-Aufhebung der Verordnung der ASFINAG, mit der auf der A 12 Inntalautobahn in Fahrtrichtung Deutschland eine Geschwindigkeitsbeschränkung aufgrund des § 44b StVO verfügt wurde
 
-Notice, first published BGBl. II Nr. 48/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012179) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-der-verordnung-der-asfinag-mit-der.md)
+Notice, first published BGBl. II Nr. 48/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012179) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-der-verordnung-der-asfinag-mit-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-der-verordnung-der-asfinag-mit-der.md)
 
 ## Art. 1 VfGH-Aufhebung der Verordnung der ASFINAG, mit der auf der A 12 Inntalautobahn in Fahrtrichtung Deutschland eine Geschwindigkeitsbeschränkung aufgrund des § 44b StVO verfügt wurde
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 14. Dezember 2022, V 186/2022-14, der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zugestellt am 31. Jänner 2023, zu Recht erkannt:

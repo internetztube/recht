@@ -1,6 +1,6 @@
 # Bundesrechenzentrum GmbH (BRZ GmbH)
 
-Federal act, first published BGBl. Nr. 757/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001466) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/brz-gmbh.md)
+Federal act, first published BGBl. Nr. 757/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001466) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brz-gmbh.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/brz-gmbh.md)
 
 Open the part you need:
 

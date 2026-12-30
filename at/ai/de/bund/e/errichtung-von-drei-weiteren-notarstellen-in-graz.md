@@ -1,6 +1,6 @@
 # Errichtung von drei weiteren Notarstellen in Graz
 
-Ordinance, first published BGBl. II Nr. 16/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003668) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-von-drei-weiteren-notarstellen-in-graz.md)
+Ordinance, first published BGBl. II Nr. 16/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003668) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-von-drei-weiteren-notarstellen-in-graz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-von-drei-weiteren-notarstellen-in-graz.md)
 
 ## Art. 1 Errichtung von drei weiteren Notarstellen in Graz
 Im Sprengel des Landesgerichtes für Zivilrechtssachen Graz werden mit Wirksamkeit vom 1. Jänner 2000 drei weitere Notarstellen mit dem Amtssitz in Graz errichtet.

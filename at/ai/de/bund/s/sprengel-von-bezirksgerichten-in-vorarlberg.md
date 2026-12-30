@@ -1,6 +1,6 @@
 # Sprengel von Bezirksgerichten in Vorarlberg
 
-Ordinance, first published BGBl. Nr. 33/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000483) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sprengel-von-bezirksgerichten-in-vorarlberg.md)
+Ordinance, first published BGBl. Nr. 33/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000483) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprengel-von-bezirksgerichten-in-vorarlberg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sprengel-von-bezirksgerichten-in-vorarlberg.md)
 
 ## § 1 Sprengel von Bezirksgerichten in Vorarlberg
 § 1. Der Sprengel des Bezirksgerichtes Bezau umfaßt folgende Gemeinden:

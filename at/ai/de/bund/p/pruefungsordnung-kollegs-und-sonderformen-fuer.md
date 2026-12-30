@@ -1,6 +1,6 @@
 # Prüfungsordnung Kollegs und Sonderformen für Berufstätige an BMHS
 
-Ordinance, first published BGBl. II Nr. 36/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009802) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefungsordnung-kollegs-und-sonderformen-fuer.md)
+Ordinance, first published BGBl. II Nr. 36/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009802) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefungsordnung-kollegs-und-sonderformen-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefungsordnung-kollegs-und-sonderformen-fuer.md)
 
 Open the part you need:
 

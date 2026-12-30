@@ -1,6 +1,6 @@
 # Akademischer Grad „Master of Science (Climate Engineering)“, Universitätslehrgang „Klima-Engineering (MSc)“
 
-Ordinance, first published BGBl. II Nr. 136/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002566) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-science-climate.md)
+Ordinance, first published BGBl. II Nr. 136/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002566) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-science-climate.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-science-climate.md)
 
 ## § 1 Akademischer Grad „Master of Science (Climate Engineering)“, Universitätslehrgang „Klima-Engineering (MSc)“
 § 1. Die oder der Vorsitzende des Kollegiums der Donau-Universität Krems hat an die Absolventinnen und Absolventen des Universitätslehrganges „Klima-Engineering (MSc)“, der Donau-Universität Krems den akademischen Grad „Master of Science (Climate Engineering)“, abgekürzt „MSc“, zu verleihen.

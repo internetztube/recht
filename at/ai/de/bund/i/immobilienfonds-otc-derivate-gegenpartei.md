@@ -1,6 +1,6 @@
 # Immobilienfonds-OTC-Derivate-Gegenpartei-Verordnung
 
-Ordinance, first published BGBl. II Nr. 311/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005529) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/immobilienfonds-otc-derivate-gegenpartei.md)
+Ordinance, first published BGBl. II Nr. 311/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005529) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/immobilienfonds-otc-derivate-gegenpartei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/immobilienfonds-otc-derivate-gegenpartei.md)
 
 ## § 1 Immobilienfonds-OTC-Derivate-Gegenpartei-Verordnung
 § 1. Gegenpartei bei Geschäften mit OTC-Derivaten dürfen folgende einer Aufsicht unterliegende Institute sein:

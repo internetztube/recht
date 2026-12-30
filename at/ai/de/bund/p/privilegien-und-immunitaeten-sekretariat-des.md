@@ -1,6 +1,6 @@
 # Privilegien und Immunitäten - Sekretariat des Wassenaar Arrangements
 
-Ordinance, first published BGBl. Nr. 661/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/privilegien-und-immunitaeten-sekretariat-des.md)
+Ordinance, first published BGBl. Nr. 661/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001418) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/privilegien-und-immunitaeten-sekretariat-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/privilegien-und-immunitaeten-sekretariat-des.md)
 
 ## § 1 Privilegien und Immunitäten - Sekretariat des Wassenaar Arrangements
 § 1. Den ausländischen Delegationen, die am Informationsaustausch über den Export von konventionellen Waffen und doppelverwendungsfähigen Gütern und Technologien (Wassenaar Arrangement) teilnehmen, werden Privilegien und Immunitäten im gleichen Umfang eingeräumt, wie sie den Ständigen Vertretungen und ihren Mitgliedern bei den Vereinten Nationen in Wien auf Grund von bestehenden Verträgen eingeräumt werden.

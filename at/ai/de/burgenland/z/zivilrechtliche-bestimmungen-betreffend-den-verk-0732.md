@@ -1,6 +1,6 @@
 # Zivilrechtliche Bestimmungen betreffend den Verkehr mit Baugrundstücken, Änderung (ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK-0732)
 
-State law, first published LGBl. Nr. 41/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000732) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zivilrechtliche-bestimmungen-betreffend-den-verk-0732.md)
+State law, first published LGBl. Nr. 41/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000732) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zivilrechtliche-bestimmungen-betreffend-den-verk-0732.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zivilrechtliche-bestimmungen-betreffend-den-verk-0732.md)
 
 ## Art. 1 ZIVILRECHTLICHE-BESTIMMUNGEN-BETREFFEND-DEN-VERK-0732
 **Artikel I**

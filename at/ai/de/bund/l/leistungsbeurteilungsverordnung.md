@@ -1,6 +1,6 @@
 # Leistungsbeurteilungsverordnung
 
-Ordinance, first published BGBl. Nr. 371/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009375) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistungsbeurteilungsverordnung.md)
+Ordinance, first published BGBl. Nr. 371/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009375) · [earlier versions (25)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistungsbeurteilungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistungsbeurteilungsverordnung.md)
 
 Open the part you need:
 

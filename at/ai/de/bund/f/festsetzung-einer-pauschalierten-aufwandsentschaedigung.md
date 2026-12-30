@@ -1,6 +1,6 @@
 # Festsetzung einer pauschalierten Aufwandsentschädigung
 
-Ordinance, first published BGBl. Nr. 209/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008302) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-einer-pauschalierten-aufwandsentschaedigung.md)
+Ordinance, first published BGBl. Nr. 209/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008302) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-einer-pauschalierten-aufwandsentschaedigung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-einer-pauschalierten-aufwandsentschaedigung.md)
 
 ## § 1 Festsetzung einer pauschalierten Aufwandsentschädigung
 § 1. Den Beamten des rechtskundigen Dienstes bei den Landespolizeidirektionen gebührt für jede dienstliche Tätigkeit während der Nachtstunden (22.00 bis 06.00 Uhr) eine Aufwandsentschädigung.

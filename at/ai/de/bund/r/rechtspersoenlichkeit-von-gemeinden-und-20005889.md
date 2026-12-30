@@ -1,6 +1,6 @@
 # Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Namensänderungen derselben
 
-Notice, first published BGBl. II Nr. 251/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005889) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20005889.md)
+Notice, first published BGBl. II Nr. 251/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005889) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20005889.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rechtspersoenlichkeit-von-gemeinden-und-20005889.md)
 
 ## Art. 1 Rechtspersönlichkeit von Gemeinden und Einrichtungen der Evangelischen Kirche sowie Namensänderungen derselben
 - 1. Die „Vienna Community Church – VCC“ mit Sitz in 1010 Wien, Dorotheergasse 16, wurde mit Wirkung vom 22. Februar 2007 als Personalgemeinde der Evangelischen Kirche A.u.H.B. errichtet. Gemäß § 4 Abs. 1 leg.cit. genießt sie die Stellung einer Körperschaft des öffentlichen Rechts.

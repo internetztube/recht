@@ -1,6 +1,6 @@
 # Verlängerung der Finanzausgleichsperiode bis Ende des Jahres 2023 (VERLAENGERUNG-DER-FINANZAUSGLEICHSPERIODE-BIS-EN)
 
-State law, first published LGBl. Nr. 106/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001396) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlaengerung-der-finanzausgleichsperiode-bis-en.md)
+State law, first published LGBl. Nr. 106/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001396) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlaengerung-der-finanzausgleichsperiode-bis-en.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlaengerung-der-finanzausgleichsperiode-bis-en.md)
 
 ## Art. 1 VERLAENGERUNG-DER-FINANZAUSGLEICHSPERIODE-BIS-EN
 **Abschnitt I**

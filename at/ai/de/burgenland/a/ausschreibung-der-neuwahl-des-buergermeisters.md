@@ -1,6 +1,6 @@
 # Ausschreibung der Neuwahl des Bürgermeisters von Bad Tatzmannsdorf (AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS)
 
-State law, first published LGBl. Nr. 11/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000522) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters.md)
+State law, first published LGBl. Nr. 11/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000522) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausschreibung-der-neuwahl-des-buergermeisters.md)
 
 ## § 1 AUSSCHREIBUNG-DER-NEUWAHL-DES-BUERGERMEISTERS
 § 1

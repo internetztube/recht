@@ -1,6 +1,6 @@
 # Bundes-Umgebungslärmschutzgesetz (Bundes-LärmG)
 
-Federal act, first published BGBl. I Nr. 60/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004158) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-laermg.md)
+Federal act, first published BGBl. I Nr. 60/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004158) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-laermg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-laermg.md)
 
 Open the part you need:
 

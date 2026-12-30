@@ -1,6 +1,6 @@
 # Auflassung der Notarstelle Althofen
 
-Ordinance, first published BGBl. Nr. 134/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010387) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auflassung-der-notarstelle-althofen.md)
+Ordinance, first published BGBl. Nr. 134/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010387) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auflassung-der-notarstelle-althofen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auflassung-der-notarstelle-althofen.md)
 
 ## Art. 1 Auflassung der Notarstelle Althofen
 Im Sprengel des Landesgerichtes Klagenfurt wird mit Ablauf des 31. Mai 1962 die Notarstelle Althofen aufgelassen.

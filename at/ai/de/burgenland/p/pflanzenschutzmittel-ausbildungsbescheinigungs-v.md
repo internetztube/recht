@@ -1,6 +1,6 @@
 # Burgenländische Pflanzenschutzmittel-Ausbildungsbescheinigungs-Verordnung 2015 (PFLANZENSCHUTZMITTEL-AUSBILDUNGSBESCHEINIGUNGS-V)
 
-State law, first published LGBl. Nr. 2/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001014) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/pflanzenschutzmittel-ausbildungsbescheinigungs-v.md)
+State law, first published LGBl. Nr. 2/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001014) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/pflanzenschutzmittel-ausbildungsbescheinigungs-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/pflanzenschutzmittel-ausbildungsbescheinigungs-v.md)
 
 ## § 1 PFLANZENSCHUTZMITTEL-AUSBILDUNGSBESCHEINIGUNGS-V
 **§ 1**

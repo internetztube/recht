@@ -1,6 +1,6 @@
 # Kasein-Verordnung 2008
 
-Ordinance, first published BGBl. II Nr. 305/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005962) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kasein-verordnung-2008.md)
+Ordinance, first published BGBl. II Nr. 305/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005962) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kasein-verordnung-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kasein-verordnung-2008.md)
 
 ## § 1 Kasein-Verordnung 2008
 **1. Abschnitt**

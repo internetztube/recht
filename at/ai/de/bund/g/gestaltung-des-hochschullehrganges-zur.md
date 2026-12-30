@@ -1,6 +1,6 @@
 # Gestaltung des Hochschullehrganges zur hochschulischen Nachqualifizierung
 
-Ordinance, first published BGBl. II Nr. 447/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008137) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gestaltung-des-hochschullehrganges-zur.md)
+Ordinance, first published BGBl. II Nr. 447/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008137) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gestaltung-des-hochschullehrganges-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gestaltung-des-hochschullehrganges-zur.md)
 
 ## § 1 Gestaltung des Hochschullehrganges zur hochschulischen Nachqualifizierung
 **Geltungs- und Regelungsbereich**

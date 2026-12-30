@@ -1,6 +1,6 @@
 # Name und Emblem der Europäischen Arzneimittel - Agentur
 
-Notice, first published BGBl. II Nr. 49/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007165) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-und-emblem-der-europaeischen-arzneimittel.md)
+Notice, first published BGBl. II Nr. 49/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007165) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-und-emblem-der-europaeischen-arzneimittel.md)
 
 ## § 0 Name und Emblem der Europäischen Arzneimittel - Agentur
 *No text in this corpus, open it in RIS.*

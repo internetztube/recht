@@ -1,6 +1,6 @@
 # Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 
-Ordinance, first published BGBl. II Nr. 56/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005069) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beihilfen-und-ausgleichsprozentsaetze-im-rahmen.md)
+Ordinance, first published BGBl. II Nr. 56/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005069) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beihilfen-und-ausgleichsprozentsaetze-im-rahmen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beihilfen-und-ausgleichsprozentsaetze-im-rahmen.md)
 
 ## § 2 Beihilfen- und Ausgleichsprozentsätze im Rahmen des Gesundheits- und Sozialbereich-Beihilfengesetzes
 § 2. (1) Die Ausgleichssätze für die in § 3 Abs. 1 Gesundheits- und Sozialbereich-Beihilfengesetz genannten Gruppen betragen für die folgenden Fachärzte:

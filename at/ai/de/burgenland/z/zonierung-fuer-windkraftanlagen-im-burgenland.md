@@ -1,6 +1,6 @@
 # Zonierung für Windkraftanlagen im Burgenland (ZONIERUNG-FUER-WINDKRAFTANLAGEN-IM-BURGENLAND)
 
-State law, first published LGBl. Nr. 9/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001399) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zonierung-fuer-windkraftanlagen-im-burgenland.md)
+State law, first published LGBl. Nr. 9/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001399) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zonierung-fuer-windkraftanlagen-im-burgenland.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zonierung-fuer-windkraftanlagen-im-burgenland.md)
 
 ## § 1 ZONIERUNG-FUER-WINDKRAFTANLAGEN-IM-BURGENLAND
 § 1

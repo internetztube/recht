@@ -1,6 +1,6 @@
 # Gleichwertigkeit polnischer Reifezeugnisse
 
-Ordinance, first published BGBl. Nr. 292/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009721) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichwertigkeit-polnischer-reifezeugnisse.md)
+Ordinance, first published BGBl. Nr. 292/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009721) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichwertigkeit-polnischer-reifezeugnisse.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichwertigkeit-polnischer-reifezeugnisse.md)
 
 ## § 1 Gleichwertigkeit polnischer Reifezeugnisse
 § 1. (1) Für die Zulassung in Österreich zu Studien an Universitäten sowie für die Aufnahme zu jenen Studien an Hochschulen künstlerischer Richtung, für die ein Reifezeugnis Aufnahmsvoraussetzung ist, werden die in Polen ausgestellten Zeugnisse als gleichwertig anerkannt.

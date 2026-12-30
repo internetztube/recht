@@ -1,6 +1,6 @@
 # Frauenförderungsplan des Bundesministeriums für Justiz für den Zeitraum bis 31. Dezember 2030
 
-Ordinance, first published BGBl. II Nr. 54/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013119) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/frauenfoerderungsplan-des-bundesministeriums-fuer-justiz-fuer-den-zeitraum-bis-3.md)
+Ordinance, first published BGBl. II Nr. 54/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013119) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/frauenfoerderungsplan-des-bundesministeriums-fuer-justiz-fuer-den-zeitraum-bis-3.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/frauenfoerderungsplan-des-bundesministeriums-fuer-justiz-fuer-den-zeitraum-bis-3.md)
 
 Open the part you need:
 

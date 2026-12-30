@@ -1,6 +1,6 @@
 # Grundsätze für land- und forstwirtschaftliche Fachschulen
 
-Federal act, first published BGBl. Nr. 320/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009406) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundsaetze-fuer-land-und-forstwirtschaftliche.md)
+Federal act, first published BGBl. Nr. 320/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009406) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundsaetze-fuer-land-und-forstwirtschaftliche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundsaetze-fuer-land-und-forstwirtschaftliche.md)
 
 ## Art. 1 Grundsätze für land- und forstwirtschaftliche Fachschulen
 **Artikel I**

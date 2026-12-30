@@ -1,6 +1,6 @@
 # Schutz der Bundesbediensteten bei Bildschirmarbeit (B-BS-V)
 
-Ordinance, first published BGBl. II Nr. 453/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000241) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-bs-v.md)
+Ordinance, first published BGBl. II Nr. 453/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000241) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-bs-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-bs-v.md)
 
 ## § 1 B-BS-V
 **Anwendung von Bestimmungen der BS-V**
@@ -12,8 +12,8 @@ Ordinance, first published BGBl. II Nr. 453/1999. [in force today (official)](ht
 (2) Verweise auf die BS-V beziehen sich auf die in Abs. 1 angeführte Fassung.
 Version since 1999-12-04, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40002171)
 Decisions (2 of 2):
-- [VwGH 2009/12/0174](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/09/JWT_2009120174_20120904X00.md) 2012-09-04: … erordnung der Bundesregierung in Verbindung mit der Bildschirmarbeitsverordnung der Bundesministerin für Arbeit, Gesundheit und Soziales, BGBI. römisch zwei Nr. 124 aus 1998,, BS-V betreffend 'Bildschirmbrillen' lauten: § 1 B-BS-V iVm § 12 BS-V betreffend Sehhilfen: Paragraph eins, B-BS-V in Verbindung mit Paragraph 12, BS-V betreffend Sehhilfen: (1)Absatz eins,Bediensteten sind spezielle Sehhilfen zur Verfügung zu stellen, wenn die Ergebnisse der Untersuchungen nach § 11 Abs. 1 un …
-- [VwGH 2006/12/0152](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2007/05/JWT_2006120152_20070525X00.md) 2007-05-25: Gemeinschaftsrecht Richtlinie Umsetzungspflicht EURallg4/2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 | cites: Aus dem Regelungssystem des § 113a Z. 5 LDG 1984 in Zusammenhalt mit § 1 Abs. 1 B-BS-V und § 1 Abs. 4 BS-V folgt weiters, dass ein nicht unwesentlicher Teil der normalen Arbeit im Sinne des § 68 Abs. 3 B-BSG vorliegt, wenn Landeslehrer durchschnittlich ununterbrochen mehr als zwei Stunden oder durchschnittlich mehr als drei Stunden ihrer Tagesa …
+- [VwGH 2009/12/0174](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2012/09/JWT_2009120174_20120904X00.md) 2012-09-04: … erordnung der Bundesregierung in Verbindung mit der Bildschirmarbeitsverordnung der Bundesministerin für Arbeit, Gesundheit und Soziales, BGBI. römisch zwei Nr. 124 aus 1998,, BS-V betreffend 'Bildschirmbrillen' lauten: § 1 B-BS-V iVm § …
+- [VwGH 2006/12/0152](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2007/05/JWT_2006120152_20070525X00.md) 2007-05-25: Gemeinschaftsrecht Richtlinie Umsetzungspflicht EURallg4/2 Gemeinschaftsrecht Richtlinie richtlinienkonforme Auslegung des innerstaatlichen Rechts EURallg4/3 | cites: Aus dem Regelungssystem des § 113a Z. 5 LDG 1984 in Zusammenhalt mit § 1 Abs. 1 B-BS-V und § 1 Abs. 4 BS-V folgt weiters, dass ein nicht unwesentlicher Teil der normalen Arbeit im Sinne des § 68 Abs. 3 B-BSG vorliegt, wenn Landeslehrer …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=B-BS-V%20%C2%A71)
 
 ## § 2 B-BS-V

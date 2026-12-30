@@ -1,6 +1,6 @@
 # Regionalfahne, Regionalemblem - Sonderverwaltungsregion Hongkong
 
-Notice, first published BGBl. II Nr. 155/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003701) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regionalfahne-regionalemblem.md)
+Notice, first published BGBl. II Nr. 155/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003701) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regionalfahne-regionalemblem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regionalfahne-regionalemblem.md)
 
 ## Art. 1 Regionalfahne, Regionalemblem - Sonderverwaltungsregion Hongkong
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 109/1993, wird im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten kundgemacht, dass § 6 Abs. 1 des Markenschutzgesetzes 1970 auf die Regionalfahne und das Regionalemblem der Sonderverwaltungsregion Hongkong der Volksrepublik China Anwendung findet, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen.

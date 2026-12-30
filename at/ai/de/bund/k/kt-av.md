@@ -1,6 +1,6 @@
 # Kardiotechniker-Ausbildungsverordnung (KT-AV)
 
-Ordinance, first published BGBl. II Nr. 335/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001498) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kt-av.md)
+Ordinance, first published BGBl. II Nr. 335/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001498) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kt-av.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kt-av.md)
 
 Open the part you need:
 

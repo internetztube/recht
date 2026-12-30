@@ -1,6 +1,6 @@
 # Evangelische Kirche - Rechtspersönlichkeit von Gemeinden und Einrichtungen
 
-Notice, first published BGBl. II Nr. 176/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007314) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/evangelische-kirche-rechtspersoenlichkeit-von.md)
+Notice, first published BGBl. II Nr. 176/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007314) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/evangelische-kirche-rechtspersoenlichkeit-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/evangelische-kirche-rechtspersoenlichkeit-von.md)
 
 ## Art. 1 Evangelische Kirche - Rechtspersönlichkeit von Gemeinden und Einrichtungen
 - 1. Der Name der Evangelischen Pfarrgemeinde A.B. Bleiberg wurde mit Wirkung vom 21. Oktober 2009 geändert in: Evangelische Pfarrgemeinde A.B. Bad Bleiberg.

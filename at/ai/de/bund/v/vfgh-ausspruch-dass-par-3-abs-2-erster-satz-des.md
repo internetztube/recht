@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 3 Abs. 2 erster Satz des Meldegesetzes 1972 verfassungswidrig war und § 3 Abs. 2 erster Satz des Meldegesetzes 1991 aufgehoben wird
 
-Notice, first published BGBl. Nr. 549/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001287) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-3-abs-2-erster-satz-des.md)
+Notice, first published BGBl. Nr. 549/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001287) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-3-abs-2-erster-satz-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-3-abs-2-erster-satz-des.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 3 Abs. 2 erster Satz des Meldegesetzes 1972 verfassungswidrig war und § 3 Abs. 2 erster Satz des Meldegesetzes 1991 aufgehoben wird
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 17. Juni 1994, G 236, 237/93-11, dem Bundeskanzler zugestellt am 30. Juni 1994,

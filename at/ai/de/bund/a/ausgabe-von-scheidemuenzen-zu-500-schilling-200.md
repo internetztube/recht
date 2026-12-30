@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „200. Todestag von Maria Theresia“
 
-Federal act, first published BGBl. Nr. 345/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004322) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-200.md)
+Federal act, first published BGBl. Nr. 345/1980. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004322) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-200.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-200.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „200. Todestag von Maria Theresia“
 § 1. Anläßlich der 200. Wiederkehr des Todestages von Maria Theresia werden ab dem 9. September 1980 Scheidemünzen zu 500 Schilling ausgegeben.

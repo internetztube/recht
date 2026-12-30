@@ -1,6 +1,6 @@
 # Halonbankverordnung (HalonbankV)
 
-Ordinance, first published BGBl. II Nr. 77/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000471) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/halonbankv.md)
+Ordinance, first published BGBl. II Nr. 77/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000471) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/halonbankv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/halonbankv.md)
 
 ## § 1 HalonbankV
 **Ziele**

@@ -1,6 +1,6 @@
 # Burgenländisches Förderungstransparenzgesetz (Bgld. FTG)
 
-State law, first published LGBl. Nr. 57/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001529) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/ftg.md)
+State law, first published LGBl. Nr. 57/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001529) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/ftg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/ftg.md)
 
 ## § 1 Bgld. FTG
 **§ 1**

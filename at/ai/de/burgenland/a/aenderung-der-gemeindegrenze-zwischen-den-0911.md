@@ -1,6 +1,6 @@
 # Änderung der Gemeindegrenze zwischen den Gemeinden Rohr im Burgenland und Heugraben (AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN-0911)
 
-State law, first published LGBl. Nr. 73/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000911) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-den-0911.md)
+State law, first published LGBl. Nr. 73/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000911) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-den-0911.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-gemeindegrenze-zwischen-den-0911.md)
 
 ## § 1 AENDERUNG-DER-GEMEINDEGRENZE-ZWISCHEN-DEN-0911
 **§ 1**

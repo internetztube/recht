@@ -1,6 +1,6 @@
 # Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministeriengesetzes 1986 an das Bundeskanzleramt
 
-Ordinance, first published BGBl. Nr. 212/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000933) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erteilung-gewisser-ermaechtigungen-gemaess-par-15-10000933.md)
+Ordinance, first published BGBl. Nr. 212/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000933) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erteilung-gewisser-ermaechtigungen-gemaess-par-15-10000933.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erteilung-gewisser-ermaechtigungen-gemaess-par-15-10000933.md)
 
 ## § 1 Erteilung gewisser Ermächtigungen gemäß § 15 des Bundesministeriengesetzes 1986 an das Bundeskanzleramt
 § 1. Das Bundeskanzleramt wird ermächtigt, soweit dadurch weder völkerrechtliche noch außenpolitische Fragen berührt werden und soweit staatsvertragliche Regelungen dem nicht entgegenstehen, sowie unter Beachtung des § 15 Abs. 3 des Bundesministeriengesetzes 1986

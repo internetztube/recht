@@ -1,6 +1,6 @@
 # Zusammenarbeit im Bereich der Statistik (ZUSAMMENARBEIT-IM-BEREICH-DER-STATISTIK)
 
-State law, first published LGBl. Nr. 36/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000179) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zusammenarbeit-im-bereich-der-statistik.md)
+State law, first published LGBl. Nr. 36/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000179) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zusammenarbeit-im-bereich-der-statistik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zusammenarbeit-im-bereich-der-statistik.md)
 
 ## § 1 ZUSAMMENARBEIT-IM-BEREICH-DER-STATISTIK
 **Artikel I**

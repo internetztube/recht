@@ -1,6 +1,6 @@
 # LMSVG-Kontrollgebührenverordnung (LMSVG-KoGeV)
 
-Ordinance, first published BGBl. II Nr. 361/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005579) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lmsvg-kogev.md)
+Ordinance, first published BGBl. II Nr. 361/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005579) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lmsvg-kogev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lmsvg-kogev.md)
 
 ## § 1 LMSVG-KoGeV
 **Geltungsbereich**

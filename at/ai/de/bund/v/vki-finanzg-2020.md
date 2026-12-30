@@ -1,6 +1,6 @@
 # VKI-Finanzierungsgesetz 2020 (VKI-FinanzG 2020)
 
-Federal act, first published BGBl. I Nr. 109/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010873) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vki-finanzg-2020.md)
+Federal act, first published BGBl. I Nr. 109/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010873) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vki-finanzg-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vki-finanzg-2020.md)
 
 ## § 1 VKI-FinanzG 2020
 § 1. (1) Der Bund hat dem Verein für Konsumenteninformation (VKI) im Jahr 2020 für den laufenden Betrieb und für die Erfüllung des Vereinszwecks insgesamt 4,75 Mio € zur Verfügung zu stellen. Quartalsweise Vorschusszahlungen sind zulässig.

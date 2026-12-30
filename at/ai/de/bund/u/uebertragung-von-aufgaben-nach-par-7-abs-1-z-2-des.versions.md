@@ -1,0 +1,10 @@
+# Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013: earlier versions
+
+[Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-nach-par-7-abs-1-z-2-des.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010984&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2021-01-01 (text as recorded by the source): [Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013 as it stood](https://raw.githubusercontent.com/internetztube/recht/c21a8a731ed5d9d24dc391565d4f5911da48930f/at/law/de/bund/u/uebertragung-von-aufgaben-nach-par-7-abs-1-z-2-des.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

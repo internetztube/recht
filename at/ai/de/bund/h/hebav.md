@@ -1,6 +1,6 @@
 # Hebammen-Ausweisverordnung (HebAV)
 
-Ordinance, first published BGBl. Nr. 149/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010869) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hebav.md)
+Ordinance, first published BGBl. Nr. 149/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010869) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hebav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hebav.md)
 
 ## § 1 HebAV
 **Form und Inhalt des Hebammenausweises**

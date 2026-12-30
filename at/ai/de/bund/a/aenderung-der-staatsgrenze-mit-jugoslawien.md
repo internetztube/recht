@@ -1,6 +1,6 @@
 # Änderung der Staatsgrenze mit Jugoslawien
 
-Federal act, first published BGBl. Nr. 586/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000606) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderung-der-staatsgrenze-mit-jugoslawien.md)
+Federal act, first published BGBl. Nr. 586/1976. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000606) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderung-der-staatsgrenze-mit-jugoslawien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderung-der-staatsgrenze-mit-jugoslawien.md)
 
 ## § 1 Änderung der Staatsgrenze mit Jugoslawien
 **Begriffsbestimmungen**

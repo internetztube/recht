@@ -1,6 +1,6 @@
 # Verbrennen von mit Feuerbrand befallenen Pflanzen (VERBRENNEN-VON-MIT-FEUERBRAND-BEFALLENEN)
 
-State law, first published LGBl. Nr. 50/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000541) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verbrennen-von-mit-feuerbrand-befallenen.md)
+State law, first published LGBl. Nr. 50/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000541) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verbrennen-von-mit-feuerbrand-befallenen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verbrennen-von-mit-feuerbrand-befallenen.md)
 
 ## § 1 VERBRENNEN-VON-MIT-FEUERBRAND-BEFALLENEN
 **§ 1**

@@ -1,6 +1,6 @@
 # Verbot der Verwendung von Bisphenol A in Beruhigungssaugern und Beißringen
 
-Ordinance, first published BGBl. II Nr. 327/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007482) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-der-verwendung-von-bisphenol-a-in.md)
+Ordinance, first published BGBl. II Nr. 327/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007482) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-der-verwendung-von-bisphenol-a-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-der-verwendung-von-bisphenol-a-in.md)
 
 ## § 1 Verbot der Verwendung von Bisphenol A in Beruhigungssaugern und Beißringen
 § 1. (1) Gegenstand dieser Verordnung sind Beruhigungssauger und Beißringe (Gebrauchsgegenstände gemäß § 3 Z 7 lit. c LMSVG).

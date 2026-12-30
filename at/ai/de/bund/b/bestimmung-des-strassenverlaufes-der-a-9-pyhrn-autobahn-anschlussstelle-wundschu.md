@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn-Anschlussstelle Wundschuh im Bereich der Gemeinde Wundschuh
 
-Ordinance, first published BGBl. II Nr. 288/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000887) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-wundschu.md)
+Ordinance, first published BGBl. II Nr. 288/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000887) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-wundschu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-wundschu.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn-Anschlussstelle Wundschuh im Bereich der Gemeinde Wundschuh
 Die Anschlussstelle “Wundschuh” (urspr. “Werndorf-Terminal”) der A 9 Pyhrn Autobahn wird im Bereich der Gemeinde Wundschuh wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Name und Emblem - Bioversity International
 
-Notice, first published BGBl. II Nr. 331/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005997) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/name-und-emblem-bioversity-international.md)
+Notice, first published BGBl. II Nr. 331/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005997) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/name-und-emblem-bioversity-international.md)
 
 ## § 0 Name und Emblem - Bioversity International
 *No text in this corpus, open it in RIS.*

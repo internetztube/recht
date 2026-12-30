@@ -1,6 +1,6 @@
 # Verwaltungsgerichtsbarkeits-Übergangsgesetz (VwGbk-ÜG)
 
-Federal act, first published BGBl. I Nr. 33/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008254) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vwgbk-ueg.md)
+Federal act, first published BGBl. I Nr. 33/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008254) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vwgbk-ueg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vwgbk-ueg.md)
 
 Open the part you need:
 

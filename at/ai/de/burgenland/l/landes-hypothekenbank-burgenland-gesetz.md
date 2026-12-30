@@ -1,6 +1,6 @@
 # Landes-Hypothekenbank Burgenland-Gesetz (LANDES-HYPOTHEKENBANK-BURGENLAND-GESETZ)
 
-State law, first published LGBl. Nr. 58/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000268) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landes-hypothekenbank-burgenland-gesetz.md)
+State law, first published LGBl. Nr. 58/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000268) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landes-hypothekenbank-burgenland-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landes-hypothekenbank-burgenland-gesetz.md)
 
 ## § 1 LANDES-HYPOTHEKENBANK-BURGENLAND-GESETZ
 **§ 1**

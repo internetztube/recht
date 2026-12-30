@@ -1,6 +1,6 @@
 # Änderung der Landesgrenze zwischen dem Land Burgenland und dem Land Niederösterreich (AENDERUNG-DER-LANDESGRENZE-ZWISCHEN-DEM)
 
-State law, first published LGBl. Nr. 9/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000123) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-landesgrenze-zwischen-dem.md)
+State law, first published LGBl. Nr. 9/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000123) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-landesgrenze-zwischen-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-landesgrenze-zwischen-dem.md)
 
 ## Art. 1 § 1 AENDERUNG-DER-LANDESGRENZE-ZWISCHEN-DEM
 **Artikel I**

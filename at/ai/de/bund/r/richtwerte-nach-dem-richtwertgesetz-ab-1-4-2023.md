@@ -1,6 +1,6 @@
 # Richtwerte nach dem Richtwertgesetz ab 1.4.2023
 
-Notice, first published BGBl. II Nr. 81/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012215) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/richtwerte-nach-dem-richtwertgesetz-ab-1-4-2023.md)
+Notice, first published BGBl. II Nr. 81/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012215) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtwerte-nach-dem-richtwertgesetz-ab-1-4-2023.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/richtwerte-nach-dem-richtwertgesetz-ab-1-4-2023.md)
 
 ## Art. 1 Richtwerte nach dem Richtwertgesetz ab 1.4.2023
 **1. Bundesland Burgenland:**

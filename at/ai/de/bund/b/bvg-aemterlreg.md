@@ -1,6 +1,6 @@
 # Ämter-der-Landesregierungen-Bundesverfassungsgesetz (BVG ÄmterLReg)
 
-Federal constitutional act, first published BGBl. Nr. 289/1925. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000080) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bvg-aemterlreg.md)
+Federal constitutional act, first published BGBl. Nr. 289/1925. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000080) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bvg-aemterlreg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bvg-aemterlreg.md)
 
 ## § 1 BVG ÄmterLReg
 § 1. (1) Der Landeshauptmann ist der Vorstand des Amtes der Landesregierung. (Anm.: Zweiter Satz durch Art. 2 § 1 Abs. 3 Z 2, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)

@@ -1,6 +1,6 @@
 # Festsetzung der Schulsprengel der öffentlichen Berufsschulen (FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN)
 
-State law, first published LGBl. Nr. 41/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000267) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festsetzung-der-schulsprengel-der-oeffentlichen.md)
+State law, first published LGBl. Nr. 41/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000267) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festsetzung-der-schulsprengel-der-oeffentlichen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festsetzung-der-schulsprengel-der-oeffentlichen.md)
 
 ## § 1 FESTSETZUNG-DER-SCHULSPRENGEL-DER-OEFFENTLICHEN
 **§ 1**

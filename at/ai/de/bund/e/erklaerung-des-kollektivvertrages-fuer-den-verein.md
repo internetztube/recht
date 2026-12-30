@@ -1,6 +1,6 @@
 # Erklärung des Kollektivvertrages für den Verein Sozialwirtschaft Österreich – Verband der österreichischen Sozial- und Gesundheitsunternehmen (SWÖ) zur Satzung
 
-Ordinance, first published BGBl. II Nr. 106/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013166) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erklaerung-des-kollektivvertrages-fuer-den-verein.md)
+Ordinance, first published BGBl. II Nr. 106/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013166) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erklaerung-des-kollektivvertrages-fuer-den-verein.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erklaerung-des-kollektivvertrages-fuer-den-verein.md)
 
 ## § 1 Erklärung des Kollektivvertrages für den Verein Sozialwirtschaft Österreich – Verband der österreichischen Sozial- und Gesundheitsunternehmen (SWÖ) zur Satzung
 **Satzung des Kollektivvertrages für den Verein Sozialwirtschaft Österreich – Verband der österreichischen Sozial- und Gesundheitsunternehmen (SWÖ)**

@@ -1,6 +1,6 @@
 # Standes- und Ausübungsregeln für Immobilienmakler
 
-Ordinance, first published BGBl. Nr. 297/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007765) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/standes-und-ausuebungsregeln-fuer-immobilienmakler.md)
+Ordinance, first published BGBl. Nr. 297/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007765) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standes-und-ausuebungsregeln-fuer-immobilienmakler.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/standes-und-ausuebungsregeln-fuer-immobilienmakler.md)
 
 Open the part you need:
 

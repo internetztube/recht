@@ -1,6 +1,6 @@
 # Pyhrn Autobahn-Finanzierungsgesetz
 
-Federal act, first published BGBl. Nr. 479/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011425) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pyhrn-autobahn-finanzierungsgesetz.md)
+Federal act, first published BGBl. Nr. 479/1971. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011425) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pyhrn-autobahn-finanzierungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pyhrn-autobahn-finanzierungsgesetz.md)
 
 ## § 1 Pyhrn Autobahn-Finanzierungsgesetz
 § 1. (1) Der Bund hat die Herstellung, Erhaltung und Finanzierung der im Bundesstraßengesetz 1971, BGBl. Nr. 286, im Verzeichnis 1 über Bundesstraßen A (Bundesautobahnen) unter A 9 angeführten Pyhrn Autobahn

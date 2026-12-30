@@ -1,6 +1,6 @@
 # Studienstandortverordnung Universität Linz
 
-Ordinance, first published BGBl. II Nr. 397/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001037) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-linz.md)
+Ordinance, first published BGBl. II Nr. 397/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001037) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-universitaet-linz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-universitaet-linz.md)
 
 ## § 1 Studienstandortverordnung Universität Linz
 § 1. An der Universität Linz werden eingerichtet:

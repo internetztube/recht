@@ -1,6 +1,6 @@
 # Äußere Rechtsverhältnisse der griechisch-orientalischen Kirche in Österreich
 
-Federal act, first published BGBl. Nr. 229/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009290) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aeussere-rechtsverhaeltnisse-der-griechisch.md)
+Federal act, first published BGBl. Nr. 229/1967. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009290) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aeussere-rechtsverhaeltnisse-der-griechisch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aeussere-rechtsverhaeltnisse-der-griechisch.md)
 
 ## § 1 Äußere Rechtsverhältnisse der griechisch-orientalischen Kirche in Österreich
 **Abschnitt I Einleitung**

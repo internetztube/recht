@@ -1,6 +1,6 @@
 # Anzeige von übertragbaren Krankheiten
 
-Ordinance, first published BGBl. Nr. 189/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010256) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anzeige-von-uebertragbaren-krankheiten.md)
+Ordinance, first published BGBl. Nr. 189/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010256) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anzeige-von-uebertragbaren-krankheiten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anzeige-von-uebertragbaren-krankheiten.md)
 
 ## § 1 Anzeige von übertragbaren Krankheiten
 § 1. Der Anzeigepflicht werden die nachbenannten, nicht schon im § 1, Abs. (1), des Gesetzes aufgezählten Krankheiten unterworfen, und zwar Masern und Mumps, in den vom Landeshauptmann durch Kundmachung bekanntzugebenden Kurorten, Badeorten, Sommerfrischen, Winterstationen und anderen Orten dieser Art, ferner diese Krankheiten sowie Röteln und Schafblattern (Varicellen) in den vom Landeshauptmann durch Kundmachung zu bezeichnenden Anstalten und Internaten.

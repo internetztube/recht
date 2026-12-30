@@ -1,6 +1,6 @@
 # Nachtdienstgeld-Verordnung 2024 (NDG-VO 2024)
 
-Ordinance, first published BGBl. II Nr. 302/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012725) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/ndg-vo-2024.md)
+Ordinance, first published BGBl. II Nr. 302/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012725) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/ndg-vo-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/ndg-vo-2024.md)
 
 ## § 1 NDG-VO 2024
 § 1. (1) Der Beamtin oder dem Beamten der Österreichischen Post AG, sowie der Beamtin oder dem Beamten, die oder der einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Österreichischen Post AG hervorgegangen ist, zur Dienstleistung zugewiesen ist, die oder der Nachtdienste leistet, erhält ein Nachtdienstgeld.

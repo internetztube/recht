@@ -1,6 +1,6 @@
 # Statut für das Ehrenzeichen des Landes Burgenland (STATUT-FUER-DAS-EHRENZEICHEN-DES)
 
-State law, first published LGBl. Nr. 32/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001276) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/statut-fuer-das-ehrenzeichen-des.md)
+State law, first published LGBl. Nr. 32/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001276) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/statut-fuer-das-ehrenzeichen-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/statut-fuer-das-ehrenzeichen-des.md)
 
 ## § 1 STATUT-FUER-DAS-EHRENZEICHEN-DES
 **§ 1**

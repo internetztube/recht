@@ -1,6 +1,6 @@
 # Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
 
-Federal act, first published BGBl. I Nr. 117/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003567) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aenderungen-des-verlaufes-der-staatsgrenze-zwischen-oesterreich-und-der-tschechi.md)
+Federal act, first published BGBl. I Nr. 117/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003567) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aenderungen-des-verlaufes-der-staatsgrenze-zwischen-oesterreich-und-der-tschechi.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aenderungen-des-verlaufes-der-staatsgrenze-zwischen-oesterreich-und-der-tschechi.md)
 
 ## § 1 Änderungen des Verlaufes der Staatsgrenze zwischen Österreich und der Tschechischen Republik
 § 1. Im Sinne dieses Bundesgesetzes sind

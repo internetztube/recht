@@ -1,6 +1,6 @@
 # Vorzeitige Beendigung der im Nationalsozialistengesetz vorgesehenen Sühnefolgen für minderbelastete Personen.
 
-Federal constitutional act, first published BGBl. Nr. 99/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011456) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorzeitige-beendigung-der-im.md)
+Federal constitutional act, first published BGBl. Nr. 99/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011456) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorzeitige-beendigung-der-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorzeitige-beendigung-der-im.md)
 
 ## § 1 Vorzeitige Beendigung der im Nationalsozialistengesetz vorgesehenen Sühnefolgen für minderbelastete Personen.
 **Artikel I.**

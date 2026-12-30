@@ -1,6 +1,6 @@
 # Errichtung des touristischen Regionalverbandes Güssing (ERRICHTUNG-DES-TOURISTISCHEN-REGIONALVERBANDES-G)
 
-State law, first published LGBl. Nr. 100/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000526) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/errichtung-des-touristischen-regionalverbandes-g.md)
+State law, first published LGBl. Nr. 100/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000526) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/errichtung-des-touristischen-regionalverbandes-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/errichtung-des-touristischen-regionalverbandes-g.md)
 
 ## § 1 ERRICHTUNG-DES-TOURISTISCHEN-REGIONALVERBANDES-G
 **§ 1**

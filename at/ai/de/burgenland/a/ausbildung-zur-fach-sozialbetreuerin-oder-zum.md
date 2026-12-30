@@ -1,6 +1,6 @@
 # Ausbildung zur Fach-Sozialbetreuerin oder zum Fach-Sozialbetreuer (AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM)
 
-State law, first published LGBl. Nr. 82/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000970) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausbildung-zur-fach-sozialbetreuerin-oder-zum.md)
+State law, first published LGBl. Nr. 82/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000970) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausbildung-zur-fach-sozialbetreuerin-oder-zum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausbildung-zur-fach-sozialbetreuerin-oder-zum.md)
 
 ## § 1 AUSBILDUNG-ZUR-FACH-SOZIALBETREUERIN-ODER-ZUM
 **§ 1**

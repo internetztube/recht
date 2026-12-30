@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „1100 Jahre Villach“
 
-Federal act, first published BGBl. Nr. 422/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004280) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-1100.md)
+Federal act, first published BGBl. Nr. 422/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004280) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-1100.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-1100.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „1100 Jahre Villach“
 § 1. Anläßlich des 1100-Jahr-Jubiläums der erstmaligen Nennung von Villach werden ab dem 19. September 1978 Scheidemünzen zu 100 Schilling ausgegeben.

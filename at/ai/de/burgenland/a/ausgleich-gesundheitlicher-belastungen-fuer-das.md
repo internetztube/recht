@@ -1,6 +1,6 @@
 # Ausgleich gesundheitlicher Belastungen für das Krankenpflegepersonal (AUSGLEICH-GESUNDHEITLICHER-BELASTUNGEN-FUER-DAS)
 
-State law, first published LGBl. Nr. 17/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000409) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausgleich-gesundheitlicher-belastungen-fuer-das.md)
+State law, first published LGBl. Nr. 17/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000409) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausgleich-gesundheitlicher-belastungen-fuer-das.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausgleich-gesundheitlicher-belastungen-fuer-das.md)
 
 ## § 1 AUSGLEICH-GESUNDHEITLICHER-BELASTUNGEN-FUER-DAS
 **§ 1**

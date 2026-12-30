@@ -1,6 +1,6 @@
 # Festsetzung der Pflichtsprengel für öffentliche Hauptschulen und öffentliche Neue Mittelschulen (FESTSETZUNG-DER-PFLICHTSPRENGEL-FUER-OEFFENTLICH)
 
-State law, first published LGBl. Nr. 88/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000967) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/festsetzung-der-pflichtsprengel-fuer-oeffentlich.md)
+State law, first published LGBl. Nr. 88/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000967) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/festsetzung-der-pflichtsprengel-fuer-oeffentlich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/festsetzung-der-pflichtsprengel-fuer-oeffentlich.md)
 
 ## § 1 FESTSETZUNG-DER-PFLICHTSPRENGEL-FUER-OEFFENTLICH
 **§ 1**

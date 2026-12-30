@@ -1,6 +1,6 @@
 # IFI-Beitragsgesetz 2010
 
-Federal act, first published BGBl. I Nr. 19/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007228) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ifi-beitragsgesetz-2010.md)
+Federal act, first published BGBl. I Nr. 19/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007228) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ifi-beitragsgesetz-2010.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ifi-beitragsgesetz-2010.md)
 
 ## § 1 IFI-Beitragsgesetz 2010
 §1. Der Bund übernimmt im Rahmen der Kapitalerhöhungen internationaler Finanzinstitutionen, bei denen die Republik Österreich Mitglied ist, folgende zusätzliche Kapitalanteile:

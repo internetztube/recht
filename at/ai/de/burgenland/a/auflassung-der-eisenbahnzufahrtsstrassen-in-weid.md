@@ -1,6 +1,6 @@
 # Auflassung der Eisenbahnzufahrtsstraßen in Weiden am See, Müllendorf und Burg-Eisenberg (AUFLASSUNG-DER-EISENBAHNZUFAHRTSSTRASSEN-IN-WEID)
 
-State law, first published LGBl. Nr. 67/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000538) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrassen-in-weid.md)
+State law, first published LGBl. Nr. 67/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000538) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrassen-in-weid.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/auflassung-der-eisenbahnzufahrtsstrassen-in-weid.md)
 
 ## § 1 AUFLASSUNG-DER-EISENBAHNZUFAHRTSSTRASSEN-IN-WEID
 **§ 1**

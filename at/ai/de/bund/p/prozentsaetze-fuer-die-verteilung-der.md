@@ -1,6 +1,6 @@
 # Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 
-Ordinance, first published BGBl. II Nr. 248/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007405) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/prozentsaetze-fuer-die-verteilung-der.md)
+Ordinance, first published BGBl. II Nr. 248/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007405) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prozentsaetze-fuer-die-verteilung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/prozentsaetze-fuer-die-verteilung-der.md)
 
 ## § 1 Prozentsätze für die Verteilung der Ertragsanteile in den Jahren 2011 bis 2014
 § 1. Die hier geregelten Schlüssel sind bei der Verteilung der Ertragsanteile der Länder und Gemeinden an den gemeinschaftlichen Bundesabgaben für die Jahre 2011 bis 2014 anzuwenden. Bei den im Jahr 2011 fälligen Vorschüssen auf die Ertragsanteile sind sie ab der Kundmachung dieser Verordnung anzuwenden.

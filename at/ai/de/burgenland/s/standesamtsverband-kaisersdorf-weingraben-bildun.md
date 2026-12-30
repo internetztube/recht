@@ -1,6 +1,6 @@
 # Standesamtsverband Kaisersdorf-Weingraben, Bildung (STANDESAMTSVERBAND-KAISERSDORF-WEINGRABEN-BILDUN)
 
-State law, first published LGBl. Nr. 10/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000288) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-kaisersdorf-weingraben-bildun.md)
+State law, first published LGBl. Nr. 10/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000288) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-kaisersdorf-weingraben-bildun.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-kaisersdorf-weingraben-bildun.md)
 
 ## § 1 STANDESAMTSVERBAND-KAISERSDORF-WEINGRABEN-BILDUN
 **§ 1**

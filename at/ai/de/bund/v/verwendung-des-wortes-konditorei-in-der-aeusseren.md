@@ -1,6 +1,6 @@
 # Verwendung des Wortes „Konditorei“ in der äußeren Geschäftsbezeichnung
 
-Ordinance, first published BGBl. Nr. 434/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006708) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwendung-des-wortes-konditorei-in-der-aeusseren.md)
+Ordinance, first published BGBl. Nr. 434/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006708) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwendung-des-wortes-konditorei-in-der-aeusseren.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verwendung-des-wortes-konditorei-in-der-aeusseren.md)
 
 ## § 1 Verwendung des Wortes „Konditorei“ in der äußeren Geschäftsbezeichnung
 § 1. Gewerbetreibende dürfen die Worte „Konditorei“, „Zuckerbäckerei“ oder ähnliche Worte allein oder in Verbindung mit anderen Worten, insbesondere auch in der Wortfolge „Cafe-Konditorei“, „Kaffee-Konditorei“ oder „Konditorei-Cafe“, nur in der äußeren Geschäftsbezeichnung jener Betriebsstätten verwenden, in denen sie die Tätigkeiten des Gewerbes der Konditoren (Zuckerbäcker) einschließlich der Kuchenbäcker und Kanditen-, Gefrorenes- und Schokoladewarenerzeuger (§ 94 Z 39 GewO 1973) ausüben.

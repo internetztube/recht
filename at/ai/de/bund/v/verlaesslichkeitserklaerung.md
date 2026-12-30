@@ -1,6 +1,6 @@
 # Verlässlichkeitserklärung
 
-Ordinance, first published BGBl. II Nr. 195/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001321) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaesslichkeitserklaerung.md)
+Ordinance, first published BGBl. II Nr. 195/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001321) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaesslichkeitserklaerung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaesslichkeitserklaerung.md)
 
 ## § 1 Verlässlichkeitserklärung
 § 1. (1) Eine Verlässlichkeitserklärung dient der Durchführung einer Verlässlichkeitsprüfung hinsichtlich Personen, die Zugang zu militärischen Bereichen oder Heeresgut oder militärischen Geheimnissen haben oder erlangen sollen. Nach Maßgabe der möglichen Gefahr für die militärische Sicherheit sind vorgesehen

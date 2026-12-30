@@ -1,6 +1,6 @@
 # Vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV)
 
-Ordinance, first published BGBl. II Nr. 54/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012898) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fsg-vbv.md)
+Ordinance, first published BGBl. II Nr. 54/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012898) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fsg-vbv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fsg-vbv.md)
 
 ## § 2 FSG-VBV
 **Voraussetzungen für die Bewilligung von Ausbildungsfahrten**

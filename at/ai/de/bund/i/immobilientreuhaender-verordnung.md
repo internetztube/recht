@@ -1,6 +1,6 @@
 # Immobilientreuhänder-Verordnung
 
-Ordinance, first published BGBl. II Nr. 58/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002461) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/immobilientreuhaender-verordnung.md)
+Ordinance, first published BGBl. II Nr. 58/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002461) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/immobilientreuhaender-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/immobilientreuhaender-verordnung.md)
 
 ## § 1 Immobilientreuhänder-Verordnung
 **Zugangsvoraussetzungen**
@@ -20,7 +20,7 @@ Ordinance, first published BGBl. II Nr. 58/2003. [in force today (official)](htt
 Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038786)
 Decisions (2 of 2):
 - [VwGH Ro 2014/04/0035](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2015/03/JWT_2014040035_20150318J00.md) 2015-03-18: Jedoch könne der Revisionswerber eine fachlich theoretische Ausbildung, die der nach § 1 Abs. 1 Z 1 der Immobilientreuhänder-Verordnung gleichzuhalten wäre, nicht nachweisen.
-- [VwGH 2005/04/0149](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2005040149_20061215X00.md) 2006-12-15: Sachverhalt Sachverhaltsfeststellung Mitwirkungspflicht | cites: Die Beschwerdeführerin erfülle die gesetzlichen Zugangsvoraussetzungen im Sinne des § 1 der Immobilientreuhänder-Verordnung nicht, da sie zwar über einen erfolgreichen Abschluss einer berufsbildenden höheren Schule und über eine mindestens eineinhalbjährige fachliche Tätigkeit verfüge, jedoch kein Zeugnis über die erfolgreiche Ablegung der Befähigungsprüfung vorgelegt habe.
+- [VwGH 2005/04/0149](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2006/12/JWT_2005040149_20061215X00.md) 2006-12-15: Sachverhalt Sachverhaltsfeststellung Mitwirkungspflicht | cites: Die Beschwerdeführerin erfülle die gesetzlichen Zugangsvoraussetzungen im Sinne des § 1 der Immobilientreuhänder-Verordnung nicht, da sie zwar über einen erfolgreichen Abschluss einer berufsbildenden höheren Schule und über eine mindestens …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Immobilientreuh%C3%A4nder-Verordnung%20%C2%A71)
 
 ## § 2 Immobilientreuhänder-Verordnung

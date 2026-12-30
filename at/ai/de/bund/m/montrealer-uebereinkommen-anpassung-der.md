@@ -1,6 +1,6 @@
 # Montrealer Übereinkommen - Anpassung der Haftungshöchstbeträge
 
-Notice, first published BGBl. III Nr. 11/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006706) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/montrealer-uebereinkommen-anpassung-der.md)
+Notice, first published BGBl. III Nr. 11/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006706) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/montrealer-uebereinkommen-anpassung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/montrealer-uebereinkommen-anpassung-der.md)
 
 ## Art. 1 Montrealer Übereinkommen - Anpassung der Haftungshöchstbeträge
 Mit Notifikation vom 4. November 2009 hat der Generalsekretär der ICAO als Depositär des Übereinkommens zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr (Montrealer Übereinkommen), BGBl. III Nr. 131/2004, bekanntgegeben, dass nach Durchführung des Verfahrens nach Art. 24 des Übereinkommens die Haftungshöchstbeträge ab 30.Dezember 2009 wie folgt angepasst sind:

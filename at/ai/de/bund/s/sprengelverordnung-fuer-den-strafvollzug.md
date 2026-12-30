@@ -1,6 +1,6 @@
 # Sprengelverordnung für den Strafvollzug
 
-Ordinance, first published BGBl. II Nr. 124/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008402) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sprengelverordnung-fuer-den-strafvollzug.md)
+Ordinance, first published BGBl. II Nr. 124/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008402) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sprengelverordnung-fuer-den-strafvollzug.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sprengelverordnung-fuer-den-strafvollzug.md)
 
 ## § 1 Sprengelverordnung für den Strafvollzug
 **Geltungsbereich**

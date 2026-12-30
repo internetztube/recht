@@ -1,6 +1,6 @@
 # Verordnung über die Sitzungsgelder der Volksgruppenbeiräte
 
-Ordinance, first published BGBl. Nr. 329/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000654) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-sitzungsgelder-der.md)
+Ordinance, first published BGBl. Nr. 329/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000654) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-sitzungsgelder-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-sitzungsgelder-der.md)
 
 ## § 1 Verordnung über die Sitzungsgelder der Volksgruppenbeiräte
 § 1. Die Mitglieder eines Volksgruppenbeirates haben für jeden Tag der Teilnahme an einer Sitzung des Volksgruppenbeirates Anspruch auf ein Sitzungsgeld in der Höhe von 21,80 €.

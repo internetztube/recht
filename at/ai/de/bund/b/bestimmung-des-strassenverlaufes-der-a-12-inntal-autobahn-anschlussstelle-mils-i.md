@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlussstelle Mils im Bereich der Gemeinden Imst und Mils bei Imst
 
-Ordinance, first published BGBl. II Nr. 330/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002187) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-mils-i.md)
+Ordinance, first published BGBl. II Nr. 330/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002187) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-mils-i.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-12-inntal-autobahn-anschlussstelle-mils-i.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 12 Inntal Autobahn – Anschlussstelle Mils im Bereich der Gemeinden Imst und Mils bei Imst
 Die Anschlussstelle Mils der A 12 Inntal Autobahn wird im Bereich der Gemeinden Imst und Mils bei Imst wie folgt bestimmt:

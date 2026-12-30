@@ -1,6 +1,6 @@
 # TV-VO Region Oberwart (TV-VO-REGION-OBERWART)
 
-State law, first published LGBl. Nr. 64/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001046) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/tv-vo-region-oberwart.md)
+State law, first published LGBl. Nr. 64/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001046) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/tv-vo-region-oberwart.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/tv-vo-region-oberwart.md)
 
 ## § 1 TV-VO-REGION-OBERWART
 **§ 1**

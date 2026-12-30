@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gemeinden Parndorf, Neusiedl am See, Zurndorf, Weiden am See, Gols, Mönchhof und Nickelsdorf
 
-Ordinance, first published BGBl. Nr. 261/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012062) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-im-bereich-der-gemeinden-p.md)
+Ordinance, first published BGBl. Nr. 261/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012062) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-im-bereich-der-gemeinden-p.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-4-ost-autobahn-im-bereich-der-gemeinden-p.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 4 Ost Autobahn im Bereich der Gemeinden Parndorf, Neusiedl am See, Zurndorf, Weiden am See, Gols, Mönchhof und Nickelsdorf
 Der Straßenverlauf eines Abschnittes der A 4 Ost Autobahn wird im Bereich der Gemeinden Parndorf, Neusiedl am See, Zurndorf, Weiden am See, Gols, Mönchhof und Nickelsdorf wie folgt bestimmt:

@@ -1,6 +1,6 @@
 # Bereich der örtlichen Baupolizei, Übertragung (UEBERTRAGUNG-DER-BESORGUNG-VON-ANGELEGENHEITEN)
 
-State law, first published LGBl. Nr. 39/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000326) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/u/uebertragung-der-besorgung-von-angelegenheiten.md)
+State law, first published LGBl. Nr. 39/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000326) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/uebertragung-der-besorgung-von-angelegenheiten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/u/uebertragung-der-besorgung-von-angelegenheiten.md)
 
 ## § 1 UEBERTRAGUNG-DER-BESORGUNG-VON-ANGELEGENHEITEN
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

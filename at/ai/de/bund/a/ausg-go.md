@@ -1,6 +1,6 @@
 # Geschäftsordnung zum Ausschreibungsgesetz 1989 (AusG-GO)
 
-Ordinance, first published BGBl. Nr. 635/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008680) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausg-go.md)
+Ordinance, first published BGBl. Nr. 635/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008680) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausg-go.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausg-go.md)
 
 Open the part you need:
 

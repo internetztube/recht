@@ -1,6 +1,6 @@
 # Grenzkontrollgesetz (GrekoG)
 
-Federal act, first published BGBl. Nr. 435/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005985) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grekog.md)
+Federal act, first published BGBl. Nr. 435/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005985) · [earlier versions (29)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grekog.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grekog.md)
 
 **Enacted changes:** § 1 (new from open), § 15 (new from open)
 

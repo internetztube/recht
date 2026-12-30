@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Anbringen an die Finanzstrafbehörde im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung des Coronavirus
 
-Ordinance, first published BGBl. II Nr. 158/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011128) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von-anbringen-an-die.md)
+Ordinance, first published BGBl. II Nr. 158/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011128) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von-anbringen-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von-anbringen-an-die.md)
 
 **Enacted changes:** § 1 (until 2029-06-30), § 2 (until 2029-06-30), § 3 (until 2029-06-30), § 4 (until 2029-06-30)
 

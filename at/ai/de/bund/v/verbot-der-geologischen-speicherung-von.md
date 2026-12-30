@@ -1,6 +1,6 @@
 # Verbot der geologischen Speicherung von Kohlenstoffdioxid
 
-Federal act, first published BGBl. I Nr. 144/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007616) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-der-geologischen-speicherung-von.md)
+Federal act, first published BGBl. I Nr. 144/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007616) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-der-geologischen-speicherung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-der-geologischen-speicherung-von.md)
 
 ## § 1 Verbot der geologischen Speicherung von Kohlenstoffdioxid
 **Begriffsbestimmungen**

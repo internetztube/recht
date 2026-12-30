@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „800 Jahre Verduner Altar“
 
-Federal act, first published BGBl. Nr. 115/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004340) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-800.md)
+Federal act, first published BGBl. Nr. 115/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004340) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-800.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-800.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „800 Jahre Verduner Altar“
 § 1. Anläßlich des 800-Jahr-Jubiläums des Verduner Altars werden ab dem 17. März 1981 Scheidemünzen zu 500 Schilling ausgegeben.

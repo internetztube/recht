@@ -1,6 +1,6 @@
 # Paketsteuergesetz (PakStG)
 
-Federal act, first published BGBl. I Nr. 62/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013257) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pakstg.md)
+Federal act, first published BGBl. I Nr. 62/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013257) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pakstg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pakstg.md)
 
 ## § 1 PakStG
 **Steuergegenstand**

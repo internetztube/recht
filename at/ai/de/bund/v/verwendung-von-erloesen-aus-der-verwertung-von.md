@@ -1,6 +1,6 @@
 # Verwendung von Erlösen aus der Verwertung von Ehrengeschenken
 
-Ordinance, first published BGBl. II Nr. 36/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010996) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verwendung-von-erloesen-aus-der-verwertung-von.md)
+Ordinance, first published BGBl. II Nr. 36/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010996) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verwendung-von-erloesen-aus-der-verwertung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verwendung-von-erloesen-aus-der-verwertung-von.md)
 
 ## § 1 Verwendung von Erlösen aus der Verwertung von Ehrengeschenken
 § 1. Vereinnahmte Erlöse aus der Verwertung von Ehrengeschenken, die Bediensteten des Rechnungshofes übergeben wurden, sind für Zuwendungen und Kostenersätze sozialer Art zugunsten von Bediensteten aus diesem Planstellenbereich sowie für Zuwendungen an karitative Einrichtungen zu verwenden.

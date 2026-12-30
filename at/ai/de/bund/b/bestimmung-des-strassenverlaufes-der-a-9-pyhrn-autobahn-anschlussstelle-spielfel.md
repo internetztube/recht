@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Anschlussstelle Spielfeld (Vollausbau) im Bereich der Gemeinde Spielfeld
 
-Ordinance, first published BGBl. II Nr. 72/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001168) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-spielfel.md)
+Ordinance, first published BGBl. II Nr. 72/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001168) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-spielfel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-9-pyhrn-autobahn-anschlussstelle-spielfel.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 9 Pyhrn Autobahn – Anschlussstelle Spielfeld (Vollausbau) im Bereich der Gemeinde Spielfeld
 Die Anschlussstelle “Spielfeld” (Vollausbau) der A 9 Pyhrn Autobahn wird im Bereich der Gemeinde Spielfeld wie folgt bestimmt:

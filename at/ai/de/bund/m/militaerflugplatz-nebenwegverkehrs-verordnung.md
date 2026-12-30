@@ -1,6 +1,6 @@
 # Militärflugplatz-Nebenwegverkehrs-Verordnung
 
-Ordinance, first published BGBl. II Nr. 254/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006416) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/militaerflugplatz-nebenwegverkehrs-verordnung.md)
+Ordinance, first published BGBl. II Nr. 254/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006416) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/militaerflugplatz-nebenwegverkehrs-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/militaerflugplatz-nebenwegverkehrs-verordnung.md)
 
 ## § 1 Militärflugplatz-Nebenwegverkehrs-Verordnung
 § 1. (1) Die örtlich zuständige Militärflugleitung hat die Landung des aus einem Drittstaat einfliegenden und den Abflug des nach einem Drittstaat abfliegenden Luftfahrzeuges im Sinne von § 31 Abs. 1 Z 3 ZollR-DG jeweils 90 Minuten vorher dem Zollamt Österreich zu melden. Die Meldung hat folgende Mindestangaben zu enthalten:

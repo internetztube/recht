@@ -1,6 +1,6 @@
 # GrundanteilV 2016
 
-Ordinance, first published BGBl. II Nr. 99/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009521) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundanteilv-2016.md)
+Ordinance, first published BGBl. II Nr. 99/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009521) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundanteilv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundanteilv-2016.md)
 
 ## § 1 GrundanteilV 2016
 § 1. Für die Bemessung der Absetzung für Abnutzung von den Anschaffungskosten eines bebauten Grundstückes ist der Anteil des Grund und Bodens auszuscheiden. Ohne Nachweis ist der auszuscheidende Anteil des Grund und Bodens nach Maßgabe der folgenden Bestimmungen zu ermitteln.

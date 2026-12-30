@@ -1,6 +1,6 @@
 # Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen des Königreiches Schweden
 
-Notice, first published BGBl. Nr. 342/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002731) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-und-amtliche-pruefungs-und-gewaehrzeichen-des-koenigreiches-schwe.md)
+Notice, first published BGBl. Nr. 342/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002731) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoheitszeichen-und-amtliche-pruefungs-und-gewaehrzeichen-des-koenigreiches-schwe.md)
 
 ## § 0 Hoheitszeichen und amtliche Prüfungs- und Gewährzeichen des Königreiches Schweden
 *No text in this corpus, open it in RIS.*

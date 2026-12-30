@@ -1,6 +1,6 @@
 # Meldeverordnung FinStab 2024
 
-Ordinance, first published BGBl. II Nr. 87/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012558) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldeverordnung-finstab-2024.md)
+Ordinance, first published BGBl. II Nr. 87/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012558) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldeverordnung-finstab-2024.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/meldeverordnung-finstab-2024.md)
 
 ## § 1 Meldeverordnung FinStab 2024
 **Abschnitt 1: Unkonsolidiertes Risiko**

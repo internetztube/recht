@@ -1,6 +1,6 @@
 # Kanzleiassistent/Kanzleiassistentin-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 63/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011040) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kanzleiassistent-kanzleiassistentin.md)
+Ordinance, first published BGBl. II Nr. 63/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011040) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kanzleiassistent-kanzleiassistentin.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kanzleiassistent-kanzleiassistentin.md)
 
 Open the part you need:
 

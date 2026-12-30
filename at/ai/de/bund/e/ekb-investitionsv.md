@@ -1,6 +1,6 @@
 # Absetzbetrag für begünstigte Investitionen im Rahmen der Energiekrisenbeiträge (EKB-InvestitionsV)
 
-Ordinance, first published BGBl. II Nr. 194/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012296) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/ekb-investitionsv.md)
+Ordinance, first published BGBl. II Nr. 194/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012296) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/ekb-investitionsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/ekb-investitionsv.md)
 
 ## § 1 EKB-InvestitionsV
 **Allgemeines**

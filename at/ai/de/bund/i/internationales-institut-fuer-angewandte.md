@@ -1,6 +1,6 @@
 # Internationales Institut für angewandte Systemanalyse
 
-Federal act, first published BGBl. Nr. 219/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000717) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/internationales-institut-fuer-angewandte.md)
+Federal act, first published BGBl. Nr. 219/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000717) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/internationales-institut-fuer-angewandte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/internationales-institut-fuer-angewandte.md)
 
 ## § 1 Internationales Institut für angewandte Systemanalyse
 § 1. Das Internationale Institut für angewandte Systemanalyse ist von der Verpflichtung zur Entrichtung des Dienstgeberbeitrages zum Ausgleichsfonds für Familienbeihilfen befreit. Die Bediensteten des Instituts, die nicht österreichische Staatsbürger sind, sind von den Leistungen aus dem Familienlastenausgleich ausgeschlossen; gleiches gilt für deren Ehegatten und minderjährige Kinder, sofern sie mit dem Bediensteten in einer Haushaltsgemeinschaft leben.

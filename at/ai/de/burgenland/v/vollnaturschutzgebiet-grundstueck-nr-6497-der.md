@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Grundstück Nr. 6497 der KG. Mönchhof in der Ried „Hutweide“ (VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER)
 
-State law, first published LGBl. Nr. 11/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000552) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-grundstueck-nr-6497-der.md)
+State law, first published LGBl. Nr. 11/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000552) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-grundstueck-nr-6497-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-grundstueck-nr-6497-der.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GRUNDSTUECK-NR-6497-DER
 **§ 1**

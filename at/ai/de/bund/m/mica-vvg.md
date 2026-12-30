@@ -1,6 +1,6 @@
 # MiCA-Verordnung-Vollzugsgesetz (MiCA-VVG)
 
-Federal act, first published BGBl. I Nr. 111/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012654) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/mica-vvg.md)
+Federal act, first published BGBl. I Nr. 111/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012654) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mica-vvg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/mica-vvg.md)
 
 Open the part you need:
 

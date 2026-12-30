@@ -1,6 +1,6 @@
 # Abgabe von land- und forstwirtschaftlichen Betrieben (AbglufBG)
 
-Federal act, first published BGBl. Nr. 166/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003917) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abglufbg.md)
+Federal act, first published BGBl. Nr. 166/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003917) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abglufbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abglufbg.md)
 
 ## Art. 1 § 1 AbglufBG
 **Artikel I.**

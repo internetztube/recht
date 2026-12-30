@@ -1,6 +1,6 @@
 # Einrichtung eines Implantatregisters für den Bereich der Hüftendoprothetik
 
-Ordinance, first published BGBl. II Nr. 432/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006100) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einrichtung-eines-implantatregisters-fuer-den.md)
+Ordinance, first published BGBl. II Nr. 432/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006100) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einrichtung-eines-implantatregisters-fuer-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einrichtung-eines-implantatregisters-fuer-den.md)
 
 ## § 1 Einrichtung eines Implantatregisters für den Bereich der Hüftendoprothetik
 § 1. (1) Durch diese Verordnung wird ein Implantatregister für den Bereich der Hüftendoprothetik eingerichtet.

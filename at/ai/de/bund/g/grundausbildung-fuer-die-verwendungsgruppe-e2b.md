@@ -1,6 +1,6 @@
 # Grundausbildung für die Verwendungsgruppe E2b (Justizanstalten)
 
-Ordinance, first published BGBl. II Nr. 124/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004662) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundausbildung-fuer-die-verwendungsgruppe-e2b.md)
+Ordinance, first published BGBl. II Nr. 124/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004662) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundausbildung-fuer-die-verwendungsgruppe-e2b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundausbildung-fuer-die-verwendungsgruppe-e2b.md)
 
 Open the part you need:
 

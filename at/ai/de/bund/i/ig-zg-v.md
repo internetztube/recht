@@ -1,6 +1,6 @@
 # Einrichtungen der Vereinten Nationen, denen Rechtshilfe zu leisten ist (IG-ZG-V)
 
-Ordinance, first published BGBl. II Nr. 296/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011209) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ig-zg-v.md)
+Ordinance, first published BGBl. II Nr. 296/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011209) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ig-zg-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ig-zg-v.md)
 
 ## § 1 IG-ZG-V
 § 1. Folgenden Einrichtungen der Vereinten Nationen ist nach den Bestimmungen des IG-ZG Rechtshilfe zu leisten:

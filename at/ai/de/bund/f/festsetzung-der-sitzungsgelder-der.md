@@ -1,6 +1,6 @@
 # Festsetzung der Sitzungsgelder der Regulierungskommission
 
-Ordinance, first published BGBl. II Nr. 206/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012306) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-sitzungsgelder-der.md)
+Ordinance, first published BGBl. II Nr. 206/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012306) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-sitzungsgelder-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-sitzungsgelder-der.md)
 
 ## § 1 Festsetzung der Sitzungsgelder der Regulierungskommission
 § 1. Jedem Mitglied der Regulierungskommission gebührt an einem Tag für die Teilnahme an Sitzungen ein Sitzungsgeld von 120 Euro für jede angefangene halbe Stunde.

@@ -1,6 +1,6 @@
 # Konjunkturstatistik im Produzierenden Bereich
 
-Ordinance, first published BGBl. II Nr. 210/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002670) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/konjunkturstatistik-im-produzierenden-bereich.md)
+Ordinance, first published BGBl. II Nr. 210/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002670) · [earlier versions (9)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/konjunkturstatistik-im-produzierenden-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/konjunkturstatistik-im-produzierenden-bereich.md)
 
 Open the part you need:
 

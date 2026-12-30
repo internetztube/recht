@@ -1,6 +1,6 @@
 # Entgelte für die Rechtsberatung in Beschwerdeverfahren vor dem Asylgerichtshof
 
-Ordinance, first published BGBl. II Nr. 320/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007474) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/entgelte-fuer-die-rechtsberatung-in.md)
+Ordinance, first published BGBl. II Nr. 320/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007474) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/entgelte-fuer-die-rechtsberatung-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/entgelte-fuer-die-rechtsberatung-in.md)
 
 ## § 1 Entgelte für die Rechtsberatung in Beschwerdeverfahren vor dem Asylgerichtshof
 § 1. (1) Das Entgelt für den in einem Beschwerdeverfahren vor dem Asylgerichtshof gemäß § 66 Abs. 1 Asylgesetz einem Asylwerber amtswegig zur Seite gestellten Rechtsberater beträgt 211,00 Euro exklusive USt., wenn mit der Rechtsberatung eine juristische Person betraut wurde.

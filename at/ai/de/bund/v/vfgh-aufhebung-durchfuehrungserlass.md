@@ -1,6 +1,6 @@
 # VfGH-Aufhebung Durchführungserlaß Kraftfahrgesetz 1967
 
-Notice, first published BGBl. Nr. 17/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000928) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-durchfuehrungserlass.md)
+Notice, first published BGBl. Nr. 17/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000928) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-durchfuehrungserlass.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-durchfuehrungserlass.md)
 
 ## Art. 1 VfGH-Aufhebung Durchführungserlaß Kraftfahrgesetz 1967
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 1. Oktober 1987, V 33/87-4, die „Anordnung'' zu § 28 Abs. 3 lit. a und b des Kraftfahrgesetzes 1967 im „Allgemeinen Durchführungserlaß zum Kraftfahrgesetz 1967 - Fassung 1979 (ADE 1979)'' - Rundschreiben des Bundesministers für Verkehr vom 24. September 1979, Zl. 71 300/3-IV/4-1979, an alle Landeshauptmänner, lautend:

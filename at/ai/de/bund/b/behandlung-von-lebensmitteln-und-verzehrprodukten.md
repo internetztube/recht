@@ -1,6 +1,6 @@
 # Behandlung von Lebensmitteln und Verzehrprodukten mit ionisierenden Strahlen
 
-Ordinance, first published BGBl. II Nr. 327/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000940) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/behandlung-von-lebensmitteln-und-verzehrprodukten.md)
+Ordinance, first published BGBl. II Nr. 327/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000940) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/behandlung-von-lebensmitteln-und-verzehrprodukten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/behandlung-von-lebensmitteln-und-verzehrprodukten.md)
 
 ## § 1 Behandlung von Lebensmitteln und Verzehrprodukten mit ionisierenden Strahlen
 **Geltungsbereich**

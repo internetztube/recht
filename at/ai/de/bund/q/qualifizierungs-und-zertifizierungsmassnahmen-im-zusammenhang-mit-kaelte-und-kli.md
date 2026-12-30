@@ -1,6 +1,6 @@
 # Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Kälte- und Klimaanlagen sowie Wärmepumpen
 
-Ordinance, first published BGBl. II Nr. 2/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/q/qualifizierungs-und-zertifizierungsmassnahmen-im-zusammenhang-mit-kaelte-und-kli.md)
+Ordinance, first published BGBl. II Nr. 2/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007102) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/q/qualifizierungs-und-zertifizierungsmassnahmen-im-zusammenhang-mit-kaelte-und-kli.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/q/qualifizierungs-und-zertifizierungsmassnahmen-im-zusammenhang-mit-kaelte-und-kli.md)
 
 ## § 1 Qualifizierungs- und Zertifizierungsmaßnahmen im Zusammenhang mit Kälte- und Klimaanlagen sowie Wärmepumpen
 **Regelungsbereich**

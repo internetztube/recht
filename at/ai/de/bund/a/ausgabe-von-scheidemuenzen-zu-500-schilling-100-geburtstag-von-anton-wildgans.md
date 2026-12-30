@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „100. Geburtstag von Anton Wildgans“
 
-Federal act, first published BGBl. Nr. 212/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004341) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-geburtstag-von-anton-wildgans.md)
+Federal act, first published BGBl. Nr. 212/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004341) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-geburtstag-von-anton-wildgans.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-geburtstag-von-anton-wildgans.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „100. Geburtstag von Anton Wildgans“
 § 1. Anläßlich des 100. Geburtstages von Anton Wildgans werden ab dem 26. Mai 1981 Scheidemünzen zu 500 Schilling ausgegeben.

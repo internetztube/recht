@@ -1,6 +1,6 @@
 # Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG
 
-Ordinance, first published BGBl. II Nr. 362/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011635) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/muster-fuer-informationsschreiben-der-behoerde.md)
+Ordinance, first published BGBl. II Nr. 362/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011635) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/muster-fuer-informationsschreiben-der-behoerde.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/muster-fuer-informationsschreiben-der-behoerde.md)
 
 ## § 1 Muster für Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG
 § 1. Im Falle von Verwaltungsübertretungen gemäß § 20 Abs. 1 und 2 sowie § 32 Abs. 1 zweiter Satz des Bundesstraßen-Mautgesetzes 2002 – BStMG, BGBl. I Nr. 109/2002, sind Informationsschreiben der Behörde gemäß § 30b Abs. 6 BStMG nach dem Muster der Anlage zu gestalten.

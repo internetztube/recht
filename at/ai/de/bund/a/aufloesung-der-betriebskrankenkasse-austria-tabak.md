@@ -1,6 +1,6 @@
 # Auflösung der Betriebskrankenkasse Austria Tabak
 
-Ordinance, first published BGBl. II Nr. 303/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009667) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufloesung-der-betriebskrankenkasse-austria-tabak.md)
+Ordinance, first published BGBl. II Nr. 303/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009667) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufloesung-der-betriebskrankenkasse-austria-tabak.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufloesung-der-betriebskrankenkasse-austria-tabak.md)
 
 ## § 1 Auflösung der Betriebskrankenkasse Austria Tabak
 § 1. Die Betriebskrankenkasse Austria Tabak gilt aufgrund des Antrages der Generalversammlung der Betriebskrankenkasse vom 3. November 2015 mit Ablauf des 31. Dezember 2016 als aufgelöst, wobei die Rechtsfähigkeit der Betriebskrankenkasse und die Beschlussfähigkeit ihrer Organe ausschließlich zur Durchführung der Abschlussarbeiten (Erstellung des Jahresabschlusses 2016) und der Übertragung des Vermögens bis 30. Juni 2017 aufrecht bleiben.

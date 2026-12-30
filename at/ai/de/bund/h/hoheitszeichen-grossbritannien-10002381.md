@@ -2,7 +2,7 @@
 
 > NOTE: This is not the principal act called Hoheitszeichen - Großbritannien. That is [Hoheitszeichen – Großbritannien](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-grossbritannien-10002290.md) (1 provisions); this file has 1.
 
-Notice, first published BGBl. Nr. 32/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002381) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoheitszeichen-grossbritannien-10002381.md)
+Notice, first published BGBl. Nr. 32/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002381) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoheitszeichen-grossbritannien-10002381.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoheitszeichen-grossbritannien-10002381.md)
 
 ## Art. 1 Hoheitszeichen - Großbritannien
 Auf Grund des § 6 Abs. 2 Markenschutzgesetz 1970, BGBl. Nr. 260, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf die britischen Hoheitszeichen „Auszeichnung der Königin für Exportleistungen“ und „Auszeichnung der Königin für technologische Leistungen“ in ihren drei Ausführungsformen, die im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, Anwendung findet.

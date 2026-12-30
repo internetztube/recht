@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [ADR - Widerruf von elf Vereinbarungen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-elf-vereinbarungen.md) (1 provisions)
 
-Notice, first published BGBl. Nr. 627/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012220) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-elf-vereinbarungen-10012220.md)
+Notice, first published BGBl. Nr. 627/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012220) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-elf-vereinbarungen-10012220.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-elf-vereinbarungen-10012220.md)
 
 ## Art. 1 ADR - Widerruf von elf Vereinbarungen
 Die Vereinbarungen zwischen dem Minister für Verkehr der Republik Italien und dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich

@@ -1,6 +1,6 @@
 # Aufwertungsfaktoren, Höchstbeitragsgrundlage und Geringfügigkeitsgrenze in ruhe- und versorgungsrechtlichen Angelegenheiten 2013 (AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0925)
 
-State law, first published LGBl. Nr. 16/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000925) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-0925.md)
+State law, first published LGBl. Nr. 16/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000925) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-0925.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-0925.md)
 
 ## § 1 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-0925
 **§ 1**

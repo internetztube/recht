@@ -1,6 +1,6 @@
 # Insolvenzrechtseinführungsgesetz (IEG)
 
-Federal act, first published RGBl. Nr. 337/1914. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001735) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ieg.md)
+Federal act, first published RGBl. Nr. 337/1914. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001735) · [earlier versions (18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ieg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ieg.md)
 
 ## § 1 IEG
 **Beginn der Wirksamkeit und Verhältnis zu anderen Gesetzen.**
@@ -9,7 +9,7 @@ Federal act, first published RGBl. Nr. 337/1914. [in force today (official)](htt
 (Anm.: Abs. 3 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
 Version since 1997-10-01 (BGBl. I Nr. 114/1997), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12039536)
 Decisions (1 of 1):
-- [OGH 8ObS5/05a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/02/JJT_20050217_OGH0002_008OBS00005_05A0000_000.md) 2005-02-17: … edoch nur Urlaubsentschädigung für 72 Werktage als gesichert anerkannt und jenen Teil der Urlaubsentschädigung, der auf die Urlaubsjahre 1997/1998 und 1998/1999 entfiel, als wegen Verjährung nicht gesichert im Sinne des § 1 Abs 2 IEG - so wie das Berufungsgericht - abgewiesen.
+- [OGH 8ObS5/05a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2005/02/JJT_20050217_OGH0002_008OBS00005_05A0000_000.md) 2005-02-17: … edoch nur Urlaubsentschädigung für 72 Werktage als gesichert anerkannt und jenen Teil der Urlaubsentschädigung, der auf die Urlaubsjahre 1997/1998 und 1998/1999 entfiel, als wegen Verjährung nicht gesichert im Sinne des § 1 Abs 2 IEG - …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=IEG%20%C2%A71)
 
 ## § 2 IEG

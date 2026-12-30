@@ -1,6 +1,6 @@
 # Eisenbahnzufahrtsstraße in Schachendorf, Auflassung (EISENBAHNZUFAHRTSSTRASSE-IN-SCHACHENDORF-AUFLASS)
 
-State law, first published LGBl. Nr. 60/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000238) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-schachendorf-auflass.md)
+State law, first published LGBl. Nr. 60/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000238) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/eisenbahnzufahrtsstrasse-in-schachendorf-auflass.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/eisenbahnzufahrtsstrasse-in-schachendorf-auflass.md)
 
 ## § 1 EISENBAHNZUFAHRTSSTRASSE-IN-SCHACHENDORF-AUFLASS
 § 1

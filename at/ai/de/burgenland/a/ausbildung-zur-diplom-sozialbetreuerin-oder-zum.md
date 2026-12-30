@@ -1,6 +1,6 @@
 # Ausbildung zur Diplom-Sozialbetreuerin oder zum Diplom-Sozialbetreuer (AUSBILDUNG-ZUR-DIPLOM-SOZIALBETREUERIN-ODER-ZUM)
 
-State law, first published LGBl. Nr. 83/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000971) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/ausbildung-zur-diplom-sozialbetreuerin-oder-zum.md)
+State law, first published LGBl. Nr. 83/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000971) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/ausbildung-zur-diplom-sozialbetreuerin-oder-zum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/ausbildung-zur-diplom-sozialbetreuerin-oder-zum.md)
 
 ## § 1 AUSBILDUNG-ZUR-DIPLOM-SOZIALBETREUERIN-ODER-ZUM
 **§ 1**

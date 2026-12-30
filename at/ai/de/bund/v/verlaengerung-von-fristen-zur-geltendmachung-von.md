@@ -1,6 +1,6 @@
 # Verlängerung von Fristen zur Geltendmachung von Rückstellungsansprüchen nach dem Ersten, Zweiten, Dritten und Fünften Rückstellungsgesetz
 
-Ordinance, first published BGBl. Nr. 167/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010169) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-von-fristen-zur-geltendmachung-von.md)
+Ordinance, first published BGBl. Nr. 167/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010169) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-von-fristen-zur-geltendmachung-von.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-von-fristen-zur-geltendmachung-von.md)
 
 ## § 1 Verlängerung von Fristen zur Geltendmachung von Rückstellungsansprüchen nach dem Ersten, Zweiten, Dritten und Fünften Rückstellungsgesetz
 § 1. Die Frist für die Geltendmachung von Rückstellungsansprüchen nach dem Zweiten Rückstellungsgesetz wird bis zum Ablauf von sechs Monaten nach Einschaltung des Urteiles (Verfallserkenntnisses) in der amtlichen Zeitung verlängert.

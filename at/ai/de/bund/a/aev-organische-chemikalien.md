@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus der Herstellung von organischen Chemikalien (AEV Organische Chemikalien)
 
-Ordinance, first published BGBl. II Nr. 272/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002743) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-organische-chemikalien.md)
+Ordinance, first published BGBl. II Nr. 272/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002743) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-organische-chemikalien.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-organische-chemikalien.md)
 
 Open the part you need:
 

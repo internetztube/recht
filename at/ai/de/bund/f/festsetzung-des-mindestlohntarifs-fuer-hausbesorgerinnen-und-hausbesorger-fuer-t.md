@@ -1,6 +1,6 @@
 # Festsetzung des Mindestlohntarifs für Hausbesorgerinnen und Hausbesorger für Tirol
 
-Ordinance, first published BGBl. II Nr. 266/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013027) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-hausbesorgerinnen-und-hausbesorger-fuer-t.md)
+Ordinance, first published BGBl. II Nr. 266/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013027) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-hausbesorgerinnen-und-hausbesorger-fuer-t.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-des-mindestlohntarifs-fuer-hausbesorgerinnen-und-hausbesorger-fuer-t.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31), § 4 (until 2026-12-31), § 5 (until 2026-12-31), § 6 (until 2026-12-31), § 7 (until 2026-12-31)
 

@@ -1,6 +1,6 @@
 # Führen von Reizstoffsprühgeräten (Pfeffersprays) durch zivile Strafvollzugsbedienstete
 
-Ordinance, first published BGBl. II Nr. 257/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013287) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuehren-von-reizstoffspruehgeraeten-pfeffersprays.md)
+Ordinance, first published BGBl. II Nr. 257/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013287) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuehren-von-reizstoffspruehgeraeten-pfeffersprays.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuehren-von-reizstoffspruehgeraeten-pfeffersprays.md)
 
 ## § 1 Führen von Reizstoffsprühgeräten (Pfeffersprays) durch zivile Strafvollzugsbedienstete
 § 1. Vollzugsbedienstete, die nicht der Justizwache angehören, werden ermächtigt, bei Ausübung ihres Dienstes durch das Bundesministerium für Justiz für diesen Zweck zur Verfügung gestellte Reizstoffsprühgeräte (Pfeffersprays) mit sich zu führen. Der Gebrauch ist auf den Fall der Notwehr (im Sinne des Strafgesetzbuches) beschränkt.

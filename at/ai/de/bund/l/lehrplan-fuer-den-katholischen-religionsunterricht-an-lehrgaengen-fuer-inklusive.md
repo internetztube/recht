@@ -1,6 +1,6 @@
 # Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik
 
-Notice, first published BGBl. II Nr. 278/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009655) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-lehrgaengen-fuer-inklusive.md)
+Notice, first published BGBl. II Nr. 278/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009655) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-lehrgaengen-fuer-inklusive.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-fuer-den-katholischen-religionsunterricht-an-lehrgaengen-fuer-inklusive.md)
 
 ## § 1 Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik
 § 1. Der in der Anlage wiedergegebene Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Inklusive Elementarpädagogik wurde von der Katholischen Kirche erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht.

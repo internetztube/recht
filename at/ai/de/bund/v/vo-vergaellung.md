@@ -1,6 +1,6 @@
 # Vergällung von Alkohol (VO-Vergällung)
 
-Ordinance, first published BGBl. Nr. 41/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004943) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-vergaellung.md)
+Ordinance, first published BGBl. Nr. 41/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004943) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-vergaellung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-vergaellung.md)
 
 ## § 1 VO-Vergällung
 § 1. Alkohol, der gemäß § 4 des Alkoholsteuergesetzes zur Herstellung steuerfreier Erzeugnisse oder zu steuerbefreiten Zwecken verwendet werden soll, ist nach Maßgabe dieser Verordnung zu vergällen.

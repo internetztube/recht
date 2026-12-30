@@ -1,6 +1,6 @@
 # Geschäftsordnung für die Bezirkshauptmannschaften im Burgenland (Bgld. BH-GeO)
 
-State law, first published LGBl. Nr. 45/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001472) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bh-geo.md)
+State law, first published LGBl. Nr. 45/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001472) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bh-geo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bh-geo.md)
 
 ## § 1 Bgld. BH-GeO
 **§ 1**

@@ -1,6 +1,6 @@
 # Durchführung des automationsunterstützten Datenverkehrs in Verfahren vor der Studienbeihilfenbehörde
 
-Ordinance, first published BGBl. Nr. 699/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009990) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-automationsunterstuetzten.md)
+Ordinance, first published BGBl. Nr. 699/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009990) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-automationsunterstuetzten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-automationsunterstuetzten.md)
 
 ## § 1 Durchführung des automationsunterstützten Datenverkehrs in Verfahren vor der Studienbeihilfenbehörde
 § 1. (1) Folgende Daten des Antragstellers, seiner Eltern und Geschwister sowie seines Ehegatten sind im Rahmen von Verfahren nach dem Studienförderungsgesetz von der Studienbeihilfenbehörde durch Anfrage mittels Datenträger (Datenleitung) unter Angabe der jeweiligen Sozialversicherungsnummer oder der Finanzamts- und Steuernummer bei der BRZ GmbH als Dienstleister der Abgabenbehörden des Bundes zu ermitteln:

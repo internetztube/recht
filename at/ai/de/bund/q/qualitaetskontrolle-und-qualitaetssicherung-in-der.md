@@ -1,6 +1,6 @@
 # Qualitätskontrolle und Qualitätssicherung in der HIV-Diagnostik
 
-Ordinance, first published BGBl. Nr. 772/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010835) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/q/qualitaetskontrolle-und-qualitaetssicherung-in-der.md)
+Ordinance, first published BGBl. Nr. 772/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010835) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/q/qualitaetskontrolle-und-qualitaetssicherung-in-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/q/qualitaetskontrolle-und-qualitaetssicherung-in-der.md)
 
 ## § 1 Qualitätskontrolle und Qualitätssicherung in der HIV-Diagnostik
 **Begriffsbestimmungen, Grundsätzliches**

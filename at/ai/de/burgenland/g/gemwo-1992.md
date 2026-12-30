@@ -1,6 +1,6 @@
 # Gemeindewahlordnung 1992 (GemWO 1992)
 
-State law, first published LGBl. Nr. 54/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000304) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemwo-1992.md)
+State law, first published LGBl. Nr. 54/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000304) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemwo-1992.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemwo-1992.md)
 
 **Enacted changes:** § 71 (new from 2027-07-01), § 87 (new from 2027-07-01)
 

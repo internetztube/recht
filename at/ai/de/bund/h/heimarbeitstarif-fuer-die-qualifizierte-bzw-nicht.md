@@ -1,6 +1,6 @@
 # Heimarbeitstarif für die qualifizierte bzw. nicht qualifizierte Herstellung oder Bearbeitung von kunstgewerblichen Artikeln aller Art durch Heimarbeiterinnen und Heimarbeiter
 
-Ordinance, first published BGBl. II Nr. 255/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013285) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heimarbeitstarif-fuer-die-qualifizierte-bzw-nicht.md)
+Ordinance, first published BGBl. II Nr. 255/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013285) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heimarbeitstarif-fuer-die-qualifizierte-bzw-nicht.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heimarbeitstarif-fuer-die-qualifizierte-bzw-nicht.md)
 
 ## § 1 Heimarbeitstarif für die qualifizierte bzw. nicht qualifizierte Herstellung oder Bearbeitung von kunstgewerblichen Artikeln aller Art durch Heimarbeiterinnen und Heimarbeiter
 **Heimarbeitstarif**

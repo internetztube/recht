@@ -1,6 +1,6 @@
 # EU-Umgründungsgesetz (EU-UmgrG)
 
-Federal act, first published BGBl. I Nr. 78/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012317) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eu-umgrg.md)
+Federal act, first published BGBl. I Nr. 78/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012317) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eu-umgrg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eu-umgrg.md)
 
 Open the part you need:
 

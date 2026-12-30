@@ -1,6 +1,6 @@
 # Deaktivierungsverordnung 2016 (DeaktV 2016)
 
-Ordinance, first published BGBl. II Nr. 77/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009502) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/deaktv-2016.md)
+Ordinance, first published BGBl. II Nr. 77/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009502) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/deaktv-2016.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/deaktv-2016.md)
 
 ## § 1 DeaktV 2016
 **Nachweis der erfolgten Deaktivierungsarbeiten**

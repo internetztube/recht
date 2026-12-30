@@ -1,6 +1,6 @@
 # UGB-Formblatt-V
 
-Ordinance, first published BGBl. II Nr. 316/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005980) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/ugb-formblatt-v.md)
+Ordinance, first published BGBl. II Nr. 316/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005980) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/ugb-formblatt-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/ugb-formblatt-v.md)
 
 ## § 1 UGB-Formblatt-V
 § 1. (1) Für die Offenlegung der Bilanz und des Anhangs einer kleinen Gesellschaft mit beschränkter Haftung in Papierform genügt die Verwendung der Formblätter Anlagen 1 und 2, für die Offenlegung der Bilanz einer Kleinstkapitalgesellschaft in der Rechtsform einer Gesellschaft mit beschränkter Haftung in Papierform genügt die Verwendung des Formblattes Anlage 1.

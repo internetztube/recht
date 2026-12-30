@@ -1,6 +1,6 @@
 # Auswahlverfahren-Verordnung für den auswärtigen Dienst – BMEIA
 
-Ordinance, first published BGBl. II Nr. 257/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011947) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/auswahlverfahren-verordnung-fuer-den-auswaertigen.md)
+Ordinance, first published BGBl. II Nr. 257/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011947) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auswahlverfahren-verordnung-fuer-den-auswaertigen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/auswahlverfahren-verordnung-fuer-den-auswaertigen.md)
 
 ## § 1 Auswahlverfahren-Verordnung für den auswärtigen Dienst – BMEIA
 **1. Abschnitt**

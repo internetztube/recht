@@ -1,6 +1,6 @@
 # Lehrplan – Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 
-Notice, first published BGBl. Nr. 239/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009666) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-religionsunterricht-der-kirche-jesu.md)
+Notice, first published BGBl. Nr. 239/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009666) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-religionsunterricht-der-kirche-jesu.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-religionsunterricht-der-kirche-jesu.md)
 
 ## Art. 1 Lehrplan – Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage
 Der in der Anlage wiedergegebene Lehrplan für den Religionsunterricht der Kirche Jesu Christi der Heiligen der Letzten Tage an Pflichtschulen, mittleren und höheren Schulen wurde von der Kirche Jesu Christi der Heiligen der Letzten Tage, österreichischer Distrikt, erlassen und wird hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in der Fassung der Religionsunterrichtsgesetz-Novelle 1962, BGBl. Nr. 243, bekanntgemacht.

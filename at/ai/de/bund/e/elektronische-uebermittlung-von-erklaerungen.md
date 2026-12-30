@@ -1,6 +1,6 @@
 # Elektronische Übermittlung von Erklärungen gemäß § 4 NeuFöG
 
-Ordinance, first published BGBl. II Nr. 216/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004194) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/elektronische-uebermittlung-von-erklaerungen.md)
+Ordinance, first published BGBl. II Nr. 216/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004194) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/elektronische-uebermittlung-von-erklaerungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/elektronische-uebermittlung-von-erklaerungen.md)
 
 ## § 1 Elektronische Übermittlung von Erklärungen gemäß § 4 NeuFöG
 § 1. (1) Die elektronische Übermittlung von Erklärungen gemäß § 4 Abs. 1 NeuFöG, mit denen eine Neugründung oder eine Übertragung von Betrieben erklärt wird, ist nur dann zulässig, wenn zwischen der gesetzlichen Berufsvertretung, der der Betriebsinhaber zuzurechnen ist, und der in Betracht kommenden Behörde ein ständiger Datenverkehr eingerichtet ist.

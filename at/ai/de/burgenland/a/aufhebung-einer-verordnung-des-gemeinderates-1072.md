@@ -1,6 +1,6 @@
 # Aufhebung einer Verordnung des Gemeinderates der Gemeinde Schützen am Gebirge (AUFHEBUNG-EINER-VERORDNUNG-DES-GEMEINDERATES-1072)
 
-State law, first published LGBl. Nr. 40/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001072) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufhebung-einer-verordnung-des-gemeinderates-1072.md)
+State law, first published LGBl. Nr. 40/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001072) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufhebung-einer-verordnung-des-gemeinderates-1072.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufhebung-einer-verordnung-des-gemeinderates-1072.md)
 
 ## § 1 AUFHEBUNG-EINER-VERORDNUNG-DES-GEMEINDERATES-1072
 **§ 1**

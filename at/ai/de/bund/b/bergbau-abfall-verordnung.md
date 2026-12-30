@@ -1,6 +1,6 @@
 # Bergbau-Abfall-Verordnung
 
-Ordinance, first published BGBl. II Nr. 130/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006761) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bergbau-abfall-verordnung.md)
+Ordinance, first published BGBl. II Nr. 130/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006761) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bergbau-abfall-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bergbau-abfall-verordnung.md)
 
 ## § 1 Bergbau-Abfall-Verordnung
 **Ziele**

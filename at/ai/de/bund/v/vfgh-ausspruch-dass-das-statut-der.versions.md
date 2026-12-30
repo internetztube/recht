@@ -1,0 +1,10 @@
+# VfGH-Ausspruch, dass das Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten- und Ingenieurkonsulenten gesetzwidrig war: earlier versions
+
+[VfGH-Ausspruch, dass das Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten- und Ingenieurkonsulenten gesetzwidrig war, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-das-statut-der.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003050&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2003-11-29 (BGBl. II Nr. 544/2003): [VfGH-Ausspruch, dass das Statut der Wohlfahrtseinrichtungen der Bundeskammer der Architekten- und Ingenieurkonsulenten gesetzwidrig war as it stood](https://raw.githubusercontent.com/internetztube/recht/e73e65ea2534efafd673ff3abdf1b15c79c2d020/at/law/de/bund/v/vfgh-ausspruch-dass-das-statut-der.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

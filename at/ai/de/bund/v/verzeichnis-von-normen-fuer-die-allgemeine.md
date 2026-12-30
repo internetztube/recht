@@ -1,6 +1,6 @@
 # Verzeichnis von Normen für die allgemeine Sicherheit von Verbraucherprodukten
 
-Ordinance, first published BGBl. II Nr. 233/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010301) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verzeichnis-von-normen-fuer-die-allgemeine.md)
+Ordinance, first published BGBl. II Nr. 233/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010301) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verzeichnis-von-normen-fuer-die-allgemeine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verzeichnis-von-normen-fuer-die-allgemeine.md)
 
 ## Art. 1 Verzeichnis von Normen für die allgemeine Sicherheit von Verbraucherprodukten
 Die Bezugsdaten und Titel nachfolgend angeführter Europäischer Normen wurden durch Mitteilung der Kommission im Rahmen der Durchführung der Richtlinie 2001/95/EG des Europäischen Parlaments und des Rates vom 3. Dezember 2001 über die allgemeine Produktsicherheit im Amtsblatt der Europäischen Union veröffentlicht (2017/C 267/03 vom 11. August 2017).

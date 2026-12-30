@@ -1,6 +1,6 @@
 # 46. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 243/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008550) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/46-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 243/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008550) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/46-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/46-nachtrag-zum-arzneibuch.md)
 
 ## § 1 46. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des fünften Nachtrags zum Europäischen Arzneibuch, siebente Ausgabe 2011, Nachtrag 7.5, Amtliche Österreichische Ausgabe, wird in Kraft gesetzt.

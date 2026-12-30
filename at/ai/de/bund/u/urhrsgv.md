@@ -1,6 +1,6 @@
 # Urheberrechtssenatsgebührenverordnung (UrhRSGV)
 
-Ordinance, first published BGBl. II Nr. 247/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004808) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/urhrsgv.md)
+Ordinance, first published BGBl. II Nr. 247/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004808) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/urhrsgv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/urhrsgv.md)
 
 ## § 1 UrhRSGV
 § 1. (1) Den Mitgliedern oder im Vertretungsfall den für sie einschreitenden Ersatzmitgliedern des Urheberrechtsenates gebührt für jeden erledigten Fall eine Vergütung für ihre Tätigkeit im Ausmaß eines Vielfachen der Zeitgrundgebühr von 50 € wie folgt:
@@ -26,7 +26,7 @@ Version since 2006-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 4. Die Gebühr für die Inanspruchnahme des Urheberrechtssenates beträgt für jedes Verfahren 1 800 €, in den in § 1 Abs. 2 bezeichneten Fällen jedoch 800 €.
 Version since 2006-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40079478)
 Decisions (1 of 1):
-- [VfGH B2033/08](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/06/JFT_09909384_08B02033_00.md) 2009-06-16: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte durch die Vorschreibung von Gebühren für die Inanspruchnahme des Urheberrechtssenates in Sachen einer Betriebsgenehmigung einer Verwertungsgesellschaft; keine Gleichheitswidrigke … | cites: Aus demselben Grund sei auch §4 UrhRSGV gesetzwidrig, es mangle dieser Verordnungsstelle an der notwendigen sachgerechten Abstufung.
+- [VfGH B2033/08](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/06/JFT_09909384_08B02033_00.md) 2009-06-16: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte durch die Vorschreibung von Gebühren für die Inanspruchnahme des Urheberrechtssenates in Sachen einer … | cites: Aus demselben Grund sei auch §4 UrhRSGV gesetzwidrig, es mangle dieser Verordnungsstelle an der notwendigen sachgerechten Abstufung.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=UrhRSGV%20%C2%A74)
 
 ## § 5 UrhRSGV

@@ -1,6 +1,6 @@
 # Amtstierärzte – neue Regelung der Dienstverhältnisse
 
-Federal act, first published RGBl. Nr. 148/1901. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010164) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtstieraerzte-neue-regelung-der.md)
+Federal act, first published RGBl. Nr. 148/1901. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010164) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtstieraerzte-neue-regelung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtstieraerzte-neue-regelung-der.md)
 
 ## § 1 Amtstierärzte – neue Regelung der Dienstverhältnisse
 **Allgemeine Bestimmungen.**

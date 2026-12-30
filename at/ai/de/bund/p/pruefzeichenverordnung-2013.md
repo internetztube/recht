@@ -1,6 +1,6 @@
 # Prüfzeichenverordnung 2013
 
-Ordinance, first published BGBl. II Nr. 444/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008703) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefzeichenverordnung-2013.md)
+Ordinance, first published BGBl. II Nr. 444/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008703) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pruefzeichenverordnung-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefzeichenverordnung-2013.md)
 
 ## § 1 Prüfzeichenverordnung 2013
 § 1. (1) Die österreichischen Beschuss- und Typenprüfzeichen für Handfeuerwaffen und höchstbeanspruchte Teile von Handfeuerwaffen und die Typenprüfzeichen für Patronen für solche Waffen sowie die auf Grund des Übereinkommens über die gegenseitige Anerkennung von Beschusszeichen für Handfeuerwaffen, BGBl. Nr. 269/1971, in der Fassung des Artikels II des Bundesgesetzes BGBl. Nr. 233/1984, gleichzuachtenden Beschuss- und Typenprüfzeichen von Belgien, Chile, Deutschland, Finnland, Frankreich, Großbritannien, Italien, Russland, Slowakei, Spanien, Tschechien, Ungarn, Vereinigte Arabische Emirate und Yugoslawien (Namen der Staaten im politischen Sinn) haben, unbeschadet der Bestimmung des § 3, folgendes Aussehen:

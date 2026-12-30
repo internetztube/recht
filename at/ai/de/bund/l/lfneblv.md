@@ -1,6 +1,6 @@
 # Einrechnung von Nebenleistungen in die Lehrverpflichtung (LFNebLV)
 
-Ordinance, first published BGBl. II Nr. 201/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007871) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lfneblv.md)
+Ordinance, first published BGBl. II Nr. 201/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007871) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lfneblv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lfneblv.md)
 
 ## § 1 LFNebLV
 **Leitung mehrtägiger Schulveranstaltungen**

@@ -1,6 +1,6 @@
 # Nichtlinienmäßiger Personenverkehr und Güterverkehr über die Grenze
 
-Ordinance, first published BGBl. Nr. 300/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006252) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nichtlinienmaessiger-personenverkehr-und.md)
+Ordinance, first published BGBl. Nr. 300/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006252) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nichtlinienmaessiger-personenverkehr-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nichtlinienmaessiger-personenverkehr-und.md)
 
 ## § 1 Nichtlinienmäßiger Personenverkehr und Güterverkehr über die Grenze
 **I. Nichtlinienmäßiger Personenverkehr.**

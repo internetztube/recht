@@ -1,6 +1,6 @@
 # Errichtung einer vierten Notarstelle in Klagenfurt und Verlegung des Amtssitzes der Notarstelle Matzen nach Gänserndorf
 
-Ordinance, first published BGBl. Nr. 38/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010386) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/errichtung-einer-vierten-notarstelle-in-klagenfurt.md)
+Ordinance, first published BGBl. Nr. 38/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010386) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/errichtung-einer-vierten-notarstelle-in-klagenfurt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/errichtung-einer-vierten-notarstelle-in-klagenfurt.md)
 
 ## § 1 Errichtung einer vierten Notarstelle in Klagenfurt und Verlegung des Amtssitzes der Notarstelle Matzen nach Gänserndorf
 § 1. Im Sprengel des Landesgerichtes Klagenfurt wird mit Wirksamkeit vom 1. Juni 1962 eine weitere Notarstelle mit dem Amtssitz in Klagenfurt errichtet.

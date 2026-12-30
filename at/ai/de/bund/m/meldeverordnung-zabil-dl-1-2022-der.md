@@ -1,6 +1,6 @@
 # Meldeverordnung ZABIL-DL 1/2022 der Oesterreichischen Nationalbank betreffend die statistische Erfassung des grenzüberschreitenden Dienstleistungsverkehrs
 
-Ordinance, first published BGBl. II Nr. 510/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011728) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/meldeverordnung-zabil-dl-1-2022-der.md)
+Ordinance, first published BGBl. II Nr. 510/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011728) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/meldeverordnung-zabil-dl-1-2022-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/meldeverordnung-zabil-dl-1-2022-der.md)
 
 Open the part you need:
 

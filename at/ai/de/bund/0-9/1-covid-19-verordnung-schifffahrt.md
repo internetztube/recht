@@ -1,6 +1,6 @@
 # 1. COVID-19-Verordnung – Schifffahrt
 
-Ordinance, first published BGBl. II Nr. 265/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011195) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/1-covid-19-verordnung-schifffahrt.md)
+Ordinance, first published BGBl. II Nr. 265/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011195) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-covid-19-verordnung-schifffahrt.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/1-covid-19-verordnung-schifffahrt.md)
 
 ## § 1 1. COVID-19-Verordnung – Schifffahrt
 **Ablauf der Gültigkeit von Dokumenten, Urkunden, Nachweisen und dergleichen**

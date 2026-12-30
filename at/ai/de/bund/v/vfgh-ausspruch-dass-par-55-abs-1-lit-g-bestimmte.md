@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 55 Abs. 1 lit. g, bestimmte Wortfolgen in § 55 Abs. 4 und § 102 Abs. 1 lit. h des Wasserrechtsgesetzes 1959 verfassungswidrig waren
 
-Notice, first published BGBl. I Nr. 24/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007788) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-55-abs-1-lit-g-bestimmte.md)
+Notice, first published BGBl. I Nr. 24/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007788) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-55-abs-1-lit-g-bestimmte.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-55-abs-1-lit-g-bestimmte.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 55 Abs. 1 lit. g, bestimmte Wortfolgen in § 55 Abs. 4 und § 102 Abs. 1 lit. h des Wasserrechtsgesetzes 1959 verfassungswidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 16. März 2012, G 126/1112, dem Bundeskanzler zugestellt am 5. April 2012, zu Recht erkannt:

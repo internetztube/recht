@@ -1,6 +1,6 @@
 # Tourismusverband Badersdorf, Auflösung (TOURISMUSVERBAND-BADERSDORF-AUFLOESUNG)
 
-State law, first published LGBl. Nr. 43/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000627) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/tourismusverband-badersdorf-aufloesung.md)
+State law, first published LGBl. Nr. 43/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000627) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/tourismusverband-badersdorf-aufloesung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/tourismusverband-badersdorf-aufloesung.md)
 
 ## § 1 TOURISMUSVERBAND-BADERSDORF-AUFLOESUNG
 **§ 1**

@@ -1,6 +1,6 @@
 # Zweites Bundesrechtsbereinigungsgesetz (2. BRBG)
 
-Federal act, first published BGBl. I Nr. 61/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010285) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/2-brbg.md)
+Federal act, first published BGBl. I Nr. 61/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010285) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/2-brbg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/2-brbg.md)
 
 ## § 1 2. BRBG
 **Anwendungsbereich**

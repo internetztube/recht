@@ -1,6 +1,6 @@
 # Genehmigungsfreistellungsverordnung
 
-Ordinance, first published BGBl. II Nr. 20/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008019) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigungsfreistellungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 20/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008019) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigungsfreistellungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigungsfreistellungsverordnung.md)
 
 ## § 1 Genehmigungsfreistellungsverordnung
 § 1. Für folgende Arten von Betriebsanlagen ist jedenfalls keine Genehmigung erforderlich, sofern die Merkmale des § 2 erfüllt sind:

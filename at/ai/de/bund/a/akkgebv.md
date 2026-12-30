@@ -1,6 +1,6 @@
 # Akkreditierungsgebührenverordnung (AkkGebV)
 
-Ordinance, first published BGBl. Nr. 70/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007507) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akkgebv.md)
+Ordinance, first published BGBl. Nr. 70/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007507) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akkgebv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akkgebv.md)
 
 ## § 1 AkkGebV
 § 1. Für die nach dem Akkreditierungsgesetz durchzuführenden Amtshandlungen sind folgende Verwaltungsabgaben zu entrichten:

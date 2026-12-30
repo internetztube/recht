@@ -1,6 +1,6 @@
 # Inländische Zweitwohnsitze
 
-Ordinance, first published BGBl. II Nr. 528/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003027) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/inlaendische-zweitwohnsitze.md)
+Ordinance, first published BGBl. II Nr. 528/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003027) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/inlaendische-zweitwohnsitze.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/inlaendische-zweitwohnsitze.md)
 
 ## § 1 Inländische Zweitwohnsitze
 § 1. (1) Bei Abgabepflichtigen, deren Mittelpunkt der Lebensinteressen sich länger als fünf Kalenderjahre im Ausland befindet, begründet eine inländische Wohnung nur in jenen Jahren einen Wohnsitz im Sinne des § 1 des Einkommensteuergesetzes 1988, in denen diese Wohnung allein oder gemeinsam mit anderen inländischen Wohnungen an mehr als 70 Tagen benutzt wird.

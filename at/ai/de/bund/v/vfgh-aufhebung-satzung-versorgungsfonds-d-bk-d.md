@@ -1,6 +1,6 @@
 # VfGH-Aufhebung Satzung Versorgungsfonds d. BK d. Tierärzte Öster.
 
-Notice, first published BGBl. Nr. 107/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000904) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-aufhebung-satzung-versorgungsfonds-d-bk-d.md)
+Notice, first published BGBl. Nr. 107/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000904) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-aufhebung-satzung-versorgungsfonds-d-bk-d.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-aufhebung-satzung-versorgungsfonds-d-bk-d.md)
 
 ## Art. 1 VfGH-Aufhebung Satzung Versorgungsfonds d. BK d. Tierärzte Öster.
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 10. Dezember 1986, Zl. G 140/86-6 bzw. V 63-66/86-8, dem Bundesminister für Gesundheit und Umweltschutz zugestellt am 26. Feber 1987,

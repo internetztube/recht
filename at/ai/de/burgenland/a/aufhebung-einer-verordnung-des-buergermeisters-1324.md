@@ -1,6 +1,6 @@
 # Aufhebung einer Verordnung des Bürgermeisters der Gemeinde Weiden bei Rechnitz (AUFHEBUNG-EINER-VERORDNUNG-DES-BUERGERMEISTERS-1324)
 
-State law, first published LGBl. Nr. 42/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001324) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufhebung-einer-verordnung-des-buergermeisters-1324.md)
+State law, first published LGBl. Nr. 42/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001324) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufhebung-einer-verordnung-des-buergermeisters-1324.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufhebung-einer-verordnung-des-buergermeisters-1324.md)
 
 ## Art. 1 AUFHEBUNG-EINER-VERORDNUNG-DES-BUERGERMEISTERS-1324
 Die Verordnung des Bürgermeisters der Gemeinde Weiden bei Rechnitz vom 06.05.2021, ohne Zahl, mit der aufgrund von Bauarbeiten Verkehrsbeschränkungen auf Güterwegen verfügt werden, wird als gesetzwidrig aufgehoben.

@@ -1,6 +1,6 @@
 # Landes-Grenzwerte-Gesundheitsüberwachungsverordnung (L-GWGÜV)
 
-State law, first published LGBl. Nr. 57/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000896) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/l-gwguev.md)
+State law, first published LGBl. Nr. 57/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000896) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/l-gwguev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/l-gwguev.md)
 
 ## § 1 L-GWGÜV
 **§ 1**

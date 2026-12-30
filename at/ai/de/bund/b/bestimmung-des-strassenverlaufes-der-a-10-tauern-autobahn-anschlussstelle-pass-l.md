@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn-Anschlußstelle „Paß Lueg (Vollausbau)“ im Bereich der Marktgemeinde Werfen
 
-Ordinance, first published BGBl. II Nr. 372/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012692) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-anschlussstelle-pass-l.md)
+Ordinance, first published BGBl. II Nr. 372/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012692) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-anschlussstelle-pass-l.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-anschlussstelle-pass-l.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn-Anschlußstelle „Paß Lueg (Vollausbau)“ im Bereich der Marktgemeinde Werfen
 Die Anschlußstelle „Paß Lueg (Vollausbau)“ der A 10 Tauern Autobahn wird im Bereich der Marktgemeinde Werfen wie folgt bestimmt:

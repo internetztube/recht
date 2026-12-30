@@ -1,6 +1,6 @@
 # Landschaftsschutzverordnung - Forchtenstein-Rosalia (LANDSCHAFTSSCHUTZVERORDNUNG-FORCHTENSTEIN-ROSALI)
 
-State law, first published LGBl. Nr. 17/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000570) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/landschaftsschutzverordnung-forchtenstein-rosali.md)
+State law, first published LGBl. Nr. 17/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000570) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/landschaftsschutzverordnung-forchtenstein-rosali.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/landschaftsschutzverordnung-forchtenstein-rosali.md)
 
 ## § 1 LANDSCHAFTSSCHUTZVERORDNUNG-FORCHTENSTEIN-ROSALI
 **§ 1**

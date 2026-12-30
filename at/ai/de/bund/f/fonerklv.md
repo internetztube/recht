@@ -1,6 +1,6 @@
 # FinanzOnline-Erklärungsverordnung (FOnErklV)
 
-Ordinance, first published BGBl. II Nr. 512/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005197) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fonerklv.md)
+Ordinance, first published BGBl. II Nr. 512/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005197) · [earlier versions (19)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fonerklv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fonerklv.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31), § 4 (until 2026-12-31), § 5 (until 2026-12-31)
 
@@ -44,7 +44,7 @@ NOTE: in force only until 2026-12-31
 Version since 2013-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40145974)
 NOTE: in force only until 2026-12-31
 Decisions (1 of 1):
-- [VwGH 2012/15/0001](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/07/JWT_2012150001_20130725X00.md) 2013-07-25: § 3 der FOnErklV lautet: Paragraph 3, der FOnErklV lautet: "(1)Absatz eins,Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2006.Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach Paragrap …
+- [VwGH 2012/15/0001](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/07/JWT_2012150001_20130725X00.md) 2013-07-25: § 3 der FOnErklV lautet: Paragraph 3, der FOnErklV lautet: "(1)Absatz eins,Der Umfang der elektronisch zu übermittelnden Abgabenerklärungen bestimmt sich nach § 1 Abs. 2 FOnV 2006.Der Umfang der elektronisch zu übermittelnden …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=FOnErklV%20%C2%A73)
 
 ## § 4 FOnErklV

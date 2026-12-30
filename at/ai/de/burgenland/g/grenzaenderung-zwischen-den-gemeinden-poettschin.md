@@ -1,6 +1,6 @@
 # Grenzänderung zwischen den Gemeinden Pöttsching und Bad Sauerbrunn (GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-POETTSCHIN)
 
-State law, first published LGBl. Nr. 63/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000858) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-poettschin.md)
+State law, first published LGBl. Nr. 63/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000858) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-poettschin.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-den-gemeinden-poettschin.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-DEN-GEMEINDEN-POETTSCHIN
 **§ 1**

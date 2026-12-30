@@ -1,6 +1,6 @@
 # Aufwertungsfaktoren und die Höchstbeitragsgrundlage in ruhe- und versorgungsrechtlichen Angelegenheiten für das Jahr 2007 (AUFWERTUNGSFAKTOREN-UND-DIE-HOECHSTBEITRAGSGRUND)
 
-State law, first published LGBl. Nr. 34/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000622) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufwertungsfaktoren-und-die-hoechstbeitragsgrund.md)
+State law, first published LGBl. Nr. 34/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000622) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufwertungsfaktoren-und-die-hoechstbeitragsgrund.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufwertungsfaktoren-und-die-hoechstbeitragsgrund.md)
 
 ## § 1 AUFWERTUNGSFAKTOREN-UND-DIE-HOECHSTBEITRAGSGRUND
 Aufwertungsfaktoren

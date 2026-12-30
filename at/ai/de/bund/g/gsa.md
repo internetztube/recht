@@ -1,6 +1,6 @@
 # Bundesgesetz zur Schaffung einer Abbaueinheit (GSA)
 
-Federal act, first published BGBl. I Nr. 51/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008905) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gsa.md)
+Federal act, first published BGBl. I Nr. 51/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008905) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gsa.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gsa.md)
 
 Open the part you need:
 

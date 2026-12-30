@@ -1,6 +1,6 @@
 # Kurzparkzonen-Überwachungsverordnung (KURZPARKZONEN-UEV)
 
-Ordinance, first published BGBl. Nr. 857/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012343) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kurzparkzonen-uev.md)
+Ordinance, first published BGBl. Nr. 857/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012343) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kurzparkzonen-uev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kurzparkzonen-uev.md)
 
 ## § 1 KURZPARKZONEN-UEV
 **Kurzparknachweise**

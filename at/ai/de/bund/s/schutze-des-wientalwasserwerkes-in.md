@@ -1,6 +1,6 @@
 # Schutze des Wientalwasserwerkes in Untertullnerbach
 
-Ordinance, first published BGBl. Nr. 220/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010312) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schutze-des-wientalwasserwerkes-in.md)
+Ordinance, first published BGBl. Nr. 220/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010312) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schutze-des-wientalwasserwerkes-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schutze-des-wientalwasserwerkes-in.md)
 
 ## § 1 Schutze des Wientalwasserwerkes in Untertullnerbach
 § 1. Zum Schutze der Wasserversorgung durch das Wientalwasserwerk in Untertullnerbach werden der Wienerwaldsee und sein hydrologisches Einzugsgebiet als Wasserschongebiet (§ 2) bestimmt.

@@ -1,6 +1,6 @@
 # Vollnaturschutzgebiet, Gebiet des Kirchsees in der Katastralgemeinde Illmitz (VOLLNATURSCHUTZGEBIET-GEBIET-DES-KIRCHSEES-IN)
 
-State law, first published LGBl. Nr. 7/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000556) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-kirchsees-in.md)
+State law, first published LGBl. Nr. 7/1964. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000556) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-kirchsees-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-des-kirchsees-in.md)
 
 ## § 1 VOLLNATURSCHUTZGEBIET-GEBIET-DES-KIRCHSEES-IN
 **§ 1**

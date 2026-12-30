@@ -1,6 +1,6 @@
 # Übertragung einer Liegenschaft des Bundes an die Gesellschaft Spanische Hofreitschule – Bundesgestüt Piber
 
-Ordinance, first published BGBl. II Nr. 300/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004312) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-einer-liegenschaft-des-bundes-an-die.md)
+Ordinance, first published BGBl. II Nr. 300/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004312) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-einer-liegenschaft-des-bundes-an-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-einer-liegenschaft-des-bundes-an-die.md)
 
 ## § 1 Übertragung einer Liegenschaft des Bundes an die Gesellschaft Spanische Hofreitschule – Bundesgestüt Piber
 **Liegenschaftsübertragung**

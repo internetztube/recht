@@ -1,6 +1,6 @@
 # Unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten
 
-Federal constitutional act, first published BGBl. Nr. 832/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008799) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unterschiedliche-altersgrenzen-von-maennlichen-und.md)
+Federal constitutional act, first published BGBl. Nr. 832/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008799) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unterschiedliche-altersgrenzen-von-maennlichen-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unterschiedliche-altersgrenzen-von-maennlichen-und.md)
 
 **Enacted changes:** § 1 (until 2033-12-31), § 2 (until 2028-12-31), § 3 (until 2033-12-31)
 

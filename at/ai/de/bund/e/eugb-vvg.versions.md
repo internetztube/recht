@@ -1,0 +1,10 @@
+# EuGB-Verordnung-Vollzugsgesetz: earlier versions
+
+[EuGB-VVG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eugb-vvg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013106&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-02-19 (BGBl. I Nr. 5/2026): [EuGB-VVG as it stood](https://raw.githubusercontent.com/internetztube/recht/c3990cbf3565ffddb7c66a6d14a2df0645836a3d/at/law/de/bund/e/eugb-vvg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

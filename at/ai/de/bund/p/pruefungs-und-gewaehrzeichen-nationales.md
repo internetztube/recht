@@ -1,6 +1,6 @@
 # Prüfungs- und Gewährzeichen „Nationales Umweltzertifikat“ der Republik Kuba
 
-Notice, first published BGBl. II Nr. 65/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006226) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pruefungs-und-gewaehrzeichen-nationales.md)
+Notice, first published BGBl. II Nr. 65/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006226) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pruefungs-und-gewaehrzeichen-nationales.md)
 
 ## § 0 Prüfungs- und Gewährzeichen „Nationales Umweltzertifikat“ der Republik Kuba
 *No text in this corpus, open it in RIS.*

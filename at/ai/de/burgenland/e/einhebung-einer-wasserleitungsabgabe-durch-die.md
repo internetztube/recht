@@ -1,6 +1,6 @@
 # Einhebung einer Wasserleitungsabgabe durch die Gemeinden (EINHEBUNG-EINER-WASSERLEITUNGSABGABE-DURCH-DIE)
 
-State law, first published LGBl. Nr. 6/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000046) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einhebung-einer-wasserleitungsabgabe-durch-die.md)
+State law, first published LGBl. Nr. 6/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000046) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einhebung-einer-wasserleitungsabgabe-durch-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einhebung-einer-wasserleitungsabgabe-durch-die.md)
 
 ## § 1 EINHEBUNG-EINER-WASSERLEITUNGSABGABE-DURCH-DIE
 **I. Abgabenberechtigung**

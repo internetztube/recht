@@ -1,6 +1,6 @@
 # Übereinkommen zwischen Österreich und Norwegen über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 
-Notice, first published BGBl. Nr. 382/1924. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010191) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebereinkommen-zwischen-oesterreich-und-norwegen.md)
+Notice, first published BGBl. Nr. 382/1924. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010191) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebereinkommen-zwischen-oesterreich-und-norwegen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebereinkommen-zwischen-oesterreich-und-norwegen.md)
 
 ## Art. 1 Übereinkommen zwischen Österreich und Norwegen über die gegenseitige Notifizierung der Veränderungen im Stande der geistig Kranken
 Artikel 1. Wenn ein österreichischer Staatsbürger in Norwegen und ein norwegischer Staatsbürger in Österreich von einer Geisteskrankheit befallen wird, wird seine Aufnahme in eine Heilanstalt, seine Entlassung aus derselben und allenfalls sein Tod dem diplomatischen oder konsularischen Vertreter des in Betracht kommenden Staates mitgeteilt werden.

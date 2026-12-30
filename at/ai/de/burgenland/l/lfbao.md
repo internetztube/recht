@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Berufsausbildungsordnung 1993 (LFBAO)
 
-State law, first published LGBl. Nr. 51/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000339) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lfbao.md)
+State law, first published LGBl. Nr. 51/1993. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000339) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lfbao.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lfbao.md)
 
 ## § 22 LFBAO
 **4. Abschnitt**

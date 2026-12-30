@@ -1,6 +1,6 @@
 # Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 
-Federal act, first published BGBl. Nr. 100/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001664) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zurverfuegungstellung-von-bundesmitteln-zur.md)
+Federal act, first published BGBl. Nr. 100/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001664) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zurverfuegungstellung-von-bundesmitteln-zur.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zurverfuegungstellung-von-bundesmitteln-zur.md)
 
 ## § 1 Zurverfügungstellung von Bundesmitteln zur Bildung eines Fonds zur Abgeltung von Vermögensverlusten politisch Verfolgter
 § 1. (1) Das Bundesministerium für Finanzen wird ermächtigt, zur Abgeltung von Vermögensverlusten der in Abs. 3 genannten Art, die politisch Verfolgte erlitten haben, einen Betrag im Schillinggegenwert von 6 Millionen US-Dollar zuzüglich 10 Prozent pauschalierter Verwaltungskosten zu widmen.

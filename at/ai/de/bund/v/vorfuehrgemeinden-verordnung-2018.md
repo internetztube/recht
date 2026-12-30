@@ -1,6 +1,6 @@
 # Vorführgemeinden-Verordnung 2018
 
-Ordinance, first published BGBl. II Nr. 184/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010269) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorfuehrgemeinden-verordnung-2018.md)
+Ordinance, first published BGBl. II Nr. 184/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010269) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorfuehrgemeinden-verordnung-2018.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorfuehrgemeinden-verordnung-2018.md)
 
 ## § 1 Vorführgemeinden-Verordnung 2018
 § 1. Zum Zwecke der Prüfung des Lesegutes von Prädikatsweinen auf Qualität und Menge durch den Mostwäger werden in der Anlage, aufgeschlüsselt in die Weinbaugebiete Burgenland und Niederösterreich, die Gemeinden in denen ein größerer Anfall an diesem Lesegut zu erwarten ist, als Vorführgemeinden bestimmt. In allen anderen Gemeinden ist die Lesegutkontrolle bei der Lese oder in der Betriebsstätte zu ermöglichen.

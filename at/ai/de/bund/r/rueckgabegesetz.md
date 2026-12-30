@@ -1,6 +1,6 @@
 # Rückgabegesetz
 
-Federal act, first published BGBl. Nr. 55/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001640) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rueckgabegesetz.md)
+Federal act, first published BGBl. Nr. 55/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001640) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rueckgabegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rueckgabegesetz.md)
 
 ## § 1 Rückgabegesetz
 § 1. (1) Die Inhaber von Vermögen, das demokratische Organisationen auf politischem, wirtschaftlichem oder kulturellem Gebiete in der Zeit zwischen dem 5. März 1933 und dem 13. März 1938 auf Grund von Maßnahmen, die mit den am 5. März 1933 geltenden Rechtsvorschriften nicht vereinbar waren, verloren oder das sie ohne Entschädigung abgegeben haben, sind nach Maßgabe der folgenden Bestimmungen zu deren Rückgabe verpflichtet.

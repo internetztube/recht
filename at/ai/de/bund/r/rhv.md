@@ -1,6 +1,6 @@
 # Recyclingholzverordnung (RHV)
 
-Ordinance, first published BGBl. II Nr. 160/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007830) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rhv.md)
+Ordinance, first published BGBl. II Nr. 160/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007830) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rhv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rhv.md)
 
 Open the part you need:
 

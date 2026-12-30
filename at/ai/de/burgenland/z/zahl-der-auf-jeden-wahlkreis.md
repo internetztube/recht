@@ -1,6 +1,6 @@
 # Zahl der auf jeden Wahlkreis entfallenden Mandate für die Wahl des Landtages (ZAHL-DER-AUF-JEDEN-WAHLKREIS)
 
-State law, first published LGBl. Nr. 65/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000314) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zahl-der-auf-jeden-wahlkreis.md)
+State law, first published LGBl. Nr. 65/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000314) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zahl-der-auf-jeden-wahlkreis.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zahl-der-auf-jeden-wahlkreis.md)
 
 ## § 1 ZAHL-DER-AUF-JEDEN-WAHLKREIS
 § 1. Aufgrund des Ergebnisses der Ordentlichen Volkszählung vom 15. Mai 2001 entfällt auf die im § 2 Abs. 2 LTWO 1995 angeführten Wahlkreise folgende Zahl von Mandaten:

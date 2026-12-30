@@ -1,6 +1,6 @@
 # Wiener Landarbeitsordnung – 4. Durchführungsverordnung
 
-Ordinance, first published LGBlW. Nr. 40/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011004) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wiener-landarbeitsordnung-4.md)
+Ordinance, first published LGBlW. Nr. 40/1949. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011004) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wiener-landarbeitsordnung-4.md)
 
 ## § 0 Wiener Landarbeitsordnung – 4. Durchführungsverordnung
 *No text in this corpus, open it in RIS.*

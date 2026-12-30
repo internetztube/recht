@@ -1,6 +1,6 @@
 # Arzneispezialitätenregister 2013
 
-Ordinance, first published BGBl. II Nr. 277/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008583) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arzneispezialitaetenregister-2013.md)
+Ordinance, first published BGBl. II Nr. 277/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008583) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arzneispezialitaetenregister-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arzneispezialitaetenregister-2013.md)
 
 ## § 1 Arzneispezialitätenregister 2013
 § 1. Beim Bundesamt für Sicherheit im Gesundheitswesen ist ein Arzneispezialitätenregister zu führen, in das jede

@@ -1,6 +1,6 @@
 # Burgenländische Vergabe-Pauschalgebührenverordnung (Bgld. VPG-VO)
 
-State law, first published LGBl. Nr. 31/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000620) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vpg-vo.md)
+State law, first published LGBl. Nr. 31/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000620) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vpg-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vpg-vo.md)
 
 ## § 1 Bgld. VPG-VO
 **§ 1**

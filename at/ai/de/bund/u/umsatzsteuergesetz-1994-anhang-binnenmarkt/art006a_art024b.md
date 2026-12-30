@@ -1,6 +1,6 @@
 # UStG 1994, Art. 6a to Art. 24b
 
-[UStG 1994 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004929) · [previous: Art. 1 to Art. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt/art001_art006.md) · [next: Art. 25 to Art. 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt/art025_art028.md)
+[UStG 1994 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004929) · [earlier versions (40)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt.versions.md) · [previous: Art. 1 to Art. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt/art001_art006.md) · [next: Art. 25 to Art. 28](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/umsatzsteuergesetz-1994-anhang-binnenmarkt/art025_art028.md)
 
 ## Art. 6a UStG 1994
 **Verfahren zur Sonderregelung für EUKleinunternehmer**

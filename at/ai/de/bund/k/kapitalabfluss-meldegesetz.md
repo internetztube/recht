@@ -1,6 +1,6 @@
 # Kapitalabfluss-Meldegesetz
 
-Federal act, first published BGBl. I Nr. 116/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kapitalabfluss-meldegesetz.md)
+Federal act, first published BGBl. I Nr. 116/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009249) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kapitalabfluss-meldegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kapitalabfluss-meldegesetz.md)
 
 ## § 1 Kapitalabfluss-Meldegesetz
 **Begriffsbestimmungen**
@@ -63,8 +63,8 @@ Version since 2018-05-25 (BGBl. I Nr. 62/2018), [source](https://www.ris.bka.gv.
 (4) Zum Zweck der Datenübermittlung sind die Meldepflichtigen gemäß § 5 berechtigt, wie Verantwortliche des öffentlichen Bereichs gemäß § 10 Abs. 2 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, die Ausstattung ihrer Datenverarbeitung mit vbPK SA von der Stammzahlenregisterbehörde zu verlangen. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde sind vom Meldepflichtigen gemäß § 5 zu tragen.
 Version since 2018-05-25 (BGBl. I Nr. 62/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40205312)
 Decisions (2 of 2):
-- [VwGH Ra 2024/16/0040](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/11/JWT_2024160040_20241128L00.md) 2024-11-28: Rechtsgrundsätze Verjährung im öffentlichen Recht VwRallg6/6 | cites: … en nach deren Anmeldung oder sonstigen Bekanntgabe bzw. mit Erstattung einer Selbstanzeige wegen Finanzvergehen, denen ein Sachverhalt zugrunde liegt, der zur Bildung von Vermögenswerten geführt hat, deren Zufluss gemäß § 6 Kapitalabfluss-Meldegesetz (BGBl. I Nr. 116/2015) meldepflichtig ist (gemäß § 10 Abs. 1 und 2 Kapitalabfluss-Meldegesetz), entsteht.
-- [VwGH Ra 2017/16/0049](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/09/JWT_2017160049_20190905L00.md) 2019-09-05: 3 Da die Finanzvergehen mit Vermögenswerten im Zusammenhang standen, deren Zufluss gemäß § 6 Kapitalabfluss-Meldegesetz meldepflichtig war, schrieb das Finanzamt mit Bescheid vom 13. Oktober 2016 dem Revisionswerber eine Abgabenerhöhung gemäß § 29 Abs. 6 FinStrG iVm § 10 Kapitalabfluss-Meldegesetz iHv 78.454,01 EUR vor.
+- [VwGH Ra 2024/16/0040](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/11/JWT_2024160040_20241128L00.md) 2024-11-28: Rechtsgrundsätze Verjährung im öffentlichen Recht VwRallg6/6 | cites: … en nach deren Anmeldung oder sonstigen Bekanntgabe bzw. mit Erstattung einer Selbstanzeige wegen Finanzvergehen, denen ein Sachverhalt zugrunde liegt, der zur Bildung von Vermögenswerten geführt hat, deren Zufluss gemäß § 6 …
+- [VwGH Ra 2017/16/0049](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/09/JWT_2017160049_20190905L00.md) 2019-09-05: 3 Da die Finanzvergehen mit Vermögenswerten im Zusammenhang standen, deren Zufluss gemäß § 6 Kapitalabfluss-Meldegesetz meldepflichtig war, schrieb das Finanzamt mit Bescheid vom 13. Oktober 2016 dem Revisionswerber eine Abgabenerhöhung …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kapitalabfluss-Meldegesetz%20%C2%A76)
 
 ## § 7 Kapitalabfluss-Meldegesetz
@@ -109,7 +109,7 @@ BAO, BGBl Nr. 194/1961 gilt sinngemäß.
 (7) Insoweit gemäß Abs. 4 und 5 Abgabenansprüche abgegolten sind, tritt Strafbefreiung hinsichtlich damit zusammenhängender Finanzvergehen ein.
 Version since 2020-07-01 (BGBl. I Nr. 104/2019), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40217629)
 Decisions (1 of 1):
-- [VwGH Ra 2021/13/0136](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/01/JWT_2021130136_20250122L00.md) 2025-01-22: Unter der Überschrift „3. Offenlegung der steuerlichen Bemessungsgrundlagen“ regte der Mitbeteiligte eine Anrechnung der bereits auf Basis des gemäß § 8 Kapitalabfluss-Meldegesetz (im Folgenden: KapMeldeG) entrichteten Einmalzahlung iHv 68.913,93 € an.
+- [VwGH Ra 2021/13/0136](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/01/JWT_2021130136_20250122L00.md) 2025-01-22: Unter der Überschrift „3. Offenlegung der steuerlichen Bemessungsgrundlagen“ regte der Mitbeteiligte eine Anrechnung der bereits auf Basis des gemäß § 8 Kapitalabfluss-Meldegesetz (im Folgenden: KapMeldeG) entrichteten Einmalzahlung iHv …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kapitalabfluss-Meldegesetz%20%C2%A78)
 
 ## § 9 Kapitalabfluss-Meldegesetz
@@ -124,8 +124,8 @@ Version since 2015-08-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Für Selbstanzeigen gemäß Abs. 1 tritt strafbefreiende Wirkung nur insoweit ein, als auch eine Abgabenerhöhung entrichtet wird. § 29 Abs. 6 FinStrG gilt sinngemäß.
 Version since 2015-08-15, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40174139)
 Decisions (2 of 2):
-- [VwGH Ra 2024/16/0040](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/11/JWT_2024160040_20241128L00.md) 2024-11-28: Rechtsgrundsätze Verjährung im öffentlichen Recht VwRallg6/6 | cites: … zember 2018 setzte das Finanzamt gegenüber dem Mitbeteiligten - nachdem dieser mit Schriftsatz vom 11. Dezember 2017 eine Selbstanzeige gemäß § 29 Finanzstrafgesetz (FinStrG) erstattet hatte - eine Abgabenerhöhung gemäß § 10 Abs. 2 Kapitalabfluss-Meldegesetz iVm § 29 Abs. 6 FinStrG in Höhe von 30 % der Summe der sich aus der Selbstanzeige ergebenden Mehrbeträge fest.
-- [VwGH Ra 2017/16/0049](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/09/JWT_2017160049_20190905L00.md) 2019-09-05: … Zusammenhang standen, deren Zufluss gemäß § 6 Kapitalabfluss-Meldegesetz meldepflichtig war, schrieb das Finanzamt mit Bescheid vom 13. Oktober 2016 dem Revisionswerber eine Abgabenerhöhung gemäß § 29 Abs. 6 FinStrG iVm § 10 Kapitalabfluss-Meldegesetz iHv 78.454,01 EUR vor.
+- [VwGH Ra 2024/16/0040](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/11/JWT_2024160040_20241128L00.md) 2024-11-28: Rechtsgrundsätze Verjährung im öffentlichen Recht VwRallg6/6 | cites: … zember 2018 setzte das Finanzamt gegenüber dem Mitbeteiligten - nachdem dieser mit Schriftsatz vom 11. Dezember 2017 eine Selbstanzeige gemäß § 29 Finanzstrafgesetz (FinStrG) erstattet hatte - eine Abgabenerhöhung gemäß § 10 Abs. 2 …
+- [VwGH Ra 2017/16/0049](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/09/JWT_2017160049_20190905L00.md) 2019-09-05: … Zusammenhang standen, deren Zufluss gemäß § 6 Kapitalabfluss-Meldegesetz meldepflichtig war, schrieb das Finanzamt mit Bescheid vom 13. Oktober 2016 dem Revisionswerber eine Abgabenerhöhung gemäß § 29 Abs. 6 FinStrG iVm § 10 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Kapitalabfluss-Meldegesetz%20%C2%A710)
 
 ## § 11 Kapitalabfluss-Meldegesetz

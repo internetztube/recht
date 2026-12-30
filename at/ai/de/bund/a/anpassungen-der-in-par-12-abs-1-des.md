@@ -1,6 +1,6 @@
 # Anpassungen der in § 12 Abs. 1 des Wählerevidenzgesetzes 1973 u.a. Bundesgesetzen festgesetzten Pauschalentschädigungen an die Gemeinden
 
-Notice, first published BGBl. II Nr. 103/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009939) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anpassungen-der-in-par-12-abs-1-des.md)
+Notice, first published BGBl. II Nr. 103/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009939) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anpassungen-der-in-par-12-abs-1-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anpassungen-der-in-par-12-abs-1-des.md)
 
 ## Art. 1 Anpassungen der in § 12 Abs. 1 des Wählerevidenzgesetzes 1973 u.a. Bundesgesetzen festgesetzten Pauschalentschädigungen an die Gemeinden
 **Artikel 1**

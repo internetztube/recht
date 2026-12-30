@@ -1,6 +1,6 @@
 # Nasse Grenzen zwischen der Republik Österreich und der Bundesrepublik Deutschland
 
-Federal act, first published BGBl. Nr. 491/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000578) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nasse-grenzen-zwischen-der-republik-oesterreich.md)
+Federal act, first published BGBl. Nr. 491/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000578) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nasse-grenzen-zwischen-der-republik-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nasse-grenzen-zwischen-der-republik-oesterreich.md)
 
 ## § 1 Nasse Grenzen zwischen der Republik Österreich und der Bundesrepublik Deutschland
 **Begriffsbestimmungen**

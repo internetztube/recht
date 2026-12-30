@@ -1,6 +1,6 @@
 # Lehrpläne – Handelsakademie und Handelsschule
 
-Ordinance, first published BGBl. Nr. 895/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplaene-handelsakademie-und-handelsschule.md)
+Ordinance, first published BGBl. Nr. 895/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008944) · [earlier versions (38)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-handelsakademie-und-handelsschule.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplaene-handelsakademie-und-handelsschule.md)
 
 Open the part you need:
 

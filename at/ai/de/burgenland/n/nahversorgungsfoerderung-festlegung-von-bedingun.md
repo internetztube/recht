@@ -1,6 +1,6 @@
 # Nahversorgungsförderung, Festlegung von Bedingungen (NAHVERSORGUNGSFOERDERUNG-FESTLEGUNG-VON-BEDINGUN)
 
-State law, first published LGBl. Nr. 83/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000256) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/nahversorgungsfoerderung-festlegung-von-bedingun.md)
+State law, first published LGBl. Nr. 83/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000256) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/nahversorgungsfoerderung-festlegung-von-bedingun.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/nahversorgungsfoerderung-festlegung-von-bedingun.md)
 
 ## § 1 NAHVERSORGUNGSFOERDERUNG-FESTLEGUNG-VON-BEDINGUN
 **§ 1**

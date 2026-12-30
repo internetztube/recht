@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 20 Mariazeller Straße im Bereich der Gemeinde Aflenz Land
 
-Ordinance, first published BGBl. II Nr. 310/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001488) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-20.md)
+Ordinance, first published BGBl. II Nr. 310/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001488) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-20.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-20.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 20 Mariazeller Straße im Bereich der Gemeinde Aflenz Land
 Der Straßenverlauf eines Abschnittes der B 20 Mariazeller Straße wird im Bereich der Gemeinde Aflenz Land wie folgt bestimmt:

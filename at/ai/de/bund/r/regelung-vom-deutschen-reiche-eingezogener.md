@@ -1,6 +1,6 @@
 # Regelung vom Deutschen Reiche eingezogener Ansprüche aus Lebensversicherungen
 
-Federal act, first published BGBl. Nr. 130/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010337) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regelung-vom-deutschen-reiche-eingezogener.md)
+Federal act, first published BGBl. Nr. 130/1958. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010337) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regelung-vom-deutschen-reiche-eingezogener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regelung-vom-deutschen-reiche-eingezogener.md)
 
 ## § 1 Regelung vom Deutschen Reiche eingezogener Ansprüche aus Lebensversicherungen
 § 1. (1) Gegenstand dieses Bundesgesetzes bilden Lebensversicherungsverträge (auf Kapital oder Rente), die zum inländischen Bestand einer in Österreich zum Geschäftsbetriebe zugelassenen Versicherungsunternehmung gehört haben und von dieser wegen Einziehung oder Verfalls auf Grund von in Österreich aufgehobenen reichsrechtlichen Vorschriften (§ 1 Abs. 2 Rechtsüberleitungsgesetz) oder von auf derartigen Vorschriften beruhenden verwaltungsbehördlichen Verfügungen bereits durch Leistung an das Deutsche Reich erfüllt worden sind.

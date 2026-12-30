@@ -1,6 +1,6 @@
 # Bau-Übertragungs-Verordnung Neusiedl am See (BAU-UEBERTRAGUNGS-VERORDNUNG-NEUSIEDL-AM-SEE)
 
-State law, first published LGBl. Nr. 6/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001015) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bau-uebertragungs-verordnung-neusiedl-am-see.md)
+State law, first published LGBl. Nr. 6/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001015) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bau-uebertragungs-verordnung-neusiedl-am-see.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bau-uebertragungs-verordnung-neusiedl-am-see.md)
 
 ## Art. 1 BAU-UEBERTRAGUNGS-VERORDNUNG-NEUSIEDL-AM-SEE
 - 1. In jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist: Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerkes, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung und Erteilung der Benützungsfreigabe. Die Übertragung bezieht sich auf den gesamten Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;

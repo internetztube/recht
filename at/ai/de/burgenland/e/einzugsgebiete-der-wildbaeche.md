@@ -1,6 +1,6 @@
 # Einzugsgebiete der Wildbäche (EINZUGSGEBIETE-DER-WILDBAECHE)
 
-State law, first published LGBl. Nr. 33/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000540) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/e/einzugsgebiete-der-wildbaeche.md)
+State law, first published LGBl. Nr. 33/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000540) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/e/einzugsgebiete-der-wildbaeche.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/e/einzugsgebiete-der-wildbaeche.md)
 
 ## § 1 EINZUGSGEBIETE-DER-WILDBAECHE
 **§ 1**

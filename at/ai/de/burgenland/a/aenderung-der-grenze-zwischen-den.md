@@ -1,6 +1,6 @@
 # Änderung der Grenze zwischen den Gemeinden Schachendorf und Rechnitz (AENDERUNG-DER-GRENZE-ZWISCHEN-DEN)
 
-State law, first published LGBl. Nr. 33/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000467) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-grenze-zwischen-den.md)
+State law, first published LGBl. Nr. 33/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000467) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-grenze-zwischen-den.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-grenze-zwischen-den.md)
 
 ## § 1 AENDERUNG-DER-GRENZE-ZWISCHEN-DEN
 **§ 1**

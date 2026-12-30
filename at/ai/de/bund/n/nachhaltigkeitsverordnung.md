@@ -1,6 +1,6 @@
 # Nachhaltigkeitsverordnung
 
-Ordinance, first published BGBl. II Nr. 157/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008882) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nachhaltigkeitsverordnung.md)
+Ordinance, first published BGBl. II Nr. 157/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008882) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nachhaltigkeitsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nachhaltigkeitsverordnung.md)
 
 ## § 1 Nachhaltigkeitsverordnung
 § 1. Biogene Stoffe im Sinne von § 2 Abs. 4 des Mineralölsteuergesetzes 1995 liegen nur dann vor, wenn diese den Nachhaltigkeitsanforderungen der Verordnung über landwirtschaftliche Ausgangsstoffe für Biokraftstoffe und flüssige Biobrennstoffe, BGBl. II Nr. 250/2010, bzw. der Kraftstoffverordnung 2012, BGBl. II Nr. 398/2012 in der jeweils geltenden Fassung entsprechen.

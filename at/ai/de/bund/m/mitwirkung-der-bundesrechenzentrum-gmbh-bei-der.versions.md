@@ -1,0 +1,10 @@
+# Mitwirkung der Bundesrechenzentrum GmbH bei der Durchführung des § 135a des ASVG: earlier versions
+
+[Mitwirkung der Bundesrechenzentrum GmbH bei der Durchführung des § 135a des ASVG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/mitwirkung-der-bundesrechenzentrum-gmbh-bei-der.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002169&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2002-09-07 (BGBl. II Nr. 326/2002): [Mitwirkung der Bundesrechenzentrum GmbH bei der Durchführung des § 135a des ASVG as it stood](https://raw.githubusercontent.com/internetztube/recht/a449c036118b01b404e1e2d78eadf943ca95764f/at/law/de/bund/m/mitwirkung-der-bundesrechenzentrum-gmbh-bei-der.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

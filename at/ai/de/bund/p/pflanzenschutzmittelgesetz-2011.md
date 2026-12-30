@@ -1,6 +1,6 @@
 # Pflanzenschutzmittelgesetz 2011
 
-Federal act, first published BGBl. I Nr. 10/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007152) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pflanzenschutzmittelgesetz-2011.md)
+Federal act, first published BGBl. I Nr. 10/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007152) · [earlier versions (11)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pflanzenschutzmittelgesetz-2011.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pflanzenschutzmittelgesetz-2011.md)
 
 **Enacted changes:** § 18 (new from open)
 

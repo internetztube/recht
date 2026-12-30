@@ -1,6 +1,6 @@
 # Künstler-Sozialversicherungsfondsgesetz (K-SVFG)
 
-Federal act, first published BGBl. I Nr. 131/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001060) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/k-svfg.md)
+Federal act, first published BGBl. I Nr. 131/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001060) · [earlier versions (28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/k-svfg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/k-svfg.md)
 
 Open the part you need:
 

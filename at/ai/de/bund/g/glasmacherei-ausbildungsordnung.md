@@ -1,6 +1,6 @@
 # Glasmacherei-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 104/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001216) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/glasmacherei-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 104/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001216) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/glasmacherei-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/glasmacherei-ausbildungsordnung.md)
 
 **Enacted changes:** § 4 (until 2027-06-30), § 5 (until 2027-06-30), § 6 (until 2027-06-30), § 7 (until 2027-06-30), § 8 (until 2027-06-30), § 9 (until 2027-06-30)
 

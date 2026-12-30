@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 10 Groschen
 
-Federal act, first published BGBl. Nr. 241/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003830) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-10-groschen.md)
+Federal act, first published BGBl. Nr. 241/1951. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003830) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-10-groschen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-10-groschen.md)
 
 ## Art. 1 Ausgabe von Scheidemünzen zu 10 Groschen
 /Dokumente/Bundesnormen/NOR12042354/hauptdokument.img1is.png

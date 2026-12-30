@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009212.md) (8 provisions), [Erhebung von Kirchenbeiträgen in Österreich](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich-10009213.md) (6 provisions)
 
-Federal act, first published GBlÖ. Nr. 543/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009211) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich.md)
+Federal act, first published GBlÖ. Nr. 543/1939. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009211) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erhebung-von-kirchenbeitraegen-in-oesterreich.md)
 
 ## § 1 Erhebung von Kirchenbeiträgen in Österreich
 § 1. Die katholische Kirche, die evangelische Kirche Augsburgischen und Helvetischen Bekenntnisses und die altkatholische Kirche ... (Anm.: gegenstandslos) sind berechtigt, nach Maßgabe von ihnen zu erlassender Kirchenbeitragsordnungen zur Deckung des kirchlichen Sach- und Personalbedürfnisses Kirchenbeiträge zu erheben.

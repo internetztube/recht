@@ -1,6 +1,6 @@
 # Pauschalvergütung für den Dienstplan und einer Aufwandsentschädigung für den rechtskundigen Dienstes bei Bundespolizeibehörden
 
-Ordinance, first published BGBl. Nr. 46/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008358) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pauschalverguetung-fuer-den-dienstplan-und-einer.md)
+Ordinance, first published BGBl. Nr. 46/1975. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008358) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalverguetung-fuer-den-dienstplan-und-einer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pauschalverguetung-fuer-den-dienstplan-und-einer.md)
 
 ## § 1 Pauschalvergütung für den Dienstplan und einer Aufwandsentschädigung für den rechtskundigen Dienstes bei Bundespolizeibehörden
 § 1. Den im § 1 der Verordnung der Bundesregierung vom 10. Dezember 1974, BGBl. Nr. 799, angeführten Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt eine monatliche Pauschalvergütung für den verlängerten Dienstplan in der Höhe von 6.01 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung und eine pauschalierte monatliche Aufwandsentschädigung in der Höhe von 18,9 €.

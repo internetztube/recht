@@ -1,6 +1,6 @@
 # Hämovigilanz-Verordnung 2007 (HäVO 2007)
 
-Ordinance, first published BGBl. II Nr. 155/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005372) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/haevo-2007.md)
+Ordinance, first published BGBl. II Nr. 155/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005372) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/haevo-2007.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/haevo-2007.md)
 
 ## § 1 HäVO 2007
 **Geltungsbereich**

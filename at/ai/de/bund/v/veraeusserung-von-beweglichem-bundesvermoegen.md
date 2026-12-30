@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Veräußerung von beweglichem Bundesvermögen](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-von-beweglichem-bundesvermoegen-20007806.md) (2 provisions)
 
-Federal act, first published BGBl. I Nr. 113/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002092) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/veraeusserung-von-beweglichem-bundesvermoegen.md)
+Federal act, first published BGBl. I Nr. 113/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002092) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/veraeusserung-von-beweglichem-bundesvermoegen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/veraeusserung-von-beweglichem-bundesvermoegen.md)
 
 ## § 1 Veräußerung von beweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen ist zu nachstehenden Verfügungen über bewegliches Bundesvermögen ermächtigt:

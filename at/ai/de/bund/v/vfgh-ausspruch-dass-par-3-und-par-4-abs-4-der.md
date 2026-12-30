@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass § 3 und § 4 Abs. 4 der Verordnung des Landeshauptmannes von Tirol vom 20. März 2020 nach § 2 Z 2 des COVID-19-Maßnahmengesetzes gesetzwidrig waren
 
-Notice, first published BGBl. II Nr. 100/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011490) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-3-und-par-4-abs-4-der.md)
+Notice, first published BGBl. II Nr. 100/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011490) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-par-3-und-par-4-abs-4-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-par-3-und-par-4-abs-4-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass § 3 und § 4 Abs. 4 der Verordnung des Landeshauptmannes von Tirol vom 20. März 2020 nach § 2 Z 2 des COVID-19-Maßnahmengesetzes gesetzwidrig waren
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 10. Dezember 2020, V 535-2020-17, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zugestellt am 19. Jänner 2021, zu Recht erkannt:

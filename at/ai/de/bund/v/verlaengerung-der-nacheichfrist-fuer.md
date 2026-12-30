@@ -1,6 +1,6 @@
 # Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 
-Ordinance, first published BGBl. II Nr. 62/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012894) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verlaengerung-der-nacheichfrist-fuer.md)
+Ordinance, first published BGBl. II Nr. 62/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012894) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verlaengerung-der-nacheichfrist-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verlaengerung-der-nacheichfrist-fuer.md)
 
 ## § 1 Verlängerung der Nacheichfrist für Elektrizitätszähler und elektrische Tarifgeräte
 § 1. (1) Für die in § 15 Z 7 lit. b bis d und Z 10 des Maß- und Eichgesetzes (MEG), BGBl. Nr. 152/1950, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 72/2017 angeführten Elektrizitätszähler und elektrischen Tarifgeräte wird die dort festgelegte Nacheichfrist um jeweils fünf Jahre verlängert, wenn die Richtigkeit der Elektrizitätszähler bzw. elektrischen Tarifgeräte vor Ablauf der Gültigkeit der Eichung durch eine Stichprobenprüfung gemäß dieser Verordnung nachgewiesen worden ist.

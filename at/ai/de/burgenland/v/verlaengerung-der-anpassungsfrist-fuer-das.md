@@ -1,6 +1,6 @@
 # Verlängerung der Anpassungsfrist für das Verbot der Deponierung (VERLAENGERUNG-DER-ANPASSUNGSFRIST-FUER-DAS)
 
-State law, first published LGBl. Nr. 20/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000246) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlaengerung-der-anpassungsfrist-fuer-das.md)
+State law, first published LGBl. Nr. 20/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000246) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlaengerung-der-anpassungsfrist-fuer-das.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlaengerung-der-anpassungsfrist-fuer-das.md)
 
 ## § 1 VERLAENGERUNG-DER-ANPASSUNGSFRIST-FUER-DAS
 **§ 1**

@@ -1,6 +1,6 @@
 # Truppenaufenthaltsgesetz (TrAufG)
 
-Federal act, first published BGBl. I Nr. 57/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001369) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/traufg.md)
+Federal act, first published BGBl. I Nr. 57/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001369) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/traufg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/traufg.md)
 
 ## § 1 TrAufG
 **Begriffsbestimmungen**

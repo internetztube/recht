@@ -1,6 +1,6 @@
 # Integrationsgesetz-Durchführungsverordnung (IntG-DV)
 
-Ordinance, first published BGBl. II Nr. 286/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010767) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/intg-dv.md)
+Ordinance, first published BGBl. II Nr. 286/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010767) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/intg-dv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/intg-dv.md)
 
 Open the part you need:
 

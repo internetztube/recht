@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn, Raststation Gasthofgut – Fahrverbindung Süd, im Bereich der Gemeinde Eben im Pongau
 
-Ordinance, first published BGBl. II Nr. 174/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004135) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-raststation-gasthofgut.md)
+Ordinance, first published BGBl. II Nr. 174/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004135) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-raststation-gasthofgut.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-10-tauern-autobahn-raststation-gasthofgut.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 10 Tauern Autobahn, Raststation Gasthofgut – Fahrverbindung Süd, im Bereich der Gemeinde Eben im Pongau
 Der Straßenverlauf einer Fahrverbindung im Zuge des Betriebes „Gasthofgut“ an der A 10 Tauern Autobahn wird im Bereich der Gemeinde Eben im Pongau wie folgt bestimmt:

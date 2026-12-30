@@ -1,0 +1,10 @@
+# Untersagung der Benützung von Privatschlachtstätten: earlier versions
+
+[UNTERSAGUNG-DER-BENUETZUNG-VON-PRIVATSCHLACHTSTA, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/u/untersagung-der-benuetzung-von-privatschlachtsta.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000050&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1963-01-15 (LGBl. Nr. 1/1963): [UNTERSAGUNG-DER-BENUETZUNG-VON-PRIVATSCHLACHTSTA as it stood](https://raw.githubusercontent.com/internetztube/recht/5292d50ebf50c206f3eba8becf3cca0ad0587356/at/law/de/burgenland/u/untersagung-der-benuetzung-von-privatschlachtsta.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

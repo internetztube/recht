@@ -1,6 +1,6 @@
 # Burgenländisches Naturschutz- und Landschaftspflegegesetz (NG 1990)
 
-State law, first published LGBl. Nr. 27/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000254) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/ng.md)
+State law, first published LGBl. Nr. 27/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000254) · [earlier versions (27)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/ng.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/ng.md)
 
 Open the part you need:
 

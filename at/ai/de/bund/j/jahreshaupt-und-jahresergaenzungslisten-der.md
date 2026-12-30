@@ -1,6 +1,6 @@
 # Jahreshaupt- und Jahresergänzungslisten der Geschworenen und Schöffen
 
-Ordinance, first published BGBl. Nr. 342/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002952) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/j/jahreshaupt-und-jahresergaenzungslisten-der.md)
+Ordinance, first published BGBl. Nr. 342/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002952) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/j/jahreshaupt-und-jahresergaenzungslisten-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/j/jahreshaupt-und-jahresergaenzungslisten-der.md)
 
 ## § 1 Jahreshaupt- und Jahresergänzungslisten der Geschworenen und Schöffen
 § 1. (1) Die Verzeichnisse (§§ 5 Abs. 3, 6, 10 bis 12 GSchG) der in der Anlage genannten Gemeinden (Gemeindebezirke) bilden jeweils die Jahresergänzungsliste des örtlich zuständigen in Strafsachen tätigen Gerichtshofes erster Instanz, die Verzeichnisse aller übrigen Gemeinden bilden jeweils die Jahreshauptliste.

@@ -1,6 +1,6 @@
 # Zeichen der Latein-Amerikanischen Freihandelsvereinigung
 
-Notice, first published BGBl. Nr. 146/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002169) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-der-latein-amerikanischen.md)
+Notice, first published BGBl. Nr. 146/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002169) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-der-latein-amerikanischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-der-latein-amerikanischen.md)
 
 ## Art. 1 Zeichen der Latein-Amerikanischen Freihandelsvereinigung
 Auf Grund des § 3 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1953, BGBl. Nr. 38 in der Fassung des Bundesgesetzes BGBl. Nr. 79/1969, wird kundgemacht, daß folgende Zeichen der Latein-Amerikanischen Freihandelsvereinigung von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind:

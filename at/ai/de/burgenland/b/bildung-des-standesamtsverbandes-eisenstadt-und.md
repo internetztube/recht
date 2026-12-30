@@ -1,6 +1,6 @@
 # Bildung des Standesamtsverbandes Eisenstadt und Umgebung und Führung als zusammengeschlossenen Standesamts- und Staatsbürgerschaftsverband (BILDUNG-DES-STANDESAMTSVERBANDES-EISENSTADT-UND)
 
-State law, first published LGBl. Nr. 73/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001156) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-eisenstadt-und.md)
+State law, first published LGBl. Nr. 73/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001156) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-standesamtsverbandes-eisenstadt-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-standesamtsverbandes-eisenstadt-und.md)
 
 ## § 1 BILDUNG-DES-STANDESAMTSVERBANDES-EISENSTADT-UND
 **§ 1**

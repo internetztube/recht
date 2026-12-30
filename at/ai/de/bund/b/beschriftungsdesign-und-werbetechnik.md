@@ -1,6 +1,6 @@
 # Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 122/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009538) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschriftungsdesign-und-werbetechnik.md)
+Ordinance, first published BGBl. II Nr. 122/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009538) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschriftungsdesign-und-werbetechnik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschriftungsdesign-und-werbetechnik.md)
 
 ## § 1 Beschriftungsdesign und Werbetechnik-Ausbildungsordnung
 **Lehrberuf Beschriftungsdesign und Werbetechnik**

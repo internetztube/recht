@@ -1,6 +1,6 @@
 # Fachkräfte-BHZÜV 2008
 
-Ordinance, first published BGBl. II Nr. 350/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005577) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fachkraefte-bhzuev-2008.md)
+Ordinance, first published BGBl. II Nr. 350/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005577) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fachkraefte-bhzuev-2008.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fachkraefte-bhzuev-2008.md)
 
 ## § 1 Fachkräfte-BHZÜV 2008
 § 1. Für Fachkräfte, die den Übergangsbestimmungen zur EU-Arbeitnehmerfreizügigkeit unterliegen (§ 32a AuslBG), dürfen über die Bundeshöchstzahl (§ 12a Abs. 1 AuslBG) hinaus Beschäftigungsbewilligungen erteilt werden, wenn sie über eine der beantragten Tätigkeit entsprechende abgeschlossene Berufsausbildung in einem der folgenden Berufe verfügen:
@@ -73,7 +73,7 @@ Isolierer/innen
 Kaffee- und andere Nahrungsmittelhersteller/innen
 Version since 2008-12-01 (BGBl. II Nr. 395/2008), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40102507)
 Decisions (1 of 1):
-- [VwGH 2012/09/0068](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012090068_20130125X00.md) 2013-01-25: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung unbestimmter Begriffe VwRallg3/4 | cites: Die berufliche Tätigkeit falle unter die in § 1 der Fachkräfte-BHZÜV enthaltene Tätigkeit "Kaffee- und andere Nahrungsmittelhersteller/innen", wogegen sich die belangte Behörde in der Gegenschrift unter Hinweis auf die Berufssystematik NACE wendet. 3) Die Beschwerdeführerin wendet in der Beschwerde ein, die belangte Behörd …
+- [VwGH 2012/09/0068](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/01/JWT_2012090068_20130125X00.md) 2013-01-25: Anzuwendendes Recht Maßgebende Rechtslage VwRallg2 Auslegung unbestimmter Begriffe VwRallg3/4 | cites: Die berufliche Tätigkeit falle unter die in § 1 der Fachkräfte-BHZÜV enthaltene Tätigkeit "Kaffee- und andere Nahrungsmittelhersteller/innen", wogegen sich die belangte Behörde in der Gegenschrift unter Hinweis auf die Berufssystematik …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Fachkr%C3%A4fte-BHZ%C3%9CV%202008%20%C2%A71)
 
 ## § 2 Fachkräfte-BHZÜV 2008

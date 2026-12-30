@@ -1,6 +1,6 @@
 # Gesundheits- und Krankenpflege-Lehr- und Führungsaufgaben-Verordnung 2026 (GuK-LFV 2026)
 
-Ordinance, first published BGBl. II Nr. 151/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013201) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/guk-lfv-2026.md)
+Ordinance, first published BGBl. II Nr. 151/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013201) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/guk-lfv-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/guk-lfv-2026.md)
 
 Open the part you need:
 

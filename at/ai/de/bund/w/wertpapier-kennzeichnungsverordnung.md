@@ -1,6 +1,6 @@
 # Wertpapier-Kennzeichnungsverordnung
 
-Ordinance, first published BGBl. Nr. 237/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001923) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wertpapier-kennzeichnungsverordnung.md)
+Ordinance, first published BGBl. Nr. 237/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001923) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wertpapier-kennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wertpapier-kennzeichnungsverordnung.md)
 
 ## § 1 Wertpapier-Kennzeichnungsverordnung
 § 1. Die Anmeldestelle hat die nach den Bestimmungen des Werpapierbereinigungsgesetzes vorzunehmende Kennzeichnung bereinigter Wertpapiere in der im § 2 angeführten Weise durchzuführen.

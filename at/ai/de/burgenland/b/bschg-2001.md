@@ -1,6 +1,6 @@
 # Burgenländisches Bedienstetenschutzgesetz 2001 (Bgld. BSchG 2001)
 
-State law, first published LGBl. Nr. 37/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000122) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bschg-2001.md)
+State law, first published LGBl. Nr. 37/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000122) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bschg-2001.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bschg-2001.md)
 
 Open the part you need:
 

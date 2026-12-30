@@ -1,6 +1,6 @@
 # Schutzgebiet für eine anerkannte Belegstelle der Österreichischen Buckfast-Imkervereinigung, Katastralgemeinde Zurndorf (SCHUTZGEBIET-FUER-EINE-ANERKANNTE-BELEGSTELLE)
 
-State law, first published LGBl. Nr. 36/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001178) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schutzgebiet-fuer-eine-anerkannte-belegstelle.md)
+State law, first published LGBl. Nr. 36/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001178) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schutzgebiet-fuer-eine-anerkannte-belegstelle.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schutzgebiet-fuer-eine-anerkannte-belegstelle.md)
 
 ## § 1 SCHUTZGEBIET-FUER-EINE-ANERKANNTE-BELEGSTELLE
 **§ 1**

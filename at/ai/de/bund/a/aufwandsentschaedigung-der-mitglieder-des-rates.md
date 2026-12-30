@@ -1,6 +1,6 @@
 # Aufwandsentschädigung der Mitglieder des Rates für Forschung und Technologieentwicklung
 
-Ordinance, first published BGBl. II Nr. 236/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002056) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufwandsentschaedigung-der-mitglieder-des-rates.md)
+Ordinance, first published BGBl. II Nr. 236/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002056) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufwandsentschaedigung-der-mitglieder-des-rates.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufwandsentschaedigung-der-mitglieder-des-rates.md)
 
 ## § 1 Aufwandsentschädigung der Mitglieder des Rates für Forschung und Technologieentwicklung
 **Aufwandsentschädigung**

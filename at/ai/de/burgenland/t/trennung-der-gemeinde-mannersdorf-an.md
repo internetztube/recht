@@ -1,6 +1,6 @@
 # Trennung der Gemeinde Mannersdorf an der Rabnitz (TRENNUNG-DER-GEMEINDE-MANNERSDORF-AN)
 
-State law, first published LGBl. Nr. 68/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000292) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/t/trennung-der-gemeinde-mannersdorf-an.md)
+State law, first published LGBl. Nr. 68/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000292) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/t/trennung-der-gemeinde-mannersdorf-an.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/t/trennung-der-gemeinde-mannersdorf-an.md)
 
 ## § 1 TRENNUNG-DER-GEMEINDE-MANNERSDORF-AN
 **§ 1**

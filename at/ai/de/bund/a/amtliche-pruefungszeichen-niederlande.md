@@ -1,6 +1,6 @@
 # Amtliche Prüfungszeichen - Niederlande
 
-Notice, first published BGBl. Nr. 459/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002514) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtliche-pruefungszeichen-niederlande.md)
+Notice, first published BGBl. Nr. 459/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002514) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/amtliche-pruefungszeichen-niederlande.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtliche-pruefungszeichen-niederlande.md)
 
 ## Art. 1 Amtliche Prüfungszeichen - Niederlande
 Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der Fassung der Markenschutzgesetz-Novelle 1977, BGBl. Nr. 350, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf niederländische amtliche Prüfungszeichen Anwendung findet, und zwar auf

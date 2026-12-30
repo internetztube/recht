@@ -1,6 +1,6 @@
 # Aufwertungsfaktoren, Höchstbeitragsgrundlage und Geringfügigkeitsgrenze in ruhe- und versorgungsrechtlichen Angelegenheiten für das Jahr 2026 (AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-1569)
 
-State law, first published LGBl. Nr. 29/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001569) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-1569.md)
+State law, first published LGBl. Nr. 29/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001569) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-1569.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufwertungsfaktoren-hoechstbeitragsgrundlage-und-1569.md)
 
 ## § 1 AUFWERTUNGSFAKTOREN-HOECHSTBEITRAGSGRUNDLAGE-UND-1569
 **§ 1**

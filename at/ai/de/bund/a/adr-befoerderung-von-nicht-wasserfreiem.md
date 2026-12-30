@@ -1,6 +1,6 @@
 # ADR - Beförderung von nicht wasserfreiem Aluminiumchlorid - Widerruf
 
-Notice, first published BGBl. Nr. 633/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012589) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-befoerderung-von-nicht-wasserfreiem.md)
+Notice, first published BGBl. Nr. 633/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012589) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-befoerderung-von-nicht-wasserfreiem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-befoerderung-von-nicht-wasserfreiem.md)
 
 ## Art. 1 ADR - Beförderung von nicht wasserfreiem Aluminiumchlorid - Widerruf
 Die Vereinbarung zwischen dem Bundesminister für Verkehr der Bundesrepublik Deutschland und dem Bundesminister für Verkehr der Republik Österreich nach Rn. 2010 des ADR über die Freistellung von nicht wasserfreiem Aluminiumchlorid von den Transportvorschriften (BGBl. Nr. 412/1978) wurde mit Schreiben des Bundesministeriums für Verkehr Zl. A 13/27.20.71-21 vom 29. August 1996 seitens der Bundesrepublik Deutschland widerrufen.

@@ -1,6 +1,6 @@
 # Heizkosten-Antragsverordnung
 
-Ordinance, first published BGBl. Nr. 581/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007557) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heizkosten-antragsverordnung.md)
+Ordinance, first published BGBl. Nr. 581/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007557) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heizkosten-antragsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heizkosten-antragsverordnung.md)
 
 ## § 1 Heizkosten-Antragsverordnung
 § 1. Für die Stellung von Anträgen im Verfahren außer Streitsachen gemäß § 25 Abs. 1 des Heizkostenabrechnungsgesetzes können – mit der in § 25 Abs. 7 des Heizkostenabrechnungsgesetzes festgelegten Rechtsfolge – die angeschlossenen Formblätter (Anlagen A und B) verwendet werden.

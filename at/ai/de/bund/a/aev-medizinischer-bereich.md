@@ -1,6 +1,6 @@
 # Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern (AEV Medizinischer Bereich)
 
-Ordinance, first published BGBl. II Nr. 268/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002741) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aev-medizinischer-bereich.md)
+Ordinance, first published BGBl. II Nr. 268/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002741) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aev-medizinischer-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aev-medizinischer-bereich.md)
 
 Open the part you need:
 

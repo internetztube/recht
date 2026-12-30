@@ -1,6 +1,6 @@
 # Schulveranstaltungenverordnung 1995 (SchVV)
 
-Ordinance, first published BGBl. Nr. 498/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009986) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schvv.md)
+Ordinance, first published BGBl. Nr. 498/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009986) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schvv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schvv.md)
 
 ## § 1 SchVV
 **1. Abschnitt**
@@ -59,7 +59,7 @@ Decisions (1 of 1):
 (3) Vereinbarungen zB mit Beherbergungsbetrieben oder Transportunternehmen sollen die Bezeichnung der Schulveranstaltung und ihre konkrete Zielsetzung sowie Regelungen für den Rücktrittsfall enthalten.
 Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125988)
 Decisions (1 of 1):
-- [OGH 1Ob296/03s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/10/JJT_20041012_OGH0002_0010OB00296_03S0000_000.md) 2004-10-12: Darauf, dass von den Schülern bzw deren Erziehungsberechtigten für die im Rahmen der Schulveranstaltung entstehenden Kosten wie für Fahrt, Nächtigung, Verpflegung und Kurse gemäß § 3 Abs 1 SchVV Kostenbeiträge zu leisten waren, kommt es bei dieser Sachlage nicht entscheidend an, vermag doch auch sonst die Tatsache, dass für die als hoheitlich zu wertenden Leistungen Entgelte zu entrichten sind, wie etwa das Entgelt für die Transportbegleitung (vgl SZ …
+- [OGH 1Ob296/03s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2004/10/JJT_20041012_OGH0002_0010OB00296_03S0000_000.md) 2004-10-12: Darauf, dass von den Schülern bzw deren Erziehungsberechtigten für die im Rahmen der Schulveranstaltung entstehenden Kosten wie für Fahrt, Nächtigung, Verpflegung und Kurse gemäß § 3 Abs 1 SchVV Kostenbeiträge zu leisten waren, kommt es …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchVV%20%C2%A73)
 
 ## § 4 SchVV
@@ -129,7 +129,7 @@ Version since 2017-04-01 (BGBl. II Nr. 90/2017), [source](https://www.ris.bka.gv
 (5) Stört ein Schüler den geordneten Ablauf einer Schulveranstaltung in schwerwiegender Weise oder wird durch sein Verhalten die eigene oder die körperliche Sicherheit der anderen Teilnehmer gefährdet, so kann der Leiter der Schulveranstaltung den Schüler von der weiteren Teilnahme an der Schulveranstaltung ausschließen. In diesem Fall sind der Schulleiter und die Erziehungsberechtigten des betreffenden Schülers unverzüglich in Kenntnis zu setzen. Die Erziehungsberechtigten sind vor der Durchführung einer mehrtägigen Schulveranstaltung verpflichtet, eine Erklärung darüber abzugeben, ob sie im Falle des Ausschlusses ihres Kindes mit dessen Heimfahrt ohne Begleitung einverstanden sind, oder für eine Beaufsichtigung während der Heimfahrt Sorge tragen werden.
 Version since 1995-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12125995)
 Decisions (1 of 1):
-- [OGH 1Ob54/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/05/JJT_20240527_OGH0002_0010OB00054_24H0000_000.md) 2024-05-27: Nach § 10 Abs 2 SchVV ist bei der Auswahl der Unterkünfte das Vorhandensein geeigneter Aufenthaltsräume sowie ausreichender sanitärer Anlagen zu beachten. § 10 Abs 3 SchVV betont ganz allgemein, dass auf die Gewährleistung der Sicherheit der Schüler im Zusammenhang mit der Durchfü …
+- [OGH 1Ob54/24h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2024/05/JJT_20240527_OGH0002_0010OB00054_24H0000_000.md) 2024-05-27: Nach § 10 Abs 2 SchVV ist bei der Auswahl der Unterkünfte das Vorhandensein geeigneter Aufenthaltsräume sowie ausreichender sanitärer Anlagen zu beachten. § 10 Abs 3 SchVV betont ganz allgemein, dass auf die Gewährleistung der Sicherheit …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SchVV%20%C2%A710)
 
 ## § 11 SchVV

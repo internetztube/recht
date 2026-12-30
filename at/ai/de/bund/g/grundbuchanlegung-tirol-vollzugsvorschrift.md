@@ -1,6 +1,6 @@
 # Grundbuchanlegung - Tirol - Vollzugsvorschrift
 
-Ordinance, first published GVBlTirVbg.Nr. 9/1898. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001709) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/grundbuchanlegung-tirol-vollzugsvorschrift.md)
+Ordinance, first published GVBlTirVbg.Nr. 9/1898. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001709) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/grundbuchanlegung-tirol-vollzugsvorschrift.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/grundbuchanlegung-tirol-vollzugsvorschrift.md)
 
 ## § 1 Grundbuchanlegung - Tirol - Vollzugsvorschrift
 **I. Allgemeine Bestimmungen (§§ 1 bis 5).**

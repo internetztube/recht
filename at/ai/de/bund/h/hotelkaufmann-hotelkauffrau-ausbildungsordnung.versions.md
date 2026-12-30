@@ -1,0 +1,10 @@
+# Hotelkaufmann/Hotelkauffrau-Ausbildungsordnung: earlier versions
+
+[Hotelkaufmann/Hotelkauffrau-Ausbildungsordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hotelkaufmann-hotelkauffrau-ausbildungsordnung.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011058&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2020-05-01 (BGBl. II Nr. 60/2020): [Hotelkaufmann/Hotelkauffrau-Ausbildungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/9ac2c997f8e86ca0846c4702da3ecef598c6ef8a/at/law/de/bund/h/hotelkaufmann-hotelkauffrau-ausbildungsordnung.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

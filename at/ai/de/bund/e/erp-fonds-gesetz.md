@@ -1,6 +1,6 @@
 # ERP-Fonds-Gesetz
 
-Federal act, first published BGBl. Nr. 207/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006258) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erp-fonds-gesetz.md)
+Federal act, first published BGBl. Nr. 207/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006258) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erp-fonds-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erp-fonds-gesetz.md)
 
 Open the part you need:
 

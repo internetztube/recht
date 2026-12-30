@@ -1,6 +1,6 @@
 # Luxemburger Anrechnungs- und Anerkennungsverordnung (LuxAnrVO)
 
-Ordinance, first published BGBl. Nr. 589/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009598) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/luxanrvo.md)
+Ordinance, first published BGBl. Nr. 589/1986. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009598) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/luxanrvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/luxanrvo.md)
 
 ## § 1 LuxAnrVO
 **I. ABSCHNITT**

@@ -1,6 +1,6 @@
 # Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 
-Ordinance, first published BGBl. II Nr. 97/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007769) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-aufgaben-gemaess-7-abs-2-des-bundeshaushaltsgesetzes-2013.md)
+Ordinance, first published BGBl. II Nr. 97/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007769) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-gemaess-7-abs-2-des-bundeshaushaltsgesetzes-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-von-aufgaben-gemaess-7-abs-2-des-bundeshaushaltsgesetzes-2013.md)
 
 ## § 1 Übertragung von Aufgaben gemäß § 7 Abs. 2 des Bundeshaushaltsgesetzes 2013
 § 1. Die in § 7 Abs. 2 des BHG 2013 genannten Aufgaben werden den Leiterinnen oder Leitern folgender, in Ziffer 1 bis 7 genannter Organisationseinheiten übertragen und diese zu haushaltsführenden Stellen im Sinne des § 7 Abs. 1 Z 2 BHG 2013 bestimmt:

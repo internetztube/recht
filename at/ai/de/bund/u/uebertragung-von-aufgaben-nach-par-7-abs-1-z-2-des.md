@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Übertragung von Aufgaben nach § 7 Abs. 1 Z 2 des Bundeshaushaltsgesetzes 2013](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-nach-7-abs-1-z-2-des-bundeshaushaltsgesetzes-2013.md) (3 provisions)
 
-Ordinance, first published BGBl. II Nr. 35/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010984) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-von-aufgaben-nach-par-7-abs-1-z-2-des.md)
+Ordinance, first published BGBl. II Nr. 35/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010984) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-von-aufgaben-nach-par-7-abs-1-z-2-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-von-aufgaben-nach-par-7-abs-1-z-2-des.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31), § 4 (until 2026-12-31), § 5 (until 2026-12-31)
 

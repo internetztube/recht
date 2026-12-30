@@ -1,6 +1,6 @@
 # Parteien-Förderungsgesetz 2012 (PartFörG)
 
-Federal act, first published BGBl. I Nr. 57/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007891) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/partfoerg.md)
+Federal act, first published BGBl. I Nr. 57/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007891) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/partfoerg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/partfoerg.md)
 
 ## § 1 PartFörG
 **Parteienförderung auf Bundesebene**
@@ -14,7 +14,7 @@ Federal act, first published BGBl. I Nr. 57/2012. [in force today (official)](ht
 Anm. 1: siehe dazu § 5 Valorisierungsregel)
 Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140622)
 Decisions (1 of 1):
-- [OGH 9Ob67/22a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2022/08/JJT_20220831_OGH0002_0090OB00067_22A0000_000.md) 2022-08-31: … t auf Grundlage des festgestellten Sachverhalts für den Senat auch nicht erkennbar (zur Zulässigkeit interner Aufteilungen von Parteienförderungen Zögernitz/Lenzhofer [2013] Politische Parteien – Recht und Finanzierung, § 1 PartFörG Rz 8). Aus diesem Gesellschaftsverhältnis macht die Klägerin gegen den Beklagten einen Zahlungsanspruch, gestützt auf eine vertragliche Vereinbarung mit diesem, geltend und (zu Recht) keine actio pro socio iSd § 1188 ABGB (9 Ob 81/16a).
+- [OGH 9Ob67/22a](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2022/08/JJT_20220831_OGH0002_0090OB00067_22A0000_000.md) 2022-08-31: … t auf Grundlage des festgestellten Sachverhalts für den Senat auch nicht erkennbar (zur Zulässigkeit interner Aufteilungen von Parteienförderungen Zögernitz/Lenzhofer [2013] Politische Parteien – Recht und Finanzierung, § 1 PartFörG Rz …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PartF%C3%B6rG%20%C2%A71)
 
 ## § 2 PartFörG
@@ -39,7 +39,7 @@ Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 4. Jede politische Partei, die Fördermittel nach diesem Bundesgesetz erhält, hat über die Verwendung der Fördermittel Aufzeichnungen zu führen. Die Verwendung ist im ersten Berichtsteil des Rechenschaftsberichts im Sinne des § 5 Parteiengesetz 2012 – PartG, BGBl. I Nr. 56/2012, in einem eigenen Abschnitt nachzuweisen.
 Version since 2012-07-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140625)
 Decisions (1 of 1):
-- [VfGH G364/2016 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/03/JFT_20170302_16G00364_00.md) 2017-03-02: Teils Ab-, teils Zurückweisung des Individualantrags einer politischen Partei auf Aufhebung von Bestimmungen des ParteienG 2012 und des Parteien-FörderungsG 2012 betreffend die Verpflichtung zur jährlichen Erstellung eines Rechenschaftsberi … | cites: Im ersten Berichtsteil ist zudem nach §4 PartFörG die Verwendung von Fördermitteln nach dem PartFörG in einem eigenen Abschnitt nachzuweisen.
+- [VfGH G364/2016 ua](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2017/03/JFT_20170302_16G00364_00.md) 2017-03-02: Teils Ab-, teils Zurückweisung des Individualantrags einer politischen Partei auf Aufhebung von Bestimmungen des ParteienG 2012 und des Parteien-FörderungsG 2012 betreffend die … | cites: Im ersten Berichtsteil ist zudem nach §4 PartFörG die Verwendung von Fördermitteln nach dem PartFörG in einem eigenen Abschnitt nachzuweisen.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=PartF%C3%B6rG%20%C2%A74)
 
 ## § 5 PartFörG

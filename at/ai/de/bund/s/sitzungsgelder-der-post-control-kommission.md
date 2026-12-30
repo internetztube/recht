@@ -1,6 +1,6 @@
 # Sitzungsgelder der Post-Control-Kommission
 
-Ordinance, first published BGBl. II Nr. 101/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013155) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sitzungsgelder-der-post-control-kommission.md)
+Ordinance, first published BGBl. II Nr. 101/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013155) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sitzungsgelder-der-post-control-kommission.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sitzungsgelder-der-post-control-kommission.md)
 
 ## § 1 Sitzungsgelder der Post-Control-Kommission
 § 1. Jedem Mitglied der Post-Control-Kommission gebührt an einem Tag für die Teilnahme an Sitzungen ein Sitzungsgeld von 320 Euro für die erste angefangene Stunde und 80 Euro für jede weitere angefangene halbe Stunde.

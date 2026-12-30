@@ -1,6 +1,6 @@
 # Augenoptik-Verordnung
 
-Ordinance, first published BGBl. II Nr. 27/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002418) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/augenoptik-verordnung.md)
+Ordinance, first published BGBl. II Nr. 27/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002418) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/augenoptik-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/augenoptik-verordnung.md)
 
 ## § 1 Augenoptik-Verordnung
 § 1. Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Handwerks der Augenoptik (§ 94 Z 2 GewO 1994) als erfüllt anzusehen:
@@ -17,7 +17,7 @@ Ordinance, first published BGBl. II Nr. 27/2003. [in force today (official)](htt
   - c) eine mindestens zweijährige fachliche Tätigkeit.
 Version since 2003-01-29, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40038491)
 Decisions (1 of 1):
-- [VwGH Ra 2024/04/0379](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/04/JWT_2024040379_20250430L00.md) 2025-04-30: Gemeinschaftsrecht Richtlinie EURallg4 | cites: Gemäß § 1 Z 1 Augenoptik-Verordnung ist die fachliche Qualifikation zum Antritt des Handwerks der Augenoptik durch Zeugnisse über a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Augenoptik oder in einem mindestens zweijährig verwandten Lehrberuf, b) eine mindestens zweijährige fa …
+- [VwGH Ra 2024/04/0379](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2025/04/JWT_2024040379_20250430L00.md) 2025-04-30: Gemeinschaftsrecht Richtlinie EURallg4 | cites: Gemäß § 1 Z 1 Augenoptik-Verordnung ist die fachliche Qualifikation zum Antritt des Handwerks der Augenoptik durch Zeugnisse über a) die erfolgreich abgelegte Lehrabschlussprüfung im Lehrberuf Augenoptik oder in einem mindestens zweijährig …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Augenoptik-Verordnung%20%C2%A71)
 
 ## § 2 Augenoptik-Verordnung

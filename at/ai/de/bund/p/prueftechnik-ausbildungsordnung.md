@@ -1,6 +1,6 @@
 # Prüftechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 100/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011857) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/prueftechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 100/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011857) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/prueftechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/prueftechnik-ausbildungsordnung.md)
 
 Open the part you need:
 

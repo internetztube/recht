@@ -1,6 +1,6 @@
 # Sperrzeitenverordnung 1997 (SPERRZEITENVERORDNUNG-1997)
 
-State law, first published LGBl. Nr. 79/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000451) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sperrzeitenverordnung-1997.md)
+State law, first published LGBl. Nr. 79/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000451) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sperrzeitenverordnung-1997.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sperrzeitenverordnung-1997.md)
 
 ## § 1 SPERRZEITENVERORDNUNG-1997
 **§ 1**

@@ -1,6 +1,6 @@
 # LMSVG- Aus- und Weiterbildungsverordnung
 
-Ordinance, first published BGBl. II Nr. 275/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005918) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lmsvg-aus-und-weiterbildungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 275/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005918) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lmsvg-aus-und-weiterbildungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lmsvg-aus-und-weiterbildungsverordnung.md)
 
 Open the part you need:
 

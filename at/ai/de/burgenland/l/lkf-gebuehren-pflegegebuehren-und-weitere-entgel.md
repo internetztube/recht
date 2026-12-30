@@ -1,6 +1,6 @@
 # LKF-Gebühren, Pflegegebühren und weitere Entgelte sowie Kostenbeitrag an den öffentlichen Krankenanstalten, Festsetzung (LKF-GEBUEHREN-PFLEGEGEBUEHREN-UND-WEITERE-ENTGEL)
 
-State law, first published LGBl. Nr. 46/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000671) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/l/lkf-gebuehren-pflegegebuehren-und-weitere-entgel.md)
+State law, first published LGBl. Nr. 46/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000671) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/l/lkf-gebuehren-pflegegebuehren-und-weitere-entgel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/l/lkf-gebuehren-pflegegebuehren-und-weitere-entgel.md)
 
 ## § 8 LKF-GEBUEHREN-PFLEGEGEBUEHREN-UND-WEITERE-ENTGEL
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.

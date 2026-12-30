@@ -1,6 +1,6 @@
 # Jurisdiktionsnorm – Einführungsgesetz (EGJN)
 
-Federal act, first published RGBl. Nr. 110/1895. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001696) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/egjn.md)
+Federal act, first published RGBl. Nr. 110/1895. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001696) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/egjn.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/egjn.md)
 
 ## Art. 1 EGJN
 **Artikel I.**
@@ -129,7 +129,7 @@ Mit dem Vollzuge dieses Gesetzes ist der Justizminister beauftragt.
 Derselbe hat alle zur Einführung und Durchführung des gegenwärtigen Gesetzes und der Jurisdictionsnorm erforderlichen Anordnungen, und zwar, insoweit dieselben den Wirkungskreis anderer Minister berühren, im Einvernehmen mit diesen zu erlassen.
 Version since 1895-09-23, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR12020775)
 Decisions (1 of 1):
-- [VwGH 97/19/1523](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1998/09/JWT_1997191523_19980911X00.md) 1998-09-11: Anspruch auf bescheidmäßige Erledigung und auf Zustellung, Recht der Behörde zur Bescheiderlassung Feststellungsbescheide Verhältnis zu anderen Materien und Normen B-VG Wahrnehmung der Zuständigkeit von Amts wegen Zurückweisung wegen Unzust …
+- [VwGH 97/19/1523](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/1998/09/JWT_1997191523_19980911X00.md) 1998-09-11: Anspruch auf bescheidmäßige Erledigung und auf Zustellung, Recht der Behörde zur Bescheiderlassung Feststellungsbescheide Verhältnis zu anderen Materien und Normen B-VG …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EGJN%20Art24)
 
 ---

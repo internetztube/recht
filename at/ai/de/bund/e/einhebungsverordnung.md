@@ -1,6 +1,6 @@
 # Einhebungsverordnung
 
-Ordinance, first published BGBl. II Nr. 17/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009072) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einhebungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 17/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009072) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einhebungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einhebungsverordnung.md)
 
 ## § 1 Einhebungsverordnung
 § 1. Die von den Trägern der gesetzlichen Krankenversicherung im Kalendermonat eingehobenen Arbeitslosenversicherungsbeiträge und Sonderbeiträge gemäß § 2 AMPFG sind an das Bundesministerium für Arbeit, Gesundheit und Soziales bis zum 20. des nächstfolgenden Monats durch Überweisung auf das Postscheckkonto Nr. 5 070 004, „Bundesministerium für Arbeit, Gesundheit und Soziales, Wien“, abzuführen.

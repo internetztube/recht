@@ -1,6 +1,6 @@
 # Rebsortenverordnung 2018
 
-Ordinance, first published BGBl. II Nr. 184/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010268) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/rebsortenverordnung-2018.md)
+Ordinance, first published BGBl. II Nr. 184/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010268) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/rebsortenverordnung-2018.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/rebsortenverordnung-2018.md)
 
 ## § 1 Rebsortenverordnung 2018
 § 1. Für die Erzeugung von Qualitätswein oder Qualitätswein besonderer Reife und Leseart (Prädikatswein) sowie von Landwein dürfen folgende Rebsorten verwendet werden:

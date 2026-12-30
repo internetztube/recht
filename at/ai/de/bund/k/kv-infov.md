@@ -1,6 +1,6 @@
 # Krankenversicherung Informationspflichtenverordnung (KV-InfoV)
 
-Ordinance, first published BGBl. II Nr. 374/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009363) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kv-infov.md)
+Ordinance, first published BGBl. II Nr. 374/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009363) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kv-infov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kv-infov.md)
 
 ## § 1 KV-InfoV
 **Regelungsgegenstand**
@@ -40,7 +40,7 @@ Version since 2018-10-01 (BGBl. II Nr. 248/2018), [source](https://www.ris.bka.g
 (3) Die §§ 1 bis 5 in der Fassung der Verordnung BGBl. II Nr. 248/2018 treten mit 1. Oktober 2018 in Kraft.
 Version since 2018-09-19 (BGBl. II Nr. 248/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40207647)
 Decisions (1 of 1):
-- [OGH 7Ob210/22s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/02/JJT_20230221_OGH0002_0070OB00210_22S0000_000.md) 2023-02-21: … für die Krankenversicherung nach Art der Lebensversicherung (Krankenversicherung Informationspflichtenverordnung – KV-InfoV), die aber nur auf nach dem 30. 6. 2016 abgeschlossene Versicherungsverträge Anwendung findet (§ 6 KV-InfoV) vor, dass der Versicherungsnehmer im Rahmen der Information über das Ausmaß und die Gründe einer vorgenommenen Prämienanpassung gemäß § 135e Abs 2 Z 3 VAG darüber zu informieren ist, welche konkreten Gründe der vorgenommenen Prämienanpassung zugrunde liegen …
+- [OGH 7Ob210/22s](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2023/02/JJT_20230221_OGH0002_0070OB00210_22S0000_000.md) 2023-02-21: … für die Krankenversicherung nach Art der Lebensversicherung (Krankenversicherung Informationspflichtenverordnung – KV-InfoV), die aber nur auf nach dem 30. 6. 2016 abgeschlossene Versicherungsverträge Anwendung findet (§ 6 KV-InfoV) vor, …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KV-InfoV%20%C2%A76)
 
 ---

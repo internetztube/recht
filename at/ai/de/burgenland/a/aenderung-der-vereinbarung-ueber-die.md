@@ -1,6 +1,6 @@
 # Änderung der Vereinbarung über die Bildung des Gemeindeverbandes „Gemeindeverband Kinderbildungs- und -betreuungseinrichtung Lackendorf-Unterfrauenhaid“ (AENDERUNG-DER-VEREINBARUNG-UEBER-DIE)
 
-State law, first published LGBl. Nr. 63/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001594) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aenderung-der-vereinbarung-ueber-die.md)
+State law, first published LGBl. Nr. 63/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001594) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-vereinbarung-ueber-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aenderung-der-vereinbarung-ueber-die.md)
 
 ## § 1 AENDERUNG-DER-VEREINBARUNG-UEBER-DIE
 **§ 1**

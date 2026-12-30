@@ -1,6 +1,6 @@
 # KWK-Gesetz
 
-Federal act, first published BGBl. I Nr. 111/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005916) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kwk-gesetz.md)
+Federal act, first published BGBl. I Nr. 111/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005916) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kwk-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kwk-gesetz.md)
 
 ## § 1 KWK-Gesetz
 **Teil 1**
@@ -42,7 +42,7 @@ Version since 2015-02-01 (BGBl. I Nr. 72/2014), [source](https://www.ris.bka.gv.
 (3) Personenbezogene Begriffe haben keine geschlechtsspezifische Bedeutung. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form anzuwenden.
 Version since 2015-02-01 (BGBl. I Nr. 72/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164189)
 Decisions (1 of 1):
-- [VwGH 2008/05/0295](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/02/JWT_2008050295_20090226X00.md) 2009-02-26 [before current version]: Auslegung unbestimmter Begriffe VwRallg3/4 | cites: … . I Nr. 105/2006, in § 5 Abs. 1 Z. 17 Ökostromgesetz und später in das Bundesgesetz, mit dem Bestimmungen auf dem Gebiet der Kraft-Wärme-Kopplung neu erlassen werden (KWK-Gesetz), BGBl. I Nr. 111/2008, übernommen (siehe § 5 Abs. 1 Z. 4 KWK-Gesetz).KWK-Anlagen ("Kraftwärmekopplungsanlagen") wurden in der Begriffsbestimmung des Paragraph 7, Ziffer 48, Elektrizitätswirtschafts- und - organisationsgesetz (ElWOG), Bundesgesetzblatt Teil eins, Nr. 143 aus 1998,, als "Anlagen zur Erzeugung von elektrischer E …
+- [VwGH 2008/05/0295](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/02/JWT_2008050295_20090226X00.md) 2009-02-26 [before current version]: Auslegung unbestimmter Begriffe VwRallg3/4 | cites: … . I Nr. 105/2006, in § 5 Abs. 1 Z. 17 Ökostromgesetz und später in das Bundesgesetz, mit dem Bestimmungen auf dem Gebiet der Kraft-Wärme-Kopplung neu erlassen werden (KWK-Gesetz), BGBl. I Nr. 111/2008, übernommen (siehe § 5 Abs. 1 Z. 4 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KWK-Gesetz%20%C2%A75)
 
 ## § 6 KWK-Gesetz
@@ -62,7 +62,7 @@ Die Berechnung des Effizienzkriteriums hat auf monatlicher Basis pro Anlage oder
 (3) bis (12) (Anm.: aufgehoben durch BGBl. I Nr. 72/2014)
 Version since 2015-02-01 (BGBl. I Nr. 72/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40164192)
 Decisions (1 of 1):
-- [VwGH 2008/05/0295](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/02/JWT_2008050295_20090226X00.md) 2009-02-26 [before current version]: Auslegung unbestimmter Begriffe VwRallg3/4 | cites: … dass bei modernisierten KWK-Anlagen die Kosten für eine angemessene Verzinsung des eingesetzten Kapitals, "ausgenommen das eingesetzte Kapital für den Baukörper", zu berücksichtigen ist, wie dies nunmehr ausdrücklich im § 8 Abs. 1 KWK-Gesetz, BGBl. I Nr. 111/2008, vorgesehen ist, fehlt im hier anzuwendenden § 13 Abs. 1 Ökostromgesetz.
+- [VwGH 2008/05/0295](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2009/02/JWT_2008050295_20090226X00.md) 2009-02-26 [before current version]: Auslegung unbestimmter Begriffe VwRallg3/4 | cites: … dass bei modernisierten KWK-Anlagen die Kosten für eine angemessene Verzinsung des eingesetzten Kapitals, "ausgenommen das eingesetzte Kapital für den Baukörper", zu berücksichtigen ist, wie dies nunmehr ausdrücklich im § 8 Abs. 1 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KWK-Gesetz%20%C2%A78)
 
 ## § 9 KWK-Gesetz
@@ -103,7 +103,7 @@ Version since 2021-01-08 (BGBl. I Nr. 12/2021), [source](https://www.ris.bka.gv.
 (6) § 1 samt Überschrift und § 12a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2021, treten mit dem der Kundmachung folgenden Tag in Kraft.
 Version since 2021-01-08 (BGBl. I Nr. 12/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40230506)
 Decisions (1 of 1):
-- [VfGH B1904/08](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/09/JFT_09909077_08B01904_00.md) 2009-09-23 [before current version]: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte durch die Festsetzung von Förderungen von elektrischer Energie aus Kraft-Wärme-Kopplungsanlagen (KWK-Anlagen) nach dem Ökostromgesetz; weiterer Umfang der Förderung für neue und  … | cites: … ne Verträge Anwendung, die vor dessen Außerkrafttreten abgeschlossen wurden. §13 Abs10, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2008, tritt nach Maßgabe des Abs8 mit Ablauf jenes Tages außer Kraft, an dem gemäß §13 KWK-Gesetz das Inkrafttreten jenes Bundesgesetzes im Bundesgesetzblatt verlautbart wurde.(Verfassungsbestimmung) §10a Abs9, in der Fassung des Bundesgesetzes Bundesgesetzblatt Teil eins, Nr. 105 aus 2006,, tritt mit dem durch Abs1 bestimmten Zeitpunkt außer Kraft.
+- [VfGH B1904/08](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2009/09/JFT_09909077_08B01904_00.md) 2009-09-23 [before current version]: Keine Verletzung verfassungsgesetzlich gewährleisteter Rechte durch die Festsetzung von Förderungen von elektrischer Energie aus Kraft-Wärme-Kopplungsanlagen (KWK-Anlagen) nach … | cites: … ne Verträge Anwendung, die vor dessen Außerkrafttreten abgeschlossen wurden. §13 Abs10, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2008, tritt nach Maßgabe des Abs8 mit Ablauf jenes Tages außer Kraft, an dem gemäß §13 KWK-Gesetz …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=KWK-Gesetz%20%C2%A713)
 
 ## § 14 KWK-Gesetz

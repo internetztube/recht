@@ -1,6 +1,6 @@
 # Amtliche Prüfungs- und Gewährzeichen des Königreichs der Niederlande für Edelmetallgegenstände
 
-Notice, first published BGBl. II Nr. 151/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003267) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtliche-pruefungs-und-gewaehrzeichen-des.md)
+Notice, first published BGBl. II Nr. 151/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003267) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtliche-pruefungs-und-gewaehrzeichen-des.md)
 
 ## § 0 Amtliche Prüfungs- und Gewährzeichen des Königreichs der Niederlande für Edelmetallgegenstände
 *No text in this corpus, open it in RIS.*

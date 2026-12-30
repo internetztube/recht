@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen.md) (3 provisions)
 
-Federal act, first published BGBl. I Nr. 41/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008873) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-durch-die-bundesministerin-fuer-v.md)
+Federal act, first published BGBl. I Nr. 41/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008873) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-durch-die-bundesministerin-fuer-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/genehmigung-der-begruendung-von-vorbelastungen-durch-die-bundesministerin-fuer-v.md)
 
 ## § 2 Genehmigung der Begründung von Vorbelastungen durch die Bundesministerin für Verkehr, Innovation und Technologie
 § 2. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.

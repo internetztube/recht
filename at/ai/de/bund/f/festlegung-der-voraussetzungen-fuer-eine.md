@@ -1,6 +1,6 @@
 # Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 UbG sowie deren Entziehung
 
-Ordinance, first published BGBl. II Nr. 218/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012665) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festlegung-der-voraussetzungen-fuer-eine.md)
+Ordinance, first published BGBl. II Nr. 218/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012665) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festlegung-der-voraussetzungen-fuer-eine.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festlegung-der-voraussetzungen-fuer-eine.md)
 
 ## § 1 Festlegung der Voraussetzungen für eine Ermächtigung gemäß § 8 Abs. 2 UbG sowie deren Entziehung
 **Anwendungsbereich**

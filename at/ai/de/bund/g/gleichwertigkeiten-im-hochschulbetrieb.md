@@ -1,6 +1,6 @@
 # Gleichwertigkeiten im Hochschulbetrieb
 
-Notice, first published BGBl. Nr. 588/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009723) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gleichwertigkeiten-im-hochschulbetrieb.md)
+Notice, first published BGBl. Nr. 588/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009723) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gleichwertigkeiten-im-hochschulbetrieb.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gleichwertigkeiten-im-hochschulbetrieb.md)
 
 ## Art. 1 Gleichwertigkeiten im Hochschulbetrieb
 (1) Gemäß Z 10 des Notenwechsels zum Abkommen zwischen der Republik Österreich und dem Königreich der Niederlande über die Anerkennung von Gleichwertigkeiten im Hochschulbereich ist das Abkommen samt Notenwechsel auch auf diejenigen niederländischen Hochschulen anzuwenden, die eine Änderung ihres Namens erfahren haben.

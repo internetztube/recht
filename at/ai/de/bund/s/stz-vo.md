@@ -1,6 +1,6 @@
 # Sicherheitstechnische Zentren (STZ-VO)
 
-Ordinance, first published BGBl. II Nr. 450/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009106) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stz-vo.md)
+Ordinance, first published BGBl. II Nr. 450/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009106) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stz-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stz-vo.md)
 
 ## § 1 STZ-VO
 **1. Abschnitt**

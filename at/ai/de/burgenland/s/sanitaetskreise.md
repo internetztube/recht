@@ -1,6 +1,6 @@
 # Sanitätskreise (SANITAETSKREISE)
 
-State law, first published LGBl. Nr. 49/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000442) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/sanitaetskreise.md)
+State law, first published LGBl. Nr. 49/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000442) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/sanitaetskreise.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/sanitaetskreise.md)
 
 ## § 1 SANITAETSKREISE
 **§ 1**

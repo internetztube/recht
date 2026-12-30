@@ -1,6 +1,6 @@
 # Korrekturfaktorverordnung
 
-Ordinance, first published BGBl. II Nr. 379/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008671) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/korrekturfaktorverordnung.md)
+Ordinance, first published BGBl. II Nr. 379/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008671) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/korrekturfaktorverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/korrekturfaktorverordnung.md)
 
 ## Art. 1 Korrekturfaktorverordnung
 Die Werte für den gemäß § 24 Abs. 3 des Emissionszertifikategesetzes 2011 bei der Berechnung der Zuteilung von Emissionszertifikaten anzuwendenden sektorübergreifende Korrekturfaktor werden für die Jahre 2013 bis 2020 in nachstehender Tabelle festgelegt.

@@ -1,6 +1,6 @@
 # Wohn- und Heizkostenzuschussgesetz
 
-Federal act, first published BGBl. I Nr. 14/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012185) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/w/wohn-und-heizkostenzuschussgesetz.md)
+Federal act, first published BGBl. I Nr. 14/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012185) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wohn-und-heizkostenzuschussgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/w/wohn-und-heizkostenzuschussgesetz.md)
 
 ## § 1 Wohn- und Heizkostenzuschussgesetz
 **Ziel und Zweck**

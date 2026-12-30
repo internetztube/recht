@@ -1,6 +1,6 @@
 # Burgenländische Web-Zugänglichkeits-Verordnung (WEB-ZUGAENGLICHKEITS-VERORDNUNG)
 
-State law, first published LGBl. Nr. 41/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001219) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/w/web-zugaenglichkeits-verordnung.md)
+State law, first published LGBl. Nr. 41/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001219) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/w/web-zugaenglichkeits-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/w/web-zugaenglichkeits-verordnung.md)
 
 ## § 1 WEB-ZUGAENGLICHKEITS-VERORDNUNG
 **§ 1**

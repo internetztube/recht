@@ -1,6 +1,6 @@
 # Übertragungsverordnung Land- und Forstwirtschaft (ÜV-LF)
 
-Ordinance, first published BGBl. Nr. 141/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001169) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uev-lf.md)
+Ordinance, first published BGBl. Nr. 141/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001169) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uev-lf.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uev-lf.md)
 
 ## § 1 ÜV-LF
 § 1. Dem Landeshauptmann und den ihm unterstellten Behörden im Land wird die Durchführung von Förderungsmaßnahmen des Bundesministers für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft im Namen und auf Rechnung des Bundes zur Besorgung übertragen, soweit die diesen Förderungsmaßnahmen zugrundeliegenden Förderungsrichtlinien des Bundesministers für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft die Abwicklung der Förderungsmaßnahmen oder die Entscheidung über Förderungsansuchen durch den Landeshauptmann vorsehen.

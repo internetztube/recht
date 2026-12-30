@@ -1,6 +1,6 @@
 # Schutz der Bediensteten vor explosionsfähigen Atmosphären (B-VEXAT)
 
-Ordinance, first published BGBl. II Nr. 156/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004117) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/b-vexat.md)
+Ordinance, first published BGBl. II Nr. 156/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004117) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/b-vexat.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/b-vexat.md)
 
 ## § 1 B-VEXAT
 **Anwendungsbereich, Beziehung zu Richtlinien der EU**

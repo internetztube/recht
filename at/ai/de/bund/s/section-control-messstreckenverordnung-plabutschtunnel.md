@@ -1,6 +1,6 @@
 # Section Control-Messstreckenverordnung Plabutschtunnel
 
-Ordinance, first published BGBl. II Nr. 321/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007475) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/section-control-messstreckenverordnung-plabutschtunnel.md)
+Ordinance, first published BGBl. II Nr. 321/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007475) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/section-control-messstreckenverordnung-plabutschtunnel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/section-control-messstreckenverordnung-plabutschtunnel.md)
 
 ## § 1 Section Control-Messstreckenverordnung Plabutschtunnel
 § 1. Als Wegstrecke, auf der die Einhaltung der erlaubten Höchstgeschwindigkeit mit einer bildgebenden technischen Einrichtung, mit der die durchschnittliche Fahrgeschwindigkeit eines Fahrzeugs auf dieser Wegstrecke gemessen wird, zu überwachen ist (Messstrecke), wird jeweils der Abschnitt zwischen km 174,60 und km 184,89 auf beiden Richtungsfahrbahnen der A 9 Pyhrn Autobahn festgelegt.

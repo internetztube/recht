@@ -1,6 +1,6 @@
 # Gesetz über den Wasserleitungsverband Nördliches Burgenland (GESETZ-UEBER-DEN-WASSERLEITUNGSVERBAND-NOERDLICH)
 
-State law, first published LGBl. Nr. 73/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000649) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich.md)
+State law, first published LGBl. Nr. 73/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000649) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gesetz-ueber-den-wasserleitungsverband-noerdlich.md)
 
 Open the part you need:
 

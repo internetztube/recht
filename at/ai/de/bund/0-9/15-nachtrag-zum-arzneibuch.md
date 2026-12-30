@@ -1,6 +1,6 @@
 # 15. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 78/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003973) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/15-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 78/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003973) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/15-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/15-nachtrag-zum-arzneibuch.md)
 
 ## § 1 15. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des achten Nachtrages zum Europäischen Arzneibuch, vierte Ausgabe 2002, Nachtrag 4.08, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

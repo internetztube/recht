@@ -1,6 +1,6 @@
 # Burgenländische BVB-Übertragungsverordnung Verdienstentgangsverfahren (Bgld. BVB-ÜVO)
 
-State law, first published LGBl. Nr. 91/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001300) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bgld-bvb-uevo.md)
+State law, first published LGBl. Nr. 91/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001300) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bgld-bvb-uevo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bgld-bvb-uevo.md)
 
 ## § 1 Bgld. BVB-ÜVO
 **§ 1**

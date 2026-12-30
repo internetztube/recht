@@ -1,6 +1,6 @@
 # Lkw-Fahrverbote Generalerneuerung Luegbrücke 2026
 
-Ordinance, first published BGBl. II Nr. 338/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013081) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lkw-fahrverbote-generalerneuerung-luegbruecke-2026.md)
+Ordinance, first published BGBl. II Nr. 338/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013081) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lkw-fahrverbote-generalerneuerung-luegbruecke-2026.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lkw-fahrverbote-generalerneuerung-luegbruecke-2026.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31)
 

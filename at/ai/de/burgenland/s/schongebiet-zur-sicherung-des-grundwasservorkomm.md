@@ -1,6 +1,6 @@
 # Schongebiet zur Sicherung des Grundwasservorkommens, Windener Quelle (SCHONGEBIET-ZUR-SICHERUNG-DES-GRUNDWASSERVORKOMM)
 
-State law, first published LGBl. Nr. 4/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/schongebiet-zur-sicherung-des-grundwasservorkomm.md)
+State law, first published LGBl. Nr. 4/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000129) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/schongebiet-zur-sicherung-des-grundwasservorkomm.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/schongebiet-zur-sicherung-des-grundwasservorkomm.md)
 
 ## § 1 SCHONGEBIET-ZUR-SICHERUNG-DES-GRUNDWASSERVORKOMM
 **§ 1**

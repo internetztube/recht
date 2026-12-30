@@ -1,6 +1,6 @@
 # Personalkapazitätscontrollingverordnung 2013 (PersKapCoVo 2013)
 
-Ordinance, first published BGBl. II Nr. 24/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008201) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/perskapcovo-2013.md)
+Ordinance, first published BGBl. II Nr. 24/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008201) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/perskapcovo-2013.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/perskapcovo-2013.md)
 
 ## § 1 PersKapCoVo 2013
 **Begriffsbestimmungen**

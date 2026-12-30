@@ -1,6 +1,6 @@
 # Regelung des Verfahrens bei den Eidesablegungen vor Gericht
 
-Federal act, first published RGBl. Nr. 33/1868. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001672) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/regelung-des-verfahrens-bei-den-eidesablegungen.md)
+Federal act, first published RGBl. Nr. 33/1868. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001672) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/regelung-des-verfahrens-bei-den-eidesablegungen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/regelung-des-verfahrens-bei-den-eidesablegungen.md)
 
 ## § 1 Regelung des Verfahrens bei den Eidesablegungen vor Gericht
 § 1. Die Formel der vor Gericht abzulegenden Eide hat ohne Rücksicht auf das Religionsbekenntniß des Schwörenden zu lauten:

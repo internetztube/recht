@@ -1,6 +1,6 @@
 # Bürgerinnen- und Bürgerinitiative sowie die Bürgerinnen- und Bürgerbegutachtung (BUERGERINNEN-UND-BUERGERINITIATIVE-SOWIE-DIE)
 
-State law, first published LGBl. Nr. 46/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000145) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/buergerinnen-und-buergerinitiative-sowie-die.md)
+State law, first published LGBl. Nr. 46/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000145) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/buergerinnen-und-buergerinitiative-sowie-die.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/buergerinnen-und-buergerinitiative-sowie-die.md)
 
 ## § 1 BUERGERINNEN-UND-BUERGERINITIATIVE-SOWIE-DIE
 **I. Bürgerinnen- und Bürgerinitiative im Bereich der Verwaltung**

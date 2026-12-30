@@ -1,6 +1,6 @@
 # Euro-Genossenschaftsbegleitgesetz (Euro-GenBeG)
 
-Federal act, first published BGBl. I Nr. 136/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001063) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/euro-genbeg.md)
+Federal act, first published BGBl. I Nr. 136/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001063) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/euro-genbeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/euro-genbeg.md)
 
 ## Art. 1 § 1 Euro-GenBeG
 **Gesetzliche Umrechnung der Geschäftsanteile**

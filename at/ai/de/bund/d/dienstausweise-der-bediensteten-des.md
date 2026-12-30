@@ -1,6 +1,6 @@
 # Dienstausweise der Bediensteten des Verwaltungsgerichtshofes
 
-Ordinance, first published BGBl. II Nr. 370/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006045) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dienstausweise-der-bediensteten-des.md)
+Ordinance, first published BGBl. II Nr. 370/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006045) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dienstausweise-der-bediensteten-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dienstausweise-der-bediensteten-des.md)
 
 ## § 1 Dienstausweise der Bediensteten des Verwaltungsgerichtshofes
 **Anwendungsbereich**

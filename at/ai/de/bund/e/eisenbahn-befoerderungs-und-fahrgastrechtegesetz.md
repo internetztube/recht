@@ -1,6 +1,6 @@
 # Eisenbahn-Beförderungs- und Fahrgastrechtegesetz (EisbBFG)
 
-Federal act, first published BGBl. I Nr. 40/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008278) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eisenbahn-befoerderungs-und-fahrgastrechtegesetz.md)
+Federal act, first published BGBl. I Nr. 40/2013. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008278) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisenbahn-befoerderungs-und-fahrgastrechtegesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eisenbahn-befoerderungs-und-fahrgastrechtegesetz.md)
 
 **Enacted changes:** § 2 (new from 2030-06-08)
 

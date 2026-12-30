@@ -1,6 +1,6 @@
 # Begrenzung der Emission von luftverunreinigenden Stoffen (Zementverordnung 2007) (ZementV 2007)
 
-Ordinance, first published BGBl. II Nr. 60/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005272) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zementv-2007.md)
+Ordinance, first published BGBl. II Nr. 60/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005272) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zementv-2007.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zementv-2007.md)
 
 ## § 1 ZementV 2007
 **Geltungsbereich**

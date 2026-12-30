@@ -1,6 +1,6 @@
 # Naturschutzgebiet "Parndorfer Heide" (NATURSCHUTZGEBIET-PARNDORFER-HEIDE)
 
-State law, first published LGBl. Nr. 22/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000294) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturschutzgebiet-parndorfer-heide.md)
+State law, first published LGBl. Nr. 22/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000294) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturschutzgebiet-parndorfer-heide.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturschutzgebiet-parndorfer-heide.md)
 
 ## § 1 NATURSCHUTZGEBIET-PARNDORFER-HEIDE
 **§ 1**

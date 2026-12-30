@@ -1,6 +1,6 @@
 # Grenzänderung zwischen Markt Allhau und Loipersdorf-Kitzladen (GRENZAENDERUNG-ZWISCHEN-MARKT-ALLHAU-UND)
 
-State law, first published LGBl. Nr. 65/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000009) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/grenzaenderung-zwischen-markt-allhau-und.md)
+State law, first published LGBl. Nr. 65/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000009) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/grenzaenderung-zwischen-markt-allhau-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/grenzaenderung-zwischen-markt-allhau-und.md)
 
 ## § 1 GRENZAENDERUNG-ZWISCHEN-MARKT-ALLHAU-UND
 **§ 1**

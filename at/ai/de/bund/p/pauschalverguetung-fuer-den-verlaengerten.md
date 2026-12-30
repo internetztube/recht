@@ -1,6 +1,6 @@
 # Pauschalvergütung für den verlängerten Dienstplan und einer pauschalierten Aufwandsentschädigung für bestimmte Angehörige des Bundesheeres
 
-Ordinance, first published BGBl. Nr. 628/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008951) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pauschalverguetung-fuer-den-verlaengerten.md)
+Ordinance, first published BGBl. Nr. 628/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008951) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalverguetung-fuer-den-verlaengerten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pauschalverguetung-fuer-den-verlaengerten.md)
 
 ## § 1 Pauschalvergütung für den verlängerten Dienstplan und einer pauschalierten Aufwandsentschädigung für bestimmte Angehörige des Bundesheeres
 § 1. Den Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, gebührt eine monatliche Pauschalvergütung für den verlängerten Dienstplan sowie eine pauschalierte Aufwandsentschädigung nach Maßgabe der folgenden Bestimmungen.

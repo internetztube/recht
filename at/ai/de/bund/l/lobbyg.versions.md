@@ -1,0 +1,10 @@
+# Lobbying- und Interessenvertretungs-Transparenz-Gesetz: earlier versions
+
+[LobbyG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lobbyg.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007924&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2013-01-01 (BGBl. I Nr. 64/2012): [LobbyG as it stood](https://raw.githubusercontent.com/internetztube/recht/f9888f5d2c3bfbb20ced25ea820868da63f42c57/at/law/de/bund/l/lobbyg.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

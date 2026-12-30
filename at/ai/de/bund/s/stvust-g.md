@@ -1,6 +1,6 @@
 # Straßenverkehrsunfallstatistik-Gesetz (StVUSt-G)
 
-Federal act, first published BGBl. I Nr. 7/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009780) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stvust-g.md)
+Federal act, first published BGBl. I Nr. 7/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009780) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stvust-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stvust-g.md)
 
 ## § 1 StVUSt-G
 **Ziel des Gesetzes**

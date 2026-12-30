@@ -1,6 +1,6 @@
 # Sbg. Arbeitsmittel-Verordnung (AMV)
 
-Ordinance, first published LGBlSbg. Nr. 45/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010943) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amv.md)
+Ordinance, first published LGBlSbg. Nr. 45/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010943) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amv.md)
 
 ## § 0 AMV
 *No text in this corpus, open it in RIS.*

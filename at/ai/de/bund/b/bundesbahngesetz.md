@@ -1,6 +1,6 @@
 # Bundesbahngesetz
 
-Federal act, first published BGBl. Nr. 825/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007278) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesbahngesetz.md)
+Federal act, first published BGBl. Nr. 825/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007278) · [earlier versions (54)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesbahngesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesbahngesetz.md)
 
 Open the part you need:
 

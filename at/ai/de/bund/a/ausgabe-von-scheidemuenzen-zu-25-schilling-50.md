@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 25 Schilling „50. Todestag von Carl Michael Ziehrer“
 
-Federal act, first published BGBl. Nr. 135/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004125) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-25-schilling-50.md)
+Federal act, first published BGBl. Nr. 135/1972. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004125) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-25-schilling-50.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-25-schilling-50.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 25 Schilling „50. Todestag von Carl Michael Ziehrer“
 § 1. Anläßlich des 50. Todestages von Carl Michael Ziehrer werden ab dem 3. Juli 1972 Scheidemünzen zu 25 Schilling ausgegeben.

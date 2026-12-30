@@ -1,6 +1,6 @@
 # Investitionsprämiengesetz (InvPrG)
 
-Federal act, first published BGBl. I Nr. 88/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011242) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/invprg.md)
+Federal act, first published BGBl. I Nr. 88/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011242) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/invprg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/invprg.md)
 
 **Enacted changes:** § 1 (until 2029-12-30), § 2 (until 2029-12-30), § 3 (until 2029-12-30), § 4 (until 2029-12-30), § 5 (until 2029-12-30)
 
@@ -22,7 +22,7 @@ NOTE: in force only until 2029-12-30
 Version since 2021-03-26 (BGBl. I Nr. 52/2021), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40231562)
 NOTE: in force only until 2029-12-30
 Decisions (1 of 1):
-- [OGH 10Ob60/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_0100OB00060_25H0000_000.md) 2025-12-09: Grundvoraussetzung für eine Förderung ist jedenfalls, dass es sich um ein bestehendes oder neugegründetes Unternehmen mit Sitz oder Betriebsstätte in Österreich handeln muss (§ 2 Abs 4 InvPrG). Bereits der im InvPrG verwendete Wortlaut „Unternehmen“ weist darauf hin, dass der Gesetzgeber an den Unternehmensbegriff des UGB (= Unternehmensgesetzbuch) anknüpfen wollte.
+- [OGH 10Ob60/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_0100OB00060_25H0000_000.md) 2025-12-09: Grundvoraussetzung für eine Förderung ist jedenfalls, dass es sich um ein bestehendes oder neugegründetes Unternehmen mit Sitz oder Betriebsstätte in Österreich handeln muss (§ 2 Abs 4 InvPrG). Bereits der im InvPrG verwendete Wortlaut …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=InvPrG%20%C2%A72)
 
 ## § 3 InvPrG
@@ -47,8 +47,8 @@ Version since 2020-07-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 NOTE: in force only until 2029-12-30
 Decisions (3 of 3):
 - [OGH 10Ob60/25h](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/12/JJT_20251209_OGH0002_0100OB00060_25H0000_000.md) 2025-12-09: 3.3 Schließlich wurde mit § 3 Abs 1 InvPrG die Bundesministerin für Digitalisierung und Wirtschaftsstandort ermächtigt, die F-RL zu erlassen.
-- [OGH 4Ob168/24w](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/06/JJT_20250624_OGH0002_0040OB00168_24W0000_000.md) 2025-06-24: … e beträgt 7 % der Neuinvestitionen gemäß Absatz eins, Bei Neuinvestitionen in den Bereichen Digitalisierung, Ökologisierung und Gesundheit/Life-Science beträgt die Investitionsprämie 14 %. [6] Die gemäß § 3 InvPrG erlassene Förderungsrichtlinie der Bundesministerin für Digitalisierung und Wirtschaftsstandort regelte: [6] Die gemäß Paragraph 3, InvPrG erlassene Förderungsrichtlinie der Bundesministerin für Digitalisierung und Wirtschaftsstandort regelte: 5.2 Förderung …
-- [VfGH V118/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/02/JFT_20250224_24V00118_00.md) 2025-02-24: Zurückweisung eines Parteiantrags auf Aufhebung einer näher bezeichneten Wortfolge der Förderungsrichtlinie "COVID-19-Investitionsprämie für Unternehmen" zur Investition in Anlagevermögen in und nach der COVID-19-Krise mangels Verordnungsqu … | cites: 4.3. Aus Art18 B-VG ergibt sich, dass eine Verordnung einer ausreichenden gesetzlichen Grundlage bedarf – eine solche ist gegenständlich in Form der Ermächtigung in §3 InvPRG gegeben.
+- [OGH 4Ob168/24w](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2025/06/JJT_20250624_OGH0002_0040OB00168_24W0000_000.md) 2025-06-24: … e beträgt 7 % der Neuinvestitionen gemäß Absatz eins, Bei Neuinvestitionen in den Bereichen Digitalisierung, Ökologisierung und Gesundheit/Life-Science beträgt die Investitionsprämie 14 %. [6] Die gemäß § 3 InvPrG erlassene …
+- [VfGH V118/2024](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2025/02/JFT_20250224_24V00118_00.md) 2025-02-24: Zurückweisung eines Parteiantrags auf Aufhebung einer näher bezeichneten Wortfolge der Förderungsrichtlinie "COVID-19-Investitionsprämie für Unternehmen" zur Investition in … | cites: 4.3. Aus Art18 B-VG ergibt sich, dass eine Verordnung einer ausreichenden gesetzlichen Grundlage bedarf – eine solche ist gegenständlich in Form der Ermächtigung in §3 InvPRG gegeben.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=InvPrG%20%C2%A73)
 
 ## § 4 InvPrG

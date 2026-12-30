@@ -1,6 +1,6 @@
 # Einführungsgesetz zur Exekutionsordnung (EGEO)
 
-Federal act, first published BGBl. Nr. 6/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001916) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/egeo.md)
+Federal act, first published BGBl. Nr. 6/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001916) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/egeo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/egeo.md)
 
 Open the part you need:
 

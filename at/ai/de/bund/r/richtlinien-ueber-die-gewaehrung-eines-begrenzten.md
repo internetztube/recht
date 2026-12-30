@@ -1,6 +1,6 @@
 # Richtlinien über die Gewährung eines begrenzten Fixkostenzuschusses bis EUR 800.000 durch die COVID-19 Finanzierungsagentur des Bundes GmbH (COFAG) (VO über die Gewährung eines FKZ 800.000)
 
-Ordinance, first published BGBl. II Nr. 497/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011343) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/r/richtlinien-ueber-die-gewaehrung-eines-begrenzten.md)
+Ordinance, first published BGBl. II Nr. 497/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011343) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/r/richtlinien-ueber-die-gewaehrung-eines-begrenzten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/r/richtlinien-ueber-die-gewaehrung-eines-begrenzten.md)
 
 Open the part you need:
 

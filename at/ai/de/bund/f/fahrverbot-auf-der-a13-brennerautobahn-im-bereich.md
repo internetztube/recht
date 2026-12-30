@@ -1,6 +1,6 @@
 # Fahrverbot auf der A13 Brennerautobahn im Bereich Anschlussstelle Innsbruck Süd auf den Abfahrtsrampen
 
-Ordinance, first published BGBl. II Nr. 290/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011208) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fahrverbot-auf-der-a13-brennerautobahn-im-bereich.md)
+Ordinance, first published BGBl. II Nr. 290/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011208) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fahrverbot-auf-der-a13-brennerautobahn-im-bereich.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fahrverbot-auf-der-a13-brennerautobahn-im-bereich.md)
 
 ## § 1 Fahrverbot auf der A13 Brennerautobahn im Bereich Anschlussstelle Innsbruck Süd auf den Abfahrtsrampen
 § 1. Zur Vermeidung von Verkehrsbeeinträchtigungen und zur Erhöhung der Leichtigkeit und Flüssigkeit des Verkehrs ist das Befahren der Abfahrtsrampen beider Richtungsfahrbahnen der Anschlussstelle Innsbruck Süd auf der A13 Brennerautobahn von Montag bis Samstag, jeweils in der Zeit von 7 bis 11 Uhr und von 15 bis 18 Uhr verboten, wenn die Länge des Lastkraftfahrzeuges oder die Länge eines mitgeführten Anhängers oder die Länge des Lastkraftfahrzeuges samt Anhänger 12 Meter überschreitet.

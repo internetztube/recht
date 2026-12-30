@@ -1,6 +1,6 @@
 # 36. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 286/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006895) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/36-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 286/2010. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006895) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/36-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/36-nachtrag-zum-arzneibuch.md)
 
 ## § 1 36. Nachtrag zum Arzneibuch
 §1. Die deutschsprachige Fassung des sechsten Nachtrags zum Europäischen Arzneibuch, sechste Ausgabe 2008, Nachtrag 6.6, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

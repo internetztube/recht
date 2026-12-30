@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 303 Weinviertler Straße – Anschlussstelle „Hollabrunn/West (Vollausbau)“ im Bereich der Stadtgemeinde Hollabrunn
 
-Ordinance, first published BGBl. II Nr. 411/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001651) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-303.md)
+Ordinance, first published BGBl. II Nr. 411/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001651) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-303.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-303.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 303 Weinviertler Straße – Anschlussstelle „Hollabrunn/West (Vollausbau)“ im Bereich der Stadtgemeinde Hollabrunn
 Die Anschlussstelle “Hollabrunn” der B 303 Weinviertler Straße wird im Bereich der Stadtgemeinde Hollabrunn wie folgt bestimmt:

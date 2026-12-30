@@ -1,6 +1,6 @@
 # Heilmittel-Bewilligungs- und Kontroll-Verordnung
 
-Ordinance, first published BGBl. II Nr. 473/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003801) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/heilmittel-bewilligungs-und-kontroll-verordnung.md)
+Ordinance, first published BGBl. II Nr. 473/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003801) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/heilmittel-bewilligungs-und-kontroll-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/heilmittel-bewilligungs-und-kontroll-verordnung.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # Stellenbesetzungsgesetz
 
-Federal act, first published BGBl. I Nr. 26/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007968) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/stellenbesetzungsgesetz.md)
+Federal act, first published BGBl. I Nr. 26/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007968) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/stellenbesetzungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/stellenbesetzungsgesetz.md)
 
 ## § 1 Stellenbesetzungsgesetz
 **Geltungsbereich**

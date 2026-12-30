@@ -1,6 +1,6 @@
 # Sperrgebiet Kolomannsberg
 
-Ordinance, first published BGBl. II Nr. 163/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006106) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sperrgebiet-kolomannsberg.md)
+Ordinance, first published BGBl. II Nr. 163/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006106) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sperrgebiet-kolomannsberg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sperrgebiet-kolomannsberg.md)
 
 ## § 1 Sperrgebiet Kolomannsberg
 § 1. Teile des im Bereich der Gemeinden Thalgau in Salzburg und Tiefgraben in Oberösterreich liegenden Kolomannsberges werden zum Sperrgebiet erklärt.

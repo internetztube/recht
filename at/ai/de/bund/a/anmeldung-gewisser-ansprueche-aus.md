@@ -1,6 +1,6 @@
 # Anmeldung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirtschaft
 
-Federal act, first published BGBl. Nr. 187/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000363) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anmeldung-gewisser-ansprueche-aus.md)
+Federal act, first published BGBl. Nr. 187/1962. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000363) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anmeldung-gewisser-ansprueche-aus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anmeldung-gewisser-ansprueche-aus.md)
 
 ## § 1 Anmeldung gewisser Ansprüche aus Dienstverhältnissen in der Privatwirtschaft
 § 1. Die Bestimmungen dieses Bundesgesetzes regeln die Anmeldung von Ansprüchen aus Dienstverhältnissen in der Privatwirtschaft, die nach dem Siebenten Rückstellungsgesetz, BGBl. Nr. 207/1949, deshalb nicht geltend gemacht werden konnten, weil ein Verpflichteter nicht vorhanden war oder weil der Dienstgeber (Nachfolger) oder die Pensionseinrichtung auf Grund gesetzlicher Verpflichtungen bereits an Dritte erfüllt hatte (§ 8 Abs. 3 des Siebenten Rückstellungsgesetzes).

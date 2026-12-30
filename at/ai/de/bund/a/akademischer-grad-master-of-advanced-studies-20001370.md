@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Akademischer Grad „Master of Advanced Studies (Regional Management)“](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-20001373.md) (2 provisions)
 
-Ordinance, first published BGBl. II Nr. 216/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001370) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-20001370.md)
+Ordinance, first published BGBl. II Nr. 216/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001370) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/akademischer-grad-master-of-advanced-studies-20001370.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/akademischer-grad-master-of-advanced-studies-20001370.md)
 
 ## § 1 Akademischer Grad „Master of Advanced Studies (Regional Management)“
 § 1. Die oder der Vorsitzende der Interuniversitären Kommission für das Interuniversitäre Institut für Interdisziplinäre Forschung und Fortbildung (IFF) der Universitäten Klagenfurt, Wien, Innsbruck und Graz hat an die Absolventinnen und Absolventen des Europäischen Universitätslehrganges „Regionalentwicklung (EUR/MAS)“ den akademischen Grad „Master of Advanced Studies (Regional Management)“, abgekürzt „MAS“, zu verleihen.

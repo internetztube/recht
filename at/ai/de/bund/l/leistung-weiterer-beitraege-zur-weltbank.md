@@ -1,6 +1,6 @@
 # Leistung weiterer Beiträge zur Weltbank Konsultativgruppe für internationale landwirtschaftliche Forschung (CGIAR) für die Jahre 1996 bis 1998
 
-Federal act, first published BGBl. Nr. 719/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005013) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/leistung-weiterer-beitraege-zur-weltbank.md)
+Federal act, first published BGBl. Nr. 719/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005013) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/leistung-weiterer-beitraege-zur-weltbank.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/leistung-weiterer-beitraege-zur-weltbank.md)
 
 ## § 1 Leistung weiterer Beiträge zur Weltbank Konsultativgruppe für internationale landwirtschaftliche Forschung (CGIAR) für die Jahre 1996 bis 1998
 § 1. Der Bund leistet zur Weltbank Konsultativgruppe für internationale landwirtschaftliche Forschung für die Jahre 1996, 1997 und 1998 einen Beitrag in Höhe von 4,5 Millionen US-Dollar.

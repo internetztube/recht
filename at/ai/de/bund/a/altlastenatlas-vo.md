@@ -1,6 +1,6 @@
 # Altlastenatlas-VO
 
-Ordinance, first published BGBl. II Nr. 232/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003390) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/altlastenatlas-vo.md)
+Ordinance, first published BGBl. II Nr. 232/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003390) · [earlier versions (73)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/altlastenatlas-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/altlastenatlas-vo.md)
 
 Open the part you need:
 

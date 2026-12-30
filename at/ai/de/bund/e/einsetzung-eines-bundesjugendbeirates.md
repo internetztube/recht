@@ -1,6 +1,6 @@
 # Einsetzung eines Bundesjugendbeirates
 
-Ordinance, first published BGBl. II Nr. 244/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001569) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/einsetzung-eines-bundesjugendbeirates.md)
+Ordinance, first published BGBl. II Nr. 244/1999. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001569) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/einsetzung-eines-bundesjugendbeirates.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/einsetzung-eines-bundesjugendbeirates.md)
 
 ## § 1 Einsetzung eines Bundesjugendbeirates
 **Einsetzung des Bundesjugendbeirates**

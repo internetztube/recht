@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufs der B 63a Oberwarter Straße und der Änderung des Straßenverlaufs der B 63 und der B 50 (BESTIMMUNG-DES-STRASSENVERLAUFS-DER-B)
 
-State law, first published LGBl. Nr. 84/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000757) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufs-der-b.md)
+State law, first published LGBl. Nr. 84/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000757) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bestimmung-des-strassenverlaufs-der-b.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bestimmung-des-strassenverlaufs-der-b.md)
 
 ## § 1 BESTIMMUNG-DES-STRASSENVERLAUFS-DER-B
 **§ 1**

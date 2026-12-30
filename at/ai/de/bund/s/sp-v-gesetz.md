@@ -1,6 +1,6 @@
 # Strategische Prüfung im Verkehrsbereich (SP-V-Gesetz)
 
-Federal act, first published BGBl. I Nr. 96/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004234) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sp-v-gesetz.md)
+Federal act, first published BGBl. I Nr. 96/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004234) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sp-v-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sp-v-gesetz.md)
 
 ## § 1 SP-V-Gesetz
 **Zweck**
@@ -8,7 +8,7 @@ Federal act, first published BGBl. I Nr. 96/2005. [in force today (official)](ht
 (2) Durch dieses Bundesgesetz wird die Richtlinie 2001/42/EG des Europäischen Parlaments und des Rates über die Prüfung der Umweltauswirkungen bestimmter Pläne und Programme, ABl. Nr. L 197/30 vom 21. Juli 2001, umgesetzt.
 Version since 2005-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067363)
 Decisions (1 of 1):
-- [VwGH Ra 2024/06/0087](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/09/JWT_2024060087_20240911L00.md) 2024-09-11: … Gesetzes verwiesen vergleiche , zum Nichtvorliegen einer Rechtsfrage von grundsätzlicher Bedeutung im Fall eines klaren Wortlautes der anzuwendenden Bestimmungen etwa VwGH 17.5.2024, Ra 2024/06/0003, Rn. 9, mwN): Gemäß § 1 Abs. 1 SP-V-Gesetz ist es Zweck dieses Bundesgesetzes, vorgeschlagene Netzveränderungen bereits vor Erstellung von Gesetzes- und Verordnungsentwürfen, die der Bundesminister/die Bundesministerin der Bundesregierung zur Beschlussfassung vorzulegen beabsichtigt und deren Gegensta …
+- [VwGH Ra 2024/06/0087](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/09/JWT_2024060087_20240911L00.md) 2024-09-11: … Gesetzes verwiesen vergleiche , zum Nichtvorliegen einer Rechtsfrage von grundsätzlicher Bedeutung im Fall eines klaren Wortlautes der anzuwendenden Bestimmungen etwa VwGH 17.5.2024, Ra 2024/06/0003, Rn. 9, mwN): Gemäß § 1 Abs. 1 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SP-V-Gesetz%20%C2%A71)
 
 ## § 2 SP-V-Gesetz
@@ -48,7 +48,7 @@ Version since 2005-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 Version since 2014-04-24 (BGBl. I Nr. 25/2014), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40161790)
 Decisions (2 of 2):
 - [VwGH Ra 2024/06/0087](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/09/JWT_2024060087_20240911L00.md) 2024-09-11
-- [VwGH 2011/03/0160](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/12/JWT_2011030160_20131219X00.md) 2013-12-19 [before current version]: Sachverhalt Sachverständiger Gutachten Sachverständiger Erfordernis der Beiziehung Besonderes Fachgebiet Sachverhalt Neuerungsverbot Allgemein (siehe auch Angenommener Sachverhalt) Verordnungen Verhältnis Verordnung - Bescheid VwRallg4 Geme … | cites: … en der beschwerdeführenden Partei vom Juli 2012 auch nicht veranlasst, der Anregung der Beschwerdeführerin nachzukommen und an den EuGH in einem Vorabentscheidungsverfahren gemäß Art 267 AEUV die Frage heranzutragen, ob § 3 Abs 1 SP-V-Gesetz mit der SUP-RL insofern in Einklang stehe, als nach dieser Bestimmung Umweltprüfungen lediglich vor Erlassung von Verordnungen und Gesetzen vorgesehen sind und nicht vor konkreten Projektbewilligungen. 11.4. Da - wie dargestellt - im Rahmen des Verfahrens …
+- [VwGH 2011/03/0160](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2013/12/JWT_2011030160_20131219X00.md) 2013-12-19 [before current version]: Sachverhalt Sachverständiger Gutachten Sachverständiger Erfordernis der Beiziehung Besonderes Fachgebiet Sachverhalt Neuerungsverbot Allgemein (siehe auch Angenommener … | cites: … en der beschwerdeführenden Partei vom Juli 2012 auch nicht veranlasst, der Anregung der Beschwerdeführerin nachzukommen und an den EuGH in einem Vorabentscheidungsverfahren gemäß Art 267 AEUV die Frage heranzutragen, ob § 3 Abs 1 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SP-V-Gesetz%20%C2%A73)
 
 ## § 4 SP-V-Gesetz
@@ -56,7 +56,7 @@ Decisions (2 of 2):
 § 4. Die Initiatoren können Vorschläge für Netzveränderungen einbringen. Außer in den Fällen des § 3 Abs. 3 beinhaltet der Vorschlag einer Netzveränderung auch die Erstellung eines Umweltberichtes (§ 6) in Abstimmung mit dem Bundesminister/der Bundesministerin für Verkehr, Innovation und Technologie. Die von den Auswirkungen einer vorgeschlagenen Netzveränderung betroffenen übrigen Initiatoren, die Umweltstellen betroffener Länder sowie der Bundesminister/die Bundesministerin für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind vor der Erstellung eines Umweltberichtes zu konsultieren, wobei den genannten Stellen eine Frist von vier Wochen einzuräumen ist. Dem Initiator gebührt für seine Aufwendungen kein Kostenersatz.
 Version since 2005-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067366)
 Decisions (1 of 1):
-- [VwGH Ra 2024/06/0087](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/09/JWT_2024060087_20240911L00.md) 2024-09-11: Begründend führte das BVwG zusammengefasst aus, die belangte Behörde habe als Initiatorin gemäß § 2 Abs. 6 Z 1 iVm § 4 SP-V-Gesetz einen Vorschlag für eine Netzveränderung im hochrangigen Bundesverkehrswegenetz [Änderung des Verzeichnisses 2 des Bundestraßengesetzes 1971 (BStG 1971) betreffend die S 1 Wiener Außenring Schnellstraße] vorgelegt und dazu der revisionswerbenden Partei als ei …
+- [VwGH Ra 2024/06/0087](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/09/JWT_2024060087_20240911L00.md) 2024-09-11: Begründend führte das BVwG zusammengefasst aus, die belangte Behörde habe als Initiatorin gemäß § 2 Abs. 6 Z 1 iVm § 4 SP-V-Gesetz einen Vorschlag für eine Netzveränderung im hochrangigen Bundesverkehrswegenetz [Änderung des Verzeichnisses …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SP-V-Gesetz%20%C2%A74)
 
 ## § 5 SP-V-Gesetz
@@ -125,7 +125,7 @@ Version since 2005-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 (2) Im Falle einer grenzüberschreitenden Beteiligung gemäß § 7 hat der Bundesminister/die Bundesministerin für Verkehr, Innovation und Technologie dem konsultierten Staat den Gesetzes- bzw. Verordnungsentwurf in geeigneter Form bekannt zu geben.
 Version since 2005-08-12, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40067371)
 Decisions (1 of 1):
-- [VfGH G5/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/10/JFT_09918990_07G00005_00.md) 2008-10-10: Abweisung des Antrags der Wiener Landesregierung auf Aufhebung einer Bestimmung des Bundesstraßengesetzes über die Errichtung der Autobahn Verbindungsspange Rothneusiedl unter der Voraussetzung eines Kostenbeitrags vom Land Wien auf Grund e … | cites: Hingewiesen werden kann in diesem Zusammenhang auf die zusammenfassende Erklärung gemäß §9 SP-V-Gesetz betreffend die von der Wiener Landesregierung als Initiator gemäß §4 leg. cit. vorgeschlagenen Netzveränderung, welche auf der Homepage des Bundesministeriums für Verkehr, Innovation und Technologie veröffentlicht ist und als Beilage dieser Stellungnahme ange …
+- [VfGH G5/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/10/JFT_09918990_07G00005_00.md) 2008-10-10: Abweisung des Antrags der Wiener Landesregierung auf Aufhebung einer Bestimmung des Bundesstraßengesetzes über die Errichtung der Autobahn Verbindungsspange Rothneusiedl unter der … | cites: Hingewiesen werden kann in diesem Zusammenhang auf die zusammenfassende Erklärung gemäß §9 SP-V-Gesetz betreffend die von der Wiener Landesregierung als Initiator gemäß §4 leg. cit. vorgeschlagenen Netzveränderung, welche auf der Homepage …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=SP-V-Gesetz%20%C2%A79)
 
 ## § 10 SP-V-Gesetz

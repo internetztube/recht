@@ -1,0 +1,10 @@
+# Änderung der Landesgrenze zwischen Burgenland und Steiermark: earlier versions
+
+[AENDERUNG-DER-LANDESGRENZE-ZWISCHEN-BURGENLAND, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aenderung-der-landesgrenze-zwischen-burgenland.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000106&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1974-11-01 (LGBl. Nr. 35/1974): [AENDERUNG-DER-LANDESGRENZE-ZWISCHEN-BURGENLAND as it stood](https://raw.githubusercontent.com/internetztube/recht/51ce85c29550e49c812149b54f6df4bad4f446ee/at/law/de/burgenland/a/aenderung-der-landesgrenze-zwischen-burgenland.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

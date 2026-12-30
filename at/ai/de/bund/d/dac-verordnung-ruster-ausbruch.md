@@ -1,6 +1,6 @@
 # DAC-Verordnung „Ruster Ausbruch“
 
-Ordinance, first published BGBl. II Nr. 431/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dac-verordnung-ruster-ausbruch.md)
+Ordinance, first published BGBl. II Nr. 431/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011292) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dac-verordnung-ruster-ausbruch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dac-verordnung-ruster-ausbruch.md)
 
 ## § 1 DAC-Verordnung „Ruster Ausbruch“
 § 1. Wein darf unter der Bezeichnung „Ruster Ausbruch DAC“ oder „Ruster Ausbruch Districtus Austriae Controllatus“ in Verkehr gebracht werden, wenn er den Anforderungen für Trockenbeerenauslese, sowie folgenden Anforderungen entspricht:

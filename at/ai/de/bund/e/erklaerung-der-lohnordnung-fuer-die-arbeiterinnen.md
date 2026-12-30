@@ -1,6 +1,6 @@
 # Erklärung der Lohnordnung für die Arbeiterinnen und Arbeiter sowie für gewerbliche Lehrlinge im Fußpfleger-, Kosmetiker- und Masseurgewerbe zur Satzung
 
-Ordinance, first published BGBl. II Nr. 117/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012908) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erklaerung-der-lohnordnung-fuer-die-arbeiterinnen.md)
+Ordinance, first published BGBl. II Nr. 117/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012908) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erklaerung-der-lohnordnung-fuer-die-arbeiterinnen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erklaerung-der-lohnordnung-fuer-die-arbeiterinnen.md)
 
 ## § 1 Erklärung der Lohnordnung für die Arbeiterinnen und Arbeiter sowie für gewerbliche Lehrlinge im Fußpfleger-, Kosmetiker- und Masseurgewerbe zur Satzung
 **Satzung der Lohnordnung für die Arbeiterinnen und Arbeiter sowie für gewerbliche Lehrlinge im Fußpfleger-, Kosmetiker und Masseurgewerbe**

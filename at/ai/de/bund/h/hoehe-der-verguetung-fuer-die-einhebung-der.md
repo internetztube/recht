@@ -1,6 +1,6 @@
 # Höhe der Vergütung für die Einhebung der Arbeiterkammerumlage
 
-Ordinance, first published BGBl. II Nr. 286/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005948) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoehe-der-verguetung-fuer-die-einhebung-der.md)
+Ordinance, first published BGBl. II Nr. 286/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005948) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoehe-der-verguetung-fuer-die-einhebung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoehe-der-verguetung-fuer-die-einhebung-der.md)
 
 ## § 1 Höhe der Vergütung für die Einhebung der Arbeiterkammerumlage
 § 1. Zur Abgeltung der Kosten für die Einhebung der Arbeiterkammerumlage gebührt den Trägern der Krankenversicherung nach dem ASVG und nach dem B-KUVG eine Vergütung in der Höhe von 1,5% der jeweils eingehobenen Umlagebeträge. Die Versicherungsträger sind berechtigt, diese Vergütung von den jeweils eingehobenen Umlagebeträgen einzubehalten.

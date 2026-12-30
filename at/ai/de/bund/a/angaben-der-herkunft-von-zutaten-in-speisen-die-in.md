@@ -1,6 +1,6 @@
 # Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 
-Ordinance, first published BGBl. II Nr. 65/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012196) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/angaben-der-herkunft-von-zutaten-in-speisen-die-in.md)
+Ordinance, first published BGBl. II Nr. 65/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012196) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/angaben-der-herkunft-von-zutaten-in-speisen-die-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/angaben-der-herkunft-von-zutaten-in-speisen-die-in.md)
 
 ## § 1 Angaben der Herkunft von Zutaten in Speisen, die in Einrichtungen der Gemeinschaftsverpflegung abgegeben werden
 **Zielbestimmung**

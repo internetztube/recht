@@ -1,6 +1,6 @@
 # Vereinbarung über den Ausbau des institutionellen Kinderbetreuungsangebots, Änderung (VEREINBARUNG-UEBER-DEN-AUSBAU-DES)
 
-State law, first published LGBl. Nr. 60/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001005) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vereinbarung-ueber-den-ausbau-des.md)
+State law, first published LGBl. Nr. 60/2014. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001005) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vereinbarung-ueber-den-ausbau-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vereinbarung-ueber-den-ausbau-des.md)
 
 ## Art. 1 VEREINBARUNG-UEBER-DEN-AUSBAU-DES
 **Abschnitt I**

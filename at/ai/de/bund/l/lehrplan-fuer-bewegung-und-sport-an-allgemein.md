@@ -1,6 +1,6 @@
 # Lehrplan für Bewegung und Sport an allgemein bildenden höheren Schulen (Oberstufe), berufsbildenden mittleren und höheren Schulen (ausgenommen Bildungsanstalten) und Höheren land- und forstwirtschaftlichen Lehranstalten
 
-Ordinance, first published BGBl. Nr. 37/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009684) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-fuer-bewegung-und-sport-an-allgemein.md)
+Ordinance, first published BGBl. Nr. 37/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009684) · [earlier versions (7)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-fuer-bewegung-und-sport-an-allgemein.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-fuer-bewegung-und-sport-an-allgemein.md)
 
 Open the part you need:
 

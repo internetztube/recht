@@ -1,6 +1,6 @@
 # Betrieb öffentlicher Tanzschulen (BETRIEB-OEFFENTLICHER-TANZSCHULEN)
 
-State law, first published LGBl. Nr. 38/1925. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000003) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/betrieb-oeffentlicher-tanzschulen.md)
+State law, first published LGBl. Nr. 38/1925. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000003) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/betrieb-oeffentlicher-tanzschulen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/betrieb-oeffentlicher-tanzschulen.md)
 
 ## § 1 BETRIEB-OEFFENTLICHER-TANZSCHULEN
 § 1. Der Unterricht in öffentlichen Tanzschulen hat beendet zu sein:

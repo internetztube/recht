@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „1200 Jahre Stift Kremsmünster“
 
-Federal act, first published BGBl. Nr. 150/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004259) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-1200.md)
+Federal act, first published BGBl. Nr. 150/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004259) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-1200.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-1200.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „1200 Jahre Stift Kremsmünster“
 § 1. Anläßlich des 1200jährigen Bestehens des Stiftes Kremsmünster werden ab dem 18. Mai 1977 Scheidemünzen zu 100 Schilling ausgegeben.

@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Durchführung des Grenzgängerabkommens](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-grenzgaengerabkommens-20004611.md) (2 provisions)
 
-Ordinance, first published BGBl. III Nr. 80/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004165) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrung-des-grenzgaengerabkommens.md)
+Ordinance, first published BGBl. III Nr. 80/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004165) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrung-des-grenzgaengerabkommens.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrung-des-grenzgaengerabkommens.md)
 
 ## § 1 Durchführung des Grenzgängerabkommens
 § 1. Über Anträge nach dem Grenzgängerabkommen und über den Widerruf der Zulassung entscheidet die nach dem Ort der Beschäftigung des Grenzgängers zuständige regionale Geschäftsstelle des Arbeitsmarktservice. Liegt noch keine Beschäftigung vor, ist der Ort der beabsichtigten Beschäftigung maßgeblich.

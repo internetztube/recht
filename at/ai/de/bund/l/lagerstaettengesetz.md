@@ -1,6 +1,6 @@
 # Lagerstättengesetz
 
-Federal act, first published BGBl. Nr. 246/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006202) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lagerstaettengesetz.md)
+Federal act, first published BGBl. Nr. 246/1947. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006202) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lagerstaettengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lagerstaettengesetz.md)
 
 ## § 1 Lagerstättengesetz
 § 1. Der Geologischen Bundesanstalt obliegt im Interesse der einheimischen Wirtschaft in Zusammenarbeit mit der Bergbehörde die Durchforschung des Bundesgebietes nach nutzbaren Lagerstätten und die Sammlung und Bearbeitung der Ergebnisse dieser Untersuchungen.

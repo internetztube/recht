@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „400 Jahre Karl-Franzens-Universität Graz“
 
-Federal act, first published BGBl. Nr. 57/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004436) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-400.md)
+Federal act, first published BGBl. Nr. 57/1985. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004436) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-400.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-400.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „400 Jahre Karl-Franzens-Universität Graz“
 § 1. Anläßlich des 400 Jahr-Jubiläums der Karl-Franzens-Universität Graz werden ab dem 5. März 1985 Scheidemünzen zu 500 Schilling ausgegeben.

@@ -1,6 +1,6 @@
 # Vereinheitlichung des Gesundheitswesens in Österreich
 
-Ordinance, first published dRGBl. I S 1680/1938. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010231) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vereinheitlichung-des-gesundheitswesens-in.md)
+Ordinance, first published dRGBl. I S 1680/1938. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010231) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vereinheitlichung-des-gesundheitswesens-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vereinheitlichung-des-gesundheitswesens-in.md)
 
 ## § 1 Vereinheitlichung des Gesundheitswesens in Österreich
 **§ 1**

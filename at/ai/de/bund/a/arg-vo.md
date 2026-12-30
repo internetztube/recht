@@ -1,6 +1,6 @@
 # Arbeitsruhegesetz-Verordnung (ARG-VO)
 
-Ordinance, first published BGBl. Nr. 149/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008556) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arg-vo.md)
+Ordinance, first published BGBl. Nr. 149/1984. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008556) · [earlier versions (42)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arg-vo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arg-vo.md)
 
 Open the part you need:
 

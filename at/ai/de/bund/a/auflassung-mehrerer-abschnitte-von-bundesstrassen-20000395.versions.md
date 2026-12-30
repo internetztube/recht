@@ -1,0 +1,10 @@
+# Auflassung mehrerer Abschnitte von Bundesstraßen in der Steiermark: earlier versions
+
+[Auflassung mehrerer Abschnitte von Bundesstraßen in der Steiermark, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/auflassung-mehrerer-abschnitte-von-bundesstrassen-20000395.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000395&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2000-02-18 (BGBl. II Nr. 65/2000): [Auflassung mehrerer Abschnitte von Bundesstraßen in der Steiermark as it stood](https://raw.githubusercontent.com/internetztube/recht/eed17168a5049ea8b53d38d81026c56027aaf279/at/law/de/bund/a/auflassung-mehrerer-abschnitte-von-bundesstrassen-20000395.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

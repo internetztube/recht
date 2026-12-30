@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 18 Bodensee Schnellstraße und der A 14 Rheintal Autobahn – Anschlußstelle Wolfurt/Lauterach im Bereich der Gemeinden Wolfurt, Lauterach, Dornbirn, Lustenau, Fußach und Höchst
 
-Ordinance, first published BGBl. II Nr. 96/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012748) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-18-bodensee.md)
+Ordinance, first published BGBl. II Nr. 96/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012748) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-18-bodensee.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-18-bodensee.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 18 Bodensee Schnellstraße und der A 14 Rheintal Autobahn – Anschlußstelle Wolfurt/Lauterach im Bereich der Gemeinden Wolfurt, Lauterach, Dornbirn, Lustenau, Fußach und Höchst
 1. Der Straßenverlauf der S 18 Bodensee Schnellstraße wird im Bereich der Gemeinden Wolfurt, Lauterach, Dornbirn, Lustenau, Fußach und Höchst wie folgt bestimmt:

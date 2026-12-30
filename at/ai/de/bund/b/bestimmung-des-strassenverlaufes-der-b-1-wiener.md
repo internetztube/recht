@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der B 1 Wiener Straße und der B 123 Mauthausener Straße im Bereich der Gemeinden St. Valentin, Ennsdorf, Enns und Asten
 
-Ordinance, first published BGBl. II Nr. 112/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001234) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-1-wiener.md)
+Ordinance, first published BGBl. II Nr. 112/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001234) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-b-1-wiener.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-b-1-wiener.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der B 1 Wiener Straße und der B 123 Mauthausener Straße im Bereich der Gemeinden St. Valentin, Ennsdorf, Enns und Asten
 - 1. Der Straßenverlauf eines Abschnittes der B 1 Wiener Straße wird im Bereich der Gemeinden St. Valentin, Ennsdorf, Enns und Asten wie folgt bestimmt:

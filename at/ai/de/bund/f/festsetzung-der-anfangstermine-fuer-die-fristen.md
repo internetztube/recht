@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen-nach-deren-ablauf-die-bundesents.md) (1 provisions)
 
-Ordinance, first published BGBl. Nr. 162/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen.md)
+Ordinance, first published BGBl. Nr. 162/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010362) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/festsetzung-der-anfangstermine-fuer-die-fristen.md)
 
 ## § 1 Festsetzung der Anfangstermine für die Fristen, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann
 § 1. Für im § 16 Abs. 1 des Kriegs- und Verfolgungssachschädengesetzes nicht genannte Personen werden die Anfangstermine für den Lauf der sechsmonatigen Frist, nach deren Ablauf die Bundesentschädigungskommission angerufen werden kann, soweit dies nicht durch Z. 1 lit. a und b und Z. 2 der Verordnung des Bundesministeriums für Finanzen vom 19. Juli 1960, BGBl. Nr. 162, geschehen ist, wie folgt festgesetzt:

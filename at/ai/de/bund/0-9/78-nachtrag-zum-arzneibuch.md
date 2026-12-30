@@ -1,6 +1,6 @@
 # 78. Nachtrag zum Arzneibuch
 
-Ordinance, first published BGBl. II Nr. 367/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012428) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/78-nachtrag-zum-arzneibuch.md)
+Ordinance, first published BGBl. II Nr. 367/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012428) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/78-nachtrag-zum-arzneibuch.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/78-nachtrag-zum-arzneibuch.md)
 
 ## § 1 78. Nachtrag zum Arzneibuch
 § 1. Die deutschsprachige Fassung des achten Nachtrags zum Europäischen Arzneibuch, zehnte Ausgabe 2020, Nachtrag 10.8, Amtliche österreichische Ausgabe, wird in Kraft gesetzt.

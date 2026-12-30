@@ -1,6 +1,6 @@
 # Aufhebung der Visumpflicht - "Hong Kong Special Administrative Region"
 
-Notice, first published BGBl. III Nr. 81/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001326) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-der-visumpflicht-hong-kong-special.md)
+Notice, first published BGBl. III Nr. 81/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001326) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-der-visumpflicht-hong-kong-special.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-der-visumpflicht-hong-kong-special.md)
 
 ## Art. 1 Aufhebung der Visumpflicht - "Hong Kong Special Administrative Region"
 **AUSTRIAN CONSULATE GENERAL**

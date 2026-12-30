@@ -1,6 +1,6 @@
 # e-Rechnungsverordnung
 
-Ordinance, first published BGBl. II Nr. 505/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008167) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/e-rechnungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 505/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008167) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/e-rechnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/e-rechnungsverordnung.md)
 
 ## § 1 e-Rechnungsverordnung
 **Gegenstand und Geltungsbereich**

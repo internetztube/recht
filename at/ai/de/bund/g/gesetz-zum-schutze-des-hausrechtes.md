@@ -1,6 +1,6 @@
 # Gesetz zum Schutze des Hausrechtes
 
-Federal constitutional act, first published RGBl. Nr. 88/1862. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000005) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gesetz-zum-schutze-des-hausrechtes.md)
+Federal constitutional act, first published RGBl. Nr. 88/1862. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000005) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gesetz-zum-schutze-des-hausrechtes.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gesetz-zum-schutze-des-hausrechtes.md)
 
 ## § 1 Gesetz zum Schutze des Hausrechtes
 **§. 1.**

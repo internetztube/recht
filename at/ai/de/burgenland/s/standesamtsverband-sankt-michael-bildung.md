@@ -1,6 +1,6 @@
 # Standesamtsverband Sankt Michael, Bildung (STANDESAMTSVERBAND-SANKT-MICHAEL-BILDUNG)
 
-State law, first published LGBl. Nr. 87/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000320) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-sankt-michael-bildung.md)
+State law, first published LGBl. Nr. 87/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000320) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-sankt-michael-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-sankt-michael-bildung.md)
 
 ## § 1 STANDESAMTSVERBAND-SANKT-MICHAEL-BILDUNG
 **§ 1**

@@ -129,6 +129,8 @@ Entry points: `start.md` (all jurisdictions), `<country>/ai/<language>/start.md`
 
 - No file exceeds roughly 24,000 characters; longer acts have an overview that links parts named after the provisions they hold (`p006_p008.md` for § 6 to § 8, `art001_art010.md`), each with the headings of its provisions as keywords. Lists of acts are split by letter (`acts/s-u.md`).
 - Where several acts go by the same name, the principal act has the plain file name (`stbg.md`); the others are named by their title, or by name and number if the title is not theirs alone. Each of them starts with a NOTE that links the others. An act keeps its file name once it has one.
+- `<act>.versions.md` lists every amendment of the act with a link to the whole act as it stood from that day (the file of that commit), and the address of the official text on any day.
+- `index.tsv` holds one line per act (short name, title, type, level, address) for searching with a shell.
 - Topics in the start file link straight to the part that holds a provision they name. The build fails if such a provision does not exist or a topic points to an act that is not the principal one of its name.
 - Every link is an absolute URL, so a client that may only open links it has seen can still navigate.
 - Dates are ISO 8601. Lines starting with `NOTE:` flag a version that is stale, expiring or about to be replaced.

@@ -1,6 +1,6 @@
 # Schulzeitverordnung
 
-Ordinance, first published BGBl. Nr. 176/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009750) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/schulzeitverordnung.md)
+Ordinance, first published BGBl. Nr. 176/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009750) · [earlier versions (26)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/schulzeitverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/schulzeitverordnung.md)
 
 ## § 1 Schulzeitverordnung
 **Allgemeine Bestimmungen**

@@ -1,6 +1,6 @@
 # Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 
-Federal act, first published BGBl. I Nr. 152/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012452) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundesgesetz-zur-strafrechtlichen-rehabilitierung.md)
+Federal act, first published BGBl. I Nr. 152/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012452) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundesgesetz-zur-strafrechtlichen-rehabilitierung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundesgesetz-zur-strafrechtlichen-rehabilitierung.md)
 
 ## § 1 Bundesgesetz zur strafrechtlichen Rehabilitierung und Entschädigung von Personen, die nach Paragrafen des Strafgesetzes 1945 oder Paragrafen des Strafgesetzbuches verurteilt wurden
 **Aufhebung von Urteilen**

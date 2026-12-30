@@ -1,6 +1,6 @@
 # Anpassung des im Stromkostenzuschussgesetz festgelegten oberen Referenzenergiepreises sowie Verlängerung der Gewährung des Stromkostenergänzungszuschusses
 
-Ordinance, first published BGBl. II Nr. 167/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012618) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anpassung-des-im-stromkostenzuschussgesetz.md)
+Ordinance, first published BGBl. II Nr. 167/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012618) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anpassung-des-im-stromkostenzuschussgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anpassung-des-im-stromkostenzuschussgesetz.md)
 
 ## § 1 Anpassung des im Stromkostenzuschussgesetz festgelegten oberen Referenzenergiepreises sowie Verlängerung der Gewährung des Stromkostenergänzungszuschusses
 **Anpassung des oberen Referenzenergiepreises**

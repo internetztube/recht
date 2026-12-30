@@ -1,6 +1,6 @@
 # Straßen- und Schienengüterverkehrsstatistik-Verordnung
 
-Ordinance, first published BGBl. Nr. 393/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005944) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/strassen-und-schienengueterverkehrsstatistik.md)
+Ordinance, first published BGBl. Nr. 393/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005944) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/strassen-und-schienengueterverkehrsstatistik.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/strassen-und-schienengueterverkehrsstatistik.md)
 
 ## § 1 Straßen- und Schienengüterverkehrsstatistik-Verordnung
 **1. ABSCHNITT**

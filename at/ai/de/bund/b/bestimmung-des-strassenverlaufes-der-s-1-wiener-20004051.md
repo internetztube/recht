@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße - Anschlußstelle „Rustenfeld“ im Bereich der Gemeinden Wien, Lanzendorf und Leopoldsdorf
 
-Ordinance, first published BGBl. II Nr. 120/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004051) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-20004051.md)
+Ordinance, first published BGBl. II Nr. 120/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004051) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-20004051.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-1-wiener-20004051.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 1 Wiener Außenring Schnellstraße - Anschlußstelle „Rustenfeld“ im Bereich der Gemeinden Wien, Lanzendorf und Leopoldsdorf
 Die Anschlussstelle „Rustenfeld“ der S 1 Wiener Außenring Schnellstraße im Bereich der Gemeinden Wien, Lanzendorf und Leopoldsdorf wird wie folgt bestimmt:

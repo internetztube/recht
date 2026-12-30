@@ -1,6 +1,6 @@
 # Ökoprämiengesetz
 
-Federal act, first published BGBl. I Nr. 28/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006239) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/o/oekopraemiengesetz.md)
+Federal act, first published BGBl. I Nr. 28/2009. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006239) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/o/oekopraemiengesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/o/oekopraemiengesetz.md)
 
 ## § 1 Ökoprämiengesetz
 **Gegenstand der Ökoprämie**

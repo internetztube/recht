@@ -1,6 +1,6 @@
 # 3. Rückstellungsanspruchsgesetz
 
-Federal act, first published BGBl. Nr. 23/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001666) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/3-rueckstellungsanspruchsgesetz.md)
+Federal act, first published BGBl. Nr. 23/1954. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001666) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/3-rueckstellungsanspruchsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/3-rueckstellungsanspruchsgesetz.md)
 
 ## § 1 3. Rückstellungsanspruchsgesetz
 § 1. (1) Die in Spalte A der nachfolgenden Aufstellung genannten Vermögensträger werden durch dieses Gesetz berechtigt – falls nicht eine längere Frist offensteht -, innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes die Rückstellungsansprüche im Sinne der Rückstellungsgesetze auf das Vermögen der in Spalte B unter der gleichen Ziffer und dem gleichen Buchstaben angeführten juristischen Personen geltend zu machen, soweit diese ihre Rechtspersönlichkeit während der deutschen Besetzung Österreichs verloren und im Zeitpunkte der Geltendmachung des Rückstellungsanspruches nicht wiederlangt haben:

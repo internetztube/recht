@@ -1,6 +1,6 @@
 # Durchführungsverordnung zum Zweiten Verstaatlichungs-Entschädigungsgesetz
 
-Ordinance, first published BGBl. Nr. 170/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006247) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/durchfuehrungsverordnung-zum-zweiten.md)
+Ordinance, first published BGBl. Nr. 170/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006247) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/durchfuehrungsverordnung-zum-zweiten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/durchfuehrungsverordnung-zum-zweiten.md)
 
 ## § 1 Durchführungsverordnung zum Zweiten Verstaatlichungs-Entschädigungsgesetz
 § 1. (1) Als Entschädigung gemäß § 5 Abs. 1 des Zweiten Verstaatlichungs-Entschädigungsgesetzes werden 4% Bundesschuldverschreibungen 1955 ausgegeben.

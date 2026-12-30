@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 7 Mühlkreis Autobahn – Anschlussstelle Engerwitzdorf im Bereich der Gemeinde Engerwitzdorf
 
-Ordinance, first published BGBl. II Nr. 431/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003767) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-7-muehlkreis-autobahn-anschlussstelle-eng.md)
+Ordinance, first published BGBl. II Nr. 431/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003767) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-7-muehlkreis-autobahn-anschlussstelle-eng.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-7-muehlkreis-autobahn-anschlussstelle-eng.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 7 Mühlkreis Autobahn – Anschlussstelle Engerwitzdorf im Bereich der Gemeinde Engerwitzdorf
 Die Anschlussstelle Engerwitzdorf der A 7 Mühlkreis Autobahn wird wie folgt bestimmt:

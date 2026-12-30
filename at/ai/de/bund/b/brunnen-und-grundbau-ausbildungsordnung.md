@@ -1,6 +1,6 @@
 # Brunnen- und Grundbau-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 261/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002727) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/brunnen-und-grundbau-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 261/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002727) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/brunnen-und-grundbau-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/brunnen-und-grundbau-ausbildungsordnung.md)
 
 ## § 1 Brunnen- und Grundbau-Ausbildungsordnung
 Lehrberuf Brunnen- und Grundbau

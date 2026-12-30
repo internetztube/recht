@@ -2,7 +2,7 @@
 
 > NOTE: 1 other act carries the same title; make sure this is the one you need: [Kultur- und Naturerbe auf dem Gebiet der Republik Österreich, das in die Liste des Erbes der Welt aufgenommen wurde](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kultur-und-naturerbe-auf-dem-gebiet-der-republik.md) (1 provisions)
 
-Notice, first published BGBl. III Nr. 11/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012505) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kultur-und-naturerbe-auf-dem-gebiet-der-republik-oesterreich-das-in-die-liste-de.md)
+Notice, first published BGBl. III Nr. 11/2024. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012505) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kultur-und-naturerbe-auf-dem-gebiet-der-republik-oesterreich-das-in-die-liste-de.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kultur-und-naturerbe-auf-dem-gebiet-der-republik-oesterreich-das-in-die-liste-de.md)
 
 ## Art. 1 Kultur- und Naturerbe auf dem Gebiet der Republik Österreich, das in die Liste des Erbes der Welt aufgenommen wurde
 Das Komitee für das Erbe der Welt aufgrund des Übereinkommens zum Schutz des Kultur- und Naturerbes der Welt (BGBl. Nr. 60/1993) hat die Aufnahme des nachstehenden Kultur- und Naturerbes auf dem Gebiet der Republik Österreich in die Liste des Erbes der Welt gemäß Art. 11 Abs. 2 des Übereinkommens beschlossen:

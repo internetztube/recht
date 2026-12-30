@@ -1,6 +1,6 @@
 # Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 
-Federal act, first published BGBl. I Nr. 76/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004193) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-und-veraeusserung-von-unbeweglichem.md)
+Federal act, first published BGBl. I Nr. 76/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004193) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-und-veraeusserung-von-unbeweglichem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-und-veraeusserung-von-unbeweglichem.md)
 
 ## § 1 Übertragung und Veräußerung von unbeweglichem Bundesvermögen
 § 1. Der Bundesminister für Finanzen wird ermächtigt, die im Eigentum der Republik Österreich stehenden Grundstücke gemäß Anlage A im Ausmaß von zirka 167 Hektar an die “Landwirtschaftliche Bundesversuchswirtschaften Gesellschaft m.b.H.” um 30 Mio. Euro zu veräußern.

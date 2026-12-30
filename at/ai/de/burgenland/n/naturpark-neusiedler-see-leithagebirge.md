@@ -1,6 +1,6 @@
 # Naturpark Neusiedler See - Leithagebirge (NATURPARK-NEUSIEDLER-SEE-LEITHAGEBIRGE)
 
-State law, first published LGBl. Nr. 4/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000396) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/n/naturpark-neusiedler-see-leithagebirge.md)
+State law, first published LGBl. Nr. 4/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000396) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/n/naturpark-neusiedler-see-leithagebirge.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/n/naturpark-neusiedler-see-leithagebirge.md)
 
 ## § 1 NATURPARK-NEUSIEDLER-SEE-LEITHAGEBIRGE
 **§ 1**

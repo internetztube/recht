@@ -1,6 +1,6 @@
 # Verlängerung der Ausnahme von der Bewilligungspflicht nach § 32 WRG 1959 für Einleitungen aus bestehenden Kleinabwasserreinigungsanlagen (VERLAENGERUNG-DER-AUSNAHME-VON-DER)
 
-State law, first published LGBl. Nr. 99/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000367) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/verlaengerung-der-ausnahme-von-der.md)
+State law, first published LGBl. Nr. 99/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000367) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/verlaengerung-der-ausnahme-von-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/verlaengerung-der-ausnahme-von-der.md)
 
 ## § 1 VERLAENGERUNG-DER-AUSNAHME-VON-DER
 **§ 1**

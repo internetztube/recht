@@ -1,6 +1,6 @@
 # APAB-Qualitätssicherungsprüfungsantragsverordnung (APAB-QAV)
 
-Ordinance, first published BGBl. II Nr. 166/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013213) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/apab-qav.md)
+Ordinance, first published BGBl. II Nr. 166/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20013213) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/apab-qav.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/apab-qav.md)
 
 ## § 1 APAB-QAV
 § 1. Die Beantragung einer Qualitätssicherungsprüfung gemäß § 29 Abs. 1 APAG hat mittels des dafür auf der Website der APAB bereitgestellten Formulars zu erfolgen. Sofern die Antragstellung über ein entsprechendes Webformular der APAB möglich ist, hat die Antragstellung auf diesem Weg zu erfolgen.

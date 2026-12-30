@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der S 5 Stockerauer Schnellstraße, Abschnitt Kollersdorf – Jettsdorf, im Bereich der Gemeinden Grafenwörth und Kirchberg am Wagram
 
-Ordinance, first published BGBl. II Nr. 130/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004081) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-5.md)
+Ordinance, first published BGBl. II Nr. 130/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004081) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-s-5.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-s-5.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der S 5 Stockerauer Schnellstraße, Abschnitt Kollersdorf – Jettsdorf, im Bereich der Gemeinden Grafenwörth und Kirchberg am Wagram
 Der Abschnitt Kollersdorf - Jettsdorf der S 5 Stockerauer Schnellstraße wird im Bereich der Gemeinden Grafenwörth und Kirchberg am Wagram wie folgt bestimmt:

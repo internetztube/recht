@@ -1,6 +1,6 @@
 # Bildungsinvestitionsgesetz
 
-Federal act, first published BGBl. I Nr. 8/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009781) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bildungsinvestitionsgesetz.md)
+Federal act, first published BGBl. I Nr. 8/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009781) · [earlier versions (15)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildungsinvestitionsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bildungsinvestitionsgesetz.md)
 
 Open the part you need:
 

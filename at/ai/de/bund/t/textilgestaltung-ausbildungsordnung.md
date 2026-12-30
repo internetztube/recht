@@ -1,6 +1,6 @@
 # Textilgestaltung-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 128/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009180) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/textilgestaltung-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 128/2015. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009180) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/textilgestaltung-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/textilgestaltung-ausbildungsordnung.md)
 
 Open the part you need:
 

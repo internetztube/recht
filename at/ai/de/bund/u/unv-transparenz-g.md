@@ -1,6 +1,6 @@
 # Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G)
 
-Federal act, first published BGBl. Nr. 330/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000756) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unv-transparenz-g.md)
+Federal act, first published BGBl. Nr. 330/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000756) · [earlier versions (13)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unv-transparenz-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unv-transparenz-g.md)
 
 ## § 1 Unv-Transparenz-G
 § 1. Die Beschränkungen dieses Bundesgesetzes gelten für

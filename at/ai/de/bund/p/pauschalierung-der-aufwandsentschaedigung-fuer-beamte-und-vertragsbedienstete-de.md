@@ -1,6 +1,6 @@
 # Pauschalierung der Aufwandsentschädigung für Beamte und Vertragsbedienstete des höheren Dienstes (fachlicher Dienst) im Bundesdenkmalamt
 
-Ordinance, first published BGBl. Nr. 478/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008429) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pauschalierung-der-aufwandsentschaedigung-fuer-beamte-und-vertragsbedienstete-de.md)
+Ordinance, first published BGBl. Nr. 478/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008429) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pauschalierung-der-aufwandsentschaedigung-fuer-beamte-und-vertragsbedienstete-de.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pauschalierung-der-aufwandsentschaedigung-fuer-beamte-und-vertragsbedienstete-de.md)
 
 ## § 1 Pauschalierung der Aufwandsentschädigung für Beamte und Vertragsbedienstete des höheren Dienstes (fachlicher Dienst) im Bundesdenkmalamt
 § 1. Die den Beamten und Vertragsbediensteten des höheren Dienstes (fachlicher Dienst) im Bundesdenkmalamt gebührende Aufwandsentschädigung für den Mehraufwand, der ihnen in Ausübung des Dienstes oder aus Anlaß der Ausübung des Dienstes notwendigerweise entstanden ist, wird pauschaliert.

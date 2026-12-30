@@ -1,6 +1,6 @@
 # Beteiligungserwerb an der Si.A. Errichtungs-GmbH und Aufnahme weiterer Gesellschafter im Wege einer Kapitalerhöhung
 
-Federal act, first published BGBl. I Nr. 30/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010202) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beteiligungserwerb-an-der-si-a-errichtungs-gmbh.md)
+Federal act, first published BGBl. I Nr. 30/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010202) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beteiligungserwerb-an-der-si-a-errichtungs-gmbh.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beteiligungserwerb-an-der-si-a-errichtungs-gmbh.md)
 
 ## § 1 Beteiligungserwerb an der Si.A. Errichtungs-GmbH und Aufnahme weiterer Gesellschafter im Wege einer Kapitalerhöhung
 § 1. (1) Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen, von der AIT Austrian Institute of Technology GmbH (FN 115980i) an der Si.A. Errichtungs-GmbH (FN 459345h) Geschäftsanteile im Ausmaß von 100% für den Bund zu einem Abtretungspreis von höchstens 70.000,-- Euro zu erwerben, wovon das Stammkapital der Silicon Austria Errichtungs-GmbH 35.000,-- Euro beträgt.

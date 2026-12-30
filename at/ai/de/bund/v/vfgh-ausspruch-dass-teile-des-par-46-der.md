@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass Teile des § 46 der Richtlinien für die Ausübung des Rechtsanwaltsberufes, für die Überwachung der Pflichten des Rechtsanwaltes und für die Ausbildung der Rechtsanwaltsanwärter (RL-BA 1977) gesetzwidrig waren
 
-Notice, first published BGBl. Nr. 72/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001141) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-teile-des-par-46-der.md)
+Notice, first published BGBl. Nr. 72/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001141) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-teile-des-par-46-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-teile-des-par-46-der.md)
 
 ## Art. 1 VfGH-Ausspruch, dass Teile des § 46 der Richtlinien für die Ausübung des Rechtsanwaltsberufes, für die Überwachung der Pflichten des Rechtsanwaltes und für die Ausbildung der Rechtsanwaltsanwärter (RL-BA 1977) gesetzwidrig waren
 Gemäß Art. 139 Abs. 5 B-VG wird kundgemacht:

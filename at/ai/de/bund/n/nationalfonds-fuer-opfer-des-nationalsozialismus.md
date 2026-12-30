@@ -1,6 +1,6 @@
 # Nationalfonds für Opfer des Nationalsozialismus
 
-Federal act, first published BGBl. Nr. 432/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004989) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus.md)
+Federal act, first published BGBl. Nr. 432/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004989) · [earlier versions (18)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/nationalfonds-fuer-opfer-des-nationalsozialismus.md)
 
 **Enacted changes:** § 2a (new from 2027-12-01)
 

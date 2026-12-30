@@ -1,6 +1,6 @@
 # Lehrplan für den ergänzenden Unterricht am Lycée Français
 
-Ordinance, first published BGBl. Nr. 434/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009537) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lehrplan-fuer-den-ergaenzenden-unterricht-am-lyc-e.md)
+Ordinance, first published BGBl. Nr. 434/1983. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009537) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplan-fuer-den-ergaenzenden-unterricht-am-lyc-e.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lehrplan-fuer-den-ergaenzenden-unterricht-am-lyc-e.md)
 
 Open the part you need:
 

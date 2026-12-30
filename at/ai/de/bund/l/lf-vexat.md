@@ -1,6 +1,6 @@
 # Land- und forstwirtschaftliche Verordnung explosionsfähige Atmosphären (LF-VEXAT)
 
-Ordinance, first published BGBl. II Nr. 128/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/l/lf-vexat.md)
+Ordinance, first published BGBl. II Nr. 128/2023. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012249) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lf-vexat.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/l/lf-vexat.md)
 
 Open the part you need:
 

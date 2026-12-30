@@ -1,6 +1,6 @@
 # Spediteure und Transportagenten-Verordnung
 
-Ordinance, first published BGBl. II Nr. 83/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002492) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/spediteure-und-transportagenten-verordnung.md)
+Ordinance, first published BGBl. II Nr. 83/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002492) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/spediteure-und-transportagenten-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/spediteure-und-transportagenten-verordnung.md)
 
 ## Art. 1 Spediteure und Transportagenten-Verordnung
 Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation zum Antritt des Gewerbes der Spediteure einschließlich der Transportagenten (§ 94 Z 63 GewO 1994) als erfüllt anzusehen:

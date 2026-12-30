@@ -1,6 +1,6 @@
 # Dienstleistungsscheckgesetz (DLSG)
 
-Federal act, first published BGBl. I Nr. 45/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004105) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/d/dlsg.md)
+Federal act, first published BGBl. I Nr. 45/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004105) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/d/dlsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/d/dlsg.md)
 
 ## § 1 DLSG
 **Geltungsbereich**
@@ -11,7 +11,7 @@ Federal act, first published BGBl. I Nr. 45/2005. [in force today (official)](ht
 Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064822)
 Decisions (2 of 2):
 - [VwGH Ra 2021/08/0127](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2021080127_20221220L00.md) 2022-12-20: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: § 1 Abs. 1 DLSG) eine abweichende Regelung enthält.
-- [VwGH Ro 2018/09/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/03/JWT_2018090007_20190320J00.md) 2019-03-20: Besondere Rechtsgebiete Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 "Die als erwiesen angenommene Tat" Begriff T … | cites: Nach § 1 Abs. 1 DLSG eigneten sich nur einfache haushaltstypische Dienstleistungen im Privathaushalt zur Entlohnung mittels Dienstleistungsscheck.
+- [VwGH Ro 2018/09/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/03/JWT_2018090007_20190320J00.md) 2019-03-20: Besondere Rechtsgebiete Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der … | cites: Nach § 1 Abs. 1 DLSG eigneten sich nur einfache haushaltstypische Dienstleistungen im Privathaushalt zur Entlohnung mittels Dienstleistungsscheck.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A71)
 
 ## § 2 DLSG
@@ -25,7 +25,7 @@ Decisions (2 of 2):
 (7) Mit der Übergabe von Dienstleistungsschecks in Höhe des nach Abs. 3 geschuldeten Entgelts sowie eines allenfalls erforderlichen Beiblattes an den Arbeitnehmer sind sämtliche Entgeltverpflichtungen und sozialversicherungsrechtlichen Verpflichtungen des Arbeitgebers auf Grund von Arbeitsverhältnissen im Sinne des § 1 Abs. 1 erfüllt. Darüber hinausgehende Ansprüche und Verpflichtungen, die sich aus der Nichteinhaltung oder Nichterfüllung der Rahmenbedingungen für Arbeitsverhältnisse gemäß § 1 ergeben, bleiben unberührt.
 Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210865)
 Decisions (1 of 1):
-- [VwGH Ra 2021/08/0127](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2021080127_20221220L00.md) 2022-12-20: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Damit in Zusammenhalt steht, dass nach § 2 Abs. 3 DLSG das Entgelt neben dem entsprechend der jeweiligen Arbeitszeit gebührenden Stundenlohn auch eine Abgeltung für nicht verbrauchten Urlaub nach § 10 Urlaubsgesetz und die aliquoten Sonderzahlungen zu enthalten hat.
+- [VwGH Ra 2021/08/0127](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2022/12/JWT_2021080127_20221220L00.md) 2022-12-20: Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 | cites: Damit in Zusammenhalt steht, dass nach § 2 Abs. 3 DLSG das Entgelt neben dem entsprechend der jeweiligen Arbeitszeit gebührenden Stundenlohn auch eine Abgeltung für nicht verbrauchten Urlaub nach § 10 Urlaubsgesetz und die aliquoten …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A72)
 
 ## § 3 DLSG
@@ -58,7 +58,7 @@ Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv
 (Anm.: Abs. 3 aufgehoben durch Art. 27 Z 7, BGBl. I Nr. 100/2018)
 Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210884)
 Decisions (1 of 1):
-- [VfGH A21/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/09/JFT_09919071_07A00021_00.md) 2008-09-29 [before current version]: Abweisung der Klage der Tiroler Gebietskrankenkasse gegen den Bund auf Ersatz von Sachund Personalaufwendungen im Zusammenhang mit dem Dienstleistungsscheck; Aufwendungen für dem eigenen Wirkungsbereich zuzuordnende - Kernaufgaben der Sozia … | cites: 3. Rechtslage: 3.1. Die §§5 ff. DLSG, BGBl. I 45/2005 idF BGBl. I 114/2005, lauten auszugsweise: 3.1. Die §§5 ff.
+- [VfGH A21/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/09/JFT_09919071_07A00021_00.md) 2008-09-29 [before current version]: Abweisung der Klage der Tiroler Gebietskrankenkasse gegen den Bund auf Ersatz von Sachund Personalaufwendungen im Zusammenhang mit dem Dienstleistungsscheck; Aufwendungen für dem … | cites: 3. Rechtslage: 3.1. Die §§5 ff. DLSG, BGBl. I 45/2005 idF BGBl. I 114/2005, lauten auszugsweise: 3.1. Die §§5 ff.
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A75)
 
 ## § 6 DLSG
@@ -68,7 +68,7 @@ Decisions (1 of 1):
 (3) Die zur Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes, auch im Falle von Gesetzesänderungen, erforderlichen einmaligen Aufwendungen sind in der nachgewiesenen Höhe vom Bund aus der Gebarung Arbeitsmarktpolitik zu ersetzen.
 Version since 2020-01-01 (BGBl. I Nr. 100/2018), [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40210869)
 Decisions (1 of 1):
-- [VfGH A21/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/09/JFT_09919071_07A00021_00.md) 2008-09-29 [before current version]: Abweisung der Klage der Tiroler Gebietskrankenkasse gegen den Bund auf Ersatz von Sachund Personalaufwendungen im Zusammenhang mit dem Dienstleistungsscheck; Aufwendungen für dem eigenen Wirkungsbereich zuzuordnende - Kernaufgaben der Sozia … | cites: Der unmittelbare Anspruch auf Ersatz des im Zusammenhang mit dem Vollzug des DLSG entstandenen Aufwandes ergebe sich aufgrund der ausdrücklichen Anordnung in §6 DLSG. Die Klägerin stütze ihr Begehren jedoch subsidiär "auf jeden erdenklichen Rechtsgrund, insbesondere Geschäftsführung ohne Auftrag, Schadenersatz und bereicherungsrechtliche Anspruchsgrundlagen". Da die beklagte Partei die Erfüllung der Ansprüche der klagende …
+- [VfGH A21/07](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vfgh/2008/09/JFT_09919071_07A00021_00.md) 2008-09-29 [before current version]: Abweisung der Klage der Tiroler Gebietskrankenkasse gegen den Bund auf Ersatz von Sachund Personalaufwendungen im Zusammenhang mit dem Dienstleistungsscheck; Aufwendungen für dem … | cites: Der unmittelbare Anspruch auf Ersatz des im Zusammenhang mit dem Vollzug des DLSG entstandenen Aufwandes ergebe sich aufgrund der ausdrücklichen Anordnung in §6 DLSG. Die Klägerin stütze ihr Begehren jedoch subsidiär "auf jeden …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A76)
 
 ## § 7 DLSG
@@ -96,7 +96,7 @@ Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 § 10. Wer als Arbeitgeber ein Arbeitsverhältnis im Sinne des § 1 Abs. 1 mit einem Arbeitnehmer, der nicht gemäß § 1 Abs. 2 arbeitsberechtigt ist, eingeht, begeht eine Verwaltungsübertretung. Bei erstmaliger Übertretung ist der Arbeitgeber von der Bezirksverwaltungsbehörde unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid zu ermahnen und von einer Strafe abzusehen. Bei jeder weiteren Übertretung ist der Arbeitgeber von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 200 Euro zu bestrafen. § 28 des Ausländerbeschäftigungsgesetzes (AuslBG), BGBl. Nr. 218/1975, ist auf solche Verwaltungsübertretungen nicht anzuwenden.
 Version since 2006-01-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40064831)
 Decisions (1 of 1):
-- [VwGH Ro 2018/09/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/03/JWT_2018090007_20190320J00.md) 2019-03-20: Besondere Rechtsgebiete Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der Gesetzesmaterialien VwRallg3/2/2 "Die als erwiesen angenommene Tat" Begriff T … | cites: … lte das Landesverwaltungsgericht Oberösterreich diesen Sachverhalt dahingehend, dass nur für den Fall, dass die verrichteten Hilfsarbeiten unter das Dienstleistungsscheckgesetz (DLSG) fielen, die Ausnahmebestimmung nach § 10 DLSG in Betracht komme.
+- [VwGH Ro 2018/09/0007](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2019/03/JWT_2018090007_20190320J00.md) 2019-03-20: Besondere Rechtsgebiete Auslegung Anwendung der Auslegungsmethoden Verhältnis der wörtlichen Auslegung zur teleologischen und historischen Auslegung Bedeutung der … | cites: … lte das Landesverwaltungsgericht Oberösterreich diesen Sachverhalt dahingehend, dass nur für den Fall, dass die verrichteten Hilfsarbeiten unter das Dienstleistungsscheckgesetz (DLSG) fielen, die Ausnahmebestimmung nach § 10 DLSG in …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=DLSG%20%C2%A710)
 
 ## § 11 DLSG

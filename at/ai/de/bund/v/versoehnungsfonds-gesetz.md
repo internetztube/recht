@@ -1,6 +1,6 @@
 # Versöhnungsfonds-Gesetz
 
-Federal act, first published BGBl. I Nr. 74/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000830) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/versoehnungsfonds-gesetz.md)
+Federal act, first published BGBl. I Nr. 74/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20000830) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/versoehnungsfonds-gesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/versoehnungsfonds-gesetz.md)
 
 ## § 1 Versöhnungsfonds-Gesetz
 § 1. (1) Mit diesem Bundesgesetz wird ein Fonds zur Erbringung von Leistungen an ehemalige Sklaven- und Zwangsarbeiter des nationalsozialistischen Regimes auf dem Gebiet der heutigen Republik Österreich eingerichtet. Er trägt die Bezeichnung „Fonds für Versöhnung, Frieden und Zusammenarbeit (Versöhnungsfonds)“. Der Fonds hat seinen Sitz in Wien.

@@ -1,6 +1,6 @@
 # Sicherheitsrat der Vereinten Nationen - Resolution 917 (1994)
 
-Notice, first published BGBl. Nr. 444/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001348) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-917-1994.md)
+Notice, first published BGBl. Nr. 444/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001348) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-917-1994.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sicherheitsrat-der-vereinten-nationen-resolution-917-1994.md)
 
 ## Art. 1 Sicherheitsrat der Vereinten Nationen - Resolution 917 (1994)
 | (Übersetzung) |

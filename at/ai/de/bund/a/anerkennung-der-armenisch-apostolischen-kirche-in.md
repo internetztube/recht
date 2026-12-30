@@ -1,6 +1,6 @@
 # Anerkennung der Armenisch-apostolischen Kirche in Österreich
 
-Ordinance, first published BGBl. Nr. 5/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009358) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/anerkennung-der-armenisch-apostolischen-kirche-in.md)
+Ordinance, first published BGBl. Nr. 5/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009358) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-armenisch-apostolischen-kirche-in.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/anerkennung-der-armenisch-apostolischen-kirche-in.md)
 
 ## Art. 1 Anerkennung der Armenisch-apostolischen Kirche in Österreich
 Die Anerkennung der Anhänger der Armenisch-apostolischen Kirche als Religionsgesellschaft unter der Bezeichnung „Armenisch-apostolische Kirche in Österreich“ wird ausgesprochen.

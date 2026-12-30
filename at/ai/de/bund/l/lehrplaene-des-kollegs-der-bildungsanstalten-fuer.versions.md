@@ -1,0 +1,16 @@
+# Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik: earlier versions
+
+[Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009975&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2023-09-01 (BGBl. II Nr. 121/2023): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/b0c51445a450ce2a6b6a1a3d53e94da03e9f423a/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+- from 2023-04-27 (BGBl. II Nr. 121/2023): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/24ab6e93e1de763ba8c832affecf3b2a3af72e8d/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+- from 2021-09-01 (BGBl. II Nr. 250/2021): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/2b39d7c970817515ba7f3da6eb2f4a26985713da/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+- from 2021-06-08 (BGBl. II Nr. 250/2021): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/9496953a2a9415c193757c26ac5e5e479d2699b9/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+- from 2019-12-11 (BGBl. II Nr. 395/2019): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/8a76e9b8fc05503cd12bea349b79a018cc827c0d/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+- from 2017-09-01 (BGBl. II Nr. 239/2017): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/b5f556b6badc06227ff1cab1e389c5ffa7cc9efb/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+- from 2016-09-01 (BGBl. II Nr. 239/2017): [Lehrpläne des Kollegs der Bildungsanstalten für Elementarpädagogik, Hortpädagogik und Sozialpädagogik as it stood](https://raw.githubusercontent.com/internetztube/recht/cc332ac2cdecfc221391640ccfd422524759a62f/at/law/de/bund/l/lehrplaene-des-kollegs-der-bildungsanstalten-fuer.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

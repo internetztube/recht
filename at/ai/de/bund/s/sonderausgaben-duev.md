@@ -1,6 +1,6 @@
 # Sonderausgaben-Datenübermittlungsverordnung (Sonderausgaben-DÜV)
 
-Ordinance, first published BGBl. II Nr. 289/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009663) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/sonderausgaben-duev.md)
+Ordinance, first published BGBl. II Nr. 289/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009663) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/sonderausgaben-duev.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/sonderausgaben-duev.md)
 
 ## § 1 Sonderausgaben-DÜV
 **1. Abschnitt**
@@ -94,7 +94,7 @@ Version since 2016-10-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrag
 - 4. In einem Abgabenbescheid dürfen betragsmäßig Informationen, die sich auf die übermittlungspflichtigen Organisationen beziehen, nur in einer Beilage ersichtlich gemacht werden. Im Rahmen der automatisationsunterstützten Datenverarbeitung darf diese Beilage für Organwalter nicht einsehbar gemacht werden.
 Version since 2016-10-25, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40187217)
 Decisions (1 of 1):
-- [VwGH Ro 2022/15/0018](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2022150018_20241219J00.md) 2024-12-19: Gemeinschaftsrecht Verordnung EURallg5 | cites: … m Erhebungszeitpunkt ohne konkreten Anlass erfolge, was schon daraus erhelle, dass ein Zugriff der jeweiligen Organwalter auf die Daten nur zulässig sei, wenn die Zuwendungen Gegenstand einer Überprüfungshandlung seien (§ 14 Z 1 Sonderausgaben-DÜV). Die Daten seien für die Feststellung der Einkommensteuerbemessungsgrundlage auch nicht in vollem Umfang erforderlich, zumal dafür nur der Gesamtbetrag der von Steuerpflichtigen an begünstigte Zuwendungsempfänger getätigten Zuwendungen benötigt werde.
+- [VwGH Ro 2022/15/0018](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/vwgh/2024/12/JWT_2022150018_20241219J00.md) 2024-12-19: Gemeinschaftsrecht Verordnung EURallg5 | cites: … m Erhebungszeitpunkt ohne konkreten Anlass erfolge, was schon daraus erhelle, dass ein Zugriff der jeweiligen Organwalter auf die Daten nur zulässig sei, wenn die Zuwendungen Gegenstand einer Überprüfungshandlung seien (§ 14 Z 1 …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=Sonderausgaben-D%C3%9CV%20%C2%A714)
 
 ## § 15 Sonderausgaben-DÜV

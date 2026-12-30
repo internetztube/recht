@@ -1,6 +1,6 @@
 # Karawanken Autobahn-Finanzierungsgesetz
 
-Federal act, first published BGBl. Nr. 442/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011507) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/karawanken-autobahn-finanzierungsgesetz.md)
+Federal act, first published BGBl. Nr. 442/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011507) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/karawanken-autobahn-finanzierungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/karawanken-autobahn-finanzierungsgesetz.md)
 
 ## § 1 Karawanken Autobahn-Finanzierungsgesetz
 § 1. (1) Der Bund hat die Herstellung, Erhaltung und Finanzierung der im Bundesstraßengesetz 1971, BGBl. Nr. 286, im Verzeichnis 1 über Bundesstraßen A (Bundesautobahnen) unter A 11 angeführten Karawanken Autobahn in der Strecke Winkl im Rosental bis Staatsgrenze im Karawankentunnel (Karawanken Autobahn-Tunnelstrecke) einschließlich der in ihrem Zug befindlichen zur Autobahn gehörigen Anlagen einer Aktiengesellschaft zu übertragen.

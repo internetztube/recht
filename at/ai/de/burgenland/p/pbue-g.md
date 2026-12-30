@@ -1,6 +1,6 @@
 # Burgenländisches Personalzuweisungs- und Betriebsübergangsgesetz (Bgld. PBÜ-G)
 
-State law, first published LGBl. Nr. 27/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000259) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/p/pbue-g.md)
+State law, first published LGBl. Nr. 27/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000259) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/p/pbue-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/p/pbue-g.md)
 
 ## § 1 Bgld. PBÜ-G
 **1. Abschnitt**

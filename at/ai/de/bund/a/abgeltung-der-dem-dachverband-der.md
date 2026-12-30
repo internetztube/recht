@@ -1,6 +1,6 @@
 # Abgeltung der dem Dachverband der Sozialversicherungsträger erwachsenden Kosten für die im Wege seiner EDV erfolgende Mitwirkung an der Durchführung der dem Arbeitsmarktservice gesetzlich übertragenen Aufgaben
 
-Ordinance, first published BGBl. Nr. 857/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008839) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abgeltung-der-dem-dachverband-der.md)
+Ordinance, first published BGBl. Nr. 857/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008839) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abgeltung-der-dem-dachverband-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abgeltung-der-dem-dachverband-der.md)
 
 ## § 1 Abgeltung der dem Dachverband der Sozialversicherungsträger erwachsenden Kosten für die im Wege seiner EDV erfolgende Mitwirkung an der Durchführung der dem Arbeitsmarktservice gesetzlich übertragenen Aufgaben
 § 1. Die dem Dachverband der Sozialversicherungsträger zustehende Vergütung für die Mitwirkung an der Durchführung der dem Arbeitsmarktservice gesetzlich übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten auf automationsunterstütztem Weg beträgt 11,5 Millionen Schilling jährlich.

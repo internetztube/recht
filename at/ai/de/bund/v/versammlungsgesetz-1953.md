@@ -1,6 +1,6 @@
 # Versammlungsgesetz 1953
 
-Federal act, first published BGBl. Nr. 98/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000249) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/versammlungsgesetz-1953.md)
+Federal act, first published BGBl. Nr. 98/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000249) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/versammlungsgesetz-1953.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/versammlungsgesetz-1953.md)
 
 ## § 1 Versammlungsgesetz 1953
 § 1. Versammlungen sind nach Maßgabe der Bestimmungen dieses Gesetzes gestattet.

@@ -1,6 +1,6 @@
 # Auflösung des örtlichen Tourismusverbands Horitschon (AUFLOESUNG-DES-OERTLICHEN-TOURISMUSVERBANDS-HORI)
 
-State law, first published LGBl. Nr. 52/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001184) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/a/aufloesung-des-oertlichen-tourismusverbands-hori.md)
+State law, first published LGBl. Nr. 52/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001184) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/a/aufloesung-des-oertlichen-tourismusverbands-hori.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/a/aufloesung-des-oertlichen-tourismusverbands-hori.md)
 
 ## § 1 AUFLOESUNG-DES-OERTLICHEN-TOURISMUSVERBANDS-HORI
 **§ 1**

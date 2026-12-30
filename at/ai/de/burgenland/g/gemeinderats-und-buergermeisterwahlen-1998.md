@@ -1,6 +1,6 @@
 # Gemeinderats- und Bürgermeisterwahlen 1998 (GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-1998)
 
-State law, first published LGBl. Nr. 22/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000509) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-1998.md)
+State law, first published LGBl. Nr. 22/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000509) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-1998.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeinderats-und-buergermeisterwahlen-1998.md)
 
 ## § 1 GEMEINDERATS-UND-BUERGERMEISTERWAHLEN-1998
 § 1. Für die Gemeinden Krensdorf und Sigleß werden die Wahlen des Gemeinderates und des Bürgermeisters ausgeschrieben.

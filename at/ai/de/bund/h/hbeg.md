@@ -1,6 +1,6 @@
 # Hausbetreuungsgesetz (HBeG)
 
-Federal act, first published BGBl. I Nr. 33/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005362) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hbeg.md)
+Federal act, first published BGBl. I Nr. 33/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005362) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hbeg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hbeg.md)
 
 ## Art. 1 § 1 HBeG
 **Artikel 1**

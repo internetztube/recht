@@ -1,6 +1,6 @@
 # ADR - Widerruf von 5 Vereinbarungen betr. Beförderung v. Diphenylm.
 
-Notice, first published BGBl. III Nr. 68/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012764) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-5-vereinbarungen-betr.md)
+Notice, first published BGBl. III Nr. 68/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012764) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-5-vereinbarungen-betr.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-5-vereinbarungen-betr.md)
 
 ## Art. 1 ADR - Widerruf von 5 Vereinbarungen betr. Beförderung v. Diphenylm.
 Die Vereinbarungen gemäß Rn. 2010 des ADR betreffend die Beförderung von Diphenylmethan-4,4'-diisocyanat (MDI) UN 2489 über Verpackungen für Stoffe der Klasse 8, Ziffer 7a) zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und

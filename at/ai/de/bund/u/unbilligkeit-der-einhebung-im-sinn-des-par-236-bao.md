@@ -1,6 +1,6 @@
 # Unbilligkeit der Einhebung im Sinn des § 236 BAO
 
-Ordinance, first published BGBl. II Nr. 435/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004463) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unbilligkeit-der-einhebung-im-sinn-des-par-236-bao.md)
+Ordinance, first published BGBl. II Nr. 435/2005. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004463) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unbilligkeit-der-einhebung-im-sinn-des-par-236-bao.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unbilligkeit-der-einhebung-im-sinn-des-par-236-bao.md)
 
 ## § 1 Unbilligkeit der Einhebung im Sinn des § 236 BAO
 § 1. Die Unbilligkeit im Sinn des § 236 BAO kann persönlicher oder sachlicher Natur sein.

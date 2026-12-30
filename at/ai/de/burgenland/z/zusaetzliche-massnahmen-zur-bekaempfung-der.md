@@ -1,6 +1,6 @@
 # Zusätzliche Maßnahmen zur Bekämpfung der Verbreitung von COVID-19 im Burgenland, Aufhebung (ZUSAETZLICHE-MASSNAHMEN-ZUR-BEKAEMPFUNG-DER)
 
-State law, first published LGBl. Nr. 75/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001293) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/z/zusaetzliche-massnahmen-zur-bekaempfung-der.md)
+State law, first published LGBl. Nr. 75/2020. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001293) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/z/zusaetzliche-massnahmen-zur-bekaempfung-der.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/z/zusaetzliche-massnahmen-zur-bekaempfung-der.md)
 
 ## § 1 ZUSAETZLICHE-MASSNAHMEN-ZUR-BEKAEMPFUNG-DER
 **§ 1**

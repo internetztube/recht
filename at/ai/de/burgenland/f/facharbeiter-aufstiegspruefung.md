@@ -1,6 +1,6 @@
 # Facharbeiter-Aufstiegsprüfung (FACHARBEITER-AUFSTIEGSPRUEFUNG)
 
-State law, first published LGBl. Nr. 52/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000102) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/f/facharbeiter-aufstiegspruefung.md)
+State law, first published LGBl. Nr. 52/1973. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000102) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/f/facharbeiter-aufstiegspruefung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/f/facharbeiter-aufstiegspruefung.md)
 
 ## § 1 FACHARBEITER-AUFSTIEGSPRUEFUNG
 **§ 1**

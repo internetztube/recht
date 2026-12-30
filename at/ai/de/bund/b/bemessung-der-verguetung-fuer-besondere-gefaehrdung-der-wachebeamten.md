@@ -1,6 +1,6 @@
 # Bemessung der Vergütung für besondere Gefährdung der Wachebeamten
 
-Ordinance, first published BGBl. Nr. 537/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008793) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bemessung-der-verguetung-fuer-besondere-gefaehrdung-der-wachebeamten.md)
+Ordinance, first published BGBl. Nr. 537/1992. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008793) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bemessung-der-verguetung-fuer-besondere-gefaehrdung-der-wachebeamten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bemessung-der-verguetung-fuer-besondere-gefaehrdung-der-wachebeamten.md)
 
 ## § 1 Bemessung der Vergütung für besondere Gefährdung der Wachebeamten
 § 1. Die monatliche Vergütung für besondere Gefährdung beträgt für die innerhalb des Dienstplanes erbrachten Dienstleistungen für Justizwachebeamte und für Erzieher an Justizanstalten (§ 144 Abs. 2 BDG 1979), die ständig im Bereich der Justizanstalten, ausgenommen an der Justizwachschule, unmittelbaren Gefangenenaufsichtsdienst versehen, 11,11% des Gehaltes (einschließlich allfälliger Teuerungszulagen) eines Beamten der Gehaltsstufe 2 der Dienstklasse V.

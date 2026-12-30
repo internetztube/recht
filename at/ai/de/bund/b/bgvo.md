@@ -1,6 +1,6 @@
 # Bilanzgliederungsverordnung (BGVO)
 
-Ordinance, first published BGBl. II Nr. 437/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009766) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bgvo.md)
+Ordinance, first published BGBl. II Nr. 437/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009766) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bgvo.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bgvo.md)
 
 ## § 1 BGVO
 § 1. Gemeinnützige Bauvereinigungen haben die Bilanz gemäß Anlage A, die Gewinn- und Verlustrechnung gemäß Anlage B zu erstellen.

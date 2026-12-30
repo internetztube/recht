@@ -1,6 +1,6 @@
 # Immissionsgrenzwerte und Immissionszielwerte zum Schutz der Ökosysteme und der Vegetation
 
-Ordinance, first published BGBl. II Nr. 298/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001479) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/immissionsgrenzwerte-und-immissionszielwerte-zum.md)
+Ordinance, first published BGBl. II Nr. 298/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001479) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/immissionsgrenzwerte-und-immissionszielwerte-zum.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/immissionsgrenzwerte-und-immissionszielwerte-zum.md)
 
 ## § 1 Immissionsgrenzwerte und Immissionszielwerte zum Schutz der Ökosysteme und der Vegetation
 § 1. Stickstoffoxide im Sinne dieser Verordnung sind die Summe von Stickstoffmonoxid und Stickstoffdioxid, ermittelt durch die Addition als Teile auf eine Milliarde Teile und ausgedrückt als Stickstoffdioxid in µg/m3.

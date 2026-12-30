@@ -1,6 +1,6 @@
 # Ausmaß der Lehrverpflichtung an Höheren land- und forstwirtschaftlichen Lehranstalten
 
-Ordinance, first published BGBl. II Nr. 52/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010165) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausmass-der-lehrverpflichtung-an-hoeheren-land-und.md)
+Ordinance, first published BGBl. II Nr. 52/2018. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010165) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausmass-der-lehrverpflichtung-an-hoeheren-land-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausmass-der-lehrverpflichtung-an-hoeheren-land-und.md)
 
 Open the part you need:
 

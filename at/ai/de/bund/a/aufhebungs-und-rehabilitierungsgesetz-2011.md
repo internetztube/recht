@@ -1,6 +1,6 @@
 # Aufhebungs- und Rehabilitierungsgesetz 2011
 
-Federal act, first published BGBl. I Nr. 8/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007687) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebungs-und-rehabilitierungsgesetz-2011.md)
+Federal act, first published BGBl. I Nr. 8/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007687) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebungs-und-rehabilitierungsgesetz-2011.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebungs-und-rehabilitierungsgesetz-2011.md)
 
 ## § 1 Aufhebungs- und Rehabilitierungsgesetz 2011
 **Rückwirkende Aufhebung von gerichtlichen Entscheidungen und Bescheiden**

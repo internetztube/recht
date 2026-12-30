@@ -1,6 +1,6 @@
 # Bundes-Jugendvertretungsgesetz
 
-Federal act, first published BGBl. I Nr. 127/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001059) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bundes-jugendvertretungsgesetz.md)
+Federal act, first published BGBl. I Nr. 127/2000. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001059) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bundes-jugendvertretungsgesetz.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bundes-jugendvertretungsgesetz.md)
 
 ## § 1 Bundes-Jugendvertretungsgesetz
 **1. Abschnitt**

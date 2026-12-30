@@ -1,6 +1,6 @@
 # Gemeindeverband Leithaprodersdorf-Wimpassing an der Leitha, Änderung (GEMEINDEVERBAND-LEITHAPRODERSDORF-WIMPASSING-AN-0286)
 
-State law, first published LGBl. Nr. 3/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000286) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/gemeindeverband-leithaprodersdorf-wimpassing-an-0286.md)
+State law, first published LGBl. Nr. 3/1991. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000286) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/gemeindeverband-leithaprodersdorf-wimpassing-an-0286.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/gemeindeverband-leithaprodersdorf-wimpassing-an-0286.md)
 
 ## § 1 GEMEINDEVERBAND-LEITHAPRODERSDORF-WIMPASSING-AN-0286
 **§ 1**

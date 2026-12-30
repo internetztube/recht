@@ -1,6 +1,6 @@
 # Abzeichengesetz 1960
 
-Federal act, first published BGBl. Nr. 84/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005262) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/abzeichengesetz-1960.md)
+Federal act, first published BGBl. Nr. 84/1960. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10005262) · [earlier versions (8)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/abzeichengesetz-1960.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/abzeichengesetz-1960.md)
 
 ## § 1 Abzeichengesetz 1960
 § 1. (1) Abzeichen, Uniformen oder Uniformteile einer in Österreich verbotenen Organisation dürfen öffentlich weder getragen noch zur Schau gestellt, dargestellt oder verbreitet werden. Als Abzeichen sind auch Embleme, Symbole und Kennzeichen anzusehen.

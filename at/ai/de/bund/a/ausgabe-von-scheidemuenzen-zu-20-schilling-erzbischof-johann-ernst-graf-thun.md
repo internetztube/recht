@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 20 Schilling „Erzbischof Johann Ernst Graf Thun“
 
-Federal act, first published BGBl. Nr. 77/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004525) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-erzbischof-johann-ernst-graf-thun.md)
+Federal act, first published BGBl. Nr. 77/1987. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004525) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-erzbischof-johann-ernst-graf-thun.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-20-schilling-erzbischof-johann-ernst-graf-thun.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 20 Schilling „Erzbischof Johann Ernst Graf Thun“
 § 1. Ab dem 17. März 1987 werden Scheidemünzen zu 20 Schilling „Erzbischof Johann Ernst Graf Thun“ ausgegeben.

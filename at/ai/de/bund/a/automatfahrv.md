@@ -1,6 +1,6 @@
 # Automatisiertes Fahren Verordnung (AutomatFahrV)
 
-Ordinance, first published BGBl. II Nr. 402/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009740) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/automatfahrv.md)
+Ordinance, first published BGBl. II Nr. 402/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009740) · [earlier versions (5)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/automatfahrv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/automatfahrv.md)
 
 Open the part you need:
 

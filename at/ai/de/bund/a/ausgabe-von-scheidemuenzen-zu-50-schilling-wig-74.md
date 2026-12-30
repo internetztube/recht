@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 50 Schilling „WIG 74 – Wiener Internationale Gartenschau 1974“
 
-Federal act, first published BGBl. Nr. 150/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004183) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-wig-74.md)
+Federal act, first published BGBl. Nr. 150/1974. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004183) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-wig-74.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-50-schilling-wig-74.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 50 Schilling „WIG 74 – Wiener Internationale Gartenschau 1974“
 § 1. Anläßlich der Wiener Internationalen Gartenschau 1974 werden ab dem 18. April 1974 Scheidemünzen zu 50 Schilling ausgegeben.

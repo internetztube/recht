@@ -1,6 +1,6 @@
 # BVK-Risikoanalyse- und Sorgfaltspflichtenverordnung (BVK-RiSoV)
 
-Ordinance, first published BGBl. II Nr. 4/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009773) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bvk-risov.md)
+Ordinance, first published BGBl. II Nr. 4/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009773) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bvk-risov.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bvk-risov.md)
 
 ## § 1 BVK-RiSoV
 **Ausnahme von der Pflicht zur Aufzeichnung einer Risikoanalyse**

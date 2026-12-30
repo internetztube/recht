@@ -1,6 +1,6 @@
 # Studienstandortverordnung Universität für künstlerische und industrielle Gestaltung Linz
 
-Ordinance, first published BGBl. II Nr. 431/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002923) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/studienstandortverordnung-universitaet-fuer.md)
+Ordinance, first published BGBl. II Nr. 431/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002923) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/studienstandortverordnung-universitaet-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/studienstandortverordnung-universitaet-fuer.md)
 
 ## § 1 Studienstandortverordnung Universität für künstlerische und industrielle Gestaltung Linz
 § 1. An der Universität für künstlerische und industrielle Gestaltung Linz werden eingerichtet:

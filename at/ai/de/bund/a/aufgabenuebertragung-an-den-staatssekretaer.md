@@ -2,7 +2,7 @@
 
 > NOTE: 2 other acts carry the same title; make sure this is the one you need: [Aufgabenübertragung an den Staatssekretär](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufgabenuebertragung-an-den-staatssekretaer-20012854.md) (1 provisions), [Aufgabenübertragung an den Staatssekretär](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufgabenuebertragung-an-den-staatssekretaer-20012877.md) (1 provisions)
 
-Notice, first published BGBl. II Nr. 43/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012851) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufgabenuebertragung-an-den-staatssekretaer.md)
+Notice, first published BGBl. II Nr. 43/2025. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012851) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufgabenuebertragung-an-den-staatssekretaer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufgabenuebertragung-an-den-staatssekretaer.md)
 
 ## Art. 1 Aufgabenübertragung an den Staatssekretär
 Folgende Aufgabenbereiche werden mit Wirksamkeit vom 3. März 2025 gemäß Art. 78 Abs. 3 des Bundes-Verfassungsgesetzes dem Staatssekretär im Bundeskanzleramt Alexander Pröll zur Besorgung übertragen:

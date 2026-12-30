@@ -1,6 +1,6 @@
 # Zwei amtliche Prüfungs- und Gewährzeichen des israelischen Ministeriums für Tourismus
 
-Notice, first published BGBl. Nr. 63/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002162) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zwei-amtliche-pruefungs-und-gewaehrzeichen-des.md)
+Notice, first published BGBl. Nr. 63/1970. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002162) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zwei-amtliche-pruefungs-und-gewaehrzeichen-des.md)
 
 ## § 0 Zwei amtliche Prüfungs- und Gewährzeichen des israelischen Ministeriums für Tourismus
 *No text in this corpus, open it in RIS.*

@@ -1,6 +1,6 @@
 # Markenschutz-Überleitungsgesetz 1953 (Marken-ÜG. 1953)
 
-Federal act, first published BGBl. Nr. 38/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010323) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/marken-ueg-1953.md)
+Federal act, first published BGBl. Nr. 38/1953. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010323) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/marken-ueg-1953.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/marken-ueg-1953.md)
 
 ## § 1 Marken-ÜG. 1953
 **I. ABSCHNITT.**

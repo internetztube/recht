@@ -1,6 +1,6 @@
 # Verordnung über die Gewässeraufsichtsorgane
 
-Ordinance, first published BGBl. Nr. 177/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010301) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verordnung-ueber-die-gewaesseraufsichtsorgane.md)
+Ordinance, first published BGBl. Nr. 177/1961. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010301) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verordnung-ueber-die-gewaesseraufsichtsorgane.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verordnung-ueber-die-gewaesseraufsichtsorgane.md)
 
 ## § 1 Verordnung über die Gewässeraufsichtsorgane
 § 1. Die Bestellung von besonderen Gewässeraufsichtsorganen im Sinne des § 132 Abs. 1 Wasserrechtsgesetz 1959 erfolgt durch den Landeshauptmann. Die von den Gemeinden und von den Wasserverbänden oder Wassergenossenschaften bestellten Gewässeraufsichtsorgane bedürfen der Bestätigung durch den Landeshauptmann.

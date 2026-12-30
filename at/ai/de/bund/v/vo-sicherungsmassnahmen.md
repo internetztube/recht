@@ -1,6 +1,6 @@
 # Maßnahmen für die verschlusssichere Einrichtung im Rahmen des Alkoholsteuergesetzes (VO-Sicherungsmaßnahmen)
 
-Ordinance, first published BGBl. Nr. 40/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004942) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-sicherungsmassnahmen.md)
+Ordinance, first published BGBl. Nr. 40/1995. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004942) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-sicherungsmassnahmen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-sicherungsmassnahmen.md)
 
 ## § 1 VO-Sicherungsmaßnahmen
 § 1. Sicherungsmaßnahmen sind solche, die die Entnahme von Alkohol aus Vorrichtungen, Geräten, Gefäßen, Rohren oder Räumen erschweren oder verhindern, daß die Entnahme von Alkohol verhehlt werden kann. Einfache Brenngeräte gemäß § 59 und Vorrichtungen gemäß § 85 des Alkoholsteuergesetzes mit einem Rauminhalt von mehr als zwei Liter sind in einer nicht nur vorübergehend betriebslosen Zeit zu sichern.

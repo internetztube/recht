@@ -1,6 +1,6 @@
 # Vignette für die Entrichtung des Tourismusbeitrages (VIGNETTE-FUER-DIE-ENTRICHTUNG-DES)
 
-State law, first published LGBl. Nr. 57/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001375) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vignette-fuer-die-entrichtung-des.md)
+State law, first published LGBl. Nr. 57/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001375) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vignette-fuer-die-entrichtung-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vignette-fuer-die-entrichtung-des.md)
 
 ## § 1 VIGNETTE-FUER-DIE-ENTRICHTUNG-DES
 **§ 1**

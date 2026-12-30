@@ -1,6 +1,6 @@
 # Kraftstoffverordnung 2012, Anl. 8a to Anl. 9
 
-[Kraftstoffverordnung 2012 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008075) · [previous: § 23 to Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012/p023_anl008.md) · [next: Anl. 10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012/anl010x001.md)
+[Kraftstoffverordnung 2012 overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20008075) · [earlier versions (12)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012.versions.md) · [previous: § 23 to Anl. 8](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012/p023_anl008.md) · [next: Anl. 10 (piece 1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftstoffverordnung-2012/anl010x001.md)
 
 ## Anl. 8a Kraftstoffverordnung 2012
 **Anhang VIIIa**

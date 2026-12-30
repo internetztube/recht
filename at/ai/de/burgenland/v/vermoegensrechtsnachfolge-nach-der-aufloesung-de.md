@@ -1,6 +1,6 @@
 # Vermögensrechtsnachfolge nach der Auflösung des Burgenländischen Landesjagdverbandes (VERMOEGENSRECHTSNACHFOLGE-NACH-DER-AUFLOESUNG-DE)
 
-State law, first published LGBl. Nr. 54/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001374) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/v/vermoegensrechtsnachfolge-nach-der-aufloesung-de.md)
+State law, first published LGBl. Nr. 54/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001374) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vermoegensrechtsnachfolge-nach-der-aufloesung-de.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/v/vermoegensrechtsnachfolge-nach-der-aufloesung-de.md)
 
 ## § 1 VERMOEGENSRECHTSNACHFOLGE-NACH-DER-AUFLOESUNG-DE
 **§ 1**

@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass eine Wortfolge im § 25 Abs. 3 sechster Satz des Glücksspielgesetzes verfassungswidrig war
 
-Notice, first published BGBl. I Nr. 93/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007499) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-eine-wortfolge-im-par-25-abs-3.md)
+Notice, first published BGBl. I Nr. 93/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007499) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-eine-wortfolge-im-par-25-abs-3.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-eine-wortfolge-im-par-25-abs-3.md)
 
 ## Art. 1 VfGH-Ausspruch, dass eine Wortfolge im § 25 Abs. 3 sechster Satz des Glücksspielgesetzes verfassungswidrig war
 Der Verfassungsgerichtshof hat mit Erkenntnis vom 27. September 2011, G 34/10-16, dem Bundeskanzler zugestellt am 18. Oktober 2011, zu Recht erkannt:

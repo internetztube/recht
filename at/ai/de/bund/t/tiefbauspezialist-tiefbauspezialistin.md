@@ -1,6 +1,6 @@
 # Tiefbauspezialist/Tiefbauspezialistin-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 201/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010712) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/tiefbauspezialist-tiefbauspezialistin.md)
+Ordinance, first published BGBl. II Nr. 201/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010712) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/tiefbauspezialist-tiefbauspezialistin.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/tiefbauspezialist-tiefbauspezialistin.md)
 
 Open the part you need:
 

@@ -1,6 +1,6 @@
 # VO Rekapitalisierungsmaßnahmen
 
-Ordinance, first published BGBl. II Nr. 416/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011664) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vo-rekapitalisierungsmassnahmen.md)
+Ordinance, first published BGBl. II Nr. 416/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011664) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vo-rekapitalisierungsmassnahmen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vo-rekapitalisierungsmassnahmen.md)
 
 ## § 1 VO Rekapitalisierungsmaßnahmen
 **Gewährung von Rekapitalisierungsmaßnahmen**

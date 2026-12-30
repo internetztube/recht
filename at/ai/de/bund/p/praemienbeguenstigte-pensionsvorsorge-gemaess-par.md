@@ -1,6 +1,6 @@
 # Prämienbegünstigte Pensionsvorsorge gemäß § 108a EStG 1988
 
-Ordinance, first published BGBl. II Nr. 530/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003029) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/praemienbeguenstigte-pensionsvorsorge-gemaess-par.md)
+Ordinance, first published BGBl. II Nr. 530/2003. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003029) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/praemienbeguenstigte-pensionsvorsorge-gemaess-par.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/praemienbeguenstigte-pensionsvorsorge-gemaess-par.md)
 
 ## § 1 Prämienbegünstigte Pensionsvorsorge gemäß § 108a EStG 1988
 § 1. Der Abgabepflichtige hat die Erstattung der Prämie gemäß § 108a EStG 1988 nach dem amtlichen Vordruck (Abgabenerklärung) zu beantragen.

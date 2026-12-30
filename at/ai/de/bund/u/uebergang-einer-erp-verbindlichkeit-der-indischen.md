@@ -1,6 +1,6 @@
 # Übergang einer ERP-Verbindlichkeit der indischen Regierung auf den Bund als Alleinschuldner
 
-Federal act, first published BGBl. Nr. 317/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004303) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebergang-einer-erp-verbindlichkeit-der-indischen.md)
+Federal act, first published BGBl. Nr. 317/1979. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004303) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebergang-einer-erp-verbindlichkeit-der-indischen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebergang-einer-erp-verbindlichkeit-der-indischen.md)
 
 ## § 1 Übergang einer ERP-Verbindlichkeit der indischen Regierung auf den Bund als Alleinschuldner
 § 1. Die am 30. Juni 1979 in Höhe von S 18 835 975,31 bestehende Verbindlichkeit der indischen Regierung gegenüber dem ERP-Fonds aus einem als Nahrungsmittelhilfe gewährten Kredit geht mit Inkrafttreten dieses Bundesgesetzes auf den Bund als Alleinschuldner über. Dem Bund erwachsen daraus keine Ansprüche gegenüber dem bisherigen Schuldner.

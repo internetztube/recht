@@ -1,6 +1,6 @@
 # Investmentfonds-Liquiditätsrisikomanagementverordnung (InvF-LRMV)
 
-Ordinance, first published BGBl. II Nr. 117/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009865) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/invf-lrmv.md)
+Ordinance, first published BGBl. II Nr. 117/2017. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009865) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/invf-lrmv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/invf-lrmv.md)
 
 ## § 1 InvF-LRMV
 **Zweck**

@@ -1,6 +1,6 @@
 # Übertragung des Rechtes zur Ernennung von Bundeslehrern
 
-Other, first published BGBl. Nr. 168/1930. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000129) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-bundeslehrern.md)
+Other, first published BGBl. Nr. 168/1930. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10000129) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-bundeslehrern.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/uebertragung-des-rechtes-zur-ernennung-von-bundeslehrern.md)
 
 ## Art. 1 Übertragung des Rechtes zur Ernennung von Bundeslehrern
 Auf Grund des Artikels 66, Absatz 1, des Bundes-Verfassungsgesetzes in der Fassung von 1929 übertrage ich bis auf Widerruf den Mitgliedern der Bundesregierung das Recht, in ihrem Verwaltungsbereich die Bundeslehrer zu ernennen, soweit es sich nicht um die Ernennung zum

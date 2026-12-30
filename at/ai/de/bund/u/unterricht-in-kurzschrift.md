@@ -1,6 +1,6 @@
 # Unterricht in Kurzschrift
 
-Ordinance, first published BGBl. Nr. 171/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009303) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/u/unterricht-in-kurzschrift.md)
+Ordinance, first published BGBl. Nr. 171/1969. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009303) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/u/unterricht-in-kurzschrift.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/u/unterricht-in-kurzschrift.md)
 
 ## § 2 Unterricht in Kurzschrift
 § 2. Dem Unterricht in „Kurzschrift“ bzw. „Stenotypie“ ist die in der Anlage B wiedergegebene Systemurkunde der Deutschen Einheitskurzschrift (Wiener Urkunde) nach Maßgabe der für die einzelnen Schularten in Betracht kommenden Lehrplanbestimmungen zugrunde zu legen.

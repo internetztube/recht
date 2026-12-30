@@ -1,6 +1,6 @@
 # Beschluss des VwGH – anhängiges Verfahren gemäß § 38a VwGG
 
-Notice, first published BGBl. II Nr. 175/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007312) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-38a-vwgg.md)
+Notice, first published BGBl. II Nr. 175/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007312) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-38a-vwgg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/beschluss-des-vwgh-anhaengiges-verfahren-gemaess-38a-vwgg.md)
 
 ## Art. 1 Beschluss des VwGH – anhängiges Verfahren gemäß § 38a VwGG
 Der Verwaltungsgerichtshof hat am 6. Mai 2011, dem Bundeskanzler zugestellt am 12. Mai 2011, in dem zur Zl. 2011/08/0090 anhängigen Verfahren gemäß § 38a des Verwaltungsgerichtshofgesetzes 1985, BGBl. Nr. 10, folgenden Beschluss gefasst:

@@ -1,6 +1,6 @@
 # Kraftfahrzeugtechnik-Ausbildungsordnung
 
-Ordinance, first published BGBl. II Nr. 408/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006084) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung.md)
+Ordinance, first published BGBl. II Nr. 408/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20006084) · [earlier versions (6)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/k/kraftfahrzeugtechnik-ausbildungsordnung.md)
 
 **Enacted changes:** § 1 (until 2026-12-31), § 2 (until 2026-12-31), § 3 (until 2026-12-31), § 4 (until 2030-12-31), § 5 (until 2030-12-31), § 6 (until 2030-12-31), § 7 (until 2030-12-31), § 8 (until 2030-12-31), § 9 (until 2030-12-31), § 10 (until 2030-12-31), § 11 (until 2030-12-31), § 12 (until 2030-12-31), § 13 (until 2030-12-31), § 14 (until 2030-12-31), § 15 (until 2030-12-31), § 16 (until 2026-12-31)
 

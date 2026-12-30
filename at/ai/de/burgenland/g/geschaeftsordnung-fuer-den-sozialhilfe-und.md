@@ -1,6 +1,6 @@
 # Geschäftsordnung für den Sozialhilfe- und Chancengleichheitsbeirat (GESCHAEFTSORDNUNG-FUER-DEN-SOZIALHILFE-UND)
 
-State law, first published LGBl. Nr. 17/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001560) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftsordnung-fuer-den-sozialhilfe-und.md)
+State law, first published LGBl. Nr. 17/2026. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001560) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftsordnung-fuer-den-sozialhilfe-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftsordnung-fuer-den-sozialhilfe-und.md)
 
 ## § 1 GESCHAEFTSORDNUNG-FUER-DEN-SOZIALHILFE-UND
 **§ 1**

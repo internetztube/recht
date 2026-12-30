@@ -1,6 +1,6 @@
 # 1. Tierhaltungsverordnung, Anl. 5A to Anl. 5B
 
-[1. Tierhaltungsverordnung overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003820) · [previous: Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung/anl005.md) · [next: Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung/anl006.md)
+[1. Tierhaltungsverordnung overview](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung.md) · [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003820) · [earlier versions (16)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung.versions.md) · [previous: Anl. 5](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung/anl005.md) · [next: Anl. 6](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/1-tierhaltungsverordnung/anl006.md)
 
 ## Anl. 5A 1. Tierhaltungsverordnung
 **Anhang A**

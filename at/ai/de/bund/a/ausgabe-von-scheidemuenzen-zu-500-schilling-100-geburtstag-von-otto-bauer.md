@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 500 Schilling „100. Geburtstag von Otto Bauer“
 
-Federal act, first published BGBl. Nr. 308/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004342) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-geburtstag-von-otto-bauer.md)
+Federal act, first published BGBl. Nr. 308/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004342) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-geburtstag-von-otto-bauer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-500-schilling-100-geburtstag-von-otto-bauer.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 500 Schilling „100. Geburtstag von Otto Bauer“
 § 1. Anläßlich des 100. Geburtstages von Otto Bauer werden ab dem 7. Juli 1981 Scheidemünzen zu 500 Schilling ausgegeben.

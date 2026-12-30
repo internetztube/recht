@@ -1,6 +1,6 @@
 # Vorzeitige Beendigung der im Nationalsozialistengesetz vorgesehenen Sühnefolgen für jugendliche Personen.
 
-Federal constitutional act, first published BGBl. Nr. 70/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011455) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vorzeitige-beendigung-der-im-nationalsozialistengesetz-vorgesehenen-suehnefolgen.md)
+Federal constitutional act, first published BGBl. Nr. 70/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011455) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vorzeitige-beendigung-der-im-nationalsozialistengesetz-vorgesehenen-suehnefolgen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vorzeitige-beendigung-der-im-nationalsozialistengesetz-vorgesehenen-suehnefolgen.md)
 
 ## § 1 Vorzeitige Beendigung der im Nationalsozialistengesetz vorgesehenen Sühnefolgen für jugendliche Personen.
 § 1. Minderbelastete Personen im Sinne des § 17, Abs. (3), des Verbotsgesetzes 1947, die nach dem 31. Dezember 1918 geboren wurden, sind mit dem Inkrafttreten dieses Bundesverfassungsgesetzes von den im Verbotsgesetz 1947 und in sonstigen Gesetzen enthaltenen Sühnefolgen befreit.

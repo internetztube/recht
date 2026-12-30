@@ -1,0 +1,46 @@
+# Arbeitsinspektionsgesetz 1993: earlier versions
+
+[ArbIG, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arbig.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008840&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 2026-07-30 (BGBl. I Nr. 66/2026): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/136ea64aba7ef4ecdc104743bded2478a2453826/at/law/de/bund/a/arbig.md)
+- from 2026-07-01 (BGBl. I Nr. 66/2026): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/d0518860509afd692ab7010c625dcf24de79573f/at/law/de/bund/a/arbig.md)
+- from 2025-01-01 (BGBl. I Nr. 110/2024): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/3311627a945d7f1af0fef31486fca547dac5aeab/at/law/de/bund/a/arbig.md)
+- from 2024-07-20 (BGBl. I Nr. 110/2024): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/4fc427dd8a7d316368d752ebb230c8b52f2002c7/at/law/de/bund/a/arbig.md)
+- from 2021-04-01 (BGBl. I Nr. 61/2021): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/d64f2ee43ee7e2bab5e5336370982fe635035f5d/at/law/de/bund/a/arbig.md)
+- from 2020-01-01 (BGBl. I Nr. 100/2018): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/a703ebbb86b7b0834cb6397ba076e2129303c5ed/at/law/de/bund/a/arbig.md)
+- from 2018-12-23 (BGBl. I Nr. 100/2018): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/81f7eeeb10e775701f8beced1c6f7afa4febb687/at/law/de/bund/a/arbig.md)
+- from 2018-05-01 (text as recorded by the source): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/8242f724864736adc741c39680da3237bc133742/at/law/de/bund/a/arbig.md)
+- from 2017-08-02 (BGBl. I Nr. 126/2017): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/857ff3fa3c2598605e86d9a780fa3c89bad668ba/at/law/de/bund/a/arbig.md)
+- from 2017-08-01 (BGBl. I Nr. 126/2017): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/85b6f6367ae9bb651860cec934e204207468444e/at/law/de/bund/a/arbig.md)
+- from 2017-04-01 (BGBl. I Nr. 72/2016): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/c566bcc728764dd65ddc6bf8d3e09e783ea1b16a/at/law/de/bund/a/arbig.md)
+- from 2017-01-01 (BGBl. I Nr. 44/2016): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/8855ef97fdaa79673a77df3bbeed38c2a6d53fe7/at/law/de/bund/a/arbig.md)
+- from 2016-08-02 (BGBl. I Nr. 72/2016): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/a7f7ab9c80ad00b5b05d87f694f65b771594938d/at/law/de/bund/a/arbig.md)
+- from 2016-06-14 (BGBl. I Nr. 44/2016): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/df57e797c1690bb3de74de391d47cd56a3f53508/at/law/de/bund/a/arbig.md)
+- from 2015-09-01 (BGBl. I Nr. 101/2015): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/1b36bd3c9da5378737120723d1c92be4ac01b4f9/at/law/de/bund/a/arbig.md)
+- from 2015-08-14 (BGBl. I Nr. 101/2015): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/d2a4c66c0b8c0ceb77ea87966989df8d37593f4a/at/law/de/bund/a/arbig.md)
+- from 2014-04-18 (BGBl. I Nr. 71/2013): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/bdd85f9c371f813b421ba256708055bce8a27214/at/law/de/bund/a/arbig.md)
+- from 2014-01-01 (BGBl. I Nr. 71/2013): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/54952725e89614e3323418a4fc43e40347ca9d4e/at/law/de/bund/a/arbig.md)
+- from 2013-04-18 (text as recorded by the source): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/ef65ac1d838fb0156910b35ece52c65057056ff6/at/law/de/bund/a/arbig.md)
+- from 2013-01-01 (BGBl. I Nr. 118/2012): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/8c9f84a22013ea16eb322058196e85ede6453423/at/law/de/bund/a/arbig.md)
+- from 2012-12-29 (BGBl. I Nr. 118/2012): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/c11d322eb60e988ac21bb6b5aa20a566e0bd92ce/at/law/de/bund/a/arbig.md)
+- from 2012-07-01 (BGBl. I Nr. 35/2012): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/cc2f73e3234b1dcb573072a0c70e80d257f245d3/at/law/de/bund/a/arbig.md)
+- from 2012-04-25 (BGBl. I Nr. 35/2012): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/13630cd222ac6324c6ed0dc6bc400a30f5a4f09a/at/law/de/bund/a/arbig.md)
+- from 2012-04-01 (text as recorded by the source): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/26d61ec3e9dea9fca887b1008fe092430ffa820c/at/law/de/bund/a/arbig.md)
+- from 2011-08-01 (BGBl. I Nr. 51/2011): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/cc2387ed955b7d79609142b9b78fa7d43fab9746/at/law/de/bund/a/arbig.md)
+- from 2011-07-28 (BGBl. I Nr. 51/2011): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/00a3a5e3f5f7944864333c65de25f53225a5ccf7/at/law/de/bund/a/arbig.md)
+- from 2010-11-30 (BGBl. I Nr. 93/2010): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/fb9b36e343e88a20fb6612417ad7fc346b63c781/at/law/de/bund/a/arbig.md)
+- from 2010-11-01 (BGBl. I Nr. 93/2010): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/88467aca9a0a249619eb7f983b5654c2bb25b1cc/at/law/de/bund/a/arbig.md)
+- from 2010-01-01 (BGBl. I Nr. 150/2009): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/1aa55cc542af7fe2cc4c7f39eadaa1a2832278cd/at/law/de/bund/a/arbig.md)
+- from 2009-12-31 (BGBl. I Nr. 150/2009): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/d039ec481f0b08e4753d983ab1515ec41f20be01/at/law/de/bund/a/arbig.md)
+- from 2002-01-01 (BGBl. I Nr. 159/2001): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/e0c42734f06bda96c7ce1d8ad070377ea066f173/at/law/de/bund/a/arbig.md)
+- from 2001-12-29 (BGBl. I Nr. 159/2001): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/c437d0f6076e052e4efdad60eac791cb1f992693/at/law/de/bund/a/arbig.md)
+- from 2001-11-28 (BGBl. I Nr. 136/2001): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/630c3f766fa29b846dc1e4b4fe4f7c4ac4022b20/at/law/de/bund/a/arbig.md)
+- from 1999-01-20 (BGBl. I Nr. 38/1999): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/d638a1894f1445f9a3a12b481ffee45df871c671/at/law/de/bund/a/arbig.md)
+- from 1997-07-01 (BGBl. I Nr. 63/1997): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/c7bc5569341c268eb4b88e1ab0192631b9d4f8f7/at/law/de/bund/a/arbig.md)
+- from 1995-12-30 (BGBl. Nr. 871/1995): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/44223816157a1bd5014cc938203e967decb7aff7/at/law/de/bund/a/arbig.md)
+- from 1993-04-01 (BGBl. Nr. 27/1993): [ArbIG as it stood](https://raw.githubusercontent.com/internetztube/recht/aafe4c189504cb021a179cc13b67bf30c00ec8ee/at/law/de/bund/a/arbig.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,0 +1,10 @@
+# Europäisches Patentübereinkommen – Kundmachung von Änderungen der Äusführungsordnung: earlier versions
+
+[Europäisches Patentübereinkommen – Kundmachung von Änderungen der Äusführungsordnung, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/europaeisches-patentuebereinkommen-kundmachung-von-aenderungen-der-aeusfuehrungs.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010456&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1991-09-07 (BGBl. Nr. 486/1991): [Europäisches Patentübereinkommen – Kundmachung von Änderungen der Äusführungsordnung as it stood](https://raw.githubusercontent.com/internetztube/recht/c553b12436ac0bc0d28abcd40cbddc5b2fd3127c/at/law/de/bund/e/europaeisches-patentuebereinkommen-kundmachung-von-aenderungen-der-aeusfuehrungs.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

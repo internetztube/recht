@@ -1,6 +1,6 @@
 # Amtliche Prüfungs- und Gewährzeichen für Edelmetalle der Tschechischen Republik
 
-Notice, first published BGBl. Nr. 345/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003248) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/amtliche-pruefungs-und-gewaehrzeichen-fuer.md)
+Notice, first published BGBl. Nr. 345/1994. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10003248) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/amtliche-pruefungs-und-gewaehrzeichen-fuer.md)
 
 ## § 0 Amtliche Prüfungs- und Gewährzeichen für Edelmetalle der Tschechischen Republik
 *No text in this corpus, open it in RIS.*

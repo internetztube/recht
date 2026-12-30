@@ -1,6 +1,6 @@
 # Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadtgemeinde Völkermarkt
 
-Ordinance, first published BGBl. Nr. 50/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011785) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-im-bereich-der-stadtgemei.md)
+Ordinance, first published BGBl. Nr. 50/1988. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10011785) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-im-bereich-der-stadtgemei.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bestimmung-des-strassenverlaufes-der-a-2-sued-autobahn-im-bereich-der-stadtgemei.md)
 
 ## Art. 1 Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Stadtgemeinde Völkermarkt
 Der Straßenverlauf eines Abschnittes der A 2 Süd Autobahn wird im Bereich der Stadtgemeinde Völkermarkt wie folgt bestimmt:

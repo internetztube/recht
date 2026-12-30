@@ -1,6 +1,6 @@
 # ADR - Widerruf von 3 Vereinbarungen über Verpackungen Kl. 8, Z 7a)
 
-Notice, first published BGBl. III Nr. 67/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012763) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/adr-widerruf-von-3-vereinbarungen-ueber.md)
+Notice, first published BGBl. III Nr. 67/1997. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10012763) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/adr-widerruf-von-3-vereinbarungen-ueber.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/adr-widerruf-von-3-vereinbarungen-ueber.md)
 
 ## Art. 1 ADR - Widerruf von 3 Vereinbarungen über Verpackungen Kl. 8, Z 7a)
 Die Vereinbarungen nach Rn. 2010 des ADR über Verpackungen für Stoffe der Klasse 8, Ziffer 7a) zwischen dem Bundesminister für öffentliche Wirtschaft und Verkehr der Republik Österreich und

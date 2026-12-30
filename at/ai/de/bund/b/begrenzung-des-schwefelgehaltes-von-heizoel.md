@@ -1,6 +1,6 @@
 # Begrenzung des Schwefelgehaltes von Heizöl
 
-Ordinance, first published BGBl. Nr. 94/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006982) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/begrenzung-des-schwefelgehaltes-von-heizoel.md)
+Ordinance, first published BGBl. Nr. 94/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10006982) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/begrenzung-des-schwefelgehaltes-von-heizoel.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/begrenzung-des-schwefelgehaltes-von-heizoel.md)
 
 ## § 1 Begrenzung des Schwefelgehaltes von Heizöl
 § 1. (1) Gewerbetreibende dürfen nur Heizöle (Abs. 2) verkaufen, deren Schwefelgehalt die im § 3 angegebenen Grenzwerte nicht überschreitet.

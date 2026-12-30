@@ -1,6 +1,6 @@
 # Führung von Verwendungsbezeichnungen im auswärtigen Dienst
 
-Ordinance, first published BGBl. Nr. 300/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008993) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/f/fuehrung-von-verwendungsbezeichnungen-im.md)
+Ordinance, first published BGBl. Nr. 300/1996. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10008993) · [earlier versions (4)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/f/fuehrung-von-verwendungsbezeichnungen-im.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/f/fuehrung-von-verwendungsbezeichnungen-im.md)
 
 Open the part you need:
 

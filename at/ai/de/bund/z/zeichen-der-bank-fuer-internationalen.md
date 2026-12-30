@@ -1,6 +1,6 @@
 # Zeichen der Bank für internationalen Zahlungsausgleich und Zeichen der Europäischen Organisation für kernphysikalische Forschung
 
-Ordinance, first published BGBl. Nr. 160/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002113) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/z/zeichen-der-bank-fuer-internationalen.md)
+Ordinance, first published BGBl. Nr. 160/1968. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002113) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/z/zeichen-der-bank-fuer-internationalen.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/z/zeichen-der-bank-fuer-internationalen.md)
 
 ## § 1 Zeichen der Bank für internationalen Zahlungsausgleich und Zeichen der Europäischen Organisation für kernphysikalische Forschung
 § 1. Auf Grund des § 3 Abs. 1 Z 1 lit. d des Markenschutzgesetzes 1953, BGBl. Nr. 38, werden von der Registrierung nach dem Markenschutzgesetz ausgeschlossen:

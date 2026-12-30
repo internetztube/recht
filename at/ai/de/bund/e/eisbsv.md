@@ -1,6 +1,6 @@
 # Eisenbahnschutzvorschriften (EisbSV)
 
-Ordinance, first published BGBl. II Nr. 219/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007900) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/eisbsv.md)
+Ordinance, first published BGBl. II Nr. 219/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007900) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/eisbsv.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/eisbsv.md)
 
 ## § 1 EisbSV
 **Geltungsbereich**
@@ -8,7 +8,7 @@ Ordinance, first published BGBl. II Nr. 219/2012. [in force today (official)](ht
 (2) Bahnbenützende im Sinne dieser Verordnung sind Fahrgäste und Personen, die Fahrgäste begleiten oder abholen, sowie alle sonstigen Personen, die sich nicht für Zwecke der Abwicklung des Betriebes oder des Verkehrs der Eisenbahn auf Eisenbahnanlagen oder in Schienenfahrzeugen aufhalten (zB Güterverkehrskunden, Reinigungspersonal, Bauarbeiter von Nicht-Eisenbahnunternehmen).
 Version since 2012-09-01, [source](https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Bundesnormen&Dokumentnummer=NOR40140699)
 Decisions (1 of 1):
-- [OGH 2Ob243/16y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2017/08/JJT_20170817_OGH0002_0020OB00243_16Y0000_000.md) 2017-08-17: 2. Die übrigen vom Rechtsmittelwerber als Schutzgesetze angesehenen Bestimmungen sehen – soweit sie sich nicht ohnehin an Bahnbenützende bzw Arbeitnehmer und nicht an die Beklagte richten (vgl § 47 ff EisbG, § 1 EisbSV etc) – in ebenso genereller Form allgemeine Pflichten der Arbeitgeber für die Sicherheit und Gesundheit ihrer Arbeitnehmer zu sorgen (vgl § 3 Abs 1 ASchG) vor. …
+- [OGH 2Ob243/16y](https://raw.githubusercontent.com/internetztube/recht/main/at/caselaw/de/ogh/2017/08/JJT_20170817_OGH0002_0020OB00243_16Y0000_000.md) 2017-08-17: 2. Die übrigen vom Rechtsmittelwerber als Schutzgesetze angesehenen Bestimmungen sehen – soweit sie sich nicht ohnehin an Bahnbenützende bzw Arbeitnehmer und nicht an die Beklagte richten (vgl § 47 ff EisbG, § 1 EisbSV etc) – in ebenso …
 - [latest, live](https://www.ris.bka.gv.at/Ergebnis.wxe?Abfrage=Justiz&SucheNachRechtssatz=True&SucheNachText=True&Norm=EisbSV%20%C2%A71)
 
 ## § 2 EisbSV

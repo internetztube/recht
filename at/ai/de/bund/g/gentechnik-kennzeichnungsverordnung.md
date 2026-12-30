@@ -1,6 +1,6 @@
 # Gentechnik-Kennzeichnungsverordnung
 
-Ordinance, first published BGBl. II Nr. 5/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004526) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/g/gentechnik-kennzeichnungsverordnung.md)
+Ordinance, first published BGBl. II Nr. 5/2006. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20004526) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/g/gentechnik-kennzeichnungsverordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/g/gentechnik-kennzeichnungsverordnung.md)
 
 ## § 1 Gentechnik-Kennzeichnungsverordnung
 **Geltungsbereich**

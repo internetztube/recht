@@ -1,6 +1,6 @@
 # 13. MBA-Verordnung
 
-Ordinance, first published BGBl. II Nr. 228/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002009) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/0-9/13-mba-verordnung.md)
+Ordinance, first published BGBl. II Nr. 228/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002009) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/0-9/13-mba-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/0-9/13-mba-verordnung.md)
 
 ## § 1 13. MBA-Verordnung
 § 1. Der Studiendekan oder die Studiendekanin der Universität Leoben hat an Absolventinnen und Absolventen des Universitätslehrganges „Generic Management“ der Montanuniversität Leoben den akademischen Grad „Master of Business Administration“, abgekürzt „MBA“, zu verleihen.

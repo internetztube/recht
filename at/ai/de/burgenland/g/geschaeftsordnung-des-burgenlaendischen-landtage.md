@@ -1,6 +1,6 @@
 # Geschäftsordnung des Burgenländischen Landtages (GESCHAEFTSORDNUNG-DES-BURGENLAENDISCHEN-LANDTAGE)
 
-State law, first published LGBl. Nr. 47/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000142) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/g/geschaeftsordnung-des-burgenlaendischen-landtage.md)
+State law, first published LGBl. Nr. 47/1981. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000142) · [earlier versions (21)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/g/geschaeftsordnung-des-burgenlaendischen-landtage.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/g/geschaeftsordnung-des-burgenlaendischen-landtage.md)
 
 Open the part you need:
 

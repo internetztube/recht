@@ -1,6 +1,6 @@
 # Erlassung eines Heimarbeitstarifs für Heimarbeiter/innen in der Schifflistickerei der Industrie und des Gewerbes
 
-Ordinance, first published BGBl. II Nr. 376/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009726) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/erlassung-eines-heimarbeitstarifs-fuer.md)
+Ordinance, first published BGBl. II Nr. 376/2016. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20009726) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/erlassung-eines-heimarbeitstarifs-fuer.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/erlassung-eines-heimarbeitstarifs-fuer.md)
 
 ## § 1 Erlassung eines Heimarbeitstarifs für Heimarbeiter/innen in der Schifflistickerei der Industrie und des Gewerbes
 **Heimarbeitstarif**

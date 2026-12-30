@@ -1,0 +1,10 @@
+# Wiederherstellung von slowenischen Genossenschaften in Kärnten: earlier versions
+
+[Wiederherstellung von slowenischen Genossenschaften in Kärnten, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/w/wiederherstellung-von-slowenischen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010356&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1949-03-16 (BGBl. Nr. 57/1949): [Wiederherstellung von slowenischen Genossenschaften in Kärnten as it stood](https://raw.githubusercontent.com/internetztube/recht/4e715ebed7c12303e2c579056c311056ca4a66a5/at/law/de/bund/w/wiederherstellung-von-slowenischen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

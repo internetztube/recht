@@ -1,6 +1,6 @@
 # Höhe der Sitzungsgelder nach dem Arbeitsmarktservicegesetz
 
-Ordinance, first published BGBl. II Nr. 110/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005755) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hoehe-der-sitzungsgelder-nach-dem.md)
+Ordinance, first published BGBl. II Nr. 110/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005755) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hoehe-der-sitzungsgelder-nach-dem.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hoehe-der-sitzungsgelder-nach-dem.md)
 
 ## § 1 Höhe der Sitzungsgelder nach dem Arbeitsmarktservicegesetz
 § 1. Die Mitglieder (stellvertretenden Mitglieder) des Verwaltungsrates, der Landesdirektorien, der Regionalbeiräte und der Ausschüsse dieser Organe haben für jeden Tag der Teilnahme an einer Sitzung Anspruch auf Sitzungsgeld in Höhe von

@@ -1,6 +1,6 @@
 # Emblem, Bezeichnung, Abkürzung - CEPT
 
-Notice, first published BGBl. Nr. 534/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002383) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/e/emblem-bezeichnung-abkuerzung-cept.md)
+Notice, first published BGBl. Nr. 534/1977. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10002383) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/e/emblem-bezeichnung-abkuerzung-cept.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/e/emblem-bezeichnung-abkuerzung-cept.md)
 
 ## Art. 1 Emblem, Bezeichnung, Abkürzung - CEPT
 Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der Fassung der Markenschutzgesetz-Novelle 1977, BGBl. Nr. 350, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß die in der Anlage angeführte Bezeichnung in französischer Sprache, die Abkürzung der Bezeichnung und das Emblem der „Europäischen Konferenz der Post- und Fernmeldeverwaltungen“ (CEPT) von der Registrierung als Marke ausgeschlossen sind.

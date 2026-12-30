@@ -1,6 +1,6 @@
 # Transparenzdatenbank-COVID-19-Compliance-Verordnung
 
-Ordinance, first published BGBl. II Nr. 189/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011906) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/t/transparenzdatenbank-covid-19-compliance.md)
+Ordinance, first published BGBl. II Nr. 189/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011906) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/t/transparenzdatenbank-covid-19-compliance.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/t/transparenzdatenbank-covid-19-compliance.md)
 
 ## § 1 Transparenzdatenbank-COVID-19-Compliance-Verordnung
 § 1. Die Erhebungspflicht der Bezirksverwaltungsbehörden tritt bei rechtskräftiger Verhängung einer Geldstrafe oder ersatzweise ausgesprochenen Freiheitsstrafe ein, die wegen einer Verwaltungsübertretung gemäß dem COVID-19-Maßnahmengesetz – COVID-19-MG, BGBl. I Nr. 12/2020, in der jeweils geltenden Fassung

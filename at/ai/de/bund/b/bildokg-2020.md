@@ -1,6 +1,6 @@
 # Bildungsdokumentationsgesetz 2020 (BilDokG 2020)
 
-Federal act, first published BGBl. I Nr. 20/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011451) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/b/bildokg-2020.md)
+Federal act, first published BGBl. I Nr. 20/2021. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011451) · [earlier versions (14)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/b/bildokg-2020.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/b/bildokg-2020.md)
 
 Open the part you need:
 

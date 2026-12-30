@@ -1,6 +1,6 @@
 # Standesamtsverband Grafenschachen, Bildung (STANDESAMTSVERBAND-GRAFENSCHACHEN-BILDUNG)
 
-State law, first published LGBl. Nr. 57/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000229) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/s/standesamtsverband-grafenschachen-bildung.md)
+State law, first published LGBl. Nr. 57/1989. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=10000229) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/s/standesamtsverband-grafenschachen-bildung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/s/standesamtsverband-grafenschachen-bildung.md)
 
 ## § 1 STANDESAMTSVERBAND-GRAFENSCHACHEN-BILDUNG
 **§ 1**

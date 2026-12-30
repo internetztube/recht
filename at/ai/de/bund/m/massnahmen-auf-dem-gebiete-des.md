@@ -1,6 +1,6 @@
 # Maßnahmen auf dem Gebiete des Gerichtserlagswesens
 
-Federal act, first published BGBl. Nr. 110/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001897) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/m/massnahmen-auf-dem-gebiete-des.md)
+Federal act, first published BGBl. Nr. 110/1948. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001897) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/m/massnahmen-auf-dem-gebiete-des.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/m/massnahmen-auf-dem-gebiete-des.md)
 
 ## § 1 Maßnahmen auf dem Gebiete des Gerichtserlagswesens
 § 1. Folgende Vorschriften werden aufgehoben.

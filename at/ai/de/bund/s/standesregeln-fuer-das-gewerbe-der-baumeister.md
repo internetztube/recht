@@ -1,6 +1,6 @@
 # Standesregeln für das Gewerbe der Baumeister
 
-Ordinance, first published BGBl. II Nr. 226/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005870) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/s/standesregeln-fuer-das-gewerbe-der-baumeister.md)
+Ordinance, first published BGBl. II Nr. 226/2008. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005870) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/s/standesregeln-fuer-das-gewerbe-der-baumeister.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/s/standesregeln-fuer-das-gewerbe-der-baumeister.md)
 
 ## § 1 Standesregeln für das Gewerbe der Baumeister
 **Anwendungsbereich**

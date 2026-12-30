@@ -1,6 +1,6 @@
 # Bildung des Gemeindeverbandes Abwasserverband Gattendorf/Neudorf (BILDUNG-DES-GEMEINDEVERBANDES-ABWASSERVERBAND-GA)
 
-State law, first published LGBl. Nr. 64/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000313) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-abwasserverband-ga.md)
+State law, first published LGBl. Nr. 64/2004. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000313) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/b/bildung-des-gemeindeverbandes-abwasserverband-ga.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/burgenland/b/bildung-des-gemeindeverbandes-abwasserverband-ga.md)
 
 ## § 1 BILDUNG-DES-GEMEINDEVERBANDES-ABWASSERVERBAND-GA
 **§ 1**

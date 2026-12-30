@@ -1,6 +1,6 @@
 # Gewährung einer Bundeszuwendung an den Verband der Volksdeutschen Landsmannschaften Österreichs (VLÖ-G)
 
-Federal act, first published BGBl. I Nr. 158/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002233) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vloe-g.md)
+Federal act, first published BGBl. I Nr. 158/2002. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20002233) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vloe-g.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vloe-g.md)
 
 ## § 1 VLÖ-G
 § 1. Dem Verband der Volksdeutschen Landsmannschaften Österreichs (VLÖ) wird zum Zwecke der Vertretung der Interessen der deutschsprachigen Heimatvertriebenen in Österreich, insbesondere für den Betrieb des Begegnungszentrums Haus der Heimat, aus Bundesmitteln im Jahre 2002 ein einmaliger Betrag von 4 Millionen Euro überwiesen. Voraussetzung ist die Abgabe einer schriftlichen Verpflichtungserklärung des VLÖ, die Bedingungen gemäß §§ 2 bis 4 zu erfüllen.

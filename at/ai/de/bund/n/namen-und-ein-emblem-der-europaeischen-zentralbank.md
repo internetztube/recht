@@ -1,6 +1,6 @@
 # Namen und ein Emblem der Europäischen Zentralbank
 
-Notice, first published BGBl. II Nr. 118/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007778) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/n/namen-und-ein-emblem-der-europaeischen-zentralbank.md)
+Notice, first published BGBl. II Nr. 118/2012. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007778) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/n/namen-und-ein-emblem-der-europaeischen-zentralbank.md)
 
 ## § 0 Namen und ein Emblem der Europäischen Zentralbank
 *No text in this corpus, open it in RIS.*

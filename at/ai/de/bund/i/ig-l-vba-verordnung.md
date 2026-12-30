@@ -1,6 +1,6 @@
 # IG-L-VBA-Verordnung
 
-Ordinance, first published BGBl. II Nr. 302/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005516) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/i/ig-l-vba-verordnung.md)
+Ordinance, first published BGBl. II Nr. 302/2007. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20005516) · [earlier versions (3)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/i/ig-l-vba-verordnung.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/i/ig-l-vba-verordnung.md)
 
 ## § 1 IG-L-VBA-Verordnung
 § 1. (1) Bei der Festsetzung der Parameter für die In- und Außerkraftsetzung der Geschwindigkeitsbeschränkungen in einer Verordnung gemäß § 14 Abs. 6a bis 6d des Immissionsschutzgesetzes – Luft (IG-L), BGBl. I Nr. 115/1997, hat der Landeshauptmann sicherzustellen, dass der ganzjährige Einsatz des flexiblen Verkehrsbeeinflussungssystems

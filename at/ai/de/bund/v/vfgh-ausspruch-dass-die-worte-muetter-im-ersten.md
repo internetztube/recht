@@ -1,6 +1,6 @@
 # VfGH-Ausspruch, dass die Worte „Mütter'' im ersten Satz des § 4a Abs. 4 des Betriebshilfegesetzes verfassungswidrig waren und ein Wort im § 1 Abs. 1 und Abs. 3 und einer Wortfolge in § 4a Abs. 1 des Betriebshilfegesetzes aufgehoben werden
 
-Notice, first published BGBl. I Nr. 48/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001544) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-worte-muetter-im-ersten.md)
+Notice, first published BGBl. I Nr. 48/1998. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001544) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/vfgh-ausspruch-dass-die-worte-muetter-im-ersten.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/vfgh-ausspruch-dass-die-worte-muetter-im-ersten.md)
 
 ## Art. 1 VfGH-Ausspruch, dass die Worte „Mütter'' im ersten Satz des § 4a Abs. 4 des Betriebshilfegesetzes verfassungswidrig waren und ein Wort im § 1 Abs. 1 und Abs. 3 und einer Wortfolge in § 4a Abs. 1 des Betriebshilfegesetzes aufgehoben werden
 (1) Der Verfassungsgerichtshof hat mit Erkenntnis vom 10. Dezember 1997, G 130/96-12, dem Bundeskanzler zugestellt am 6. Februar 1998, folgende Bestimmungen des Betriebshilfegesetzes, BGBl. Nr. 359/1982, als verfassungswidrig aufgehoben:

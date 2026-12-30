@@ -1,6 +1,6 @@
 # Arzneimittel, die nicht in Verkehr gebracht werden dürfen
 
-Ordinance, first published BGBl. II Nr. 36/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010572) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/arzneimittel-die-nicht-in-verkehr-gebracht-werden.md)
+Ordinance, first published BGBl. II Nr. 36/2019. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20010572) · [earlier versions (2)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/arzneimittel-die-nicht-in-verkehr-gebracht-werden.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/arzneimittel-die-nicht-in-verkehr-gebracht-werden.md)
 
 ## § 1 Arzneimittel, die nicht in Verkehr gebracht werden dürfen
 § 1. Arzneimittel, die Borsäure, deren Ester, Salze oder Komplexe enthalten, dürfen nicht in Verkehr gebracht werden, es sei denn, es handelt sich um

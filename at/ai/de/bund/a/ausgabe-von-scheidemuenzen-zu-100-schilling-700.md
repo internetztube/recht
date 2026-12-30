@@ -1,6 +1,6 @@
 # Ausgabe von Scheidemünzen zu 100 Schilling „700 Jahre Gmunden“
 
-Federal act, first published BGBl. Nr. 178/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004277) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700.md)
+Federal act, first published BGBl. Nr. 178/1978. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10004277) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/ausgabe-von-scheidemuenzen-zu-100-schilling-700.md)
 
 ## § 1 Ausgabe von Scheidemünzen zu 100 Schilling „700 Jahre Gmunden“
 § 1. Anläßlich des 700-Jahr-Jubiläums der Stadterhebung von Gmunden werden ab dem 25. April 1978 Scheidemünzen zu 100 Schilling ausgegeben.

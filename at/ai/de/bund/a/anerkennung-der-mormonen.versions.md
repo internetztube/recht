@@ -1,0 +1,10 @@
+# Anerkennung der Mormonen: earlier versions
+
+[Anerkennung der Mormonen, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/anerkennung-der-mormonen.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10009230&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1955-12-08 (BGBl. Nr. 229/1955): [Anerkennung der Mormonen as it stood](https://raw.githubusercontent.com/internetztube/recht/4e50ba62938262fc6451112559a3a9a3976df317/at/law/de/bund/a/anerkennung-der-mormonen.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

@@ -1,6 +1,6 @@
 # Hochschul-Qualitätssicherungsgesetz (HS-QSG)
 
-Federal act, first published BGBl. I Nr. 74/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007384) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/h/hs-qsg.md)
+Federal act, first published BGBl. I Nr. 74/2011. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20007384) · [earlier versions (28)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/h/hs-qsg.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/h/hs-qsg.md)
 
 Open the part you need:
 

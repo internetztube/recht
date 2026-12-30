@@ -1,6 +1,6 @@
 # Aufhebung der Visumpflicht - Brunei Darussalam
 
-Notice, first published BGBl. III Nr. 82/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001327) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/a/aufhebung-der-visumpflicht-brunei-darussalam.md)
+Notice, first published BGBl. III Nr. 82/2001. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001327) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/a/aufhebung-der-visumpflicht-brunei-darussalam.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/a/aufhebung-der-visumpflicht-brunei-darussalam.md)
 
 ## Art. 1 Aufhebung der Visumpflicht - Brunei Darussalam
 ÖSTERREICHISCHE BOTSCHAFT

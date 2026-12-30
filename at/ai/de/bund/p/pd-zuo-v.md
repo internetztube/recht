@@ -1,6 +1,6 @@
 # PD-Zuordnungs-Verordnung (PD-Zuo-V)
 
-Ordinance, first published BGBl. II Nr. 399/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012050) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/p/pd-zuo-v.md)
+Ordinance, first published BGBl. II Nr. 399/2022. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20012050) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/p/pd-zuo-v.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/p/pd-zuo-v.md)
 
 ## § 1 PD-Zuo-V
 **1. Abschnitt**

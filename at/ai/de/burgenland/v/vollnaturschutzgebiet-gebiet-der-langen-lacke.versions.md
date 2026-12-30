@@ -1,0 +1,10 @@
+# Vollnaturschutzgebiet, Gebiet der Langen Lacke in der Katastralgemeinde Apetlon: earlier versions
+
+[VOLLNATURSCHUTZGEBIET-GEBIET-DER-LANGEN-LACKE, version in force](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-langen-lacke.md)
+
+For events in the past the law of that time applies. Take the last entry on or before the day in question; each link is the whole act as it stood from that day (plain text, search it for the provision). Days before 1970 are those the source records. Official text on any day: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20000554&FassungVom=YYYY-MM-DD (put the day in place of YYYY-MM-DD).
+
+- from 1965-03-05 (LGBl. Nr. 13/1965): [VOLLNATURSCHUTZGEBIET-GEBIET-DER-LANGEN-LACKE as it stood](https://raw.githubusercontent.com/internetztube/recht/079bafc1020c0cdcceb8e94d8f4b36988241383e/at/law/de/burgenland/v/vollnaturschutzgebiet-gebiet-der-langen-lacke.md)
+
+---
+[Start](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/start.md) · checked 2026-12-30 · Source: RIS (Bundeskanzleramt), CC BY 4.0, via lexifina/global-law. Not authentic; only the official gazette is binding.

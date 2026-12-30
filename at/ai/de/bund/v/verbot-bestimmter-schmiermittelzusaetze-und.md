@@ -1,6 +1,6 @@
 # Verbot bestimmter Schmiermittelzusätze und Verwendung von Kettensägenölen
 
-Ordinance, first published BGBl. Nr. 647/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010629) · [earlier versions](https://github.com/internetztube/recht/commits/main/at/law/de/bund/v/verbot-bestimmter-schmiermittelzusaetze-und.md)
+Ordinance, first published BGBl. Nr. 647/1990. [in force today (official)](https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10010629) · [earlier versions (1)](https://raw.githubusercontent.com/internetztube/recht/main/at/ai/de/bund/v/verbot-bestimmter-schmiermittelzusaetze-und.versions.md) · [whole act in one file, without decisions](https://raw.githubusercontent.com/internetztube/recht/main/at/law/de/bund/v/verbot-bestimmter-schmiermittelzusaetze-und.md)
 
 ## § 1 Verbot bestimmter Schmiermittelzusätze und Verwendung von Kettensägenölen
 **I. ABSCHNITT**
