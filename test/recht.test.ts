@@ -195,3 +195,9 @@ test("parts are named after their provisions and described by their headings", a
   assert.deepEqual(keywords("## § 57 StbG\n**ABSCHNITT VI**\n**Erwerb der Staatsbürgerschaft durch Anzeige**\n§ 57. (1) Ein Fremder erwirbt"), ["Erwerb der Staatsbürgerschaft durch Anzeige"]);
   assert.deepEqual(keywords("## § 9 StbG\n§ 9. Der Aufenthalt von Fremden als Träger von Vorrechten und Befreiungen bleibt außer Betracht."), ["§ 9: Der Aufenthalt von Fremden als Träger von Vorrechten und…"]);
 });
+
+test("EU judgments: a numeric reference that is no character does not stop the conversion", async () => {
+  const { read } = await import("../src/cjeu.ts");
+  const { lines } = read("<p>Urteil &#65; &#1114112; &#xD800; &#x20AC;</p>");
+  assert.deepEqual(lines, ["Urteil A &#1114112; &#xD800; €"]);
+});

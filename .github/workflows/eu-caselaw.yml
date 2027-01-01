@@ -34,9 +34,13 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # What a part has fetched is saved even if the part ends with an error.
+          status=0
           for part in 1 2 3 4; do
-            node src/cli.ts cjeu --minutes 75
+            node src/cli.ts cjeu --minutes 75 || status=$?
             git add -A eu/raw eu/caselaw
             git commit -q -m "EU case law, $(date -u +%F\ %H:%M) UTC" -m "Source: https://publications.europa.eu/" || break
             git push -q || (git pull -q --rebase && git push -q)
+            [ "$status" = 0 ] || break
           done
+          exit $status

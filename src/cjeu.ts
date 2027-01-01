@@ -84,12 +84,15 @@ export function identify(celex: string): { court: string; folder: string; docket
 }
 
 /** The lines of a judgment and, where the court gives them, its keywords. */
+/** The character of a numeric reference; a number that is no character stays as written. */
+const character = (code: number, written: string): string => (code > 0 && code <= 0x10ffff && !(code >= 0xd800 && code <= 0xdfff) ? String.fromCodePoint(code) : written);
+
 export function read(html: string): { lines: string[]; summary: string } {
   const lines = html
     .replace(/<(script|style|head)\b[\s\S]*?<\/\1>/gi, "")
     .replace(/<\/?(?:p|div|tr|table|br|li|h[1-6]|dd|dt)\b[^>]*>/gi, "\n")
     .replace(/<[^>]*>/g, "")
-    .replace(/&(?:#(\d+)|#x([0-9a-f]+)|(\w+));/gi, (m, dec, hex, name) => (dec ? String.fromCodePoint(Number(dec)) : hex ? String.fromCodePoint(parseInt(hex, 16)) : ENTITIES[name] ?? m))
+    .replace(/&(?:#(\d+)|#x([0-9a-f]+)|(\w+));/gi, (m, dec, hex, name) => (dec || hex ? character(dec ? Number(dec) : parseInt(hex, 16), m) : ENTITIES[name] ?? m))
     .split("\n").map((l) => l.split(/\s+/).filter(Boolean).join(" ")).filter(Boolean);
   // Since the 1990s a judgment opens with its keywords in quotation marks, separated by dashes.
   let summary = lines.slice(0, 40).find((l) => /^[„"«]/.test(l) && /\s[–—-]\s/.test(l))?.replace(/^[„"«]\s*|\s*[“"»]$/g, "") ?? "";
@@ -126,6 +129,11 @@ export function pathOf(j: Judgment): string | undefined {
   return id && `eu/caselaw/de/${id.folder}/${j.decided.slice(0, 4)}/${j.decided.slice(5, 7)}/${j.celex}.md`;
 }
 
+/** Judgments the catalogue lists in German although no German text is served: celex -> day of the last attempt. */
+const ABSENT = join(ROOT, "eu", "raw", "caselaw", "absent.json");
+/** After this many failed requests in a row the source is left alone until the next run. */
+const GIVE_UP = 10;
+
 export const judgments = (): Judgment[] => (existsSync(INDEX) ? readFileSync(INDEX, "utf8").split("\n").filter(Boolean).map((l) => JSON.parse(l)) : []);
 
 /** Refreshes the catalogue, fetches what is missing (newest first) for the given time, converts everything stored. */
@@ -136,22 +144,54 @@ export async function cjeu(minutes: number, limit: number, offline = false): Pro
     list = await catalogue();
     write(INDEX, list.map((j) => JSON.stringify(j)).join("\n") + "\n");
   }
+  const absent: Record<string, string> = existsSync(ABSENT) ? JSON.parse(readFileSync(ABSENT, "utf8")) : {};
+  const today = new Date().toISOString().slice(0, 10);
+  // A text that was absent is asked for again after a month, not on every run.
+  const retry = new Date(Date.now() - 30 * 86_400_000).toISOString().slice(0, 10);
+  const unconverted: Record<string, string> = {};
   let fetched = 0;
   let stored = 0;
+  let failed = 0;
+  let row = 0;
   for (const j of list) {
     const raw = rawPath(j);
     if (!existsSync(raw)) {
-      if (offline || fetched >= limit || Date.now() > end) continue;
-      const html = await get(DOCUMENT + j.celex, { Accept: "application/xhtml+xml, text/html", "Accept-Language": "deu" });
+      if (offline || fetched >= limit || Date.now() > end || row >= GIVE_UP || absent[j.celex] > retry) continue;
+      let html: string | undefined;
+      try {
+        html = await get(DOCUMENT + j.celex, { Accept: "application/xhtml+xml, text/html", "Accept-Language": "deu" });
+        row = 0;
+      } catch (e) {
+        // One document that cannot be fetched must not cost what the run has stored; it is tried again next time.
+        console.log(`eu: ${e}`);
+        failed++;
+        row++;
+        continue;
+      }
       fetched++;
-      if (!html) continue;
+      if (!html) {
+        absent[j.celex] = today;
+        continue;
+      }
+      delete absent[j.celex];
       write(raw, html);
     }
-    const d = convert(j, readFileSync(raw, "utf8"));
+    let d: ReturnType<typeof convert>;
+    try {
+      d = convert(j, readFileSync(raw, "utf8"));
+    } catch (e) {
+      // The raw text is kept; the list of what could not be converted is stored next to it.
+      unconverted[j.celex] = String(e);
+      continue;
+    }
     if (!d) continue;
     const target = join(ROOT, d.path);
     if (!existsSync(target) || readFileSync(target, "utf8") !== d.text) write(target, d.text);
     stored++;
   }
-  console.log(`eu: ${list.length} judgments in German in the catalogue, ${fetched} fetched now, ${stored} stored`);
+  write(join(ROOT, "eu", "raw", "caselaw", "unconverted.json"), `${JSON.stringify(unconverted, null, 1)}\n`);
+  if (Object.keys(unconverted).length) console.log(`eu: ${Object.keys(unconverted).length} judgments could not be converted, see eu/raw/caselaw/unconverted.json`);
+  if (!offline) write(ABSENT, `${JSON.stringify(Object.fromEntries(Object.entries(absent).sort()), null, 1)}\n`);
+  console.log(`eu: ${list.length} judgments in German in the catalogue, ${fetched} fetched now, ${failed} failed, ${Object.keys(absent).length} without German text, ${stored} stored`);
+  if (row >= GIVE_UP) console.log(`eu: stopped fetching after ${GIVE_UP} failed requests in a row`);
 }
