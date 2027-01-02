@@ -834,7 +834,7 @@
 {"celex":"62024TJ0518","ecli":"ECLI:EU:T:2025:1097","decided":"2025-12-10","language":"ENG","interprets":[]}
 {"celex":"62025TJ0081","ecli":"ECLI:EU:T:2025:1098","decided":"2025-12-10","language":"DEU","interprets":[]}
 {"celex":"62025TJ0082","ecli":"ECLI:EU:T:2025:1099","decided":"2025-12-10","language":"DEU","interprets":[]}
-{"celex":"62023CJ0580","ecli":"ECLI:EU:C:2025:941","decided":"2025-12-04","language":"DEU","interprets":["32001L0029"]}
+{"celex":"62023CJ0580","ecli":"ECLI:EU:C:2025:941","decided":"2025-12-04","language":"SWE","interprets":["32001L0029"]}
 {"celex":"62024CJ0279","ecli":"ECLI:EU:C:2025:942","decided":"2025-12-04","language":"DEU","interprets":["32008R0593"]}
 {"celex":"62023TJ0536","ecli":"ECLI:EU:T:2025:1087","decided":"2025-12-03","language":"ENG","interprets":[]}
 {"celex":"62023TJ1107","ecli":"ECLI:EU:T:2025:1082","decided":"2025-12-03","language":"FRA","interprets":[]}
@@ -1497,7 +1497,7 @@
 {"celex":"62024CJ0067","ecli":"ECLI:EU:C:2025:214","decided":"2025-03-27","language":"BUL","interprets":["32009R0004"]}
 {"celex":"62024CJ0186","ecli":"ECLI:EU:C:2025:211","decided":"2025-03-27","language":"DEU","interprets":["32015R0848"]}
 {"celex":"62024CJ0351","ecli":"ECLI:EU:C:2025:215","decided":"2025-03-27","language":"HUN","interprets":["32013R0952"]}
-{"celex":"62021TJ0441","ecli":"ECLI:EU:T:2025:337","decided":"2025-03-26","language":"DEU","interprets":[]}
+{"celex":"62021TJ0441","ecli":"ECLI:EU:T:2025:337","decided":"2025-03-26","language":"ENG","interprets":[]}
 {"celex":"62022TJ0307","ecli":"ECLI:EU:T:2025:331","decided":"2025-03-26","language":"ENG","interprets":[]}
 {"celex":"62023TJ0560","ecli":"ECLI:EU:T:2025:338","decided":"2025-03-26","language":"FRA","interprets":[]}
 {"celex":"62023TJ0592","ecli":"ECLI:EU:T:2025:332","decided":"2025-03-26","language":"POL","interprets":[]}
@@ -13306,7 +13306,7 @@
 {"celex":"62009TJ0357","ecli":"ECLI:EU:T:2012:499","decided":"2012-09-27","language":"SPA","interprets":[]}
 {"celex":"62009TJ0373","ecli":"ECLI:EU:T:2012:500","decided":"2012-09-27","language":"SPA","interprets":[]}
 {"celex":"62009TJ0387","ecli":"ECLI:EU:T:2012:501","decided":"2012-09-27","language":"ENG","interprets":[]}
-{"celex":"62010CJ0113","ecli":"ECLI:EU:C:2012:591","decided":"2012-09-27","language":"ENG","interprets":["32005R1686","32009R1193","62006TJ0004"]}
+{"celex":"62010CJ0113","ecli":"ECLI:EU:C:2012:591","decided":"2012-09-27","language":"DEU","interprets":["32005R1686","32009R1193","62006TJ0004"]}
 {"celex":"62010CJ0587","ecli":"ECLI:EU:C:2012:592","decided":"2012-09-27","language":"DEU","interprets":["31977L0388"]}
 {"celex":"62010TJ0039","ecli":"ECLI:EU:T:2012:502","decided":"2012-09-27","language":"ENG","interprets":[]}
 {"celex":"62010TJ0160","ecli":"ECLI:EU:T:2012:503","decided":"2012-09-27","language":"DEU","interprets":[]}
